@@ -1044,6 +1044,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           setRanksModalOpen(false);
           setTargetGoalOpen(true);
         }}
+        onSaveGoal={onSaveTargetGoal}
         onOpenWrongBook={onOpenWrongBook}
       />
 

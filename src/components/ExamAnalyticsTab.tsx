@@ -43,6 +43,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
 
   // Smart filters (default ON)
   const [onlyValidDuration, setOnlyValidDuration] = useState(true);
+  const [hideUnderTwoMinutes, setHideUnderTwoMinutes] = useState(true);
   const [onlyBestPerUser, setOnlyBestPerUser] = useState(true);
   const [binStep, setBinStep] = useState<BinStep>(10);
 
@@ -120,6 +121,10 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
       );
     }
 
+    if (hideUnderTwoMinutes) {
+      list = list.filter((a) => Number(a.time_spent_seconds ?? 0) >= 120);
+    }
+
     if (onlyBestPerUser) {
       const bestMap = new Map<string, AttemptRecord>();
       for (const a of list) {
@@ -146,7 +151,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     }
 
     return list;
-  }, [attempts, onlyValidDuration, onlyBestPerUser, allowedDurationSeconds]);
+  }, [attempts, onlyValidDuration, hideUnderTwoMinutes, onlyBestPerUser, allowedDurationSeconds]);
 
   // KPI metrics
   const kpis = useMemo(() => {
@@ -421,11 +426,31 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
             <label className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-white px-3.5 py-1.5 text-xs font-medium text-[#2a161b] cursor-pointer select-none">
               <input
                 type="checkbox"
+                checked={hideUnderTwoMinutes}
+                onChange={(e) => setHideUnderTwoMinutes(e.target.checked)}
+                className="h-3.5 w-3.5 accent-crimson cursor-pointer"
+              />
+              Ẩn bài nộp bất thường (&lt; 2 phút)
+            </label>
+
+            <label className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-white px-3.5 py-1.5 text-xs font-medium text-[#2a161b] cursor-pointer select-none">
+              <input
+                type="checkbox"
                 checked={onlyValidDuration}
                 onChange={(e) => setOnlyValidDuration(e.target.checked)}
                 className="h-3.5 w-3.5 accent-crimson cursor-pointer"
               />
               Chỉ tính bài hợp lệ (&ge; 1/3 thời gian)
+            </label>
+
+            <label className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-white px-3.5 py-1.5 text-xs font-medium text-[#2a161b] cursor-pointer select-none">
+              <input
+                type="checkbox"
+                checked={hideUnderTwoMinutes}
+                onChange={(e) => setHideUnderTwoMinutes(e.target.checked)}
+                className="h-3.5 w-3.5 accent-crimson cursor-pointer"
+              />
+              Ẩn bài nộp bất thường (&lt; 2 phút)
             </label>
 
             <label className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-white px-3.5 py-1.5 text-xs font-medium text-[#2a161b] cursor-pointer select-none">
@@ -627,6 +652,29 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
                         {a.user_id && (
                           <div className="text-[10.5px] font-mono text-[#876870] truncate max-w-[180px]">
                             ID: {a.user_id}
+                          </div>
+                        )}
+                        {((a.violation_logs && a.violation_logs.length > 0) ||
+                          (a.violation_count ?? 0) > 0) && (
+                          <div
+                            className="mt-1 inline-flex items-center gap-1 rounded-full bg-rose-50 border border-rose-200 px-2 py-0.5 text-[10px] font-semibold text-rose-700"
+                            title={
+                              a.violation_logs && a.violation_logs.length > 0
+                                ? a.violation_logs
+                                    .map(
+                                      (v) =>
+                                        `Câu ${v.question_number} (${formatDuration(v.elapsed_seconds)}): ${v.reason}`
+                                    )
+                                    .join('\n')
+                                : `${a.violation_count} lần vi phạm`
+                            }
+                          >
+                            ⚠️ {a.violation_logs?.length || a.violation_count} vi phạm
+                            {a.violation_logs && a.violation_logs.length > 0 && (
+                              <span className="font-normal">
+                                (Câu {a.violation_logs.map((v) => v.question_number).join(', ')})
+                              </span>
+                            )}
                           </div>
                         )}
                       </td>

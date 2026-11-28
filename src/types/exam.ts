@@ -108,6 +108,14 @@ export interface SectionResultSummary {
   accuracyPct: number;
 }
 
+export interface ViolationLogEntry {
+  question_number: number;
+  section_title?: string;
+  elapsed_seconds: number;
+  reason: string;
+  timestamp?: string;
+}
+
 export interface ExamAttemptResult {
   examId: string;
   examTitle: string;
@@ -124,6 +132,7 @@ export interface ExamAttemptResult {
   timeSpentSeconds: number;
   violationCount?: number;
   isFlagged?: boolean;
+  violationLogs?: ViolationLogEntry[];
   sectionResults?: SectionResultSummary[];
   questionResults: Record<string, QuestionResult>;
   questionTimes?: Record<string, number>;
@@ -145,6 +154,7 @@ export interface AttemptRecord {
   is_flagged?: boolean;
   is_cheating?: boolean;
   status?: string;
+  violation_logs?: ViolationLogEntry[] | null;
   section_scores?: SectionResultSummary[] | null;
   user_answers?: UserAnswers | null;
   question_times?: Record<string, number> | null;

@@ -139,14 +139,27 @@ export async function fetchExamAttemptsForAnalytics(examId: string): Promise<{
   errorMessage?: string;
 }> {
   try {
-    const { data, error } = await supabase
+    let { data, error } = await supabase
       .from('attempts')
       .select(
-        'id, exam_id, student_name, score, correct_count, total_questions, time_spent_seconds, violation_count, is_flagged, user_id, avatar_url, created_at'
+        'id, exam_id, student_name, score, correct_count, total_questions, time_spent_seconds, violation_count, is_flagged, violation_logs, user_id, avatar_url, created_at'
       )
       .eq('exam_id', examId)
       .order('created_at', { ascending: false })
       .limit(1000);
+
+    if (error && error.message?.includes('violation_logs')) {
+      const retry = await supabase
+        .from('attempts')
+        .select(
+          'id, exam_id, student_name, score, correct_count, total_questions, time_spent_seconds, violation_count, is_flagged, user_id, avatar_url, created_at'
+        )
+        .eq('exam_id', examId)
+        .order('created_at', { ascending: false })
+        .limit(1000);
+      data = retry.data as typeof data;
+      error = retry.error;
+    }
 
     if (error) {
       console.error('[fetchExamAttemptsForAnalytics] Supabase error:', error);
@@ -180,6 +193,9 @@ export async function submitAttempt(attempt: AttemptRecord): Promise<{
     is_flagged: Boolean(attempt.is_flagged),
     user_answers: attempt.user_answers ?? {},
     ...(attempt.question_times ? { question_times: attempt.question_times } : {}),
+    ...(attempt.violation_logs && attempt.violation_logs.length > 0
+      ? { violation_logs: attempt.violation_logs }
+      : {}),
     user_id: attempt.user_id ?? null,
     avatar_url: attempt.avatar_url ?? null,
   };
@@ -191,8 +207,16 @@ export async function submitAttempt(attempt: AttemptRecord): Promise<{
       .select()
       .single();
 
-    if (error && error.message?.includes('question_times')) {
-      const { question_times: _omit, ...fallbackPayload } = payload;
+    if (
+      error &&
+      (error.message?.includes('question_times') ||
+        error.message?.includes('violation_logs'))
+    ) {
+      const {
+        question_times: _omitQt,
+        violation_logs: _omitVl,
+        ...fallbackPayload
+      } = payload;
       const retry = await supabase
         .from('attempts')
         .insert([fallbackPayload])

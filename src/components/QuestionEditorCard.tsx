@@ -22,6 +22,8 @@ interface QuestionEditorCardProps {
   total: number;
   sections?: ExamSection[];
   passages: Passage[];
+  selected?: boolean;
+  onToggleSelect?: () => void;
   onChange: (updated: Question) => void;
   onMoveUp: () => void;
   onMoveDown: () => void;
@@ -79,6 +81,8 @@ export const QuestionEditorCard: React.FC<QuestionEditorCardProps> = ({
   total,
   sections = [],
   passages,
+  selected = false,
+  onToggleSelect,
   onChange,
   onMoveUp,
   onMoveDown,
@@ -190,10 +194,23 @@ export const QuestionEditorCard: React.FC<QuestionEditorCardProps> = ({
   };
 
   return (
-    <div className="glass-card rounded-[24px] overflow-hidden">
+    <div
+      className={`glass-card rounded-[24px] overflow-hidden transition-all ${
+        selected ? 'ring-2 ring-crimson/60 border-crimson/50' : ''
+      }`}
+    >
       {/* Card Header */}
       <div className="flex flex-wrap items-center justify-between gap-2 px-5 py-3.5 bg-[#fff6f7]/80 dark:bg-[#241219]/70 border-b border-[var(--line)]">
         <div className="flex flex-wrap items-center gap-2">
+          {onToggleSelect && (
+            <input
+              type="checkbox"
+              checked={selected}
+              onChange={onToggleSelect}
+              aria-label={`Chọn câu ${index + 1}`}
+              className="w-4 h-4 rounded accent-crimson cursor-pointer"
+            />
+          )}
           <span className="rounded-full bg-crimson px-3 py-1 text-xs font-mono font-semibold text-white">
             Câu {index + 1}
           </span>

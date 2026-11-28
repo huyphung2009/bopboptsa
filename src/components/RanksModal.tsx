@@ -16,9 +16,15 @@ import {
 } from 'lucide-react';
 import React, { useEffect, useMemo, useState } from 'react';
 import { fetchUserAchievements } from '../lib/achievementService';
+import {
+  fetchAdmissionBenchmarks,
+  type AdmissionBenchmark,
+} from '../lib/benchmarkService';
 import { fetchUserAttempts } from '../lib/examService';
-import type { UserProfile } from '../lib/profileService';
-import type { AttemptRecord, Exam } from '../types/exam';
+import type { TargetGoalPayload, UserProfile } from '../lib/profileService';
+import type { AttemptRecord, Exam, ExamType } from '../types/exam';
+import { getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
+import { getExamMaxScale, scaleScoreFrom100 } from '../utils/scoring';
 import {
   SECRET_ACHIEVEMENTS,
   type AchievementDefinition,
@@ -37,6 +43,7 @@ interface RanksModalProps {
   onClose: () => void;
   onOpenAuth?: () => void;
   onOpenGoalModal?: () => void;
+  onSaveGoal?: (goal: TargetGoalPayload) => Promise<void>;
   onOpenWrongBook?: () => void;
 }
 
@@ -92,12 +99,27 @@ export const RanksModal: React.FC<RanksModalProps> = ({
   onClose,
   onOpenAuth,
   onOpenGoalModal,
+  onSaveGoal,
   onOpenWrongBook,
 }) => {
   const [activeTab, setActiveTab] = useState<ProfileTab>('progress');
   const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
   const [achievements, setAchievements] = useState<UnlockedAchievement[]>([]);
+  const [benchmarks, setBenchmarks] = useState<AdmissionBenchmark[]>([]);
   const [loadingData, setLoadingData] = useState(false);
+
+  const [quickExamType, setQuickExamType] = useState<ExamType>('TSA');
+  const [quickUni, setQuickUni] = useState('');
+  const [quickMajor, setQuickMajor] = useState('');
+  const [quickScore, setQuickScore] = useState('80');
+  const [savingQuickGoal, setSavingQuickGoal] = useState(false);
+
+  useEffect(() => {
+    setQuickExamType(normalizeExamType(profile?.target_exam_type || 'TSA'));
+    setQuickUni(profile?.target_university || '');
+    setQuickMajor(profile?.target_major || '');
+    setQuickScore(String(profile?.target_score ?? 80));
+  }, [profile]);
 
   useEffect(() => {
     if (!isOpen || !user) return;
@@ -107,11 +129,13 @@ export const RanksModal: React.FC<RanksModalProps> = ({
     Promise.all([
       fetchUserAttempts(user.id),
       fetchUserAchievements(user.id),
+      fetchAdmissionBenchmarks(),
     ])
-      .then(([attemptsRes, unlockedList]) => {
+      .then(([attemptsRes, unlockedList, benchRes]) => {
         if (cancelled) return;
         setAttempts(attemptsRes.attempts);
         setAchievements(unlockedList);
+        setBenchmarks(benchRes.benchmarks);
       })
       .finally(() => {
         if (!cancelled) setLoadingData(false);
@@ -121,6 +145,74 @@ export const RanksModal: React.FC<RanksModalProps> = ({
       cancelled = true;
     };
   }, [isOpen, user, refreshKey]);
+
+  const goalRoadmap = useMemo(() => {
+    const examMap = new Map(exams.map((e) => [e.id, e]));
+    const targetType = normalizeExamType(profile?.target_exam_type || quickExamType);
+    const targetScale = getExamMaxScale({ exam_type: targetType });
+    const uniQuery = (profile?.target_university || '').trim().toLowerCase();
+    const majorQuery = (profile?.target_major || '').trim().toLowerCase();
+
+    const matchedBench = benchmarks.find((b) => {
+      if (!uniQuery && !majorQuery) return false;
+      const uMatch = !uniQuery || b.university_name.toLowerCase().includes(uniQuery);
+      const mMatch =
+        !majorQuery ||
+        b.major_name.toLowerCase().includes(majorQuery) ||
+        b.major_code.toLowerCase().includes(majorQuery);
+      return uMatch && mMatch;
+    });
+
+    const benchCutoff = matchedBench
+      ? targetType === 'TSA'
+        ? matchedBench.cutoff_tsa
+        : targetType === 'HSA'
+          ? matchedBench.cutoff_hsa
+          : targetType === 'VACT'
+            ? matchedBench.cutoff_vact
+            : matchedBench.cutoff_thptqg
+      : null;
+
+    const effectiveTarget =
+      Number(profile?.target_score) > 0
+        ? Number(profile?.target_score)
+        : benchCutoff ?? (targetType === 'HSA' ? 110 : targetType === 'VACT' ? 900 : 80);
+
+    const recentValid = attempts
+      .filter((a) => !a.is_flagged && !a.is_cheating && (a.violation_count ?? 0) <= 3)
+      .map((a) => {
+        const ex = examMap.get(a.exam_id);
+        const type = normalizeExamType(a.exam_type ?? ex?.exam_type);
+        const scale = getExamMaxScale(ex ?? { exam_type: type });
+        const nativeScore = scaleScoreFrom100(Number(a.score ?? 0), scale);
+        return {
+          attempt: a,
+          examTitle: ex?.title || 'Đề luyện thi Parabol',
+          examType: type,
+          typeLabel: getExamTypeMeta(type).shortLabel,
+          scale,
+          nativeScore,
+        };
+      });
+
+    const matchingTarget = recentValid.filter((r) => r.examType === targetType);
+    const latestMatch = matchingTarget[0] ?? null;
+    const gap =
+      latestMatch !== null
+        ? Number((latestMatch.nativeScore - effectiveTarget).toFixed(2))
+        : null;
+
+    return {
+      targetType,
+      targetScale,
+      matchedBench,
+      benchCutoff,
+      effectiveTarget,
+      latestMatch,
+      gap,
+      recentList: recentValid.slice(0, 4),
+    };
+  }, [attempts, exams, benchmarks, profile, quickExamType]);
 
   const unlockedMap = useMemo(() => {
     const map = new Map<string, UnlockedAchievement>();
@@ -319,13 +411,160 @@ export const RanksModal: React.FC<RanksModalProps> = ({
             </div>
           )}
 
-          {/* Tab 1: Progress Chart */}
+          {/* Tab 1: Goal Roadmap + Progress Chart */}
           {user && activeTab === 'progress' && (
-            <ProgressChartCard
-              attempts={attempts}
-              exams={exams}
-              loading={loadingData}
-            />
+            <div className="space-y-4">
+              {/* Goal Roadmap Card */}
+              <section className="rounded-2xl border border-[var(--line)] bg-white/95 dark:bg-[#241219]/80 p-4 sm:p-5 space-y-3.5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h4 className="text-xs font-bold uppercase tracking-[0.14em] text-crimson flex items-center gap-1.5">
+                      <Target className="w-3.5 h-3.5" />
+                      Lộ trình mục tiêu ({goalRoadmap.targetType})
+                    </h4>
+                    <p className="text-[11px] text-[#876870] dark:text-[#c49ba3] mt-0.5">
+                      {profile?.target_university
+                        ? `${profile.target_university}${profile.target_major ? ` — ${profile.target_major}` : ''}`
+                        : 'Chọn nhanh mục tiêu trường / ngành / kỳ thi để theo dõi khoảng cách điểm chuẩn'}
+                    </p>
+                  </div>
+                  {goalRoadmap.gap !== null && (
+                    <span
+                      className={`rounded-full px-3 py-1 text-xs font-bold ${
+                        goalRoadmap.gap >= 0
+                          ? 'bg-emerald-50 border border-emerald-200 text-emerald-700'
+                          : 'bg-amber-50 border border-amber-200 text-amber-800'
+                      }`}
+                    >
+                      {goalRoadmap.gap >= 0
+                        ? `Đang vượt ngưỡng +${goalRoadmap.gap} đ`
+                        : `Cần thêm ${Math.abs(goalRoadmap.gap)} đ`}
+                    </span>
+                  )}
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                  <div className="rounded-xl border border-[var(--line)] bg-[#fff9fa] p-3">
+                    <div className="text-[10px] font-semibold uppercase text-[#876870]">
+                      Phong độ gần nhất ({goalRoadmap.targetType})
+                    </div>
+                    <div className="text-lg font-bold font-mono text-[#2a161b] mt-0.5">
+                      {goalRoadmap.latestMatch
+                        ? `${goalRoadmap.latestMatch.nativeScore.toFixed(2)}/${goalRoadmap.latestMatch.scale}`
+                        : 'Chưa có bài'}
+                    </div>
+                  </div>
+                  <div className="rounded-xl border border-[var(--line)] bg-[#fff9fa] p-3">
+                    <div className="text-[10px] font-semibold uppercase text-[#876870]">
+                      Mục tiêu / Điểm chuẩn
+                    </div>
+                    <div className="text-lg font-bold font-mono text-crimson mt-0.5">
+                      {goalRoadmap.effectiveTarget}/{goalRoadmap.targetScale}
+                    </div>
+                  </div>
+                  <div className="rounded-xl border border-[var(--line)] bg-[#fff9fa] p-3">
+                    <div className="text-[10px] font-semibold uppercase text-[#876870]">
+                      Tham chiếu điểm chuẩn
+                    </div>
+                    <div className="text-xs font-semibold text-[#2a161b] mt-1 truncate">
+                      {goalRoadmap.matchedBench && goalRoadmap.benchCutoff !== null
+                        ? `${goalRoadmap.matchedBench.major_name}: ${goalRoadmap.benchCutoff} đ`
+                        : 'Theo mục tiêu cá nhân'}
+                    </div>
+                  </div>
+                </div>
+
+                {onSaveGoal && (
+                  <div className="grid grid-cols-1 sm:grid-cols-5 gap-2 pt-1">
+                    <select
+                      value={quickExamType}
+                      onChange={(e) => setQuickExamType(normalizeExamType(e.target.value))}
+                      className="rounded-xl border border-[var(--line)] bg-white px-2.5 py-1.5 text-xs font-semibold text-[#2a161b]"
+                    >
+                      <option value="TSA">TSA (/100)</option>
+                      <option value="HSA">HSA (/150)</option>
+                      <option value="VACT">V-ACT (/1200)</option>
+                      <option value="THPTQG">THPTQG (/30)</option>
+                    </select>
+                    <input
+                      type="text"
+                      value={quickUni}
+                      onChange={(e) => setQuickUni(e.target.value)}
+                      placeholder="Trường mục tiêu..."
+                      className="rounded-xl border border-[var(--line)] bg-white px-2.5 py-1.5 text-xs text-[#2a161b]"
+                    />
+                    <input
+                      type="text"
+                      value={quickMajor}
+                      onChange={(e) => setQuickMajor(e.target.value)}
+                      placeholder="Ngành (VD: IT1)..."
+                      className="rounded-xl border border-[var(--line)] bg-white px-2.5 py-1.5 text-xs text-[#2a161b]"
+                    />
+                    <input
+                      type="number"
+                      step="0.5"
+                      value={quickScore}
+                      onChange={(e) => setQuickScore(e.target.value)}
+                      placeholder="Điểm mục tiêu"
+                      className="rounded-xl border border-[var(--line)] bg-white px-2.5 py-1.5 text-xs font-mono text-[#2a161b]"
+                    />
+                    <button
+                      type="button"
+                      disabled={savingQuickGoal}
+                      onClick={async () => {
+                        setSavingQuickGoal(true);
+                        try {
+                          await onSaveGoal({
+                            target_exam_type: quickExamType,
+                            target_university: quickUni.trim() || 'ĐH Bách khoa Hà Nội',
+                            target_major: quickMajor.trim() || 'Mục tiêu cá nhân',
+                            target_score: Number(quickScore) || 80,
+                            target_exam_date: profile?.target_exam_date ?? '',
+                          });
+                        } finally {
+                          setSavingQuickGoal(false);
+                        }
+                      }}
+                      className="btn btn-crimson btn-sm"
+                    >
+                      {savingQuickGoal ? 'Đang lưu...' : 'Lưu mục tiêu'}
+                    </button>
+                  </div>
+                )}
+
+                {goalRoadmap.recentList.length > 0 && (
+                  <div className="pt-2 border-t border-[var(--line)] space-y-1.5">
+                    <div className="text-[10.5px] font-semibold uppercase tracking-wider text-[#876870]">
+                      Bài thi gần đây (đúng thang từng kỳ thi)
+                    </div>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                      {goalRoadmap.recentList.map((item, rIdx) => (
+                        <div
+                          key={item.attempt.id ?? rIdx}
+                          className="flex items-center justify-between gap-2 rounded-xl border border-[var(--line)] bg-[#fff9fa] px-3 py-1.5 text-xs"
+                        >
+                          <span className="truncate font-medium text-[#2a161b]">
+                            <span className="font-bold text-crimson mr-1">
+                              [{item.typeLabel}]
+                            </span>
+                            {item.examTitle}
+                          </span>
+                          <span className="font-mono font-bold text-[#2a161b] shrink-0">
+                            {item.nativeScore.toFixed(1)}/{item.scale}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </section>
+
+              <ProgressChartCard
+                attempts={attempts}
+                exams={exams}
+                loading={loadingData}
+              />
+            </div>
           )}
 
           {/* Tab 2: Secret Achievements */}

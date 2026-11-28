@@ -186,7 +186,11 @@ export function App() {
     answers: UserAnswers,
     timeSpentSeconds: number,
     targetSectionId?: string,
-    proctoring?: { violationCount: number; isFlagged: boolean },
+    proctoring?: {
+      violationCount: number;
+      isFlagged: boolean;
+      violationLogs?: import('./types/exam').ViolationLogEntry[];
+    },
     questionTimes?: Record<string, number>
   ) => {
     if (!activeExam) return;
@@ -207,6 +211,7 @@ export function App() {
       questionTimes,
       violationCount,
       isFlagged,
+      violationLogs: proctoring?.violationLogs,
     };
 
     const sectionDuration = targetSectionId
@@ -277,6 +282,7 @@ export function App() {
       time_spent_seconds: result.timeSpentSeconds,
       violation_count: violationCount,
       is_flagged: isFlagged,
+      violation_logs: proctoring?.violationLogs ?? null,
       user_answers: answers,
       question_times: questionTimes,
       user_id: user?.id ?? null,

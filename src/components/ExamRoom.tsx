@@ -20,7 +20,13 @@ import {
   XCircle,
 } from 'lucide-react';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type { Exam, UserAnswers, UserAnswerValue } from '../types/exam';
+import type {
+  Exam,
+  Question,
+  UserAnswers,
+  UserAnswerValue,
+  ViolationLogEntry,
+} from '../types/exam';
 import {
   isFullScreenMathOrStandalone,
   resolveExamSections,
@@ -45,7 +51,11 @@ interface ExamRoomProps {
     answers: UserAnswers,
     timeSpentSeconds: number,
     targetSectionId?: string,
-    proctoring?: { violationCount: number; isFlagged: boolean },
+    proctoring?: {
+      violationCount: number;
+      isFlagged: boolean;
+      violationLogs?: ViolationLogEntry[];
+    },
     questionTimes?: Record<string, number>
   ) => void;
   onExit: () => void;
@@ -187,6 +197,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
     needsFullscreen: boolean;
   } | null>(null);
   const violationCountRef = useRef(0);
+  const violationLogsRef = useRef<ViolationLogEntry[]>([]);
   const lastViolationAtRef = useRef(0);
   const answersRef = useRef(answers);
   const remainingRef = useRef(remainingSeconds);
@@ -266,6 +277,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
           {
             violationCount: violationCountRef.current,
             isFlagged: violationCountRef.current > 3,
+            violationLogs: [...violationLogsRef.current],
           },
           { ...questionTimesRef.current }
         );
@@ -441,6 +453,17 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
       violationCountRef.current = nextCount;
       setViolationCount(nextCount);
 
+      const spentInSec = isPractice
+        ? elapsedSeconds
+        : Math.max(0, sectionTotalSeconds - remainingRef.current);
+      violationLogsRef.current.push({
+        question_number: currentIndex + 1,
+        section_title: currentSection?.title,
+        elapsed_seconds: accumulatedRef.current + spentInSec,
+        reason,
+        timestamp: new Date().toISOString(),
+      });
+
       if (nextCount > 3) {
         setViolationModal(null);
         setIsSubmitting(true);
@@ -457,6 +480,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
         onSubmit(answersRef.current, totalSpent, targetSectionId, {
           violationCount: nextCount,
           isFlagged: true,
+          violationLogs: [...violationLogsRef.current],
         });
       } else {
         setViolationModal({
@@ -949,7 +973,25 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                   } ${strictMode ? 'select-none' : ''}`}
                 >
                   <QuestionRenderer
-                    question={currentQuestion}
+                    question={
+                      isPractice || isTestMode
+                        ? currentQuestion
+                        : ({
+                            ...currentQuestion,
+                            correctOption: undefined,
+                            correctAnswers: undefined,
+                            explanation: undefined,
+                            statements: currentQuestion.statements?.map((s) => ({
+                              id: s.id,
+                              text: s.text,
+                              correct: false,
+                            })),
+                            blanks: currentQuestion.blanks?.map((b) => ({
+                              id: b.id,
+                              correctWord: '',
+                            })),
+                          } satisfies Question)
+                    }
                     answer={answers[currentQuestion.id]}
                     readOnly={isPractice && Boolean(practiceChecked[currentQuestion.id])}
                     onChange={(val) => handleAnswerChange(currentQuestion.id, val)}

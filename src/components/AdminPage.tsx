@@ -67,6 +67,7 @@ interface AdminPageProps {
 }
 
 const ADMIN_SESSION_KEY = 'bopbop-admin-unlocked';
+const ADMIN_DRAFT_STORAGE_KEY = 'parabol-admin-exam-draft-v1';
 const GEMINI_KEY_STORAGE = 'parabol-gemini-api-key';
 const GEMINI_MODEL_STORAGE = 'parabol-gemini-model';
 const GEMINI_MODEL_PRESETS = [
@@ -219,6 +220,39 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   const [extractProgressText, setExtractProgressText] = useState<string>('');
   const pdfAbortControllerRef = useRef<AbortController | null>(null);
   const [auditReport, setAuditReport] = useState<ExamAuditReport | null>(null);
+  const [selectedQuestionIds, setSelectedQuestionIds] = useState<string[]>([]);
+  const [bulkSectionChoice, setBulkSectionChoice] = useState<string>('');
+  const [bulkPassageChoice, setBulkPassageChoice] = useState<string>('');
+  const [draftState, setDraftState] = useState<'idle' | 'saving' | 'saved'>('idle');
+  const [draftSavedAt, setDraftSavedAt] = useState<number | null>(null);
+  const [pendingDraft, setPendingDraft] = useState<{
+    editingId?: string;
+    title: string;
+    description: string;
+    examType: ExamType;
+    section: string;
+    durationMinutes: number;
+    antiCheat: boolean;
+    continuousMode: boolean;
+    sections: ExamSection[];
+    passages: Passage[];
+    questions: Question[];
+    expectedQuestionCount?: string;
+    auditReport?: ExamAuditReport | null;
+    savedAt: number;
+  } | null>(() => {
+    try {
+      const raw = localStorage.getItem(ADMIN_DRAFT_STORAGE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (parsed && Array.isArray(parsed.questions) && parsed.questions.length > 0) {
+        return parsed;
+      }
+      return null;
+    } catch {
+      return null;
+    }
+  });
 
   const loadRepo = useCallback(async () => {
     setLoadingRepo(true);
@@ -315,6 +349,101 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     setActiveTab('editor');
   };
 
+  useEffect(() => {
+    if (activeTab !== 'editor') return;
+    const hasMeaningfulContent =
+      title.trim().length > 0 ||
+      questions.length > 1 ||
+      (questions[0]?.prompt ?? '').trim().length > 0 ||
+      passages.length > 0;
+    if (!hasMeaningfulContent) return;
+
+    setDraftState('saving');
+    const timer = window.setTimeout(() => {
+      try {
+        const now = Date.now();
+        localStorage.setItem(
+          ADMIN_DRAFT_STORAGE_KEY,
+          JSON.stringify({
+            editingId,
+            title,
+            description,
+            examType,
+            section,
+            durationMinutes,
+            antiCheat,
+            continuousMode,
+            sections,
+            passages,
+            questions,
+            expectedQuestionCount,
+            auditReport,
+            savedAt: now,
+          })
+        );
+        setDraftSavedAt(now);
+        setDraftState('saved');
+      } catch {
+        setDraftState('idle');
+      }
+    }, 3000);
+
+    return () => window.clearTimeout(timer);
+  }, [
+    activeTab,
+    editingId,
+    title,
+    description,
+    examType,
+    section,
+    durationMinutes,
+    antiCheat,
+    continuousMode,
+    sections,
+    passages,
+    questions,
+    expectedQuestionCount,
+    auditReport,
+  ]);
+
+  const handleRestoreDraft = () => {
+    if (!pendingDraft) return;
+    setEditingId(pendingDraft.editingId);
+    setTitle(pendingDraft.title);
+    setDescription(pendingDraft.description);
+    setExamType(normalizeExamType(pendingDraft.examType));
+    setSection(pendingDraft.section || 'Tổng hợp');
+    setDurationMinutes(pendingDraft.durationMinutes || 60);
+    setAntiCheat(pendingDraft.antiCheat);
+    setContinuousMode(pendingDraft.continuousMode);
+    setSections(pendingDraft.sections ?? []);
+    setPassages(pendingDraft.passages ?? []);
+    setQuestions(
+      pendingDraft.questions.length > 0
+        ? pendingDraft.questions
+        : [createEmptyQuestion(1)]
+    );
+    if (pendingDraft.expectedQuestionCount !== undefined) {
+      setExpectedQuestionCount(pendingDraft.expectedQuestionCount);
+    }
+    setAuditReport(pendingDraft.auditReport ?? null);
+    setSelectedQuestionIds([]);
+    setPendingDraft(null);
+    setStatusBanner({
+      type: 'success',
+      text: `Đã khôi phục bản nháp (${pendingDraft.questions.length} câu hỏi).`,
+    });
+  };
+
+  const handleDismissDraft = () => {
+    try {
+      localStorage.removeItem(ADMIN_DRAFT_STORAGE_KEY);
+    } catch {
+      // ignore
+    }
+    setPendingDraft(null);
+  };
+
   const handleEditExam = (exam: Exam) => {
     setEditingId(exam.is_sample ? undefined : exam.id);
     setTitle(exam.title);
@@ -329,8 +458,62 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     setQuestions(
       exam.questions.length > 0 ? exam.questions : [createEmptyQuestion(1)]
     );
+    setSelectedQuestionIds([]);
+    setAuditReport(null);
     setStatusBanner(null);
     setActiveTab('editor');
+  };
+
+  const handleCloneExam = (source?: Exam) => {
+    const baseTitle = (source ? source.title : title).trim() || 'Đề thi mới';
+    const clonedTitle = baseTitle.endsWith('(Bản sao)')
+      ? baseTitle
+      : `${baseTitle} (Bản sao)`;
+    const srcPassages = source ? source.passages ?? [] : passages;
+    const srcQuestions = source ? source.questions : questions;
+    const srcSections = source ? source.sections ?? [] : sections;
+
+    setEditingId(undefined);
+    setTitle(clonedTitle);
+    setDescription(source ? source.description : description);
+    setExamType(normalizeExamType(source ? source.exam_type : examType));
+    setSection(source ? source.section || 'Tổng hợp' : section);
+    setDurationMinutes(source ? source.duration_minutes || 60 : durationMinutes);
+    setAntiCheat(source ? source.anti_cheat !== false : antiCheat);
+    setContinuousMode(source ? Boolean(source.continuous_mode) : continuousMode);
+    setSections(JSON.parse(JSON.stringify(srcSections)));
+    setPassages(JSON.parse(JSON.stringify(srcPassages)));
+    setQuestions(JSON.parse(JSON.stringify(srcQuestions.length > 0 ? srcQuestions : [createEmptyQuestion(1)])));
+    setSelectedQuestionIds([]);
+    setAuditReport(null);
+    setStatusBanner({
+      type: 'success',
+      text: `Đã nhân bản thành "${clonedTitle}". Bấm "Lưu đề lên hệ thống" để lưu thành đề mới.`,
+    });
+    setActiveTab('editor');
+  };
+
+  const buildCurrentEditorExam = (): Exam => {
+    const totalSectionMinutes = sections.reduce(
+      (sum, s) => sum + (Number(s.duration_minutes) || 0),
+      0
+    );
+    return {
+      id: editingId || `draft-${Date.now()}`,
+      title: title.trim() || 'Đề thi chưa đặt tên',
+      description: description.trim() || 'Đề luyện thi trực tuyến Parabol',
+      exam_type: examType,
+      section,
+      duration_minutes:
+        !continuousMode && sections.length > 0 && totalSectionMinutes > 0
+          ? totalSectionMinutes
+          : Math.max(5, Number(durationMinutes) || 60),
+      anti_cheat: antiCheat,
+      continuous_mode: continuousMode,
+      sections: sections.length > 0 ? sections : undefined,
+      passages,
+      questions,
+    };
   };
 
   const handleExportJson = (exam: Exam) => {
@@ -341,6 +524,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
       section: exam.section ?? 'Tổng hợp',
       duration_minutes: exam.duration_minutes,
       anti_cheat: exam.anti_cheat !== false,
+      continuous_mode: Boolean(exam.continuous_mode),
       ...(exam.sections && exam.sections.length > 0 ? { sections: exam.sections } : {}),
       passages: exam.passages,
       questions: exam.questions,
@@ -431,6 +615,12 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
     if (res.ok) {
       setEditingId(res.id);
+      try {
+        localStorage.removeItem(ADMIN_DRAFT_STORAGE_KEY);
+      } catch {
+        // ignore
+      }
+      setPendingDraft(null);
       setStatusBanner({
         type: 'success',
         text: `Đã lưu thành công đề "${title.trim()}" (${questions.length} câu hỏi) lên Supabase!`,
@@ -1068,6 +1258,14 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                       </button>
                       <button
                         type="button"
+                        onClick={() => handleCloneExam(exam)}
+                        className="btn btn-pill btn-sm"
+                        title="Tạo bản sao để chỉnh sửa nhanh"
+                      >
+                        📋 Nhân bản
+                      </button>
+                      <button
+                        type="button"
                         onClick={() => handleExportJson(exam)}
                         className="btn btn-pill btn-sm"
                       >
@@ -1129,9 +1327,25 @@ export const AdminPage: React.FC<AdminPageProps> = ({
             {/* Top Action Bar */}
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
-                <h2 className="text-lg sm:text-xl font-medium text-[#2a161b] dark:text-white">
-                  {editingId ? 'Chỉnh sửa đề thi' : 'Soạn đề thi mới (Trực quan)'}
-                </h2>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <h2 className="text-lg sm:text-xl font-medium text-[#2a161b] dark:text-white">
+                    {editingId ? 'Chỉnh sửa đề thi' : 'Soạn đề thi mới (Trực quan)'}
+                  </h2>
+                  {draftState === 'saving' && (
+                    <span className="rounded-full bg-amber-50 border border-amber-200 px-2.5 py-0.5 text-[11px] font-medium text-amber-800">
+                      Đang lưu nháp...
+                    </span>
+                  )}
+                  {draftState === 'saved' && draftSavedAt && (
+                    <span className="rounded-full bg-teal-50 border border-teal-200 px-2.5 py-0.5 text-[11px] font-medium text-teal-800">
+                      Đã lưu nháp lúc{' '}
+                      {new Date(draftSavedAt).toLocaleTimeString('vi-VN', {
+                        hour: '2-digit',
+                        minute: '2-digit',
+                      })}
+                    </span>
+                  )}
+                </div>
                 <p className="text-xs text-[#876870] dark:text-[#c49ba3] mt-0.5">
                   Điền form trực quan, xem trước LaTeX trực tiếp và lưu thẳng lên Supabase.
                 </p>
@@ -1148,6 +1362,24 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                 >
                   <FileCode2 className="w-3.5 h-3.5 text-crimson" />
                   Import từ JSON
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => handleCloneExam()}
+                  className="btn btn-pill btn-sm"
+                  title="Tạo bản sao đề đang soạn"
+                >
+                  📋 Nhân bản đề
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => handleExportJson(buildCurrentEditorExam())}
+                  className="btn btn-pill btn-sm"
+                  title="Xuất file JSON chuẩn hóa của đề hiện tại"
+                >
+                  ⬇️ Xuất JSON sạch
                 </button>
 
                 {(isAdmin || isSuperAdmin) && onTestExam && (
@@ -1184,6 +1416,37 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                 </button>
               </div>
             </div>
+
+            {pendingDraft && (
+              <div className="rounded-2xl border border-indigo-300 bg-indigo-50/90 px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs text-indigo-900">
+                <div>
+                  <span className="font-bold">
+                    ♻️ Có bản nháp tự động lúc{' '}
+                    {new Date(pendingDraft.savedAt).toLocaleTimeString('vi-VN', {
+                      hour: '2-digit',
+                      minute: '2-digit',
+                    })}
+                  </span>{' '}
+                  — &quot;{pendingDraft.title || 'Đề chưa đặt tên'}&quot; ({pendingDraft.questions.length} câu hỏi)
+                </div>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={handleRestoreDraft}
+                    className="rounded-full bg-indigo-600 hover:bg-indigo-700 text-white px-3 py-1 text-[11px] font-semibold cursor-pointer"
+                  >
+                    ♻️ Khôi phục bản nháp gần nhất
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleDismissDraft}
+                    className="rounded-full border border-indigo-300 bg-white hover:bg-indigo-100 px-3 py-1 text-[11px] font-semibold text-indigo-800 cursor-pointer"
+                  >
+                    Bỏ qua / Xóa nháp
+                  </button>
+                </div>
+              </div>
+            )}
 
             {statusBanner && (
               <div
@@ -1940,26 +2203,146 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                 <h3 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-crimson">
                   4. Danh sách câu hỏi ({questions.length} câu)
                 </h3>
-                <button
-                  type="button"
-                  onClick={() => {
-                    const parsedExp = Number(expectedQuestionCount);
-                    setAuditReport(
-                      auditExamQuestions({
-                        questions,
-                        passages,
-                        expectedQuestionCount:
-                          Number.isFinite(parsedExp) && parsedExp > 0
-                            ? Math.floor(parsedExp)
-                            : undefined,
-                      })
-                    );
-                  }}
-                  className="btn btn-pill btn-sm"
-                >
-                  🔍 Rà soát đề
-                </button>
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (selectedQuestionIds.length === questions.length) {
+                        setSelectedQuestionIds([]);
+                      } else {
+                        setSelectedQuestionIds(questions.map((q) => q.id));
+                      }
+                    }}
+                    className="btn btn-pill btn-sm"
+                  >
+                    {selectedQuestionIds.length === questions.length && questions.length > 0
+                      ? 'Bỏ chọn tất cả'
+                      : 'Chọn tất cả'}
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const parsedExp = Number(expectedQuestionCount);
+                      setAuditReport(
+                        auditExamQuestions({
+                          questions,
+                          passages,
+                          expectedQuestionCount:
+                            Number.isFinite(parsedExp) && parsedExp > 0
+                              ? Math.floor(parsedExp)
+                              : undefined,
+                        })
+                      );
+                    }}
+                    className="btn btn-pill btn-sm"
+                  >
+                    🔍 Rà soát đề
+                  </button>
+                </div>
               </div>
+
+              {selectedQuestionIds.length > 0 && (
+                <div className="sticky top-16 z-20 rounded-2xl border border-crimson/35 bg-[#fff5f6]/95 backdrop-blur-md p-3.5 shadow-sm flex flex-wrap items-center justify-between gap-2.5 text-xs">
+                  <span className="font-bold text-crimson">
+                    Đã chọn {selectedQuestionIds.length} câu hỏi
+                  </span>
+
+                  <div className="flex flex-wrap items-center gap-2">
+                    <div className="flex items-center gap-1">
+                      <select
+                        value={bulkSectionChoice}
+                        onChange={(e) => {
+                          const val = e.target.value;
+                          setBulkSectionChoice(val);
+                          if (!val) return;
+                          const matchedSec = sections.find(
+                            (s) => s.id === val || s.title === val
+                          );
+                          const idSet = new Set(selectedQuestionIds);
+                          setQuestions((prev) =>
+                            prev.map((q) =>
+                              idSet.has(q.id)
+                                ? {
+                                    ...q,
+                                    section: matchedSec ? matchedSec.title : val,
+                                    sectionId: matchedSec ? matchedSec.id : q.sectionId,
+                                  }
+                                : q
+                            )
+                          );
+                          setBulkSectionChoice('');
+                        }}
+                        className="rounded-full border border-[var(--line)] bg-white px-3 py-1 text-[11px] font-semibold text-[#2a161b] focus:border-crimson focus:outline-none"
+                      >
+                        <option value="">Gán phần thi (Section)...</option>
+                        {sections.map((s) => (
+                          <option key={s.id} value={s.id}>
+                            {s.title}
+                          </option>
+                        ))}
+                        {getAdminSectionsForType(examType)
+                          .filter((lbl) => lbl !== 'Tổng hợp')
+                          .map((lbl) => (
+                            <option key={lbl} value={lbl}>
+                              {lbl}
+                            </option>
+                          ))}
+                      </select>
+                    </div>
+
+                    {passages.length > 0 && (
+                      <select
+                        value={bulkPassageChoice}
+                        onChange={(e) => {
+                          const val = e.target.value;
+                          setBulkPassageChoice(val);
+                          if (!val) return;
+                          const nextPassageId = val === '__CLEAR__' ? undefined : val;
+                          const idSet = new Set(selectedQuestionIds);
+                          setQuestions((prev) =>
+                            prev.map((q) =>
+                              idSet.has(q.id) ? { ...q, passageId: nextPassageId } : q
+                            )
+                          );
+                          setBulkPassageChoice('');
+                        }}
+                        className="rounded-full border border-[var(--line)] bg-white px-3 py-1 text-[11px] font-semibold text-[#2a161b] focus:border-crimson focus:outline-none"
+                      >
+                        <option value="">Gán ngữ liệu (Passage)...</option>
+                        <option value="__CLEAR__">(Bỏ gắn ngữ liệu)</option>
+                        {passages.map((p, pIdx) => (
+                          <option key={p.id} value={p.id}>
+                            Ngữ liệu #{pIdx + 1}: {p.title}
+                          </option>
+                        ))}
+                      </select>
+                    )}
+
+                    <button
+                      type="button"
+                      onClick={() => {
+                        if (
+                          !window.confirm(
+                            `Xóa ${selectedQuestionIds.length} câu hỏi đã chọn?`
+                          )
+                        ) {
+                          return;
+                        }
+                        const idSet = new Set(selectedQuestionIds);
+                        const remaining = questions.filter((q) => !idSet.has(q.id));
+                        setQuestions(
+                          remaining.length > 0 ? remaining : [createEmptyQuestion(1)]
+                        );
+                        setSelectedQuestionIds([]);
+                      }}
+                      className="inline-flex items-center gap-1 rounded-full bg-rose-600 hover:bg-rose-700 text-white px-3 py-1 text-[11px] font-semibold cursor-pointer"
+                    >
+                      <Trash2 className="w-3 h-3" />
+                      Xóa câu đã chọn
+                    </button>
+                  </div>
+                </div>
+              )}
 
               {auditReport && (
                 <div
@@ -2027,6 +2410,14 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     total={questions.length}
                     sections={sections}
                     passages={passages}
+                    selected={selectedQuestionIds.includes(q.id)}
+                    onToggleSelect={() => {
+                      setSelectedQuestionIds((prev) =>
+                        prev.includes(q.id)
+                          ? prev.filter((id) => id !== q.id)
+                          : [...prev, q.id]
+                      );
+                    }}
                     onChange={(updated) => {
                       const next = [...questions];
                       next[idx] = updated;

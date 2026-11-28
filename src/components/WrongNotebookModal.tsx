@@ -40,6 +40,67 @@ type MistakeSectionFilter =
   | 'Tư duy Đọc hiểu'
   | 'Tư duy Khoa học';
 
+type MistakeCategory = 'missing_data' | 'calculation' | 'concept_trap';
+type MistakeCategoryFilter = 'ALL' | MistakeCategory;
+
+const MISTAKE_CATEGORY_META: Record<
+  MistakeCategory,
+  { label: string; badgeClass: string; barColor: string }
+> = {
+  missing_data: {
+    label: 'Đọc sót dữ kiện / ngữ liệu',
+    badgeClass: 'bg-amber-50 border-amber-200 text-amber-800',
+    barColor: '#d97706',
+  },
+  calculation: {
+    label: 'Tính toán / biến đổi',
+    badgeClass: 'bg-sky-50 border-sky-200 text-sky-800',
+    barColor: '#0284c7',
+  },
+  concept_trap: {
+    label: 'Nhầm khái niệm / bẫy đáp án',
+    badgeClass: 'bg-rose-50 border-rose-200 text-rose-800',
+    barColor: '#e11d48',
+  },
+};
+
+const MISTAKE_CATEGORY_STORAGE_KEY = 'parabol-mistake-categories-v1';
+
+function classifyMistake(q: Question, passage?: Passage): MistakeCategory {
+  const prompt = q.prompt ?? '';
+  const lower = `${prompt} ${q.section ?? ''}`.toLowerCase();
+  if (
+    passage ||
+    q.passageId ||
+    (q.images && q.images.length > 0) ||
+    prompt.length > 220 ||
+    lower.includes('đọc hiểu') ||
+    lower.includes('đoạn văn') ||
+    lower.includes('ngữ liệu') ||
+    lower.includes('bảng số liệu') ||
+    lower.includes('hình vẽ') ||
+    lower.includes('đồ thị') ||
+    lower.includes('biểu đồ')
+  ) {
+    return 'missing_data';
+  }
+  if (
+    q.type === 'short_answer' ||
+    prompt.includes('$') ||
+    prompt.includes('\\frac') ||
+    prompt.includes('\\sqrt') ||
+    lower.includes('toán') ||
+    lower.includes('định lượng') ||
+    lower.includes('xử lý số liệu') ||
+    lower.includes('vật lí') ||
+    lower.includes('vật lý') ||
+    lower.includes('hóa học')
+  ) {
+    return 'calculation';
+  }
+  return 'concept_trap';
+}
+
 const MISTAKE_FILTERS: MistakeSectionFilter[] = [
   'ALL',
   'Tư duy Toán học',
@@ -108,6 +169,30 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
   const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
   const [loading, setLoading] = useState(false);
   const [sectionFilter, setSectionFilter] = useState<MistakeSectionFilter>('ALL');
+  const [categoryFilter, setCategoryFilter] =
+    useState<MistakeCategoryFilter>('ALL');
+  const [manualCategories, setManualCategories] = useState<
+    Record<string, MistakeCategory>
+  >(() => {
+    try {
+      const raw = localStorage.getItem(MISTAKE_CATEGORY_STORAGE_KEY);
+      return raw ? JSON.parse(raw) : {};
+    } catch {
+      return {};
+    }
+  });
+
+  const handleChangeCategory = (itemKey: string, cat: MistakeCategory) => {
+    setManualCategories((prev) => {
+      const next = { ...prev, [itemKey]: cat };
+      try {
+        localStorage.setItem(MISTAKE_CATEGORY_STORAGE_KEY, JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  };
 
   useEffect(() => {
     if (!isOpen || !userId) return;
@@ -172,12 +257,44 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
     return Array.from(grouped.values()).sort((a, b) => b.wrongCount - a.wrongCount);
   }, [attempts, exams, userId]);
 
+  const categorizedItems = useMemo(() => {
+    return wrongItems.map((item) => ({
+      ...item,
+      category:
+        manualCategories[item.key] ?? classifyMistake(item.question, item.passage),
+    }));
+  }, [wrongItems, manualCategories]);
+
+  const categorySummary = useMemo(() => {
+    const counts: Record<MistakeCategory, number> = {
+      missing_data: 0,
+      calculation: 0,
+      concept_trap: 0,
+    };
+    for (const item of categorizedItems) {
+      counts[item.category] += 1;
+    }
+    const total = categorizedItems.length;
+    const topCategory = (Object.keys(counts) as MistakeCategory[]).sort(
+      (a, b) => counts[b] - counts[a]
+    )[0];
+    return { counts, total, topCategory };
+  }, [categorizedItems]);
+
   const filteredItems = useMemo(() => {
-    if (sectionFilter === 'ALL') return wrongItems;
-    return wrongItems.filter((item) =>
-      item.question.section.toLowerCase().includes(sectionFilter.toLowerCase())
-    );
-  }, [wrongItems, sectionFilter]);
+    return categorizedItems.filter((item) => {
+      if (
+        sectionFilter !== 'ALL' &&
+        !item.question.section.toLowerCase().includes(sectionFilter.toLowerCase())
+      ) {
+        return false;
+      }
+      if (categoryFilter !== 'ALL' && item.category !== categoryFilter) {
+        return false;
+      }
+      return true;
+    });
+  }, [categorizedItems, sectionFilter, categoryFilter]);
 
   const handleCreatePracticeExam = () => {
     if (!onStartMistakePractice || filteredItems.length === 0) return;
@@ -242,33 +359,103 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
 
         {/* Filter & Practice Generator Bar */}
         {userId && (
-          <div className="px-6 py-3 border-b border-[var(--line)] bg-white flex flex-wrap items-center justify-between gap-3">
-            <div className="flex flex-wrap gap-1.5">
-              {MISTAKE_FILTERS.map((f) => (
+          <div className="px-6 py-3 border-b border-[var(--line)] bg-white space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap gap-1.5">
+                {MISTAKE_FILTERS.map((f) => (
+                  <button
+                    key={f}
+                    type="button"
+                    onClick={() => setSectionFilter(f)}
+                    className={`rounded-full px-3 py-1 text-xs font-semibold border transition-all cursor-pointer ${
+                      sectionFilter === f
+                        ? 'bg-crimson text-white border-crimson'
+                        : 'bg-[#fff9fa] text-[#5e4249] border-[var(--line)] hover:border-crimson/40'
+                    }`}
+                  >
+                    {f === 'ALL' ? 'Tất cả phần' : f}
+                  </button>
+                ))}
+              </div>
+
+              {onStartMistakePractice && filteredItems.length > 0 && (
                 <button
-                  key={f}
                   type="button"
-                  onClick={() => setSectionFilter(f)}
-                  className={`rounded-full px-3 py-1 text-xs font-semibold border transition-all cursor-pointer ${
-                    sectionFilter === f
+                  onClick={handleCreatePracticeExam}
+                  className="btn btn-crimson btn-sm shrink-0"
+                >
+                  <Zap className="w-3.5 h-3.5" />
+                  ⚡ Tạo đề ôn lại ({Math.min(20, filteredItems.length)} câu)
+                </button>
+              )}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-[11px] font-semibold text-[#876870] mr-1">
+                Dạng lỗi:
+              </span>
+              <button
+                type="button"
+                onClick={() => setCategoryFilter('ALL')}
+                className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold border transition-all cursor-pointer ${
+                  categoryFilter === 'ALL'
+                    ? 'bg-[#2a161b] text-white border-[#2a161b]'
+                    : 'bg-white text-[#5e4249] border-[var(--line)]'
+                }`}
+              >
+                Tất cả ({categorySummary.total})
+              </button>
+              {(Object.keys(MISTAKE_CATEGORY_META) as MistakeCategory[]).map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setCategoryFilter(cat)}
+                  className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold border transition-all cursor-pointer ${
+                    categoryFilter === cat
                       ? 'bg-crimson text-white border-crimson'
-                      : 'bg-[#fff9fa] text-[#5e4249] border-[var(--line)] hover:border-crimson/40'
+                      : 'bg-white text-[#5e4249] border-[var(--line)] hover:border-crimson/40'
                   }`}
                 >
-                  {f === 'ALL' ? 'Tất cả' : f}
+                  {MISTAKE_CATEGORY_META[cat].label} ({categorySummary.counts[cat]})
                 </button>
               ))}
             </div>
 
-            {onStartMistakePractice && filteredItems.length > 0 && (
-              <button
-                type="button"
-                onClick={handleCreatePracticeExam}
-                className="btn btn-crimson btn-sm shrink-0"
-              >
-                <Zap className="w-3.5 h-3.5" />
-                ⚡ Tạo đề ôn lại ({Math.min(20, filteredItems.length)} câu)
-              </button>
+            {categorySummary.total > 0 && (
+              <div className="rounded-xl border border-[var(--line)] bg-[#fff9fa] px-3.5 py-2 space-y-1.5">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                  <span className="font-semibold text-[#2a161b]">
+                    ⚠️ Dạng lỗi chiếm tỷ trọng cao nhất:{' '}
+                    <span className="text-crimson">
+                      {MISTAKE_CATEGORY_META[categorySummary.topCategory].label}
+                    </span>{' '}
+                    (
+                    {Math.round(
+                      (categorySummary.counts[categorySummary.topCategory] /
+                        categorySummary.total) *
+                        100
+                    )}
+                    %)
+                  </span>
+                </div>
+                <div className="h-2 w-full rounded-full bg-white border border-[var(--line)] overflow-hidden flex">
+                  {(Object.keys(MISTAKE_CATEGORY_META) as MistakeCategory[]).map((cat) => {
+                    const pct =
+                      (categorySummary.counts[cat] / categorySummary.total) * 100;
+                    if (pct <= 0) return null;
+                    return (
+                      <div
+                        key={cat}
+                        style={{
+                          width: `${pct}%`,
+                          backgroundColor: MISTAKE_CATEGORY_META[cat].barColor,
+                        }}
+                        title={`${MISTAKE_CATEGORY_META[cat].label}: ${categorySummary.counts[cat]} câu (${Math.round(pct)}%)`}
+                      />
+                    );
+                  })}
+                </div>
+              </div>
             )}
           </div>
         )}
@@ -320,6 +507,26 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
                     <span className="rounded-full bg-rose-50 border border-rose-200 px-2 py-0.5 text-[10px] font-bold text-rose-700">
                       Sai {item.wrongCount} lần
                     </span>
+                    <select
+                      value={item.category}
+                      onChange={(e) =>
+                        handleChangeCategory(
+                          item.key,
+                          e.target.value as MistakeCategory
+                        )
+                      }
+                      className={`rounded-full border px-2 py-0.5 text-[10px] font-semibold cursor-pointer focus:outline-none ${
+                        MISTAKE_CATEGORY_META[item.category].badgeClass
+                      }`}
+                    >
+                      {(Object.keys(MISTAKE_CATEGORY_META) as MistakeCategory[]).map(
+                        (cat) => (
+                          <option key={cat} value={cat}>
+                            {MISTAKE_CATEGORY_META[cat].label}
+                          </option>
+                        )
+                      )}
+                    </select>
                   </div>
                   {item.attemptDate && <span className="font-mono">{item.attemptDate}</span>}
                 </div>

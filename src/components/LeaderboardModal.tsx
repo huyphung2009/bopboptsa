@@ -168,6 +168,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
   const [profilesMap, setProfilesMap] = useState<Record<string, UserProfile>>({});
   const [loadingExam, setLoadingExam] = useState(false);
   const [examError, setExamError] = useState<string | null>(null);
+  const [hideFastSubmits, setHideFastSubmits] = useState(true);
 
   const loadXpData = useCallback(async () => {
     setLoadingXp(true);
@@ -228,6 +229,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
         !a.is_cheating &&
         a.status !== 'violated' &&
         (a.violation_count ?? 0) <= 3 &&
+        (!hideFastSubmits || Number(a.time_spent_seconds ?? 0) >= 120) &&
         (minValidSec <= 0 || Number(a.time_spent_seconds ?? 0) >= minValidSec)
     );
 
@@ -264,7 +266,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
         (b.time_spent_seconds ?? Number.MAX_SAFE_INTEGER)
       );
     });
-  }, [attempts, minValidSec]);
+  }, [attempts, minValidSec, hideFastSubmits]);
 
   if (!isOpen) return null;
 
@@ -390,12 +392,23 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
                   ))
                 )}
               </select>
-              {selectedExam && minValidSec > 0 && (
-                <p className="mt-1.5 px-1 text-[11px] text-[#876870] dark:text-[#c49ba3]">
-                  ℹ️ Chỉ xếp hạng bài làm có thời gian tối thiểu{' '}
-                  {Math.round(minValidSec / 60)} phút (≥ 1/3 thời lượng đề).
-                </p>
-              )}
+              <div className="mt-2 flex flex-wrap items-center justify-between gap-2 px-1">
+                {selectedExam && minValidSec > 0 && (
+                  <p className="text-[11px] text-[#876870] dark:text-[#c49ba3]">
+                    ℹ️ Chỉ xếp hạng bài làm tối thiểu{' '}
+                    {Math.round(minValidSec / 60)} phút (≥ 1/3 thời lượng đề).
+                  </p>
+                )}
+                <label className="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#5e4249] dark:text-[#ebc9cf] cursor-pointer select-none">
+                  <input
+                    type="checkbox"
+                    checked={hideFastSubmits}
+                    onChange={(e) => setHideFastSubmits(e.target.checked)}
+                    className="h-3.5 w-3.5 accent-crimson cursor-pointer"
+                  />
+                  Ẩn bài nộp bất thường (&lt; 2 phút)
+                </label>
+              </div>
             </div>
           )}
         </div>
