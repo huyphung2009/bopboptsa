@@ -8,9 +8,10 @@ import {
   ShieldCheck,
   X,
 } from 'lucide-react';
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import type { Exam } from '../types/exam';
 import { resolveExamSections } from '../utils/examSections';
+import { normalizeExamType } from '../utils/examTypes';
 import { OmikujiModal } from './OmikujiModal';
 
 interface ExamModeModalProps {
@@ -28,14 +29,29 @@ export const ExamModeModal: React.FC<ExamModeModalProps> = ({
 }) => {
   const [selectedMode, setSelectedMode] = useState<'exam' | 'practice'>('exam');
   const [omikujiOpen, setOmikujiOpen] = useState(false);
+  const [fullFlow, setFullFlow] = useState<'continuous' | 'staged'>('continuous');
+
+  useEffect(() => {
+    if (!exam) return;
+    const isVact = normalizeExamType(exam.exam_type) === 'VACT';
+    setFullFlow(isVact || exam.continuous_mode ? 'continuous' : 'staged');
+  }, [exam]);
 
   if (!exam) return null;
 
-  const sections = resolveExamSections(exam);
-  const totalMinutes = exam.continuous_mode
-    ? Math.max(5, Number(exam.duration_minutes) || 60)
-    : sections.reduce((sum, s) => sum + s.duration_minutes, 0);
+  const isVact = normalizeExamType(exam.exam_type) === 'VACT';
+  const sections = resolveExamSections(exam, { ignoreContinuous: true });
+  const totalMinutes =
+    sections.reduce((sum, s) => sum + s.duration_minutes, 0) ||
+    Math.max(5, Number(exam.duration_minutes) || 60);
   const isPractice = selectedMode === 'practice';
+  const hasMultipleSections = sections.length > 1;
+  const effectiveContinuous = !hasMultipleSections || fullFlow === 'continuous';
+  const launchFullExam = () =>
+    onStartFullExam(
+      { ...exam, continuous_mode: effectiveContinuous },
+      selectedMode
+    );
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#261118]/40 backdrop-blur-sm p-4">
@@ -109,29 +125,76 @@ export const ExamModeModal: React.FC<ExamModeModalProps> = ({
               <h4 className="text-sm sm:text-base font-semibold text-[#2a161b] dark:text-white">
                 {isPractice
                   ? 'Luyện tập toàn bộ câu hỏi'
-                  : sections.length > 1
-                    ? 'Thi toàn bộ theo trình tự chuẩn'
-                    : 'Bắt đầu làm toàn bộ đề thi'}
+                  : effectiveContinuous
+                    ? `Làm liền mạch (${totalMinutes} phút · ${exam.questions.length} câu)`
+                    : 'Thi theo từng chặng (có nghỉ 5s)'}
               </h4>
               <p className="text-xs text-[#5e4249] dark:text-[#ebc9cf] mt-1 leading-relaxed">
                 {exam.questions.length} câu hỏi
                 {!isPractice && ` · ${totalMinutes} phút`}
-                {sections.length > 1 && !isPractice
-                  ? ' · Làm lần lượt từng phần với đồng hồ riêng và nghỉ 5 giây giữa các phần.'
+                {!isPractice && hasMultipleSections
+                  ? effectiveContinuous
+                    ? ' · 1 đồng hồ tổng xuyên suốt, tự do chuyển qua lại mọi câu/phần, không ngắt nghỉ 5 giây.'
+                    : ' · Làm lần lượt từng phần với đồng hồ riêng và nghỉ 5 giây giữa các phần.'
                   : ''}
               </p>
             </div>
 
-            {sections.length > 1 && (
+            {hasMultipleSections && (
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  onClick={() => setFullFlow('continuous')}
+                  className={`text-left rounded-xl border p-2.5 transition-all cursor-pointer ${
+                    fullFlow === 'continuous'
+                      ? 'border-crimson bg-white dark:bg-[#190c11] shadow-xs'
+                      : 'border-[var(--line)] bg-white/60 dark:bg-[#190c11]/50 hover:border-crimson/40'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-1.5">
+                    <span className="text-xs font-bold text-[#2a161b] dark:text-white">
+                      Làm liền mạch ({totalMinutes}p · {exam.questions.length} câu)
+                    </span>
+                    {isVact && (
+                      <span className="rounded-full bg-[#ffeff1] dark:bg-[#dc263e]/25 px-1.5 py-0.5 text-[10px] font-semibold text-crimson dark:text-[#fbbac3]">
+                        Khuyên dùng
+                      </span>
+                    )}
+                  </div>
+                  <p className="mt-0.5 text-[11px] text-[#876870] dark:text-[#c49ba3]">
+                    1 đồng hồ tổng, không nghỉ 5s, chuyển câu tự do.
+                  </p>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setFullFlow('staged')}
+                  className={`text-left rounded-xl border p-2.5 transition-all cursor-pointer ${
+                    fullFlow === 'staged'
+                      ? 'border-crimson bg-white dark:bg-[#190c11] shadow-xs'
+                      : 'border-[var(--line)] bg-white/60 dark:bg-[#190c11]/50 hover:border-crimson/40'
+                  }`}
+                >
+                  <div className="text-xs font-bold text-[#2a161b] dark:text-white">
+                    Thi theo từng chặng (có nghỉ 5s)
+                  </div>
+                  <p className="mt-0.5 text-[11px] text-[#876870] dark:text-[#c49ba3]">
+                    Đồng hồ riêng từng phần, nghỉ 5s khi chuyển phần.
+                  </p>
+                </button>
+              </div>
+            )}
+
+            {hasMultipleSections && (
               <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-[#5e4249] dark:text-[#f8d4da]">
                 {sections.map((sec, idx) => (
                   <React.Fragment key={sec.id}>
                     <span className="rounded-full border border-[var(--line)] bg-white/95 dark:bg-[#190c11]/85 px-2.5 py-0.5 font-medium">
                       {sec.title}
-                      {!isPractice ? ` (${sec.duration_minutes}p)` : ''}
+                      {!isPractice && !effectiveContinuous ? ` (${sec.duration_minutes}p)` : ''}
                     </span>
                     {idx < sections.length - 1 && (
-                      <span className="text-crimson">→</span>
+                      <span className="text-crimson">{effectiveContinuous ? '·' : '→'}</span>
                     )}
                   </React.Fragment>
                 ))}
@@ -141,7 +204,7 @@ export const ExamModeModal: React.FC<ExamModeModalProps> = ({
             <div className="flex flex-col sm:flex-row gap-2.5">
               <button
                 type="button"
-                onClick={() => onStartFullExam(exam, selectedMode)}
+                onClick={launchFullExam}
                 className="btn btn-crimson flex-1 !py-2.5"
               >
                 <Play className="w-4 h-4 fill-current" />
@@ -203,7 +266,7 @@ export const ExamModeModal: React.FC<ExamModeModalProps> = ({
         onClose={() => setOmikujiOpen(false)}
         onProceedToExam={() => {
           setOmikujiOpen(false);
-          onStartFullExam(exam, selectedMode);
+          launchFullExam();
         }}
       />
     </div>

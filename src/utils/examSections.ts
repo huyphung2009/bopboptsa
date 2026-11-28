@@ -14,17 +14,26 @@ export interface ResolvedSection {
  * Resolves an exam into ordered sections with their questions.
  * Backward compatible with legacy exams that don't have `exam.sections`.
  */
-export function resolveExamSections(exam: Exam): ResolvedSection[] {
+export function resolveExamSections(
+  exam: Exam,
+  options?: { ignoreContinuous?: boolean }
+): ResolvedSection[] {
   const questions = exam.questions ?? [];
   if (questions.length === 0) return [];
 
   // Continuous mode: run all questions in a single uninterrupted section
-  if (exam.continuous_mode) {
+  if (exam.continuous_mode && !options?.ignoreContinuous) {
+    const totalMins =
+      Array.isArray(exam.sections) && exam.sections.length > 0
+        ? exam.sections.reduce((sum, s) => sum + (Number(s.duration_minutes) || 0), 0) ||
+          Number(exam.duration_minutes) ||
+          60
+        : Number(exam.duration_minutes) || 60;
     return [
       {
         id: exam.sections?.[0]?.id || 'sec-1',
-        title: exam.sections?.[0]?.title || 'Toàn bộ đề thi',
-        duration_minutes: Math.max(5, Number(exam.duration_minutes) || 60),
+        title: 'Toàn bộ đề thi (Liền mạch)',
+        duration_minutes: Math.max(5, totalMins),
         questions,
       },
     ];

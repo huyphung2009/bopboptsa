@@ -998,7 +998,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
         <aside className="shrink-0 lg:w-64 border-t lg:border-t-0 lg:border-l border-[var(--line)] bg-white/90 dark:bg-[#190c11]/90 backdrop-blur-md p-4 overflow-y-auto custom-scrollbar">
           <div className="flex items-center justify-between mb-2.5">
             <h3 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#876870] dark:text-[#b88c95]">
-              Câu hỏi phần này
+              {activeSections.length <= 1 ? 'Danh sách câu hỏi' : 'Câu hỏi phần này'}
             </h3>
             <span className="text-xs font-mono font-semibold text-crimson dark:text-[#fbbac3]">
               {answeredInSection}/{sectionQuestions.length}
@@ -1052,37 +1052,67 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
               );
             }
 
+            const groups: { label: string; items: typeof visibleItems }[] = [];
+            for (const item of visibleItems) {
+              const lbl = (item.q.section || '').trim() || 'Phần chung';
+              const last = groups[groups.length - 1];
+              if (last && last.label === lbl) {
+                last.items.push(item);
+              } else {
+                groups.push({ label: lbl, items: [item] });
+              }
+            }
+
+            const renderButton = ({ q, idx }: { q: (typeof sectionQuestions)[number]; idx: number }) => {
+              const isCurrent = idx === currentIndex;
+              const isDone = isQuestionAnswered(q, answers[q.id]);
+              const isFlag = !!flagged[q.id];
+
+              return (
+                <button
+                  key={q.id}
+                  type="button"
+                  onClick={() => setCurrentIndex(idx)}
+                  className={`relative h-9 rounded-xl border text-xs font-mono font-semibold transition-all cursor-pointer ${
+                    isCurrent
+                      ? 'border-crimson bg-[#ffeff1] dark:bg-[#dc263e]/30 text-crimson dark:text-white shadow-xs'
+                      : isFlag
+                        ? 'border-amber-400 dark:border-amber-600 bg-amber-50/80 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200'
+                        : isDone
+                          ? 'border-[#fbbac3] dark:border-[#ef6c7e]/40 bg-[#fff5f6] dark:bg-[#241219] text-[#2a161b] dark:text-[#fff2f4]'
+                          : 'border-[var(--line)] bg-white dark:bg-[#1b0d13] text-[#876870] dark:text-[#b88c95] hover:border-crimson/50'
+                  }`}
+                >
+                  {idx + 1}
+                  {isFlag ? (
+                    <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-amber-500" />
+                  ) : isDone ? (
+                    <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-teal-500" />
+                  ) : null}
+                </button>
+              );
+            };
+
+            if (groups.length > 1 && exam.continuous_mode) {
+              return (
+                <div className="space-y-3.5">
+                  {groups.map((grp, gIdx) => (
+                    <div key={`${grp.label}-${gIdx}`} className="space-y-1.5">
+                      <div className="text-[10px] font-semibold uppercase tracking-wider text-crimson/90 dark:text-[#fbbac3] px-0.5 truncate">
+                        {grp.label}
+                      </div>
+                      <div className="grid grid-cols-6 sm:grid-cols-10 lg:grid-cols-4 gap-1.5">
+                        {grp.items.map(renderButton)}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              );
+            }
+
             return (
               <div className="grid grid-cols-6 sm:grid-cols-10 lg:grid-cols-4 gap-1.5">
-                {visibleItems.map(({ q, idx }) => {
-                  const isCurrent = idx === currentIndex;
-                  const isDone = isQuestionAnswered(q, answers[q.id]);
-                  const isFlag = !!flagged[q.id];
-
-                  return (
-                    <button
-                      key={q.id}
-                      type="button"
-                      onClick={() => setCurrentIndex(idx)}
-                      className={`relative h-9 rounded-xl border text-xs font-mono font-semibold transition-all cursor-pointer ${
-                        isCurrent
-                          ? 'border-crimson bg-[#ffeff1] dark:bg-[#dc263e]/30 text-crimson dark:text-white shadow-xs'
-                          : isFlag
-                            ? 'border-amber-400 dark:border-amber-600 bg-amber-50/80 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200'
-                            : isDone
-                              ? 'border-[#fbbac3] dark:border-[#ef6c7e]/40 bg-[#fff5f6] dark:bg-[#241219] text-[#2a161b] dark:text-[#fff2f4]'
-                              : 'border-[var(--line)] bg-white dark:bg-[#1b0d13] text-[#876870] dark:text-[#b88c95] hover:border-crimson/50'
-                      }`}
-                    >
-                      {idx + 1}
-                      {isFlag ? (
-                        <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-amber-500" />
-                      ) : isDone ? (
-                        <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-teal-500" />
-                      ) : null}
-                    </button>
-                  );
-                })}
+                {visibleItems.map(renderButton)}
               </div>
             );
           })()}

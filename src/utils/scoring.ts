@@ -192,7 +192,7 @@ export function gradeExam(
   timeSpentSeconds: number,
   targetSectionId?: string
 ): ExamAttemptResult {
-  const resolvedSections = resolveExamSections(exam);
+  const resolvedSections = resolveExamSections(exam, { ignoreContinuous: true });
   const activeSections = targetSectionId
     ? resolvedSections.filter((s) => s.id === targetSectionId)
     : resolvedSections;
