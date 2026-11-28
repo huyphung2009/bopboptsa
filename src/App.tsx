@@ -4,6 +4,7 @@ import { AchievementToast } from './components/AchievementToast';
 import { AdminPage } from './components/AdminPage';
 import { AuthModal } from './components/AuthModal';
 import { BountyBoardPage } from './components/BountyBoardPage';
+import { ErrorBoundary } from './components/ErrorBoundary';
 import { ExamRoom } from './components/ExamRoom';
 import { HomePage } from './components/HomePage';
 import { LoadingScreen } from './components/LoadingScreen';
@@ -385,15 +386,17 @@ export function App() {
 
   if (view === 'admin') {
     return (
-      <AdminPage
-        userEmail={user?.email}
-        isAdmin={isAdmin}
-        isSuperAdmin={isSuperAdmin}
-        onBackHome={() => setView('home')}
-        onExamCreated={() => {
-          loadExams();
-        }}
-      />
+      <ErrorBoundary onReset={() => setView('home')}>
+        <AdminPage
+          userEmail={user?.email}
+          isAdmin={isAdmin}
+          isSuperAdmin={isSuperAdmin}
+          onBackHome={() => setView('home')}
+          onExamCreated={() => {
+            loadExams();
+          }}
+        />
+      </ErrorBoundary>
     );
   }
 

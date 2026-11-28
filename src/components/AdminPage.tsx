@@ -44,6 +44,7 @@ import {
   type AppAdminRecord,
 } from '../lib/profileService';
 import type { Exam, ExamSection, ExamType, Passage, Question } from '../types/exam';
+import { normalizeImportedExamJson } from '../utils/examJsonNormalizer';
 import { EXAM_TYPES, getAdminSectionsForType, getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
 import { AdminReportsTab } from './AdminReportsTab';
 import { BenchmarkAdminTab } from './BenchmarkAdminTab';
@@ -582,32 +583,40 @@ export const AdminPage: React.FC<AdminPageProps> = ({
       setJsonError('Vui lòng dán nội dung JSON trước khi nhập.');
       return;
     }
-    let parsed: Partial<Exam>;
+
     try {
-      parsed = JSON.parse(jsonInput);
+      let rawParsed: unknown;
+      try {
+        rawParsed = JSON.parse(jsonInput);
+      } catch (err) {
+        setJsonError(getJsonErrorDetails(jsonInput, err));
+        return;
+      }
+
+      const normalized = normalizeImportedExamJson(rawParsed);
+
+      setTitle(normalized.title);
+      setDescription(normalized.description);
+      setExamType(normalizeExamType(normalized.exam_type));
+      setSection(normalized.section ?? 'Tổng hợp');
+      setDurationMinutes(normalized.duration_minutes);
+      setAntiCheat(normalized.anti_cheat !== false);
+      setSections(normalized.sections ?? []);
+      setPassages(normalized.passages ?? []);
+      setQuestions(normalized.questions);
+      setJsonModalOpen(false);
+      setJsonInput('');
+      setStatusBanner({
+        type: 'success',
+        text: `Đã nạp ${normalized.questions.length} câu hỏi từ JSON vào trình soạn thảo. Hãy kiểm tra và bấm "Lưu đề lên hệ thống".`,
+      });
     } catch (err) {
-      setJsonError(getJsonErrorDetails(jsonInput, err));
-      return;
+      setJsonError(
+        err instanceof Error
+          ? `Lỗi cấu trúc JSON: ${err.message}`
+          : 'Không thể chuẩn hóa dữ liệu JSON. Vui lòng kiểm tra lại định dạng.'
+      );
     }
-
-    if (!parsed.title || !Array.isArray(parsed.questions) || parsed.questions.length === 0) {
-      setJsonError('JSON thiếu trường "title" hoặc mảng "questions" (ít nhất 1 câu).');
-      return;
-    }
-
-    setTitle(parsed.title);
-    setDescription(parsed.description ?? '');
-    setSection(parsed.section ?? 'Tổng hợp');
-    setDurationMinutes(Number(parsed.duration_minutes ?? 60));
-    setSections(Array.isArray(parsed.sections) ? parsed.sections : []);
-    setPassages(Array.isArray(parsed.passages) ? parsed.passages : []);
-    setQuestions(parsed.questions);
-    setJsonModalOpen(false);
-    setJsonInput('');
-    setStatusBanner({
-      type: 'success',
-      text: `Đã nạp ${parsed.questions.length} câu hỏi từ JSON vào trình soạn thảo. Hãy kiểm tra và bấm "Lưu đề lên hệ thống".`,
-    });
   };
 
   if (!unlocked) {
