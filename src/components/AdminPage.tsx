@@ -28,7 +28,7 @@ import {
   Users,
   X,
 } from 'lucide-react';
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { deleteExam, fetchExams, upsertExam } from '../lib/examService';
 import {
   DEFAULT_GEMINI_MODEL,
@@ -45,6 +45,7 @@ import {
 } from '../lib/profileService';
 import { EXAM_FORMATS } from '../config/examFormats';
 import type { Exam, ExamSection, ExamType, Passage, Question } from '../types/exam';
+import { auditExamQuestions, type ExamAuditReport } from '../utils/examAudit';
 import { mapVactSectionLabel, normalizeImportedExamJson } from '../utils/examJsonNormalizer';
 import { EXAM_TYPES, getAdminSectionsForType, getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
 import { AdminReportsTab } from './AdminReportsTab';
@@ -216,6 +217,8 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   const [isDraggingPdf, setIsDraggingPdf] = useState(false);
   const [extractingPdf, setExtractingPdf] = useState(false);
   const [extractProgressText, setExtractProgressText] = useState<string>('');
+  const pdfAbortControllerRef = useRef<AbortController | null>(null);
+  const [auditReport, setAuditReport] = useState<ExamAuditReport | null>(null);
 
   const loadRepo = useCallback(async () => {
     setLoadingRepo(true);
@@ -457,7 +460,10 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     }
 
     setExtractingPdf(true);
-    setExtractProgressText('Bước 1/2: AI đang đọc đề & định vị hình ảnh...');
+    setExtractProgressText('Đang chuẩn bị bóc tách PDF...');
+    const controller = new AbortController();
+    pdfAbortControllerRef.current = controller;
+
     try {
       const parsedExpected = Number(expectedQuestionCount);
       const validExpected =
@@ -471,35 +477,62 @@ export const AdminPage: React.FC<AdminPageProps> = ({
         targetExamType: examType,
         model: geminiModel,
         expectedQuestionCount: validExpected,
+        signal: controller.signal,
         onProgress: setExtractProgressText,
+        onBatchComplete: (partial) => {
+          if (partial.title) setTitle(partial.title);
+          if (partial.description) setDescription(partial.description);
+          if (partial.section) setSection(partial.section);
+          if (partial.duration_minutes) setDurationMinutes(Number(partial.duration_minutes));
+          if (partial.sections) setSections(partial.sections);
+          if (partial.passages) setPassages(partial.passages);
+          if (partial.questions && partial.questions.length > 0) {
+            setQuestions(partial.questions);
+          }
+        },
       });
+
+      const finalPassages = extracted.passages ?? [];
+      const finalQuestions =
+        extracted.questions && extracted.questions.length > 0
+          ? extracted.questions
+          : [createEmptyQuestion(1)];
 
       setTitle(extracted.title ?? '');
       setDescription(extracted.description ?? '');
       setSection(extracted.section ?? 'Tổng hợp');
       setDurationMinutes(Number(extracted.duration_minutes ?? 60));
       setSections(extracted.sections ?? []);
-      setPassages(extracted.passages ?? []);
-      setQuestions(
-        extracted.questions && extracted.questions.length > 0
-          ? extracted.questions
-          : [createEmptyQuestion(1)]
+      setPassages(finalPassages);
+      setQuestions(finalQuestions);
+
+      setAuditReport(
+        auditExamQuestions({
+          questions: finalQuestions,
+          passages: finalPassages,
+          expectedQuestionCount: validExpected,
+        })
       );
 
       const extractedCount = extracted.questions?.length ?? 0;
       const imgCount = extracted.uploadedImagesCount ?? 0;
       const imgNote = imgCount > 0 ? ` và cắt/tải ${imgCount} hình ảnh` : '';
 
-      if (validExpected && extractedCount < validExpected) {
+      if (extracted.aborted) {
+        setStatusBanner({
+          type: 'warning',
+          text: `Đã dừng bóc tách sớm — giữ lại ${extractedCount} câu hỏi & ${finalPassages.length} ngữ liệu đã bóc được${imgNote}.`,
+        });
+      } else if (validExpected && extractedCount < validExpected) {
         const missing = validExpected - extractedCount;
         setStatusBanner({
           type: 'warning',
-          text: `AI bóc tách được ${extractedCount}/${validExpected} câu${imgNote} — hãy kiểm tra xem ngữ liệu nào đang bị thiếu ${missing} câu để bổ sung nhanh.`,
+          text: `AI bóc tách được ${extractedCount}/${validExpected} câu${imgNote} — xem mục Cảnh báo rà soát bên dưới để bổ sung ${missing} câu còn thiếu.`,
         });
       } else {
         setStatusBanner({
           type: 'success',
-          text: `AI đã bóc tách thành công ${extractedCount} câu hỏi, ${extracted.passages?.length ?? 0} ngữ liệu${imgNote} từ PDF! Hãy kiểm tra lại bên dưới và bấm "Lưu đề lên hệ thống".`,
+          text: `AI đã bóc tách thành công ${extractedCount} câu hỏi, ${finalPassages.length} ngữ liệu${imgNote} từ PDF! Hãy kiểm tra lại bên dưới và bấm "Lưu đề lên hệ thống".`,
         });
       }
     } catch (err) {
@@ -508,6 +541,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
         text: err instanceof Error ? err.message : 'Lỗi bóc tách đề từ PDF.',
       });
     } finally {
+      pdfAbortControllerRef.current = null;
       setExtractingPdf(false);
       setExtractProgressText('');
     }
@@ -1359,14 +1393,23 @@ export const AdminPage: React.FC<AdminPageProps> = ({
               </div>
 
               {extractingPdf && (
-                <div className="space-y-1.5">
-                  <div className="flex items-center justify-between text-xs font-medium text-[#5e4249] dark:text-[#ebc9cf]">
+                <div className="space-y-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-medium text-[#5e4249] dark:text-[#ebc9cf]">
                     <span>
-                      {extractProgressText || 'Bước 1/2: AI đang đọc đề & định vị hình ảnh...'}
+                      {extractProgressText || 'AI đang đọc đề & định vị hình ảnh...'}
                     </span>
-                    <span className="font-mono text-crimson dark:text-[#fbbac3]">
-                      {geminiModel || DEFAULT_GEMINI_MODEL}
-                    </span>
+                    <div className="flex items-center gap-2">
+                      <span className="font-mono text-crimson dark:text-[#fbbac3]">
+                        {geminiModel || DEFAULT_GEMINI_MODEL}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => pdfAbortControllerRef.current?.abort()}
+                        className="rounded-full border border-rose-300 bg-rose-50 hover:bg-rose-100 px-2.5 py-0.5 text-[11px] font-semibold text-rose-700 cursor-pointer"
+                      >
+                        Dừng bóc
+                      </button>
+                    </div>
                   </div>
                   <div className="h-1.5 w-full rounded-full bg-[#ffeff1] dark:bg-[#241219] overflow-hidden">
                     <div className="h-full w-2/3 rounded-full bg-crimson animate-pulse" />
@@ -1893,14 +1936,90 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
             {/* Questions Builder */}
             <section className="space-y-4">
-              <div className="flex items-center justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <h3 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-crimson">
                   4. Danh sách câu hỏi ({questions.length} câu)
                 </h3>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const parsedExp = Number(expectedQuestionCount);
+                    setAuditReport(
+                      auditExamQuestions({
+                        questions,
+                        passages,
+                        expectedQuestionCount:
+                          Number.isFinite(parsedExp) && parsedExp > 0
+                            ? Math.floor(parsedExp)
+                            : undefined,
+                      })
+                    );
+                  }}
+                  className="btn btn-pill btn-sm"
+                >
+                  🔍 Rà soát đề
+                </button>
               </div>
+
+              {auditReport && (
+                <div
+                  className={`rounded-2xl border p-4 space-y-2.5 text-xs ${
+                    auditReport.countMismatchMessage ||
+                    auditReport.flaggedQuestions.length > 0
+                      ? 'border-amber-300 bg-amber-50/85 text-amber-900'
+                      : 'border-teal-300 bg-teal-50/85 text-teal-900'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-bold">
+                      {auditReport.countMismatchMessage ||
+                      auditReport.flaggedQuestions.length > 0
+                        ? `⚠️ Kết quả rà soát đề: phát hiện ${auditReport.flaggedQuestions.length} câu nghi vấn`
+                        : `✅ Rà soát đề đạt chuẩn (${auditReport.totalQuestions} câu hợp lệ)`}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => setAuditReport(null)}
+                      className="text-[11px] underline opacity-75 hover:opacity-100 cursor-pointer"
+                    >
+                      Ẩn
+                    </button>
+                  </div>
+
+                  {auditReport.countMismatchMessage && (
+                    <p className="font-medium text-amber-800">
+                      • {auditReport.countMismatchMessage}
+                    </p>
+                  )}
+
+                  {auditReport.flaggedQuestions.length > 0 && (
+                    <div className="flex flex-wrap gap-1.5 pt-1">
+                      {auditReport.flaggedQuestions.map((issue) => (
+                        <button
+                          key={`${issue.questionId}-${issue.index}`}
+                          type="button"
+                          onClick={() => {
+                            document
+                              .getElementById(`question-card-${issue.questionId}`)
+                              ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                          }}
+                          title={issue.reasons.join(' • ')}
+                          className="inline-flex items-center gap-1 rounded-full border border-amber-300 bg-white hover:bg-amber-100 px-2.5 py-1 text-[11px] font-semibold text-amber-900 transition-colors cursor-pointer"
+                        >
+                          Câu #{issue.index + 1}
+                          <span className="font-normal text-amber-700">
+                            ({issue.reasons[0]})
+                          </span>
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
 
               <div className="space-y-4">
                 {questions.map((q, idx) => (
+                  <div key={q.id} id={`question-card-${q.id}`}>
                   <QuestionEditorCard
                     key={q.id}
                     question={q}
@@ -1939,6 +2058,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                       setQuestions((prev) => prev.filter((_, i) => i !== idx));
                     }}
                   />
+                  </div>
                 ))}
               </div>
 

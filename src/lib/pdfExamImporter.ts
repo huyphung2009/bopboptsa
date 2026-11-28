@@ -43,10 +43,19 @@ function fileToBase64(file: File): Promise<string> {
 
 function buildExtractionPrompt(
   targetExamType: ExamType,
-  expectedQuestionCount?: number
+  expectedQuestionCount?: number,
+  batchRange?: { start: number; end: number; batchIndex: number; totalBatches: number }
 ): string {
-  const expectedRule =
-    expectedQuestionCount && expectedQuestionCount > 0
+  const examStructureNote =
+    targetExamType === 'VACT'
+      ? `\n- ĐÂY LÀ KỲ THI ĐGNL ĐHQG TP.HCM (V-ACT): BẮT BUỘC phân loại vào đúng 3 phần lớn: "Sử dụng ngôn ngữ" (sec-vact-lang, 70p), "Toán học" (sec-vact-math, 40p), "Tư duy khoa học" (sec-vact-science, 40p), tổng duration_minutes = 150.`
+      : targetExamType === 'HSA'
+        ? `\n- ĐÂY LÀ KỲ THI ĐGNL ĐHQGHN (HSA): Phân loại theo 3 phần ("Toán học & Xử lý số liệu", "Ngôn ngữ - Văn học", "Khoa học / Tiếng Anh"), tổng duration_minutes = 195.`
+        : `\n- ĐÂY LÀ KỲ THI ${targetExamType}: Nếu là đề tổng hợp nhiều phần (VD TSA: Tư duy Toán học 60p - Tư duy Đọc hiểu 30p - Tư duy Khoa học 60p), hãy tạo mảng "sections" tương ứng.`;
+
+  const batchRule = batchRange
+    ? `\n8. CHẾ ĐỘ BÓC TÁCH THEO LÔ (LÔ ${batchRange.batchIndex}/${batchRange.totalBatches}): CHỈ trích xuất ĐÚNG các câu hỏi từ Câu ${batchRange.start} đến Câu ${batchRange.end} (kèm các ngữ liệu "passages" liên quan đến khoảng câu này). Tuyệt đối KHÔNG trích xuất câu ngoài khoảng ${batchRange.start}–${batchRange.end}.`
+    : expectedQuestionCount && expectedQuestionCount > 0
       ? `\n8. ĐỐI CHIẾU SỐ LƯỢNG CÂU BẮT BUỘC: Đề thi này có đúng ${expectedQuestionCount} câu hỏi. Hãy quét kỹ và đối chiếu từng số thứ tự từ câu 1 đến câu ${expectedQuestionCount}, bắt buộc bóc tách ĐẦY ĐỦ đúng ${expectedQuestionCount} câu vào mảng "questions" (tuyệt đối không bỏ sót hoặc dừng sớm).`
       : '';
 
@@ -72,8 +81,8 @@ YÊU CẦU BẮT BUỘC:
    - "true_false": Câu Đúng/Sai nhiều ý. Cần có "statements": [{"id":"s1","text":"...","correct":true}, ...].
    - "drag_drop": Điền từ / Kéo thả chỗ trống. Trong "prompt" đặt placeholder dạng [[b1]], [[b2]]...; cần có "blanks": [{"id":"b1","correctWord":"..."}] và "wordBank": ["...", ...] (bao gồm cả từ đúng và từ nhiễu nếu có).
    - "short_answer": Trả lời ngắn / Điền số. Cần có "correctAnswers": ["..."].
-6. Nếu đề thi trong PDF là đề tổng hợp gồm nhiều phần của kỳ thi TSA (Tư duy Toán học 60p - Tư duy Đọc hiểu 30p - Tư duy Khoa học 60p), hãy tạo mảng "sections" với id "sec-1", "sec-2",... kèm "duration_minutes" tương ứng cho từng phần, và gắn "sectionId" cho mỗi câu hỏi khớp với id phần đó.
-7. Nếu cuối file PDF có bảng đáp án hoặc hướng dẫn giải, hãy điền chính xác đáp án đúng vào từng câu. Giữ "explanation" thật ngắn gọn (chỉ 1-2 câu cốt lõi nêu cách giải hoặc ý chính) để tiết kiệm token cho việc trích xuất đủ toàn bộ câu hỏi và ngữ liệu. Nếu không có đáp án trong PDF, đặt đáp án mặc định hợp lý và ghi chú ngắn trong "explanation".${expectedRule}
+6. Cấu trúc phần thi theo kỳ thi:${examStructureNote}
+7. Nếu cuối file PDF có bảng đáp án hoặc hướng dẫn giải, hãy điền chính xác đáp án đúng vào từng câu. Giữ "explanation" thật ngắn gọn (chỉ 1-2 câu cốt lõi nêu cách giải hoặc ý chính) để tiết kiệm token cho việc trích xuất đủ toàn bộ câu hỏi và ngữ liệu. Nếu không có đáp án trong PDF, đặt đáp án mặc định hợp lý và ghi chú ngắn trong "explanation".${batchRule}
 
 SCHEMA JSON MỤC TIÊU:
 {
@@ -398,12 +407,14 @@ async function callGeminiPdfJson(params: {
   prompt: string;
   apiKey: string;
   model?: string;
+  signal?: AbortSignal;
 }): Promise<unknown> {
-  const { base64Data, prompt, apiKey, model } = params;
+  const { base64Data, prompt, apiKey, model, signal } = params;
   const response = await fetch(
     `${buildGeminiEndpoint(model)}?key=${encodeURIComponent(apiKey.trim())}`,
     {
       method: 'POST',
+      signal,
       headers: {
         'Content-Type': 'application/json',
       },
@@ -650,9 +661,20 @@ export async function extractExamFromPdf(params: {
   targetExamType: ExamType;
   model?: string;
   expectedQuestionCount?: number;
+  signal?: AbortSignal;
   onProgress?: (message: string) => void;
-}): Promise<Partial<Exam> & { uploadedImagesCount?: number }> {
-  const { file, apiKey, targetExamType, model, expectedQuestionCount, onProgress } = params;
+  onBatchComplete?: (partial: Partial<Exam>) => void;
+}): Promise<Partial<Exam> & { uploadedImagesCount?: number; aborted?: boolean }> {
+  const {
+    file,
+    apiKey,
+    targetExamType,
+    model,
+    expectedQuestionCount,
+    signal,
+    onProgress,
+    onBatchComplete,
+  } = params;
 
   if (!apiKey.trim()) {
     throw new Error('Vui lòng nhập Gemini API Key.');
@@ -664,14 +686,171 @@ export async function extractExamFromPdf(params: {
     throw new Error('Dung lượng file PDF vượt quá giới hạn tối đa 20MB.');
   }
 
-  onProgress?.('Bước 1/2: AI đang đọc đề & định vị hình ảnh...');
+  onProgress?.('Đang đọc dữ liệu file PDF...');
   const base64Data = await fileToBase64(file);
 
+  // Batch / Chunk Extraction when expectedQuestionCount > 40
+  if (expectedQuestionCount && expectedQuestionCount > 40) {
+    const CHUNK_SIZE = 30;
+    const totalBatches = Math.ceil(expectedQuestionCount / CHUNK_SIZE);
+
+    let baseMeta: Partial<Exam> = {
+      title: file.name.replace(/\.pdf$/i, ''),
+      description: `Đề thi ${targetExamType} trích xuất từ PDF`,
+      exam_type: targetExamType,
+      section: 'Tổng hợp',
+      duration_minutes: targetExamType === 'VACT' ? 150 : 60,
+      sections: [],
+    };
+    const mergedPassages: Passage[] = [];
+    const passageKeyToId = new Map<string, string>();
+    let mergedQuestions: Question[] = [];
+    let totalUploadedImages = 0;
+
+    for (let b = 0; b < totalBatches; b += 1) {
+      if (signal?.aborted) break;
+
+      const start = b * CHUNK_SIZE + 1;
+      const end = Math.min(expectedQuestionCount, (b + 1) * CHUNK_SIZE);
+      onProgress?.(`Đang bóc lô ${b + 1}/${totalBatches} (câu ~${start}–${end})...`);
+
+      let parsed: unknown;
+      try {
+        parsed = await callGeminiPdfJson({
+          base64Data,
+          prompt: buildExtractionPrompt(targetExamType, expectedQuestionCount, {
+            start,
+            end,
+            batchIndex: b + 1,
+            totalBatches,
+          }),
+          apiKey,
+          model,
+          signal,
+        });
+      } catch (err) {
+        if (signal?.aborted || (err instanceof DOMException && err.name === 'AbortError')) {
+          break;
+        }
+        if (mergedQuestions.length > 0) {
+          console.warn(`[pdfExamImporter] Batch ${b + 1} failed, keeping earlier batches:`, err);
+          break;
+        }
+        throw err;
+      }
+
+      const { exam: batchExam, passageCrops, questionCrops } = sanitizeExtractedExam(
+        parsed,
+        targetExamType
+      );
+
+      if (b === 0) {
+        baseMeta = {
+          title: batchExam.title || baseMeta.title,
+          description: batchExam.description || baseMeta.description,
+          exam_type: batchExam.exam_type ?? targetExamType,
+          section: batchExam.section || 'Tổng hợp',
+          duration_minutes: batchExam.duration_minutes ?? baseMeta.duration_minutes,
+          sections: batchExam.sections ?? [],
+        };
+      } else if (batchExam.sections && batchExam.sections.length > (baseMeta.sections?.length ?? 0)) {
+        baseMeta.sections = batchExam.sections;
+      }
+
+      // Merge passages & remap passageId to avoid collisions across batches
+      const batchPassages = batchExam.passages ?? [];
+      const localToMergedPassageId = new Map<string, string>();
+      const addedPassages: Passage[] = [];
+      const addedPassageCrops: ExtractedCrop[][] = [];
+
+      batchPassages.forEach((p, pIdx) => {
+        const key = normalizePromptKey(p.content || p.title);
+        const existingId = key ? passageKeyToId.get(key) : undefined;
+        if (existingId) {
+          localToMergedPassageId.set(p.id, existingId);
+        } else {
+          let newId = p.id;
+          if (mergedPassages.some((mp) => mp.id === newId)) {
+            newId = `p_b${b + 1}_${pIdx + 1}`;
+          }
+          localToMergedPassageId.set(p.id, newId);
+          if (key) passageKeyToId.set(key, newId);
+          const cloned: Passage = { ...p, id: newId };
+          mergedPassages.push(cloned);
+          addedPassages.push(cloned);
+          addedPassageCrops.push(passageCrops[pIdx] ?? []);
+        }
+      });
+
+      const remappedBatchQuestions = (batchExam.questions ?? []).map((q) => ({
+        ...q,
+        passageId: q.passageId
+          ? localToMergedPassageId.get(q.passageId) ?? q.passageId
+          : undefined,
+      }));
+
+      const mergedRes = mergeMissingQuestions({
+        existingQuestions: mergedQuestions,
+        existingQuestionCrops: mergedQuestions.map(() => []),
+        newQuestions: remappedBatchQuestions,
+        newQuestionCrops: questionCrops,
+      });
+
+      mergedQuestions = mergedRes.mergedQuestions;
+      const addedQuestions = mergedRes.addedIndices.map((idx) => mergedQuestions[idx]);
+      const addedQuestionCrops = mergedRes.addedIndices.map(
+        (idx) => mergedRes.mergedQuestionCrops[idx] ?? []
+      );
+
+      const batchCropCount =
+        addedPassageCrops.reduce((s, c) => s + c.length, 0) +
+        addedQuestionCrops.reduce((s, c) => s + c.length, 0);
+
+      if (batchCropCount > 0 && !signal?.aborted) {
+        onProgress?.(
+          `Lô ${b + 1}/${totalBatches}: đang cắt & tải ${batchCropCount} hình ảnh...`
+        );
+        const uploaded = await cropAndUploadPdfImages({
+          file,
+          passageCrops: addedPassageCrops,
+          questionCrops: addedQuestionCrops,
+          passages: addedPassages,
+          questions: addedQuestions,
+        });
+        totalUploadedImages += uploaded;
+      }
+
+      onBatchComplete?.({
+        ...baseMeta,
+        passages: [...mergedPassages],
+        questions: [...mergedQuestions],
+      });
+    }
+
+    if (mergedQuestions.length === 0) {
+      throw new Error(
+        signal?.aborted
+          ? 'Đã dừng bóc tách trước khi có câu hỏi nào.'
+          : 'AI không tìm thấy câu hỏi nào trong file PDF này.'
+      );
+    }
+
+    return {
+      ...baseMeta,
+      passages: mergedPassages,
+      questions: mergedQuestions,
+      uploadedImagesCount: totalUploadedImages,
+      aborted: Boolean(signal?.aborted),
+    };
+  }
+
+  onProgress?.('Bước 1/2: AI đang đọc đề & định vị hình ảnh...');
   const parsed = await callGeminiPdfJson({
     base64Data,
     prompt: buildExtractionPrompt(targetExamType, expectedQuestionCount),
     apiKey,
     model,
+    signal,
   });
 
   const { exam, passageCrops, questionCrops } = sanitizeExtractedExam(
