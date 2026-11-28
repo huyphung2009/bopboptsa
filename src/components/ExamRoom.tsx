@@ -172,8 +172,9 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
     Record<string, string[]>
   >({});
 
-  // Anti-Cheat Proctoring state (disabled in Practice Mode)
+  // Anti-Cheat Proctoring state (Strict / Real Exam mode; disabled in Practice Mode)
   const antiCheatEnabled = exam.anti_cheat !== false && !isPractice;
+  const strictMode = antiCheatEnabled;
   const [violationCount, setViolationCount] = useState(0);
   const [violationModal, setViolationModal] = useState<{
     reason: string;
@@ -686,32 +687,36 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
             </div>
           )}
 
-          <button
-            type="button"
-            onClick={() => setShowScratchpad((v) => !v)}
-            className={`btn btn-sm ${
-              showScratchpad
-                ? 'bg-[#ffeff1] dark:bg-[#dc263e]/25 border border-crimson/40 text-crimson dark:text-[#fbbac3]'
-                : 'btn-pill'
-            }`}
-            title="Mở bảng nháp nhanh"
-          >
-            <PenLine className="w-3.5 h-3.5 text-crimson" />
-            <span className="hidden sm:inline">Nháp</span>
-          </button>
+          {!strictMode && (
+            <>
+              <button
+                type="button"
+                onClick={() => setShowScratchpad((v) => !v)}
+                className={`btn btn-sm ${
+                  showScratchpad
+                    ? 'bg-[#ffeff1] dark:bg-[#dc263e]/25 border border-crimson/40 text-crimson dark:text-[#fbbac3]'
+                    : 'btn-pill'
+                }`}
+                title="Mở bảng nháp nhanh"
+              >
+                <PenLine className="w-3.5 h-3.5 text-crimson" />
+                <span className="hidden sm:inline">Nháp</span>
+              </button>
 
-          <button
-            type="button"
-            onClick={() => setShowCalc((v) => !v)}
-            className={`btn btn-sm ${
-              showCalc
-                ? 'bg-[#ffeff1] dark:bg-[#dc263e]/25 border border-crimson/40 text-crimson dark:text-[#fbbac3]'
-                : 'btn-pill'
-            }`}
-          >
-            <Calculator className="w-3.5 h-3.5 text-crimson" />
-            <span className="hidden sm:inline">Máy tính</span>
-          </button>
+              <button
+                type="button"
+                onClick={() => setShowCalc((v) => !v)}
+                className={`btn btn-sm ${
+                  showCalc
+                    ? 'bg-[#ffeff1] dark:bg-[#dc263e]/25 border border-crimson/40 text-crimson dark:text-[#fbbac3]'
+                    : 'btn-pill'
+                }`}
+              >
+                <Calculator className="w-3.5 h-3.5 text-crimson" />
+                <span className="hidden sm:inline">Máy tính</span>
+              </button>
+            </>
+          )}
 
           {isPractice ? (
             <div className="inline-flex items-center gap-1.5 rounded-full border border-teal-300/60 dark:border-teal-800/70 bg-teal-50/80 dark:bg-teal-950/35 px-3 py-1.5 text-xs sm:text-sm font-mono font-semibold text-teal-700 dark:text-teal-300">
@@ -854,7 +859,11 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                   </button>
                 </div>
 
-                <div className={showSplitScreen ? 'text-[15px]' : 'text-base sm:text-[17px]'}>
+                <div
+                  className={`${
+                    showSplitScreen ? 'text-[15px]' : 'text-base sm:text-[17px]'
+                  } ${strictMode ? 'select-none' : ''}`}
+                >
                   <QuestionRenderer
                     question={currentQuestion}
                     answer={answers[currentQuestion.id]}

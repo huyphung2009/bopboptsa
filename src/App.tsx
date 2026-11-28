@@ -400,27 +400,14 @@ export function App() {
     const resolvedName =
       studentName.trim() || getDisplayNameFromUser(user) || 'Thí sinh';
     return (
-      <>
-        <ExamRoom
-          exam={activeExam}
-          studentName={resolvedName}
-          targetSectionId={activeSectionId}
-          mode={examMode}
-          onSubmit={handleSubmitExam}
-          onExit={() => setView('home')}
-        />
-        <MascotCompanion
-          view="exam"
-          isWrongBookOpen={wrongBookOpen}
-          onOpenWrongBook={() => setWrongBookOpen(true)}
-          onOpenOmikuji={() => setOmikujiOpen(true)}
-        />
-        <OmikujiModal
-          isOpen={omikujiOpen}
-          onClose={() => setOmikujiOpen(false)}
-          proceedLabel="Nhận vía & Tiếp tục làm bài"
-        />
-      </>
+      <ExamRoom
+        exam={activeExam}
+        studentName={resolvedName}
+        targetSectionId={activeSectionId}
+        mode={examMode}
+        onSubmit={handleSubmitExam}
+        onExit={() => setView('home')}
+      />
     );
   }
 
