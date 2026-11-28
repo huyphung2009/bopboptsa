@@ -1,4 +1,6 @@
+import { EXAM_FORMATS } from '../config/examFormats';
 import type { Exam, ExamSection, Question } from '../types/exam';
+import { mapVactSectionLabel } from './examJsonNormalizer';
 
 export interface ResolvedSection {
   id: string;
@@ -60,7 +62,9 @@ export function resolveExamSections(exam: Exam): ResolvedSection[] {
   const orderedTitles: string[] = [];
   const byTitle: Record<string, Question[]> = {};
   for (const q of questions) {
-    const label = (q.section || exam.section || 'Phần thi chính').trim();
+    const rawLabel = (q.section || exam.section || 'Phần thi chính').trim();
+    const label =
+      exam.exam_type === 'VACT' ? mapVactSectionLabel(rawLabel) : rawLabel;
     if (!byTitle[label]) {
       orderedTitles.push(label);
       byTitle[label] = [];
@@ -83,14 +87,21 @@ export function resolveExamSections(exam: Exam): ResolvedSection[] {
 
   return orderedTitles.map((title, idx) => {
     const secQuestions = byTitle[title];
+    const vactSpec =
+      exam.exam_type === 'VACT'
+        ? EXAM_FORMATS.VACT.sections.find((s) =>
+            s.title.toLowerCase().includes(title.toLowerCase())
+          )
+        : undefined;
     const proportionalMinutes = Math.max(
       5,
       Math.round((secQuestions.length / questions.length) * totalDuration)
     );
     return {
-      id: `sec-${idx + 1}`,
-      title,
-      duration_minutes: proportionalMinutes,
+      id: vactSpec?.id ?? `sec-${idx + 1}`,
+      title: vactSpec?.title ?? title,
+      duration_minutes: vactSpec?.duration_minutes ?? proportionalMinutes,
+      max_score: vactSpec?.max_score,
       questions: secQuestions,
     };
   });

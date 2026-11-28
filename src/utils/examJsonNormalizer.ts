@@ -7,6 +7,7 @@ import type {
   Question,
   QuestionType,
 } from '../types/exam';
+import { EXAM_FORMATS } from '../config/examFormats';
 import { getExamTypeMeta, normalizeExamType } from './examTypes';
 
 function stripAccents(input: string): string {
@@ -16,6 +17,41 @@ function stripAccents(input: string): string {
     .replace(/đ/g, 'd')
     .replace(/Đ/g, 'D')
     .toLowerCase();
+}
+
+export function mapVactSectionLabel(rawLabel: string): string {
+  const norm = stripAccents(rawLabel).trim();
+  if (!norm) return 'Sử dụng ngôn ngữ';
+  if (
+    norm.includes('tieng viet') ||
+    norm.includes('tieng anh') ||
+    norm.includes('ngon ngu') ||
+    norm.includes('ngu van') ||
+    norm.includes('doc hieu')
+  ) {
+    return 'Sử dụng ngôn ngữ';
+  }
+  if (norm.includes('toan')) {
+    return 'Toán học';
+  }
+  if (
+    norm.includes('logic') ||
+    norm.includes('phan tich so lieu') ||
+    norm.includes('suy luan khoa hoc') ||
+    norm.includes('khoa hoc') ||
+    norm.includes('vat li') ||
+    norm.includes('vat ly') ||
+    norm.includes('hoa hoc') ||
+    norm.includes('sinh hoc') ||
+    norm.includes('lich su') ||
+    norm.includes('dia li') ||
+    norm.includes('dia ly') ||
+    norm.includes('gdcd') ||
+    norm.includes('giao duc kinh te')
+  ) {
+    return 'Tư duy khoa học';
+  }
+  return rawLabel.trim();
 }
 
 export function detectExamTypeFromRaw(
@@ -162,9 +198,17 @@ export function normalizeImportedExamJson(
   const description = String(raw.description ?? '').trim();
   const exam_type = detectExamTypeFromRaw(raw, fallbackExamType);
   let section = String(raw.section ?? 'Tổng hợp').trim() || 'Tổng hợp';
-  const rawDuration = Number(raw.duration_minutes ?? raw.duration ?? 60);
+  const hasExplicitDuration =
+    raw.duration_minutes !== undefined || raw.duration !== undefined;
+  const rawDuration = Number(
+    raw.duration_minutes ?? raw.duration ?? (exam_type === 'VACT' ? 150 : 60)
+  );
   let duration_minutes =
-    Number.isFinite(rawDuration) && rawDuration > 0 ? rawDuration : 60;
+    Number.isFinite(rawDuration) && rawDuration > 0
+      ? rawDuration
+      : exam_type === 'VACT'
+        ? 150
+        : 60;
   const anti_cheat = raw.anti_cheat !== false;
 
   const passages: Passage[] = Array.isArray(raw.passages)
@@ -301,8 +345,57 @@ export function normalizeImportedExamJson(
     };
   });
 
-  // Case A: sections already provided -> match missing sectionId on questions by title
-  if (sections.length > 0) {
+  // When VACT is detected, collapse/merge sub-sections (e.g. Tiếng Việt, Tiếng Anh, Logic...) into the 3 canonical V-ACT sections
+  if (exam_type === 'VACT') {
+    const rawSecTitleById = new Map<string, string>();
+    for (const s of sections) {
+      rawSecTitleById.set(s.id, s.title);
+    }
+
+    for (const p of passages) {
+      p.section = mapVactSectionLabel(p.section ?? '');
+    }
+
+    const canonicalSpecs = EXAM_FORMATS.VACT.sections;
+    const activeCanonicalIds = new Set<string>();
+
+    for (const q of questions) {
+      const sourceLabel =
+        (q.sectionId && rawSecTitleById.get(q.sectionId)) || q.section;
+      const canonicalTitle = mapVactSectionLabel(sourceLabel);
+      q.section = canonicalTitle;
+
+      const matchedSpec = canonicalSpecs.find(
+        (spec) =>
+          stripAccents(spec.title).includes(stripAccents(canonicalTitle)) ||
+          stripAccents(canonicalTitle).includes(
+            stripAccents(spec.title.replace(/^Phần \d+:\s*/i, ''))
+          )
+      );
+      if (matchedSpec) {
+        q.sectionId = matchedSpec.id;
+        activeCanonicalIds.add(matchedSpec.id);
+      }
+    }
+
+    const mergedVactSections: ExamSection[] = canonicalSpecs
+      .filter((spec) => activeCanonicalIds.has(spec.id))
+      .map((spec) => ({
+        id: spec.id,
+        title: spec.title,
+        duration_minutes: spec.duration_minutes,
+        max_score: spec.max_score,
+      }));
+
+    if (mergedVactSections.length > 0) {
+      sections = mergedVactSections;
+      section = mergedVactSections.length >= 2 ? 'Tổng hợp' : mergedVactSections[0].title;
+      if (!hasExplicitDuration) {
+        duration_minutes = sections.reduce((sum, s) => sum + s.duration_minutes, 0);
+      }
+    }
+  } else if (sections.length > 0) {
+    // Case A: sections already provided -> match missing sectionId on questions by title
     for (const q of questions) {
       if (!q.sectionId) {
         const qNorm = stripAccents(q.section);

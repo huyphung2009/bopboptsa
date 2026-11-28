@@ -43,6 +43,7 @@ import {
   SUPER_ADMIN_EMAIL,
   type AppAdminRecord,
 } from '../lib/profileService';
+import { EXAM_FORMATS } from '../config/examFormats';
 import type { Exam, ExamSection, ExamType, Passage, Question } from '../types/exam';
 import { normalizeImportedExamJson } from '../utils/examJsonNormalizer';
 import { EXAM_TYPES, getAdminSectionsForType, getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
@@ -1367,6 +1368,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                       if (!validSections.includes(section)) {
                         setSection(validSections[0] ?? 'Tổng hợp');
                       }
+                      if (nextType === 'VACT' && !editingId && sections.length === 0) {
+                        setDurationMinutes(EXAM_FORMATS.VACT.totalDurationMinutes);
+                      }
                     }}
                     className="w-full rounded-2xl border border-[var(--line)] bg-white dark:bg-[#190c11] px-3.5 py-2 text-sm font-semibold text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:outline-none"
                   >
@@ -1452,6 +1456,26 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     2. Cấu trúc Phần thi &amp; Thời gian riêng (tùy chọn cho đề tổng hợp)
                   </h3>
                 </div>
+              <div className="flex flex-wrap items-center gap-2">
+                {examType === 'VACT' && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSections(
+                        EXAM_FORMATS.VACT.sections.map((s) => ({
+                          id: s.id,
+                          title: s.title,
+                          duration_minutes: s.duration_minutes,
+                          max_score: s.max_score,
+                        }))
+                      );
+                      setDurationMinutes(EXAM_FORMATS.VACT.totalDurationMinutes);
+                    }}
+                    className="btn btn-pill btn-sm border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-700/50 dark:bg-amber-950/40 dark:text-amber-200"
+                  >
+                    ⚡ Tạo nhanh khung 3 phần chuẩn V-ACT
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={() => {
@@ -1473,6 +1497,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                   <Plus className="w-3.5 h-3.5 text-crimson" />
                   Thêm phần thi
                 </button>
+              </div>
               </div>
 
               {sections.length === 0 ? (

@@ -134,9 +134,9 @@ export const EXAM_FORMATS: Record<ExamType, ExamFormatConfig> = {
       {
         id: 'sec-vact-lang',
         title: 'Phần 1: Sử dụng ngôn ngữ',
-        questionCount: 40,
-        duration_minutes: 50,
-        max_score: 400,
+        questionCount: 60,
+        duration_minutes: 70,
+        max_score: 600,
       },
       {
         id: 'sec-vact-math',
@@ -148,9 +148,9 @@ export const EXAM_FORMATS: Record<ExamType, ExamFormatConfig> = {
       {
         id: 'sec-vact-science',
         title: 'Phần 3: Tư duy khoa học',
-        questionCount: 50,
-        duration_minutes: 60,
-        max_score: 500,
+        questionCount: 30,
+        duration_minutes: 40,
+        max_score: 300,
       },
     ],
   },
