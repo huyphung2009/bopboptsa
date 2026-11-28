@@ -14,6 +14,7 @@ import {
   FileUp,
   FolderOpen,
   KeyRound,
+  Layers,
   Lock,
   Plus,
   RefreshCw,
@@ -45,6 +46,7 @@ import { BenchmarkAdminTab } from './BenchmarkAdminTab';
 import { CloudBackdrop } from './CloudBackdrop';
 import { Logo } from './Logo';
 import { MathText } from './MathText';
+import { MergeExamsModal } from './MergeExamsModal';
 import { QuestionEditorCard } from './QuestionEditorCard';
 
 interface AdminPageProps {
@@ -145,6 +147,12 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   const [fromFallback, setFromFallback] = useState(false);
   const [deleteTarget, setDeleteTarget] = useState<Exam | null>(null);
   const [deleting, setDeleting] = useState(false);
+  const [selectedExamIds, setSelectedExamIds] = useState<string[]>([]);
+  const [mergeModalOpen, setMergeModalOpen] = useState(false);
+  const [repoBanner, setRepoBanner] = useState<{
+    text: string;
+    mergedExam?: Exam;
+  } | null>(null);
 
   // Visual Editor state
   const [editingId, setEditingId] = useState<string | undefined>(undefined);
@@ -781,7 +789,26 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                 </p>
               </div>
 
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
+                {selectedExamIds.length >= 2 && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => setMergeModalOpen(true)}
+                      className="btn btn-crimson btn-sm"
+                    >
+                      <Layers className="w-3.5 h-3.5" />
+                      Gộp {selectedExamIds.length} đề đã chọn
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setSelectedExamIds([])}
+                      className="btn btn-pill btn-sm"
+                    >
+                      Bỏ chọn
+                    </button>
+                  </>
+                )}
                 <button
                   type="button"
                   onClick={loadRepo}
@@ -802,6 +829,29 @@ export const AdminPage: React.FC<AdminPageProps> = ({
               </div>
             </div>
 
+            {repoBanner && (
+              <div className="rounded-2xl border border-emerald-200 dark:border-emerald-900 bg-emerald-50 dark:bg-emerald-950/40 p-3.5 text-xs sm:text-sm font-medium text-emerald-800 dark:text-emerald-300 flex flex-wrap items-center justify-between gap-2.5">
+                <div className="flex items-center gap-2.5 min-w-0 flex-1">
+                  <CheckCircle2 className="w-4 h-4 shrink-0" />
+                  <span>{repoBanner.text}</span>
+                </div>
+                {repoBanner.mergedExam && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const target = repoBanner.mergedExam;
+                      setRepoBanner(null);
+                      if (target) handleEditExam(target);
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600 hover:bg-emerald-700 px-3 py-1.5 text-xs font-semibold text-white transition-colors shrink-0 cursor-pointer"
+                  >
+                    <Edit3 className="w-3.5 h-3.5" />
+                    Mở chỉnh sửa đề vừa gộp
+                  </button>
+                )}
+              </div>
+            )}
+
             {fromFallback && (
               <div className="rounded-2xl border border-amber-200 dark:border-amber-900 bg-amber-50/80 dark:bg-amber-950/30 px-4 py-3 text-xs text-amber-800 dark:text-amber-300">
                 Bảng <code>exams</code> trên Supabase đang trống — đang hiển thị đề mẫu mặc định. Bạn có thể bấm <strong>Sửa đề</strong> để tùy chỉnh và lưu thành đề mới trên Supabase.
@@ -811,39 +861,59 @@ export const AdminPage: React.FC<AdminPageProps> = ({
             <div className="space-y-3">
               {repoExams.map((exam) => {
                 const typeMeta = getExamTypeMeta(normalizeExamType(exam.exam_type));
+                const isSelected = selectedExamIds.includes(exam.id);
                 return (
                   <div
                     key={exam.id}
-                    className="lift-card glass-card rounded-[22px] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+                    className={`lift-card glass-card rounded-[22px] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-colors ${
+                      isSelected
+                        ? 'border-crimson/60 bg-[#ffeff1]/50 dark:bg-[#dc263e]/15'
+                        : ''
+                    }`}
                   >
-                    <div className="min-w-0 space-y-1.5">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <span
-                          className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${typeMeta.badgeClass}`}
-                        >
-                          {typeMeta.shortLabel}
-                        </span>
-                        <span className="rounded-full border border-[var(--line)] bg-white/80 dark:bg-[#241219] px-2.5 py-0.5 text-[11px] font-medium text-[#5e4249] dark:text-[#ebc9cf]">
-                          {exam.section || 'Tổng hợp'}
-                        </span>
-                        {exam.is_sample && (
-                          <span className="rounded-full bg-amber-100 dark:bg-amber-950/60 px-2.5 py-0.5 text-[11px] font-medium text-amber-800 dark:text-amber-300">
-                            Đề mẫu
+                    <div className="flex items-start gap-3.5 min-w-0">
+                      <input
+                        type="checkbox"
+                        checked={isSelected}
+                        onChange={() => {
+                          setSelectedExamIds((prev) =>
+                            prev.includes(exam.id)
+                              ? prev.filter((id) => id !== exam.id)
+                              : [...prev, exam.id]
+                          );
+                        }}
+                        aria-label={`Chọn đề ${exam.title} để gộp`}
+                        className="mt-1 h-4 w-4 shrink-0 rounded border-crimson text-crimson focus:ring-crimson cursor-pointer"
+                      />
+                      <div className="min-w-0 space-y-1.5">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <span
+                            className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold ${typeMeta.badgeClass}`}
+                          >
+                            {typeMeta.shortLabel}
                           </span>
-                        )}
-                      </div>
-                      <h3 className="text-sm sm:text-base font-medium text-[#2a161b] dark:text-white truncate">
-                        {exam.title}
-                      </h3>
-                      <div className="flex items-center gap-4 text-xs text-[#876870] dark:text-[#c49ba3] font-mono">
-                        <span className="inline-flex items-center gap-1">
-                          <FileText className="w-3.5 h-3.5 text-crimson" />
-                          {exam.questions.length} câu hỏi
-                        </span>
-                        <span className="inline-flex items-center gap-1">
-                          <Clock className="w-3.5 h-3.5 text-crimson" />
-                          {exam.duration_minutes} phút
-                        </span>
+                          <span className="rounded-full border border-[var(--line)] bg-white/80 dark:bg-[#241219] px-2.5 py-0.5 text-[11px] font-medium text-[#5e4249] dark:text-[#ebc9cf]">
+                            {exam.section || 'Tổng hợp'}
+                          </span>
+                          {exam.is_sample && (
+                            <span className="rounded-full bg-amber-100 dark:bg-amber-950/60 px-2.5 py-0.5 text-[11px] font-medium text-amber-800 dark:text-amber-300">
+                              Đề mẫu
+                            </span>
+                          )}
+                        </div>
+                        <h3 className="text-sm sm:text-base font-medium text-[#2a161b] dark:text-white truncate">
+                          {exam.title}
+                        </h3>
+                        <div className="flex items-center gap-4 text-xs text-[#876870] dark:text-[#c49ba3] font-mono">
+                          <span className="inline-flex items-center gap-1">
+                            <FileText className="w-3.5 h-3.5 text-crimson" />
+                            {exam.questions.length} câu hỏi
+                          </span>
+                          <span className="inline-flex items-center gap-1">
+                            <Clock className="w-3.5 h-3.5 text-crimson" />
+                            {exam.duration_minutes} phút
+                          </span>
+                        </div>
                       </div>
                     </div>
 
@@ -1790,6 +1860,23 @@ export const AdminPage: React.FC<AdminPageProps> = ({
           </div>
         </div>
       )}
+      <MergeExamsModal
+        isOpen={mergeModalOpen}
+        initialExams={selectedExamIds
+          .map((id) => repoExams.find((e) => e.id === id))
+          .filter((e): e is Exam => Boolean(e))}
+        onClose={() => setMergeModalOpen(false)}
+        onMerged={(createdExam) => {
+          setMergeModalOpen(false);
+          setSelectedExamIds([]);
+          setRepoBanner({
+            text: `Đã gộp thành công đề "${createdExam.title}" (${createdExam.questions.length} câu, ${createdExam.duration_minutes} phút)!`,
+            mergedExam: createdExam,
+          });
+          void loadRepo();
+          onExamCreated();
+        }}
+      />
     </div>
   );
 };

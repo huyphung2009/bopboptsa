@@ -18,6 +18,7 @@ export interface Passage {
   id: string;
   title: string;
   section?: string;
+  sectionId?: string;
   content: string;
   images?: string[];
 }
