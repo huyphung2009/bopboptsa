@@ -242,10 +242,12 @@ export function gradeExam(
 
     const sectionMaxScore =
       sec.max_score ??
-      matchedFmtSec?.max_score ??
-      (maxScore > 0
-        ? Math.round((secMax / maxScore) * format.totalMaxScore * 100) / 100
-        : format.totalMaxScore);
+      (activeSections.length === 1 && !targetSectionId
+        ? format.totalMaxScore
+        : matchedFmtSec?.max_score ??
+          (maxScore > 0
+            ? Math.round((secMax / maxScore) * format.totalMaxScore * 100) / 100
+            : format.totalMaxScore));
 
     const scaledScore =
       secMax > 0
@@ -310,6 +312,34 @@ export function gradeExam(
     answers,
     submittedAt: new Date().toISOString(),
   };
+}
+
+export function getExamMaxScale(
+  exam?: Pick<Exam, 'exam_type' | 'sections'> | null
+): number {
+  if (!exam) return 100;
+  const examType = normalizeExamType(exam.exam_type);
+  const format = getExamFormat(examType);
+  if (Array.isArray(exam.sections) && exam.sections.length > 0) {
+    const hasCustomMax = exam.sections.some(
+      (s) => typeof s.max_score === 'number' && s.max_score > 0
+    );
+    if (hasCustomMax) {
+      return (
+        Math.round(
+          exam.sections.reduce((sum, s) => sum + (Number(s.max_score) || 0), 0) *
+            100
+        ) / 100
+      );
+    }
+  }
+  return format.totalMaxScore;
+}
+
+export function scaleScoreFrom100(score100: number, maxScale: number): number {
+  const safe = Math.max(0, Number(score100) || 0);
+  if (maxScale === 100) return Math.round(safe * 100) / 100;
+  return Math.round((safe / 100) * maxScale * 100) / 100;
 }
 
 export function formatDuration(seconds: number): string {

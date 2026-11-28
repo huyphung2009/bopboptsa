@@ -3,6 +3,8 @@ import { Activity, Minus, TrendingDown, TrendingUp } from 'lucide-react';
 import React, { useEffect, useMemo, useRef } from 'react';
 import { isValidAttempt } from '../lib/achievementService';
 import type { AttemptRecord, Exam } from '../types/exam';
+import { getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
+import { getExamMaxScale, scaleScoreFrom100 } from '../utils/scoring';
 
 interface ProgressChartCardProps {
   attempts: AttemptRecord[];
@@ -50,10 +52,10 @@ export const ProgressChartCard: React.FC<ProgressChartCardProps> = ({
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const chartInstanceRef = useRef<Chart | null>(null);
 
-  const examTitleMap = useMemo(() => {
-    const map: Record<string, string> = {};
+  const examMap = useMemo(() => {
+    const map: Record<string, Exam> = {};
     for (const ex of exams) {
-      map[ex.id] = ex.title;
+      map[ex.id] = ex;
     }
     return map;
   }, [exams]);
@@ -77,11 +79,20 @@ export const ProgressChartCard: React.FC<ProgressChartCardProps> = ({
 
     return {
       points: chronological.map((a) => {
-        const examTitle = examTitleMap[a.exam_id] || 'Đề luyện thi Parabol';
+        const ex = examMap[a.exam_id];
+        const examTitle = ex?.title || 'Đề luyện thi Parabol';
+        const examType = normalizeExamType(a.exam_type ?? ex?.exam_type);
+        const examTypeLabel = getExamTypeMeta(examType).shortLabel;
+        const maxScale = getExamMaxScale(ex ?? { exam_type: examType });
+        const score100 = Number(Number(a.score ?? 0).toFixed(2));
+        const nativeScore = scaleScoreFrom100(score100, maxScale);
         return {
           label: `${formatShortDate(a.created_at)} · ${shortenTitle(examTitle, 11)}`,
           examTitle,
-          score: Number(Number(a.score ?? 0).toFixed(2)),
+          examTypeLabel,
+          maxScale,
+          nativeScore,
+          score: score100,
           timeSpentSeconds: Number(a.time_spent_seconds ?? 0),
           dateLabel: formatFullDateTime(a.created_at),
         };
@@ -89,7 +100,7 @@ export const ProgressChartCard: React.FC<ProgressChartCardProps> = ({
       avg10: Number(avg10.toFixed(1)),
       delta,
     };
-  }, [attempts, examTitleMap]);
+  }, [attempts, examMap]);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -162,11 +173,17 @@ export const ProgressChartCard: React.FC<ProgressChartCardProps> = ({
                 const idx = item.dataIndex;
                 const pt = chartData.points[idx];
                 if (!pt) return '';
-                return [
-                  `Điểm số: ${pt.score.toFixed(1)} / 100`,
-                  `Thời gian làm bài: ${formatDuration(pt.timeSpentSeconds)}`,
-                  `Ngày thi: ${pt.dateLabel}`,
+                const lines = [
+                  `Điểm ${pt.examTypeLabel}: ${pt.nativeScore.toFixed(2)} / ${pt.maxScale}`,
                 ];
+                if (pt.maxScale !== 100) {
+                  lines.push(`Tỷ lệ quy đổi: ${pt.score.toFixed(1)}% (/100)`);
+                }
+                lines.push(
+                  `Thời gian làm bài: ${formatDuration(pt.timeSpentSeconds)}`,
+                  `Ngày thi: ${pt.dateLabel}`
+                );
+                return lines;
               },
             },
           },

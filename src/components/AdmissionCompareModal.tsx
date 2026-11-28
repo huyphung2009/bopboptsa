@@ -19,6 +19,7 @@ import { fetchUserAttempts } from '../lib/examService';
 import type { TargetGoalPayload, UserProfile } from '../lib/profileService';
 import type { AttemptRecord, Exam } from '../types/exam';
 import { normalizeExamType } from '../utils/examTypes';
+import { scaleScoreFrom100 } from '../utils/scoring';
 
 interface AdmissionCompareModalProps {
   isOpen: boolean;
@@ -191,7 +192,10 @@ export const AdmissionCompareModal: React.FC<AdmissionCompareModalProps> = ({
         .slice(0, 3);
 
       if (matched.length > 0) {
-        const sum = matched.reduce((acc, item) => acc + Number(item.score ?? 0), 0);
+        const sum = matched.reduce(
+          (acc, item) => acc + scaleScoreFrom100(Number(item.score ?? 0), cfg.maxScale),
+          0
+        );
         avgs[cfg.key] = {
           avg: Number((sum / matched.length).toFixed(2)),
           count: matched.length,

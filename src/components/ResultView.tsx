@@ -231,10 +231,10 @@ export const ResultView: React.FC<ResultViewProps> = ({
               <div className="flex items-center gap-6 rounded-2xl border border-[var(--line)] bg-[#fff6f7]/90 dark:bg-[#241219]/85 px-6 py-4">
                 <div>
                   <div className="text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3]">
-                    Điểm (/100)
+                    Điểm {result.examType} (/{result.displayMaxScore})
                   </div>
                   <div className="text-3xl sm:text-4xl font-bold font-mono text-crimson dark:text-[#fbbac3] mt-0.5">
-                    {result.score100.toFixed(2)}
+                    {result.displayScore.toFixed(2)}
                   </div>
                 </div>
                 <div className="h-12 w-px bg-[var(--line)]" />
@@ -298,7 +298,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
                           <span className="text-xs font-normal text-[#876870]">câu</span>
                         </span>
                         <span className="text-xs font-mono font-semibold text-crimson dark:text-[#fbbac3]">
-                          {sec.rawScore}/{sec.maxScore} đ
+                          {sec.scaledScore.toFixed(2)}/{sec.sectionMaxScore} đ
                         </span>
                       </div>
                       <div className="h-1.5 w-full rounded-full bg-[#ffeff1] dark:bg-[#190c11] overflow-hidden">

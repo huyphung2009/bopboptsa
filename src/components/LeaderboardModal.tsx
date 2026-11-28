@@ -17,7 +17,12 @@ import {
   type UserProfile,
 } from '../lib/profileService';
 import type { AttemptRecord, Exam } from '../types/exam';
-import { formatDuration, getExamMinValidSeconds } from '../utils/scoring';
+import {
+  formatDuration,
+  getExamMaxScale,
+  getExamMinValidSeconds,
+  scaleScoreFrom100,
+} from '../utils/scoring';
 import { RankBadge } from './RankBadge';
 
 interface LeaderboardModalProps {
@@ -211,6 +216,10 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
     () => getExamMinValidSeconds(selectedExam),
     [selectedExam]
   );
+  const examMaxScale = useMemo(
+    () => getExamMaxScale(selectedExam),
+    [selectedExam]
+  );
 
   const rankedExamAttempts = useMemo(() => {
     const clean = attempts.filter(
@@ -277,7 +286,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
     name: a.student_name || 'Thí sinh ẩn danh',
     avatarUrl: a.avatar_url,
     xp: a.user_id && profilesMap[a.user_id] ? profilesMap[a.user_id].xp ?? 0 : 0,
-    primaryMetric: `${Number(a.score ?? 0).toFixed(2)} đ`,
+    primaryMetric: `${scaleScoreFrom100(Number(a.score ?? 0), examMaxScale).toFixed(2)}/${examMaxScale}`,
     secondaryMetric: `${a.correct_count ?? '-'}/${a.total_questions ?? '-'} · ${
       a.time_spent_seconds !== undefined && a.time_spent_seconds !== null
         ? formatDuration(a.time_spent_seconds)
@@ -495,7 +504,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
                       <tr className="border-b border-[var(--line)] bg-[#fff6f7] dark:bg-[#241219] text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3]">
                         <th className="py-2.5 px-3">Hạng</th>
                         <th className="py-2.5 px-3">Thí sinh &amp; Cấp bậc</th>
-                        <th className="py-2.5 px-3 text-right">Điểm (/100)</th>
+                        <th className="py-2.5 px-3 text-right">Điểm (/{examMaxScale})</th>
                         <th className="py-2.5 px-3 text-right">Đúng</th>
                         <th className="py-2.5 px-3 text-right">Thời gian</th>
                       </tr>
@@ -551,7 +560,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
                               </div>
                             </td>
                             <td className="py-2.5 px-3 text-right font-bold font-mono text-crimson dark:text-[#fbbac3]">
-                              {Number(item.score).toFixed(2)}
+                              {scaleScoreFrom100(Number(item.score ?? 0), examMaxScale).toFixed(2)}
                             </td>
                             <td className="py-2.5 px-3 text-right text-xs font-mono text-[#876870] dark:text-[#c49ba3]">
                               {item.correct_count ?? '-'}/{item.total_questions ?? '-'}

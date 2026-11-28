@@ -11,8 +11,8 @@ import {
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { fetchExamAttemptsForAnalytics } from '../lib/examService';
 import type { AttemptRecord, Exam } from '../types/exam';
-import { normalizeExamType } from '../utils/examTypes';
-import { formatDuration } from '../utils/scoring';
+import { getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
+import { formatDuration, getExamMaxScale, scaleScoreFrom100 } from '../utils/scoring';
 
 interface ExamAnalyticsTabProps {
   exams: Exam[];
@@ -66,6 +66,20 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     () => exams.find((e) => e.id === selectedExamId) ?? exams[0] ?? null,
     [exams, selectedExamId]
   );
+
+  const examMaxScale = useMemo(
+    () => getExamMaxScale(selectedExam),
+    [selectedExam]
+  );
+  const examTypeLabel = useMemo(
+    () => getExamTypeMeta(normalizeExamType(selectedExam?.exam_type)).shortLabel,
+    [selectedExam]
+  );
+  const coarseStep =
+    examMaxScale === 1200 ? 100 : examMaxScale === 150 ? 15 : examMaxScale === 10 ? 1 : 10;
+  const fineStep =
+    examMaxScale === 1200 ? 50 : examMaxScale === 150 ? 10 : examMaxScale === 10 ? 0.5 : 5;
+  const effectiveBinStep = binStep === 10 ? coarseStep : fineStep;
 
   const loadAttempts = useCallback(async () => {
     if (!selectedExam?.id) return;
@@ -148,7 +162,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     }
 
     const scores = filteredAttempts
-      .map((a) => Number(a.score ?? 0))
+      .map((a) => scaleScoreFrom100(Number(a.score ?? 0), examMaxScale))
       .sort((a, b) => a - b);
     const sum = scores.reduce((acc, s) => acc + s, 0);
     const mean = sum / scores.length;
@@ -166,14 +180,14 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
       min: Number(scores[0].toFixed(2)),
       p90: Number(computePercentile(scores, 90).toFixed(2)),
     };
-  }, [filteredAttempts]);
+  }, [filteredAttempts, examMaxScale]);
 
   // Histogram bins
   const histogram = useMemo(() => {
-    const binCount = 100 / binStep;
+    const binCount = Math.max(1, Math.round(examMaxScale / effectiveBinStep));
     const bins = Array.from({ length: binCount }, (_, i) => {
-      const start = i * binStep;
-      const end = (i + 1) * binStep;
+      const start = Math.round(i * effectiveBinStep * 10) / 10;
+      const end = Math.round((i + 1) * effectiveBinStep * 10) / 10;
       return {
         label: `${start}–${end}`,
         count: 0,
@@ -181,14 +195,19 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     });
 
     for (const a of filteredAttempts) {
-      const score = Math.min(100, Math.max(0, Number(a.score ?? 0)));
+      const score = Math.min(
+        examMaxScale,
+        Math.max(0, scaleScoreFrom100(Number(a.score ?? 0), examMaxScale))
+      );
       const idx =
-        score === 100 ? binCount - 1 : Math.floor(score / binStep);
+        score >= examMaxScale
+          ? binCount - 1
+          : Math.floor(score / effectiveBinStep);
       if (bins[idx]) bins[idx].count += 1;
     }
 
     return bins;
-  }, [filteredAttempts, binStep]);
+  }, [filteredAttempts, examMaxScale, effectiveBinStep]);
 
   // Render Bar Chart with Chart.js
   useEffect(() => {
@@ -480,7 +499,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h3 className="text-sm font-bold text-[#2a161b]">
-              Biểu đồ Phổ điểm (Thang 100)
+              Biểu đồ Phổ điểm {examTypeLabel} (Thang {examMaxScale})
             </h3>
             <p className="text-xs text-[#876870]">
               Rê chuột vào từng cột để xem khoảng điểm, số lượng thí sinh và tỷ lệ %
@@ -497,7 +516,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
                   : 'text-[#876870] hover:text-crimson'
               }`}
             >
-              Bước 10 điểm
+              Bước {coarseStep} điểm
             </button>
             <button
               type="button"
@@ -508,7 +527,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
                   : 'text-[#876870] hover:text-crimson'
               }`}
             >
-              Bước 5 điểm
+              Bước {fineStep} điểm
             </button>
           </div>
         </div>
@@ -576,7 +595,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
               <tr>
                 <th className="px-4 py-3 font-semibold">Hạng</th>
                 <th className="px-4 py-3 font-semibold">Thí sinh</th>
-                <th className="px-4 py-3 font-semibold">Điểm</th>
+                <th className="px-4 py-3 font-semibold">Điểm (/{examMaxScale})</th>
                 <th className="px-4 py-3 font-semibold">Số câu đúng</th>
                 <th className="px-4 py-3 font-semibold">Thời gian làm</th>
                 <th className="px-4 py-3 font-semibold">Thời điểm nộp</th>
@@ -612,7 +631,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
                         )}
                       </td>
                       <td className="px-4 py-3 font-mono font-bold text-[#2a161b]">
-                        {Number(a.score ?? 0).toFixed(2)}
+                        {scaleScoreFrom100(Number(a.score ?? 0), examMaxScale).toFixed(2)}
                         {isTsaExam && totalQ > 0 && (
                           <span className="ml-1.5 text-[10.5px] font-normal text-[#876870]">
                             (Thô: {a.correct_count ?? 0}/{totalQ})
