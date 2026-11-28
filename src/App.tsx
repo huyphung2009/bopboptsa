@@ -338,6 +338,7 @@ export function App() {
           exams={exams}
           user={user}
           profile={profile}
+          isAdmin={isAdmin}
           isSuperAdmin={isSuperAdmin}
           onBackHome={() => setView('home')}
           onRequireAuth={(notice) => {

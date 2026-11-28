@@ -49,6 +49,7 @@ export const BountyDetailModal: React.FC<BountyDetailModalProps> = ({
   const [draft, setDraft] = useState('');
   const [showPreview, setShowPreview] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [pendingNotice, setPendingNotice] = useState<string | null>(null);
 
   const loadSolutions = useCallback(async () => {
     if (!item) return;
@@ -63,6 +64,7 @@ export const BountyDetailModal: React.FC<BountyDetailModalProps> = ({
     if (!item) return;
     setDraft('');
     setShowPreview(false);
+    setPendingNotice(null);
     void loadSolutions();
   }, [item, loadSolutions]);
 
@@ -93,6 +95,9 @@ export const BountyDetailModal: React.FC<BountyDetailModalProps> = ({
     setDraft('');
     setShowPreview(false);
     setSubmitting(false);
+    setPendingNotice(
+      'Đã gửi lời giải! Đang chờ QTV duyệt để công khai và cộng +200 XP'
+    );
     await loadSolutions();
     onSolutionChanged();
   };
@@ -253,6 +258,12 @@ export const BountyDetailModal: React.FC<BountyDetailModalProps> = ({
                 </div>
               )}
             </div>
+
+            {pendingNotice && (
+              <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs font-semibold text-emerald-800">
+                {pendingNotice}
+              </div>
+            )}
 
             <div className="flex justify-end">
               <button

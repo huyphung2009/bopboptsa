@@ -1,5 +1,6 @@
 import type { Exam, Question, UserAnswers } from '../types/exam';
 import { gradeQuestion } from '../utils/scoring';
+import { awardExamXp } from './profileService';
 import { supabase } from './supabase';
 
 export interface QuestionStatRecord {
@@ -8,6 +9,13 @@ export interface QuestionStatRecord {
   total_attempts: number;
   wrong_attempts: number;
   is_bounty_pinned: boolean;
+  updated_at?: string;
+}
+
+export interface BountyApprovedRecord {
+  question_id: string;
+  exam_id: string;
+  status: 'approved' | 'hidden';
   updated_at?: string;
 }
 
@@ -31,10 +39,12 @@ export interface BountySolutionRecord {
   content: string;
   upvotes_count: number;
   is_pinned: boolean;
+  status?: 'pending' | 'approved' | 'rejected';
   created_at: string;
 }
 
 const LOCAL_STATS_KEY = 'parabol_question_stats_v1';
+const LOCAL_APPROVED_KEY = 'parabol_bounty_approved_v1';
 const LOCAL_SOLUTIONS_KEY = 'parabol_bounty_solutions_v1';
 const LOCAL_VOTES_KEY = 'parabol_bounty_votes_v1';
 
@@ -50,6 +60,23 @@ function readLocalStats(): Record<string, QuestionStatRecord> {
 function writeLocalStats(map: Record<string, QuestionStatRecord>): void {
   try {
     localStorage.setItem(LOCAL_STATS_KEY, JSON.stringify(map));
+  } catch {
+    // ignore
+  }
+}
+
+function readLocalApproved(): Record<string, BountyApprovedRecord> {
+  try {
+    const raw = localStorage.getItem(LOCAL_APPROVED_KEY);
+    return raw ? (JSON.parse(raw) as Record<string, BountyApprovedRecord>) : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeLocalApproved(map: Record<string, BountyApprovedRecord>): void {
+  try {
+    localStorage.setItem(LOCAL_APPROVED_KEY, JSON.stringify(map));
   } catch {
     // ignore
   }
@@ -106,7 +133,6 @@ export async function recordQuestionStats(params: {
   const localMap = readLocalStats();
   const questionIds = targetQuestions.map((q) => q.id);
 
-  // Fetch existing stats from Supabase if available
   let remoteMap: Record<string, QuestionStatRecord> = {};
   try {
     const { data, error } = await supabase
@@ -119,7 +145,7 @@ export async function recordQuestionStats(params: {
       }
     }
   } catch {
-    // fallback to local
+    // fallback
   }
 
   const upsertRows: QuestionStatRecord[] = targetQuestions.map((q) => {
@@ -145,24 +171,33 @@ export async function recordQuestionStats(params: {
       .from('question_stats')
       .upsert(upsertRows, { onConflict: 'question_id' });
   } catch {
-    // non-fatal
+    // ignore
   }
 }
 
-export async function fetchBountyQuestions(
-  exams: Exam[]
-): Promise<BountyQuestionItem[]> {
+export async function fetchBountyModerationLists(exams: Exam[]): Promise<{
+  approvedItems: BountyQuestionItem[];
+  pendingItems: BountyQuestionItem[];
+}> {
   const statsMap: Record<string, QuestionStatRecord> = { ...readLocalStats() };
+  const approvedMap: Record<string, BountyApprovedRecord> = {
+    ...readLocalApproved(),
+  };
   const solutionCounts: Record<string, number> = {};
 
   for (const sol of readLocalSolutions()) {
-    solutionCounts[sol.question_id] = (solutionCounts[sol.question_id] ?? 0) + 1;
+    if (sol.status === 'approved') {
+      solutionCounts[sol.question_id] = (solutionCounts[sol.question_id] ?? 0) + 1;
+    }
   }
 
   try {
-    const [statsRes, solsRes] = await Promise.all([
+    const [statsRes, approvedRes, solsRes] = await Promise.all([
       supabase.from('question_stats').select('*'),
-      supabase.from('bounty_solutions').select('question_id'),
+      supabase.from('bounty_approved_questions').select('*'),
+      supabase
+        .from('bounty_solutions')
+        .select('question_id, status'),
     ]);
 
     if (!statsRes.error && statsRes.data) {
@@ -170,10 +205,17 @@ export async function fetchBountyQuestions(
         statsMap[row.question_id] = row;
       }
     }
+    if (!approvedRes.error && approvedRes.data) {
+      for (const row of approvedRes.data as BountyApprovedRecord[]) {
+        approvedMap[row.question_id] = row;
+      }
+    }
     if (!solsRes.error && solsRes.data) {
       const remoteCounts: Record<string, number> = {};
-      for (const row of solsRes.data as { question_id: string }[]) {
-        remoteCounts[row.question_id] = (remoteCounts[row.question_id] ?? 0) + 1;
+      for (const row of solsRes.data as { question_id: string; status?: string }[]) {
+        if (!row.status || row.status === 'approved') {
+          remoteCounts[row.question_id] = (remoteCounts[row.question_id] ?? 0) + 1;
+        }
       }
       Object.assign(solutionCounts, remoteCounts);
     }
@@ -181,36 +223,95 @@ export async function fetchBountyQuestions(
     // use local fallback
   }
 
-  const items: BountyQuestionItem[] = [];
+  const approvedItems: BountyQuestionItem[] = [];
+  const pendingItems: BountyQuestionItem[] = [];
 
   for (const exam of exams) {
     for (const q of exam.questions) {
       const stat = statsMap[q.id];
+      const mod = approvedMap[q.id];
       const total = Number(stat?.total_attempts ?? 0);
       const wrong = Number(stat?.wrong_attempts ?? 0);
       const isPinned = Boolean(stat?.is_bounty_pinned);
       const wrongRate = total > 0 ? Math.round((wrong / total) * 100) : 0;
-
       const qualifiesAuto = total >= 5 && wrong / total >= 0.7;
-      if (qualifiesAuto || isPinned) {
-        items.push({
-          question: q,
-          examId: exam.id,
-          examTitle: exam.title,
-          totalAttempts: total,
-          wrongAttempts: wrong,
-          wrongRate: isPinned && total === 0 ? 75 : wrongRate,
-          isPinned,
-          solutionsCount: solutionCounts[q.id] ?? 0,
-        });
+
+      const baseItem: BountyQuestionItem = {
+        question: q,
+        examId: exam.id,
+        examTitle: exam.title,
+        totalAttempts: total,
+        wrongAttempts: wrong,
+        wrongRate: (isPinned || mod?.status === 'approved') && total === 0 ? 75 : wrongRate,
+        isPinned,
+        solutionsCount: solutionCounts[q.id] ?? 0,
+      };
+
+      if (mod?.status === 'hidden') {
+        continue;
+      }
+
+      if (mod?.status === 'approved' || isPinned) {
+        approvedItems.push(baseItem);
+      } else if (qualifiesAuto) {
+        pendingItems.push(baseItem);
       }
     }
   }
 
-  return items.sort((a, b) => {
+  approvedItems.sort((a, b) => {
     if (a.isPinned !== b.isPinned) return a.isPinned ? -1 : 1;
     return b.wrongRate - a.wrongRate;
   });
+  pendingItems.sort((a, b) => b.wrongRate - a.wrongRate);
+
+  return { approvedItems, pendingItems };
+}
+
+export async function fetchBountyQuestions(
+  exams: Exam[]
+): Promise<BountyQuestionItem[]> {
+  const { approvedItems } = await fetchBountyModerationLists(exams);
+  return approvedItems;
+}
+
+export async function setBountyQuestionModerationStatus(params: {
+  questionId: string;
+  examId: string;
+  status: 'approved' | 'hidden';
+}): Promise<void> {
+  const localApproved = readLocalApproved();
+  const row: BountyApprovedRecord = {
+    question_id: params.questionId,
+    exam_id: params.examId,
+    status: params.status,
+    updated_at: new Date().toISOString(),
+  };
+  localApproved[params.questionId] = row;
+  writeLocalApproved(localApproved);
+
+  if (params.status === 'hidden') {
+    const localStats = readLocalStats();
+    if (localStats[params.questionId]) {
+      localStats[params.questionId].is_bounty_pinned = false;
+      writeLocalStats(localStats);
+    }
+  }
+
+  try {
+    await supabase
+      .from('bounty_approved_questions')
+      .upsert([row], { onConflict: 'question_id' });
+
+    if (params.status === 'hidden') {
+      await supabase
+        .from('question_stats')
+        .update({ is_bounty_pinned: false })
+        .eq('question_id', params.questionId);
+    }
+  } catch {
+    // ignore
+  }
 }
 
 export async function toggleBountyPinQuestion(params: {
@@ -231,6 +332,14 @@ export async function toggleBountyPinQuestion(params: {
   localMap[params.questionId] = updated;
   writeLocalStats(localMap);
 
+  if (params.pinned) {
+    await setBountyQuestionModerationStatus({
+      questionId: params.questionId,
+      examId: params.examId,
+      status: 'approved',
+    });
+  }
+
   try {
     await supabase
       .from('question_stats')
@@ -248,7 +357,7 @@ export async function fetchBountySolutions(
   votedSolutionIds: Set<string>;
 }> {
   const localSolutions = readLocalSolutions().filter(
-    (s) => s.question_id === questionId
+    (s) => s.question_id === questionId && s.status === 'approved'
   );
   const localVotes = readLocalVotes();
   const votedSet = new Set<string>(
@@ -265,7 +374,9 @@ export async function fetchBountySolutions(
       .order('created_at', { ascending: true });
 
     if (!error && data) {
-      const solutions = data as BountySolutionRecord[];
+      const solutions = (data as BountySolutionRecord[]).filter(
+        (s) => !s.status || s.status === 'approved'
+      );
       if (currentUserId && solutions.length > 0) {
         const solIds = solutions.map((s) => s.id);
         const { data: votesData } = await supabase
@@ -293,6 +404,77 @@ export async function fetchBountySolutions(
   return { solutions: localSolutions, votedSolutionIds: votedSet };
 }
 
+export async function fetchPendingBountySolutions(): Promise<BountySolutionRecord[]> {
+  const localPending = readLocalSolutions().filter((s) => s.status === 'pending');
+
+  try {
+    const { data, error } = await supabase
+      .from('bounty_solutions')
+      .select('*')
+      .eq('status', 'pending')
+      .order('created_at', { ascending: false });
+
+    if (!error && data) {
+      const merged = new Map<string, BountySolutionRecord>();
+      for (const row of data as BountySolutionRecord[]) merged.set(row.id, row);
+      for (const row of localPending) {
+        if (!merged.has(row.id)) merged.set(row.id, row);
+      }
+      return Array.from(merged.values());
+    }
+  } catch {
+    // fallback
+  }
+
+  return localPending;
+}
+
+export async function moderateBountySolution(params: {
+  solution: BountySolutionRecord;
+  action: 'approve' | 'reject';
+}): Promise<void> {
+  const nextStatus = params.action === 'approve' ? 'approved' : 'rejected';
+
+  const local = readLocalSolutions().map((s) =>
+    s.id === params.solution.id ? { ...s, status: nextStatus as 'approved' | 'rejected' } : s
+  );
+  writeLocalSolutions(local);
+
+  try {
+    await supabase
+      .from('bounty_solutions')
+      .update({ status: nextStatus })
+      .eq('id', params.solution.id);
+  } catch {
+    // ignore
+  }
+
+  if (params.action === 'approve' && params.solution.user_id) {
+    // Award +200 XP to author
+    await awardExamXp({
+      userId: params.solution.user_id,
+      earnedXp: 200,
+      fullName: params.solution.author_name,
+    });
+
+    // Unlock "Thợ Săn Câu Khó" title/achievement
+    try {
+      await supabase.from('user_achievements').upsert(
+        [
+          {
+            user_id: params.solution.user_id,
+            achievement_id: 'bounty_hunter',
+            unlocked_at: new Date().toISOString(),
+          },
+        ],
+        { onConflict: 'user_id,achievement_id' }
+      );
+    } catch {
+      // ignore
+    }
+  }
+}
+
 export async function fetchTopCommunitySolutionsMap(
   questionIds: string[]
 ): Promise<Record<string, BountySolutionRecord>> {
@@ -301,6 +483,7 @@ export async function fetchTopCommunitySolutionsMap(
 
   for (const sol of readLocalSolutions()) {
     if (!questionIds.includes(sol.question_id)) continue;
+    if (sol.status && sol.status !== 'approved') continue;
     const cur = result[sol.question_id];
     if (
       !cur ||
@@ -321,6 +504,7 @@ export async function fetchTopCommunitySolutionsMap(
 
     if (!error && data) {
       for (const sol of data as BountySolutionRecord[]) {
+        if (sol.status && sol.status !== 'approved') continue;
         if (!result[sol.question_id]) {
           result[sol.question_id] = sol;
         }
@@ -349,6 +533,7 @@ export async function submitBountySolution(params: {
     content: params.content,
     upvotes_count: 0,
     is_pinned: false,
+    status: 'pending',
     created_at: new Date().toISOString(),
   };
 
@@ -364,6 +549,7 @@ export async function submitBountySolution(params: {
           content: params.content,
           upvotes_count: 0,
           is_pinned: false,
+          status: 'pending',
         },
       ])
       .select()
@@ -390,7 +576,6 @@ export async function toggleBountyVote(params: {
   const nextVoted = !currentlyVoted;
   const nextCount = Math.max(0, solution.upvotes_count + (nextVoted ? 1 : -1));
 
-  // Update local fallback
   const votesMap = readLocalVotes();
   const userVotes = new Set(votesMap[userId] ?? []);
   if (nextVoted) userVotes.add(solution.id);
