@@ -11,6 +11,30 @@ import type {
 import { resolveExamSections } from './examSections';
 import { normalizeExamType } from './examTypes';
 
+export function getExamTotalDurationSeconds(
+  exam?: Pick<Exam, 'duration_minutes' | 'sections'> | null
+): number {
+  if (!exam) return 0;
+  const directMinutes = Number(exam.duration_minutes);
+  if (Number.isFinite(directMinutes) && directMinutes > 0) {
+    return directMinutes * 60;
+  }
+  if (Array.isArray(exam.sections) && exam.sections.length > 0) {
+    const sectionMinutes = exam.sections.reduce(
+      (sum, s) => sum + Math.max(0, Number(s.duration_minutes) || 0),
+      0
+    );
+    if (sectionMinutes > 0) return sectionMinutes * 60;
+  }
+  return 0;
+}
+
+export function getExamMinValidSeconds(
+  exam?: Pick<Exam, 'duration_minutes' | 'sections'> | null
+): number {
+  return getExamTotalDurationSeconds(exam) / 3;
+}
+
 function normalizeShortAnswer(val: string): string {
   return val
     .trim()

@@ -17,7 +17,7 @@ import {
   type UserProfile,
 } from '../lib/profileService';
 import type { AttemptRecord, Exam } from '../types/exam';
-import { formatDuration } from '../utils/scoring';
+import { formatDuration, getExamMinValidSeconds } from '../utils/scoring';
 import { RankBadge } from './RankBadge';
 
 interface LeaderboardModalProps {
@@ -202,13 +202,24 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
     }
   }, [isOpen, activeTab, selectedExamId, refreshKey, loadXpData, loadExamData]);
 
+  const selectedExam = useMemo(
+    () => exams.find((e) => e.id === selectedExamId) ?? null,
+    [exams, selectedExamId]
+  );
+
+  const minValidSec = useMemo(
+    () => getExamMinValidSeconds(selectedExam),
+    [selectedExam]
+  );
+
   const rankedExamAttempts = useMemo(() => {
     const clean = attempts.filter(
       (a) =>
         !a.is_flagged &&
         !a.is_cheating &&
         a.status !== 'violated' &&
-        (a.violation_count ?? 0) <= 3
+        (a.violation_count ?? 0) <= 3 &&
+        (minValidSec <= 0 || Number(a.time_spent_seconds ?? 0) >= minValidSec)
     );
 
     const bestByParticipant = new Map<string, AttemptRecord>();
@@ -244,7 +255,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
         (b.time_spent_seconds ?? Number.MAX_SAFE_INTEGER)
       );
     });
-  }, [attempts]);
+  }, [attempts, minValidSec]);
 
   if (!isOpen) return null;
 
@@ -370,6 +381,12 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
                   ))
                 )}
               </select>
+              {selectedExam && minValidSec > 0 && (
+                <p className="mt-1.5 px-1 text-[11px] text-[#876870] dark:text-[#c49ba3]">
+                  ℹ️ Chỉ xếp hạng bài làm có thời gian tối thiểu{' '}
+                  {Math.round(minValidSec / 60)} phút (≥ 1/3 thời lượng đề).
+                </p>
+              )}
             </div>
           )}
         </div>

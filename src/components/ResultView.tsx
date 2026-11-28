@@ -19,7 +19,7 @@ import {
 import type { Exam, ExamAttemptResult } from '../types/exam';
 import { analyzeTimeBlackHoles, formatShortMinSec } from '../utils/blackHole';
 import { getRankByXp } from '../utils/ranks';
-import { formatDuration } from '../utils/scoring';
+import { formatDuration, getExamMinValidSeconds } from '../utils/scoring';
 import { CloudBackdrop } from './CloudBackdrop';
 import { LeaderboardModal } from './LeaderboardModal';
 import { MathText } from './MathText';
@@ -247,6 +247,18 @@ export const ResultView: React.FC<ResultViewProps> = ({
                 </div>
               </div>
             </div>
+            {(() => {
+              const minValidSec = getExamMinValidSeconds(exam);
+              if (minValidSec > 0 && result.timeSpentSeconds < minValidSec) {
+                return (
+                  <div className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-amber-300/70 dark:border-amber-800/70 bg-amber-50/80 dark:bg-amber-950/35 px-3 py-1 text-[11px] font-medium text-amber-800 dark:text-amber-300">
+                    <Clock className="w-3.5 h-3.5 shrink-0" />
+                    Bài làm dưới 1/3 thời gian quy định — không tính vào BXH
+                  </div>
+                );
+              }
+              return null;
+            })()}
           </section>
 
           {/* Per-Section Breakdown */}
