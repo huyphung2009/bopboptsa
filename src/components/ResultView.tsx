@@ -4,6 +4,7 @@ import {
   Clock,
   CloudCheck,
   CloudOff,
+  Flag,
   HelpCircle,
   RotateCcw,
   ShieldAlert,
@@ -25,6 +26,7 @@ import { LeaderboardModal } from './LeaderboardModal';
 import { MathText } from './MathText';
 import { QuestionRenderer } from './QuestionRenderer';
 import { RankBadge, XpProgressBar } from './RankBadge';
+import { ReportQuestionModal } from './ReportQuestionModal';
 
 export interface XpAwardSummary {
   earnedXp: number;
@@ -36,6 +38,7 @@ export interface XpAwardSummary {
 interface ResultViewProps {
   exam: Exam;
   result: ExamAttemptResult;
+  userId?: string | null;
   isAuthenticated: boolean;
   saveStatus: 'saving' | 'saved' | 'error';
   saveError?: string;
@@ -49,6 +52,7 @@ interface ResultViewProps {
 export const ResultView: React.FC<ResultViewProps> = ({
   exam,
   result,
+  userId,
   isAuthenticated,
   saveStatus,
   saveError,
@@ -59,6 +63,13 @@ export const ResultView: React.FC<ResultViewProps> = ({
   onRequireAuth,
 }) => {
   const [showLeaderboard, setShowLeaderboard] = useState(false);
+  const [reportTarget, setReportTarget] = useState<{
+    examId: string;
+    examTitle: string;
+    questionId: string;
+    questionNumber: number;
+  } | null>(null);
+  const [reportedIds, setReportedIds] = useState<Record<string, boolean>>({});
   const [topSolutions, setTopSolutions] = useState<
     Record<string, BountySolutionRecord>
   >({});
@@ -438,6 +449,27 @@ export const ResultView: React.FC<ResultViewProps> = ({
                           Sai (0/{qRes.maxPoints})
                         </span>
                       )}
+
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setReportTarget({
+                            examId: exam.id,
+                            examTitle: exam.title,
+                            questionId: q.id,
+                            questionNumber: idx + 1,
+                          })
+                        }
+                        className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] font-semibold transition-colors cursor-pointer ${
+                          reportedIds[q.id]
+                            ? 'border-amber-300 bg-amber-50 text-amber-800'
+                            : 'border-[var(--line)] bg-white/80 text-[#876870] hover:border-crimson/40 hover:text-crimson'
+                        }`}
+                        title="Báo lỗi câu hỏi này"
+                      >
+                        <Flag className="w-3 h-3" />
+                        {reportedIds[q.id] ? 'Đã báo lỗi' : 'Báo lỗi'}
+                      </button>
                       </div>
                     </div>
 
@@ -499,6 +531,18 @@ export const ResultView: React.FC<ResultViewProps> = ({
         initialTab="exam"
         refreshKey={leaderboardRefreshKey}
         onClose={() => setShowLeaderboard(false)}
+      />
+
+      <ReportQuestionModal
+        target={reportTarget}
+        userId={userId}
+        reporterName={result.studentName}
+        onClose={() => setReportTarget(null)}
+        onSuccess={() => {
+          if (reportTarget) {
+            setReportedIds((prev) => ({ ...prev, [reportTarget.questionId]: true }));
+          }
+        }}
       />
     </div>
   );

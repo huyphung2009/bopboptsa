@@ -29,6 +29,7 @@ import { formatDuration, gradeQuestion, isQuestionAnswered } from '../utils/scor
 import { CalculatorModal } from './CalculatorModal';
 import { CloudBackdrop } from './CloudBackdrop';
 import { ExamImageGallery } from './ExamImageGallery';
+import { HighlightablePassage, type PassageHighlight } from './HighlightablePassage';
 import { MathText } from './MathText';
 import { PacingBarTimer } from './PacingBarTimer';
 import { QuestionRenderer } from './QuestionRenderer';
@@ -164,6 +165,12 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
   const [showScratchpad, setShowScratchpad] = useState(false);
   const [confirmSubmitOpen, setConfirmSubmitOpen] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [highlightsByPassage, setHighlightsByPassage] = useState<
+    Record<string, PassageHighlight[]>
+  >({});
+  const [eliminatedByQuestion, setEliminatedByQuestion] = useState<
+    Record<string, string[]>
+  >({});
 
   // Anti-Cheat Proctoring state (disabled in Practice Mode)
   const antiCheatEnabled = exam.anti_cheat !== false && !isPractice;
@@ -754,7 +761,30 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                     <MathText text={currentPassage.title} />
                   </h2>
                   <div className="text-[15px] leading-relaxed text-[#5e4249] dark:text-[#ebc9cf]">
-                    <MathText text={currentPassage.content} />
+                    <HighlightablePassage
+                      passageId={currentPassage.id}
+                      content={currentPassage.content}
+                      highlights={highlightsByPassage[currentPassage.id] ?? []}
+                      onAddHighlight={(hl) =>
+                        setHighlightsByPassage((prev) => ({
+                          ...prev,
+                          [currentPassage.id]: [
+                            ...(prev[currentPassage.id] ?? []),
+                            hl,
+                          ],
+                        }))
+                      }
+                      onRemoveHighlightsByText={(selectedText) =>
+                        setHighlightsByPassage((prev) => ({
+                          ...prev,
+                          [currentPassage.id]: (prev[currentPassage.id] ?? []).filter(
+                            (item) =>
+                              !item.text.includes(selectedText) &&
+                              !selectedText.includes(item.text)
+                          ),
+                        }))
+                      }
+                    />
                   </div>
                   <ExamImageGallery
                     images={currentPassage.images}
@@ -830,6 +860,16 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                     answer={answers[currentQuestion.id]}
                     readOnly={isPractice && Boolean(practiceChecked[currentQuestion.id])}
                     onChange={(val) => handleAnswerChange(currentQuestion.id, val)}
+                    eliminatedOptions={eliminatedByQuestion[currentQuestion.id] ?? []}
+                    onToggleEliminate={(optId) =>
+                      setEliminatedByQuestion((prev) => {
+                        const list = prev[currentQuestion.id] ?? [];
+                        const next = list.includes(optId)
+                          ? list.filter((id) => id !== optId)
+                          : [...list, optId];
+                        return { ...prev, [currentQuestion.id]: next };
+                      })
+                    }
                   />
                 </div>
 

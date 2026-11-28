@@ -13,6 +13,7 @@ import {
   FileCode2,
   FileText,
   FileUp,
+  Flag,
   FolderOpen,
   KeyRound,
   Layers,
@@ -34,6 +35,7 @@ import {
   extractExamFromPdf,
   fillMissingQuestionsFromPdf,
 } from '../lib/pdfExamImporter';
+import { fetchQuestionReports, type QuestionReportRecord } from '../lib/reportService';
 import {
   addAppAdmin,
   fetchAppAdmins,
@@ -43,6 +45,7 @@ import {
 } from '../lib/profileService';
 import type { Exam, ExamSection, ExamType, Passage, Question } from '../types/exam';
 import { EXAM_TYPES, getAdminSectionsForType, getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
+import { AdminReportsTab } from './AdminReportsTab';
 import { BenchmarkAdminTab } from './BenchmarkAdminTab';
 import { CloudBackdrop } from './CloudBackdrop';
 import { ExamAnalyticsTab } from './ExamAnalyticsTab';
@@ -131,9 +134,11 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     }
   }, [isEmailAdmin]);
 
-  // Tabs: 'repo' | 'editor' | 'benchmarks' | 'analytics' | 'admins'
-  const [activeTab, setActiveTab] = useState<'repo' | 'editor' | 'benchmarks' | 'analytics' | 'admins'>('repo');
+  // Tabs: 'repo' | 'editor' | 'benchmarks' | 'analytics' | 'reports' | 'admins'
+  const [activeTab, setActiveTab] = useState<'repo' | 'editor' | 'benchmarks' | 'analytics' | 'reports' | 'admins'>('repo');
   const [analyticsExamId, setAnalyticsExamId] = useState<string>('');
+  const [reports, setReports] = useState<QuestionReportRecord[]>([]);
+  const [loadingReports, setLoadingReports] = useState(false);
 
   // Super Admin state
   const [adminList, setAdminList] = useState<AppAdminRecord[]>([]);
@@ -214,6 +219,19 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     setFromFallback(res.fromFallback);
     setLoadingRepo(false);
   }, []);
+
+  const loadReports = useCallback(async () => {
+    setLoadingReports(true);
+    const list = await fetchQuestionReports();
+    setReports(list);
+    setLoadingReports(false);
+  }, []);
+
+  useEffect(() => {
+    void loadReports();
+  }, [loadReports]);
+
+  const pendingReportsCount = reports.filter((r) => r.status === 'pending').length;
 
   const loadAdmins = useCallback(async () => {
     if (!isSuperAdmin) return;
@@ -709,6 +727,23 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                 <BarChart3 className="w-3.5 h-3.5" />
                 Phổ điểm
               </button>
+              <button
+                type="button"
+                onClick={() => setActiveTab('reports')}
+                className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold transition-all cursor-pointer ${
+                  activeTab === 'reports'
+                    ? 'bg-crimson text-white shadow-xs'
+                    : 'text-[#5e4249] dark:text-[#ebc9cf] hover:text-crimson'
+                }`}
+              >
+                <Flag className="w-3.5 h-3.5" />
+                Báo lỗi
+                {pendingReportsCount > 0 && (
+                  <span className="rounded-full bg-rose-600 text-white px-1.5 py-0.2 text-[10px] font-bold">
+                    {pendingReportsCount}
+                  </span>
+                )}
+              </button>
               {isSuperAdmin && (
                 <button
                   type="button"
@@ -997,6 +1032,26 @@ export const AdminPage: React.FC<AdminPageProps> = ({
           <ExamAnalyticsTab
             exams={repoExams}
             initialExamId={analyticsExamId}
+          />
+        )}
+
+        {/* TAB 2.7: QUESTION REPORTS */}
+        {activeTab === 'reports' && (
+          <AdminReportsTab
+            reports={reports}
+            loading={loadingReports}
+            onRefresh={() => void loadReports()}
+            onOpenEditQuestion={(examId, questionId) => {
+              const found = repoExams.find((e) => e.id === examId);
+              if (found) {
+                handleEditExam(found);
+                window.setTimeout(() => {
+                  document
+                    .getElementById(`editor-q-${questionId}`)
+                    ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }, 150);
+              }
+            }}
           />
         )}
 

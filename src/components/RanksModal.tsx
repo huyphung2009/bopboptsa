@@ -37,6 +37,7 @@ interface RanksModalProps {
   onClose: () => void;
   onOpenAuth?: () => void;
   onOpenGoalModal?: () => void;
+  onOpenWrongBook?: () => void;
 }
 
 type ProfileTab = 'progress' | 'achievements' | 'roadmap';
@@ -91,6 +92,7 @@ export const RanksModal: React.FC<RanksModalProps> = ({
   onClose,
   onOpenAuth,
   onOpenGoalModal,
+  onOpenWrongBook,
 }) => {
   const [activeTab, setActiveTab] = useState<ProfileTab>('progress');
   const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
@@ -219,20 +221,34 @@ export const RanksModal: React.FC<RanksModalProps> = ({
               <XpProgressBar xp={currentXp} />
 
               {onOpenGoalModal && (
-                <div className="pt-2 border-t border-[var(--line)] flex items-center justify-between gap-2">
+                <div className="pt-2 border-t border-[var(--line)] flex flex-wrap items-center justify-between gap-2">
                   <div className="text-xs text-[#5e4249] dark:text-[#ebc9cf] truncate">
                     {profile?.target_university
                       ? `Mục tiêu: ${profile.target_university} (${profile.target_score} đ)`
                       : 'Chưa thiết lập mục tiêu đại học'}
                   </div>
-                  <button
-                    type="button"
-                    onClick={onOpenGoalModal}
-                    className="btn btn-pill btn-sm shrink-0"
-                  >
-                    <Target className="w-3.5 h-3.5 text-crimson" />
-                    Cài đặt mục tiêu
-                  </button>
+                  <div className="flex items-center gap-2 shrink-0">
+                    {onOpenWrongBook && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          onClose();
+                          onOpenWrongBook();
+                        }}
+                        className="btn btn-pill btn-sm shrink-0"
+                      >
+                        📕 Sổ tay câu sai
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      onClick={onOpenGoalModal}
+                      className="btn btn-pill btn-sm shrink-0"
+                    >
+                      <Target className="w-3.5 h-3.5 text-crimson" />
+                      Cài đặt mục tiêu
+                    </button>
+                  </div>
                 </div>
               )}
             </section>

@@ -1,8 +1,14 @@
-import { BookOpen, CheckCircle2, X, XCircle } from 'lucide-react';
+import { BookOpen, CheckCircle2, X, XCircle, Zap } from 'lucide-react';
 import React, { useEffect, useMemo, useState } from 'react';
 import { isValidAttempt } from '../lib/achievementService';
 import { fetchUserAttempts } from '../lib/examService';
-import type { AttemptRecord, Exam, Question, UserAnswerValue } from '../types/exam';
+import type {
+  AttemptRecord,
+  Exam,
+  Passage,
+  Question,
+  UserAnswerValue,
+} from '../types/exam';
 import { gradeQuestion } from '../utils/scoring';
 import { MathText } from './MathText';
 
@@ -13,16 +19,33 @@ interface WrongNotebookModalProps {
   refreshKey?: number;
   onClose: () => void;
   onRequireAuth?: () => void;
+  onStartMistakePractice?: (virtualExam: Exam) => void;
 }
 
 interface WrongItem {
   key: string;
+  examId: string;
   examTitle: string;
   attemptDate: string;
+  wrongCount: number;
   question: Question;
+  passage?: Passage;
   userAnswerLabel: string;
   correctAnswerLabel: string;
 }
+
+type MistakeSectionFilter =
+  | 'ALL'
+  | 'Tư duy Toán học'
+  | 'Tư duy Đọc hiểu'
+  | 'Tư duy Khoa học';
+
+const MISTAKE_FILTERS: MistakeSectionFilter[] = [
+  'ALL',
+  'Tư duy Toán học',
+  'Tư duy Đọc hiểu',
+  'Tư duy Khoa học',
+];
 
 function formatUserAnswer(q: Question, ans: UserAnswerValue | undefined): string {
   if (ans === undefined || ans === null || ans === '') return 'Chưa trả lời';
@@ -80,9 +103,11 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
   refreshKey = 0,
   onClose,
   onRequireAuth,
+  onStartMistakePractice,
 }) => {
   const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
   const [loading, setLoading] = useState(false);
+  const [sectionFilter, setSectionFilter] = useState<MistakeSectionFilter>('ALL');
 
   useEffect(() => {
     if (!isOpen || !userId) return;
@@ -105,10 +130,10 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
     const examMap = new Map<string, Exam>();
     for (const ex of exams) examMap.set(ex.id, ex);
 
-    const items: WrongItem[] = [];
-    const recentValid = attempts.filter(isValidAttempt).slice(0, 8);
+    const grouped = new Map<string, WrongItem>();
+    const validAttempts = attempts.filter(isValidAttempt);
 
-    for (const attempt of recentValid) {
+    for (const attempt of validAttempts) {
       const exam = examMap.get(attempt.exam_id);
       if (!exam || !attempt.user_answers) continue;
       const answers = attempt.user_answers;
@@ -120,22 +145,66 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
         const userAns = answers[q.id];
         const graded = gradeQuestion(q, userAns);
         if (!graded.isFullCorrect) {
-          items.push({
-            key: `${attempt.id ?? attempt.created_at}-${q.id}`,
-            examTitle: exam.title,
-            attemptDate: dateStr,
-            question: q,
-            userAnswerLabel: formatUserAnswer(q, userAns),
-            correctAnswerLabel: formatCorrectAnswer(q),
-          });
+          const groupKey = `${exam.id}::${q.id}`;
+          const existing = grouped.get(groupKey);
+          if (existing) {
+            existing.wrongCount += 1;
+          } else {
+            const passage = q.passageId
+              ? exam.passages.find((p) => p.id === q.passageId)
+              : undefined;
+            grouped.set(groupKey, {
+              key: groupKey,
+              examId: exam.id,
+              examTitle: exam.title,
+              attemptDate: dateStr,
+              wrongCount: 1,
+              question: q,
+              passage,
+              userAnswerLabel: formatUserAnswer(q, userAns),
+              correctAnswerLabel: formatCorrectAnswer(q),
+            });
+          }
         }
-        if (items.length >= 25) break;
       }
-      if (items.length >= 25) break;
     }
 
-    return items;
+    return Array.from(grouped.values()).sort((a, b) => b.wrongCount - a.wrongCount);
   }, [attempts, exams, userId]);
+
+  const filteredItems = useMemo(() => {
+    if (sectionFilter === 'ALL') return wrongItems;
+    return wrongItems.filter((item) =>
+      item.question.section.toLowerCase().includes(sectionFilter.toLowerCase())
+    );
+  }, [wrongItems, sectionFilter]);
+
+  const handleCreatePracticeExam = () => {
+    if (!onStartMistakePractice || filteredItems.length === 0) return;
+    const picked = filteredItems.slice(0, 20);
+    const passageMap = new Map<string, Passage>();
+    const questions: Question[] = picked.map((item) => {
+      if (item.passage && !passageMap.has(item.passage.id)) {
+        passageMap.set(item.passage.id, item.passage);
+      }
+      return { ...item.question };
+    });
+
+    const virtualExam: Exam = {
+      id: `mistake-review-${Date.now()}`,
+      title: `Đề ôn lại câu sai (${questions.length} câu)`,
+      description: 'Phiên luyện tập tổng hợp từ Sổ tay câu sai cá nhân.',
+      exam_type: 'TSA',
+      section: sectionFilter === 'ALL' ? 'Tổng hợp' : sectionFilter,
+      duration_minutes: Math.max(15, questions.length * 2),
+      anti_cheat: false,
+      passages: Array.from(passageMap.values()),
+      questions,
+    };
+
+    onClose();
+    onStartMistakePractice(virtualExam);
+  };
 
   if (!isOpen) return null;
 
@@ -148,16 +217,16 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
       role="dialog"
       aria-modal="true"
     >
-      <div className="w-full max-w-2xl rounded-[26px] border border-[var(--line)] bg-white/95 dark:bg-[#1b0d13]/95 shadow-2xl overflow-hidden flex flex-col">
+      <div className="w-full max-w-3xl rounded-[26px] border border-[var(--line)] bg-white/95 dark:bg-[#1b0d13]/95 shadow-2xl overflow-hidden flex flex-col">
         <div className="flex items-center justify-between px-6 py-4 border-b border-[var(--line)] bg-[#fff6f7]/80 dark:bg-[#241219]/75">
           <div className="flex items-center gap-2.5">
             <BookOpen className="w-5 h-5 text-crimson" />
             <div>
               <h3 className="text-base font-semibold text-[#2a161b] dark:text-[#fff2f4]">
-                Sổ tay câu sai
+                📕 Sổ tay câu sai (Mistake Bank)
               </h3>
               <p className="text-xs text-[#876870] dark:text-[#c49ba3]">
-                Tổng hợp các câu làm sai hoặc bỏ trống từ các lượt thi gần đây
+                Tự động gom câu sai từ lịch sử thi ({wrongItems.length} câu cần ôn)
               </p>
             </div>
           </div>
@@ -171,7 +240,40 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
           </button>
         </div>
 
-        <div className="p-5 sm:p-6 max-h-[72vh] overflow-y-auto custom-scrollbar space-y-4">
+        {/* Filter & Practice Generator Bar */}
+        {userId && (
+          <div className="px-6 py-3 border-b border-[var(--line)] bg-white flex flex-wrap items-center justify-between gap-3">
+            <div className="flex flex-wrap gap-1.5">
+              {MISTAKE_FILTERS.map((f) => (
+                <button
+                  key={f}
+                  type="button"
+                  onClick={() => setSectionFilter(f)}
+                  className={`rounded-full px-3 py-1 text-xs font-semibold border transition-all cursor-pointer ${
+                    sectionFilter === f
+                      ? 'bg-crimson text-white border-crimson'
+                      : 'bg-[#fff9fa] text-[#5e4249] border-[var(--line)] hover:border-crimson/40'
+                  }`}
+                >
+                  {f === 'ALL' ? 'Tất cả' : f}
+                </button>
+              ))}
+            </div>
+
+            {onStartMistakePractice && filteredItems.length > 0 && (
+              <button
+                type="button"
+                onClick={handleCreatePracticeExam}
+                className="btn btn-crimson btn-sm shrink-0"
+              >
+                <Zap className="w-3.5 h-3.5" />
+                ⚡ Tạo đề ôn lại ({Math.min(20, filteredItems.length)} câu)
+              </button>
+            )}
+          </div>
+        )}
+
+        <div className="p-5 sm:p-6 max-h-[68vh] overflow-y-auto custom-scrollbar space-y-4">
           {!userId ? (
             <div className="rounded-2xl border border-[var(--line)] bg-[#fff9fa] p-6 text-center space-y-3">
               <p className="text-sm font-medium text-[#2a161b]">
@@ -194,26 +296,31 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
             <div className="py-12 text-center text-xs text-[#876870]">
               Đang tổng hợp các câu sai từ lịch sử thi...
             </div>
-          ) : wrongItems.length === 0 ? (
+          ) : filteredItems.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-[var(--line)] bg-[#fff9fa] p-8 text-center space-y-2">
               <CheckCircle2 className="w-8 h-8 text-emerald-500 mx-auto" />
               <p className="text-sm font-semibold text-[#2a161b]">
-                Tuyệt vời! Chưa ghi nhận câu sai nào gần đây.
+                Tuyệt vời! Chưa ghi nhận câu sai nào ở mục này.
               </p>
               <p className="text-xs text-[#876870]">
                 Hãy hoàn thành thêm đề thi để hệ thống tự động lưu các câu cần ôn lại tại đây.
               </p>
             </div>
           ) : (
-            wrongItems.map((item, idx) => (
+            filteredItems.map((item, idx) => (
               <div
                 key={item.key}
                 className="rounded-2xl border border-[var(--line)] bg-white p-4 space-y-2.5 shadow-2xs"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#876870]">
-                  <span className="font-semibold text-crimson">
-                    Câu {idx + 1} · {item.examTitle}
-                  </span>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="font-semibold text-crimson">
+                      Câu {idx + 1} · {item.examTitle}
+                    </span>
+                    <span className="rounded-full bg-rose-50 border border-rose-200 px-2 py-0.5 text-[10px] font-bold text-rose-700">
+                      Sai {item.wrongCount} lần
+                    </span>
+                  </div>
                   {item.attemptDate && <span className="font-mono">{item.attemptDate}</span>}
                 </div>
 
@@ -225,7 +332,7 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
                   <div className="rounded-xl bg-rose-50 border border-rose-200 px-3 py-2 text-rose-800 flex items-start gap-1.5">
                     <XCircle className="w-4 h-4 shrink-0 mt-0.5 text-rose-600" />
                     <div>
-                      <span className="font-semibold">Bạn chọn: </span>
+                      <span className="font-semibold">Gần nhất chọn: </span>
                       {item.userAnswerLabel}
                     </div>
                   </div>

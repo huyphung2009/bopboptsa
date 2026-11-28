@@ -67,6 +67,7 @@ export function App() {
   const [unlockedToasts, setUnlockedToasts] = useState<AchievementDefinition[]>([]);
   const [wrongBookOpen, setWrongBookOpen] = useState(false);
   const [omikujiOpen, setOmikujiOpen] = useState(false);
+  const [isMistakePractice, setIsMistakePractice] = useState(false);
 
   // Enforce crisp light theme
   useEffect(() => {
@@ -170,6 +171,7 @@ export function App() {
     setActiveExam(exam);
     setActiveSectionId(targetSectionId);
     setExamMode(mode);
+    setIsMistakePractice(false);
     setAttemptResult(null);
     setXpAward(null);
     setView('exam');
@@ -222,6 +224,12 @@ export function App() {
     setView('result');
 
     const avatarUrl = (user?.user_metadata?.avatar_url as string | undefined) ?? null;
+
+    if (isMistakePractice) {
+      setXpAward(null);
+      setSaveStatus('saved');
+      return;
+    }
 
     if (isFlagged) {
       // Flagged attempt: do NOT award XP
@@ -422,6 +430,7 @@ export function App() {
         <ResultView
           exam={activeExam}
           result={attemptResult}
+          userId={user?.id}
           isAuthenticated={Boolean(user)}
           saveStatus={saveStatus}
           saveError={saveError}
@@ -493,6 +502,7 @@ export function App() {
         onRefresh={loadExams}
         onOpenAdmin={() => setView('admin')}
         onOpenBounty={() => setView('bounty')}
+        onOpenWrongBook={() => setWrongBookOpen(true)}
         onSignOut={handleSignOut}
         onSaveTargetGoal={handleSaveTargetGoal}
         leaderboardRefreshKey={leaderboardRefreshKey}
@@ -520,6 +530,15 @@ export function App() {
         onRequireAuth={() => {
           setGlobalAuthNotice('Vui lòng đăng nhập tài khoản để xem Sổ tay câu sai');
           setGlobalAuthOpen(true);
+        }}
+        onStartMistakePractice={(virtualExam) => {
+          setActiveExam(virtualExam);
+          setActiveSectionId(undefined);
+          setExamMode('practice');
+          setIsMistakePractice(true);
+          setAttemptResult(null);
+          setXpAward(null);
+          setView('exam');
         }}
       />
       <MascotCompanion

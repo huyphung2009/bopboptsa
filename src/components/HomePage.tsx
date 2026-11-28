@@ -55,6 +55,7 @@ interface HomePageProps {
   onRefresh: () => void;
   onOpenAdmin: () => void;
   onOpenBounty: () => void;
+  onOpenWrongBook: () => void;
   onSignOut: () => void;
   onSaveTargetGoal: (goal: TargetGoalPayload) => Promise<void>;
   leaderboardRefreshKey: number;
@@ -72,6 +73,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   onRefresh,
   onOpenAdmin,
   onOpenBounty,
+  onOpenWrongBook,
   onSignOut,
   onSaveTargetGoal,
   leaderboardRefreshKey,
@@ -296,6 +298,14 @@ export const HomePage: React.FC<HomePageProps> = ({
                     </div>
                     <XpProgressBar xp={profile?.xp ?? 0} showLabel={false} />
                   </div>
+                </button>
+                <button
+                  type="button"
+                  onClick={onOpenWrongBook}
+                  className="rounded-full px-2 py-1 text-xs font-medium text-crimson hover:bg-[#ffeff1] transition-colors cursor-pointer shrink-0"
+                  title="Mở Sổ tay câu sai"
+                >
+                  📕
                 </button>
                 <button
                   onClick={onSignOut}
@@ -1022,6 +1032,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           setRanksModalOpen(false);
           setTargetGoalOpen(true);
         }}
+        onOpenWrongBook={onOpenWrongBook}
       />
 
       <TargetGoalModal

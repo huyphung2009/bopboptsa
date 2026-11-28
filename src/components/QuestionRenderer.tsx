@@ -1,4 +1,4 @@
-import { Check, CheckCircle2, GripVertical, XCircle } from 'lucide-react';
+import { Check, CheckCircle2, GripVertical, X, XCircle } from 'lucide-react';
 import React, { useState } from 'react';
 import type { Question, UserAnswerValue } from '../types/exam';
 import { ExamImageGallery } from './ExamImageGallery';
@@ -9,6 +9,8 @@ interface QuestionRendererProps {
   answer: UserAnswerValue | undefined;
   onChange?: (value: UserAnswerValue) => void;
   readOnly?: boolean;
+  eliminatedOptions?: string[];
+  onToggleEliminate?: (optionId: string) => void;
 }
 
 export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
@@ -16,6 +18,8 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   answer,
   onChange,
   readOnly = false,
+  eliminatedOptions = [],
+  onToggleEliminate,
 }) => {
   const [selectedBankWord, setSelectedBankWord] = useState<string | null>(null);
 
@@ -33,6 +37,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
           {(question.options ?? []).map((opt) => {
             const isSelected = selected === opt.id;
             const isCorrect = opt.id === question.correctOption;
+            const isEliminated = !readOnly && eliminatedOptions.includes(opt.id);
 
             let cardStyle =
               'border-[var(--line)] bg-white/90 dark:bg-[#1d0f15]/80 hover:border-[#ef6c7e] dark:hover:border-[#ef6c7e]/60 hover:bg-[#fff5f6]/75 dark:hover:bg-[#2a141c]/80';
@@ -52,34 +57,58 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             }
 
             return (
-              <button
-                key={opt.id}
-                type="button"
-                disabled={readOnly}
-                onClick={() => onChange?.(opt.id)}
-                className={`w-full text-left rounded-2xl border p-3.5 transition-all flex items-start gap-3 ${
-                  readOnly ? '' : 'cursor-pointer'
-                } ${cardStyle}`}
-              >
-                <span
-                  className={`shrink-0 w-7 h-7 rounded-xl text-xs font-mono font-bold flex items-center justify-center border transition-colors ${
-                    isSelected
-                      ? 'bg-crimson text-white border-crimson'
-                      : 'bg-[#fff5f6] dark:bg-[#2a141c] text-[#5e4249] dark:text-[#fbbac3] border-[var(--line)]'
-                  }`}
+              <div key={opt.id} className="relative group">
+                <button
+                  type="button"
+                  disabled={readOnly}
+                  onClick={() => onChange?.(opt.id)}
+                  onContextMenu={(e) => {
+                    if (readOnly || !onToggleEliminate) return;
+                    e.preventDefault();
+                    onToggleEliminate(opt.id);
+                  }}
+                  className={`w-full text-left rounded-2xl border p-3.5 pr-10 transition-all flex items-start gap-3 ${
+                    readOnly ? '' : 'cursor-pointer'
+                  } ${cardStyle} ${isEliminated ? 'opacity-45 line-through' : ''}`}
                 >
-                  {opt.id}
-                </span>
-                <span className="flex-1 text-sm sm:text-[15px] text-[#2a161b] dark:text-[#fff2f4] pt-0.5 leading-relaxed">
-                  <MathText text={opt.text} />
-                </span>
-                {readOnly && isCorrect && (
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-1" />
+                  <span
+                    className={`shrink-0 w-7 h-7 rounded-xl text-xs font-mono font-bold flex items-center justify-center border transition-colors ${
+                      isSelected
+                        ? 'bg-crimson text-white border-crimson'
+                        : 'bg-[#fff5f6] dark:bg-[#2a141c] text-[#5e4249] dark:text-[#fbbac3] border-[var(--line)]'
+                    }`}
+                  >
+                    {opt.id}
+                  </span>
+                  <span className="flex-1 text-sm sm:text-[15px] text-[#2a161b] dark:text-[#fff2f4] pt-0.5 leading-relaxed">
+                    <MathText text={opt.text} />
+                  </span>
+                  {readOnly && isCorrect && (
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-1" />
+                  )}
+                  {readOnly && isSelected && !isCorrect && (
+                    <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0 mt-1" />
+                  )}
+                </button>
+                {!readOnly && onToggleEliminate && (
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onToggleEliminate(opt.id);
+                    }}
+                    title={isEliminated ? 'Bỏ gạch loại trừ' : 'Gạch loại trừ đáp án'}
+                    aria-label="Gạch loại trừ đáp án"
+                    className={`absolute right-2.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full flex items-center justify-center transition-all cursor-pointer ${
+                      isEliminated
+                        ? 'bg-rose-100 text-crimson opacity-100'
+                        : 'text-[#876870]/60 opacity-60 sm:opacity-0 group-hover:opacity-100 hover:bg-[#ffeff1] hover:text-crimson'
+                    }`}
+                  >
+                    <X className="w-3.5 h-3.5" />
+                  </button>
                 )}
-                {readOnly && isSelected && !isCorrect && (
-                  <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0 mt-1" />
-                )}
-              </button>
+              </div>
             );
           })}
         </div>
@@ -122,6 +151,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             const upperId = opt.id.trim().toUpperCase();
             const isSelected = selectedIds.includes(upperId);
             const isCorrect = expectedIds.includes(upperId);
+            const isEliminated = !readOnly && eliminatedOptions.includes(opt.id);
 
             let cardStyle =
               'border-[var(--line)] bg-white/90 dark:bg-[#1d0f15]/80 hover:border-[#ef6c7e] dark:hover:border-[#ef6c7e]/60 hover:bg-[#fff5f6]/75 dark:hover:bg-[#2a141c]/80';
@@ -145,42 +175,66 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             }
 
             return (
-              <button
-                key={opt.id}
-                type="button"
-                disabled={readOnly}
-                onClick={() => toggleOption(opt.id)}
-                className={`w-full text-left rounded-2xl border p-3.5 transition-all flex items-start gap-3 ${
-                  readOnly ? '' : 'cursor-pointer'
-                } ${cardStyle}`}
-              >
-                <span
-                  className={`shrink-0 w-6 h-6 mt-0.5 rounded-md border flex items-center justify-center transition-colors ${
-                    isSelected
-                      ? 'bg-crimson text-white border-crimson'
-                      : 'bg-white dark:bg-[#2a141c] border-[var(--line)]'
-                  }`}
+              <div key={opt.id} className="relative group">
+                <button
+                  type="button"
+                  disabled={readOnly}
+                  onClick={() => toggleOption(opt.id)}
+                  onContextMenu={(e) => {
+                    if (readOnly || !onToggleEliminate) return;
+                    e.preventDefault();
+                    onToggleEliminate(opt.id);
+                  }}
+                  className={`w-full text-left rounded-2xl border p-3.5 pr-10 transition-all flex items-start gap-3 ${
+                    readOnly ? '' : 'cursor-pointer'
+                  } ${cardStyle} ${isEliminated ? 'opacity-45 line-through' : ''}`}
                 >
-                  {isSelected && <Check className="w-3.5 h-3.5 stroke-[3]" />}
-                </span>
-                <span className="shrink-0 font-mono text-xs font-bold text-crimson pt-1">
-                  {opt.id}.
-                </span>
-                <span className="flex-1 text-sm sm:text-[15px] text-[#2a161b] dark:text-[#fff2f4] pt-0.5 leading-relaxed">
-                  <MathText text={opt.text} />
-                </span>
-                {readOnly && isSelected && isCorrect && (
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-1" />
-                )}
-                {readOnly && isSelected && !isCorrect && (
-                  <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0 mt-1" />
-                )}
-                {readOnly && !isSelected && isCorrect && (
-                  <span className="shrink-0 rounded-full bg-amber-100 border border-amber-300 px-2 py-0.5 text-[10px] font-bold text-amber-800 mt-0.5">
-                    Bỏ sót
+                  <span
+                    className={`shrink-0 w-6 h-6 mt-0.5 rounded-md border flex items-center justify-center transition-colors ${
+                      isSelected
+                        ? 'bg-crimson text-white border-crimson'
+                        : 'bg-white dark:bg-[#2a141c] border-[var(--line)]'
+                    }`}
+                  >
+                    {isSelected && <Check className="w-3.5 h-3.5 stroke-[3]" />}
                   </span>
+                  <span className="shrink-0 font-mono text-xs font-bold text-crimson pt-1">
+                    {opt.id}.
+                  </span>
+                  <span className="flex-1 text-sm sm:text-[15px] text-[#2a161b] dark:text-[#fff2f4] pt-0.5 leading-relaxed">
+                    <MathText text={opt.text} />
+                  </span>
+                  {readOnly && isSelected && isCorrect && (
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-1" />
+                  )}
+                  {readOnly && isSelected && !isCorrect && (
+                    <XCircle className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0 mt-1" />
+                  )}
+                  {readOnly && !isSelected && isCorrect && (
+                    <span className="shrink-0 rounded-full bg-amber-100 border border-amber-300 px-2 py-0.5 text-[10px] font-bold text-amber-800 mt-0.5">
+                      Bỏ sót
+                    </span>
+                  )}
+                </button>
+                {!readOnly && onToggleEliminate && (
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      onToggleEliminate(opt.id);
+                    }}
+                    title={isEliminated ? 'Bỏ gạch loại trừ' : 'Gạch loại trừ đáp án'}
+                    aria-label="Gạch loại trừ đáp án"
+                    className={`absolute right-2.5 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full flex items-center justify-center transition-all cursor-pointer ${
+                      isEliminated
+                        ? 'bg-rose-100 text-crimson opacity-100'
+                        : 'text-[#876870]/60 opacity-60 sm:opacity-0 group-hover:opacity-100 hover:bg-[#ffeff1] hover:text-crimson'
+                    }`}
+                  >
+                    <X className="w-3.5 h-3.5" />
+                  </button>
                 )}
-              </button>
+              </div>
             );
           })}
         </div>
