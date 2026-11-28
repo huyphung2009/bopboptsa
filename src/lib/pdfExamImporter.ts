@@ -297,6 +297,50 @@ async function cropAndUploadPdfImages(params: {
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
+function sanitizeQuestion(
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  q: any,
+  idx: number
+): { question: Question; crops: ExtractedCrop[] } {
+  const crops = parseExtractedCrops(q?.extracted_crops);
+  const type =
+    q?.type === 'single_choice' ||
+    q?.type === 'multiple_choice_multi' ||
+    q?.type === 'true_false' ||
+    q?.type === 'drag_drop' ||
+    q?.type === 'short_answer'
+      ? q.type
+      : 'single_choice';
+
+  const rawPassageId = q?.passageId ?? q?.passage_id;
+  const rawSectionId = q?.sectionId ?? q?.section_id;
+
+  return {
+    crops,
+    question: {
+      id: String(q?.id || `q_${Date.now().toString(36)}_${idx + 1}`),
+      type,
+      section: String(q?.section || 'Tư duy Toán học'),
+      sectionId: rawSectionId ? String(rawSectionId) : undefined,
+      passageId: rawPassageId ? String(rawPassageId) : undefined,
+      prompt: String(q?.prompt || ''),
+      images: Array.isArray(q?.images) ? q.images.map(String) : undefined,
+      options: Array.isArray(q?.options) ? q.options : undefined,
+      correctOption: q?.correctOption ? String(q.correctOption) : undefined,
+      statements: Array.isArray(q?.statements) ? q.statements : undefined,
+      wordBank: Array.isArray(q?.wordBank) ? q.wordBank : undefined,
+      blanks: Array.isArray(q?.blanks) ? q.blanks : undefined,
+      correctAnswers: Array.isArray(q?.correctAnswers)
+        ? q.correctAnswers.map(String)
+        : undefined,
+      placeholder: q?.placeholder ? String(q.placeholder) : undefined,
+      explanation: q?.explanation ? String(q.explanation) : '',
+      points: Number(q?.points ?? 1),
+    },
+  };
+}
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 function sanitizeExtractedExam(raw: any, targetExamType: ExamType): {
   exam: Partial<Exam>;
   passageCrops: ExtractedCrop[][];
@@ -326,37 +370,10 @@ function sanitizeExtractedExam(raw: any, targetExamType: ExamType): {
 
   const questionCrops: ExtractedCrop[][] = [];
   const questions: Question[] = Array.isArray(raw?.questions)
-    ? raw.questions.map((q: Partial<Question> & { extracted_crops?: unknown }, idx: number) => {
-        questionCrops.push(parseExtractedCrops(q.extracted_crops));
-        const type =
-          q.type === 'single_choice' ||
-          q.type === 'multiple_choice_multi' ||
-          q.type === 'true_false' ||
-          q.type === 'drag_drop' ||
-          q.type === 'short_answer'
-            ? q.type
-            : 'single_choice';
-
-        return {
-          id: String(q.id || `q_${Date.now().toString(36)}_${idx + 1}`),
-          type,
-          section: String(q.section || 'Tư duy Toán học'),
-          sectionId: q.sectionId ? String(q.sectionId) : undefined,
-          passageId: q.passageId ? String(q.passageId) : undefined,
-          prompt: String(q.prompt || ''),
-          images: Array.isArray(q.images) ? q.images.map(String) : undefined,
-          options: Array.isArray(q.options) ? q.options : undefined,
-          correctOption: q.correctOption ? String(q.correctOption) : undefined,
-          statements: Array.isArray(q.statements) ? q.statements : undefined,
-          wordBank: Array.isArray(q.wordBank) ? q.wordBank : undefined,
-          blanks: Array.isArray(q.blanks) ? q.blanks : undefined,
-          correctAnswers: Array.isArray(q.correctAnswers)
-            ? q.correctAnswers.map(String)
-            : undefined,
-          placeholder: q.placeholder ? String(q.placeholder) : undefined,
-          explanation: q.explanation ? String(q.explanation) : '',
-          points: Number(q.points ?? 1),
-        };
+    ? raw.questions.map((q: unknown, idx: number) => {
+        const sanitized = sanitizeQuestion(q, idx);
+        questionCrops.push(sanitized.crops);
+        return sanitized.question;
       })
     : [];
 
@@ -376,29 +393,13 @@ function sanitizeExtractedExam(raw: any, targetExamType: ExamType): {
   };
 }
 
-export async function extractExamFromPdf(params: {
-  file: File;
+async function callGeminiPdfJson(params: {
+  base64Data: string;
+  prompt: string;
   apiKey: string;
-  targetExamType: ExamType;
   model?: string;
-  expectedQuestionCount?: number;
-  onProgress?: (message: string) => void;
-}): Promise<Partial<Exam> & { uploadedImagesCount?: number }> {
-  const { file, apiKey, targetExamType, model, expectedQuestionCount, onProgress } = params;
-
-  if (!apiKey.trim()) {
-    throw new Error('Vui lòng nhập Gemini API Key.');
-  }
-  if (file.type !== 'application/pdf' && !file.name.toLowerCase().endsWith('.pdf')) {
-    throw new Error('Chỉ hỗ trợ định dạng file .pdf.');
-  }
-  if (file.size > MAX_PDF_BYTES) {
-    throw new Error('Dung lượng file PDF vượt quá giới hạn tối đa 20MB.');
-  }
-
-  onProgress?.('Bước 1/2: AI đang đọc đề & định vị hình ảnh...');
-  const base64Data = await fileToBase64(file);
-
+}): Promise<unknown> {
+  const { base64Data, prompt, apiKey, model } = params;
   const response = await fetch(
     `${buildGeminiEndpoint(model)}?key=${encodeURIComponent(apiKey.trim())}`,
     {
@@ -417,7 +418,7 @@ export async function extractExamFromPdf(params: {
                 },
               },
               {
-                text: buildExtractionPrompt(targetExamType, expectedQuestionCount),
+                text: prompt,
               },
             ],
           },
@@ -446,7 +447,6 @@ export async function extractExamFromPdf(params: {
     throw new Error('Gemini không trả về nội dung JSON hợp lệ.');
   }
 
-  let parsed: unknown;
   try {
     const cleaned = rawText
       .trim()
@@ -454,10 +454,225 @@ export async function extractExamFromPdf(params: {
       .replace(/^```\s*/i, '')
       .replace(/```$/i, '')
       .trim();
-    parsed = JSON.parse(cleaned);
+    return JSON.parse(cleaned);
   } catch {
     throw new Error('Không thể phân tích JSON trả về từ Gemini. Vui lòng thử lại.');
   }
+}
+
+function normalizePromptKey(prompt: string): string {
+  return prompt
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function firstWords(text: string, count = 15): string {
+  const words = text.replace(/\s+/g, ' ').trim().split(' ').filter(Boolean);
+  return words.slice(0, count).join(' ');
+}
+
+function buildMissingQuestionsPrompt(params: {
+  targetExamType: ExamType;
+  expectedQuestionCount?: number;
+  passages: Passage[];
+  existingQuestions: Question[];
+}): string {
+  const { targetExamType, expectedQuestionCount, passages, existingQuestions } = params;
+  const passageMap = new Map(passages.map((p) => [p.id, p.title]));
+
+  const summaryLines = existingQuestions.map((q, idx) => {
+    const pLabel = q.passageId
+      ? `${q.passageId} (${passageMap.get(q.passageId) ?? 'Ngữ liệu'})`
+      : 'Độc lập';
+    const preview = firstWords(q.prompt, 15);
+    return `- Câu #${idx + 1} | Ngữ liệu: ${pLabel} | 15 chữ đầu: "${preview}"`;
+  });
+
+  const passageListText =
+    passages.length > 0
+      ? `\nDANH SÁCH NGỮ LIỆU HIỆN CÓ:\n${passages
+          .map((p) => `- ${p.id}: ${p.title}`)
+          .join('\n')}`
+      : '';
+
+  const targetHint =
+    expectedQuestionCount && expectedQuestionCount > 0
+      ? `Đề thi ${targetExamType} này có tổng cộng ${expectedQuestionCount} câu, hiện mới bóc được ${existingQuestions.length} câu (thiếu ${Math.max(1, expectedQuestionCount - existingQuestions.length)} câu).`
+      : `Hiện đã bóc được ${existingQuestions.length} câu từ đề thi ${targetExamType}.`;
+
+  return `Bạn là chuyên gia đối chiếu và số hóa đề thi Đánh giá tư duy TSA (${targetExamType}).
+${targetHint}
+${passageListText}
+
+DANH SÁCH CÁC CÂU HỎI ĐÃ BÓC ĐƯỢC (KHÔNG TRÍCH XUẤT LẠI):
+${summaryLines.join('\n')}
+
+NHIỆM VỤ BẮT BUỘC:
+Đối chiếu file PDF với danh sách đã bóc ở trên, chỉ trích xuất ĐÚNG những câu hỏi còn bị sót (kèm "passageId" / "passage_id" tương ứng nếu thuộc ngữ liệu nào, và "extracted_crops" nếu có hình vẽ/đồ thị/bảng biểu), trả về đúng định dạng JSON mảng câu hỏi:
+[
+  {
+    "id": "q_missing_1",
+    "type": "single_choice" | "multiple_choice_multi" | "true_false" | "drag_drop" | "short_answer",
+    "section": "Tư duy Khoa học",
+    "sectionId": "sec-1",
+    "passageId": "p1",
+    "prompt": "Nội dung câu hỏi...",
+    "extracted_crops": [{ "page": 1, "box_2d": [ymin, xmin, ymax, xmax], "caption": "..." }],
+    "options": [{"id": "A", "text": "..."}],
+    "correctOption": "A",
+    "explanation": "Lời giải ngắn gọn 1-2 câu cốt lõi...",
+    "points": 1
+  }
+]
+Chỉ trả về JSON thuần hợp lệ (mảng JSON các câu hỏi bị sót; tuyệt đối không lặp lại câu đã có). Giữ nguyên công thức LaTeX ($...$, $$...$$) và escape dấu \\\\ đúng chuẩn JSON.`;
+}
+
+async function requestMissingQuestions(params: {
+  base64Data: string;
+  apiKey: string;
+  model?: string;
+  targetExamType: ExamType;
+  expectedQuestionCount?: number;
+  passages: Passage[];
+  existingQuestions: Question[];
+}): Promise<{ questions: Question[]; questionCrops: ExtractedCrop[][] }> {
+  const prompt = buildMissingQuestionsPrompt({
+    targetExamType: params.targetExamType,
+    expectedQuestionCount: params.expectedQuestionCount,
+    passages: params.passages,
+    existingQuestions: params.existingQuestions,
+  });
+
+  const parsed = await callGeminiPdfJson({
+    base64Data: params.base64Data,
+    prompt,
+    apiKey: params.apiKey,
+    model: params.model,
+  });
+
+  const rawArray = Array.isArray(parsed)
+    ? parsed
+    : Array.isArray((parsed as { questions?: unknown })?.questions)
+      ? (parsed as { questions: unknown[] }).questions
+      : [];
+
+  const questions: Question[] = [];
+  const questionCrops: ExtractedCrop[][] = [];
+  rawArray.forEach((item, idx) => {
+    const sanitized = sanitizeQuestion(item, params.existingQuestions.length + idx);
+    if (sanitized.question.prompt.trim()) {
+      questions.push(sanitized.question);
+      questionCrops.push(sanitized.crops);
+    }
+  });
+
+  return { questions, questionCrops };
+}
+
+function mergeMissingQuestions(params: {
+  existingQuestions: Question[];
+  existingQuestionCrops: ExtractedCrop[][];
+  newQuestions: Question[];
+  newQuestionCrops: ExtractedCrop[][];
+}): {
+  mergedQuestions: Question[];
+  mergedQuestionCrops: ExtractedCrop[][];
+  addedCount: number;
+  addedIndices: number[];
+} {
+  const mergedQuestions = [...params.existingQuestions];
+  const mergedQuestionCrops = [...params.existingQuestionCrops];
+
+  const existingIds = new Set(mergedQuestions.map((q) => q.id));
+  const existingKeys = new Set(
+    mergedQuestions.map((q) => normalizePromptKey(q.prompt)).filter(Boolean)
+  );
+  const existingPrefixes = new Set(
+    mergedQuestions
+      .map((q) => normalizePromptKey(firstWords(q.prompt, 15)))
+      .filter((p) => p.split(' ').length >= 5)
+  );
+
+  let addedCount = 0;
+  const addedItems: { q: Question; crops: ExtractedCrop[] }[] = [];
+
+  for (let i = 0; i < params.newQuestions.length; i += 1) {
+    const candidate = params.newQuestions[i];
+    const crops = params.newQuestionCrops[i] ?? [];
+    const normPrompt = normalizePromptKey(candidate.prompt);
+    const normPrefix = normalizePromptKey(firstWords(candidate.prompt, 15));
+
+    if (!normPrompt) continue;
+    if (existingKeys.has(normPrompt)) continue;
+    if (normPrefix.split(' ').length >= 5 && existingPrefixes.has(normPrefix)) continue;
+
+    let finalId = candidate.id;
+    if (!finalId || existingIds.has(finalId)) {
+      finalId = `q_${Date.now().toString(36)}_${mergedQuestions.length + addedCount + 1}`;
+    }
+
+    existingIds.add(finalId);
+    existingKeys.add(normPrompt);
+    if (normPrefix.split(' ').length >= 5) existingPrefixes.add(normPrefix);
+
+    addedItems.push({ q: { ...candidate, id: finalId }, crops });
+    addedCount += 1;
+  }
+
+  // Insert each new question right after the last question of its matching passageId (if any)
+  for (const item of addedItems) {
+    let insertAt = mergedQuestions.length;
+    if (item.q.passageId) {
+      for (let j = mergedQuestions.length - 1; j >= 0; j -= 1) {
+        if (mergedQuestions[j].passageId === item.q.passageId) {
+          insertAt = j + 1;
+          break;
+        }
+      }
+    }
+    mergedQuestions.splice(insertAt, 0, item.q);
+    mergedQuestionCrops.splice(insertAt, 0, item.crops);
+  }
+
+  const addedIdSet = new Set(addedItems.map((it) => it.q.id));
+  const addedIndices: number[] = [];
+  mergedQuestions.forEach((q, idx) => {
+    if (addedIdSet.has(q.id)) addedIndices.push(idx);
+  });
+
+  return { mergedQuestions, mergedQuestionCrops, addedCount, addedIndices };
+}
+
+export async function extractExamFromPdf(params: {
+  file: File;
+  apiKey: string;
+  targetExamType: ExamType;
+  model?: string;
+  expectedQuestionCount?: number;
+  onProgress?: (message: string) => void;
+}): Promise<Partial<Exam> & { uploadedImagesCount?: number }> {
+  const { file, apiKey, targetExamType, model, expectedQuestionCount, onProgress } = params;
+
+  if (!apiKey.trim()) {
+    throw new Error('Vui lòng nhập Gemini API Key.');
+  }
+  if (file.type !== 'application/pdf' && !file.name.toLowerCase().endsWith('.pdf')) {
+    throw new Error('Chỉ hỗ trợ định dạng file .pdf.');
+  }
+  if (file.size > MAX_PDF_BYTES) {
+    throw new Error('Dung lượng file PDF vượt quá giới hạn tối đa 20MB.');
+  }
+
+  onProgress?.('Bước 1/2: AI đang đọc đề & định vị hình ảnh...');
+  const base64Data = await fileToBase64(file);
+
+  const parsed = await callGeminiPdfJson({
+    base64Data,
+    prompt: buildExtractionPrompt(targetExamType, expectedQuestionCount),
+    apiKey,
+    model,
+  });
 
   const { exam, passageCrops, questionCrops } = sanitizeExtractedExam(
     parsed,
@@ -467,9 +682,49 @@ export async function extractExamFromPdf(params: {
     throw new Error('AI không tìm thấy câu hỏi nào trong file PDF này.');
   }
 
+  let finalQuestions = exam.questions;
+  let finalQuestionCrops = questionCrops;
+
+  if (
+    expectedQuestionCount &&
+    expectedQuestionCount > 0 &&
+    finalQuestions.length < expectedQuestionCount
+  ) {
+    const missing = expectedQuestionCount - finalQuestions.length;
+    onProgress?.(
+      `Phát hiện thiếu ${missing} câu (${finalQuestions.length}/${expectedQuestionCount}) — AI đang tự động rà soát lại PDF để bù nốt...`
+    );
+    try {
+      const pass2 = await requestMissingQuestions({
+        base64Data,
+        apiKey,
+        model,
+        targetExamType,
+        expectedQuestionCount,
+        passages: exam.passages ?? [],
+        existingQuestions: finalQuestions,
+      });
+
+      if (pass2.questions.length > 0) {
+        const merged = mergeMissingQuestions({
+          existingQuestions: finalQuestions,
+          existingQuestionCrops: finalQuestionCrops,
+          newQuestions: pass2.questions,
+          newQuestionCrops: pass2.questionCrops,
+        });
+        finalQuestions = merged.mergedQuestions;
+        finalQuestionCrops = merged.mergedQuestionCrops;
+      }
+    } catch (err) {
+      console.warn('[pdfExamImporter] Auto-Fill Pass 2 failed, keeping Pass 1 results:', err);
+    }
+  }
+
+  exam.questions = finalQuestions;
+
   const totalCrops =
     passageCrops.reduce((sum, c) => sum + c.length, 0) +
-    questionCrops.reduce((sum, c) => sum + c.length, 0);
+    finalQuestionCrops.reduce((sum, c) => sum + c.length, 0);
 
   let uploadedImagesCount = 0;
   if (totalCrops > 0) {
@@ -479,7 +734,7 @@ export async function extractExamFromPdf(params: {
     uploadedImagesCount = await cropAndUploadPdfImages({
       file,
       passageCrops,
-      questionCrops,
+      questionCrops: finalQuestionCrops,
       passages: exam.passages ?? [],
       questions: exam.questions,
     });
@@ -487,6 +742,82 @@ export async function extractExamFromPdf(params: {
 
   return {
     ...exam,
+    uploadedImagesCount,
+  };
+}
+
+export async function fillMissingQuestionsFromPdf(params: {
+  file: File;
+  apiKey: string;
+  targetExamType: ExamType;
+  model?: string;
+  expectedQuestionCount?: number;
+  passages: Passage[];
+  existingQuestions: Question[];
+  onProgress?: (message: string) => void;
+}): Promise<{
+  questions: Question[];
+  addedCount: number;
+  uploadedImagesCount: number;
+}> {
+  const {
+    file,
+    apiKey,
+    targetExamType,
+    model,
+    expectedQuestionCount,
+    passages,
+    existingQuestions,
+    onProgress,
+  } = params;
+
+  if (!apiKey.trim()) {
+    throw new Error('Vui lòng nhập Gemini API Key.');
+  }
+  if (file.type !== 'application/pdf' && !file.name.toLowerCase().endsWith('.pdf')) {
+    throw new Error('Chỉ hỗ trợ định dạng file .pdf.');
+  }
+
+  onProgress?.('AI đang rà soát lại PDF để tìm các câu hỏi còn thiếu...');
+  const base64Data = await fileToBase64(file);
+
+  const pass = await requestMissingQuestions({
+    base64Data,
+    apiKey,
+    model,
+    targetExamType,
+    expectedQuestionCount,
+    passages,
+    existingQuestions,
+  });
+
+  if (pass.questions.length === 0) {
+    return { questions: existingQuestions, addedCount: 0, uploadedImagesCount: 0 };
+  }
+
+  const merged = mergeMissingQuestions({
+    existingQuestions,
+    existingQuestionCrops: existingQuestions.map(() => []),
+    newQuestions: pass.questions,
+    newQuestionCrops: pass.questionCrops,
+  });
+
+  const newCropsCount = merged.mergedQuestionCrops.reduce((sum, c) => sum + c.length, 0);
+  let uploadedImagesCount = 0;
+  if (merged.addedCount > 0 && newCropsCount > 0) {
+    onProgress?.(`Đang cắt và tải ${newCropsCount} hình ảnh cho các câu vừa bù...`);
+    uploadedImagesCount = await cropAndUploadPdfImages({
+      file,
+      passageCrops: [],
+      questionCrops: merged.mergedQuestionCrops,
+      passages: [],
+      questions: merged.mergedQuestions,
+    });
+  }
+
+  return {
+    questions: merged.mergedQuestions,
+    addedCount: merged.addedCount,
     uploadedImagesCount,
   };
 }

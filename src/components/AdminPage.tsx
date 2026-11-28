@@ -27,7 +27,11 @@ import {
 } from 'lucide-react';
 import React, { useCallback, useEffect, useState } from 'react';
 import { deleteExam, fetchExams, upsertExam } from '../lib/examService';
-import { DEFAULT_GEMINI_MODEL, extractExamFromPdf } from '../lib/pdfExamImporter';
+import {
+  DEFAULT_GEMINI_MODEL,
+  extractExamFromPdf,
+  fillMissingQuestionsFromPdf,
+} from '../lib/pdfExamImporter';
 import {
   addAppAdmin,
   fetchAppAdmins,
@@ -472,6 +476,77 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     }
   };
 
+  const handleFillMissingQuestions = async () => {
+    if (!pdfFile) {
+      setStatusBanner({
+        type: 'error',
+        text: 'Vui lòng giữ file PDF đề thi đã chọn để AI rà soát bù câu thiếu.',
+      });
+      return;
+    }
+    if (!geminiApiKey.trim()) {
+      setStatusBanner({
+        type: 'error',
+        text: 'Vui lòng nhập Gemini API Key để AI rà soát câu thiếu.',
+      });
+      return;
+    }
+
+    const parsedExpected = Number(expectedQuestionCount);
+    const validExpected =
+      Number.isFinite(parsedExpected) && parsedExpected > 0
+        ? Math.floor(parsedExpected)
+        : undefined;
+
+    setExtractingPdf(true);
+    setExtractProgressText('AI đang rà soát lại PDF để tìm các câu hỏi còn thiếu...');
+    try {
+      const res = await fillMissingQuestionsFromPdf({
+        file: pdfFile,
+        apiKey: geminiApiKey,
+        targetExamType: examType,
+        model: geminiModel,
+        expectedQuestionCount: validExpected,
+        passages,
+        existingQuestions: questions,
+        onProgress: setExtractProgressText,
+      });
+
+      setQuestions(res.questions);
+
+      const imgNote =
+        res.uploadedImagesCount > 0
+          ? ` và cắt/tải thêm ${res.uploadedImagesCount} hình ảnh`
+          : '';
+
+      if (res.addedCount === 0) {
+        setStatusBanner({
+          type: 'warning',
+          text: `AI đã rà soát thêm nhưng chưa tìm thấy câu mới nào (hiện có ${res.questions.length}${validExpected ? `/${validExpected}` : ''} câu). Bạn có thể bấm thử lại hoặc bổ sung thủ công.`,
+        });
+      } else if (validExpected && res.questions.length < validExpected) {
+        const missing = validExpected - res.questions.length;
+        setStatusBanner({
+          type: 'warning',
+          text: `AI đã bù thêm ${res.addedCount} câu${imgNote} (hiện có ${res.questions.length}/${validExpected} câu) — còn thiếu ${missing} câu.`,
+        });
+      } else {
+        setStatusBanner({
+          type: 'success',
+          text: `AI đã bù thêm ${res.addedCount} câu${imgNote}! Tổng cộng hiện có ${res.questions.length} câu hỏi.`,
+        });
+      }
+    } catch (err) {
+      setStatusBanner({
+        type: 'error',
+        text: err instanceof Error ? err.message : 'Lỗi rà soát bù câu thiếu từ PDF.',
+      });
+    } finally {
+      setExtractingPdf(false);
+      setExtractProgressText('');
+    }
+  };
+
   const handleImportJsonToEditor = () => {
     setJsonError(null);
     if (!jsonInput.trim()) {
@@ -851,7 +926,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
             {statusBanner && (
               <div
-                className={`rounded-2xl border p-3.5 text-xs sm:text-sm font-medium flex items-center gap-2.5 ${
+                className={`rounded-2xl border p-3.5 text-xs sm:text-sm font-medium flex flex-wrap items-center justify-between gap-2.5 ${
                   statusBanner.type === 'success'
                     ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-900 text-emerald-800 dark:text-emerald-300'
                     : statusBanner.type === 'warning'
@@ -859,12 +934,27 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     : 'bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-900 text-rose-800 dark:text-rose-300'
                 }`}
               >
-                {statusBanner.type === 'success' ? (
-                  <CheckCircle2 className="w-4 h-4 shrink-0" />
-                ) : (
-                  <AlertTriangle className="w-4 h-4 shrink-0" />
+                <div className="flex items-center gap-2.5 min-w-0 flex-1">
+                  {statusBanner.type === 'success' ? (
+                    <CheckCircle2 className="w-4 h-4 shrink-0" />
+                  ) : (
+                    <AlertTriangle className="w-4 h-4 shrink-0" />
+                  )}
+                  <span>{statusBanner.text}</span>
+                </div>
+                {statusBanner.type === 'warning' && pdfFile && (
+                  <button
+                    type="button"
+                    disabled={extractingPdf}
+                    onClick={() => {
+                      void handleFillMissingQuestions();
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-full bg-amber-600 hover:bg-amber-700 disabled:opacity-50 px-3 py-1.5 text-xs font-semibold text-white transition-colors shrink-0 cursor-pointer"
+                  >
+                    <Sparkles className="w-3.5 h-3.5" />
+                    {extractingPdf ? 'Đang rà soát...' : 'Tìm & bù nốt câu thiếu'}
+                  </button>
                 )}
-                <span>{statusBanner.text}</span>
               </div>
             )}
 
