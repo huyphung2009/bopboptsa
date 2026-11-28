@@ -190,6 +190,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   const [expectedQuestionCount, setExpectedQuestionCount] = useState<string>('');
   const [isDraggingPdf, setIsDraggingPdf] = useState(false);
   const [extractingPdf, setExtractingPdf] = useState(false);
+  const [extractProgressText, setExtractProgressText] = useState<string>('');
 
   const loadRepo = useCallback(async () => {
     setLoadingRepo(true);
@@ -415,6 +416,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     }
 
     setExtractingPdf(true);
+    setExtractProgressText('Bước 1/2: AI đang đọc đề & định vị hình ảnh...');
     try {
       const parsedExpected = Number(expectedQuestionCount);
       const validExpected =
@@ -428,6 +430,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
         targetExamType: examType,
         model: geminiModel,
         expectedQuestionCount: validExpected,
+        onProgress: setExtractProgressText,
       });
 
       setTitle(extracted.title ?? '');
@@ -443,16 +446,19 @@ export const AdminPage: React.FC<AdminPageProps> = ({
       );
 
       const extractedCount = extracted.questions?.length ?? 0;
+      const imgCount = extracted.uploadedImagesCount ?? 0;
+      const imgNote = imgCount > 0 ? ` và cắt/tải ${imgCount} hình ảnh` : '';
+
       if (validExpected && extractedCount < validExpected) {
         const missing = validExpected - extractedCount;
         setStatusBanner({
           type: 'warning',
-          text: `AI bóc tách được ${extractedCount}/${validExpected} câu — hãy kiểm tra xem ngữ liệu nào đang bị thiếu ${missing} câu để bổ sung nhanh.`,
+          text: `AI bóc tách được ${extractedCount}/${validExpected} câu${imgNote} — hãy kiểm tra xem ngữ liệu nào đang bị thiếu ${missing} câu để bổ sung nhanh.`,
         });
       } else {
         setStatusBanner({
           type: 'success',
-          text: `AI đã bóc tách thành công ${extractedCount} câu hỏi và ${extracted.passages?.length ?? 0} ngữ liệu từ PDF! Hãy kiểm tra lại bên dưới và bấm "Lưu đề lên hệ thống".`,
+          text: `AI đã bóc tách thành công ${extractedCount} câu hỏi, ${extracted.passages?.length ?? 0} ngữ liệu${imgNote} từ PDF! Hãy kiểm tra lại bên dưới và bấm "Lưu đề lên hệ thống".`,
         });
       }
     } catch (err) {
@@ -462,6 +468,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
       });
     } finally {
       setExtractingPdf(false);
+      setExtractProgressText('');
     }
   };
 
@@ -1037,7 +1044,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({
               {extractingPdf && (
                 <div className="space-y-1.5">
                   <div className="flex items-center justify-between text-xs font-medium text-[#5e4249] dark:text-[#ebc9cf]">
-                    <span>AI đang đọc công thức &amp; bóc tách câu hỏi từ PDF...</span>
+                    <span>
+                      {extractProgressText || 'Bước 1/2: AI đang đọc đề & định vị hình ảnh...'}
+                    </span>
                     <span className="font-mono text-crimson dark:text-[#fbbac3]">
                       {geminiModel || DEFAULT_GEMINI_MODEL}
                     </span>
@@ -1341,6 +1350,46 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                             Xem trước LaTeX
                           </div>
                           <MathText text={p.content} />
+                        </div>
+                      )}
+
+                      {p.images && p.images.length > 0 && (
+                        <div className="space-y-2">
+                          <div className="text-[11px] font-semibold text-[#5e4249] dark:text-[#ebc9cf]">
+                            Hình ảnh ngữ liệu ({p.images.length})
+                          </div>
+                          <div className="flex flex-wrap gap-3">
+                            {p.images.map((imgUrl, imgIdx) => (
+                              <div
+                                key={`${imgUrl}-${imgIdx}`}
+                                className="group relative rounded-xl border border-[var(--line)] bg-white p-1.5 shadow-xs"
+                              >
+                                <img
+                                  src={imgUrl}
+                                  alt={`Ngữ liệu ${p.id} - hình ${imgIdx + 1}`}
+                                  className="h-28 w-auto max-w-[220px] rounded-lg object-contain"
+                                />
+                                <button
+                                  type="button"
+                                  onClick={() => {
+                                    const next = [...passages];
+                                    const filtered = (p.images ?? []).filter(
+                                      (_, i) => i !== imgIdx
+                                    );
+                                    next[idx] = {
+                                      ...p,
+                                      images: filtered.length > 0 ? filtered : undefined,
+                                    };
+                                    setPassages(next);
+                                  }}
+                                  className="absolute -top-2 -right-2 rounded-full bg-rose-600 p-1 text-white shadow-sm opacity-90 hover:opacity-100 cursor-pointer"
+                                  title="Xóa ảnh này"
+                                >
+                                  <X className="w-3 h-3" />
+                                </button>
+                              </div>
+                            ))}
+                          </div>
                         </div>
                       )}
                     </div>

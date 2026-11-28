@@ -1,5 +1,20 @@
+import * as pdfjsLib from 'pdfjs-dist';
+import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 import type { Exam, ExamSection, ExamType, Passage, Question } from '../types/exam';
 import { normalizeExamType } from '../utils/examTypes';
+import { supabase } from './supabase';
+
+pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
+
+export interface ExtractedCrop {
+  page: number;
+  box_2d: [number, number, number, number];
+  caption?: string;
+}
+
+const EXAM_IMAGES_BUCKET = 'exam-images';
+const PDF_RENDER_SCALE = 2.5;
+const CROP_MARGIN_NORM = 20; // 2% of 0..1000 normalized coordinates
 
 const MAX_PDF_BYTES = 20 * 1024 * 1024; // 20MB
 export const DEFAULT_GEMINI_MODEL = 'gemini-3.8-flash';
@@ -40,7 +55,12 @@ Hãy quét tuần tự từng trang từ đầu đến cuối file PDF đính k�
 
 YÊU CẦU BẮT BUỘC:
 1. Chỉ trả về JSON thuần hợp lệ (không markdown code fence, không giải thích thừa).
-2. Quét tuần tự từng trang từ trang đầu đến trang cuối, KHÔNG được bỏ qua câu hỏi nằm ở vị trí ngắt trang hoặc câu hỏi có hình vẽ/đồ thị/bảng biểu. Nếu câu hỏi hoặc ngữ liệu có hình vẽ/đồ thị không thể biểu diễn bằng chữ, vẫn giữ nguyên đầy đủ câu hỏi và các đáp án, đồng thời chèn ghi chú "[Cần chèn hình từ PDF]" vào vị trí phù hợp thay vì bỏ qua câu đó.
+2. Quét tuần tự từng trang từ trang đầu đến trang cuối, KHÔNG được bỏ qua câu hỏi nằm ở vị trí ngắt trang hoặc câu hỏi có hình vẽ/đồ thị/bảng biểu.
+   - BẤT CỨ KHI NÀO gặp hình vẽ, đồ thị, biểu đồ, sơ đồ mạch điện, hình học, công thức hóa học dạng hình hoặc bảng số liệu phức tạp trong PDF (ở cả Ngữ liệu lẫn Câu hỏi), BẮT BUỘC phải trả về mảng "extracted_crops" cho đúng ngữ liệu hoặc câu hỏi đó:
+     + Mỗi phần tử gồm: { "page": <số trang bắt đầu từ 1>, "box_2d": [ymin, xmin, ymax, xmax], "caption": "Mô tả ngắn" }.
+     + Tọa độ "box_2d" chuẩn hóa từ 0 đến 1000 (0 là mép trên/trái, 1000 là mép dưới/phải của trang PDF), phải bao trọn cả hình vẽ lẫn tên trục tọa độ, số liệu và chú thích đi kèm.
+     + Nếu một ngữ liệu hoặc một câu hỏi có nhiều hình ảnh, trả về nhiều phần tử trong "extracted_crops".
+     + Vẫn giữ nguyên đầy đủ phần chữ của câu hỏi và các đáp án (không được bỏ qua câu).
 3. Giữ nguyên toàn bộ công thức Toán, Vật lí, Hóa học dưới dạng LaTeX:
    - Dùng $...$ cho công thức nội dòng (inline).
    - Dùng $$...$$ cho công thức đứng riêng dòng (block).
@@ -70,7 +90,10 @@ SCHEMA JSON MỤC TIÊU:
       "id": "p1",
       "section": "Tư duy Đọc hiểu",
       "title": "Tiêu đề ngữ liệu",
-      "content": "Nội dung đầy đủ của ngữ liệu..."
+      "content": "Nội dung đầy đủ của ngữ liệu...",
+      "extracted_crops": [
+        { "page": 1, "box_2d": [120, 100, 450, 900], "caption": "Hình minh họa hoặc biểu đồ (nếu có)" }
+      ]
     }
   ],
   "questions": [
@@ -80,6 +103,9 @@ SCHEMA JSON MỤC TIÊU:
       "section": "Tư duy Toán học",
       "sectionId": "sec-1",
       "prompt": "Nội dung câu hỏi...",
+      "extracted_crops": [
+        { "page": 2, "box_2d": [200, 150, 520, 820], "caption": "Đồ thị hàm số (nếu có)" }
+      ],
       "options": [
         {"id": "A", "text": "..."},
         {"id": "B", "text": "..."},
@@ -95,7 +121,187 @@ SCHEMA JSON MỤC TIÊU:
 }
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-function sanitizeExtractedExam(raw: any, targetExamType: ExamType): Partial<Exam> {
+function parseExtractedCrops(rawCrops: any): ExtractedCrop[] {
+  if (!Array.isArray(rawCrops)) return [];
+  const valid: ExtractedCrop[] = [];
+  for (const item of rawCrops) {
+    const page = Number(item?.page);
+    const box = item?.box_2d;
+    if (
+      Number.isFinite(page) &&
+      page >= 1 &&
+      Array.isArray(box) &&
+      box.length === 4 &&
+      box.every((n) => Number.isFinite(Number(n)))
+    ) {
+      const [ymin, xmin, ymax, xmax] = box.map(Number) as [
+        number,
+        number,
+        number,
+        number,
+      ];
+      if (ymax > ymin && xmax > xmin) {
+        valid.push({
+          page: Math.floor(page),
+          box_2d: [ymin, xmin, ymax, xmax],
+          caption: item?.caption ? String(item.caption) : undefined,
+        });
+      }
+    }
+  }
+  return valid;
+}
+
+function canvasToWebpBlob(canvas: HTMLCanvasElement): Promise<Blob> {
+  return new Promise((resolve, reject) => {
+    canvas.toBlob(
+      (blob) => {
+        if (blob) {
+          resolve(blob);
+        } else {
+          reject(new Error('Không thể tạo ảnh WebP từ canvas.'));
+        }
+      },
+      'image/webp',
+      0.92
+    );
+  });
+}
+
+async function cropAndUploadPdfImages(params: {
+  file: File;
+  passageCrops: ExtractedCrop[][];
+  questionCrops: ExtractedCrop[][];
+  passages: Passage[];
+  questions: Question[];
+}): Promise<number> {
+  const { file, passageCrops, questionCrops, passages, questions } = params;
+  const totalCrops =
+    passageCrops.reduce((sum, c) => sum + c.length, 0) +
+    questionCrops.reduce((sum, c) => sum + c.length, 0);
+
+  if (totalCrops === 0) return 0;
+
+  const arrayBuffer = await file.arrayBuffer();
+  const pdfDoc = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+  const pageCanvasCache = new Map<number, HTMLCanvasElement>();
+
+  const getPageCanvas = async (pageNum: number): Promise<HTMLCanvasElement | null> => {
+    if (pageNum < 1 || pageNum > pdfDoc.numPages) return null;
+    const cached = pageCanvasCache.get(pageNum);
+    if (cached) return cached;
+
+    const page = await pdfDoc.getPage(pageNum);
+    const viewport = page.getViewport({ scale: PDF_RENDER_SCALE });
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.max(1, Math.round(viewport.width));
+    canvas.height = Math.max(1, Math.round(viewport.height));
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+
+    await page.render({ canvasContext: ctx, viewport, canvas }).promise;
+    pageCanvasCache.set(pageNum, canvas);
+    return canvas;
+  };
+
+  let uploadedCount = 0;
+
+  const processCropList = async (crops: ExtractedCrop[]): Promise<string[]> => {
+    const urls: string[] = [];
+    for (const crop of crops) {
+      try {
+        const pageCanvas = await getPageCanvas(crop.page);
+        if (!pageCanvas) continue;
+
+        const [rawYmin, rawXmin, rawYmax, rawXmax] = crop.box_2d;
+        const ymin = Math.max(0, Math.min(1000, rawYmin) - CROP_MARGIN_NORM);
+        const xmin = Math.max(0, Math.min(1000, rawXmin) - CROP_MARGIN_NORM);
+        const ymax = Math.min(1000, Math.max(0, rawYmax) + CROP_MARGIN_NORM);
+        const xmax = Math.min(1000, Math.max(0, rawXmax) + CROP_MARGIN_NORM);
+
+        const sx = Math.max(0, Math.floor((xmin / 1000) * pageCanvas.width));
+        const sy = Math.max(0, Math.floor((ymin / 1000) * pageCanvas.height));
+        const sw = Math.min(
+          pageCanvas.width - sx,
+          Math.max(1, Math.ceil(((xmax - xmin) / 1000) * pageCanvas.width))
+        );
+        const sh = Math.min(
+          pageCanvas.height - sy,
+          Math.max(1, Math.ceil(((ymax - ymin) / 1000) * pageCanvas.height))
+        );
+
+        if (sw <= 1 || sh <= 1) continue;
+
+        const cropCanvas = document.createElement('canvas');
+        cropCanvas.width = sw;
+        cropCanvas.height = sh;
+        const cropCtx = cropCanvas.getContext('2d');
+        if (!cropCtx) continue;
+
+        cropCtx.drawImage(pageCanvas, sx, sy, sw, sh, 0, 0, sw, sh);
+        const blob = await canvasToWebpBlob(cropCanvas);
+
+        const fileName = `pdf-crops/${Date.now()}-${crypto.randomUUID().slice(0, 8)}.webp`;
+        const { error: uploadError } = await supabase.storage
+          .from(EXAM_IMAGES_BUCKET)
+          .upload(fileName, blob, {
+            contentType: 'image/webp',
+            upsert: false,
+          });
+
+        if (uploadError) {
+          console.warn('[pdfExamImporter] Upload crop failed:', uploadError.message);
+          continue;
+        }
+
+        const { data: pubData } = supabase.storage
+          .from(EXAM_IMAGES_BUCKET)
+          .getPublicUrl(fileName);
+
+        if (pubData?.publicUrl) {
+          urls.push(pubData.publicUrl);
+          uploadedCount += 1;
+        }
+      } catch (err) {
+        console.warn('[pdfExamImporter] Failed to crop/upload image:', err);
+      }
+    }
+    return urls;
+  };
+
+  for (let i = 0; i < passages.length; i += 1) {
+    const crops = passageCrops[i] ?? [];
+    if (crops.length === 0) continue;
+    const urls = await processCropList(crops);
+    if (urls.length > 0) {
+      passages[i] = {
+        ...passages[i],
+        images: [...(passages[i].images ?? []), ...urls],
+      };
+    }
+  }
+
+  for (let i = 0; i < questions.length; i += 1) {
+    const crops = questionCrops[i] ?? [];
+    if (crops.length === 0) continue;
+    const urls = await processCropList(crops);
+    if (urls.length > 0) {
+      questions[i] = {
+        ...questions[i],
+        images: [...(questions[i].images ?? []), ...urls],
+      };
+    }
+  }
+
+  return uploadedCount;
+}
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+function sanitizeExtractedExam(raw: any, targetExamType: ExamType): {
+  exam: Partial<Exam>;
+  passageCrops: ExtractedCrop[][];
+  questionCrops: ExtractedCrop[][];
+} {
   const sections: ExamSection[] | undefined = Array.isArray(raw?.sections)
     ? raw.sections.map((s: Partial<ExamSection>, idx: number) => ({
         id: String(s.id || `sec-${idx + 1}`),
@@ -104,17 +310,24 @@ function sanitizeExtractedExam(raw: any, targetExamType: ExamType): Partial<Exam
       }))
     : undefined;
 
+  const passageCrops: ExtractedCrop[][] = [];
   const passages: Passage[] = Array.isArray(raw?.passages)
-    ? raw.passages.map((p: Partial<Passage>, idx: number) => ({
-        id: String(p.id || `p${idx + 1}`),
-        section: String(p.section || 'Tư duy Đọc hiểu'),
-        title: String(p.title || `Ngữ liệu ${idx + 1}`),
-        content: String(p.content || ''),
-      }))
+    ? raw.passages.map((p: Partial<Passage> & { extracted_crops?: unknown }, idx: number) => {
+        passageCrops.push(parseExtractedCrops(p.extracted_crops));
+        return {
+          id: String(p.id || `p${idx + 1}`),
+          section: String(p.section || 'Tư duy Đọc hiểu'),
+          title: String(p.title || `Ngữ liệu ${idx + 1}`),
+          content: String(p.content || ''),
+          images: Array.isArray(p.images) ? p.images.map(String) : undefined,
+        };
+      })
     : [];
 
+  const questionCrops: ExtractedCrop[][] = [];
   const questions: Question[] = Array.isArray(raw?.questions)
-    ? raw.questions.map((q: Partial<Question>, idx: number) => {
+    ? raw.questions.map((q: Partial<Question> & { extracted_crops?: unknown }, idx: number) => {
+        questionCrops.push(parseExtractedCrops(q.extracted_crops));
         const type =
           q.type === 'single_choice' ||
           q.type === 'multiple_choice_multi' ||
@@ -131,6 +344,7 @@ function sanitizeExtractedExam(raw: any, targetExamType: ExamType): Partial<Exam
           sectionId: q.sectionId ? String(q.sectionId) : undefined,
           passageId: q.passageId ? String(q.passageId) : undefined,
           prompt: String(q.prompt || ''),
+          images: Array.isArray(q.images) ? q.images.map(String) : undefined,
           options: Array.isArray(q.options) ? q.options : undefined,
           correctOption: q.correctOption ? String(q.correctOption) : undefined,
           statements: Array.isArray(q.statements) ? q.statements : undefined,
@@ -147,14 +361,18 @@ function sanitizeExtractedExam(raw: any, targetExamType: ExamType): Partial<Exam
     : [];
 
   return {
-    title: String(raw?.title || 'Đề thi trích xuất từ PDF'),
-    description: String(raw?.description || 'Đề thi được bóc tách tự động bởi Gemini AI'),
-    exam_type: normalizeExamType(raw?.exam_type ?? targetExamType),
-    section: String(raw?.section || 'Tổng hợp'),
-    duration_minutes: Math.max(5, Number(raw?.duration_minutes ?? 60)),
-    sections,
-    passages,
-    questions,
+    exam: {
+      title: String(raw?.title || 'Đề thi trích xuất từ PDF'),
+      description: String(raw?.description || 'Đề thi được bóc tách tự động bởi Gemini AI'),
+      exam_type: normalizeExamType(raw?.exam_type ?? targetExamType),
+      section: String(raw?.section || 'Tổng hợp'),
+      duration_minutes: Math.max(5, Number(raw?.duration_minutes ?? 60)),
+      sections,
+      passages,
+      questions,
+    },
+    passageCrops,
+    questionCrops,
   };
 }
 
@@ -164,8 +382,9 @@ export async function extractExamFromPdf(params: {
   targetExamType: ExamType;
   model?: string;
   expectedQuestionCount?: number;
-}): Promise<Partial<Exam>> {
-  const { file, apiKey, targetExamType, model, expectedQuestionCount } = params;
+  onProgress?: (message: string) => void;
+}): Promise<Partial<Exam> & { uploadedImagesCount?: number }> {
+  const { file, apiKey, targetExamType, model, expectedQuestionCount, onProgress } = params;
 
   if (!apiKey.trim()) {
     throw new Error('Vui lòng nhập Gemini API Key.');
@@ -177,6 +396,7 @@ export async function extractExamFromPdf(params: {
     throw new Error('Dung lượng file PDF vượt quá giới hạn tối đa 20MB.');
   }
 
+  onProgress?.('Bước 1/2: AI đang đọc đề & định vị hình ảnh...');
   const base64Data = await fileToBase64(file);
 
   const response = await fetch(
@@ -239,10 +459,34 @@ export async function extractExamFromPdf(params: {
     throw new Error('Không thể phân tích JSON trả về từ Gemini. Vui lòng thử lại.');
   }
 
-  const exam = sanitizeExtractedExam(parsed, targetExamType);
+  const { exam, passageCrops, questionCrops } = sanitizeExtractedExam(
+    parsed,
+    targetExamType
+  );
   if (!exam.questions || exam.questions.length === 0) {
     throw new Error('AI không tìm thấy câu hỏi nào trong file PDF này.');
   }
 
-  return exam;
+  const totalCrops =
+    passageCrops.reduce((sum, c) => sum + c.length, 0) +
+    questionCrops.reduce((sum, c) => sum + c.length, 0);
+
+  let uploadedImagesCount = 0;
+  if (totalCrops > 0) {
+    onProgress?.(
+      `Bước 2/2: Đang tự động cắt và tải ${totalCrops} hình ảnh từ PDF...`
+    );
+    uploadedImagesCount = await cropAndUploadPdfImages({
+      file,
+      passageCrops,
+      questionCrops,
+      passages: exam.passages ?? [],
+      questions: exam.questions,
+    });
+  }
+
+  return {
+    ...exam,
+    uploadedImagesCount,
+  };
 }

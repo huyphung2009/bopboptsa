@@ -1,6 +1,7 @@
 import { Check, CheckCircle2, GripVertical, XCircle } from 'lucide-react';
 import React, { useState } from 'react';
 import type { Question, UserAnswerValue } from '../types/exam';
+import { ExamImageGallery } from './ExamImageGallery';
 import { MathText } from './MathText';
 
 interface QuestionRendererProps {
@@ -26,6 +27,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
         <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
           <MathText text={question.prompt} />
         </div>
+        <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
 
         <div className="space-y-2.5">
           {(question.options ?? []).map((opt) => {
@@ -112,6 +114,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
           <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
             <MathText text={question.prompt} />
           </div>
+          <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
         </div>
 
         <div className="space-y-2.5">
@@ -203,6 +206,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
         <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
           <MathText text={question.prompt} />
         </div>
+        <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
 
         <div className="rounded-2xl border border-[var(--line)] overflow-hidden bg-white/90 dark:bg-[#1d0f15]/80">
           <div className="grid grid-cols-[1fr_72px_72px] bg-[#fff5f6] dark:bg-[#241219] px-4 py-2.5 text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3] border-b border-[var(--line)]">
@@ -375,6 +379,8 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
           })}
         </div>
 
+        <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
+
         {!readOnly && (
           <div className="rounded-2xl bg-white/90 dark:bg-[#1d0f15]/80 border border-[var(--line)] p-4">
             <p className="text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3] mb-2.5">
@@ -424,6 +430,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
       <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
         <MathText text={question.prompt} />
       </div>
+      <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
 
       <div>
         <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3] mb-2">

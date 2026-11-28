@@ -19,6 +19,7 @@ export interface Passage {
   title: string;
   section?: string;
   content: string;
+  images?: string[];
 }
 
 export interface ChoiceOption {
@@ -44,6 +45,7 @@ export interface Question {
   sectionId?: string;
   passageId?: string;
   prompt: string;
+  images?: string[];
   // single_choice
   options?: ChoiceOption[];
   correctOption?: string;

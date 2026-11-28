@@ -28,6 +28,7 @@ import {
 import { formatDuration, gradeQuestion, isQuestionAnswered } from '../utils/scoring';
 import { CalculatorModal } from './CalculatorModal';
 import { CloudBackdrop } from './CloudBackdrop';
+import { ExamImageGallery } from './ExamImageGallery';
 import { MathText } from './MathText';
 import { PacingBarTimer } from './PacingBarTimer';
 import { QuestionRenderer } from './QuestionRenderer';
@@ -755,6 +756,10 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                   <div className="text-[15px] leading-relaxed text-[#5e4249] dark:text-[#ebc9cf]">
                     <MathText text={currentPassage.content} />
                   </div>
+                  <ExamImageGallery
+                    images={currentPassage.images}
+                    altPrefix={`Hình ngữ liệu ${currentPassage.id}`}
+                  />
                 </div>
               </section>
 

@@ -372,6 +372,44 @@ export const QuestionEditorCard: React.FC<QuestionEditorCardProps> = ({
               <MathText text={question.prompt} />
             </div>
           )}
+
+          {question.images && question.images.length > 0 && (
+            <div className="space-y-2 pt-1">
+              <div className="text-[11px] font-semibold text-[#5e4249] dark:text-[#ebc9cf]">
+                Hình ảnh câu hỏi ({question.images.length})
+              </div>
+              <div className="flex flex-wrap gap-3">
+                {question.images.map((imgUrl, imgIdx) => (
+                  <div
+                    key={`${imgUrl}-${imgIdx}`}
+                    className="relative rounded-xl border border-[var(--line)] bg-white p-1.5 shadow-xs"
+                  >
+                    <img
+                      src={imgUrl}
+                      alt={`Câu ${index + 1} - hình ${imgIdx + 1}`}
+                      className="h-28 w-auto max-w-[220px] rounded-lg object-contain"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const filtered = (question.images ?? []).filter(
+                          (_, i) => i !== imgIdx
+                        );
+                        onChange({
+                          ...question,
+                          images: filtered.length > 0 ? filtered : undefined,
+                        });
+                      }}
+                      className="absolute -top-2 -right-2 rounded-full bg-rose-600 p-1 text-white shadow-sm opacity-90 hover:opacity-100 cursor-pointer"
+                      title="Xóa ảnh này"
+                    >
+                      <X className="w-3 h-3" />
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
 
         {/* 1. Single Choice Fields */}
