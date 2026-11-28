@@ -156,7 +156,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
   const [saving, setSaving] = useState(false);
   const [statusBanner, setStatusBanner] = useState<{
-    type: 'success' | 'error';
+    type: 'success' | 'warning' | 'error';
     text: string;
   } | null>(null);
 
@@ -187,6 +187,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   });
   const [showApiKey, setShowApiKey] = useState(false);
   const [pdfFile, setPdfFile] = useState<File | null>(null);
+  const [expectedQuestionCount, setExpectedQuestionCount] = useState<string>('');
   const [isDraggingPdf, setIsDraggingPdf] = useState(false);
   const [extractingPdf, setExtractingPdf] = useState(false);
 
@@ -415,11 +416,18 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
     setExtractingPdf(true);
     try {
+      const parsedExpected = Number(expectedQuestionCount);
+      const validExpected =
+        Number.isFinite(parsedExpected) && parsedExpected > 0
+          ? Math.floor(parsedExpected)
+          : undefined;
+
       const extracted = await extractExamFromPdf({
         file: pdfFile,
         apiKey: geminiApiKey,
         targetExamType: examType,
         model: geminiModel,
+        expectedQuestionCount: validExpected,
       });
 
       setTitle(extracted.title ?? '');
@@ -434,10 +442,19 @@ export const AdminPage: React.FC<AdminPageProps> = ({
           : [createEmptyQuestion(1)]
       );
 
-      setStatusBanner({
-        type: 'success',
-        text: `AI đã bóc tách thành công ${extracted.questions?.length ?? 0} câu hỏi và ${extracted.passages?.length ?? 0} ngữ liệu từ PDF! Hãy kiểm tra lại bên dưới và bấm "Lưu đề lên hệ thống".`,
-      });
+      const extractedCount = extracted.questions?.length ?? 0;
+      if (validExpected && extractedCount < validExpected) {
+        const missing = validExpected - extractedCount;
+        setStatusBanner({
+          type: 'warning',
+          text: `AI bóc tách được ${extractedCount}/${validExpected} câu — hãy kiểm tra xem ngữ liệu nào đang bị thiếu ${missing} câu để bổ sung nhanh.`,
+        });
+      } else {
+        setStatusBanner({
+          type: 'success',
+          text: `AI đã bóc tách thành công ${extractedCount} câu hỏi và ${extracted.passages?.length ?? 0} ngữ liệu từ PDF! Hãy kiểm tra lại bên dưới và bấm "Lưu đề lên hệ thống".`,
+        });
+      }
     } catch (err) {
       setStatusBanner({
         type: 'error',
@@ -830,6 +847,8 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                 className={`rounded-2xl border p-3.5 text-xs sm:text-sm font-medium flex items-center gap-2.5 ${
                   statusBanner.type === 'success'
                     ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-900 text-emerald-800 dark:text-emerald-300'
+                    : statusBanner.type === 'warning'
+                    ? 'bg-amber-50 dark:bg-amber-950/40 border-amber-200 dark:border-amber-900 text-amber-800 dark:text-amber-300'
                     : 'bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-900 text-rose-800 dark:text-rose-300'
                 }`}
               >
@@ -939,7 +958,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
               </div>
 
               {/* PDF Drag & Drop Zone */}
-              <label
+              <div
                 onDragOver={(e) => {
                   e.preventDefault();
                   setIsDraggingPdf(true);
@@ -951,22 +970,22 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                   const dropped = e.dataTransfer.files?.[0];
                   if (dropped) setPdfFile(dropped);
                 }}
-                className={`flex flex-col sm:flex-row items-center justify-between gap-3 rounded-2xl border border-dashed p-4 cursor-pointer transition-colors ${
+                className={`flex flex-col sm:flex-row items-center justify-between gap-3 rounded-2xl border border-dashed p-4 transition-colors ${
                   isDraggingPdf
                     ? 'border-crimson bg-[#ffeff1]/75 dark:bg-[#dc263e]/20'
                     : 'border-[#ef6c7e]/70 dark:border-[#ef6c7e]/35 bg-[#fff6f7]/80 dark:bg-[#190c11]/70 hover:border-crimson'
                 }`}
               >
-                <input
-                  type="file"
-                  accept="application/pdf,.pdf"
-                  className="hidden"
-                  onChange={(e) => {
-                    const selected = e.target.files?.[0] ?? null;
-                    setPdfFile(selected);
-                  }}
-                />
-                <div className="flex items-center gap-3 min-w-0">
+                <label className="flex items-center gap-3 min-w-0 flex-1 w-full cursor-pointer">
+                  <input
+                    type="file"
+                    accept="application/pdf,.pdf"
+                    className="hidden"
+                    onChange={(e) => {
+                      const selected = e.target.files?.[0] ?? null;
+                      setPdfFile(selected);
+                    }}
+                  />
                   <div className="w-10 h-10 rounded-xl bg-white dark:bg-[#241219] border border-[var(--line)] flex items-center justify-center shrink-0">
                     <FileUp className="w-4 h-4 text-crimson" />
                   </div>
@@ -980,21 +999,40 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                       Hỗ trợ đề Toán, Lý, Hóa, Sinh, Đọc hiểu với công thức LaTeX và bảng đáp án
                     </p>
                   </div>
-                </div>
+                </label>
 
-                <button
-                  type="button"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    void handleExtractPdf();
-                  }}
-                  disabled={extractingPdf || !pdfFile}
-                  className="btn btn-crimson btn-sm shrink-0"
-                >
-                  <Sparkles className="w-3.5 h-3.5" />
-                  {extractingPdf ? 'Đang bóc tách...' : 'Bóc tách đề từ PDF'}
-                </button>
-              </label>
+                <div className="flex flex-wrap items-center justify-end gap-2 shrink-0 w-full sm:w-auto">
+                  <div className="flex items-center gap-1.5">
+                    <label
+                      htmlFor="expected-question-count"
+                      className="text-[11px] font-semibold text-[#5e4249] dark:text-[#ebc9cf] whitespace-nowrap"
+                    >
+                      Số câu dự kiến
+                    </label>
+                    <input
+                      id="expected-question-count"
+                      type="number"
+                      min={1}
+                      max={300}
+                      value={expectedQuestionCount}
+                      onChange={(e) => setExpectedQuestionCount(e.target.value)}
+                      placeholder="VD: 40"
+                      className="w-20 rounded-full border border-[var(--line)] bg-white dark:bg-[#190c11] px-3 py-1.5 text-xs font-mono text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:outline-none"
+                    />
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      void handleExtractPdf();
+                    }}
+                    disabled={extractingPdf || !pdfFile}
+                    className="btn btn-crimson btn-sm shrink-0"
+                  >
+                    <Sparkles className="w-3.5 h-3.5" />
+                    {extractingPdf ? 'Đang bóc tách...' : 'Bóc tách đề từ PDF'}
+                  </button>
+                </div>
+              </div>
 
               {extractingPdf && (
                 <div className="space-y-1.5">
@@ -1243,7 +1281,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <div className="flex items-center gap-2 flex-1 min-w-[200px]">
                           <span className="rounded-full bg-[#ffeff1] dark:bg-[#dc263e]/25 px-2.5 py-0.5 text-[11px] font-mono font-semibold text-crimson dark:text-[#fbbac3]">
-                            {p.id}
+                            {p.id} · {questions.filter((q) => q.passageId === p.id).length} câu
                           </span>
                           <input
                             type="text"

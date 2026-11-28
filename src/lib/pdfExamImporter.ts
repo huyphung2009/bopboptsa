@@ -26,25 +26,34 @@ function fileToBase64(file: File): Promise<string> {
   });
 }
 
-function buildExtractionPrompt(targetExamType: ExamType): string {
+function buildExtractionPrompt(
+  targetExamType: ExamType,
+  expectedQuestionCount?: number
+): string {
+  const expectedRule =
+    expectedQuestionCount && expectedQuestionCount > 0
+      ? `\n8. ĐỐI CHIẾU SỐ LƯỢNG CÂU BẮT BUỘC: Đề thi này có đúng ${expectedQuestionCount} câu hỏi. Hãy quét kỹ và đối chiếu từng số thứ tự từ câu 1 đến câu ${expectedQuestionCount}, bắt buộc bóc tách ĐẦY ĐỦ đúng ${expectedQuestionCount} câu vào mảng "questions" (tuyệt đối không bỏ sót hoặc dừng sớm).`
+      : '';
+
   return `Bạn là chuyên gia số hóa đề thi Đánh giá tư duy TSA (${targetExamType}) của Đại học Bách khoa Hà Nội.
-Hãy đọc toàn bộ file PDF đính kèm và trích xuất CHÍNH XÁC 100% nội dung đề thi thành một đối tượng JSON hợp lệ theo đúng schema dưới đây.
+Hãy quét tuần tự từng trang từ đầu đến cuối file PDF đính kèm và trích xuất CHÍNH XÁC 100% nội dung đề thi thành một đối tượng JSON hợp lệ theo đúng schema dưới đây.
 
 YÊU CẦU BẮT BUỘC:
 1. Chỉ trả về JSON thuần hợp lệ (không markdown code fence, không giải thích thừa).
-2. Giữ nguyên toàn bộ công thức Toán, Vật lí, Hóa học dưới dạng LaTeX:
+2. Quét tuần tự từng trang từ trang đầu đến trang cuối, KHÔNG được bỏ qua câu hỏi nằm ở vị trí ngắt trang hoặc câu hỏi có hình vẽ/đồ thị/bảng biểu. Nếu câu hỏi hoặc ngữ liệu có hình vẽ/đồ thị không thể biểu diễn bằng chữ, vẫn giữ nguyên đầy đủ câu hỏi và các đáp án, đồng thời chèn ghi chú "[Cần chèn hình từ PDF]" vào vị trí phù hợp thay vì bỏ qua câu đó.
+3. Giữ nguyên toàn bộ công thức Toán, Vật lí, Hóa học dưới dạng LaTeX:
    - Dùng $...$ cho công thức nội dòng (inline).
    - Dùng $$...$$ cho công thức đứng riêng dòng (block).
    - Escape đúng dấu gạch chéo ngược trong JSON (ví dụ: "\\\\frac{a}{b}", "\\\\int_0^1", "\\\\sqrt{x}").
-3. Tự động tách các đoạn văn đọc hiểu hoặc ngữ liệu khoa học dùng chung vào mảng "passages" với id "p1", "p2",... và gắn "passageId" tương ứng cho các câu hỏi liên quan. Câu hỏi độc lập hoặc câu Toán không có đoạn văn thì bỏ trống hoặc không gắn "passageId".
-4. Nhận diện chính xác 5 dạng câu hỏi vào trường "type":
+4. Tự động tách các đoạn văn đọc hiểu hoặc ngữ liệu khoa học dùng chung vào mảng "passages" với id "p1", "p2",... và gắn "passageId" tương ứng cho các câu hỏi liên quan. Câu hỏi độc lập hoặc câu Toán không có đoạn văn thì bỏ trống hoặc không gắn "passageId".
+5. Nhận diện chính xác 5 dạng câu hỏi vào trường "type":
    - "single_choice": Trắc nghiệm 1 đáp án (A, B, C, D). Cần có "options": [{"id":"A","text":"..."}, ...] và "correctOption": "A".
    - "multiple_choice_multi": Trắc nghiệm nhiều đáp án đúng (Checkbox). Nếu câu hỏi có các cụm từ như "Chọn nhiều đáp án đúng", "Chọn các đáp án đúng", "Chọn 2 đáp án..." hoặc bảng đáp án có từ 2 chữ cái trở lên (VD: "A, C"), hãy gán type là "multiple_choice_multi", kèm "options": [{"id":"A","text":"..."}, ...] và "correctAnswers": ["A", "C"].
    - "true_false": Câu Đúng/Sai nhiều ý. Cần có "statements": [{"id":"s1","text":"...","correct":true}, ...].
    - "drag_drop": Điền từ / Kéo thả chỗ trống. Trong "prompt" đặt placeholder dạng [[b1]], [[b2]]...; cần có "blanks": [{"id":"b1","correctWord":"..."}] và "wordBank": ["...", ...] (bao gồm cả từ đúng và từ nhiễu nếu có).
    - "short_answer": Trả lời ngắn / Điền số. Cần có "correctAnswers": ["..."].
-5. Nếu đề thi trong PDF là đề tổng hợp gồm nhiều phần của kỳ thi TSA (Tư duy Toán học 60p - Tư duy Đọc hiểu 30p - Tư duy Khoa học 60p), hãy tạo mảng "sections" với id "sec-1", "sec-2",... kèm "duration_minutes" tương ứng cho từng phần, và gắn "sectionId" cho mỗi câu hỏi khớp với id phần đó.
-6. Nếu cuối file PDF có bảng đáp án hoặc hướng dẫn giải, hãy điền chính xác đáp án đúng vào từng câu và trích xuất lời giải chi tiết vào trường "explanation" (hỗ trợ LaTeX). Nếu không có đáp án trong PDF, đặt đáp án mặc định hợp lý và ghi chú ngắn trong "explanation".
+6. Nếu đề thi trong PDF là đề tổng hợp gồm nhiều phần của kỳ thi TSA (Tư duy Toán học 60p - Tư duy Đọc hiểu 30p - Tư duy Khoa học 60p), hãy tạo mảng "sections" với id "sec-1", "sec-2",... kèm "duration_minutes" tương ứng cho từng phần, và gắn "sectionId" cho mỗi câu hỏi khớp với id phần đó.
+7. Nếu cuối file PDF có bảng đáp án hoặc hướng dẫn giải, hãy điền chính xác đáp án đúng vào từng câu. Giữ "explanation" thật ngắn gọn (chỉ 1-2 câu cốt lõi nêu cách giải hoặc ý chính) để tiết kiệm token cho việc trích xuất đủ toàn bộ câu hỏi và ngữ liệu. Nếu không có đáp án trong PDF, đặt đáp án mặc định hợp lý và ghi chú ngắn trong "explanation".${expectedRule}
 
 SCHEMA JSON MỤC TIÊU:
 {
@@ -154,8 +163,9 @@ export async function extractExamFromPdf(params: {
   apiKey: string;
   targetExamType: ExamType;
   model?: string;
+  expectedQuestionCount?: number;
 }): Promise<Partial<Exam>> {
-  const { file, apiKey, targetExamType, model } = params;
+  const { file, apiKey, targetExamType, model, expectedQuestionCount } = params;
 
   if (!apiKey.trim()) {
     throw new Error('Vui lòng nhập Gemini API Key.');
@@ -187,7 +197,7 @@ export async function extractExamFromPdf(params: {
                 },
               },
               {
-                text: buildExtractionPrompt(targetExamType),
+                text: buildExtractionPrompt(targetExamType, expectedQuestionCount),
               },
             ],
           },
@@ -195,6 +205,7 @@ export async function extractExamFromPdf(params: {
         generationConfig: {
           responseMimeType: 'application/json',
           temperature: 0.1,
+          maxOutputTokens: 65536,
         },
       }),
     }
