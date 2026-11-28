@@ -35,8 +35,8 @@ import { CloudBackdrop } from './CloudBackdrop';
 import { ExamModeModal } from './ExamModeModal';
 import { LeaderboardModal } from './LeaderboardModal';
 import { LegalModal, type LegalTab } from './LegalModal';
-import { Logo } from './Logo';
 import { MistTyper } from './MistTyper';
+import { ParabolLogo } from './ParabolLogo';
 import { ParticleCanvas } from './ParticleCanvas';
 import { RankBadge, XpProgressBar } from './RankBadge';
 import { RanksModal } from './RanksModal';
@@ -195,10 +195,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               }}
               className="flex items-center gap-2.5 rounded-full py-1 pr-1 shrink-0 group"
             >
-              <Logo className="w-6 h-6 sm:w-7 sm:h-7 transition-transform duration-300 group-hover:scale-105 text-[#2a161b]" />
-              <span className="text-[15.5px] font-semibold tracking-[-0.02em] text-crimson">
-                parabol
-              </span>
+              <ParabolLogo size={26} />
             </a>
 
             <nav className="hidden lg:flex items-center gap-0.5" aria-label="Điều hướng chính">
@@ -349,10 +346,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           />
           <div className="absolute right-0 top-0 h-full w-[86%] max-w-[360px] bg-white/95 dark:bg-[#190c11]/95 backdrop-blur-2xl px-6 pb-10 pt-5 shadow-2xl border-l border-[var(--line)] flex flex-col">
             <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <Logo className="w-6 h-6 text-[#2a161b] dark:text-[#fbbac3]" />
-                <span className="text-[15px] font-semibold text-crimson">parabol</span>
-              </div>
+              <ParabolLogo size={24} />
               <button
                 type="button"
                 onClick={() => setDrawerOpen(false)}
@@ -889,12 +883,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         <div className="mx-auto max-w-[1200px]">
           <div className="grid gap-10 pb-10 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr]">
             <div>
-              <div className="flex items-center gap-2.5">
-                <Logo className="w-7 h-7 text-[#2a161b] dark:text-[#fbbac3]" />
-                <span className="text-[16px] font-semibold tracking-[-0.02em] text-crimson">
-                  parabol
-                </span>
-              </div>
+              <ParabolLogo size={28} />
               <p className="mt-3.5 max-w-[320px] text-[13px] leading-relaxed text-[#876870] dark:text-[#b88c95]">
                 Nền tảng luyện thi trực tuyến đa kỳ thi — TSA · HSA · V-ACT · THPT Quốc gia.
               </p>

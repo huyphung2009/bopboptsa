@@ -2,7 +2,7 @@ import { AlertCircle, Lock, LogIn, Mail, User, UserPlus, X } from 'lucide-react'
 import React, { useState } from 'react';
 import { supabase } from '../lib/supabase';
 import { LegalModal, type LegalTab } from './LegalModal';
-import { Logo } from './Logo';
+import { ParabolLogo } from './ParabolLogo';
 
 interface AuthModalProps {
   isOpen: boolean;
@@ -98,7 +98,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-[var(--line)] bg-[#fff6f7]/75 dark:bg-[#241219]/65">
           <div className="flex items-center gap-2.5 min-w-0">
-            <Logo className="w-6 h-6 shrink-0 text-[#2a161b] dark:text-[#fbbac3]" />
+            <ParabolLogo size={26} showText={false} className="shrink-0" />
             <div className="min-w-0">
               <h3 className="text-base font-semibold text-[#2a161b] dark:text-[#fff2f4]">
                 {pendingExamTitle ? 'Vào phòng thi' : 'Đăng nhập Parabol'}

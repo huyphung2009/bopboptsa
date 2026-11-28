@@ -44,7 +44,7 @@ import type { Exam, ExamSection, ExamType, Passage, Question } from '../types/ex
 import { EXAM_TYPES, getAdminSectionsForType, getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
 import { BenchmarkAdminTab } from './BenchmarkAdminTab';
 import { CloudBackdrop } from './CloudBackdrop';
-import { Logo } from './Logo';
+import { ParabolLogo } from './ParabolLogo';
 import { MathText } from './MathText';
 import { MergeExamsModal } from './MergeExamsModal';
 import { QuestionEditorCard } from './QuestionEditorCard';
@@ -651,7 +651,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
       <header className="sticky top-0 z-20 backdrop-blur-xl bg-white/80 dark:bg-[#190c11]/85 border-b border-[var(--line)]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2.5 min-w-0">
-            <Logo className="w-6 h-6 shrink-0 text-[#2a161b] dark:text-[#fbbac3]" />
+            <ParabolLogo size={24} showText={false} className="shrink-0" />
             <h1 className="text-sm sm:text-base font-semibold tracking-tight text-crimson truncate">
               Quản trị Parabol
             </h1>
