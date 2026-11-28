@@ -2,11 +2,77 @@ import type {
   ChoiceOption,
   Exam,
   ExamSection,
+  ExamType,
   Passage,
   Question,
   QuestionType,
 } from '../types/exam';
-import { normalizeExamType } from './examTypes';
+import { getExamTypeMeta, normalizeExamType } from './examTypes';
+
+function stripAccents(input: string): string {
+  return input
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'D')
+    .toLowerCase();
+}
+
+export function detectExamTypeFromRaw(
+  raw: Record<string, unknown>,
+  fallbackType: ExamType = 'TSA'
+): ExamType {
+  const explicit = raw.exam_type ?? raw.examType ?? raw.ky_thi;
+  if (explicit && String(explicit).trim()) {
+    return normalizeExamType(explicit);
+  }
+
+  const textPool = stripAccents(
+    [raw.title, raw.name, raw.description, raw.section]
+      .filter((v) => typeof v === 'string' && v.trim())
+      .join(' ')
+  );
+
+  if (
+    textPool.includes('tsa') ||
+    textPool.includes('bach khoa') ||
+    textPool.includes('hust') ||
+    textPool.includes('tu duy toan hoc') ||
+    textPool.includes('tu duy doc hieu') ||
+    textPool.includes('tu duy khoa hoc')
+  ) {
+    return 'TSA';
+  }
+  if (
+    textPool.includes('hsa') ||
+    textPool.includes('dhqghn') ||
+    textPool.includes('ha noi')
+  ) {
+    return 'HSA';
+  }
+  if (
+    textPool.includes('v-act') ||
+    textPool.includes('vact') ||
+    textPool.includes('dhqg-hcm') ||
+    textPool.includes('ho chi minh')
+  ) {
+    return 'VACT';
+  }
+  if (textPool.includes('qda')) {
+    return 'QDA';
+  }
+  if (textPool.includes('cong an') || textPool.includes('bca')) {
+    return 'BCA';
+  }
+  if (textPool.includes('v-sat') || textPool.includes('vsat')) {
+    return 'VSAT';
+  }
+  if (textPool.includes('thptqg') || textPool.includes('tot nghiep')) {
+    return 'THPTQG';
+  }
+
+  return fallbackType;
+}
 
 function normalizeQuestionType(rawType: unknown): QuestionType {
   const t = String(rawType ?? '')
@@ -62,7 +128,23 @@ function normalizeStringArray(val: unknown): string[] {
     .map((item) => String(item));
 }
 
-export function normalizeImportedExamJson(rawData: unknown): Omit<Exam, 'id'> {
+function defaultDurationForSection(title: string, fallbackPerSection: number): number {
+  const norm = stripAccents(title);
+  if (norm.includes('toan hoc') || norm.includes('khoa hoc')) return 60;
+  if (norm.includes('doc hieu')) return 30;
+  return fallbackPerSection;
+}
+
+export interface NormalizedImportResult {
+  exam: Omit<Exam, 'id'>;
+  examTypeLabel: string;
+  autoSplitCount: number;
+}
+
+export function normalizeImportedExamJson(
+  rawData: unknown,
+  fallbackExamType: ExamType = 'TSA'
+): NormalizedImportResult {
   if (!rawData || typeof rawData !== 'object') {
     throw new Error('Dữ liệu JSON phải là một Object hợp lệ.');
   }
@@ -78,26 +160,12 @@ export function normalizeImportedExamJson(rawData: unknown): Omit<Exam, 'id'> {
 
   const title = String(raw.title ?? raw.name ?? 'Đề thi mới').trim() || 'Đề thi mới';
   const description = String(raw.description ?? '').trim();
-  const exam_type = normalizeExamType(raw.exam_type);
-  const section = String(raw.section ?? 'Tổng hợp').trim() || 'Tổng hợp';
+  const exam_type = detectExamTypeFromRaw(raw, fallbackExamType);
+  let section = String(raw.section ?? 'Tổng hợp').trim() || 'Tổng hợp';
   const rawDuration = Number(raw.duration_minutes ?? raw.duration ?? 60);
-  const duration_minutes =
+  let duration_minutes =
     Number.isFinite(rawDuration) && rawDuration > 0 ? rawDuration : 60;
   const anti_cheat = raw.anti_cheat !== false;
-
-  const sections: ExamSection[] = Array.isArray(raw.sections)
-    ? raw.sections
-        .filter((s) => s && typeof s === 'object')
-        .map((s, idx) => {
-          const obj = s as Record<string, unknown>;
-          const d = Number(obj.duration_minutes ?? obj.duration ?? 30);
-          return {
-            id: String(obj.id ?? `sec-${idx + 1}`),
-            title: String(obj.title ?? obj.name ?? `Phần ${idx + 1}`),
-            duration_minutes: Number.isFinite(d) && d > 0 ? d : 30,
-          };
-        })
-    : [];
 
   const passages: Passage[] = Array.isArray(raw.passages)
     ? raw.passages
@@ -107,9 +175,26 @@ export function normalizeImportedExamJson(rawData: unknown): Omit<Exam, 'id'> {
           return {
             id: String(obj.id ?? `p${idx + 1}`),
             title: String(obj.title ?? `Ngữ liệu ${idx + 1}`),
-            section: String(obj.section ?? 'Tư duy Đọc hiểu'),
+            section: String(obj.section ?? obj.subject ?? 'Tư duy Đọc hiểu'),
             content: String(obj.content ?? obj.text ?? ''),
             images: normalizeStringArray(obj.images),
+          };
+        })
+    : [];
+
+  const passageMap = new Map<string, Passage>();
+  for (const p of passages) passageMap.set(p.id, p);
+
+  let sections: ExamSection[] = Array.isArray(raw.sections)
+    ? raw.sections
+        .filter((s) => s && typeof s === 'object')
+        .map((s, idx) => {
+          const obj = s as Record<string, unknown>;
+          const d = Number(obj.duration_minutes ?? obj.duration ?? 30);
+          return {
+            id: String(obj.id ?? `sec-${idx + 1}`),
+            title: String(obj.title ?? obj.name ?? `Phần ${idx + 1}`),
+            duration_minutes: Number.isFinite(d) && d > 0 ? d : 30,
           };
         })
     : [];
@@ -133,6 +218,31 @@ export function normalizeImportedExamJson(rawData: unknown): Omit<Exam, 'id'> {
             { id: 'D', text: '' },
           ]
         : options;
+
+    const passageId = q.passageId
+      ? String(q.passageId)
+      : q.passage_id
+        ? String(q.passage_id)
+        : undefined;
+    const matchedPassage = passageId ? passageMap.get(passageId) : undefined;
+
+    const rawSecLabel = String(
+      q.section ??
+        q.section_name ??
+        q.part ??
+        q.subject ??
+        q.mon ??
+        q.category ??
+        q.domain ??
+        matchedPassage?.section ??
+        'Tư duy Toán học'
+    ).trim();
+
+    const rawSecId = q.sectionId
+      ? String(q.sectionId)
+      : q.section_id
+        ? String(q.section_id)
+        : undefined;
 
     const correctAnswers = Array.isArray(q.correctAnswers)
       ? q.correctAnswers.map(String)
@@ -168,9 +278,9 @@ export function normalizeImportedExamJson(rawData: unknown): Omit<Exam, 'id'> {
     return {
       id: String(q.id ?? `q_${seed}_${idx + 1}`),
       type,
-      section: String(q.section ?? 'Tư duy Toán học'),
-      sectionId: q.sectionId ? String(q.sectionId) : undefined,
-      passageId: q.passageId ? String(q.passageId) : undefined,
+      section: rawSecLabel || 'Tư duy Toán học',
+      sectionId: rawSecId,
+      passageId,
       prompt,
       images: normalizeStringArray(q.images),
       options: safeOptions.length > 0 ? safeOptions : undefined,
@@ -184,19 +294,78 @@ export function normalizeImportedExamJson(rawData: unknown): Omit<Exam, 'id'> {
       blanks,
       correctAnswers,
       explanation: String(q.explanation ?? ''),
-      points: Number.isFinite(Number(q.points)) && Number(q.points) > 0 ? Number(q.points) : 1,
+      points:
+        Number.isFinite(Number(q.points)) && Number(q.points) > 0
+          ? Number(q.points)
+          : 1,
     };
   });
 
+  // Case A: sections already provided -> match missing sectionId on questions by title
+  if (sections.length > 0) {
+    for (const q of questions) {
+      if (!q.sectionId) {
+        const qNorm = stripAccents(q.section);
+        const found = sections.find(
+          (s) =>
+            stripAccents(s.title) === qNorm ||
+            stripAccents(s.title).includes(qNorm) ||
+            qNorm.includes(stripAccents(s.title))
+        );
+        if (found) {
+          q.sectionId = found.id;
+        }
+      }
+    }
+  } else {
+    // Case B: No sections provided -> auto-detect distinct section groups in order of appearance
+    const distinctLabels: string[] = [];
+    for (const q of questions) {
+      const lbl = q.section.trim();
+      if (lbl && !distinctLabels.includes(lbl)) {
+        distinctLabels.push(lbl);
+      }
+    }
+
+    if (distinctLabels.length >= 2) {
+      const perSecFallback = Math.max(
+        15,
+        Math.round(duration_minutes / distinctLabels.length)
+      );
+      sections = distinctLabels.map((lbl, idx) => ({
+        id: `sec-${idx + 1}`,
+        title: lbl,
+        duration_minutes: defaultDurationForSection(lbl, perSecFallback),
+      }));
+
+      const titleToId = new Map<string, string>();
+      for (const s of sections) titleToId.set(s.title, s.id);
+
+      for (const q of questions) {
+        const matchedId = titleToId.get(q.section.trim());
+        if (matchedId) q.sectionId = matchedId;
+      }
+
+      section = 'Tổng hợp';
+      duration_minutes = sections.reduce((sum, s) => sum + s.duration_minutes, 0);
+    }
+  }
+
+  const meta = getExamTypeMeta(exam_type);
+
   return {
-    title,
-    description,
-    exam_type,
-    section,
-    duration_minutes,
-    anti_cheat,
-    sections,
-    passages,
-    questions,
+    exam: {
+      title,
+      description,
+      exam_type,
+      section,
+      duration_minutes,
+      anti_cheat,
+      sections,
+      passages,
+      questions,
+    },
+    examTypeLabel: meta.shortLabel,
+    autoSplitCount: sections.length,
   };
 }

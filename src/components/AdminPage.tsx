@@ -593,7 +593,8 @@ export const AdminPage: React.FC<AdminPageProps> = ({
         return;
       }
 
-      const normalized = normalizeImportedExamJson(rawParsed);
+      const result = normalizeImportedExamJson(rawParsed, examType);
+      const normalized = result.exam;
 
       setTitle(normalized.title);
       setDescription(normalized.description);
@@ -606,9 +607,15 @@ export const AdminPage: React.FC<AdminPageProps> = ({
       setQuestions(normalized.questions);
       setJsonModalOpen(false);
       setJsonInput('');
+
+      const splitSummary =
+        result.autoSplitCount >= 2
+          ? ` và tự động tách ${result.autoSplitCount} phần thi: ${(normalized.sections ?? []).map((s) => s.title).join(', ')}`
+          : '';
+
       setStatusBanner({
         type: 'success',
-        text: `Đã nạp ${normalized.questions.length} câu hỏi từ JSON vào trình soạn thảo. Hãy kiểm tra và bấm "Lưu đề lên hệ thống".`,
+        text: `Đã nhận diện kỳ thi ${result.examTypeLabel}${splitSummary} (${normalized.questions.length} câu hỏi). Hãy kiểm tra và bấm "Lưu đề lên hệ thống".`,
       });
     } catch (err) {
       setJsonError(
@@ -1363,7 +1370,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     }}
                     className="w-full rounded-2xl border border-[var(--line)] bg-white dark:bg-[#190c11] px-3.5 py-2 text-sm font-semibold text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:outline-none"
                   >
-                    {EXAM_TYPES.slice(0, 4).map((t) => (
+                    {EXAM_TYPES.map((t) => (
                       <option key={t.value} value={t.value}>
                         {t.label}
                       </option>
