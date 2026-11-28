@@ -127,6 +127,36 @@ export async function getLeaderboard(examId: string): Promise<{
   }
 }
 
+export async function fetchExamAttemptsForAnalytics(examId: string): Promise<{
+  attempts: AttemptRecord[];
+  errorMessage?: string;
+}> {
+  try {
+    const { data, error } = await supabase
+      .from('attempts')
+      .select(
+        'id, exam_id, student_name, score, correct_count, total_questions, time_spent_seconds, violation_count, is_flagged, user_id, avatar_url, created_at'
+      )
+      .eq('exam_id', examId)
+      .order('created_at', { ascending: false })
+      .limit(1000);
+
+    if (error) {
+      console.error('[fetchExamAttemptsForAnalytics] Supabase error:', error);
+      return { attempts: [], errorMessage: error.message };
+    }
+
+    return { attempts: (data ?? []) as AttemptRecord[] };
+  } catch (err) {
+    console.error('[fetchExamAttemptsForAnalytics] Unexpected error:', err);
+    return {
+      attempts: [],
+      errorMessage:
+        err instanceof Error ? err.message : 'Không thể tải dữ liệu phổ điểm',
+    };
+  }
+}
+
 export async function submitAttempt(attempt: AttemptRecord): Promise<{
   ok: boolean;
   data?: AttemptRecord;

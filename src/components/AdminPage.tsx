@@ -1,6 +1,7 @@
 import {
   AlertTriangle,
   ArrowLeft,
+  BarChart3,
   BookOpen,
   CheckCircle2,
   Clock,
@@ -44,6 +45,7 @@ import type { Exam, ExamSection, ExamType, Passage, Question } from '../types/ex
 import { EXAM_TYPES, getAdminSectionsForType, getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
 import { BenchmarkAdminTab } from './BenchmarkAdminTab';
 import { CloudBackdrop } from './CloudBackdrop';
+import { ExamAnalyticsTab } from './ExamAnalyticsTab';
 import { ParabolLogo } from './ParabolLogo';
 import { MathText } from './MathText';
 import { MergeExamsModal } from './MergeExamsModal';
@@ -129,8 +131,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     }
   }, [isEmailAdmin]);
 
-  // Tabs: 'repo' (Kho đề) | 'editor' (Trình soạn thảo) | 'benchmarks' (Điểm chuẩn) | 'admins' (Super Admin)
-  const [activeTab, setActiveTab] = useState<'repo' | 'editor' | 'benchmarks' | 'admins'>('repo');
+  // Tabs: 'repo' | 'editor' | 'benchmarks' | 'analytics' | 'admins'
+  const [activeTab, setActiveTab] = useState<'repo' | 'editor' | 'benchmarks' | 'analytics' | 'admins'>('repo');
+  const [analyticsExamId, setAnalyticsExamId] = useState<string>('');
 
   // Super Admin state
   const [adminList, setAdminList] = useState<AppAdminRecord[]>([]);
@@ -694,6 +697,18 @@ export const AdminPage: React.FC<AdminPageProps> = ({
               >
                 Điểm chuẩn
               </button>
+              <button
+                type="button"
+                onClick={() => setActiveTab('analytics')}
+                className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold transition-all cursor-pointer ${
+                  activeTab === 'analytics'
+                    ? 'bg-crimson text-white shadow-xs'
+                    : 'text-[#5e4249] dark:text-[#ebc9cf] hover:text-crimson'
+                }`}
+              >
+                <BarChart3 className="w-3.5 h-3.5" />
+                Phổ điểm
+              </button>
               {isSuperAdmin && (
                 <button
                   type="button"
@@ -723,7 +738,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
         {/* Mobile Tabs */}
         <div
           className={`sm:hidden grid border-t border-[var(--line)] bg-white/90 dark:bg-[#190c11] ${
-            isSuperAdmin ? 'grid-cols-4' : 'grid-cols-3'
+            isSuperAdmin ? 'grid-cols-5' : 'grid-cols-4'
           }`}
         >
           <button
@@ -758,6 +773,17 @@ export const AdminPage: React.FC<AdminPageProps> = ({
             }`}
           >
             Điểm chuẩn
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab('analytics')}
+            className={`py-2.5 text-xs font-semibold border-b-2 ${
+              activeTab === 'analytics'
+                ? 'border-crimson text-crimson dark:text-[#fbbac3]'
+                : 'border-transparent text-[#876870]'
+            }`}
+          >
+            Phổ điểm
           </button>
           {isSuperAdmin && (
             <button
@@ -920,6 +946,17 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     <div className="flex flex-wrap items-center gap-2 shrink-0">
                       <button
                         type="button"
+                        onClick={() => {
+                          setAnalyticsExamId(exam.id);
+                          setActiveTab('analytics');
+                        }}
+                        className="btn btn-pill btn-sm"
+                      >
+                        <BarChart3 className="w-3.5 h-3.5 text-crimson" />
+                        Phổ điểm
+                      </button>
+                      <button
+                        type="button"
                         onClick={() => handleEditExam(exam)}
                         className="btn btn-pill btn-sm"
                       >
@@ -954,6 +991,14 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
         {/* TAB 2.5: ADMISSION BENCHMARKS */}
         {activeTab === 'benchmarks' && <BenchmarkAdminTab />}
+
+        {/* TAB 2.6: EXAM ANALYTICS */}
+        {activeTab === 'analytics' && (
+          <ExamAnalyticsTab
+            exams={repoExams}
+            initialExamId={analyticsExamId}
+          />
+        )}
 
         {/* TAB 2: VISUAL EXAM BUILDER */}
         {activeTab === 'editor' && (
