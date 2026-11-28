@@ -465,10 +465,10 @@ export const RanksModal: React.FC<RanksModalProps> = ({
                   <span className="font-semibold text-[#2a161b] dark:text-white">
                     Công thức tính XP mỗi bài thi:
                   </span>{' '}
-                  Tối thiểu 10 XP cho mỗi lần hoàn thành bài thi.
+                  Tối thiểu 5 XP (nộp dưới 1/3 thời lượng đề chỉ nhận 5 XP).
                 </div>
                 <code className="rounded-full bg-white dark:bg-[#13090d] border border-[var(--line)] px-3 py-1 font-mono text-[11px] font-semibold text-crimson dark:text-[#fbbac3] shrink-0">
-                  XP = Điểm (/100) × 10 + Số câu đúng × 5
+                  XP = Điểm (/100) × 0.8 + Số câu đúng × 0.5
                 </code>
               </section>
             </>

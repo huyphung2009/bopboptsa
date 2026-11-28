@@ -202,7 +202,20 @@ export function App() {
       isFlagged,
     };
 
-    const earnedXp = calculateEarnedXp(result.score100, result.correctCount);
+    const sectionDuration = targetSectionId
+      ? activeExam.sections?.find((s) => s.id === targetSectionId)?.duration_minutes
+      : activeExam.sections && activeExam.sections.length > 0
+        ? activeExam.sections.reduce((sum, s) => sum + (s.duration_minutes || 0), 0)
+        : undefined;
+    const allowedDurationSeconds =
+      Number(sectionDuration || activeExam.duration_minutes || 60) * 60;
+
+    const earnedXp = calculateEarnedXp(
+      result.score100,
+      result.correctCount,
+      result.timeSpentSeconds,
+      allowedDurationSeconds
+    );
     setAttemptResult(result);
     setSaveStatus('saving');
     setSaveError(undefined);
