@@ -43,6 +43,7 @@ interface ResultViewProps {
   saveStatus: 'saving' | 'saved' | 'error';
   saveError?: string;
   xpAward: XpAwardSummary | null;
+  isTestMode?: boolean;
   leaderboardRefreshKey: number;
   onBackHome: () => void;
   onRetry: () => void;
@@ -57,6 +58,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
   saveStatus,
   saveError,
   xpAward,
+  isTestMode = false,
   leaderboardRefreshKey,
   onBackHome,
   onRetry,
@@ -135,6 +137,21 @@ export const ResultView: React.FC<ResultViewProps> = ({
         </header>
 
         <main className="relative max-w-4xl mx-auto px-4 sm:px-6 pt-8 space-y-6">
+          {/* Test Mode Isolation Banner */}
+          {isTestMode && (
+            <section className="rounded-2xl border border-indigo-300 dark:border-indigo-800 bg-indigo-50/90 dark:bg-indigo-950/40 p-4 sm:p-5 flex items-center gap-3">
+              <span className="text-lg shrink-0">🧪</span>
+              <div className="space-y-0.5">
+                <h2 className="text-sm font-bold text-indigo-900 dark:text-indigo-200">
+                  Chế độ Test đề — Đã cô lập, không lưu vào BXH, Phổ điểm hay XP
+                </h2>
+                <p className="text-xs text-indigo-700 dark:text-indigo-300">
+                  Bạn có thể kiểm tra điểm quy đổi, thống kê từng phần và lời giải KaTeX bên dưới mà không ảnh hưởng dữ liệu hệ thống.
+                </p>
+              </div>
+            </section>
+          )}
+
           {/* Flagged Violation Notice */}
           {(result.isFlagged || (result.violationCount ?? 0) > 3) && (
             <section className="rounded-2xl border border-rose-300 dark:border-rose-900 bg-rose-50/90 dark:bg-rose-950/40 p-4 sm:p-5 flex items-start gap-3">
@@ -208,18 +225,20 @@ export const ResultView: React.FC<ResultViewProps> = ({
                 </p>
 
                 <div className="pt-2">
-                  {saveStatus === 'saving' && (
+                  {isTestMode ? (
+                    <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-700 dark:text-indigo-300">
+                      🧪 Chế độ Test đề (Không lưu BXH / XP)
+                    </span>
+                  ) : saveStatus === 'saving' ? (
                     <span className="inline-flex items-center gap-1.5 text-xs text-[#876870] dark:text-[#c49ba3]">
                       Đang lưu kết quả...
                     </span>
-                  )}
-                  {saveStatus === 'saved' && (
+                  ) : saveStatus === 'saved' ? (
                     <span className="inline-flex items-center gap-1.5 text-xs font-medium text-teal-600 dark:text-teal-400">
                       <CloudCheck className="w-4 h-4" />
                       Đã lưu lên bảng xếp hạng
                     </span>
-                  )}
-                  {saveStatus === 'error' && (
+                  ) : (
                     <span className="inline-flex items-center gap-1.5 text-xs font-medium text-amber-700 dark:text-amber-400">
                       <CloudOff className="w-4 h-4" />
                       Chưa lưu được{saveError ? `: ${saveError}` : ''}

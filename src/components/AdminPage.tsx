@@ -62,6 +62,7 @@ interface AdminPageProps {
   isSuperAdmin?: boolean;
   onBackHome: () => void;
   onExamCreated: () => void;
+  onTestExam?: (exam: Exam) => void;
 }
 
 const ADMIN_SESSION_KEY = 'bopbop-admin-unlocked';
@@ -116,6 +117,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   isSuperAdmin = false,
   onBackHome,
   onExamCreated,
+  onTestExam,
 }) => {
   const isEmailAdmin =
     isAdmin ||
@@ -1012,6 +1014,16 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                         <BarChart3 className="w-3.5 h-3.5 text-crimson" />
                         Phổ điểm
                       </button>
+                      {(isAdmin || isSuperAdmin) && onTestExam && (
+                        <button
+                          type="button"
+                          onClick={() => onTestExam(exam)}
+                          className="btn btn-pill btn-sm border-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100"
+                          title="Mở phòng thi ở chế độ Test đề (không lưu BXH/XP)"
+                        >
+                          🧪 Test đề
+                        </button>
+                      )}
                       <button
                         type="button"
                         onClick={() => handleEditExam(exam)}
@@ -1104,6 +1116,29 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                   Import từ JSON
                 </button>
 
+                {(isAdmin || isSuperAdmin) && onTestExam && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      onTestExam({
+                        id: editingId || `draft-${Date.now()}`,
+                        title: title.trim() || 'Đề test nháp',
+                        description: description.trim() || 'Đề kiểm thử QTV',
+                        exam_type: examType,
+                        section,
+                        duration_minutes: Math.max(5, Number(durationMinutes) || 60),
+                        anti_cheat: antiCheat,
+                        continuous_mode: continuousMode,
+                        sections: sections.length > 0 ? sections : undefined,
+                        passages,
+                        questions,
+                      })
+                    }
+                    className="btn btn-pill btn-sm border-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100"
+                  >
+                    🧪 Test đề này
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={handleSaveExam}
@@ -1919,6 +1954,29 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                   Thêm câu hỏi
                 </button>
 
+                {(isAdmin || isSuperAdmin) && onTestExam && (
+                  <button
+                    type="button"
+                    onClick={() =>
+                      onTestExam({
+                        id: editingId || `draft-${Date.now()}`,
+                        title: title.trim() || 'Đề test nháp',
+                        description: description.trim() || 'Đề kiểm thử QTV',
+                        exam_type: examType,
+                        section,
+                        duration_minutes: Math.max(5, Number(durationMinutes) || 60),
+                        anti_cheat: antiCheat,
+                        continuous_mode: continuousMode,
+                        sections: sections.length > 0 ? sections : undefined,
+                        passages,
+                        questions,
+                      })
+                    }
+                    className="btn btn-pill btn-sm border-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100"
+                  >
+                    🧪 Test đề này
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={handleSaveExam}

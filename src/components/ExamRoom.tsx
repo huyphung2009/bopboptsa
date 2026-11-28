@@ -40,6 +40,7 @@ interface ExamRoomProps {
   studentName: string;
   targetSectionId?: string;
   mode?: 'exam' | 'practice';
+  isTestMode?: boolean;
   onSubmit: (
     answers: UserAnswers,
     timeSpentSeconds: number,
@@ -94,13 +95,16 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
   studentName,
   targetSectionId,
   mode = 'exam',
+  isTestMode = false,
   onSubmit,
   onExit,
 }) => {
   const isPractice = mode === 'practice';
-  const autosaveKey = `parabol_autosave_${exam.id}_${targetSectionId || 'full'}_${mode}`;
+  const autosaveKey = isTestMode
+    ? ''
+    : `parabol_autosave_${exam.id}_${targetSectionId || 'full'}_${mode}`;
   const [initialSnapshot] = useState<SavedExamSnapshot | null>(() =>
-    readSavedSnapshot(autosaveKey)
+    isTestMode ? null : readSavedSnapshot(autosaveKey)
   );
   const [restoredNotice, setRestoredNotice] = useState<boolean>(() =>
     Boolean(initialSnapshot)
@@ -172,9 +176,10 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
     Record<string, string[]>
   >({});
 
-  // Anti-Cheat Proctoring state (Strict / Real Exam mode; disabled in Practice Mode)
-  const antiCheatEnabled = exam.anti_cheat !== false && !isPractice;
+  // Anti-Cheat Proctoring state (Strict / Real Exam mode; disabled in Practice or Test Mode)
+  const antiCheatEnabled = !isTestMode && exam.anti_cheat !== false && !isPractice;
   const strictMode = antiCheatEnabled;
+  const [showTestAnswers, setShowTestAnswers] = useState(true);
   const [violationCount, setViolationCount] = useState(0);
   const [violationModal, setViolationModal] = useState<{
     reason: string;
@@ -287,6 +292,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
   useEffect(() => {
     if (isSubmitting) return;
     try {
+      if (!autosaveKey) return;
       const payload: SavedExamSnapshot = {
         answers,
         flagged,
@@ -660,6 +666,12 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
             </span>
           )}
 
+          {isTestMode && (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-indigo-400/70 dark:border-indigo-700 bg-indigo-50 dark:bg-indigo-950/60 px-3 py-1 text-[11px] font-bold text-indigo-800 dark:text-indigo-200 shrink-0">
+              🧪 ĐANG TEST ĐỀ (KHÔNG LƯU ĐIỂM/XP)
+            </span>
+          )}
+
           {isPractice && (
             <span className="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-teal-300/60 dark:border-teal-800/70 bg-teal-50/80 dark:bg-teal-950/35 px-3 py-1 text-xs font-semibold text-teal-700 dark:text-teal-300">
               <BookOpenCheck className="w-3.5 h-3.5" />
@@ -742,6 +754,78 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
           </button>
         </div>
       </header>
+
+      {/* QTV / Super Admin Test Mode Toolbar */}
+      {isTestMode && (
+        <div className="shrink-0 bg-indigo-50/95 dark:bg-indigo-950/50 border-b border-indigo-200 dark:border-indigo-800/70 px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div className="flex items-center gap-2 text-indigo-900 dark:text-indigo-200 font-medium">
+            <span>🧪 Công cụ kiểm thử QTV:</span>
+            <label className="inline-flex items-center gap-1.5 rounded-full bg-white/90 dark:bg-indigo-900/50 border border-indigo-200 dark:border-indigo-700 px-2.5 py-1 cursor-pointer select-none">
+              <input
+                type="checkbox"
+                checked={showTestAnswers}
+                onChange={(e) => setShowTestAnswers(e.target.checked)}
+                className="accent-indigo-600"
+              />
+              <span className="text-[11px] font-semibold">Xem đáp án đúng</span>
+            </label>
+          </div>
+          <button
+            type="button"
+            disabled={isSubmitting}
+            onClick={() => {
+              const filled: UserAnswers = { ...answersRef.current };
+              for (const sec of activeSections) {
+                for (const q of sec.questions) {
+                  if (q.type === 'single_choice') {
+                    const opts = q.options ?? [];
+                    if (opts.length > 0) {
+                      const pick = opts[Math.floor(Math.random() * opts.length)];
+                      filled[q.id] = pick.id;
+                    }
+                  } else if (q.type === 'multiple_choice_multi') {
+                    const opts = q.options ?? [];
+                    if (opts.length > 0) {
+                      const pick = opts[Math.floor(Math.random() * opts.length)];
+                      filled[q.id] = [pick.id];
+                    }
+                  } else if (q.type === 'true_false') {
+                    const map: Record<string, boolean | null> = {};
+                    for (const st of q.statements ?? []) {
+                      map[st.id] = Math.random() >= 0.5;
+                    }
+                    filled[q.id] = map;
+                  } else if (q.type === 'drag_drop') {
+                    const bank = q.wordBank ?? [];
+                    const map: Record<string, string> = {};
+                    for (const bl of q.blanks ?? []) {
+                      map[bl.id] =
+                        bank.length > 0
+                          ? bank[Math.floor(Math.random() * bank.length)]
+                          : bl.correctWord;
+                    }
+                    filled[q.id] = map;
+                  } else if (q.type === 'short_answer') {
+                    filled[q.id] = q.correctAnswers?.[0] ?? '1';
+                  }
+                }
+              }
+              setAnswers(filled);
+              setIsSubmitting(true);
+              onSubmit(
+                filled,
+                Math.max(10, accumulatedRef.current + elapsedSeconds),
+                targetSectionId,
+                { violationCount: 0, isFlagged: false },
+                questionTimesRef.current
+              );
+            }}
+            className="inline-flex items-center gap-1.5 rounded-full bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 text-white px-3.5 py-1.5 text-[11px] font-semibold transition-colors cursor-pointer"
+          >
+            ⚡ Tự động điền ngẫu nhiên &amp; Nộp test nhanh
+          </button>
+        </div>
+      )}
 
       {/* Main Content + Question Navigator */}
       <div className="flex-1 flex flex-col lg:flex-row min-h-0 overflow-hidden">
@@ -882,8 +966,42 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                   />
                 </div>
 
+                {/* Test Mode Inline Answer Key */}
+                {isTestMode && showTestAnswers && (
+                  <div className="mt-4 rounded-2xl border border-indigo-200 dark:border-indigo-800/70 bg-indigo-50/75 dark:bg-indigo-950/35 p-3.5 text-xs space-y-1.5">
+                    <div className="font-bold text-indigo-900 dark:text-indigo-200">
+                      🧪 Đáp án đúng (Test Mode):{' '}
+                      <span className="font-mono">
+                        {currentQuestion.type === 'single_choice'
+                          ? currentQuestion.correctOption || '(Chưa đặt)'
+                          : currentQuestion.type === 'multiple_choice_multi' ||
+                              currentQuestion.type === 'short_answer'
+                            ? (currentQuestion.correctAnswers ?? []).join(', ') || '(Chưa đặt)'
+                            : currentQuestion.type === 'true_false'
+                              ? (currentQuestion.statements ?? [])
+                                  .map((s, idx) => `${idx + 1}:${s.correct ? 'Đ' : 'S'}`)
+                                  .join(' · ')
+                              : (currentQuestion.blanks ?? [])
+                                  .map((b, idx) => `[${idx + 1}]=${b.correctWord}`)
+                                  .join(' · ')}
+                      </span>
+                    </div>
+                    {currentQuestion.explanation && (
+                      <div className="text-indigo-800/90 dark:text-indigo-300 leading-relaxed">
+                        <MathText text={currentQuestion.explanation} />
+                      </div>
+                    )}
+                  </div>
+                )}
+
                 {/* Practice Mode Instant Feedback & Explanation */}
-                {isPractice && (
+                {isTestMode && (
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-indigo-400/70 dark:border-indigo-700 bg-indigo-50 dark:bg-indigo-950/60 px-3 py-1 text-[11px] font-bold text-indigo-800 dark:text-indigo-200 shrink-0">
+              🧪 ĐANG TEST ĐỀ (KHÔNG LƯU ĐIỂM/XP)
+            </span>
+          )}
+
+          {isPractice && (
                   <div className="mt-5 pt-4 border-t border-[var(--line)] space-y-3">
                     {!practiceChecked[currentQuestion.id] ? (
                       <div className="flex justify-end">

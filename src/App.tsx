@@ -69,6 +69,7 @@ export function App() {
   const [wrongBookOpen, setWrongBookOpen] = useState(false);
   const [omikujiOpen, setOmikujiOpen] = useState(false);
   const [isMistakePractice, setIsMistakePractice] = useState(false);
+  const [isTestMode, setIsTestMode] = useState(false);
 
   // Enforce crisp light theme
   useEffect(() => {
@@ -162,17 +163,20 @@ export function App() {
   const handleStartExam = (
     exam: Exam,
     targetSectionId?: string,
-    mode: 'exam' | 'practice' = 'exam'
+    mode: 'exam' | 'practice' = 'exam',
+    testMode = false
   ) => {
     if (!user) {
       setGlobalAuthNotice('Vui lòng đăng nhập tài khoản để làm bài và xem lời giải');
       setGlobalAuthOpen(true);
       return;
     }
+    const allowedTestMode = Boolean(testMode && (isAdmin || isSuperAdmin));
     setActiveExam(exam);
     setActiveSectionId(targetSectionId);
     setExamMode(mode);
     setIsMistakePractice(false);
+    setIsTestMode(allowedTestMode);
     setAttemptResult(null);
     setXpAward(null);
     setView('exam');
@@ -226,7 +230,7 @@ export function App() {
 
     const avatarUrl = (user?.user_metadata?.avatar_url as string | undefined) ?? null;
 
-    if (isMistakePractice) {
+    if (isMistakePractice || isTestMode) {
       setXpAward(null);
       setSaveStatus('saved');
       return;
@@ -392,6 +396,7 @@ export function App() {
           isAdmin={isAdmin}
           isSuperAdmin={isSuperAdmin}
           onBackHome={() => setView('home')}
+          onTestExam={(exam) => handleStartExam(exam, undefined, 'exam', true)}
           onExamCreated={() => {
             loadExams();
           }}
@@ -409,6 +414,7 @@ export function App() {
         studentName={resolvedName}
         targetSectionId={activeSectionId}
         mode={examMode}
+        isTestMode={isTestMode}
         onSubmit={handleSubmitExam}
         onExit={() => setView('home')}
       />
@@ -426,9 +432,10 @@ export function App() {
           saveStatus={saveStatus}
           saveError={saveError}
           xpAward={xpAward}
+          isTestMode={isTestMode}
           leaderboardRefreshKey={leaderboardRefreshKey}
           onBackHome={() => setView('home')}
-          onRetry={() => handleStartExam(activeExam, activeSectionId, examMode)}
+          onRetry={() => handleStartExam(activeExam, activeSectionId, examMode, isTestMode)}
           onRequireAuth={(notice) => {
             setGlobalAuthNotice(notice);
             setGlobalAuthOpen(true);

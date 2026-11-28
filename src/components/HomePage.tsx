@@ -51,7 +51,12 @@ interface HomePageProps {
   profile: UserProfile | null;
   isAdmin: boolean;
   isSuperAdmin: boolean;
-  onStartExam: (exam: Exam, targetSectionId?: string, mode?: 'exam' | 'practice') => void;
+  onStartExam: (
+    exam: Exam,
+    targetSectionId?: string,
+    mode?: 'exam' | 'practice',
+    isTestMode?: boolean
+  ) => void;
   onRefresh: () => void;
   onOpenAdmin: () => void;
   onOpenBounty: () => void;
@@ -1062,14 +1067,19 @@ export const HomePage: React.FC<HomePageProps> = ({
 
       <ExamModeModal
         exam={modeSelectExam}
+        canTestMode={isAdmin || isSuperAdmin}
         onClose={() => setModeSelectExam(null)}
         onStartFullExam={(ex, mode) => {
           setModeSelectExam(null);
-          onStartExam(ex, undefined, mode);
+          onStartExam(ex, undefined, mode, false);
         }}
         onStartSection={(ex, sectionId, mode) => {
           setModeSelectExam(null);
-          onStartExam(ex, sectionId, mode);
+          onStartExam(ex, sectionId, mode, false);
+        }}
+        onStartTestMode={(ex) => {
+          setModeSelectExam(null);
+          onStartExam(ex, undefined, 'exam', true);
         }}
       />
 

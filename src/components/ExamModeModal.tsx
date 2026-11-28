@@ -16,16 +16,20 @@ import { OmikujiModal } from './OmikujiModal';
 
 interface ExamModeModalProps {
   exam: Exam | null;
+  canTestMode?: boolean;
   onClose: () => void;
   onStartFullExam: (exam: Exam, mode: 'exam' | 'practice') => void;
   onStartSection: (exam: Exam, sectionId: string, mode: 'exam' | 'practice') => void;
+  onStartTestMode?: (exam: Exam) => void;
 }
 
 export const ExamModeModal: React.FC<ExamModeModalProps> = ({
   exam,
+  canTestMode = false,
   onClose,
   onStartFullExam,
   onStartSection,
+  onStartTestMode,
 }) => {
   const [selectedMode, setSelectedMode] = useState<'exam' | 'practice'>('exam');
   const [omikujiOpen, setOmikujiOpen] = useState(false);
@@ -256,6 +260,31 @@ export const ExamModeModal: React.FC<ExamModeModalProps> = ({
                   </button>
                 ))}
               </div>
+            </div>
+          )}
+
+          {canTestMode && onStartTestMode && (
+            <div className="rounded-2xl border border-indigo-300/80 dark:border-indigo-800/70 bg-indigo-50/75 dark:bg-indigo-950/30 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <div className="text-xs font-bold text-indigo-900 dark:text-indigo-200">
+                  🧪 Chế độ Test đề (QTV/Admin)
+                </div>
+                <p className="text-[11px] text-indigo-700/90 dark:text-indigo-300/90 mt-0.5">
+                  Cô lập hoàn toàn: không lưu BXH, Phổ điểm hay cộng XP; có sẵn xem đáp án &amp; điền nhanh.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() =>
+                  onStartTestMode({
+                    ...exam,
+                    continuous_mode: effectiveContinuous,
+                  })
+                }
+                className="inline-flex items-center justify-center gap-1.5 rounded-full bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 text-xs font-semibold transition-colors shrink-0 cursor-pointer"
+              >
+                🧪 Vào Test đề
+              </button>
             </div>
           )}
         </div>
