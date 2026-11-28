@@ -40,6 +40,13 @@ function normalizeExamRow(row: any): Exam {
     section: row.section ?? payload.section ?? 'Tổng hợp',
     duration_minutes: Number(row.duration_minutes ?? payload.duration_minutes ?? 60),
     anti_cheat: row.anti_cheat ?? payload.anti_cheat ?? true,
+    continuous_mode: Boolean(
+      row.continuous_mode ??
+        payload.continuous_mode ??
+        row.continuousMode ??
+        payload.continuousMode ??
+        false
+    ),
     sections,
     passages,
     questions,
@@ -254,14 +261,23 @@ export async function upsertExam(
       section: exam.section ?? 'Tổng hợp',
       duration_minutes: exam.duration_minutes,
       anti_cheat: exam.anti_cheat ?? true,
-      ...(exam.sections && exam.sections.length > 0 ? { sections: exam.sections } : {}),
+      continuous_mode: Boolean(exam.continuous_mode),
+      sections: exam.sections && exam.sections.length > 0 ? exam.sections : [],
       passages: exam.passages,
       questions: exam.questions,
     };
 
-    const { error } = await supabase
+    let { error } = await supabase
       .from('exams')
       .upsert([payload], { onConflict: 'id' });
+
+    if (error && error.message?.includes('continuous_mode')) {
+      const { continuous_mode: _omit, ...fallbackPayload } = payload;
+      const retry = await supabase
+        .from('exams')
+        .upsert([fallbackPayload], { onConflict: 'id' });
+      error = retry.error;
+    }
 
     if (error) {
       console.error('[upsertExam] Supabase error:', error);

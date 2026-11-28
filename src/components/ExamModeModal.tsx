@@ -32,7 +32,9 @@ export const ExamModeModal: React.FC<ExamModeModalProps> = ({
   if (!exam) return null;
 
   const sections = resolveExamSections(exam);
-  const totalMinutes = sections.reduce((sum, s) => sum + s.duration_minutes, 0);
+  const totalMinutes = exam.continuous_mode
+    ? Math.max(5, Number(exam.duration_minutes) || 60)
+    : sections.reduce((sum, s) => sum + s.duration_minutes, 0);
   const isPractice = selectedMode === 'practice';
 
   return (

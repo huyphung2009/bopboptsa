@@ -135,7 +135,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       if (onlyProctored && exam.anti_cheat === false) {
         return false;
       }
-      if (onlyMultiSection && resolveExamSections(exam).length <= 1) {
+      if (onlyMultiSection && (exam.continuous_mode || resolveExamSections(exam).length <= 1)) {
         return false;
       }
       if (query) {
@@ -672,7 +672,9 @@ export const HomePage: React.FC<HomePageProps> = ({
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 {filteredExams.map((exam) => {
                   const typeMeta = getExamTypeMeta(normalizeExamType(exam.exam_type));
-                  const sectionsCount = resolveExamSections(exam).length;
+                  const resolvedSecs = resolveExamSections(exam);
+                  const sectionsCount = resolvedSecs.length;
+                  const isSequentialMulti = !exam.continuous_mode && sectionsCount > 1;
                   return (
                     <article
                       key={exam.id}
@@ -719,10 +721,15 @@ export const HomePage: React.FC<HomePageProps> = ({
                               Giám sát 5 lớp
                             </span>
                           )}
-                          {sectionsCount > 1 && (
+                          {isSequentialMulti ? (
                             <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--line)] bg-white/80 dark:bg-white/5 px-2.5 py-0.5 text-[11px] font-medium text-[#5e4249] dark:text-[#ebc9cf]">
                               <Layers className="w-3 h-3 text-roseAccent" />
                               {sectionsCount} phần thi nối tiếp
+                            </span>
+                          ) : (
+                            <span className="inline-flex items-center gap-1.5 rounded-full border border-teal-200 dark:border-teal-800/50 bg-teal-50/80 dark:bg-teal-950/30 px-2.5 py-0.5 text-[11px] font-medium text-teal-800 dark:text-teal-300">
+                              <Layers className="w-3 h-3 text-teal-600 dark:text-teal-400" />
+                              Làm liền mạch {exam.questions.length} câu
                             </span>
                           )}
                         </div>

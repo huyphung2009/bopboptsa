@@ -71,6 +71,7 @@ export interface Exam {
   section?: string;
   duration_minutes: number;
   anti_cheat?: boolean;
+  continuous_mode?: boolean;
   sections?: ExamSection[];
   passages: Passage[];
   questions: Question[];

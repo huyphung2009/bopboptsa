@@ -18,6 +18,18 @@ export function resolveExamSections(exam: Exam): ResolvedSection[] {
   const questions = exam.questions ?? [];
   if (questions.length === 0) return [];
 
+  // Continuous mode: run all questions in a single uninterrupted section
+  if (exam.continuous_mode) {
+    return [
+      {
+        id: exam.sections?.[0]?.id || 'sec-1',
+        title: exam.sections?.[0]?.title || 'Toàn bộ đề thi',
+        duration_minutes: Math.max(5, Number(exam.duration_minutes) || 60),
+        questions,
+      },
+    ];
+  }
+
   // Case 1: Exam explicitly defines `sections`
   if (Array.isArray(exam.sections) && exam.sections.length > 0) {
     const buckets: Record<string, Question[]> = {};

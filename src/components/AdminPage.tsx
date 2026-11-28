@@ -45,7 +45,7 @@ import {
 } from '../lib/profileService';
 import { EXAM_FORMATS } from '../config/examFormats';
 import type { Exam, ExamSection, ExamType, Passage, Question } from '../types/exam';
-import { normalizeImportedExamJson } from '../utils/examJsonNormalizer';
+import { mapVactSectionLabel, normalizeImportedExamJson } from '../utils/examJsonNormalizer';
 import { EXAM_TYPES, getAdminSectionsForType, getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
 import { AdminReportsTab } from './AdminReportsTab';
 import { BenchmarkAdminTab } from './BenchmarkAdminTab';
@@ -172,6 +172,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   const [section, setSection] = useState('Tổng hợp');
   const [durationMinutes, setDurationMinutes] = useState(60);
   const [antiCheat, setAntiCheat] = useState(true);
+  const [continuousMode, setContinuousMode] = useState(false);
   const [sections, setSections] = useState<ExamSection[]>([]);
   const [passages, setPassages] = useState<Passage[]>([]);
   const [questions, setQuestions] = useState<Question[]>([createEmptyQuestion(1)]);
@@ -301,6 +302,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     setSection('Tổng hợp');
     setDurationMinutes(60);
     setAntiCheat(true);
+    setContinuousMode(false);
     setSections([]);
     setPassages([]);
     setQuestions([createEmptyQuestion(1)]);
@@ -316,6 +318,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     setSection(exam.section || 'Tổng hợp');
     setDurationMinutes(exam.duration_minutes || 60);
     setAntiCheat(exam.anti_cheat !== false);
+    setContinuousMode(Boolean(exam.continuous_mode));
     setSections(exam.sections ?? []);
     setPassages(exam.passages ?? []);
     setQuestions(
@@ -410,10 +413,11 @@ export const AdminPage: React.FC<AdminPageProps> = ({
       exam_type: examType,
       section,
       duration_minutes:
-        sections.length > 0 && totalSectionMinutes > 0
+        !continuousMode && sections.length > 0 && totalSectionMinutes > 0
           ? totalSectionMinutes
           : Math.max(5, Number(durationMinutes) || 60),
       anti_cheat: antiCheat,
+      continuous_mode: continuousMode,
       sections: sections.length > 0 ? sections : undefined,
       passages,
       questions,
@@ -603,6 +607,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
       setSection(normalized.section ?? 'Tổng hợp');
       setDurationMinutes(normalized.duration_minutes);
       setAntiCheat(normalized.anti_cheat !== false);
+      setContinuousMode(Boolean(normalized.continuous_mode));
       setSections(normalized.sections ?? []);
       setPassages(normalized.passages ?? []);
       setQuestions(normalized.questions);
@@ -1450,55 +1455,207 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
             {/* Sections Manager */}
             <section className="glass-card rounded-[24px] p-5 sm:p-6 space-y-4">
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <h3 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-crimson">
-                    2. Cấu trúc Phần thi &amp; Thời gian riêng (tùy chọn cho đề tổng hợp)
+                    2. Cấu trúc Phần thi &amp; Chế độ làm bài
                   </h3>
                 </div>
-              <div className="flex flex-wrap items-center gap-2">
-                {examType === 'VACT' && (
+                <div className="flex flex-wrap items-center gap-2">
                   <button
                     type="button"
-                    onClick={() => {
-                      setSections(
-                        EXAM_FORMATS.VACT.sections.map((s) => ({
+                    disabled={saving}
+                    onClick={async () => {
+                      const totalDur =
+                        sections.reduce((sum, s) => sum + (Number(s.duration_minutes) || 0), 0) ||
+                        Math.max(5, Number(durationMinutes) || 60);
+                      const nextSections: ExamSection[] = [
+                        {
+                          id: 'sec-1',
+                          title: 'Toàn bộ đề thi',
+                          duration_minutes: totalDur,
+                        },
+                      ];
+                      const nextQuestions = questions.map((q) => ({
+                        ...q,
+                        sectionId: 'sec-1',
+                      }));
+                      setContinuousMode(true);
+                      setSections(nextSections);
+                      setQuestions(nextQuestions);
+                      setDurationMinutes(totalDur);
+
+                      if (editingId && title.trim()) {
+                        setSaving(true);
+                        const res = await upsertExam({
+                          id: editingId,
+                          title: title.trim(),
+                          description: description.trim() || 'Đề luyện thi trực tuyến Parabol',
+                          exam_type: examType,
+                          section,
+                          duration_minutes: totalDur,
+                          anti_cheat: antiCheat,
+                          continuous_mode: true,
+                          sections: nextSections,
+                          passages,
+                          questions: nextQuestions,
+                        });
+                        setSaving(false);
+                        if (res.ok) {
+                          setStatusBanner({
+                            type: 'success',
+                            text: `Đã gộp đề "${title.trim()}" thành 1 phần liền mạch (${nextQuestions.length} câu · ${totalDur} phút) và lưu lên Supabase!`,
+                          });
+                          await loadRepo();
+                          onExamCreated();
+                        } else {
+                          setStatusBanner({
+                            type: 'error',
+                            text: `Đã gộp trong trình soạn thảo nhưng chưa lưu được lên Supabase: ${res.errorMessage}`,
+                          });
+                        }
+                      } else {
+                        setStatusBanner({
+                          type: 'success',
+                          text: `Đã gộp thành 1 phần liền mạch (${nextQuestions.length} câu · ${totalDur} phút). Bấm "Lưu đề lên hệ thống" để hoàn tất.`,
+                        });
+                      }
+                    }}
+                    className="btn btn-pill btn-sm border-teal-300 bg-teal-50 text-teal-800 hover:bg-teal-100 dark:border-teal-700/50 dark:bg-teal-950/40 dark:text-teal-200"
+                  >
+                    Gộp thành 1 phần liền mạch
+                  </button>
+                  {examType === 'VACT' && (
+                    <button
+                      type="button"
+                      disabled={saving}
+                      onClick={async () => {
+                        const canonicalSpecs = EXAM_FORMATS.VACT.sections;
+                        const nextSections: ExamSection[] = canonicalSpecs.map((s) => ({
                           id: s.id,
                           title: s.title,
                           duration_minutes: s.duration_minutes,
                           max_score: s.max_score,
-                        }))
-                      );
-                      setDurationMinutes(EXAM_FORMATS.VACT.totalDurationMinutes);
+                        }));
+                        const orderMap: Record<string, number> = {
+                          'sec-vact-lang': 0,
+                          'sec-vact-math': 1,
+                          'sec-vact-science': 2,
+                        };
+                        const nextPassages = passages.map((p) => ({
+                          ...p,
+                          section: mapVactSectionLabel(p.section ?? ''),
+                        }));
+                        const mappedQuestions = questions.map((q) => {
+                          const canonicalLabel = mapVactSectionLabel(q.section);
+                          const matchedSpec = canonicalSpecs.find((spec) =>
+                            spec.title.toLowerCase().includes(canonicalLabel.toLowerCase())
+                          );
+                          return {
+                            ...q,
+                            section: canonicalLabel,
+                            sectionId: matchedSpec?.id ?? canonicalSpecs[0].id,
+                          };
+                        });
+                        const nextQuestions = [...mappedQuestions].sort(
+                          (a, b) =>
+                            (orderMap[a.sectionId ?? ''] ?? 99) -
+                            (orderMap[b.sectionId ?? ''] ?? 99)
+                        );
+                        const nextDuration = EXAM_FORMATS.VACT.totalDurationMinutes;
+
+                        setContinuousMode(false);
+                        setSections(nextSections);
+                        setPassages(nextPassages);
+                        setQuestions(nextQuestions);
+                        setDurationMinutes(nextDuration);
+                        setSection('Tổng hợp');
+
+                        if (editingId && title.trim()) {
+                          setSaving(true);
+                          const res = await upsertExam({
+                            id: editingId,
+                            title: title.trim(),
+                            description: description.trim() || 'Đề luyện thi trực tuyến Parabol',
+                            exam_type: examType,
+                            section: 'Tổng hợp',
+                            duration_minutes: nextDuration,
+                            anti_cheat: antiCheat,
+                            continuous_mode: false,
+                            sections: nextSections,
+                            passages: nextPassages,
+                            questions: nextQuestions,
+                          });
+                          setSaving(false);
+                          if (res.ok) {
+                            setStatusBanner({
+                              type: 'success',
+                              text: `Đã chuẩn hóa 3 phần V-ACT (Sử dụng ngôn ngữ, Toán học, Tư duy khoa học) và lưu cập nhật lên Supabase!`,
+                            });
+                            await loadRepo();
+                            onExamCreated();
+                          } else {
+                            setStatusBanner({
+                              type: 'error',
+                              text: `Đã chuẩn hóa trong trình soạn thảo nhưng chưa lưu được lên Supabase: ${res.errorMessage}`,
+                            });
+                          }
+                        } else {
+                          setStatusBanner({
+                            type: 'success',
+                            text: 'Đã chuẩn hóa khung 3 phần V-ACT (70p / 40p / 40p). Bấm "Lưu đề lên hệ thống" để lưu.',
+                          });
+                        }
+                      }}
+                      className="btn btn-pill btn-sm border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-700/50 dark:bg-amber-950/40 dark:text-amber-200"
+                    >
+                      ⚡ Chuẩn hóa 3 phần V-ACT
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => {
+                      let idx = sections.length + 1;
+                      while (sections.some((s) => s.id === `sec-${idx}`)) {
+                        idx += 1;
+                      }
+                      setContinuousMode(false);
+                      setSections((prev) => [
+                        ...prev,
+                        {
+                          id: `sec-${idx}`,
+                          title: `Phần ${idx}`,
+                          duration_minutes: 30,
+                        },
+                      ]);
                     }}
-                    className="btn btn-pill btn-sm border-amber-300 bg-amber-50 text-amber-800 hover:bg-amber-100 dark:border-amber-700/50 dark:bg-amber-950/40 dark:text-amber-200"
+                    className="btn btn-pill btn-sm"
                   >
-                    ⚡ Tạo nhanh khung 3 phần chuẩn V-ACT
+                    <Plus className="w-3.5 h-3.5 text-crimson" />
+                    Thêm phần thi
                   </button>
-                )}
-                <button
-                  type="button"
-                  onClick={() => {
-                    let idx = sections.length + 1;
-                    while (sections.some((s) => s.id === `sec-${idx}`)) {
-                      idx += 1;
-                    }
-                    setSections((prev) => [
-                      ...prev,
-                      {
-                        id: `sec-${idx}`,
-                        title: `Phần ${idx}`,
-                        duration_minutes: 30,
-                      },
-                    ]);
-                  }}
-                  className="btn btn-pill btn-sm"
-                >
-                  <Plus className="w-3.5 h-3.5 text-crimson" />
-                  Thêm phần thi
-                </button>
+                </div>
               </div>
-              </div>
+
+              <label className="flex items-center justify-between gap-3 rounded-2xl border border-[var(--line)] bg-[#fff6f7]/75 dark:bg-[#241219]/60 px-4 py-2.5 cursor-pointer">
+                <div>
+                  <div className="text-xs font-semibold text-[#2a161b] dark:text-[#fff2f4]">
+                    Chế độ làm bài liền mạch (không ngắt chuyển phần)
+                  </div>
+                  <div className="text-[11px] text-[#876870] dark:text-[#c49ba3]">
+                    {continuousMode || sections.length <= 1
+                      ? `Thí sinh làm liên tục ${questions.length} câu trong ${durationMinutes} phút với 1 đồng hồ duy nhất.`
+                      : `Thí sinh làm nối tiếp ${sections.length} phần với đồng hồ riêng từng phần.`}
+                  </div>
+                </div>
+                <input
+                  type="checkbox"
+                  checked={continuousMode}
+                  onChange={(e) => setContinuousMode(e.target.checked)}
+                  className="sr-only peer"
+                />
+                <div className="w-10 h-5 rounded-full bg-[#ebc2c8] dark:bg-[#381823] peer-checked:bg-crimson relative transition-colors shrink-0 after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:w-4 after:h-4 after:rounded-full after:bg-white after:transition-transform peer-checked:after:translate-x-5" />
+              </label>
 
               {sections.length === 0 ? (
                 <p className="text-xs text-[#876870] dark:text-[#c49ba3]">
