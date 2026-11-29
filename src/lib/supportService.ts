@@ -68,6 +68,27 @@ export async function upsertSupporter(input: {
   }
 }
 
+export function subscribeSupporters(onChange: () => void): () => void {
+  const channel = supabase
+    .channel('public-supporters-changes')
+    .on(
+      'postgres_changes',
+      {
+        event: '*',
+        schema: 'public',
+        table: 'supporters',
+      },
+      () => {
+        onChange();
+      }
+    )
+    .subscribe();
+
+  return () => {
+    void supabase.removeChannel(channel);
+  };
+}
+
 export async function deleteSupporter(id: string): Promise<{
   ok: boolean;
   errorMessage?: string;

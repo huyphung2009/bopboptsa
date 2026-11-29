@@ -20,7 +20,11 @@ import {
 import React, { useEffect, useMemo, useState } from 'react';
 import cardImage2 from '../../image/ảnh 2.png';
 import type { TargetGoalPayload, UserProfile } from '../lib/profileService';
-import { fetchSupporters, type SupporterRecord } from '../lib/supportService';
+import {
+  fetchSupporters,
+  subscribeSupporters,
+  type SupporterRecord,
+} from '../lib/supportService';
 import type { Exam } from '../types/exam';
 import { resolveExamSections } from '../utils/examSections';
 import {
@@ -104,11 +108,16 @@ export const HomePage: React.FC<HomePageProps> = ({
 
   useEffect(() => {
     let cancelled = false;
-    fetchSupporters(20).then((res) => {
-      if (!cancelled) setSupporters(res.supporters);
-    });
+    const load = () => {
+      fetchSupporters(30).then((res) => {
+        if (!cancelled) setSupporters(res.supporters);
+      });
+    };
+    load();
+    const unsubscribe = subscribeSupporters(load);
     return () => {
       cancelled = true;
+      unsubscribe();
     };
   }, []);
 
@@ -516,6 +525,36 @@ export const HomePage: React.FC<HomePageProps> = ({
           TARGET GOAL MILESTONE & EXAM LIBRARY
          ============================================================ */}
       <main className="flex-1">
+        {/* Top Supporters Marquee Ticker (directly below Hero) */}
+        {supporters.length > 0 && (
+          <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6 mb-8">
+            <button
+              type="button"
+              onClick={() => setSupportModalOpen(true)}
+              className="w-full overflow-hidden rounded-full border border-[#dc263e]/20 bg-gradient-to-r from-[#fff5f7] via-white to-[#fff5f7] py-2 px-4 shadow-2xs hover:border-crimson/40 transition-colors cursor-pointer text-left"
+              title="Bấm để xem Bảng Vàng Tiếp Sức & ủng hộ Parabol"
+            >
+              <div className="animate-parabol-marquee gap-8 text-xs text-[#5e4249]">
+                {[...supporters, ...supporters].map((sup, idx) => (
+                  <span
+                    key={`${sup.id}-top-${idx}`}
+                    className="inline-flex items-center gap-1.5 whitespace-nowrap"
+                  >
+                    <span>{sup.is_pinned ? '📌' : '🧋'}</span>
+                    <strong className="text-[#2a161b]">{sup.display_name}</strong>
+                    {sup.badge && (
+                      <span className="rounded-full bg-[#ffeff1] border border-[#dc263e]/20 px-2 py-0.5 text-[10px] font-semibold text-crimson">
+                        {sup.badge}
+                      </span>
+                    )}
+                    <span className="text-[#876870]">— &quot;{sup.message}&quot;</span>
+                  </span>
+                ))}
+              </div>
+            </button>
+          </div>
+        )}
+
         {/* Milestone / Target Goal Block (for logged-in users) */}
         {user && (
           <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6 mb-10 sm:mb-14">
@@ -801,6 +840,68 @@ export const HomePage: React.FC<HomePageProps> = ({
             )}
           </div>
         </section>
+
+        {/* ============================================================
+            SUPPORTERS HONOR WALL (BẢNG VÀNG TIẾP SỨC)
+           ============================================================ */}
+        {supporters.length > 0 && (
+          <section
+            id="supporters-wall"
+            className="relative mx-auto max-w-[1200px] px-4 sm:px-6 pb-16 sm:pb-20"
+          >
+            <div className="glass-card rounded-[26px] p-6 sm:p-8 border border-[#dc263e]/20 bg-gradient-to-br from-[#fff7f8]/95 via-white to-[#fff5f6]/95 space-y-5">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-crimson">
+                    Cộng đồng đồng hành
+                  </div>
+                  <h2 className="text-lg sm:text-xl font-semibold text-[#2a161b] dark:text-white mt-0.5">
+                    💛 Bảng Vàng Tiếp Sức Parabol
+                  </h2>
+                  <p className="text-xs text-[#876870] dark:text-[#c49ba3] mt-0.5">
+                    Cảm ơn các sĩ tử &amp; bạn bè đã tiếp sức server và kho đề thi miễn phí
+                  </p>
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => setSupportModalOpen(true)}
+                  className="btn btn-crimson btn-sm shrink-0"
+                >
+                  🧋 Tiếp sức Parabol
+                </button>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                {supporters.slice(0, 9).map((sup) => (
+                  <div
+                    key={sup.id}
+                    className={`rounded-2xl border p-4 space-y-1.5 transition-all ${
+                      sup.is_pinned
+                        ? 'border-amber-300 bg-amber-50/65 shadow-2xs'
+                        : 'border-[var(--line)] bg-white/90'
+                    }`}
+                  >
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {sup.is_pinned && <span title="Được ghim">📌</span>}
+                      <span className="text-sm font-bold text-[#2a161b] truncate">
+                        {sup.display_name}
+                      </span>
+                      {sup.badge && (
+                        <span className="rounded-full bg-[#ffeff1] border border-[#dc263e]/20 px-2 py-0.5 text-[10px] font-semibold text-crimson">
+                          {sup.badge}
+                        </span>
+                      )}
+                    </div>
+                    <p className="text-xs text-[#5e4249] leading-relaxed line-clamp-2">
+                      &quot;{sup.message}&quot;
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* ============================================================
             SHOWCASE SPLIT — OPEN EDITORIAL ELEMENTS + FULL-BLEED CARD 2
