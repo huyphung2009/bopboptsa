@@ -26,6 +26,11 @@ import type { AttemptRecord, Exam, ExamType } from '../types/exam';
 import { getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
 import { getExamMaxScale, scaleScoreFrom100 } from '../utils/scoring';
 import {
+  analyzeWeakestProfile,
+  buildWeakPointPracticeExam,
+  MISTAKE_CATEGORY_META,
+} from '../utils/weakPointGenerator';
+import {
   SECRET_ACHIEVEMENTS,
   type AchievementDefinition,
   type UnlockedAchievement,
@@ -45,6 +50,7 @@ interface RanksModalProps {
   onOpenGoalModal?: () => void;
   onSaveGoal?: (goal: TargetGoalPayload) => Promise<void>;
   onOpenWrongBook?: () => void;
+  onStartWeakPointPractice?: (virtualExam: Exam) => void;
 }
 
 type ProfileTab = 'progress' | 'achievements' | 'roadmap';
@@ -101,8 +107,10 @@ export const RanksModal: React.FC<RanksModalProps> = ({
   onOpenGoalModal,
   onSaveGoal,
   onOpenWrongBook,
+  onStartWeakPointPractice,
 }) => {
   const [activeTab, setActiveTab] = useState<ProfileTab>('progress');
+  const [weakPracticeCount, setWeakPracticeCount] = useState<10 | 15 | 20>(15);
   const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
   const [achievements, setAchievements] = useState<UnlockedAchievement[]>([]);
   const [benchmarks, setBenchmarks] = useState<AdmissionBenchmark[]>([]);
@@ -213,6 +221,11 @@ export const RanksModal: React.FC<RanksModalProps> = ({
       recentList: recentValid.slice(0, 4),
     };
   }, [attempts, exams, benchmarks, profile, quickExamType]);
+
+  const weakProfile = useMemo(
+    () => analyzeWeakestProfile({ attempts, exams }),
+    [attempts, exams]
+  );
 
   const unlockedMap = useMemo(() => {
     const map = new Map<string, UnlockedAchievement>();
@@ -564,6 +577,58 @@ export const RanksModal: React.FC<RanksModalProps> = ({
                 exams={exams}
                 loading={loadingData}
               />
+
+              {weakProfile && onStartWeakPointPractice && (
+                <section className="rounded-2xl border border-amber-300/80 bg-gradient-to-r from-amber-50/90 via-white to-[#fff6f7] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div className="space-y-1">
+                    <div className="text-xs font-bold text-amber-900 flex items-center gap-1.5">
+                      <Zap className="w-4 h-4 text-amber-600" />
+                      Gói ôn tập khắc phục điểm yếu hôm nay
+                    </div>
+                    <p className="text-[11px] text-[#5e4249]">
+                      Phần yếu nhất:{' '}
+                      <strong className="text-crimson">
+                        {weakProfile.weakestSection} ({weakProfile.weakestSectionAccuracy}%)
+                      </strong>{' '}
+                      · Dạng lỗi hay gặp:{' '}
+                      <strong>
+                        {MISTAKE_CATEGORY_META[weakProfile.topMistakeCategory].label}
+                      </strong>
+                    </p>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2 shrink-0">
+                    <select
+                      value={weakPracticeCount}
+                      onChange={(e) =>
+                        setWeakPracticeCount(Number(e.target.value) as 10 | 15 | 20)
+                      }
+                      className="rounded-full border border-[var(--line)] bg-white px-3 py-1.5 text-xs font-semibold text-[#2a161b]"
+                    >
+                      <option value={10}>10 câu</option>
+                      <option value={15}>15 câu</option>
+                      <option value={20}>20 câu</option>
+                    </select>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const virtualExam = buildWeakPointPracticeExam({
+                          targetSection: weakProfile.weakestSection,
+                          targetExamType: weakProfile.weakestExamType,
+                          questionCount: weakPracticeCount,
+                          exams,
+                          attempts,
+                        });
+                        onClose();
+                        onStartWeakPointPractice(virtualExam);
+                      }}
+                      className="btn btn-crimson btn-sm"
+                    >
+                      ⚡ Tạo đề luyện tập cá nhân hóa
+                    </button>
+                  </div>
+                </section>
+              )}
             </div>
           )}
 

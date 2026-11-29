@@ -58,6 +58,7 @@ interface HomePageProps {
     mode?: 'exam' | 'practice',
     isTestMode?: boolean
   ) => void;
+  onStartWeakPointPractice?: (virtualExam: Exam) => void;
   onRefresh: () => void;
   onOpenAdmin: () => void;
   onOpenBounty: () => void;
@@ -76,6 +77,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   isAdmin,
   isSuperAdmin,
   onStartExam,
+  onStartWeakPointPractice,
   onRefresh,
   onOpenAdmin,
   onOpenBounty,
@@ -1061,6 +1063,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         }}
         onSaveGoal={onSaveTargetGoal}
         onOpenWrongBook={onOpenWrongBook}
+        onStartWeakPointPractice={onStartWeakPointPractice}
       />
 
       <TargetGoalModal

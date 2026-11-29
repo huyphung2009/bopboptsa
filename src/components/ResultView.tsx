@@ -26,6 +26,7 @@ import {
   buildSectionDetailedReports,
   generateGeminiSectionAdvice,
 } from '../utils/sectionReportAdvisor';
+import { buildWeakPointPracticeExam } from '../utils/weakPointGenerator';
 import { CloudBackdrop } from './CloudBackdrop';
 import { LeaderboardModal } from './LeaderboardModal';
 import { MathText } from './MathText';
@@ -42,6 +43,7 @@ export interface XpAwardSummary {
 
 interface ResultViewProps {
   exam: Exam;
+  exams?: Exam[];
   result: ExamAttemptResult;
   userId?: string | null;
   isAuthenticated: boolean;
@@ -53,10 +55,12 @@ interface ResultViewProps {
   onBackHome: () => void;
   onRetry: () => void;
   onRequireAuth: (notice: string) => void;
+  onStartWeakPointPractice?: (virtualExam: Exam) => void;
 }
 
 export const ResultView: React.FC<ResultViewProps> = ({
   exam,
+  exams = [],
   result,
   userId,
   isAuthenticated,
@@ -68,6 +72,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
   onBackHome,
   onRetry,
   onRequireAuth,
+  onStartWeakPointPractice,
 }) => {
   const [showLeaderboard, setShowLeaderboard] = useState(false);
   const [reportTarget, setReportTarget] = useState<{
@@ -382,8 +387,20 @@ export const ResultView: React.FC<ResultViewProps> = ({
               )}
 
               <div className="space-y-4">
-                {sectionDetailedReports.map((sec) => {
+                {(() => {
+                  const lowestPct = Math.min(
+                    ...sectionDetailedReports.map((s) => s.accuracyPct)
+                  );
+                  const lowestId = sectionDetailedReports.find(
+                    (s) => s.accuracyPct === lowestPct
+                  )?.sectionId;
+
+                  return sectionDetailedReports.map((sec) => {
                   const isExpanded = Boolean(expandedSections[sec.sectionId]);
+                  const showWeakAction =
+                    Boolean(onStartWeakPointPractice) &&
+                    sec.accuracyPct < 100 &&
+                    (sec.accuracyPct < 65 || sec.sectionId === lowestId);
                   const aiOverride = aiAdviceMap[sec.sectionId];
                   const abilityText = aiOverride?.currentAbility || sec.currentAbility;
                   const adviceList =
@@ -449,23 +466,64 @@ export const ResultView: React.FC<ResultViewProps> = ({
                           </span>
                         </div>
 
-                        <button
-                          type="button"
-                          onClick={() =>
-                            setExpandedSections((prev) => ({
-                              ...prev,
-                              [sec.sectionId]: !prev[sec.sectionId],
-                            }))
-                          }
-                          className="inline-flex items-center gap-1 rounded-full border border-[var(--line)] bg-[#fff9fa] hover:bg-[#ffeff1] px-3 py-1 text-[11px] font-semibold text-crimson transition-colors cursor-pointer"
-                        >
-                          Xem câu đúng sai
-                          <ChevronDown
-                            className={`w-3.5 h-3.5 transition-transform ${
-                              isExpanded ? 'rotate-180' : ''
-                            }`}
-                          />
-                        </button>
+                        <div className="flex flex-wrap items-center gap-2">
+                          {showWeakAction && onStartWeakPointPractice && (
+                            <button
+                              type="button"
+                              onClick={() => {
+                                const wrongSeeds = sec.questionStatuses
+                                  .filter((st) => st.status !== 'correct')
+                                  .map((st) => {
+                                    const q = exam.questions.find(
+                                      (item) => item.id === st.questionId
+                                    );
+                                    if (!q) return null;
+                                    const p = q.passageId
+                                      ? exam.passages.find((ps) => ps.id === q.passageId)
+                                      : undefined;
+                                    return { question: q, passage: p };
+                                  })
+                                  .filter(
+                                    (
+                                      x
+                                    ): x is {
+                                      question: (typeof exam.questions)[number];
+                                      passage: (typeof exam.passages)[number] | undefined;
+                                    } => x !== null
+                                  );
+                                const poolExams = exams.length > 0 ? exams : [exam];
+                                const virtualExam = buildWeakPointPracticeExam({
+                                  targetSection: sec.title,
+                                  targetExamType: result.examType,
+                                  questionCount: 15,
+                                  exams: poolExams,
+                                  seedWrongQuestions: wrongSeeds,
+                                });
+                                onStartWeakPointPractice(virtualExam);
+                              }}
+                              className="inline-flex items-center gap-1 rounded-full border border-crimson/35 bg-[#ffeff1] hover:bg-crimson hover:text-white px-3 py-1 text-[11px] font-semibold text-crimson transition-colors cursor-pointer"
+                            >
+                              🎯 Luyện bù phần yếu này (15 câu)
+                            </button>
+                          )}
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setExpandedSections((prev) => ({
+                                ...prev,
+                                [sec.sectionId]: !prev[sec.sectionId],
+                              }))
+                            }
+                            className="inline-flex items-center gap-1 rounded-full border border-[var(--line)] bg-[#fff9fa] hover:bg-[#ffeff1] px-3 py-1 text-[11px] font-semibold text-crimson transition-colors cursor-pointer"
+                          >
+                            Xem câu đúng sai
+                            <ChevronDown
+                              className={`w-3.5 h-3.5 transition-transform ${
+                                isExpanded ? 'rotate-180' : ''
+                              }`}
+                            />
+                          </button>
+                        </div>
                       </div>
 
                       {/* Expandable Question Status Grid */}
@@ -540,7 +598,8 @@ export const ResultView: React.FC<ResultViewProps> = ({
                       </div>
                     </article>
                   );
-                })}
+                });
+                })()}
               </div>
             </section>
           )}

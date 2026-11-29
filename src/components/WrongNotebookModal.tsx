@@ -10,6 +10,14 @@ import type {
   UserAnswerValue,
 } from '../types/exam';
 import { gradeQuestion } from '../utils/scoring';
+import {
+  analyzeWeakestProfile,
+  buildWeakPointPracticeExam,
+  classifyMistake,
+  getResolvedMistakeIds,
+  MISTAKE_CATEGORY_META,
+  type MistakeCategory,
+} from '../utils/weakPointGenerator';
 import { MathText } from './MathText';
 
 interface WrongNotebookModalProps {
@@ -40,66 +48,9 @@ type MistakeSectionFilter =
   | 'Tư duy Đọc hiểu'
   | 'Tư duy Khoa học';
 
-type MistakeCategory = 'missing_data' | 'calculation' | 'concept_trap';
 type MistakeCategoryFilter = 'ALL' | MistakeCategory;
 
-const MISTAKE_CATEGORY_META: Record<
-  MistakeCategory,
-  { label: string; badgeClass: string; barColor: string }
-> = {
-  missing_data: {
-    label: 'Đọc sót dữ kiện / ngữ liệu',
-    badgeClass: 'bg-amber-50 border-amber-200 text-amber-800',
-    barColor: '#d97706',
-  },
-  calculation: {
-    label: 'Tính toán / biến đổi',
-    badgeClass: 'bg-sky-50 border-sky-200 text-sky-800',
-    barColor: '#0284c7',
-  },
-  concept_trap: {
-    label: 'Nhầm khái niệm / bẫy đáp án',
-    badgeClass: 'bg-rose-50 border-rose-200 text-rose-800',
-    barColor: '#e11d48',
-  },
-};
-
 const MISTAKE_CATEGORY_STORAGE_KEY = 'parabol-mistake-categories-v1';
-
-function classifyMistake(q: Question, passage?: Passage): MistakeCategory {
-  const prompt = q.prompt ?? '';
-  const lower = `${prompt} ${q.section ?? ''}`.toLowerCase();
-  if (
-    passage ||
-    q.passageId ||
-    (q.images && q.images.length > 0) ||
-    prompt.length > 220 ||
-    lower.includes('đọc hiểu') ||
-    lower.includes('đoạn văn') ||
-    lower.includes('ngữ liệu') ||
-    lower.includes('bảng số liệu') ||
-    lower.includes('hình vẽ') ||
-    lower.includes('đồ thị') ||
-    lower.includes('biểu đồ')
-  ) {
-    return 'missing_data';
-  }
-  if (
-    q.type === 'short_answer' ||
-    prompt.includes('$') ||
-    prompt.includes('\\frac') ||
-    prompt.includes('\\sqrt') ||
-    lower.includes('toán') ||
-    lower.includes('định lượng') ||
-    lower.includes('xử lý số liệu') ||
-    lower.includes('vật lí') ||
-    lower.includes('vật lý') ||
-    lower.includes('hóa học')
-  ) {
-    return 'calculation';
-  }
-  return 'concept_trap';
-}
 
 const MISTAKE_FILTERS: MistakeSectionFilter[] = [
   'ALL',
@@ -171,6 +122,15 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
   const [sectionFilter, setSectionFilter] = useState<MistakeSectionFilter>('ALL');
   const [categoryFilter, setCategoryFilter] =
     useState<MistakeCategoryFilter>('ALL');
+  const [weakPracticeCount, setWeakPracticeCount] = useState<10 | 15 | 20>(15);
+  const resolvedMap = useMemo(
+    () => (isOpen ? getResolvedMistakeIds() : {}),
+    [isOpen, refreshKey]
+  );
+  const weakProfile = useMemo(
+    () => analyzeWeakestProfile({ attempts, exams }),
+    [attempts, exams]
+  );
   const [manualCategories, setManualCategories] = useState<
     Record<string, MistakeCategory>
   >(() => {
@@ -461,6 +421,58 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
         )}
 
         <div className="p-5 sm:p-6 max-h-[68vh] overflow-y-auto custom-scrollbar space-y-4">
+          {userId && weakProfile && onStartMistakePractice && (
+            <div className="rounded-2xl border border-amber-300/80 bg-gradient-to-r from-amber-50/90 via-white to-[#fff6f7] p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="space-y-1">
+                <div className="text-xs font-bold text-amber-900 flex items-center gap-1.5">
+                  <Zap className="w-4 h-4 text-amber-600" />
+                  Gói ôn tập khắc phục điểm yếu hôm nay
+                </div>
+                <p className="text-[11px] text-[#5e4249]">
+                  Phần yếu nhất:{' '}
+                  <strong className="text-crimson">
+                    {weakProfile.weakestSection} ({weakProfile.weakestSectionAccuracy}%)
+                  </strong>{' '}
+                  · Dạng lỗi hay gặp:{' '}
+                  <strong>
+                    {MISTAKE_CATEGORY_META[weakProfile.topMistakeCategory].label}
+                  </strong>
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                <select
+                  value={weakPracticeCount}
+                  onChange={(e) =>
+                    setWeakPracticeCount(Number(e.target.value) as 10 | 15 | 20)
+                  }
+                  className="rounded-full border border-[var(--line)] bg-white px-3 py-1.5 text-xs font-semibold text-[#2a161b]"
+                >
+                  <option value={10}>10 câu</option>
+                  <option value={15}>15 câu</option>
+                  <option value={20}>20 câu</option>
+                </select>
+                <button
+                  type="button"
+                  onClick={() => {
+                    const virtualExam = buildWeakPointPracticeExam({
+                      targetSection: weakProfile.weakestSection,
+                      targetExamType: weakProfile.weakestExamType,
+                      questionCount: weakPracticeCount,
+                      exams,
+                      attempts,
+                      targetCategory: weakProfile.topMistakeCategory,
+                    });
+                    onClose();
+                    onStartMistakePractice(virtualExam);
+                  }}
+                  className="btn btn-crimson btn-sm"
+                >
+                  ⚡ Tạo đề luyện tập cá nhân hóa
+                </button>
+              </div>
+            </div>
+          )}
+
           {!userId ? (
             <div className="rounded-2xl border border-[var(--line)] bg-[#fff9fa] p-6 text-center space-y-3">
               <p className="text-sm font-medium text-[#2a161b]">
@@ -507,6 +519,11 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
                     <span className="rounded-full bg-rose-50 border border-rose-200 px-2 py-0.5 text-[10px] font-bold text-rose-700">
                       Sai {item.wrongCount} lần
                     </span>
+                    {Boolean(resolvedMap[item.question.id] || resolvedMap[item.key]) && (
+                      <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[10px] font-bold text-emerald-700">
+                        ✓ Đã khắc phục
+                      </span>
+                    )}
                     <select
                       value={item.category}
                       onChange={(e) =>

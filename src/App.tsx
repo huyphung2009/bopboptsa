@@ -29,6 +29,7 @@ import type { AchievementDefinition } from './utils/achievements';
 import { analyzeTimeBlackHoles } from './utils/blackHole';
 import { calculateEarnedXp } from './utils/ranks';
 import { gradeExam } from './utils/scoring';
+import { markMistakesResolved } from './utils/weakPointGenerator';
 
 type ViewMode = 'home' | 'exam' | 'result' | 'admin' | 'bounty';
 
@@ -236,6 +237,12 @@ export function App() {
     const avatarUrl = (user?.user_metadata?.avatar_url as string | undefined) ?? null;
 
     if (isMistakePractice || isTestMode) {
+      if (isMistakePractice) {
+        const resolvedIds = Object.entries(result.questionResults)
+          .filter(([, qr]) => qr.isFullCorrect)
+          .map(([qId]) => qId);
+        markMistakesResolved(resolvedIds);
+      }
       setXpAward(null);
       setSaveStatus('saved');
       return;
@@ -330,6 +337,17 @@ export function App() {
       setSaveStatus('error');
       setSaveError(res.errorMessage);
     }
+  };
+
+  const startCustomPracticeExam = (virtualExam: Exam) => {
+    setActiveExam(virtualExam);
+    setActiveSectionId(undefined);
+    setExamMode('practice');
+    setIsMistakePractice(true);
+    setIsTestMode(false);
+    setAttemptResult(null);
+    setXpAward(null);
+    setView('exam');
   };
 
   if (isPreloading) {
@@ -432,6 +450,7 @@ export function App() {
       <>
         <ResultView
           exam={activeExam}
+          exams={exams}
           result={attemptResult}
           userId={user?.id}
           isAuthenticated={Boolean(user)}
@@ -442,6 +461,7 @@ export function App() {
           leaderboardRefreshKey={leaderboardRefreshKey}
           onBackHome={() => setView('home')}
           onRetry={() => handleStartExam(activeExam, activeSectionId, examMode, isTestMode)}
+          onStartWeakPointPractice={startCustomPracticeExam}
           onRequireAuth={(notice) => {
             setGlobalAuthNotice(notice);
             setGlobalAuthOpen(true);
@@ -503,6 +523,7 @@ export function App() {
         isAdmin={isAdmin}
         isSuperAdmin={isSuperAdmin}
         onStartExam={handleStartExam}
+        onStartWeakPointPractice={startCustomPracticeExam}
         onRefresh={loadExams}
         onOpenAdmin={() => setView('admin')}
         onOpenBounty={() => setView('bounty')}
