@@ -109,15 +109,15 @@ export const SupportModal: React.FC<SupportModalProps> = ({
         )}
 
         {/* Body */}
-        <div className="p-6 overflow-y-auto custom-scrollbar grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
+        <div className="p-5 sm:p-6 overflow-y-auto custom-scrollbar grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
           {/* Left: Pastel Pink MoMo / VietQR Card */}
-          <div className="md:col-span-5 rounded-2xl border border-pink-200 bg-gradient-to-b from-[#fff0f6] via-[#ffe6f0] to-[#ffd9e8] p-4 text-center space-y-3 shadow-xs">
-            <div className="flex items-center justify-between text-[10.5px] font-bold uppercase tracking-wider text-pink-800">
+          <div className="md:col-span-5 rounded-2xl border border-pink-200 bg-gradient-to-b from-[#fff0f6] via-[#ffe6f0] to-[#ffd9e8] p-3 text-center space-y-2.5 shadow-xs">
+            <div className="flex items-center justify-between px-1 text-[10.5px] font-bold uppercase tracking-wider text-pink-800">
               <span>MoMo · VietQR</span>
               <span>Napas 247</span>
             </div>
 
-            <div className="relative mx-auto w-full max-w-[220px] rounded-2xl bg-white p-2 shadow-sm border border-pink-100">
+            <div className="relative w-full rounded-2xl bg-white p-1.5 shadow-sm border border-pink-100">
               <button
                 type="button"
                 onClick={() => setQrZoomed(true)}
@@ -130,33 +130,26 @@ export const SupportModal: React.FC<SupportModalProps> = ({
                   className="w-full h-auto rounded-xl object-contain"
                 />
               </button>
+            </div>
 
+            <div className="flex flex-wrap items-center justify-center gap-2 pt-0.5">
               <button
                 type="button"
                 onClick={() => setQrZoomed(true)}
-                className="mt-2 w-full inline-flex items-center justify-center gap-1 rounded-full bg-pink-50 hover:bg-pink-100 border border-pink-200 py-1 text-[11px] font-semibold text-pink-800 transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center gap-1 rounded-full bg-white/90 hover:bg-white border border-pink-200 px-3 py-1 text-[11px] font-semibold text-pink-800 transition-colors cursor-pointer"
               >
                 <ZoomIn className="w-3.5 h-3.5" />
                 Phóng to mã QR
               </button>
-            </div>
-
-            <div className="space-y-1 text-xs">
-              <div className="font-bold text-[#2a161b] tracking-wide">
-                PHUNG TAT GIA HUY
-              </div>
-              <div className="flex items-center justify-center gap-1.5 font-mono text-pink-900 font-semibold">
-                <span>*******514</span>
-                <button
-                  type="button"
-                  onClick={() => void handleCopy('*******514', 'số tài khoản/SĐT đuôi 514')}
-                  className="inline-flex items-center gap-1 rounded-full bg-white/90 hover:bg-white border border-pink-200 px-2 py-0.5 text-[10px] text-pink-800 cursor-pointer"
-                  title="Sao chép số đuôi"
-                >
-                  <Copy className="w-3 h-3" />
-                  Copy
-                </button>
-              </div>
+              <button
+                type="button"
+                onClick={() => void handleCopy('*******514', 'số tài khoản/SĐT đuôi 514')}
+                className="inline-flex items-center gap-1 rounded-full bg-white/90 hover:bg-white border border-pink-200 px-3 py-1 text-[11px] font-mono font-semibold text-pink-900 transition-colors cursor-pointer"
+                title="Sao chép số đuôi *******514"
+              >
+                <Copy className="w-3 h-3" />
+                Copy (514)
+              </button>
             </div>
           </div>
 
