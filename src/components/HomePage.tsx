@@ -41,6 +41,7 @@ import { ParabolLogo } from './ParabolLogo';
 import { ParticleCanvas } from './ParticleCanvas';
 import { RankBadge, XpProgressBar } from './RankBadge';
 import { RanksModal } from './RanksModal';
+import { SupportModal } from './SupportModal';
 import { TargetGoalModal } from './TargetGoalModal';
 import { TargetGoalWidget } from './TargetGoalWidget';
 
@@ -97,6 +98,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   const [modeSelectExam, setModeSelectExam] = useState<Exam | null>(null);
   const [legalTab, setLegalTab] = useState<LegalTab | null>(null);
   const [compareModalOpen, setCompareModalOpen] = useState(false);
+  const [supportModalOpen, setSupportModalOpen] = useState(false);
 
   const [lobbyModalState, setLobbyModalState] = useState<{
     open: boolean;
@@ -992,6 +994,15 @@ export const HomePage: React.FC<HomePageProps> = ({
                     Quản trị kho đề
                   </button>
                 </li>
+                <li>
+                  <button
+                    type="button"
+                    onClick={() => setSupportModalOpen(true)}
+                    className="transition hover:text-crimson cursor-pointer"
+                  >
+                    🧋 Tiếp sức server &amp; đề thi
+                  </button>
+                </li>
               </ul>
             </div>
           </div>
@@ -1119,6 +1130,12 @@ export const HomePage: React.FC<HomePageProps> = ({
           setLobbyModalState({ open: false });
           onStartExam(ex, undefined, 'exam', true);
         }}
+      />
+
+      <SupportModal
+        isOpen={supportModalOpen}
+        studentName={userDisplayName}
+        onClose={() => setSupportModalOpen(false)}
       />
 
       <LegalModal
