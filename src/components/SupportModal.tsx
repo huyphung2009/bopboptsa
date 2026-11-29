@@ -1,5 +1,6 @@
-import { Check, Coffee, Copy, HeartHandshake, Maximize2, Sparkles, X, ZoomIn } from 'lucide-react';
+import { Check, Coffee, Copy, HeartHandshake, Maximize2, X, ZoomIn } from 'lucide-react';
 import React, { useState } from 'react';
+import supportQrImg from '../assets/support-qr.jpg';
 
 interface SupportModalProps {
   isOpen: boolean;
@@ -31,8 +32,6 @@ const SUPPORT_PRESETS = [
   },
 ];
 
-const QR_CANDIDATE_SRCS = ['/support-qr.png', '/support-qr.jpg', '/momo-qr.png', '/momo-qr.jpg'];
-
 export const SupportModal: React.FC<SupportModalProps> = ({
   isOpen,
   studentName,
@@ -46,10 +45,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({
     `Ung ho Parabol${defaultSuffix}`
   );
   const [qrZoomed, setQrZoomed] = useState(false);
-  const [qrSrcIndex, setQrSrcIndex] = useState(0);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
-  const qrImageFailed = qrSrcIndex >= QR_CANDIDATE_SRCS.length;
-  const activeQrSrc = QR_CANDIDATE_SRCS[qrSrcIndex] ?? '/support-qr.png';
 
   if (!isOpen) return null;
 
@@ -121,46 +117,28 @@ export const SupportModal: React.FC<SupportModalProps> = ({
               <span>Napas 247</span>
             </div>
 
-            <div className="relative mx-auto w-full max-w-[210px] rounded-2xl bg-white p-2.5 shadow-sm border border-pink-100">
-              {!qrImageFailed ? (
-                <button
-                  type="button"
-                  onClick={() => setQrZoomed(true)}
-                  className="block w-full cursor-zoom-in focus:outline-none"
-                  title="Bấm để phóng to mã QR"
-                >
-                  <img
-                    src={activeQrSrc}
-                    alt="Mã QR MoMo / VietQR PHUNG TAT GIA HUY"
-                    onError={() => setQrSrcIndex((i) => i + 1)}
-                    className="w-full h-auto rounded-xl object-contain"
-                  />
-                </button>
-              ) : (
-                <div className="py-8 px-3 rounded-xl bg-[#fff7fa] border border-dashed border-pink-200 space-y-2">
-                  <Sparkles className="w-7 h-7 text-pink-500 mx-auto" />
-                  <div className="text-xs font-bold text-pink-900">
-                    QR MoMo / VietQR / Napas 247
-                  </div>
-                  <div className="text-[11px] font-mono font-bold text-pink-700">
-                    PHUNG TAT GIA HUY
-                  </div>
-                  <div className="text-xs font-mono font-bold text-[#2a161b]">
-                    *******514
-                  </div>
-                </div>
-              )}
+            <div className="relative mx-auto w-full max-w-[220px] rounded-2xl bg-white p-2 shadow-sm border border-pink-100">
+              <button
+                type="button"
+                onClick={() => setQrZoomed(true)}
+                className="block w-full cursor-zoom-in focus:outline-none"
+                title="Bấm để phóng to mã QR"
+              >
+                <img
+                  src={supportQrImg}
+                  alt="Mã QR MoMo / VietQR PHUNG TAT GIA HUY"
+                  className="w-full h-auto rounded-xl object-contain"
+                />
+              </button>
 
-              {!qrImageFailed && (
-                <button
-                  type="button"
-                  onClick={() => setQrZoomed(true)}
-                  className="mt-2 w-full inline-flex items-center justify-center gap-1 rounded-full bg-pink-50 hover:bg-pink-100 border border-pink-200 py-1 text-[11px] font-semibold text-pink-800 transition-colors cursor-pointer"
-                >
-                  <ZoomIn className="w-3.5 h-3.5" />
-                  Phóng to mã QR
-                </button>
-              )}
+              <button
+                type="button"
+                onClick={() => setQrZoomed(true)}
+                className="mt-2 w-full inline-flex items-center justify-center gap-1 rounded-full bg-pink-50 hover:bg-pink-100 border border-pink-200 py-1 text-[11px] font-semibold text-pink-800 transition-colors cursor-pointer"
+              >
+                <ZoomIn className="w-3.5 h-3.5" />
+                Phóng to mã QR
+              </button>
             </div>
 
             <div className="space-y-1 text-xs">
@@ -254,14 +232,14 @@ export const SupportModal: React.FC<SupportModalProps> = ({
       </div>
 
       {/* Lightbox Zoom QR */}
-      {qrZoomed && !qrImageFailed && (
+      {qrZoomed && (
         <div
           className="fixed inset-0 z-[60] flex items-center justify-center bg-black/75 p-4"
           onClick={() => setQrZoomed(false)}
         >
           <div className="relative max-w-sm w-full rounded-3xl bg-white p-4 text-center space-y-2 shadow-2xl">
             <img
-              src={activeQrSrc}
+              src={supportQrImg}
               alt="QR MoMo / VietQR phóng to"
               className="w-full h-auto rounded-2xl"
             />
