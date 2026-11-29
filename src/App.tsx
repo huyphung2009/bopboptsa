@@ -4,6 +4,7 @@ import { AchievementToast } from './components/AchievementToast';
 import { AdminPage } from './components/AdminPage';
 import { AuthModal } from './components/AuthModal';
 import { BountyBoardPage } from './components/BountyBoardPage';
+import { DonationRealtimeToast } from './components/DonationRealtimeToast';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { ExamRoom } from './components/ExamRoom';
 import { HomePage } from './components/HomePage';
@@ -24,10 +25,6 @@ import {
   type UserProfile,
 } from './lib/profileService';
 import { supabase } from './lib/supabase';
-import {
-  subscribeSupportMessages,
-  type SupportMessageRecord,
-} from './lib/supportService';
 import type { Exam, ExamAttemptResult, UserAnswers } from './types/exam';
 import type { AchievementDefinition } from './utils/achievements';
 import { analyzeTimeBlackHoles } from './utils/blackHole';
@@ -75,8 +72,6 @@ export function App() {
   const [omikujiOpen, setOmikujiOpen] = useState(false);
   const [isMistakePractice, setIsMistakePractice] = useState(false);
   const [isTestMode, setIsTestMode] = useState(false);
-  const [liveSupportToast, setLiveSupportToast] =
-    useState<SupportMessageRecord | null>(null);
 
   // Enforce crisp light theme
   useEffect(() => {
@@ -140,16 +135,6 @@ export function App() {
   useEffect(() => {
     loadExams();
   }, [loadExams]);
-
-  useEffect(() => {
-    const unsubscribe = subscribeSupportMessages((msg) => {
-      setLiveSupportToast(msg);
-      window.setTimeout(() => {
-        setLiveSupportToast((prev) => (prev?.id === msg.id ? null : prev));
-      }, 6500);
-    });
-    return unsubscribe;
-  }, []);
 
   const handleSignOut = async () => {
     await supabase.auth.signOut();
@@ -562,19 +547,7 @@ export function App() {
           setUnlockedToasts((prev) => prev.filter((item) => item.id !== id))
         }
       />
-      {liveSupportToast && (
-        <div className="fixed bottom-5 left-5 z-[70] max-w-sm rounded-2xl border border-amber-300 bg-white/95 backdrop-blur-md px-4 py-3 shadow-xl text-xs text-[#2a161b] flex items-start gap-2.5">
-          <span className="text-base shrink-0">🧋</span>
-          <div className="min-w-0">
-            <div className="font-bold text-crimson">
-              Cảm ơn {liveSupportToast.sender_name} đã tiếp sức Parabol!
-            </div>
-            <p className="text-[#5e4249] truncate mt-0.5">
-              &quot;{liveSupportToast.message}&quot;
-            </p>
-          </div>
-        </div>
-      )}
+      <DonationRealtimeToast compact={view === 'exam' && examMode === 'exam'} />
       <WrongNotebookModal
         isOpen={wrongBookOpen}
         userId={user?.id}

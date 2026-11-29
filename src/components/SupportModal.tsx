@@ -1,11 +1,12 @@
 import { Check, Coffee, Copy, HeartHandshake, Maximize2, Sparkles, X, ZoomIn } from 'lucide-react';
 import React, { useEffect, useState } from 'react';
 import {
-  fetchRecentSupportMessages,
+  fetchRecentDonations,
   MSB_SUPPORT_ACCOUNT,
   MSB_SUPPORT_BANK,
   MSB_SUPPORT_OWNER,
-  type SupportMessageRecord,
+  subscribeDonations,
+  type DonationRecord,
 } from '../lib/supportService';
 
 interface SupportModalProps {
@@ -54,16 +55,20 @@ export const SupportModal: React.FC<SupportModalProps> = ({
   const [qrZoomed, setQrZoomed] = useState(false);
   const [useStaticMsbImage, setUseStaticMsbImage] = useState(true);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
-  const [recentMessages, setRecentMessages] = useState<SupportMessageRecord[]>([]);
+  const [recentMessages, setRecentMessages] = useState<DonationRecord[]>([]);
 
   useEffect(() => {
     if (!isOpen) return;
     let cancelled = false;
-    fetchRecentSupportMessages(6).then((rows) => {
+    fetchRecentDonations(8).then((rows) => {
       if (!cancelled) setRecentMessages(rows);
+    });
+    const unsubscribe = subscribeDonations((newDonation) => {
+      setRecentMessages((prev) => [newDonation, ...prev].slice(0, 8));
     });
     return () => {
       cancelled = true;
+      unsubscribe();
     };
   }, [isOpen]);
 
