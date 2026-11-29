@@ -1,6 +1,12 @@
-import { Check, Coffee, Copy, HeartHandshake, Maximize2, X, ZoomIn } from 'lucide-react';
-import React, { useState } from 'react';
-import supportQrImg from '../assets/support-qr.jpg';
+import { Check, Coffee, Copy, HeartHandshake, Maximize2, Sparkles, X, ZoomIn } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import {
+  fetchRecentSupportMessages,
+  MSB_SUPPORT_ACCOUNT,
+  MSB_SUPPORT_BANK,
+  MSB_SUPPORT_OWNER,
+  type SupportMessageRecord,
+} from '../lib/supportService';
 
 interface SupportModalProps {
   isOpen: boolean;
@@ -14,40 +20,58 @@ const SUPPORT_PRESETS = [
     emoji: '🧋',
     label: 'Trà sữa tiếp sức làm đề TSA/HSA/V-ACT',
     amountHint: 'Tùy tâm',
-    note: 'Ung ho Parabol - Tra sua tiep suc de thi',
+    note: 'Donate Parabol i3',
   },
   {
     id: 'server',
     emoji: '⚡',
     label: 'Góp chút năng lượng duy trì server',
     amountHint: 'Tùy tâm',
-    note: 'Ung ho Parabol - Duy tri server',
+    note: 'PARABOL Duy tri server',
   },
   {
     id: 'thanks',
     emoji: '🌸',
     label: 'Cảm ơn bộ đề & tính năng hay',
     amountHint: 'Tùy tâm',
-    note: 'Ung ho Parabol - Cam on bo de hay',
+    note: 'PARABOL Cam on bo de hay',
   },
 ];
+
+function buildMsbVietQrUrl(addInfo: string): string {
+  const info = encodeURIComponent(addInfo.trim() || 'Donate Parabol i3');
+  const owner = encodeURIComponent(MSB_SUPPORT_OWNER);
+  return `https://img.vietqr.io/image/MSB-${MSB_SUPPORT_ACCOUNT}-compact2.png?accountName=${owner}&addInfo=${info}`;
+}
 
 export const SupportModal: React.FC<SupportModalProps> = ({
   isOpen,
   studentName,
   onClose,
 }) => {
-  const defaultSuffix = studentName?.trim()
-    ? ` - ${studentName.trim()}`
-    : '';
   const [selectedPreset, setSelectedPreset] = useState(SUPPORT_PRESETS[0].id);
-  const [transferNote, setTransferNote] = useState(
-    `Ung ho Parabol${defaultSuffix}`
-  );
+  const [transferNote, setTransferNote] = useState('Donate Parabol i3');
   const [qrZoomed, setQrZoomed] = useState(false);
+  const [useStaticMsbImage, setUseStaticMsbImage] = useState(true);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
+  const [recentMessages, setRecentMessages] = useState<SupportMessageRecord[]>([]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    let cancelled = false;
+    fetchRecentSupportMessages(6).then((rows) => {
+      if (!cancelled) setRecentMessages(rows);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [isOpen]);
 
   if (!isOpen) return null;
+
+  const qrSrc = useStaticMsbImage
+    ? '/support-qr-msb.jpg'
+    : buildMsbVietQrUrl(transferNote);
 
   const showToast = (msg: string) => {
     setToastMsg(msg);
@@ -109,15 +133,15 @@ export const SupportModal: React.FC<SupportModalProps> = ({
         )}
 
         {/* Body */}
-        <div className="p-5 sm:p-6 overflow-y-auto custom-scrollbar grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
-          {/* Left: MB Bank / VietQR Card */}
-          <div className="md:col-span-5 rounded-2xl border border-pink-200 bg-gradient-to-b from-[#fff0f6] via-[#ffe6f0] to-[#ffd9e8] p-3 text-center space-y-2.5 shadow-xs">
-            <div className="flex items-center justify-between px-1 text-[10.5px] font-bold uppercase tracking-wider text-pink-800">
-              <span>MB Bank · VietQR</span>
+        <div className="p-5 sm:p-6 overflow-y-auto custom-scrollbar grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
+          {/* Left: MSB VietQR / Napas 247 Card */}
+          <div className="md:col-span-5 rounded-2xl border border-amber-200/80 bg-gradient-to-b from-[#fff7eb] via-[#ffefd6] to-[#ffe4bf] p-3 text-center space-y-2.5 shadow-xs">
+            <div className="flex items-center justify-between px-1 text-[10.5px] font-bold uppercase tracking-wider text-amber-900">
+              <span>MSB · VietQR</span>
               <span>Napas 247</span>
             </div>
 
-            <div className="relative w-full rounded-2xl bg-white p-1 shadow-sm border border-pink-100">
+            <div className="relative w-full rounded-2xl bg-white p-1 shadow-sm border border-amber-100">
               <button
                 type="button"
                 onClick={() => setQrZoomed(true)}
@@ -125,27 +149,35 @@ export const SupportModal: React.FC<SupportModalProps> = ({
                 title="Bấm để phóng to mã QR"
               >
                 <img
-                  src={supportQrImg}
-                  alt="Mã QR VietQR MB Bank PHUNG TAT GIA HUY"
+                  src={qrSrc}
+                  alt={`Mã QR VietQR MSB ${MSB_SUPPORT_OWNER}`}
+                  onError={() => {
+                    if (useStaticMsbImage) setUseStaticMsbImage(false);
+                  }}
                   className="w-full h-auto rounded-xl object-contain"
                 />
               </button>
             </div>
 
-            <div className="rounded-xl bg-white/80 border border-pink-100 px-3 py-2 space-y-1 text-xs">
-              <div className="text-[11px] font-semibold text-pink-900">
-                MB Bank (Ngân hàng TMCP Quân đội)
+            <div className="rounded-xl bg-white/85 border border-amber-100 px-3 py-2 space-y-1 text-xs">
+              <div className="text-[11px] font-semibold text-amber-900">
+                {MSB_SUPPORT_BANK}
               </div>
               <div className="font-bold text-[#2a161b] tracking-wide">
-                PHUNG TAT GIA HUY
+                {MSB_SUPPORT_OWNER}
               </div>
-              <div className="flex items-center justify-center gap-1.5 font-mono text-pink-900 font-bold">
-                <span>90202200900</span>
+              <div className="flex items-center justify-center gap-1.5 font-mono text-amber-950 font-bold">
+                <span>{MSB_SUPPORT_ACCOUNT}</span>
                 <button
                   type="button"
-                  onClick={() => void handleCopy('90202200900', 'số tài khoản 90202200900')}
-                  className="inline-flex items-center gap-1 rounded-full bg-white hover:bg-pink-50 border border-pink-200 px-2 py-0.5 text-[10px] font-sans font-semibold text-pink-800 cursor-pointer"
-                  title="Sao chép số tài khoản"
+                  onClick={() =>
+                    void handleCopy(
+                      MSB_SUPPORT_ACCOUNT,
+                      `số tài khoản MSB ${MSB_SUPPORT_ACCOUNT}`
+                    )
+                  }
+                  className="inline-flex items-center gap-1 rounded-full bg-white hover:bg-amber-50 border border-amber-200 px-2 py-0.5 text-[10px] font-sans font-semibold text-amber-900 cursor-pointer"
+                  title="Sao chép số tài khoản MSB"
                 >
                   <Copy className="w-3 h-3" />
                   Copy
@@ -156,14 +188,14 @@ export const SupportModal: React.FC<SupportModalProps> = ({
             <button
               type="button"
               onClick={() => setQrZoomed(true)}
-              className="w-full inline-flex items-center justify-center gap-1 rounded-full bg-white/90 hover:bg-white border border-pink-200 px-3 py-1.5 text-[11px] font-semibold text-pink-800 transition-colors cursor-pointer"
+              className="w-full inline-flex items-center justify-center gap-1 rounded-full bg-white/90 hover:bg-white border border-amber-200 px-3 py-1.5 text-[11px] font-semibold text-amber-900 transition-colors cursor-pointer"
             >
               <ZoomIn className="w-3.5 h-3.5" />
               Phóng to mã QR
             </button>
           </div>
 
-          {/* Right: Preset Messages + Copy Note */}
+          {/* Right: Preset Messages + Copy Note + Live Feed */}
           <div className="md:col-span-7 space-y-4">
             <div className="space-y-2">
               <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#876870] flex items-center gap-1.5">
@@ -179,7 +211,11 @@ export const SupportModal: React.FC<SupportModalProps> = ({
                       type="button"
                       onClick={() => {
                         setSelectedPreset(preset.id);
-                        setTransferNote(`${preset.note}${defaultSuffix}`);
+                        const suffix =
+                          preset.id === 'milk-tea' || !studentName?.trim()
+                            ? ''
+                            : ` - ${studentName.trim()}`;
+                        setTransferNote(`${preset.note}${suffix}`);
                       }}
                       className={`w-full text-left rounded-2xl border px-3.5 py-2.5 transition-all flex items-center justify-between gap-2 cursor-pointer ${
                         active
@@ -224,6 +260,32 @@ export const SupportModal: React.FC<SupportModalProps> = ({
               </div>
             </div>
 
+            {recentMessages.length > 0 && (
+              <div className="rounded-2xl border border-[var(--line)] bg-white p-3.5 space-y-2">
+                <div className="text-[11px] font-bold uppercase tracking-wider text-crimson flex items-center gap-1.5">
+                  <Sparkles className="w-3.5 h-3.5" />
+                  Lời nhắn tiếp sức mới nhất (MSB)
+                </div>
+                <div className="space-y-1.5 max-h-28 overflow-y-auto custom-scrollbar">
+                  {recentMessages.map((msg) => (
+                    <div
+                      key={msg.id}
+                      className="flex items-center justify-between gap-2 text-[11px] rounded-xl bg-[#fff9fa] px-2.5 py-1.5 border border-[var(--line)]"
+                    >
+                      <span className="truncate text-[#2a161b]">
+                        <strong>{msg.sender_name}</strong>: {msg.message}
+                      </span>
+                      {msg.created_at && (
+                        <span className="font-mono text-[10px] text-[#876870] shrink-0">
+                          {new Date(msg.created_at).toLocaleDateString('vi-VN')}
+                        </span>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
             <div className="rounded-2xl border border-[var(--line)] bg-[#fff9fa] p-3.5 text-[11.5px] text-[#5e4249] leading-relaxed flex items-start gap-2.5">
               <HeartHandshake className="w-4 h-4 text-crimson shrink-0 mt-0.5" />
               <p>
@@ -242,12 +304,12 @@ export const SupportModal: React.FC<SupportModalProps> = ({
         >
           <div className="relative max-w-sm w-full rounded-3xl bg-white p-4 text-center space-y-2 shadow-2xl">
             <img
-              src={supportQrImg}
-              alt="QR VietQR MB Bank phóng to"
+              src={qrSrc}
+              alt="QR VietQR MSB phóng to"
               className="w-full h-auto rounded-2xl"
             />
             <div className="text-xs font-bold text-[#2a161b]">
-              MB Bank · PHUNG TAT GIA HUY · 90202200900
+              MSB · {MSB_SUPPORT_OWNER} · {MSB_SUPPORT_ACCOUNT}
             </div>
             <button
               type="button"
