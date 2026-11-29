@@ -75,9 +75,9 @@ const ADMIN_DRAFT_STORAGE_KEY = 'parabol-admin-exam-draft-v1';
 const GEMINI_KEY_STORAGE = 'parabol-gemini-api-key';
 const GEMINI_MODEL_STORAGE = 'parabol-gemini-model';
 const GEMINI_MODEL_PRESETS = [
-  'gemini-3.8-flash',
-  'gemini-3.8-pro',
-  'gemini-3.5-flash',
+  'gemini-2.5-flash',
+  'gemini-2.5-pro',
+  'gemini-2.0-flash',
 ];
 const ADMIN_EMAILS = (
   (import.meta.env.VITE_ADMIN_EMAILS as string | undefined) || ''
@@ -214,7 +214,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   const [geminiModel, setGeminiModel] = useState<string>(() => {
     if (typeof window === 'undefined') return DEFAULT_GEMINI_MODEL;
     const saved = localStorage.getItem(GEMINI_MODEL_STORAGE);
-    if (!saved || saved.includes('2.5-flash')) return DEFAULT_GEMINI_MODEL;
+    if (!saved || saved.includes('3.8-flash')) return DEFAULT_GEMINI_MODEL;
     return saved;
   });
   const [customModelMode, setCustomModelMode] = useState<boolean>(() => {
@@ -222,7 +222,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     const saved = localStorage.getItem(GEMINI_MODEL_STORAGE);
     return Boolean(
       saved &&
-        !saved.includes('2.5-flash') &&
+        !saved.includes('3.8-flash') &&
         !GEMINI_MODEL_PRESETS.includes(saved)
     );
   });

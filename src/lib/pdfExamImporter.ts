@@ -17,7 +17,8 @@ const PDF_RENDER_SCALE = 2.5;
 const CROP_MARGIN_NORM = 20; // 2% of 0..1000 normalized coordinates
 
 const MAX_PDF_BYTES = 20 * 1024 * 1024; // 20MB
-export const DEFAULT_GEMINI_MODEL = 'gemini-3.8-flash';
+const LARGE_PDF_BYTES = 1.5 * 1024 * 1024; // 1.5MB
+export const DEFAULT_GEMINI_MODEL = 'gemini-2.5-flash';
 
 function buildGeminiEndpoint(model?: string): string {
   const cleanModel = (model?.trim() || DEFAULT_GEMINI_MODEL).replace(/^models\//, '');
@@ -402,6 +403,124 @@ function sanitizeExtractedExam(raw: any, targetExamType: ExamType): {
   };
 }
 
+function repairJsonBackslashes(str: string): string {
+  return str.replace(
+    /\\\\|\\u[0-9a-fA-F]{4}|\\(.)/g,
+    (match, nextChar: string | undefined) => {
+      if (nextChar === undefined) return match;
+      if (
+        nextChar === '"' ||
+        nextChar === '\\' ||
+        nextChar === '/' ||
+        'bfnrt'.includes(nextChar)
+      ) {
+        return match;
+      }
+      return `\\\\${nextChar}`;
+    }
+  );
+}
+
+function closeTruncatedJson(partial: string): string {
+  const stack: string[] = [];
+  let inString = false;
+  let escaped = false;
+
+  for (let i = 0; i < partial.length; i += 1) {
+    const ch = partial[i];
+    if (escaped) {
+      escaped = false;
+      continue;
+    }
+    if (ch === '\\' && inString) {
+      escaped = true;
+      continue;
+    }
+    if (ch === '"') {
+      inString = !inString;
+      continue;
+    }
+    if (inString) continue;
+    if (ch === '{') stack.push('}');
+    else if (ch === '[') stack.push(']');
+    else if (ch === '}' || ch === ']') {
+      if (stack.length > 0 && stack[stack.length - 1] === ch) {
+        stack.pop();
+      }
+    }
+  }
+
+  let closed = partial;
+  if (inString) closed += '"';
+  while (stack.length > 0) {
+    closed += stack.pop();
+  }
+  return closed;
+}
+
+function salvageTruncatedJson(text: string): unknown | null {
+  // Try cutting back to earlier '}' boundaries (discarding incomplete trailing question)
+  let searchPos = text.length;
+  for (let tries = 0; tries < 25; tries += 1) {
+    const lastBrace = text.lastIndexOf('}', searchPos - 1);
+    if (lastBrace <= 0) break;
+    const candidate = closeTruncatedJson(text.slice(0, lastBrace + 1));
+    try {
+      const parsed = JSON.parse(candidate);
+      if (parsed && typeof parsed === 'object') {
+        return parsed;
+      }
+    } catch {
+      // continue stepping backward
+    }
+    searchPos = lastBrace;
+  }
+  return null;
+}
+
+export function safeParseGeminiJson(rawText: string): unknown {
+  const stripped = rawText
+    .trim()
+    .replace(/^```(?:json)?\s*/i, '')
+    .replace(/```\s*$/i, '')
+    .trim();
+
+  const firstObj = stripped.indexOf('{');
+  const firstArr = stripped.indexOf('[');
+  let startIdx = -1;
+  if (firstObj >= 0 && firstArr >= 0) {
+    startIdx = Math.min(firstObj, firstArr);
+  } else {
+    startIdx = Math.max(firstObj, firstArr);
+  }
+
+  let sliced = startIdx >= 0 ? stripped.slice(startIdx) : stripped;
+  const openChar = sliced[0];
+  const closeChar = openChar === '[' ? ']' : '}';
+  const lastClose = sliced.lastIndexOf(closeChar);
+  if (lastClose > 0) {
+    sliced = sliced.slice(0, lastClose + 1);
+  }
+
+  try {
+    return JSON.parse(sliced);
+  } catch {
+    // Pass 2: repair unescaped LaTeX backslashes
+    const repaired = repairJsonBackslashes(sliced);
+    try {
+      return JSON.parse(repaired);
+    } catch (err2) {
+      // Pass 3: salvage truncated JSON if output got cut off mid-object
+      const salvaged = salvageTruncatedJson(repaired);
+      if (salvaged !== null) {
+        return salvaged;
+      }
+      const msg = err2 instanceof Error ? err2.message : String(err2);
+      throw new Error(`Không thể phân tích JSON trả về từ Gemini (${msg}).`);
+    }
+  }
+}
+
 async function callGeminiPdfJson(params: {
   base64Data: string;
   prompt: string;
@@ -445,30 +564,23 @@ async function callGeminiPdfJson(params: {
 
   if (!response.ok) {
     const errBody = await response.json().catch(() => null);
-    const errMsg =
+    const apiStatus = errBody?.error?.status ? ` [${errBody.error.status}]` : '';
+    const apiMessage =
       errBody?.error?.message || `Gemini API trả về lỗi HTTP ${response.status}`;
-    throw new Error(errMsg);
+    throw new Error(`Google API (HTTP ${response.status}${apiStatus}): ${apiMessage}`);
   }
 
   const data = await response.json();
-  const rawText: string | undefined =
-    data?.candidates?.[0]?.content?.parts?.[0]?.text;
+  const candidate = data?.candidates?.[0];
+  const rawText: string | undefined = candidate?.content?.parts?.[0]?.text;
 
   if (!rawText) {
-    throw new Error('Gemini không trả về nội dung JSON hợp lệ.');
+    const blockReason =
+      data?.promptFeedback?.blockReason || candidate?.finishReason || 'NO_CONTENT';
+    throw new Error(`Gemini không trả về nội dung (${blockReason}).`);
   }
 
-  try {
-    const cleaned = rawText
-      .trim()
-      .replace(/^```json\s*/i, '')
-      .replace(/^```\s*/i, '')
-      .replace(/```$/i, '')
-      .trim();
-    return JSON.parse(cleaned);
-  } catch {
-    throw new Error('Không thể phân tích JSON trả về từ Gemini. Vui lòng thử lại.');
-  }
+  return safeParseGeminiJson(rawText);
 }
 
 function normalizePromptKey(prompt: string): string {
@@ -689,10 +801,28 @@ export async function extractExamFromPdf(params: {
   onProgress?.('Đang đọc dữ liệu file PDF...');
   const base64Data = await fileToBase64(file);
 
-  // Batch / Chunk Extraction when expectedQuestionCount > 40
-  if (expectedQuestionCount && expectedQuestionCount > 40) {
-    const CHUNK_SIZE = 30;
-    const totalBatches = Math.ceil(expectedQuestionCount / CHUNK_SIZE);
+  // Auto-enable batch extraction when expectedQuestionCount > 40 OR file > 1.5MB OR long exam types (HSA/VACT)
+  let effectiveExpectedCount = expectedQuestionCount;
+  if (
+    (!effectiveExpectedCount || effectiveExpectedCount <= 0) &&
+    (file.size > LARGE_PDF_BYTES ||
+      targetExamType === 'HSA' ||
+      targetExamType === 'VACT')
+  ) {
+    effectiveExpectedCount =
+      targetExamType === 'HSA'
+        ? 150
+        : targetExamType === 'VACT'
+          ? 120
+          : targetExamType === 'TSA'
+            ? 100
+            : 120;
+  }
+
+  // Batch / Chunk Extraction when effectiveExpectedCount > 40
+  if (effectiveExpectedCount && effectiveExpectedCount > 40) {
+    const CHUNK_SIZE = 25;
+    const totalBatches = Math.ceil(effectiveExpectedCount / CHUNK_SIZE);
 
     let baseMeta: Partial<Exam> = {
       title: file.name.replace(/\.pdf$/i, ''),
@@ -711,14 +841,14 @@ export async function extractExamFromPdf(params: {
       if (signal?.aborted) break;
 
       const start = b * CHUNK_SIZE + 1;
-      const end = Math.min(expectedQuestionCount, (b + 1) * CHUNK_SIZE);
+      const end = Math.min(effectiveExpectedCount, (b + 1) * CHUNK_SIZE);
       onProgress?.(`Đang bóc lô ${b + 1}/${totalBatches} (câu ~${start}–${end})...`);
 
       let parsed: unknown;
       try {
         parsed = await callGeminiPdfJson({
           base64Data,
-          prompt: buildExtractionPrompt(targetExamType, expectedQuestionCount, {
+          prompt: buildExtractionPrompt(targetExamType, effectiveExpectedCount, {
             start,
             end,
             batchIndex: b + 1,
