@@ -1,6 +1,7 @@
 import {
   ArrowLeft,
   CheckCircle2,
+  ChevronDown,
   Clock,
   CloudCheck,
   CloudOff,
@@ -21,6 +22,10 @@ import type { Exam, ExamAttemptResult } from '../types/exam';
 import { analyzeTimeBlackHoles, formatShortMinSec } from '../utils/blackHole';
 import { getRankByXp } from '../utils/ranks';
 import { formatDuration, getExamMinValidSeconds } from '../utils/scoring';
+import {
+  buildSectionDetailedReports,
+  generateGeminiSectionAdvice,
+} from '../utils/sectionReportAdvisor';
 import { CloudBackdrop } from './CloudBackdrop';
 import { LeaderboardModal } from './LeaderboardModal';
 import { MathText } from './MathText';
@@ -75,6 +80,12 @@ export const ResultView: React.FC<ResultViewProps> = ({
   const [topSolutions, setTopSolutions] = useState<
     Record<string, BountySolutionRecord>
   >({});
+  const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({});
+  const [aiAdviceMap, setAiAdviceMap] = useState<
+    Record<string, { currentAbility: string; quickAdvice: string[] }>
+  >({});
+  const [loadingAiAdvice, setLoadingAiAdvice] = useState(false);
+  const [aiAdviceError, setAiAdviceError] = useState<string | null>(null);
 
   useEffect(() => {
     const ids = exam.questions.map((q) => q.id);
@@ -97,9 +108,55 @@ export const ResultView: React.FC<ResultViewProps> = ({
     () => analyzeTimeBlackHoles(exam, result),
     [exam, result]
   );
+  const sectionDetailedReports = useMemo(
+    () => buildSectionDetailedReports(exam, result),
+    [exam, result]
+  );
   const hasTrackedTimes = Boolean(
     result.questionTimes && Object.keys(result.questionTimes).length > 0
   );
+
+  const handleRunGeminiAdvice = async () => {
+    setAiAdviceError(null);
+    let apiKey = '';
+    try {
+      apiKey = localStorage.getItem('parabol-gemini-api-key') || '';
+    } catch {
+      apiKey = '';
+    }
+    if (!apiKey.trim()) {
+      const entered = window.prompt(
+        'Nhập Gemini API Key để AI phân tích sâu từng phần thi:'
+      );
+      if (!entered || !entered.trim()) return;
+      apiKey = entered.trim();
+      try {
+        localStorage.setItem('parabol-gemini-api-key', apiKey);
+      } catch {
+        // ignore
+      }
+    }
+
+    setLoadingAiAdvice(true);
+    try {
+      const model =
+        localStorage.getItem('parabol-gemini-model') || 'gemini-3.8-flash';
+      const advice = await generateGeminiSectionAdvice({
+        apiKey,
+        model,
+        exam,
+        result,
+        reports: sectionDetailedReports,
+      });
+      setAiAdviceMap(advice);
+    } catch (err) {
+      setAiAdviceError(
+        err instanceof Error ? err.message : 'Không thể gọi Gemini AI.'
+      );
+    } finally {
+      setLoadingAiAdvice(false);
+    }
+  };
 
   return (
     <div className="relative min-h-screen bg-white dark:bg-[#13090d] text-[#2a161b] dark:text-[#fff2f4] pb-16 overflow-x-hidden">
@@ -291,45 +348,197 @@ export const ResultView: React.FC<ResultViewProps> = ({
             })()}
           </section>
 
-          {/* Per-Section Breakdown */}
-          {result.sectionResults && result.sectionResults.length > 0 && (
-            <section className="glass-card rounded-[24px] p-5 sm:p-6 space-y-3.5">
-              <h2 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#876870] dark:text-[#b88c95]">
-                Thống kê theo từng phần thi
-              </h2>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                {result.sectionResults.map((sec) => {
-                  const pct =
-                    sec.totalQuestions > 0
-                      ? Math.round((sec.correctCount / sec.totalQuestions) * 100)
-                      : 0;
+          {/* Detailed Section Report & Advisory */}
+          {sectionDetailedReports.length > 0 && (
+            <section className="glass-card rounded-[24px] p-5 sm:p-6 space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <h2 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-crimson">
+                    Nhận xét &amp; Tư vấn chi tiết từng phần thi
+                  </h2>
+                  <p className="text-xs text-[#876870] dark:text-[#c49ba3] mt-0.5">
+                    Đánh giá năng lực hiện tại, tốc độ làm bài và gợi ý ôn tập theo từng phần
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  disabled={loadingAiAdvice}
+                  onClick={() => {
+                    void handleRunGeminiAdvice();
+                  }}
+                  className="btn btn-pill btn-sm border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100 disabled:opacity-60"
+                >
+                  <Sparkles className="w-3.5 h-3.5 text-amber-600" />
+                  {loadingAiAdvice
+                    ? 'AI đang phân tích...'
+                    : '✨ Phân tích sâu bằng Gemini AI'}
+                </button>
+              </div>
+
+              {aiAdviceError && (
+                <div className="rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2 text-xs text-rose-700">
+                  {aiAdviceError}
+                </div>
+              )}
+
+              <div className="space-y-4">
+                {sectionDetailedReports.map((sec) => {
+                  const isExpanded = Boolean(expandedSections[sec.sectionId]);
+                  const aiOverride = aiAdviceMap[sec.sectionId];
+                  const abilityText = aiOverride?.currentAbility || sec.currentAbility;
+                  const adviceList =
+                    aiOverride?.quickAdvice && aiOverride.quickAdvice.length > 0
+                      ? aiOverride.quickAdvice
+                      : sec.quickAdvice;
+
+                  const pastelBadgeClass =
+                    sec.tone === 'high'
+                      ? 'bg-emerald-50 border-emerald-200 text-emerald-800 dark:bg-emerald-950/40 dark:border-emerald-800 dark:text-emerald-300'
+                      : sec.tone === 'mid'
+                        ? 'bg-amber-50 border-amber-200 text-amber-800 dark:bg-amber-950/40 dark:border-amber-800 dark:text-amber-300'
+                        : 'bg-rose-50 border-rose-200 text-rose-800 dark:bg-rose-950/40 dark:border-rose-800 dark:text-rose-300';
+
+                  const barColor =
+                    sec.tone === 'high'
+                      ? '#10b981'
+                      : sec.tone === 'mid'
+                        ? '#f59e0b'
+                        : '#e11d48';
+
                   return (
-                    <div
+                    <article
                       key={sec.sectionId}
-                      className="rounded-2xl border border-[var(--line)] bg-white/85 dark:bg-[#241219]/75 p-4 space-y-2"
+                      className="rounded-xl border border-[var(--line)] bg-white dark:bg-[#241219]/80 shadow-sm p-4 sm:p-5 space-y-3"
                     >
-                      <div className="text-xs font-semibold text-[#2a161b] dark:text-[#fff2f4] truncate">
-                        {sec.title}
-                      </div>
-                      <div className="flex items-baseline justify-between">
-                        <span className="text-lg font-bold font-mono text-[#2a161b] dark:text-white">
-                          {sec.correctCount}/{sec.totalQuestions}{' '}
-                          <span className="text-xs font-normal text-[#876870]">câu</span>
+                      {/* Row 1: Title Badge + Ratio & Progress Bar */}
+                      <div className="flex flex-wrap items-center justify-between gap-3">
+                        <span
+                          className={`inline-flex items-center rounded-lg border px-3 py-1 text-xs font-bold ${pastelBadgeClass}`}
+                        >
+                          {sec.title}
                         </span>
-                        <span className="text-xs font-mono font-semibold text-crimson dark:text-[#fbbac3]">
-                          {sec.scaledScore.toFixed(2)}/{sec.sectionMaxScore} đ
-                        </span>
+
+                        <div className="flex items-center gap-3 min-w-[180px] sm:min-w-[230px]">
+                          <span className="rounded-full bg-[#fff5f6] dark:bg-[#190c11] border border-[var(--line)] px-2.5 py-0.5 text-xs font-mono font-bold text-[#2a161b] dark:text-white shrink-0">
+                            {sec.correctCount} / {sec.totalQuestions}
+                          </span>
+                          <div className="flex-1 h-2 rounded-full bg-[#f4eaec] dark:bg-[#190c11] overflow-hidden">
+                            <div
+                              style={{
+                                width: `${sec.accuracyPct}%`,
+                                backgroundColor: barColor,
+                              }}
+                              className="h-full rounded-full transition-all"
+                            />
+                          </div>
+                          <span className="text-[11px] font-mono font-semibold text-[#876870] w-9 text-right">
+                            {sec.accuracyPct}%
+                          </span>
+                        </div>
                       </div>
-                      <div className="h-1.5 w-full rounded-full bg-[#ffeff1] dark:bg-[#190c11] overflow-hidden">
-                        <div
-                          style={{
-                            width: `${pct}%`,
-                            background: 'linear-gradient(90deg, #dc263e, #ef6c7e)',
-                          }}
-                          className="h-full rounded-full"
-                        />
+
+                      {/* Row 2: Time Spent + Toggle Question Status Grid */}
+                      <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[var(--line)] text-xs">
+                        <div className="inline-flex items-center gap-1.5 text-[#5e4249] dark:text-[#ebc9cf] font-mono">
+                          <Clock className="w-3.5 h-3.5 text-crimson" />
+                          <span>
+                            Thời gian làm bài:{' '}
+                            <strong className="text-[#2a161b] dark:text-white">
+                              {sec.timeFormatted}
+                            </strong>
+                          </span>
+                        </div>
+
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setExpandedSections((prev) => ({
+                              ...prev,
+                              [sec.sectionId]: !prev[sec.sectionId],
+                            }))
+                          }
+                          className="inline-flex items-center gap-1 rounded-full border border-[var(--line)] bg-[#fff9fa] hover:bg-[#ffeff1] px-3 py-1 text-[11px] font-semibold text-crimson transition-colors cursor-pointer"
+                        >
+                          Xem câu đúng sai
+                          <ChevronDown
+                            className={`w-3.5 h-3.5 transition-transform ${
+                              isExpanded ? 'rotate-180' : ''
+                            }`}
+                          />
+                        </button>
                       </div>
-                    </div>
+
+                      {/* Expandable Question Status Grid */}
+                      {isExpanded && (
+                        <div className="rounded-xl border border-[var(--line)] bg-[#fff9fa] dark:bg-[#190c11]/70 p-3 space-y-2">
+                          <div className="flex flex-wrap items-center gap-3 text-[10.5px] text-[#876870]">
+                            <span className="inline-flex items-center gap-1">
+                              <span className="w-2.5 h-2.5 rounded-sm bg-emerald-500" />
+                              Đúng
+                            </span>
+                            <span className="inline-flex items-center gap-1">
+                              <span className="w-2.5 h-2.5 rounded-sm bg-rose-500" />
+                              Sai
+                            </span>
+                            <span className="inline-flex items-center gap-1">
+                              <span className="w-2.5 h-2.5 rounded-sm bg-slate-300" />
+                              Bỏ trống
+                            </span>
+                            <span className="ml-auto italic">
+                              Bấm vào ô số câu để nhảy tới lời giải
+                            </span>
+                          </div>
+                          <div className="flex flex-wrap gap-1.5">
+                            {sec.questionStatuses.map((item) => {
+                              const pillStyle =
+                                item.status === 'correct'
+                                  ? 'bg-emerald-500 text-white border-emerald-600 hover:bg-emerald-600'
+                                  : item.status === 'wrong'
+                                    ? 'bg-rose-500 text-white border-rose-600 hover:bg-rose-600'
+                                    : 'bg-slate-200 text-slate-700 border-slate-300 hover:bg-slate-300';
+                              return (
+                                <button
+                                  key={item.questionId}
+                                  type="button"
+                                  onClick={() => {
+                                    document
+                                      .getElementById(`result-question-${item.questionId}`)
+                                      ?.scrollIntoView({
+                                        behavior: 'smooth',
+                                        block: 'center',
+                                      });
+                                  }}
+                                  className={`w-8 h-7 rounded-lg border text-[11px] font-mono font-bold transition-colors cursor-pointer ${pillStyle}`}
+                                  title={`Câu ${item.globalQuestionNumber}`}
+                                >
+                                  {item.sectionQuestionNumber}
+                                </button>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      )}
+
+                      {/* Row 3 & 4: Current Ability & Quick Advice */}
+                      <div className="space-y-2 text-xs leading-relaxed text-[#4a3037] dark:text-[#ebc9cf]">
+                        <div>
+                          <span className="font-bold text-[#2a161b] dark:text-white">
+                            Năng lực hiện tại:{' '}
+                          </span>
+                          <span>{abilityText}</span>
+                        </div>
+                        <div>
+                          <div className="font-bold text-[#2a161b] dark:text-white mb-1">
+                            Tư vấn nhanh:
+                          </div>
+                          <ul className="list-disc pl-5 space-y-1">
+                            {adviceList.map((tip, tIdx) => (
+                              <li key={tIdx}>{tip}</li>
+                            ))}
+                          </ul>
+                        </div>
+                      </div>
+                    </article>
                   );
                 })}
               </div>
