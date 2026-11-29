@@ -12,14 +12,14 @@ const SUPPORT_PRESETS = [
     id: 'milk-tea',
     emoji: '🧋',
     label: 'Trà sữa tiếp sức làm đề TSA/HSA/V-ACT',
-    amountHint: '25.000đ – 35.000đ',
+    amountHint: 'Tùy tâm',
     note: 'Ung ho Parabol - Tra sua tiep suc de thi',
   },
   {
     id: 'server',
     emoji: '⚡',
     label: 'Góp chút năng lượng duy trì server',
-    amountHint: '50.000đ',
+    amountHint: 'Tùy tâm',
     note: 'Ung ho Parabol - Duy tri server',
   },
   {
@@ -30,6 +30,8 @@ const SUPPORT_PRESETS = [
     note: 'Ung ho Parabol - Cam on bo de hay',
   },
 ];
+
+const QR_CANDIDATE_SRCS = ['/support-qr.png', '/support-qr.jpg', '/momo-qr.png', '/momo-qr.jpg'];
 
 export const SupportModal: React.FC<SupportModalProps> = ({
   isOpen,
@@ -44,8 +46,10 @@ export const SupportModal: React.FC<SupportModalProps> = ({
     `Ung ho Parabol${defaultSuffix}`
   );
   const [qrZoomed, setQrZoomed] = useState(false);
-  const [qrImageFailed, setQrImageFailed] = useState(false);
+  const [qrSrcIndex, setQrSrcIndex] = useState(0);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
+  const qrImageFailed = qrSrcIndex >= QR_CANDIDATE_SRCS.length;
+  const activeQrSrc = QR_CANDIDATE_SRCS[qrSrcIndex] ?? '/support-qr.png';
 
   if (!isOpen) return null;
 
@@ -119,12 +123,19 @@ export const SupportModal: React.FC<SupportModalProps> = ({
 
             <div className="relative mx-auto w-full max-w-[210px] rounded-2xl bg-white p-2.5 shadow-sm border border-pink-100">
               {!qrImageFailed ? (
-                <img
-                  src="/support-qr.png"
-                  alt="Mã QR MoMo / VietQR PHUNG TAT GIA HUY"
-                  onError={() => setQrImageFailed(true)}
-                  className="w-full h-auto rounded-xl object-contain"
-                />
+                <button
+                  type="button"
+                  onClick={() => setQrZoomed(true)}
+                  className="block w-full cursor-zoom-in focus:outline-none"
+                  title="Bấm để phóng to mã QR"
+                >
+                  <img
+                    src={activeQrSrc}
+                    alt="Mã QR MoMo / VietQR PHUNG TAT GIA HUY"
+                    onError={() => setQrSrcIndex((i) => i + 1)}
+                    className="w-full h-auto rounded-xl object-contain"
+                  />
+                </button>
               ) : (
                 <div className="py-8 px-3 rounded-xl bg-[#fff7fa] border border-dashed border-pink-200 space-y-2">
                   <Sparkles className="w-7 h-7 text-pink-500 mx-auto" />
@@ -235,7 +246,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({
             <div className="rounded-2xl border border-[var(--line)] bg-[#fff9fa] p-3.5 text-[11.5px] text-[#5e4249] leading-relaxed flex items-start gap-2.5">
               <HeartHandshake className="w-4 h-4 text-crimson shrink-0 mt-0.5" />
               <p>
-                Mọi sự ủng hộ đều hoàn toàn <strong>tự nguyện</strong> và được dùng để duy trì hạ tầng server, cập nhật kho đề thi <strong>TSA, HSA, V-ACT</strong> cùng các tính năng ôn luyện mới miễn phí cho cộng đồng.
+                Tùy hỉ bao nhiêu cũng quý — mọi sự ủng hộ đều hoàn toàn <strong>tự nguyện</strong>, không ràng buộc mức tiền, và được dùng để duy trì hạ tầng server, cập nhật kho đề thi <strong>TSA, HSA, V-ACT</strong> cùng các tính năng ôn luyện miễn phí cho cộng đồng.
               </p>
             </div>
           </div>
@@ -250,7 +261,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({
         >
           <div className="relative max-w-sm w-full rounded-3xl bg-white p-4 text-center space-y-2 shadow-2xl">
             <img
-              src="/support-qr.png"
+              src={activeQrSrc}
               alt="QR MoMo / VietQR phóng to"
               className="w-full h-auto rounded-2xl"
             />
