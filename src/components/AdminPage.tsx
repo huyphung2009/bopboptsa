@@ -188,6 +188,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   const [generatedBulkCodes, setGeneratedBulkCodes] = useState<string[]>([]);
   const [generatingCodes, setGeneratingCodes] = useState(false);
   const [copiedBulkCodes, setCopiedBulkCodes] = useState(false);
+  const [quickCodeExam, setQuickCodeExam] = useState<Exam | null>(null);
+  const [quickCodeInput, setQuickCodeInput] = useState('');
+  const [savingQuickCode, setSavingQuickCode] = useState(false);
   const [sections, setSections] = useState<ExamSection[]>([]);
   const [passages, setPassages] = useState<Passage[]>([]);
   const [questions, setQuestions] = useState<Question[]>([createEmptyQuestion(1)]);
@@ -1279,6 +1282,21 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                           🧪 Test đề
                         </button>
                       )}
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setQuickCodeExam(exam);
+                          setQuickCodeInput(exam.access_code || '');
+                        }}
+                        className={`btn btn-pill btn-sm ${
+                          exam.access_code
+                            ? 'border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100'
+                            : ''
+                        }`}
+                        title="Đặt hoặc xóa mã dự thi cho đề này"
+                      >
+                        {exam.access_code ? `🔑 Mã: ${exam.access_code}` : '🔑 Đặt mã thi'}
+                      </button>
                       <button
                         type="button"
                         onClick={() => handleEditExam(exam)}
@@ -2844,6 +2862,106 @@ export const AdminPage: React.FC<AdminPageProps> = ({
               >
                 {deleting ? 'Đang xóa...' : 'Xóa vĩnh viễn'}
               </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Quick Exam Access Code Modal */}
+      {quickCodeExam && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#261118]/40 backdrop-blur-sm p-4">
+          <div className="w-full max-w-md rounded-[26px] bg-white/95 dark:bg-[#1b0d13]/95 backdrop-blur-2xl shadow-2xl border border-[var(--line)] overflow-hidden">
+            <div className="flex items-center justify-between px-5 py-4 border-b border-[var(--line)] bg-[#fff6f7]/75">
+              <h3 className="text-sm font-semibold text-[#2a161b]">
+                🔑 Đặt mã dự thi nhanh
+              </h3>
+              <button
+                type="button"
+                onClick={() => setQuickCodeExam(null)}
+                className="grid h-7 w-7 place-items-center rounded-full text-[#876870] hover:text-crimson hover:bg-[#ffeff1] cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <div className="p-5 space-y-4">
+              <div className="text-xs font-medium text-[#5e4249] truncate">
+                Đề thi: <strong className="text-[#2a161b]">{quickCodeExam.title}</strong>
+              </div>
+              <div className="flex items-center gap-2">
+                <input
+                  type="text"
+                  value={quickCodeInput}
+                  onChange={(e) => setQuickCodeInput(e.target.value.toUpperCase())}
+                  placeholder="VD: TSA2026-CA1 (để trống = mở công khai)"
+                  autoFocus
+                  className="w-full rounded-full border border-[var(--line)] bg-white px-4 py-2 text-xs font-mono font-bold uppercase text-[#2a161b] focus:border-crimson focus:outline-none"
+                />
+                <button
+                  type="button"
+                  onClick={() =>
+                    setQuickCodeInput(
+                      generateRandomAccessCode(quickCodeExam.exam_type || 'TSA')
+                    )
+                  }
+                  className="btn btn-pill btn-sm shrink-0"
+                >
+                  🎲 Tạo mã
+                </button>
+              </div>
+              <div className="flex flex-wrap items-center justify-end gap-2 pt-1">
+                {quickCodeExam.access_code && (
+                  <button
+                    type="button"
+                    disabled={savingQuickCode}
+                    onClick={async () => {
+                      setSavingQuickCode(true);
+                      try {
+                        await upsertExam({
+                          ...quickCodeExam,
+                          access_code: null,
+                        });
+                        setQuickCodeExam(null);
+                        await loadRepo();
+                        onExamCreated();
+                      } finally {
+                        setSavingQuickCode(false);
+                      }
+                    }}
+                    className="btn btn-pill btn-sm border-rose-200 text-rose-700 hover:bg-rose-50 mr-auto"
+                  >
+                    Xóa mã (Mở công khai)
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setQuickCodeExam(null)}
+                  className="btn btn-pill btn-sm"
+                >
+                  Hủy
+                </button>
+                <button
+                  type="button"
+                  disabled={savingQuickCode}
+                  onClick={async () => {
+                    setSavingQuickCode(true);
+                    try {
+                      const clean = quickCodeInput.trim().toUpperCase();
+                      await upsertExam({
+                        ...quickCodeExam,
+                        access_code: clean || null,
+                      });
+                      setQuickCodeExam(null);
+                      await loadRepo();
+                      onExamCreated();
+                    } finally {
+                      setSavingQuickCode(false);
+                    }
+                  }}
+                  className="btn btn-crimson btn-sm disabled:opacity-60"
+                >
+                  {savingQuickCode ? 'Đang lưu...' : 'Lưu mã thi'}
+                </button>
+              </div>
             </div>
           </div>
         </div>

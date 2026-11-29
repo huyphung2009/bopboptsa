@@ -72,8 +72,11 @@ export const ExamAccessLobbyModal: React.FC<ExamAccessLobbyModalProps> = ({
         setErrorMsg(res.errorMessage || 'Mã dự thi không hợp lệ, vui lòng kiểm tra lại');
         return;
       }
-      setLobbyExam(res.exam);
-      setPersonalCode(res.personalCode);
+      if (res.personalCode) {
+        await markPersonalAccessCodeUsed({ code: res.personalCode, userId });
+      }
+      onClose();
+      onStartExam(res.exam);
     } finally {
       setChecking(false);
     }
@@ -137,7 +140,7 @@ export const ExamAccessLobbyModal: React.FC<ExamAccessLobbyModalProps> = ({
                 <div className="rounded-2xl border border-[var(--line)] bg-[#fff9fa] p-3.5 text-xs space-y-1">
                   <div className="font-bold text-[#2a161b]">{lockedExam.title}</div>
                   <div className="text-[#876870]">
-                    {lockedExam.questions.length} câu · {lockedExam.duration_minutes} phút · 🔒 Yêu cầu mã ca thi
+                    {lockedExam.questions.length} câu · {lockedExam.duration_minutes} phút · 🔒 Ca thi có mã
                   </div>
                 </div>
               )}
@@ -190,7 +193,7 @@ export const ExamAccessLobbyModal: React.FC<ExamAccessLobbyModalProps> = ({
                   disabled={checking || !codeInput.trim()}
                   className="btn btn-crimson btn-sm disabled:opacity-60"
                 >
-                  {checking ? 'Đang kiểm tra...' : 'Xác nhận & Vào phòng thi'}
+                  {checking ? 'Đang kiểm tra...' : 'Xác nhận mã & Vào thi'}
                 </button>
               </div>
             </form>
