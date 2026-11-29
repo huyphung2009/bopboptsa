@@ -178,7 +178,7 @@ export const ExamAccessLobbyModal: React.FC<ExamAccessLobbyModalProps> = ({
                     }}
                     className="btn btn-pill btn-sm border-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100 mr-auto"
                   >
-                    🧪 Test đề (Bỏ qua mã)
+                    🧪 Bỏ qua mã &amp; Vào Test đề
                   </button>
                 )}
                 <button
@@ -193,7 +193,7 @@ export const ExamAccessLobbyModal: React.FC<ExamAccessLobbyModalProps> = ({
                   disabled={checking || !codeInput.trim()}
                   className="btn btn-crimson btn-sm disabled:opacity-60"
                 >
-                  {checking ? 'Đang kiểm tra...' : 'Xác nhận mã & Vào thi'}
+                  {checking ? 'Đang kiểm tra...' : 'Xác nhận mã'}
                 </button>
               </div>
             </form>

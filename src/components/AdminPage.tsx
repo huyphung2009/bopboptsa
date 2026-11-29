@@ -33,7 +33,7 @@ import {
   generateBulkPersonalAccessCodes,
   generateRandomAccessCode,
 } from '../lib/accessCodeService';
-import { deleteExam, fetchExams, upsertExam } from '../lib/examService';
+import { deleteExam, fetchExams, updateExamAccessCode, upsertExam } from '../lib/examService';
 import {
   DEFAULT_GEMINI_MODEL,
   extractExamFromPdf,
@@ -2916,10 +2916,17 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     onClick={async () => {
                       setSavingQuickCode(true);
                       try {
-                        await upsertExam({
-                          ...quickCodeExam,
-                          access_code: null,
+                        const res = await updateExamAccessCode({
+                          examId: quickCodeExam.id,
+                          accessCode: null,
                         });
+                        if (!res.ok) {
+                          setStatusBanner({
+                            type: 'error',
+                            text: `Không thể xóa mã thi: ${res.errorMessage}`,
+                          });
+                          return;
+                        }
                         setQuickCodeExam(null);
                         await loadRepo();
                         onExamCreated();
@@ -2946,10 +2953,17 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     setSavingQuickCode(true);
                     try {
                       const clean = quickCodeInput.trim().toUpperCase();
-                      await upsertExam({
-                        ...quickCodeExam,
-                        access_code: clean || null,
+                      const res = await updateExamAccessCode({
+                        examId: quickCodeExam.id,
+                        accessCode: clean || null,
                       });
+                      if (!res.ok) {
+                        setStatusBanner({
+                          type: 'error',
+                          text: `Không thể lưu mã thi: ${res.errorMessage}`,
+                        });
+                        return;
+                      }
                       setQuickCodeExam(null);
                       await loadRepo();
                       onExamCreated();

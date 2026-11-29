@@ -48,7 +48,12 @@ function normalizeExamRow(row: any): Exam {
         false
     ),
     access_code: row.access_code ?? payload.access_code ?? null,
-    access_expires_at: row.access_expires_at ?? payload.access_expires_at ?? null,
+    access_expires_at:
+      row.code_expires_at ??
+      row.access_expires_at ??
+      payload.code_expires_at ??
+      payload.access_expires_at ??
+      null,
     max_attempts_per_user:
       row.max_attempts_per_user !== undefined && row.max_attempts_per_user !== null
         ? Number(row.max_attempts_per_user)
@@ -286,7 +291,7 @@ export async function upsertExam(
 }> {
   try {
     const examId = exam.id && exam.id.trim() ? exam.id.trim() : crypto.randomUUID();
-    const payload = {
+    const payload: Record<string, unknown> = {
       id: examId,
       title: exam.title,
       description: exam.description,
@@ -296,7 +301,7 @@ export async function upsertExam(
       anti_cheat: exam.anti_cheat ?? true,
       continuous_mode: Boolean(exam.continuous_mode),
       access_code: exam.access_code ? exam.access_code.trim().toUpperCase() : null,
-      access_expires_at: exam.access_expires_at || null,
+      code_expires_at: exam.access_expires_at || null,
       max_attempts_per_user:
         exam.max_attempts_per_user && exam.max_attempts_per_user > 0
           ? Number(exam.max_attempts_per_user)
@@ -306,28 +311,20 @@ export async function upsertExam(
       questions: exam.questions,
     };
 
-    let { error } = await supabase
-      .from('exams')
-      .upsert([payload], { onConflict: 'id' });
-
-    if (
-      error &&
-      (error.message?.includes('continuous_mode') ||
-        error.message?.includes('access_code') ||
-        error.message?.includes('access_expires_at') ||
-        error.message?.includes('max_attempts_per_user'))
-    ) {
-      const {
-        continuous_mode: _omit1,
-        access_code: _omit2,
-        access_expires_at: _omit3,
-        max_attempts_per_user: _omit4,
-        ...fallbackPayload
-      } = payload;
-      const retry = await supabase
-        .from('exams')
-        .upsert([fallbackPayload], { onConflict: 'id' });
-      error = retry.error;
+    const optionalCols = [
+      'continuous_mode',
+      'code_expires_at',
+      'max_attempts_per_user',
+      'access_code',
+    ];
+    let error = null as { message?: string } | null;
+    for (let attempt = 0; attempt <= optionalCols.length; attempt += 1) {
+      const res = await supabase.from('exams').upsert([payload], { onConflict: 'id' });
+      error = res.error;
+      if (!error) break;
+      const missingCol = optionalCols.find((col) => error?.message?.includes(col));
+      if (!missingCol || !(missingCol in payload)) break;
+      delete payload[missingCol];
     }
 
     if (error) {
@@ -340,6 +337,54 @@ export async function upsertExam(
     return {
       ok: false,
       errorMessage: err instanceof Error ? err.message : 'Lỗi lưu đề thi',
+    };
+  }
+}
+
+export async function updateExamAccessCode(params: {
+  examId: string;
+  accessCode: string | null;
+  codeExpiresAt?: string | null;
+  maxAttemptsPerUser?: number | null;
+}): Promise<{ ok: boolean; errorMessage?: string }> {
+  try {
+    const cleanCode = params.accessCode ? params.accessCode.trim().toUpperCase() : null;
+    const updatePayload: Record<string, unknown> = {
+      access_code: cleanCode,
+    };
+    if (params.codeExpiresAt !== undefined) {
+      updatePayload.code_expires_at = params.codeExpiresAt || null;
+    }
+    if (params.maxAttemptsPerUser !== undefined) {
+      updatePayload.max_attempts_per_user =
+        params.maxAttemptsPerUser && params.maxAttemptsPerUser > 0
+          ? Number(params.maxAttemptsPerUser)
+          : null;
+    }
+
+    const optionalCols = ['code_expires_at', 'max_attempts_per_user'];
+    let error = null as { message?: string } | null;
+    for (let i = 0; i <= optionalCols.length; i += 1) {
+      const res = await supabase
+        .from('exams')
+        .update(updatePayload)
+        .eq('id', params.examId);
+      error = res.error;
+      if (!error) break;
+      const missingCol = optionalCols.find((col) => error?.message?.includes(col));
+      if (!missingCol || !(missingCol in updatePayload)) break;
+      delete updatePayload[missingCol];
+    }
+
+    if (error) {
+      console.error('[updateExamAccessCode] Supabase error:', error);
+      return { ok: false, errorMessage: error.message };
+    }
+    return { ok: true };
+  } catch (err) {
+    return {
+      ok: false,
+      errorMessage: err instanceof Error ? err.message : 'Lỗi cập nhật mã dự thi',
     };
   }
 }
