@@ -53,6 +53,7 @@ import { auditExamQuestions, type ExamAuditReport } from '../utils/examAudit';
 import { mapVactSectionLabel, normalizeImportedExamJson } from '../utils/examJsonNormalizer';
 import { EXAM_TYPES, getAdminSectionsForType, getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
 import { AdminReportsTab } from './AdminReportsTab';
+import { AdminSupportersTab } from './AdminSupportersTab';
 import { BenchmarkAdminTab } from './BenchmarkAdminTab';
 import { CloudBackdrop } from './CloudBackdrop';
 import { ExamAnalyticsTab } from './ExamAnalyticsTab';
@@ -145,7 +146,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   }, [isEmailAdmin]);
 
   // Tabs: 'repo' | 'editor' | 'benchmarks' | 'analytics' | 'reports' | 'admins'
-  const [activeTab, setActiveTab] = useState<'repo' | 'editor' | 'benchmarks' | 'analytics' | 'reports' | 'admins'>('repo');
+  const [activeTab, setActiveTab] = useState<
+    'repo' | 'editor' | 'benchmarks' | 'analytics' | 'reports' | 'supporters' | 'admins'
+  >('repo');
   const [analyticsExamId, setAnalyticsExamId] = useState<string>('');
   const [reports, setReports] = useState<QuestionReportRecord[]>([]);
   const [loadingReports, setLoadingReports] = useState(false);
@@ -1026,6 +1029,17 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                   </span>
                 )}
               </button>
+              <button
+                type="button"
+                onClick={() => setActiveTab('supporters')}
+                className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold transition-all cursor-pointer ${
+                  activeTab === 'supporters'
+                    ? 'bg-crimson text-white shadow-xs'
+                    : 'text-[#5e4249] dark:text-[#ebc9cf] hover:text-crimson'
+                }`}
+              >
+                💛 Vinh danh
+              </button>
               {isSuperAdmin && (
                 <button
                   type="button"
@@ -1349,6 +1363,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({
             initialExamId={analyticsExamId}
           />
         )}
+
+        {/* TAB 2.8: SUPPORTERS */}
+        {activeTab === 'supporters' && <AdminSupportersTab />}
 
         {/* TAB 2.7: QUESTION REPORTS */}
         {activeTab === 'reports' && (

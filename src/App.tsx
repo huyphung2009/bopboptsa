@@ -4,7 +4,6 @@ import { AchievementToast } from './components/AchievementToast';
 import { AdminPage } from './components/AdminPage';
 import { AuthModal } from './components/AuthModal';
 import { BountyBoardPage } from './components/BountyBoardPage';
-import { DonationRealtimeToast } from './components/DonationRealtimeToast';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { ExamRoom } from './components/ExamRoom';
 import { HomePage } from './components/HomePage';
@@ -547,7 +546,6 @@ export function App() {
           setUnlockedToasts((prev) => prev.filter((item) => item.id !== id))
         }
       />
-      <DonationRealtimeToast compact={view === 'exam' && examMode === 'exam'} />
       <WrongNotebookModal
         isOpen={wrongBookOpen}
         userId={user?.id}

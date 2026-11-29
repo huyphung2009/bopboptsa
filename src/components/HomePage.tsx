@@ -20,6 +20,7 @@ import {
 import React, { useEffect, useMemo, useState } from 'react';
 import cardImage2 from '../../image/ảnh 2.png';
 import type { TargetGoalPayload, UserProfile } from '../lib/profileService';
+import { fetchSupporters, type SupporterRecord } from '../lib/supportService';
 import type { Exam } from '../types/exam';
 import { resolveExamSections } from '../utils/examSections';
 import {
@@ -99,6 +100,17 @@ export const HomePage: React.FC<HomePageProps> = ({
   const [legalTab, setLegalTab] = useState<LegalTab | null>(null);
   const [compareModalOpen, setCompareModalOpen] = useState(false);
   const [supportModalOpen, setSupportModalOpen] = useState(false);
+  const [supporters, setSupporters] = useState<SupporterRecord[]>([]);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetchSupporters(20).then((res) => {
+      if (!cancelled) setSupporters(res.supporters);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const [lobbyModalState, setLobbyModalState] = useState<{
     open: boolean;
@@ -1012,6 +1024,35 @@ export const HomePage: React.FC<HomePageProps> = ({
               Parabol
             </div>
           </div>
+
+          {supporters.length > 0 && (
+            <div className="mb-4 overflow-hidden rounded-2xl border border-[var(--line)] bg-[#fff9fa] py-2 px-3">
+              <button
+                type="button"
+                onClick={() => setSupportModalOpen(true)}
+                className="w-full text-left overflow-hidden cursor-pointer"
+                title="Xem Bảng Vàng Tiếp Sức Parabol"
+              >
+                <div className="animate-parabol-marquee gap-8 text-xs text-[#5e4249]">
+                  {[...supporters, ...supporters].map((sup, idx) => (
+                    <span
+                      key={`${sup.id}-footer-${idx}`}
+                      className="inline-flex items-center gap-1.5 whitespace-nowrap"
+                    >
+                      <span>{sup.is_pinned ? '📌' : '🧋'}</span>
+                      <strong className="text-[#2a161b]">{sup.display_name}</strong>
+                      {sup.badge && (
+                        <span className="rounded-full bg-[#ffeff1] border border-[#dc263e]/20 px-2 py-0.5 text-[10px] font-semibold text-crimson">
+                          {sup.badge}
+                        </span>
+                      )}
+                      <span className="text-[#876870]">— &quot;{sup.message}&quot;</span>
+                    </span>
+                  ))}
+                </div>
+              </button>
+            </div>
+          )}
 
           <div className="flex flex-col items-center justify-between gap-3 border-t border-[var(--line)] py-6 sm:flex-row">
             <p className="text-[11.5px] text-[#876870] dark:text-[#b88c95]">

@@ -1,12 +1,12 @@
 import { Check, Coffee, Copy, HeartHandshake, Maximize2, Sparkles, X, ZoomIn } from 'lucide-react';
 import React, { useEffect, useState } from 'react';
+import supportQrMsbImg from '../assets/support-qr-msb.jpg';
 import {
-  fetchRecentDonations,
+  fetchSupporters,
   MSB_SUPPORT_ACCOUNT,
   MSB_SUPPORT_BANK,
   MSB_SUPPORT_OWNER,
-  subscribeDonations,
-  type DonationRecord,
+  type SupporterRecord,
 } from '../lib/supportService';
 
 interface SupportModalProps {
@@ -39,12 +39,6 @@ const SUPPORT_PRESETS = [
   },
 ];
 
-function buildMsbVietQrUrl(addInfo: string): string {
-  const info = encodeURIComponent(addInfo.trim() || 'Donate Parabol i3');
-  const owner = encodeURIComponent(MSB_SUPPORT_OWNER);
-  return `https://img.vietqr.io/image/MSB-${MSB_SUPPORT_ACCOUNT}-compact2.png?accountName=${owner}&addInfo=${info}`;
-}
-
 export const SupportModal: React.FC<SupportModalProps> = ({
   isOpen,
   studentName,
@@ -53,30 +47,21 @@ export const SupportModal: React.FC<SupportModalProps> = ({
   const [selectedPreset, setSelectedPreset] = useState(SUPPORT_PRESETS[0].id);
   const [transferNote, setTransferNote] = useState('Donate Parabol i3');
   const [qrZoomed, setQrZoomed] = useState(false);
-  const [useStaticMsbImage, setUseStaticMsbImage] = useState(true);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
-  const [recentMessages, setRecentMessages] = useState<DonationRecord[]>([]);
+  const [supporters, setSupporters] = useState<SupporterRecord[]>([]);
 
   useEffect(() => {
     if (!isOpen) return;
     let cancelled = false;
-    fetchRecentDonations(8).then((rows) => {
-      if (!cancelled) setRecentMessages(rows);
-    });
-    const unsubscribe = subscribeDonations((newDonation) => {
-      setRecentMessages((prev) => [newDonation, ...prev].slice(0, 8));
+    fetchSupporters(30).then((res) => {
+      if (!cancelled) setSupporters(res.supporters);
     });
     return () => {
       cancelled = true;
-      unsubscribe();
     };
   }, [isOpen]);
 
   if (!isOpen) return null;
-
-  const qrSrc = useStaticMsbImage
-    ? '/support-qr-msb.jpg'
-    : buildMsbVietQrUrl(transferNote);
 
   const showToast = (msg: string) => {
     setToastMsg(msg);
@@ -146,7 +131,7 @@ export const SupportModal: React.FC<SupportModalProps> = ({
               <span>Napas 247</span>
             </div>
 
-            <div className="relative w-full rounded-2xl bg-white p-1 shadow-sm border border-amber-100">
+            <div className="relative w-full rounded-2xl bg-white p-1 shadow-sm border border-amber-100 overflow-hidden">
               <button
                 type="button"
                 onClick={() => setQrZoomed(true)}
@@ -154,12 +139,9 @@ export const SupportModal: React.FC<SupportModalProps> = ({
                 title="Bấm để phóng to mã QR"
               >
                 <img
-                  src={qrSrc}
+                  src={supportQrMsbImg}
                   alt={`Mã QR VietQR MSB ${MSB_SUPPORT_OWNER}`}
-                  onError={() => {
-                    if (useStaticMsbImage) setUseStaticMsbImage(false);
-                  }}
-                  className="w-full h-auto rounded-xl object-contain"
+                  className="w-full aspect-[4/5] rounded-xl object-cover object-[50%_26%]"
                 />
               </button>
             </div>
@@ -265,26 +247,57 @@ export const SupportModal: React.FC<SupportModalProps> = ({
               </div>
             </div>
 
-            {recentMessages.length > 0 && (
-              <div className="rounded-2xl border border-[var(--line)] bg-white p-3.5 space-y-2">
+            {supporters.length > 0 && (
+              <div className="rounded-2xl border border-[var(--line)] bg-white p-3.5 space-y-2.5">
                 <div className="text-[11px] font-bold uppercase tracking-wider text-crimson flex items-center gap-1.5">
                   <Sparkles className="w-3.5 h-3.5" />
-                  Lời nhắn tiếp sức mới nhất (MSB)
+                  Bảng Vàng Tiếp Sức
                 </div>
-                <div className="space-y-1.5 max-h-28 overflow-y-auto custom-scrollbar">
-                  {recentMessages.map((msg) => (
-                    <div
-                      key={msg.id}
-                      className="flex items-center justify-between gap-2 text-[11px] rounded-xl bg-[#fff9fa] px-2.5 py-1.5 border border-[var(--line)]"
-                    >
-                      <span className="truncate text-[#2a161b]">
-                        <strong>{msg.sender_name}</strong>: {msg.message}
+
+                {/* Subtle Horizontal Marquee */}
+                <div className="overflow-hidden rounded-xl bg-[#fff5f7] border border-[var(--line)] py-1.5 px-2">
+                  <div className="animate-parabol-marquee gap-6 text-[11px] text-[#5e4249]">
+                    {[...supporters, ...supporters].map((sup, idx) => (
+                      <span
+                        key={`${sup.id}-m-${idx}`}
+                        className="inline-flex items-center gap-1.5 whitespace-nowrap"
+                      >
+                        <span>{sup.is_pinned ? '📌' : '💛'}</span>
+                        <strong className="text-[#2a161b]">{sup.display_name}</strong>
+                        {sup.badge && (
+                          <span className="rounded-full bg-white border border-[var(--line)] px-2 py-0.5 text-[10px] font-semibold text-crimson">
+                            {sup.badge}
+                          </span>
+                        )}
+                        <span className="opacity-85">— &quot;{sup.message}&quot;</span>
                       </span>
-                      {msg.created_at && (
-                        <span className="font-mono text-[10px] text-[#876870] shrink-0">
-                          {new Date(msg.created_at).toLocaleDateString('vi-VN')}
-                        </span>
-                      )}
+                    ))}
+                  </div>
+                </div>
+
+                {/* List */}
+                <div className="space-y-1.5 max-h-32 overflow-y-auto custom-scrollbar">
+                  {supporters.map((sup) => (
+                    <div
+                      key={sup.id}
+                      className={`flex items-start justify-between gap-2 text-[11px] rounded-xl px-2.5 py-1.5 border ${
+                        sup.is_pinned
+                          ? 'bg-amber-50/70 border-amber-200'
+                          : 'bg-[#fff9fa] border-[var(--line)]'
+                      }`}
+                    >
+                      <div className="min-w-0">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          {sup.is_pinned && <span>📌</span>}
+                          <strong className="text-[#2a161b]">{sup.display_name}</strong>
+                          {sup.badge && (
+                            <span className="rounded-full bg-[#ffeff1] border border-[#dc263e]/20 px-2 py-0.5 text-[9.5px] font-semibold text-crimson">
+                              {sup.badge}
+                            </span>
+                          )}
+                        </div>
+                        <p className="text-[#5e4249] mt-0.5">{sup.message}</p>
+                      </div>
                     </div>
                   ))}
                 </div>
@@ -309,9 +322,9 @@ export const SupportModal: React.FC<SupportModalProps> = ({
         >
           <div className="relative max-w-sm w-full rounded-3xl bg-white p-4 text-center space-y-2 shadow-2xl">
             <img
-              src={qrSrc}
+              src={supportQrMsbImg}
               alt="QR VietQR MSB phóng to"
-              className="w-full h-auto rounded-2xl"
+              className="w-full max-h-[75vh] object-contain rounded-2xl"
             />
             <div className="text-xs font-bold text-[#2a161b]">
               MSB · {MSB_SUPPORT_OWNER} · {MSB_SUPPORT_ACCOUNT}
