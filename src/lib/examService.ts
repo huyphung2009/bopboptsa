@@ -47,6 +47,15 @@ function normalizeExamRow(row: any): Exam {
         payload.continuousMode ??
         false
     ),
+    access_code: row.access_code ?? payload.access_code ?? null,
+    access_expires_at: row.access_expires_at ?? payload.access_expires_at ?? null,
+    max_attempts_per_user:
+      row.max_attempts_per_user !== undefined && row.max_attempts_per_user !== null
+        ? Number(row.max_attempts_per_user)
+        : payload.max_attempts_per_user !== undefined &&
+            payload.max_attempts_per_user !== null
+          ? Number(payload.max_attempts_per_user)
+          : null,
     sections,
     passages,
     questions,
@@ -286,6 +295,12 @@ export async function upsertExam(
       duration_minutes: exam.duration_minutes,
       anti_cheat: exam.anti_cheat ?? true,
       continuous_mode: Boolean(exam.continuous_mode),
+      access_code: exam.access_code ? exam.access_code.trim().toUpperCase() : null,
+      access_expires_at: exam.access_expires_at || null,
+      max_attempts_per_user:
+        exam.max_attempts_per_user && exam.max_attempts_per_user > 0
+          ? Number(exam.max_attempts_per_user)
+          : null,
       sections: exam.sections && exam.sections.length > 0 ? exam.sections : [],
       passages: exam.passages,
       questions: exam.questions,
@@ -295,8 +310,20 @@ export async function upsertExam(
       .from('exams')
       .upsert([payload], { onConflict: 'id' });
 
-    if (error && error.message?.includes('continuous_mode')) {
-      const { continuous_mode: _omit, ...fallbackPayload } = payload;
+    if (
+      error &&
+      (error.message?.includes('continuous_mode') ||
+        error.message?.includes('access_code') ||
+        error.message?.includes('access_expires_at') ||
+        error.message?.includes('max_attempts_per_user'))
+    ) {
+      const {
+        continuous_mode: _omit1,
+        access_code: _omit2,
+        access_expires_at: _omit3,
+        max_attempts_per_user: _omit4,
+        ...fallbackPayload
+      } = payload;
       const retry = await supabase
         .from('exams')
         .upsert([fallbackPayload], { onConflict: 'id' });

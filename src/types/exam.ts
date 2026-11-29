@@ -72,6 +72,9 @@ export interface Exam {
   duration_minutes: number;
   anti_cheat?: boolean;
   continuous_mode?: boolean;
+  access_code?: string | null;
+  access_expires_at?: string | null;
+  max_attempts_per_user?: number | null;
   sections?: ExamSection[];
   passages: Passage[];
   questions: Question[];
@@ -160,5 +163,17 @@ export interface AttemptRecord {
   question_times?: Record<string, number> | null;
   user_id?: string | null;
   avatar_url?: string | null;
+  created_at?: string;
+}
+
+export interface ExamAccessCodeRecord {
+  id?: string;
+  exam_id: string;
+  code: string;
+  is_used?: boolean;
+  used_by?: string | null;
+  used_at?: string | null;
+  expires_at?: string | null;
+  max_attempts_per_user?: number | null;
   created_at?: string;
 }

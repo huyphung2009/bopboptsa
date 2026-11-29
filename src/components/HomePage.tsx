@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import React, { useEffect, useMemo, useState } from 'react';
 import cardImage2 from '../../image/ảnh 2.png';
+import { verifyExamAccessCode } from '../lib/accessCodeService';
 import type { TargetGoalPayload, UserProfile } from '../lib/profileService';
 import type { Exam } from '../types/exam';
 import { resolveExamSections } from '../utils/examSections';
@@ -32,6 +33,7 @@ import {
 import { AdmissionCompareModal } from './AdmissionCompareModal';
 import { AuthModal } from './AuthModal';
 import { CloudBackdrop } from './CloudBackdrop';
+import { ExamAccessLobbyModal } from './ExamAccessLobbyModal';
 import { ExamModeModal } from './ExamModeModal';
 import { LeaderboardModal } from './LeaderboardModal';
 import { LegalModal, type LegalTab } from './LegalModal';
@@ -94,6 +96,16 @@ export const HomePage: React.FC<HomePageProps> = ({
   const [modeSelectExam, setModeSelectExam] = useState<Exam | null>(null);
   const [legalTab, setLegalTab] = useState<LegalTab | null>(null);
   const [compareModalOpen, setCompareModalOpen] = useState(false);
+
+  const [accessCodeInput, setAccessCodeInput] = useState('');
+  const [accessCodeError, setAccessCodeError] = useState<string | null>(null);
+  const [verifyingCode, setVerifyingCode] = useState(false);
+  const [lobbyModalState, setLobbyModalState] = useState<{
+    open: boolean;
+    lockedExam?: Exam | null;
+    verifiedExam?: Exam | null;
+    personalCode?: string;
+  }>({ open: false });
 
   const [selectedExamType, setSelectedExamType] = useState<ExamTabFilter>('ALL');
   const [selectedSection, setSelectedSection] = useState<string>('ALL');
@@ -159,7 +171,43 @@ export const HomePage: React.FC<HomePageProps> = ({
     '';
 
   const proceedWithExam = (exam: Exam) => {
+    if (exam.access_code && exam.access_code.trim().length > 0) {
+      setLobbyModalState({ open: true, lockedExam: exam });
+      return;
+    }
     setModeSelectExam(exam);
+  };
+
+  const handleEnterAccessCode = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setAccessCodeError(null);
+    if (!user) {
+      setAuthNotice('Vui lòng đăng nhập tài khoản trước khi nhập mã dự thi');
+      setAuthModalOpen(true);
+      return;
+    }
+    setVerifyingCode(true);
+    try {
+      const res = await verifyExamAccessCode({
+        rawCode: accessCodeInput,
+        exams,
+        userId: user.id,
+      });
+      if (!res.ok || !res.exam) {
+        setAccessCodeError(
+          res.errorMessage || 'Mã dự thi không hợp lệ, vui lòng kiểm tra lại'
+        );
+        return;
+      }
+      setAccessCodeInput('');
+      setLobbyModalState({
+        open: true,
+        verifiedExam: res.exam,
+        personalCode: res.personalCode,
+      });
+    } finally {
+      setVerifyingCode(false);
+    }
   };
 
   const handleEnterExam = (exam: Exam) => {
@@ -504,6 +552,50 @@ export const HomePage: React.FC<HomePageProps> = ({
           </div>
         )}
 
+        {/* Exam Access Code Entry Bar (TSA / ĐGNL Hall Style) */}
+        <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6 mb-8">
+          <form
+            onSubmit={(e) => {
+              void handleEnterAccessCode(e);
+            }}
+            className="glass-card rounded-[24px] p-4 sm:p-5 border border-[#dc263e]/25 bg-gradient-to-r from-[#fff6f7]/95 via-white to-[#fff9fa]/95 flex flex-col md:flex-row md:items-center justify-between gap-4"
+          >
+            <div className="space-y-1">
+              <div className="text-xs sm:text-sm font-bold text-[#2a161b] dark:text-white flex items-center gap-2">
+                🔑 Vào phòng thi bằng Mã dự thi (Ca thi thử TSA/ĐGNL)
+              </div>
+              <p className="text-[11px] sm:text-xs text-[#876870] dark:text-[#c49ba3]">
+                Nhập mã ca thi chung hoặc mã cá nhân được cấp để mở khóa phòng chờ và vào thi chuẩn.
+              </p>
+              {accessCodeError && (
+                <p className="text-xs font-semibold text-rose-600 pt-0.5">
+                  {accessCodeError}
+                </p>
+              )}
+            </div>
+
+            <div className="flex flex-wrap sm:flex-nowrap items-center gap-2 shrink-0">
+              <input
+                type="text"
+                value={accessCodeInput}
+                onChange={(e) => {
+                  setAccessCodeInput(e.target.value.toUpperCase());
+                  if (accessCodeError) setAccessCodeError(null);
+                }}
+                placeholder="VD: TSA2026-CA1"
+                className="w-full sm:w-52 rounded-full border border-[var(--line)] bg-white px-4 py-2 text-xs sm:text-sm font-mono font-bold uppercase tracking-wider text-[#2a161b] focus:border-crimson focus:outline-none"
+              />
+              <button
+                type="submit"
+                disabled={verifyingCode || !accessCodeInput.trim()}
+                className="btn btn-crimson btn-sm shrink-0 disabled:opacity-60"
+              >
+                {verifyingCode ? 'Đang kiểm tra...' : 'Xác nhận & Vào phòng thi'}
+              </button>
+            </div>
+          </form>
+        </div>
+
         <section id="exam-library" className="relative mx-auto max-w-[1200px] px-4 sm:px-6 pb-20 sm:pb-28 scroll-mt-24">
           {/* Prominent Exam Type Switcher Tabs */}
           <div className="mb-7 flex flex-wrap items-center gap-2">
@@ -720,6 +812,11 @@ export const HomePage: React.FC<HomePageProps> = ({
                         )}
 
                         <div className="mt-3.5 flex flex-wrap items-center gap-2">
+                          {Boolean(exam.access_code) && (
+                            <span className="inline-flex items-center gap-1 rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 text-[11px] font-semibold text-amber-800">
+                              🔒 Yêu cầu mã ca thi
+                            </span>
+                          )}
                           {exam.anti_cheat !== false && (
                             <span className="inline-flex items-center gap-1.5 rounded-full border border-[#dc263e]/20 bg-[#ffeff1]/85 dark:bg-[#dc263e]/15 px-2.5 py-0.5 text-[11px] font-medium text-[#b91c30] dark:text-[#fbbac3]">
                               <Shield className="w-3 h-3 text-crimson" />
@@ -759,9 +856,19 @@ export const HomePage: React.FC<HomePageProps> = ({
                           onClick={() => handleEnterExam(exam)}
                           className="btn btn-crimson btn-sm flex-1"
                         >
-                          Vào thi ngay
+                          {exam.access_code ? 'Nhập mã vào thi' : 'Vào thi ngay'}
                           <ArrowRight className="w-3.5 h-3.5" />
                         </button>
+                        {(isAdmin || isSuperAdmin) && Boolean(exam.access_code) && (
+                          <button
+                            type="button"
+                            onClick={() => onStartExam(exam, undefined, 'exam', true)}
+                            className="btn btn-pill btn-sm border-indigo-300 bg-indigo-50 text-indigo-800 hover:bg-indigo-100 shrink-0"
+                            title="Test đề không cần nhập mã"
+                          >
+                            🧪 Test đề
+                          </button>
+                        )}
                       </div>
                     </article>
                   );
@@ -1082,6 +1189,21 @@ export const HomePage: React.FC<HomePageProps> = ({
           setModeSelectExam(null);
           onStartExam(ex, undefined, 'exam', true);
         }}
+      />
+
+      <ExamAccessLobbyModal
+        isOpen={lobbyModalState.open}
+        lockedExam={lobbyModalState.lockedExam}
+        verifiedExam={lobbyModalState.verifiedExam}
+        verifiedPersonalCode={lobbyModalState.personalCode}
+        exams={exams}
+        studentName={userDisplayName}
+        studentEmail={user?.email}
+        userId={user?.id}
+        canBypassCode={isAdmin || isSuperAdmin}
+        onClose={() => setLobbyModalState({ open: false })}
+        onStartExam={(ex) => onStartExam(ex, undefined, 'exam', false)}
+        onTestBypass={(ex) => onStartExam(ex, undefined, 'exam', true)}
       />
 
       <LegalModal

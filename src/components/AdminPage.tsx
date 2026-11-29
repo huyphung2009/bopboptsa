@@ -29,6 +29,10 @@ import {
   X,
 } from 'lucide-react';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
+import {
+  generateBulkPersonalAccessCodes,
+  generateRandomAccessCode,
+} from '../lib/accessCodeService';
 import { deleteExam, fetchExams, upsertExam } from '../lib/examService';
 import {
   DEFAULT_GEMINI_MODEL,
@@ -177,6 +181,13 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   const [durationMinutes, setDurationMinutes] = useState(60);
   const [antiCheat, setAntiCheat] = useState(true);
   const [continuousMode, setContinuousMode] = useState(false);
+  const [accessCode, setAccessCode] = useState('');
+  const [accessExpiresAt, setAccessExpiresAt] = useState('');
+  const [maxAttemptsPerUser, setMaxAttemptsPerUser] = useState('1');
+  const [bulkCodeCount, setBulkCodeCount] = useState('50');
+  const [generatedBulkCodes, setGeneratedBulkCodes] = useState<string[]>([]);
+  const [generatingCodes, setGeneratingCodes] = useState(false);
+  const [copiedBulkCodes, setCopiedBulkCodes] = useState(false);
   const [sections, setSections] = useState<ExamSection[]>([]);
   const [passages, setPassages] = useState<Passage[]>([]);
   const [questions, setQuestions] = useState<Question[]>([createEmptyQuestion(1)]);
@@ -342,6 +353,10 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     setDurationMinutes(60);
     setAntiCheat(true);
     setContinuousMode(false);
+    setAccessCode('');
+    setAccessExpiresAt('');
+    setMaxAttemptsPerUser('1');
+    setGeneratedBulkCodes([]);
     setSections([]);
     setPassages([]);
     setQuestions([createEmptyQuestion(1)]);
@@ -453,6 +468,14 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     setDurationMinutes(exam.duration_minutes || 60);
     setAntiCheat(exam.anti_cheat !== false);
     setContinuousMode(Boolean(exam.continuous_mode));
+    setAccessCode(exam.access_code || '');
+    setAccessExpiresAt(
+      exam.access_expires_at ? exam.access_expires_at.slice(0, 16) : ''
+    );
+    setMaxAttemptsPerUser(
+      exam.max_attempts_per_user ? String(exam.max_attempts_per_user) : ''
+    );
+    setGeneratedBulkCodes([]);
     setSections(exam.sections ?? []);
     setPassages(exam.passages ?? []);
     setQuestions(
@@ -510,6 +533,10 @@ export const AdminPage: React.FC<AdminPageProps> = ({
           : Math.max(5, Number(durationMinutes) || 60),
       anti_cheat: antiCheat,
       continuous_mode: continuousMode,
+      access_code: accessCode.trim() ? accessCode.trim().toUpperCase() : null,
+      access_expires_at: accessExpiresAt ? new Date(accessExpiresAt).toISOString() : null,
+      max_attempts_per_user:
+        Number(maxAttemptsPerUser) > 0 ? Number(maxAttemptsPerUser) : null,
       sections: sections.length > 0 ? sections : undefined,
       passages,
       questions,
@@ -607,6 +634,10 @@ export const AdminPage: React.FC<AdminPageProps> = ({
           : Math.max(5, Number(durationMinutes) || 60),
       anti_cheat: antiCheat,
       continuous_mode: continuousMode,
+      access_code: accessCode.trim() ? accessCode.trim().toUpperCase() : null,
+      access_expires_at: accessExpiresAt ? new Date(accessExpiresAt).toISOString() : null,
+      max_attempts_per_user:
+        Number(maxAttemptsPerUser) > 0 ? Number(maxAttemptsPerUser) : null,
       sections: sections.length > 0 ? sections : undefined,
       passages,
       questions,
@@ -1790,6 +1821,156 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     />
                     <div className="w-10 h-5 rounded-full bg-[#ebc2c8] dark:bg-[#381823] peer-checked:bg-crimson relative transition-colors shrink-0 after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:w-4 after:h-4 after:rounded-full after:bg-white after:transition-transform peer-checked:after:translate-x-5" />
                   </label>
+                </div>
+
+                {/* Access Code Configuration */}
+                <div className="md:col-span-3 rounded-2xl border border-[var(--line)] bg-[#fff9fa] p-4 space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                      <h4 className="text-xs font-bold uppercase tracking-[0.14em] text-crimson">
+                        🔑 Cấu hình Mã dự thi (Ca thi kín / Thi thử chuẩn TSA)
+                      </h4>
+                      <p className="text-[11px] text-[#876870] mt-0.5">
+                        Để trống nếu muốn đề thi mở công khai cho mọi thí sinh.
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                    <div>
+                      <label className="block text-[11px] font-semibold text-[#5e4249] mb-1">
+                        Mã ca thi chung
+                      </label>
+                      <div className="flex items-center gap-1.5">
+                        <input
+                          type="text"
+                          value={accessCode}
+                          onChange={(e) => setAccessCode(e.target.value.toUpperCase())}
+                          placeholder="VD: TSA2026-CA1"
+                          className="w-full rounded-xl border border-[var(--line)] bg-white px-3 py-1.5 text-xs font-mono font-bold uppercase text-[#2a161b] focus:border-crimson focus:outline-none"
+                        />
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setAccessCode(generateRandomAccessCode(examType || 'TSA'))
+                          }
+                          className="btn btn-pill btn-sm shrink-0"
+                          title="Tạo mã ngẫu nhiên"
+                        >
+                          🎲 Tạo mã
+                        </button>
+                      </div>
+                    </div>
+
+                    <div>
+                      <label className="block text-[11px] font-semibold text-[#5e4249] mb-1">
+                        Hạn sử dụng mã (tùy chọn)
+                      </label>
+                      <input
+                        type="datetime-local"
+                        value={accessExpiresAt}
+                        onChange={(e) => setAccessExpiresAt(e.target.value)}
+                        className="w-full rounded-xl border border-[var(--line)] bg-white px-3 py-1.5 text-xs font-mono text-[#2a161b] focus:border-crimson focus:outline-none"
+                      />
+                    </div>
+
+                    <div>
+                      <label className="block text-[11px] font-semibold text-[#5e4249] mb-1">
+                        Giới hạn lượt thi / thí sinh
+                      </label>
+                      <input
+                        type="number"
+                        min={0}
+                        max={20}
+                        value={maxAttemptsPerUser}
+                        onChange={(e) => setMaxAttemptsPerUser(e.target.value)}
+                        placeholder="VD: 1 (0 = không giới hạn)"
+                        className="w-full rounded-xl border border-[var(--line)] bg-white px-3 py-1.5 text-xs font-mono text-[#2a161b] focus:border-crimson focus:outline-none"
+                      />
+                    </div>
+                  </div>
+
+                  {/* Bulk Personal Access Codes */}
+                  <div className="pt-2 border-t border-[var(--line)] flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center gap-2 text-xs">
+                      <span className="font-semibold text-[#5e4249]">
+                        Sinh mã cá nhân dùng 1 lần:
+                      </span>
+                      <input
+                        type="number"
+                        min={1}
+                        max={200}
+                        value={bulkCodeCount}
+                        onChange={(e) => setBulkCodeCount(e.target.value)}
+                        className="w-20 rounded-full border border-[var(--line)] bg-white px-3 py-1 text-xs font-mono text-[#2a161b]"
+                      />
+                      <button
+                        type="button"
+                        disabled={generatingCodes || !editingId}
+                        onClick={async () => {
+                          if (!editingId) return;
+                          setGeneratingCodes(true);
+                          setCopiedBulkCodes(false);
+                          try {
+                            const res = await generateBulkPersonalAccessCodes({
+                              examId: editingId,
+                              count: Number(bulkCodeCount) || 50,
+                              prefix: examType || 'TSA',
+                              expiresAt: accessExpiresAt
+                                ? new Date(accessExpiresAt).toISOString()
+                                : null,
+                              maxAttemptsPerUser:
+                                Number(maxAttemptsPerUser) > 0
+                                  ? Number(maxAttemptsPerUser)
+                                  : 1,
+                            });
+                            setGeneratedBulkCodes(res.codes);
+                          } finally {
+                            setGeneratingCodes(false);
+                          }
+                        }}
+                        title={
+                          editingId
+                            ? 'Sinh hàng loạt mã cá nhân cho đề này'
+                            : 'Hãy lưu đề lên hệ thống trước khi sinh mã cá nhân'
+                        }
+                        className="btn btn-pill btn-sm border-amber-300 bg-amber-50 text-amber-900 hover:bg-amber-100 disabled:opacity-50"
+                      >
+                        ⚡ Sinh hàng loạt mã cá nhân
+                      </button>
+                      {!editingId && (
+                        <span className="text-[11px] text-[#876870]">
+                          (Lưu đề trước khi sinh mã cá nhân)
+                        </span>
+                      )}
+                    </div>
+
+                    {generatedBulkCodes.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          void navigator.clipboard.writeText(
+                            generatedBulkCodes.join('\n')
+                          );
+                          setCopiedBulkCodes(true);
+                        }}
+                        className="btn btn-crimson btn-sm"
+                      >
+                        {copiedBulkCodes
+                          ? `✓ Đã copy ${generatedBulkCodes.length} mã`
+                          : `📋 Copy danh sách mã (${generatedBulkCodes.length})`}
+                      </button>
+                    )}
+                  </div>
+
+                  {generatedBulkCodes.length > 0 && (
+                    <textarea
+                      readOnly
+                      rows={3}
+                      value={generatedBulkCodes.join(', ')}
+                      className="w-full rounded-xl border border-[var(--line)] bg-white p-2.5 text-[11px] font-mono text-[#2a161b]"
+                    />
+                  )}
                 </div>
               </div>
             </section>
