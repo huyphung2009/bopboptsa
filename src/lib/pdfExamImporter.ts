@@ -521,14 +521,133 @@ export function safeParseGeminiJson(rawText: string): unknown {
   }
 }
 
+const GEMINI_FILE_API_THRESHOLD_BYTES = 3 * 1024 * 1024;
+const GEMINI_RETRY_DELAYS_MS = [4000, 8000] as const;
+
+type PdfInputPart =
+  | { kind: 'fileUri'; fileUri: string }
+  | { kind: 'inlineBase64'; base64Data: string };
+
+function sleepWithAbort(ms: number, signal?: AbortSignal): Promise<void> {
+  if (signal?.aborted) {
+    return Promise.reject(new DOMException('Aborted', 'AbortError'));
+  }
+  return new Promise((resolve, reject) => {
+    const timer = setTimeout(() => {
+      signal?.removeEventListener('abort', onAbort);
+      resolve();
+    }, ms);
+    const onAbort = () => {
+      clearTimeout(timer);
+      reject(new DOMException('Aborted', 'AbortError'));
+    };
+    signal?.addEventListener('abort', onAbort, { once: true });
+  });
+}
+
+async function uploadPdfToGeminiFileApi(
+  file: File,
+  apiKey: string,
+  signal?: AbortSignal
+): Promise<string> {
+  const cleanKey = apiKey.trim();
+  const startRes = await fetch(
+    `https://generativelanguage.googleapis.com/upload/v1beta/files?key=${encodeURIComponent(cleanKey)}`,
+    {
+      method: 'POST',
+      signal,
+      headers: {
+        'X-Goog-Upload-Protocol': 'resumable',
+        'X-Goog-Upload-Command': 'start',
+        'X-Goog-Upload-Header-Content-Length': String(file.size),
+        'X-Goog-Upload-Header-Content-Type': 'application/pdf',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        file: {
+          display_name: file.name || 'exam.pdf',
+        },
+      }),
+    }
+  );
+
+  if (!startRes.ok) {
+    throw new Error(`File API start failed (HTTP ${startRes.status})`);
+  }
+
+  const uploadUrl =
+    startRes.headers.get('X-Goog-Upload-URL') || startRes.headers.get('x-goog-upload-url');
+  if (!uploadUrl) {
+    throw new Error('File API missing X-Goog-Upload-URL header');
+  }
+
+  const uploadRes = await fetch(uploadUrl, {
+    method: 'POST',
+    signal,
+    headers: {
+      'Content-Length': String(file.size),
+      'X-Goog-Upload-Offset': '0',
+      'X-Goog-Upload-Command': 'upload, finalize',
+    },
+    body: file,
+  });
+
+  if (!uploadRes.ok) {
+    throw new Error(`File API upload failed (HTTP ${uploadRes.status})`);
+  }
+
+  const payload = (await uploadRes.json()) as {
+    file?: { uri?: string; state?: string; name?: string };
+  };
+  const fileUri = payload?.file?.uri;
+  if (!fileUri) {
+    throw new Error('File API did not return file.uri');
+  }
+
+  return fileUri;
+}
+
+function buildPdfContentPart(pdfPart: PdfInputPart) {
+  if (pdfPart.kind === 'fileUri') {
+    return {
+      fileData: {
+        mimeType: 'application/pdf',
+        fileUri: pdfPart.fileUri,
+      },
+    };
+  }
+  return {
+    inlineData: {
+      mimeType: 'application/pdf',
+      data: pdfPart.base64Data,
+    },
+  };
+}
+
 async function callGeminiPdfJson(params: {
-  base64Data: string;
+  pdfPart?: PdfInputPart;
+  base64Data?: string;
   prompt: string;
   apiKey: string;
   model?: string;
   signal?: AbortSignal;
+  onProgress?: (msg: string) => void;
+  onModelFallback?: (fallbackModel: string) => void;
+  _retryIndex?: number;
 }): Promise<unknown> {
-  const { base64Data, prompt, apiKey, model, signal } = params;
+  const {
+    pdfPart,
+    base64Data,
+    prompt,
+    apiKey,
+    model,
+    signal,
+    onProgress,
+    onModelFallback,
+    _retryIndex = 0,
+  } = params;
+  const resolvedPdfPart: PdfInputPart =
+    pdfPart ?? { kind: 'inlineBase64', base64Data: base64Data || '' };
   const cleanRequested = (model?.trim() || DEFAULT_GEMINI_MODEL).replace(/^models\//, '');
   const response = await fetch(
     `${buildGeminiEndpoint(cleanRequested)}?key=${encodeURIComponent(apiKey.trim())}`,
@@ -542,12 +661,7 @@ async function callGeminiPdfJson(params: {
         contents: [
           {
             parts: [
-              {
-                inlineData: {
-                  mimeType: 'application/pdf',
-                  data: base64Data,
-                },
-              },
+              buildPdfContentPart(resolvedPdfPart),
               {
                 text: prompt,
               },
@@ -564,13 +678,56 @@ async function callGeminiPdfJson(params: {
   );
 
   if (response.status === 404 && cleanRequested !== DEFAULT_GEMINI_MODEL) {
+    onProgress?.(`Model ${cleanRequested} không khả dụng (404), tự động chuyển sang ${DEFAULT_GEMINI_MODEL}...`);
+    onModelFallback?.(DEFAULT_GEMINI_MODEL);
     return callGeminiPdfJson({
-      base64Data,
+      pdfPart: resolvedPdfPart,
       prompt,
       apiKey,
       model: DEFAULT_GEMINI_MODEL,
       signal,
+      onProgress,
+      onModelFallback,
+      _retryIndex: 0,
     });
+  }
+
+  if (response.status === 503 || response.status === 429) {
+    if (_retryIndex < GEMINI_RETRY_DELAYS_MS.length) {
+      const delayMs = GEMINI_RETRY_DELAYS_MS[_retryIndex];
+      const delaySec = Math.round(delayMs / 1000);
+      onProgress?.(
+        `Máy chủ Gemini đang bận (${response.status}), tự động thử lại sau ${delaySec} giây...`
+      );
+      await sleepWithAbort(delayMs, signal);
+      return callGeminiPdfJson({
+        pdfPart: resolvedPdfPart,
+        prompt,
+        apiKey,
+        model: cleanRequested,
+        signal,
+        onProgress,
+        onModelFallback,
+        _retryIndex: _retryIndex + 1,
+      });
+    }
+
+    if (cleanRequested !== DEFAULT_GEMINI_MODEL) {
+      onProgress?.(
+        `Model ${cleanRequested} vẫn bận (${response.status}), tự động chuyển sang ${DEFAULT_GEMINI_MODEL}...`
+      );
+      onModelFallback?.(DEFAULT_GEMINI_MODEL);
+      return callGeminiPdfJson({
+        pdfPart: resolvedPdfPart,
+        prompt,
+        apiKey,
+        model: DEFAULT_GEMINI_MODEL,
+        signal,
+        onProgress,
+        onModelFallback,
+        _retryIndex: 0,
+      });
+    }
   }
 
   if (!response.ok) {
@@ -663,13 +820,17 @@ Chỉ trả về JSON thuần hợp lệ (mảng JSON các câu hỏi bị sót;
 }
 
 async function requestMissingQuestions(params: {
-  base64Data: string;
+  pdfPart?: PdfInputPart;
+  base64Data?: string;
   apiKey: string;
   model?: string;
   targetExamType: ExamType;
   expectedQuestionCount?: number;
   passages: Passage[];
   existingQuestions: Question[];
+  signal?: AbortSignal;
+  onProgress?: (msg: string) => void;
+  onModelFallback?: (fallbackModel: string) => void;
 }): Promise<{ questions: Question[]; questionCrops: ExtractedCrop[][] }> {
   const prompt = buildMissingQuestionsPrompt({
     targetExamType: params.targetExamType,
@@ -679,10 +840,14 @@ async function requestMissingQuestions(params: {
   });
 
   const parsed = await callGeminiPdfJson({
+    pdfPart: params.pdfPart,
     base64Data: params.base64Data,
     prompt,
     apiKey: params.apiKey,
     model: params.model,
+    signal: params.signal,
+    onProgress: params.onProgress,
+    onModelFallback: params.onModelFallback,
   });
 
   const rawArray = Array.isArray(parsed)
@@ -809,8 +974,31 @@ export async function extractExamFromPdf(params: {
     throw new Error('Dung lượng file PDF vượt quá giới hạn tối đa 20MB.');
   }
 
-  onProgress?.('Đang đọc dữ liệu file PDF...');
-  const base64Data = await fileToBase64(file);
+  let pdfPart: PdfInputPart;
+  if (file.size > GEMINI_FILE_API_THRESHOLD_BYTES) {
+    onProgress?.(
+      `File PDF lớn (${(file.size / (1024 * 1024)).toFixed(1)} MB) — đang tải lên Gemini File API 1 lần để dùng chung cho các lô...`
+    );
+    try {
+      const fileUri = await uploadPdfToGeminiFileApi(file, apiKey, signal);
+      pdfPart = { kind: 'fileUri', fileUri };
+    } catch (uploadErr) {
+      if (signal?.aborted || (uploadErr instanceof DOMException && uploadErr.name === 'AbortError')) {
+        throw uploadErr;
+      }
+      console.warn(
+        '[pdfExamImporter] Gemini File API upload failed, falling back to inline base64:',
+        uploadErr
+      );
+      onProgress?.('Đang đọc dữ liệu file PDF...');
+      pdfPart = { kind: 'inlineBase64', base64Data: await fileToBase64(file) };
+    }
+  } else {
+    onProgress?.('Đang đọc dữ liệu file PDF...');
+    pdfPart = { kind: 'inlineBase64', base64Data: await fileToBase64(file) };
+  }
+
+  let currentModel = model;
 
   // Auto-enable batch extraction when expectedQuestionCount > 40 OR file > 1.5MB OR long exam types (HSA/VACT)
   let effectiveExpectedCount = expectedQuestionCount;
@@ -858,7 +1046,7 @@ export async function extractExamFromPdf(params: {
       let parsed: unknown;
       try {
         parsed = await callGeminiPdfJson({
-          base64Data,
+          pdfPart,
           prompt: buildExtractionPrompt(targetExamType, effectiveExpectedCount, {
             start,
             end,
@@ -866,8 +1054,12 @@ export async function extractExamFromPdf(params: {
             totalBatches,
           }),
           apiKey,
-          model,
+          model: currentModel,
           signal,
+          onProgress,
+          onModelFallback: (fallbackModel) => {
+            currentModel = fallbackModel;
+          },
         });
       } catch (err) {
         if (signal?.aborted || (err instanceof DOMException && err.name === 'AbortError')) {
@@ -987,11 +1179,15 @@ export async function extractExamFromPdf(params: {
 
   onProgress?.('Bước 1/2: AI đang đọc đề & định vị hình ảnh...');
   const parsed = await callGeminiPdfJson({
-    base64Data,
+    pdfPart,
     prompt: buildExtractionPrompt(targetExamType, expectedQuestionCount),
     apiKey,
-    model,
+    model: currentModel,
     signal,
+    onProgress,
+    onModelFallback: (fallbackModel) => {
+      currentModel = fallbackModel;
+    },
   });
 
   const { exam, passageCrops, questionCrops } = sanitizeExtractedExam(
@@ -1016,13 +1212,18 @@ export async function extractExamFromPdf(params: {
     );
     try {
       const pass2 = await requestMissingQuestions({
-        base64Data,
+        pdfPart,
         apiKey,
-        model,
+        model: currentModel,
         targetExamType,
         expectedQuestionCount,
         passages: exam.passages ?? [],
         existingQuestions: finalQuestions,
+        signal,
+        onProgress,
+        onModelFallback: (fallbackModel) => {
+          currentModel = fallbackModel;
+        },
       });
 
       if (pass2.questions.length > 0) {
