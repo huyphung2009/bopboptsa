@@ -529,8 +529,9 @@ async function callGeminiPdfJson(params: {
   signal?: AbortSignal;
 }): Promise<unknown> {
   const { base64Data, prompt, apiKey, model, signal } = params;
+  const cleanRequested = (model?.trim() || DEFAULT_GEMINI_MODEL).replace(/^models\//, '');
   const response = await fetch(
-    `${buildGeminiEndpoint(model)}?key=${encodeURIComponent(apiKey.trim())}`,
+    `${buildGeminiEndpoint(cleanRequested)}?key=${encodeURIComponent(apiKey.trim())}`,
     {
       method: 'POST',
       signal,
@@ -561,6 +562,16 @@ async function callGeminiPdfJson(params: {
       }),
     }
   );
+
+  if (response.status === 404 && cleanRequested !== DEFAULT_GEMINI_MODEL) {
+    return callGeminiPdfJson({
+      base64Data,
+      prompt,
+      apiKey,
+      model: DEFAULT_GEMINI_MODEL,
+      signal,
+    });
+  }
 
   if (!response.ok) {
     const errBody = await response.json().catch(() => null);
