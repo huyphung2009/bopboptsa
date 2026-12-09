@@ -12,7 +12,9 @@ fs.mkdirSync(IMG_OUT_DIR, { recursive: true });
 
 const PDF_MAP = {
   aeck1: path.join(ROOT, 'pdf_inbox', 'AECK 1.pdf'),
+  aeck2: path.join(ROOT, 'pdf_inbox', 'AECK 2.pdf'),
   aeck3: path.join(ROOT, 'pdf_inbox', 'AECK 3.pdf'),
+  aeck4: path.join(ROOT, 'pdf_inbox', 'AECK 4.pdf'),
 };
 
 const toan = JSON.parse(fs.readFileSync(path.join(BANK_DIR, 'toan.json'), 'utf8'));
@@ -111,8 +113,14 @@ const existingToanClean = toan.filter(
 const addedToan = [];
 
 for (const [fname, srcPdf] of [
+  ['de_01_03.json', 'AECK 1.pdf'],
   ['de_04_05.json', 'AECK 1.pdf'],
+  ['de_06_08.json', 'AECK 2.pdf'],
+  ['de_09_10.json', 'AECK 2.pdf'],
+  ['de_11_13.json', 'AECK 3.pdf'],
   ['de_14_15.json', 'AECK 3.pdf'],
+  ['de_16_18.json', 'AECK 4.pdf'],
+  ['de_19_20.json', 'AECK 4.pdf'],
 ]) {
   const fp = path.join(SCRATCH, fname);
   if (!fs.existsSync(fp)) continue;
