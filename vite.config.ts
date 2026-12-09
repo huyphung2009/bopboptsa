@@ -73,6 +73,53 @@ function pdfImportApiPlugin(): Plugin {
         );
       }
     });
+
+    middlewares.use('/api/delete-exam', async (req, res, next) => {
+      if (req.method !== 'POST') {
+        next();
+        return;
+      }
+      try {
+        const chunks: Buffer[] = [];
+        for await (const chunk of req) {
+          chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
+        }
+        const { examId } = JSON.parse(Buffer.concat(chunks).toString('utf8')) as {
+          examId?: string;
+        };
+        if (examId) {
+          const fs = await import('node:fs');
+          const path = await import('node:path');
+          const examsDir = path.join(process.cwd(), 'public', 'exams');
+          const manifestPath = path.join(examsDir, 'manifest.json');
+          if (fs.existsSync(manifestPath)) {
+            const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')) as Array<{
+              id?: string;
+              exam_id?: string;
+              file?: string;
+            }>;
+            const nextManifest = manifest.filter(
+              (m) => m.id !== examId && m.exam_id !== examId
+            );
+            fs.writeFileSync(manifestPath, JSON.stringify(nextManifest, null, 2), 'utf8');
+          }
+          const jsonFile = path.join(examsDir, `${examId}.json`);
+          if (fs.existsSync(jsonFile)) fs.unlinkSync(jsonFile);
+        }
+        res.statusCode = 200;
+        res.setHeader('Content-Type', 'application/json');
+        res.end(JSON.stringify({ ok: true }));
+      } catch (err) {
+        res.statusCode = 500;
+        res.setHeader('Content-Type', 'application/json');
+        res.end(
+          JSON.stringify({
+            ok: false,
+            error: err instanceof Error ? err.message : 'Lỗi xóa đề local',
+          })
+        );
+      }
+    });
   };
 
   return {

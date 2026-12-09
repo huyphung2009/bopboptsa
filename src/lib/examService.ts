@@ -5,6 +5,29 @@ import { normalizeImportedExamJson } from '../utils/examJsonNormalizer';
 import { normalizeExamType } from '../utils/examTypes';
 import { supabase } from './supabase';
 
+const HIDDEN_EXAM_IDS_KEY = 'parabol_hidden_exam_ids_v1';
+
+function getHiddenExamIds(): Set<string> {
+  try {
+    const raw = localStorage.getItem(HIDDEN_EXAM_IDS_KEY);
+    if (!raw) return new Set();
+    const arr = JSON.parse(raw);
+    return Array.isArray(arr) ? new Set(arr.map(String)) : new Set();
+  } catch {
+    return new Set();
+  }
+}
+
+function hideExamIdLocally(examId: string) {
+  try {
+    const set = getHiddenExamIds();
+    set.add(examId);
+    localStorage.setItem(HIDDEN_EXAM_IDS_KEY, JSON.stringify(Array.from(set)));
+  } catch {
+    // ignore storage errors
+  }
+}
+
 async function fetchLocalManifestExams(): Promise<Exam[]> {
   try {
     const res = await fetch('/exams/manifest.json', { cache: 'no-store' });
@@ -138,6 +161,7 @@ export async function fetchExams(): Promise<{
   fromFallback: boolean;
   errorMessage?: string;
 }> {
+  const hiddenIds = getHiddenExamIds();
   const localExams = await fetchLocalManifestExams();
 
   const mergeWithLocal = (remote: Exam[]) => {
@@ -145,6 +169,7 @@ export async function fetchExams(): Promise<{
     const seenTitles = new Set<string>();
     const combined: Exam[] = [];
     for (const ex of [...localExams, ...remote]) {
+      if (hiddenIds.has(ex.id)) continue;
       const normTitle = ex.title.trim().toLowerCase();
       if (seenIds.has(ex.id) || seenTitles.has(normTitle)) continue;
       seenIds.add(ex.id);
@@ -185,11 +210,13 @@ export async function fetchExams(): Promise<{
     }
 
     const merged = mergeWithLocal(normalized);
-    const hasSample2026 = merged.some(
-      (e) =>
-        e.id === TSA_SAMPLE_EXAM_2026.id ||
-        e.title.trim().toLowerCase() === TSA_SAMPLE_EXAM_2026.title.trim().toLowerCase()
-    );
+    const hasSample2026 =
+      hiddenIds.has(TSA_SAMPLE_EXAM_2026.id) ||
+      merged.some(
+        (e) =>
+          e.id === TSA_SAMPLE_EXAM_2026.id ||
+          e.title.trim().toLowerCase() === TSA_SAMPLE_EXAM_2026.title.trim().toLowerCase()
+      );
 
     return {
       exams: hasSample2026 ? merged : [TSA_SAMPLE_EXAM_2026, ...merged],
@@ -482,10 +509,30 @@ export async function deleteExam(examId: string): Promise<{
   errorMessage?: string;
 }> {
   try {
-    const { error } = await supabase.from('exams').delete().eq('id', examId);
-    if (error) {
-      console.error('[deleteExam] Supabase error:', error);
-      return { ok: false, errorMessage: error.message };
+    if (examId === TSA_SAMPLE_EXAM_2026.id || examId === SAMPLE_EXAM.id) {
+      hideExamIdLocally(examId);
+    }
+
+    // Remove from local public/exams/manifest.json when running on dev/preview server
+    try {
+      await fetch('/api/delete-exam', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ examId }),
+      });
+    } catch {
+      // ignore on static hosting (e.g. Vercel)
+    }
+
+    const isUuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(
+      examId
+    );
+    if (isUuid) {
+      const { error } = await supabase.from('exams').delete().eq('id', examId);
+      if (error) {
+        console.error('[deleteExam] Supabase error:', error);
+        return { ok: false, errorMessage: error.message };
+      }
     }
     return { ok: true };
   } catch (err) {

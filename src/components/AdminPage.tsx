@@ -1424,16 +1424,14 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                         <Download className="w-3.5 h-3.5 text-[#876870]" />
                         Xuất JSON
                       </button>
-                      {!exam.is_sample && (
-                        <button
-                          type="button"
-                          onClick={() => setDeleteTarget(exam)}
-                          className="inline-flex items-center gap-1.5 rounded-full border border-rose-200 dark:border-rose-900/70 bg-rose-50/80 dark:bg-rose-950/30 px-3.5 py-1.5 text-xs font-semibold text-rose-700 dark:text-rose-400 hover:bg-rose-100 dark:hover:bg-rose-950/60 cursor-pointer"
-                        >
-                          <Trash2 className="w-3.5 h-3.5" />
-                          Xóa
-                        </button>
-                      )}
+                      <button
+                        type="button"
+                        onClick={() => setDeleteTarget(exam)}
+                        className="inline-flex items-center gap-1.5 rounded-full border border-rose-200 dark:border-rose-900/70 bg-rose-50/80 dark:bg-rose-950/30 px-3.5 py-1.5 text-xs font-semibold text-rose-700 dark:text-rose-400 hover:bg-rose-100 dark:hover:bg-rose-950/60 cursor-pointer"
+                      >
+                        <Trash2 className="w-3.5 h-3.5" />
+                        Xóa
+                      </button>
                     </div>
                   </div>
                 );
