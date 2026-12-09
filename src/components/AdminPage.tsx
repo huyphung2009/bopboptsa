@@ -61,6 +61,7 @@ import { ParabolLogo } from './ParabolLogo';
 import { MathText } from './MathText';
 import { MergeExamsModal } from './MergeExamsModal';
 import { QuestionEditorCard } from './QuestionEditorCard';
+import { TsaMathBankTab } from './TsaMathBankTab';
 
 interface AdminPageProps {
   userEmail?: string | null;
@@ -145,9 +146,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     }
   }, [isEmailAdmin]);
 
-  // Tabs: 'repo' | 'editor' | 'benchmarks' | 'analytics' | 'reports' | 'admins'
+  // Tabs: 'repo' | 'editor' | 'math_bank' | 'benchmarks' | 'analytics' | 'reports' | 'admins'
   const [activeTab, setActiveTab] = useState<
-    'repo' | 'editor' | 'benchmarks' | 'analytics' | 'reports' | 'supporters' | 'admins'
+    'repo' | 'editor' | 'math_bank' | 'benchmarks' | 'analytics' | 'reports' | 'supporters' | 'admins'
   >('repo');
   const [analyticsExamId, setAnalyticsExamId] = useState<string>('');
   const [reports, setReports] = useState<QuestionReportRecord[]>([]);
@@ -1129,6 +1130,18 @@ export const AdminPage: React.FC<AdminPageProps> = ({
               >
                 💛 Vinh danh
               </button>
+              <button
+                type="button"
+                onClick={() => setActiveTab('math_bank')}
+                className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold transition-all cursor-pointer ${
+                  activeTab === 'math_bank'
+                    ? 'bg-crimson text-white shadow-xs'
+                    : 'text-[#5e4249] dark:text-[#ebc9cf] hover:text-crimson'
+                }`}
+              >
+                <Sparkles className="w-3.5 h-3.5" />
+                Ngân hàng Toán TSA
+              </button>
               {isSuperAdmin && (
                 <button
                   type="button"
@@ -1204,6 +1217,17 @@ export const AdminPage: React.FC<AdminPageProps> = ({
             }`}
           >
             Phổ điểm
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab('math_bank')}
+            className={`py-2.5 text-xs font-semibold border-b-2 ${
+              activeTab === 'math_bank'
+                ? 'border-crimson text-crimson dark:text-[#fbbac3]'
+                : 'border-transparent text-[#876870]'
+            }`}
+          >
+            Ngân hàng Toán
           </button>
           {isSuperAdmin && (
             <button
@@ -1442,6 +1466,11 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
         {/* TAB 2.5: ADMISSION BENCHMARKS */}
         {activeTab === 'benchmarks' && <BenchmarkAdminTab />}
+
+        {/* TAB: TSA MATH BANK & MATRIX MIXER */}
+        {activeTab === 'math_bank' && (
+          <TsaMathBankTab repoExams={repoExams} onExamPublished={loadRepo} />
+        )}
 
         {/* TAB 2.6: EXAM ANALYTICS */}
         {activeTab === 'analytics' && (
