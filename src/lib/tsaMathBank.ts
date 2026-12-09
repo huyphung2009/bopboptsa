@@ -1,44 +1,53 @@
-import type { Exam, Question, QuestionType } from '../types/exam';
+import type { Exam, ExamSection, Passage, Question, QuestionType } from '../types/exam';
 
-export type TsaMathTopic = 'GT' | 'THXS' | 'HH' | 'DS';
-export type TsaMathDifficulty = 'M1' | 'M2' | 'M3';
-export type TsaBankQuestionType =
-  | 'single_choice'
-  | 'multi_choice'
-  | 'true_false'
-  | 'drag_drop'
-  | 'short_answer';
+export type TsaSection = 'TOAN' | 'DOC_HIEU' | 'KHOA_HOC';
 
-export const TSA_TOPIC_LABELS: Record<TsaMathTopic, string> = {
-  GT: 'Giải tích & Hàm số',
-  THXS: 'Tổ hợp - Xác suất - Thống kê',
-  HH: 'Hình học không gian & Oxyz',
-  DS: 'Đại số, Dãy số & Số học',
-};
+export type TsaToanTopic =
+  | 'Giai_tich_Ham_so'
+  | 'To_hop_Xac_suat_Thong_ke'
+  | 'Hinh_hoc_Oxyz'
+  | 'Dai_so_Day_so_So_hoc';
 
-export const TSA_DIFFICULTY_LABELS: Record<TsaMathDifficulty, string> = {
-  M1: 'Tái hiện (nhận biết, thông hiểu)',
-  M2: 'Suy luận (vận dụng nhiều bước)',
-  M3: 'Bậc cao (mô hình hóa tối ưu, xác suất cây, quy luật lặp)',
-};
+export type TsaDocHieuTopic =
+  | 'Y_chinh_Tieu_de'
+  | 'Chi_tiet'
+  | 'Tu_vung_Ngu_canh'
+  | 'Cau_truc_Doan'
+  | 'Giong_dieu_Thai_do'
+  | 'Suy_luan_Ham_y'
+  | 'Danh_gia_Lap_luan';
 
-export const TSA_TYPE_LABELS: Record<TsaBankQuestionType, string> = {
-  single_choice: 'Trắc nghiệm 1 đáp án',
-  multi_choice: 'Trắc nghiệm nhiều đáp án',
-  true_false: 'Đúng / Sai nhiều ý',
-  drag_drop: 'Kéo thả ô trống',
-  short_answer: 'Điền số / Trả lời ngắn',
-};
+export type TsaKhoaHocTopic =
+  | 'Bieu_do_So_lieu'
+  | 'Thi_nghiem_Nghien_cuu'
+  | 'Tranh_luan_Quan_diem';
+
+export type TsaTopic = TsaToanTopic | TsaDocHieuTopic | TsaKhoaHocTopic;
+export type TsaDifficulty = 'M1' | 'M2' | 'M3';
+
+export type TsaQuestionType =
+  | 'Trac_nghiem_1_dap_an'
+  | 'Chon_nhieu_dap_an'
+  | 'Dung_Sai_4_y'
+  | 'Keo_tha'
+  | 'Dien_dap_an_ngan';
+
+export const MISSING_ANSWER_PLACEHOLDER = 'CHƯA CÓ ĐÁP ÁN GỐC';
 
 export interface TsaBankQuestion {
   id: number; // Unique 6-digit integer: 100000..999999
-  topic: TsaMathTopic;
-  difficulty: TsaMathDifficulty;
-  question_type: TsaBankQuestionType;
+  section: TsaSection;
+  topic: TsaTopic;
+  difficulty: TsaDifficulty;
+  question_type: TsaQuestionType;
+  group_id?: string; // e.g., DL_01, TN_02, BH_01
+  group_title?: string;
+  group_content?: string;
+  group_images?: string[];
   prompt: string;
   images?: string[];
   options?: { id: string; text: string }[];
-  statements?: { id: string; text: string; correct: boolean }[];
+  statements?: { id: string; text: string; correct: boolean | null }[];
   wordBank?: string[];
   blanks?: { id: string; correctWord: string }[];
   correctAnswer: string | string[] | Record<string, string> | Record<string, boolean>;
@@ -48,46 +57,73 @@ export interface TsaBankQuestion {
   sourceExam?: string;
 }
 
-export interface MatrixCellInfo {
-  topic: TsaMathTopic;
-  difficulty: TsaMathDifficulty;
-  targetCount: number;
-  actualCount: number;
-  selectedIds: number[];
+export const TSA_SECTION_LABELS: Record<TsaSection, string> = {
+  TOAN: 'Tư duy Toán học (40 câu / 60p)',
+  DOC_HIEU: 'Tư duy Đọc hiểu (20 câu / 30p)',
+  KHOA_HOC: 'Tư duy Khoa học (40 câu / 60p)',
+};
+
+export const TSA_TOPIC_LABELS: Record<TsaTopic, string> = {
+  Giai_tich_Ham_so: 'Giải tích & Hàm số',
+  To_hop_Xac_suat_Thong_ke: 'Tổ hợp - Xác suất - Thống kê',
+  Hinh_hoc_Oxyz: 'Hình học không gian & Oxyz',
+  Dai_so_Day_so_So_hoc: 'Đại số, Dãy số & Số học',
+  Y_chinh_Tieu_de: 'Ý chính & Tiêu đề',
+  Chi_tiet: 'Thông tin chi tiết',
+  Tu_vung_Ngu_canh: 'Từ vựng & Ngữ cảnh',
+  Cau_truc_Doan: 'Cấu trúc đoạn văn',
+  Giong_dieu_Thai_do: 'Giọng điệu & Thái độ',
+  Suy_luan_Ham_y: 'Suy luận & Hàm ý',
+  Danh_gia_Lap_luan: 'Đánh giá lập luận',
+  Bieu_do_So_lieu: 'Biểu đồ & Số liệu',
+  Thi_nghiem_Nghien_cuu: 'Thí nghiệm & Nghiên cứu',
+  Tranh_luan_Quan_diem: 'Tranh luận & Quan điểm',
+};
+
+export const TSA_DIFFICULTY_LABELS: Record<TsaDifficulty, string> = {
+  M1: 'M1 - Tái hiện',
+  M2: 'M2 - Suy luận',
+  M3: 'M3 - Bậc cao',
+};
+
+export const TSA_QTYPE_LABELS: Record<TsaQuestionType, string> = {
+  Trac_nghiem_1_dap_an: 'Trắc nghiệm 1 đáp án',
+  Chon_nhieu_dap_an: 'Chọn nhiều đáp án',
+  Dung_Sai_4_y: 'Đúng / Sai (4 ý)',
+  Keo_tha: 'Kéo thả',
+  Dien_dap_an_ngan: 'Điền đáp án ngắn',
+};
+
+export interface MatrixSlotSummary {
+  topic: TsaTopic;
+  difficulty: TsaDifficulty;
+  target: number;
+  actual: number;
+  ids: number[];
+  fallbackNote?: string;
 }
 
 export interface MatrixExamResult {
-  totalQuestions: number;
-  generatedAt: string;
-  matrixCells: MatrixCellInfo[];
-  topicTotals: Record<TsaMathTopic, { target: number; actual: number }>;
-  difficultyTotals: Record<TsaMathDifficulty, { target: number; actual: number }>;
-  shortageNotes: string[];
+  mode: 'FULL_100' | 'TOAN_40' | 'DOC_HIEU_20' | 'KHOA_HOC_40';
   questions: TsaBankQuestion[];
-  quickAnswerKey: Array<{
-    order: number;
-    id: number;
-    topic: TsaMathTopic;
-    difficulty: TsaMathDifficulty;
-    question_type: TsaBankQuestionType;
-    answerText: string;
-  }>;
+  matrix: MatrixSlotSummary[];
+  notes: string[];
+  generatedAt: string;
 }
 
-const TOPICS: TsaMathTopic[] = ['GT', 'THXS', 'HH', 'DS'];
-const DIFFICULTIES: TsaMathDifficulty[] = ['M1', 'M2', 'M3'];
+const TOAN_TOPICS: TsaToanTopic[] = [
+  'Giai_tich_Ham_so',
+  'To_hop_Xac_suat_Thong_ke',
+  'Hinh_hoc_Oxyz',
+  'Dai_so_Day_so_So_hoc',
+];
 
-function stripAccents(input: string): string {
-  return input
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/đ/g, 'd')
-    .replace(/Đ/g, 'D')
-    .toLowerCase();
-}
-
+/** Generate a unique 6-digit integer ID in [100000, 999999] not in usedIds. */
 export function generateUnique6DigitId(usedIds: Set<number>): number {
-  for (let attempt = 0; attempt < 2000; attempt++) {
+  if (usedIds.size >= 899999) {
+    throw new Error('Đã hết dải ID 6 chữ số (100000-999999).');
+  }
+  for (let attempt = 0; attempt < 1000; attempt++) {
     const candidate = 100000 + Math.floor(Math.random() * 900000);
     if (!usedIds.has(candidate)) {
       usedIds.add(candidate);
@@ -100,217 +136,151 @@ export function generateUnique6DigitId(usedIds: Set<number>): number {
       return id;
     }
   }
-  throw new Error('Ngân hàng đã đạt giới hạn tối đa mã ID 6 chữ số.');
+  throw new Error('Không thể cấp phát ID 6 chữ số.');
 }
 
-export function classifyMathTopic(text: string): TsaMathTopic {
-  const norm = stripAccents(text);
-  if (
-    norm.includes('oxyz') ||
-    norm.includes('mat cau') ||
-    norm.includes('mat phang') ||
-    norm.includes('lang tru') ||
-    norm.includes('khoi chop') ||
-    norm.includes('hinh chop') ||
-    norm.includes('khoi tru') ||
-    norm.includes('hinh vuong') ||
-    norm.includes('tam giac') ||
-    norm.includes('thiet dien') ||
-    norm.includes('khoi lap phuong') ||
-    norm.includes('khoi tron xoay') ||
-    norm.includes('toa do')
-  ) {
-    return 'HH';
+function normalizeSection(raw?: string, text = ''): TsaSection {
+  const s = (raw || '').toUpperCase().trim();
+  if (s === 'TOAN' || s === 'MATH_THINKING') return 'TOAN';
+  if (s === 'DOC_HIEU' || s === 'READING_COMP') return 'DOC_HIEU';
+  if (s === 'KHOA_HOC' || s === 'SCIENTIFIC_THINKING') return 'KHOA_HOC';
+
+  const t = text.toLowerCase();
+  if (/thí nghiệm|nghiên cứu|biểu đồ|quan điểm|nhà khoa học|học sinh\s*[12]|phản ứng|áp suất|nhiệt độ|điện trở|quang hợp|tế bào/.test(t)) {
+    return 'KHOA_HOC';
   }
-  if (
-    norm.includes('xac suat') ||
-    norm.includes('ngau nhien') ||
-    norm.includes('trung vi') ||
-    norm.includes('phuong sai') ||
-    norm.includes('thong ke') ||
-    norm.includes('tan so') ||
-    norm.includes('mot') ||
-    norm.includes('tap con') ||
-    norm.includes('phan tu') ||
-    norm.includes('tin hieu') ||
-    norm.includes('bang so lieu')
-  ) {
-    return 'THXS';
+  if (/đoạn văn|tác giả|văn bản|ý chính|tiêu đề|từ\s*"|ngữ liệu|đọc hiểu|nhan đề|giọng điệu/.test(t)) {
+    return 'DOC_HIEU';
   }
-  if (
-    norm.includes('day so') ||
-    norm.includes('truy hoi') ||
-    norm.includes('cap so') ||
-    norm.includes('giai thua') ||
-    norm.includes('nguyen to') ||
-    norm.includes('mersenne') ||
-    norm.includes('log_') ||
-    norm.includes('logarit') ||
-    norm.includes('phuong trinh') ||
-    norm.includes('luong giac') ||
-    norm.includes('cot(') ||
-    norm.includes('sin(') ||
-    norm.includes('cos(')
-  ) {
-    return 'DS';
-  }
-  return 'GT';
+  return 'TOAN';
 }
 
-export function classifyMathDifficulty(
-  text: string,
-  qType: TsaBankQuestionType
-): TsaMathDifficulty {
-  const norm = stripAccents(text);
-  if (
-    norm.includes('nho nhat') ||
-    norm.includes('lon nhat') ||
-    norm.includes('toi uu') ||
-    norm.includes('truy hoi') ||
-    norm.includes('mersenne') ||
-    norm.includes('hinh tron xoay') ||
-    norm.includes('khong the phan biet') ||
-    norm.includes('duong truyen') ||
-    norm.includes('tiem can den') ||
-    norm.includes('nghin') ||
-    norm.includes('tham so m') ||
-    norm.includes('3a + 6b') ||
-    norm.includes('8m')
-  ) {
+export function classifyTopic(section: TsaSection, text: string, explicit?: string): TsaTopic {
+  if (explicit && explicit in TSA_TOPIC_LABELS) {
+    return explicit as TsaTopic;
+  }
+  // Backward-compat short codes
+  if (explicit === 'GT') return 'Giai_tich_Ham_so';
+  if (explicit === 'THXS') return 'To_hop_Xac_suat_Thong_ke';
+  if (explicit === 'HH') return 'Hinh_hoc_Oxyz';
+  if (explicit === 'DS') return 'Dai_so_Day_so_So_hoc';
+
+  const t = text.toLowerCase();
+  if (section === 'DOC_HIEU') {
+    if (/ý chính|tiêu đề|nhan đề|nội dung chính|chủ đề chính/.test(t)) return 'Y_chinh_Tieu_de';
+    if (/theo đoạn|theo văn bản|chi tiết nào|được đề cập|không đúng theo/.test(t)) return 'Chi_tiet';
+    if (/từ\s*"|cụm từ|nghĩa là|đồng nghĩa|ám chỉ|thay thế cho/.test(t)) return 'Tu_vung_Ngu_canh';
+    if (/cấu trúc|chức năng của đoạn|mục đích của đoạn|liên kết/.test(t)) return 'Cau_truc_Doan';
+    if (/giọng điệu|thái độ|quan điểm của tác giả|cảm xúc/.test(t)) return 'Giong_dieu_Thai_do';
+    if (/suy ra|hàm ý|có thể kết luận|ngụ ý/.test(t)) return 'Suy_luan_Ham_y';
+    if (/lập luận|bằng chứng|củng cố|phản bác|giả định/.test(t)) return 'Danh_gia_Lap_luan';
+    return 'Chi_tiet';
+  }
+
+  if (section === 'KHOA_HOC') {
+    if (/quan điểm|tranh luận|học sinh\s*[12]|nhà khoa học\s*[12]|giả thuyết\s*[12]|ý kiến/.test(t)) {
+      return 'Tranh_luan_Quan_diem';
+    }
+    if (/thí nghiệm|ống nghiệm|mẫu vật|mô hình|quy trình|đối chứng|biến độc lập|biến phụ thuộc/.test(t)) {
+      return 'Thi_nghiem_Nghien_cuu';
+    }
+    return 'Bieu_do_So_lieu';
+  }
+
+  if (/xác suất|tổ hợp|chỉnh hợp|hoán vị|nhị thức|biến cố|thống kê|trung vị|phương sai|độ lệch chuẩn|tứ phân vị|cách chọn|sắp xếp|gieo/.test(t)) {
+    return 'To_hop_Xac_suat_Thong_ke';
+  }
+  if (/oxyz|không gian|lăng trụ|hình chóp|tứ diện|khối nón|khối trụ|mặt cầu|mặt phẳng|vectơ|vector|tọa độ|khoảng cách|thiết diện|góc giữa|hình phẳng|tam giác|đường tròn|elip|parabol/.test(t)) {
+    return 'Hinh_hoc_Oxyz';
+  }
+  if (/đạo hàm|tích phân|nguyên hàm|cực trị|đồng biến|nghịch biến|tiệm cận|lim|giới hạn|liên tục|logarit|\\log|\\ln|hàm số|đồ thị|tiếp tuyến|giá trị lớn nhất|giá trị nhỏ nhất/.test(t)) {
+    return 'Giai_tich_Ham_so';
+  }
+  return 'Dai_so_Day_so_So_hoc';
+}
+
+export function classifyDifficulty(text: string, explicit?: string): TsaDifficulty {
+  const e = (explicit || '').toUpperCase().trim();
+  if (e === 'M1' || e === 'M2' || e === 'M3') return e;
+  if (/\[mức\s*1\]/i.test(text)) return 'M1';
+  if (/\[mức\s*2\]/i.test(text)) return 'M2';
+  if (/\[mức\s*3\]/i.test(text)) return 'M3';
+
+  const t = text.toLowerCase();
+  if (/tối ưu|lớn nhất|nhỏ nhất|mô hình|thực tế|truy hồi|quy luật|đồng dư|chia hết|xác suất có điều kiện|sơ đồ cây|đồ thị đạo hàm|có bao nhiêu giá trị nguyên|kiểm soát biến|lập luận/.test(t)) {
     return 'M3';
   }
-  if (
-    qType === 'true_false' ||
-    qType === 'drag_drop' ||
-    qType === 'short_answer' ||
-    norm.includes('tinh') ||
-    norm.includes('tim') ||
-    norm.includes('gioi han') ||
-    norm.includes('tiep tuyen') ||
-    norm.includes('dong bien') ||
-    norm.includes('nghich bien')
-  ) {
+  if (/đúng\/sai|kéo thả|tìm tham số|bất phương trình|hệ phương trình|hàm hợp|tích phân từng phần|suy ra|giải thích/.test(t) || text.length > 260) {
     return 'M2';
   }
   return 'M1';
 }
 
-export function extractRoundingOrTrapNote(
-  text: string,
-  qType: TsaBankQuestionType
-): string | undefined {
-  const notes: string[] = [];
-  if (qType === 'true_false' || qType === 'multi_choice' || qType === 'drag_drop') {
-    notes.push('Quy tắc All-or-Nothing: phải đúng toàn bộ các ý/ô mới đạt điểm tối đa.');
+export function mapExamQuestionType(type?: QuestionType | string): TsaQuestionType {
+  if (type === 'multiple_choice_multi' || type === 'multi_choice' || type === 'Chon_nhieu_dap_an') {
+    return 'Chon_nhieu_dap_an';
   }
-  const roundMatch = text.match(/\(([^)]*(?:làm tròn|đơn vị|phân số tối giản|kết quả)[^)]*)\)/i);
-  if (roundMatch) {
-    notes.push(`Lưu ý đề bài: ${roundMatch[1].trim()}.`);
-  }
-  if (qType === 'short_answer' && !roundMatch) {
-    notes.push('Điền đúng số hoặc phân số/đáp án ngắn gọn (hệ thống chấp nhận dấu chấm hoặc phẩy thập phân).');
-  }
-  return notes.length > 0 ? notes.join(' ') : undefined;
+  if (type === 'true_false' || type === 'Dung_Sai_4_y') return 'Dung_Sai_4_y';
+  if (type === 'drag_drop' || type === 'Keo_tha') return 'Keo_tha';
+  if (type === 'short_answer' || type === 'Dien_dap_an_ngan') return 'Dien_dap_an_ngan';
+  return 'Trac_nghiem_1_dap_an';
 }
 
-function mapQuestionType(rawType?: string): TsaBankQuestionType {
-  const t = String(rawType || '').toLowerCase();
-  if (t === 'multiple_choice_multi' || t === 'multiple_choice' || t === 'multi_choice') {
-    return 'multi_choice';
-  }
-  if (t === 'true_false') return 'true_false';
-  if (t === 'drag_drop' || t === 'drag_and_drop') return 'drag_drop';
-  if (t === 'short_answer') return 'short_answer';
+export function toAppQuestionType(t: TsaQuestionType): QuestionType {
+  if (t === 'Chon_nhieu_dap_an') return 'multiple_choice_multi';
+  if (t === 'Dung_Sai_4_y') return 'true_false';
+  if (t === 'Keo_tha') return 'drag_drop';
+  if (t === 'Dien_dap_an_ngan') return 'short_answer';
   return 'single_choice';
 }
 
-export function formatCorrectAnswerText(q: TsaBankQuestion): string {
-  if (q.question_type === 'single_choice') {
-    return String(q.correctAnswer || '');
-  }
-  if (q.question_type === 'multi_choice') {
-    return Array.isArray(q.correctAnswer) ? q.correctAnswer.join(', ') : String(q.correctAnswer || '');
-  }
-  if (q.question_type === 'true_false') {
-    if (q.statements && q.statements.length > 0) {
-      return q.statements
-        .map((s, idx) => `${String.fromCharCode(97 + idx)}) ${s.correct ? 'Đúng' : 'Sai'}`)
-        .join(' | ');
-    }
-    if (q.correctAnswer && typeof q.correctAnswer === 'object' && !Array.isArray(q.correctAnswer)) {
-      return Object.entries(q.correctAnswer)
-        .map(([k, v]) => `${k}: ${v ? 'Đúng' : 'Sai'}`)
-        .join(' | ');
+export function extractRoundingNote(text: string, qType: TsaQuestionType, existing?: string): string {
+  const notes: string[] = [];
+  if (existing && existing.trim()) notes.push(existing.trim());
+  const roundMatches = text.match(/\(([^)]*(?:làm tròn|đơn vị|hàng phần|chữ số thập phân|lấy\s*π|pi\s*=)[^)]*)\)/gi);
+  if (roundMatches) {
+    for (const m of roundMatches) {
+      const clean = m.replace(/^\(|\)$/g, '').trim();
+      if (!notes.some((n) => n.includes(clean))) notes.push(clean);
     }
   }
-  if (q.question_type === 'drag_drop') {
-    if (q.blanks && q.blanks.length > 0) {
-      return q.blanks.map((b, i) => `Ô ${i + 1}: ${b.correctWord}`).join(' | ');
-    }
-    if (q.correctAnswer && typeof q.correctAnswer === 'object' && !Array.isArray(q.correctAnswer)) {
-      return Object.entries(q.correctAnswer)
-        .map(([k, v]) => `${k}: ${v}`)
-        .join(' | ');
+  if (qType === 'Dung_Sai_4_y' || qType === 'Chon_nhieu_dap_an' || qType === 'Keo_tha') {
+    if (!notes.some((n) => /All-or-Nothing/i.test(n))) {
+      notes.push('Quy tắc All-or-Nothing: phải đúng toàn bộ các ý/ô mới được tính điểm tối đa.');
     }
   }
-  return Array.isArray(q.acceptedAnswers) && q.acceptedAnswers.length > 0
-    ? q.acceptedAnswers[0]
-    : String(q.correctAnswer || '');
+  return notes.join(' | ');
+}
+
+function buildGroupCode(section: TsaSection, index: number, title = ''): string {
+  const num = String(index).padStart(2, '0');
+  if (section === 'DOC_HIEU') return `DL_${num}`;
+  if (/biểu đồ|số liệu/i.test(title)) return `BH_${num}`;
+  return `TN_${num}`;
 }
 
 /**
- * [CHỨC NĂNG 1] Nhập đề từ JSON / Exam / Text thô & Gán ID 6 chữ số + phân loại tự động
+ * CHỨC NĂNG 1: NHẬP ĐỀ & GÁN ID 6 CHỮ SỐ TỰ ĐỘNG (TOAN / DOC_HIEU / KHOA_HOC)
  */
 export function importQuestionsToBank(
-  rawInput: unknown,
+  input: unknown,
   existingBank: TsaBankQuestion[],
   sourceLabel = 'Nhập thủ công'
-): { added: TsaBankQuestion[]; bank: TsaBankQuestion[] } {
+): { bank: TsaBankQuestion[]; added: TsaBankQuestion[] } {
   const usedIds = new Set<number>(existingBank.map((q) => q.id));
   const added: TsaBankQuestion[] = [];
 
-  // Normalize rawInput into array of question-like objects
-  let items: Record<string, unknown>[] = [];
-  if (typeof rawInput === 'string') {
-    const trimmed = rawInput.trim();
-    if (trimmed.startsWith('[') || trimmed.startsWith('{')) {
-      const parsed = JSON.parse(trimmed);
-      return importQuestionsToBank(parsed, existingBank, sourceLabel);
-    }
-    // Parse raw text / Markdown questions split by "Câu X."
-    const blocks = trimmed.split(/(?=(?:^|\n)\s*Câu\s+\d+\s*[.:])/gi).filter((b) => b.trim());
-    items = blocks.map((blk) => ({
-      prompt: blk.replace(/^\s*Câu\s+\d+\s*[.:]\s*/i, '').trim(),
-      question_type: 'short_answer',
-      correct_answer: '',
-    }));
-  } else if (Array.isArray(rawInput)) {
-    items = rawInput.filter((x): x is Record<string, unknown> => Boolean(x && typeof x === 'object'));
-  } else if (rawInput && typeof rawInput === 'object') {
-    const obj = rawInput as Record<string, unknown>;
-    if (Array.isArray(obj.sections)) {
-      const mathSec = (obj.sections as Record<string, unknown>[]).find(
-        (s) =>
-          s.section_id === 'MATH_THINKING' ||
-          String(s.section_name || s.title || '').toLowerCase().includes('toán')
-      );
-      const targetSections = mathSec ? [mathSec] : (obj.sections as Record<string, unknown>[]);
-      for (const sec of targetSections) {
-        if (Array.isArray(sec.questions)) {
-          items.push(...(sec.questions as Record<string, unknown>[]));
-        }
-      }
-    } else if (Array.isArray(obj.questions)) {
-      items = (obj.questions as Record<string, unknown>[]).filter((q) => {
-        const sec = String(q.section || q.sectionId || '').toLowerCase();
-        return !sec || sec.includes('toán') || sec.includes('math');
-      });
-    }
-  }
+  const pushNormalized = (raw: Record<string, unknown>, passageMap?: Map<string, { code: string; passage: Passage }>) => {
+    const prompt = String(raw.prompt ?? raw.question ?? raw.content ?? '').trim();
+    if (!prompt) return;
 
-  for (const raw of items) {
-    const prompt = String(raw.prompt ?? raw.content ?? raw.question ?? '').trim();
-    if (!prompt) continue;
+    const section = normalizeSection(
+      raw.section ? String(raw.section) : undefined,
+      `${prompt} ${String(raw.group_content || '')}`
+    );
+    const qType = mapExamQuestionType(
+      (raw.question_type as string) || (raw.type as string) || (raw.statements ? 'true_false' : raw.blanks ? 'drag_drop' : raw.options ? 'single_choice' : 'short_answer')
+    );
 
     const rawId = Number(raw.id);
     const id =
@@ -318,118 +288,197 @@ export function importQuestionsToBank(
         ? (usedIds.add(rawId), rawId)
         : generateUnique6DigitId(usedIds);
 
-    const qType = mapQuestionType(String(raw.question_type ?? raw.type ?? 'single_choice'));
-    const rawTopic = String(raw.topic ?? '').toUpperCase();
-    const topic: TsaMathTopic = TOPICS.includes(rawTopic as TsaMathTopic)
-      ? (rawTopic as TsaMathTopic)
-      : classifyMathTopic(prompt);
+    const diff = classifyDifficulty(
+      `${prompt} ${String(raw.explanation || '')}`,
+      raw.difficulty ? String(raw.difficulty) : undefined
+    );
+    const topic = classifyTopic(section, prompt, raw.topic ? String(raw.topic) : undefined);
 
-    const rawDiff = String(raw.difficulty ?? '').toUpperCase();
-    const difficulty: TsaMathDifficulty = DIFFICULTIES.includes(rawDiff as TsaMathDifficulty)
-      ? (rawDiff as TsaMathDifficulty)
-      : classifyMathDifficulty(prompt, qType);
+    let group_id = raw.group_id ? String(raw.group_id) : undefined;
+    let group_title = raw.group_title ? String(raw.group_title) : undefined;
+    let group_content = raw.group_content ? String(raw.group_content) : undefined;
+    let group_images = Array.isArray(raw.group_images) ? (raw.group_images as string[]) : undefined;
 
-    const statements = Array.isArray(raw.statements)
-      ? (raw.statements as Array<{ id?: string; text?: string; correct?: boolean }>).map((s, i) => ({
-          id: String(s.id ?? `s${i + 1}`),
-          text: String(s.text ?? ''),
-          correct: Boolean(s.correct),
-        }))
-      : Array.isArray(raw.sub_items)
-        ? (raw.sub_items as Array<{ id?: string; text?: string; correct_answer?: boolean }>).map((s, i) => ({
-            id: String(s.id ?? `s${i + 1}`),
-            text: String(s.text ?? ''),
-            correct: Boolean(s.correct_answer),
-          }))
-        : undefined;
-
-    const blanks = Array.isArray(raw.blanks)
-      ? (raw.blanks as Array<{ id?: string; correctWord?: string }>).map((b, i) => ({
-          id: String(b.id ?? `b${i + 1}`),
-          correctWord: String(b.correctWord ?? ''),
-        }))
-      : qType === 'drag_drop' &&
-          raw.correct_answer &&
-          typeof raw.correct_answer === 'object' &&
-          !Array.isArray(raw.correct_answer)
-        ? Object.entries(raw.correct_answer as Record<string, unknown>).map(([k, v]) => ({
-            id: k,
-            correctWord: String(v ?? ''),
-          }))
-        : undefined;
-
-    const wordBank = Array.isArray(raw.wordBank)
-      ? raw.wordBank.map(String)
-      : Array.isArray(raw.drag_pool)
-        ? raw.drag_pool.map(String)
-        : undefined;
-
-    let correctAnswer: TsaBankQuestion['correctAnswer'] = '';
-    if (qType === 'single_choice') {
-      correctAnswer = String(raw.correctOption ?? raw.correct_answer ?? 'A');
-    } else if (qType === 'multi_choice') {
-      correctAnswer = Array.isArray(raw.correctAnswers)
-        ? raw.correctAnswers.map(String)
-        : Array.isArray(raw.correct_answer)
-          ? raw.correct_answer.map(String)
-          : [];
-    } else if (qType === 'true_false') {
-      const map: Record<string, boolean> = {};
-      for (const s of statements || []) map[s.id] = s.correct;
-      correctAnswer = map;
-    } else if (qType === 'drag_drop') {
-      const map: Record<string, string> = {};
-      for (const b of blanks || []) map[b.id] = b.correctWord;
-      correctAnswer = map;
-    } else {
-      correctAnswer = Array.isArray(raw.accepted_answers) && raw.accepted_answers.length > 0
-        ? String(raw.accepted_answers[0])
-        : Array.isArray(raw.correctAnswers) && raw.correctAnswers.length > 0
-          ? String(raw.correctAnswers[0])
-          : String(raw.correct_answer ?? '');
+    if (raw.passageId && passageMap?.has(String(raw.passageId))) {
+      const pInfo = passageMap.get(String(raw.passageId))!;
+      group_id = pInfo.code;
+      group_title = pInfo.passage.title;
+      group_content = pInfo.passage.content;
+      group_images = pInfo.passage.images;
     }
 
-    const acceptedAnswers = Array.isArray(raw.acceptedAnswers)
-      ? raw.acceptedAnswers.map(String)
-      : Array.isArray(raw.accepted_answers)
-        ? raw.accepted_answers.map(String)
-        : Array.isArray(raw.correctAnswers)
-          ? raw.correctAnswers.map(String)
-          : typeof correctAnswer === 'string' && correctAnswer
-            ? [correctAnswer]
-            : undefined;
+    let correctAnswer = (raw.correctAnswer ?? raw.correctOption ?? raw.correctAnswers) as TsaBankQuestion['correctAnswer'];
+    if (correctAnswer === undefined || correctAnswer === null || correctAnswer === '') {
+      if (qType === 'Chon_nhieu_dap_an' && Array.isArray(raw.correctAnswers)) {
+        correctAnswer = raw.correctAnswers as string[];
+      } else if (qType === 'Dien_dap_an_ngan' && Array.isArray(raw.correctAnswers) && raw.correctAnswers.length > 0) {
+        correctAnswer = String(raw.correctAnswers[0]);
+      } else if (qType === 'Dung_Sai_4_y' && Array.isArray(raw.statements)) {
+        const hasAll = (raw.statements as Array<{ correct?: boolean | null }>).every(
+          (s) => typeof s.correct === 'boolean'
+        );
+        if (hasAll) {
+          const map: Record<string, boolean> = {};
+          for (const st of raw.statements as Array<{ id: string; correct: boolean }>) {
+            map[st.id] = Boolean(st.correct);
+          }
+          correctAnswer = map;
+        } else {
+          correctAnswer = MISSING_ANSWER_PLACEHOLDER;
+        }
+      } else if (qType === 'Keo_tha' && Array.isArray(raw.blanks)) {
+        const hasAll = (raw.blanks as Array<{ correctWord?: string }>).every((b) => Boolean(b.correctWord));
+        if (hasAll) {
+          const map: Record<string, string> = {};
+          for (const b of raw.blanks as Array<{ id: string; correctWord: string }>) {
+            map[b.id] = b.correctWord;
+          }
+          correctAnswer = map;
+        } else {
+          correctAnswer = MISSING_ANSWER_PLACEHOLDER;
+        }
+      } else {
+        correctAnswer = MISSING_ANSWER_PLACEHOLDER;
+      }
+    }
 
-    const cleanPrompt =
-      qType === 'drag_drop'
-        ? prompt.replace(/(?<!\[)\[(blank_[a-zA-Z0-9_-]+|b\d+)\](?!\])/g, '[[$1]]')
-        : prompt;
-
-    added.push({
+    const item: TsaBankQuestion = {
       id,
+      section,
       topic,
-      difficulty,
+      difficulty: diff,
       question_type: qType,
-      prompt: cleanPrompt,
-      ...(Array.isArray(raw.images) && raw.images.length > 0 ? { images: raw.images.map(String) } : {}),
-      ...(Array.isArray(raw.options) ? { options: raw.options as { id: string; text: string }[] } : {}),
-      ...(statements ? { statements } : {}),
-      ...(wordBank ? { wordBank } : {}),
-      ...(blanks ? { blanks } : {}),
+      group_id,
+      group_title,
+      group_content,
+      group_images,
+      prompt: prompt.replace(/\[Mức\s*[123]\]\s*/gi, '').trim(),
+      images: Array.isArray(raw.images) ? (raw.images as string[]) : undefined,
+      options: Array.isArray(raw.options) ? (raw.options as { id: string; text: string }[]) : undefined,
+      statements: Array.isArray(raw.statements)
+        ? (raw.statements as { id: string; text: string; correct: boolean | null }[])
+        : undefined,
+      wordBank: Array.isArray(raw.wordBank) ? (raw.wordBank as string[]) : undefined,
+      blanks: Array.isArray(raw.blanks) ? (raw.blanks as { id: string; correctWord: string }[]) : undefined,
       correctAnswer,
-      ...(acceptedAnswers ? { acceptedAnswers } : {}),
-      roundingNote: String(raw.roundingNote ?? '') || extractRoundingOrTrapNote(cleanPrompt, qType),
-      ...(raw.explanation ? { explanation: String(raw.explanation) } : {}),
-      sourceExam: String(raw.sourceExam ?? sourceLabel),
-    });
+      acceptedAnswers: Array.isArray(raw.acceptedAnswers)
+        ? (raw.acceptedAnswers as string[])
+        : Array.isArray(raw.correctAnswers)
+        ? (raw.correctAnswers as string[])
+        : undefined,
+      roundingNote: extractRoundingNote(prompt, qType, raw.roundingNote ? String(raw.roundingNote) : undefined),
+      explanation: raw.explanation ? String(raw.explanation) : undefined,
+      sourceExam: raw.sourceExam ? String(raw.sourceExam) : sourceLabel,
+    };
+    added.push(item);
+  };
+
+  let parsed: unknown = input;
+  if (typeof input === 'string') {
+    const trimmed = input.trim();
+    if (trimmed.startsWith('{') || trimmed.startsWith('[')) {
+      try {
+        parsed = JSON.parse(trimmed);
+      } catch {
+        parsed = input;
+      }
+    }
   }
 
-  return {
-    added,
-    bank: [...existingBank, ...added],
-  };
+  if (Array.isArray(parsed)) {
+    for (const item of parsed) {
+      if (item && typeof item === 'object') {
+        pushNormalized(item as Record<string, unknown>);
+      }
+    }
+  } else if (parsed && typeof parsed === 'object') {
+    const obj = parsed as Partial<Exam> & { questions?: Question[]; passages?: Passage[] };
+    if (Array.isArray(obj.questions)) {
+      let dlIdx = 1;
+      let khIdx = 1;
+      const passageMap = new Map<string, { code: string; passage: Passage }>();
+      for (const p of obj.passages || []) {
+        const secHint = normalizeSection(p.section, `${p.title} ${p.content}`);
+        const code =
+          secHint === 'DOC_HIEU'
+            ? buildGroupCode('DOC_HIEU', dlIdx++, p.title)
+            : buildGroupCode('KHOA_HOC', khIdx++, p.title);
+        passageMap.set(p.id, { code, passage: p });
+      }
+      for (const q of obj.questions) {
+        if (q && typeof q === 'object') {
+          const secCode = normalizeSection(q.section, q.prompt);
+          pushNormalized(
+            {
+              ...(q as unknown as Record<string, unknown>),
+              section: secCode,
+              sourceExam: obj.title || sourceLabel,
+            },
+            passageMap
+          );
+        }
+      }
+    } else {
+      pushNormalized(obj as unknown as Record<string, unknown>);
+    }
+  } else if (typeof parsed === 'string') {
+    const blocks = parsed
+      .split(/\n(?=(?:Câu\s+\d+\s*[.:]|Q\d+[.:]|\[\s*Mức\s*[123]\s*\]))/gi)
+      .map((b) => b.trim())
+      .filter(Boolean);
+
+    for (const block of blocks) {
+      const cleaned = block.replace(/^(?:Câu\s+\d+\s*[.:]\s*|Q\d+[.:]\s*)/i, '').trim();
+      if (!cleaned) continue;
+
+      const optRegex = /(?:^|\n)\s*([A-D])\.\s+([^\n]+)/g;
+      const options: { id: string; text: string }[] = [];
+      let m: RegExpExecArray | null;
+      while ((m = optRegex.exec(cleaned)) !== null) {
+        options.push({ id: m[1], text: m[2].trim() });
+      }
+
+      const tfRegex = /(?:^|\n)\s*([a-d])[.)]\s+([^\n]+)/g;
+      const statements: { id: string; text: string; correct: boolean | null }[] = [];
+      if (options.length === 0) {
+        let tm: RegExpExecArray | null;
+        while ((tm = tfRegex.exec(cleaned)) !== null) {
+          statements.push({ id: tm[1], text: tm[2].trim(), correct: null });
+        }
+      }
+
+      const ansMatch = cleaned.match(/(?:Đáp án|Answer|ĐA)\s*[:\-]\s*([^\n]+)/i);
+      const ansText = ansMatch ? ansMatch[1].trim() : MISSING_ANSWER_PLACEHOLDER;
+
+      const promptOnly = cleaned
+        .replace(/(?:^|\n)\s*[A-D]\.\s+[^\n]+/g, '')
+        .replace(/(?:^|\n)\s*[a-d][.)]\s+[^\n]+/g, '')
+        .replace(/(?:Đáp án|Answer|ĐA)\s*[:\-]\s*[^\n]+/gi, '')
+        .trim();
+
+      const qType =
+        options.length >= 2
+          ? 'single_choice'
+          : statements.length >= 2
+          ? 'true_false'
+          : /\[\[blank_\d+\]\]|\[blank_\d+\]/i.test(promptOnly)
+          ? 'drag_drop'
+          : 'short_answer';
+
+      pushNormalized({
+        prompt: promptOnly || cleaned,
+        question_type: qType,
+        options: options.length >= 2 ? options : undefined,
+        statements: statements.length >= 2 ? statements : undefined,
+        correctAnswer: ansText,
+      });
+    }
+  }
+
+  return { bank: [...existingBank, ...added], added };
 }
 
-function shuffle<T>(arr: T[]): T[] {
+function shuffleArray<T>(arr: T[]): T[] {
   const copy = [...arr];
   for (let i = copy.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -438,249 +487,313 @@ function shuffle<T>(arr: T[]): T[] {
   return copy;
 }
 
-function allocateCounts(total: number, weights: number[]): number[] {
-  const raw = weights.map((w) => w * total);
-  const floors = raw.map((x) => Math.floor(x));
-  let rem = total - floors.reduce((a, b) => a + b, 0);
-  const remainders = raw.map((x, idx) => ({ idx, frac: x - floors[idx] })).sort((a, b) => b.frac - a.frac);
-  for (let i = 0; i < remainders.length && rem > 0; i++) {
-    floors[remainders[i].idx]++;
-    rem--;
-  }
-  return floors;
-}
-
 /**
- * [CHỨC NĂNG 2] Trộn đề ngẫu nhiên chuẩn Ma trận TSA (mặc định 40 câu / 60 phút)
+ * CHỨC NĂNG 2: TRỘN ĐỀ NGẪU NHIÊN CHUẨN MA TRẬN TSA (Toán 40 / Đọc hiểu 20 / Khoa học 40 / Full 100)
+ * Giữ nguyên cụm ngữ liệu (group_id) cho Đọc hiểu & Khoa học.
  */
 export function generateMatrixExam(
   bank: TsaBankQuestion[],
-  requestedCount = 40
+  mode: MatrixExamResult['mode'] = 'TOAN_40'
 ): MatrixExamResult {
-  const total = Math.max(1, Math.min(requestedCount, bank.length));
-  // Standard TSA weights: GT 40% (16/40), THXS 22.5% (9/40), HH 22.5% (9/40), DS 15% (6/40)
-  const topicCounts = allocateCounts(total, [0.4, 0.225, 0.225, 0.15]);
-  // Difficulty weights: M1 25% (10/40), M2 45% (18/40), M3 30% (12/40)
-  const diffCounts = allocateCounts(total, [0.25, 0.45, 0.3]);
-
-  // Build 4x3 target matrix matching both topic & difficulty totals
-  const targetMatrix: Record<TsaMathTopic, Record<TsaMathDifficulty, number>> = {
-    GT: { M1: 0, M2: 0, M3: 0 },
-    THXS: { M1: 0, M2: 0, M3: 0 },
-    HH: { M1: 0, M2: 0, M3: 0 },
-    DS: { M1: 0, M2: 0, M3: 0 },
-  };
-  const diffRem = [...diffCounts];
-  TOPICS.forEach((t, tIdx) => {
-    const rowAlloc = allocateCounts(topicCounts[tIdx], [0.25, 0.45, 0.3]);
-    DIFFICULTIES.forEach((d, dIdx) => {
-      targetMatrix[t][d] = rowAlloc[dIdx];
-      diffRem[dIdx] -= rowAlloc[dIdx];
-    });
-  });
-
   const usedIds = new Set<number>();
-  const shuffledBank = shuffle(bank);
-  const selectedByCell: Record<TsaMathTopic, Record<TsaMathDifficulty, TsaBankQuestion[]>> = {
-    GT: { M1: [], M2: [], M3: [] },
-    THXS: { M1: [], M2: [], M3: [] },
-    HH: { M1: [], M2: [], M3: [] },
-    DS: { M1: [], M2: [], M3: [] },
-  };
-  const shortageNotes: string[] = [];
+  const selected: TsaBankQuestion[] = [];
+  const matrix: MatrixSlotSummary[] = [];
+  const notes: string[] = [];
 
-  const takeFromPool = (predicate: (q: TsaBankQuestion) => boolean, need: number): TsaBankQuestion[] => {
-    const picked: TsaBankQuestion[] = [];
-    for (const q of shuffledBank) {
-      if (picked.length >= need) break;
-      if (usedIds.has(q.id)) continue;
-      if (predicate(q)) {
-        usedIds.add(q.id);
-        picked.push(q);
+  const pickMathSection = (targetCount: number) => {
+    const mathPool = bank.filter((q) => q.section === 'TOAN');
+    const topicTargets: Record<TsaToanTopic, number> = {
+      Giai_tich_Ham_so: Math.round(targetCount * 0.38),
+      To_hop_Xac_suat_Thong_ke: Math.round(targetCount * 0.23),
+      Hinh_hoc_Oxyz: Math.round(targetCount * 0.24),
+      Dai_so_Day_so_So_hoc: 0,
+    };
+    topicTargets.Dai_so_Day_so_So_hoc = Math.max(
+      0,
+      targetCount - topicTargets.Giai_tich_Ham_so - topicTargets.To_hop_Xac_suat_Thong_ke - topicTargets.Hinh_hoc_Oxyz
+    );
+
+    const diffRatios: Record<TsaDifficulty, number> = { M1: 0.25, M2: 0.45, M3: 0.3 };
+
+    for (const topic of TOAN_TOPICS) {
+      const tCount = topicTargets[topic];
+      const m1 = Math.round(tCount * diffRatios.M1);
+      const m2 = Math.round(tCount * diffRatios.M2);
+      const m3 = Math.max(0, tCount - m1 - m2);
+      const perDiff: Record<TsaDifficulty, number> = { M1: m1, M2: m2, M3: m3 };
+
+      for (const diff of ['M1', 'M2', 'M3'] as TsaDifficulty[]) {
+        const needed = perDiff[diff];
+        if (needed === 0) continue;
+        const picked: TsaBankQuestion[] = [];
+        let fb: string | undefined;
+
+        const exact = shuffleArray(
+          mathPool.filter((q) => !usedIds.has(q.id) && q.topic === topic && q.difficulty === diff)
+        );
+        for (const q of exact) {
+          if (picked.length >= needed) break;
+          usedIds.add(q.id);
+          picked.push(q);
+        }
+
+        if (picked.length < needed) {
+          const sameTopic = shuffleArray(
+            mathPool.filter((q) => !usedIds.has(q.id) && q.topic === topic)
+          );
+          for (const q of sameTopic) {
+            if (picked.length >= needed) break;
+            usedIds.add(q.id);
+            picked.push(q);
+          }
+          if (picked.length > 0 && exact.length < needed) {
+            fb = `Thiếu ${topic}/${diff}, đã bù cùng chuyên đề.`;
+          }
+        }
+
+        if (picked.length < needed) {
+          const anyMath = shuffleArray(mathPool.filter((q) => !usedIds.has(q.id)));
+          for (const q of anyMath) {
+            if (picked.length >= needed) break;
+            usedIds.add(q.id);
+            picked.push(q);
+          }
+          fb = `Kho thiếu ${topic}/${diff} (${exact.length}/${needed}), đã bù từ chuyên đề Toán khác.`;
+        }
+
+        if (fb) notes.push(fb);
+        selected.push(...picked);
+        matrix.push({
+          topic,
+          difficulty: diff,
+          target: needed,
+          actual: picked.length,
+          ids: picked.map((q) => q.id),
+          fallbackNote: fb,
+        });
       }
     }
-    return picked;
   };
 
-  // Pass 1: exact (topic, difficulty) matches
-  for (const t of TOPICS) {
-    for (const d of DIFFICULTIES) {
-      const target = targetMatrix[t][d];
-      if (target <= 0) continue;
-      const exact = takeFromPool((q) => q.topic === t && q.difficulty === d, target);
-      selectedByCell[t][d].push(...exact);
+  const pickClusteredSection = (section: 'DOC_HIEU' | 'KHOA_HOC', targetCount: number) => {
+    const pool = bank.filter((q) => q.section === section && !usedIds.has(q.id));
+    const clusters = new Map<string, TsaBankQuestion[]>();
+    const singles: TsaBankQuestion[] = [];
+
+    for (const q of pool) {
+      if (q.group_id) {
+        const list = clusters.get(q.group_id) || [];
+        list.push(q);
+        clusters.set(q.group_id, list);
+      } else {
+        singles.push(q);
+      }
     }
+
+    let count = 0;
+    for (const [, groupQs] of shuffleArray(Array.from(clusters.entries()))) {
+      if (count >= targetCount) break;
+      if (count + groupQs.length <= targetCount + 2) {
+        for (const q of groupQs) {
+          if (count >= targetCount) break;
+          usedIds.add(q.id);
+          selected.push(q);
+          count++;
+        }
+      }
+    }
+    for (const q of shuffleArray(singles)) {
+      if (count >= targetCount) break;
+      usedIds.add(q.id);
+      selected.push(q);
+      count++;
+    }
+    if (count < targetCount) {
+      notes.push(`Kho ${section} hiện có ${count}/${targetCount} câu.`);
+    }
+  };
+
+  if (mode === 'TOAN_40') {
+    pickMathSection(40);
+  } else if (mode === 'DOC_HIEU_20') {
+    pickClusteredSection('DOC_HIEU', 20);
+  } else if (mode === 'KHOA_HOC_40') {
+    pickClusteredSection('KHOA_HOC', 40);
+  } else {
+    pickMathSection(40);
+    pickClusteredSection('DOC_HIEU', 20);
+    pickClusteredSection('KHOA_HOC', 40);
   }
 
-  // Pass 2: compensate shortages from nearest difficulty in same topic, then same difficulty, then any remaining
-  for (const t of TOPICS) {
-    for (const d of DIFFICULTIES) {
-      const target = targetMatrix[t][d];
-      const missing = target - selectedByCell[t][d].length;
-      if (missing <= 0) continue;
-
-      const adjDiffs = d === 'M1' ? ['M2', 'M3'] : d === 'M2' ? ['M1', 'M3'] : ['M2', 'M1'];
-      let compensated = 0;
-
-      // Same topic, adjacent difficulty
-      for (const ad of adjDiffs) {
-        if (compensated >= missing) break;
-        const extra = takeFromPool((q) => q.topic === t && q.difficulty === ad, missing - compensated);
-        selectedByCell[t][d].push(...extra);
-        compensated += extra.length;
-      }
-
-      // Any topic, same difficulty
-      if (compensated < missing) {
-        const extra = takeFromPool((q) => q.difficulty === d, missing - compensated);
-        selectedByCell[t][d].push(...extra);
-        compensated += extra.length;
-      }
-
-      // Any remaining question in bank
-      if (compensated < missing) {
-        const extra = takeFromPool(() => true, missing - compensated);
-        selectedByCell[t][d].push(...extra);
-        compensated += extra.length;
-      }
-
-      shortageNotes.push(
-        `Ô [${t} - ${d}] thiếu ${missing} câu so với ma trận chuẩn (${target} câu) -> đã tự động bù ${compensated} câu từ nhóm gần nhất.`
-      );
-    }
-  }
-
-  const matrixCells: MatrixCellInfo[] = [];
-  const allSelected: TsaBankQuestion[] = [];
-  const topicTotals: Record<TsaMathTopic, { target: number; actual: number }> = {
-    GT: { target: topicCounts[0], actual: 0 },
-    THXS: { target: topicCounts[1], actual: 0 },
-    HH: { target: topicCounts[2], actual: 0 },
-    DS: { target: topicCounts[3], actual: 0 },
+  return {
+    mode,
+    questions: selected,
+    matrix,
+    notes,
+    generatedAt: new Date().toISOString(),
   };
-  const difficultyTotals: Record<TsaMathDifficulty, { target: number; actual: number }> = {
-    M1: { target: diffCounts[0], actual: 0 },
-    M2: { target: diffCounts[1], actual: 0 },
-    M3: { target: diffCounts[2], actual: 0 },
-  };
+}
 
-  TOPICS.forEach((t) => {
-    DIFFICULTIES.forEach((d) => {
-      const list = selectedByCell[t][d];
-      matrixCells.push({
-        topic: t,
-        difficulty: d,
-        targetCount: targetMatrix[t][d],
-        actualCount: list.length,
-        selectedIds: list.map((q) => q.id),
-      });
-      for (const q of list) {
-        allSelected.push(q);
-        topicTotals[q.topic].actual++;
-        difficultyTotals[q.difficulty].actual++;
-      }
-    });
-  });
+/** Convert MatrixExamResult into standard TSA Exam object ready for Supabase publish. */
+export function convertMatrixResultToExam(result: MatrixExamResult, title?: string): Exam {
+  const examId = `tsa-bank-${Date.now()}`;
+  const sections: ExamSection[] = [];
+  const passages: Passage[] = [];
+  const questions: Question[] = [];
+  const passageSeen = new Set<string>();
 
-  // Order final questions smoothly from M1 -> M2 -> M3 (or shuffled within difficulty tiers)
-  const orderedQuestions = [
-    ...shuffle(allSelected.filter((q) => q.difficulty === 'M1')),
-    ...shuffle(allSelected.filter((q) => q.difficulty === 'M2')),
-    ...shuffle(allSelected.filter((q) => q.difficulty === 'M3')),
+  const secDefs: { sec: TsaSection; id: string; title: string; duration_minutes: number }[] = [
+    { sec: 'TOAN', id: 'sec-toan', title: 'Phần 1: Tư duy Toán học', duration_minutes: 60 },
+    { sec: 'DOC_HIEU', id: 'sec-doc-hieu', title: 'Phần 2: Tư duy Đọc hiểu', duration_minutes: 30 },
+    {
+      sec: 'KHOA_HOC',
+      id: 'sec-khoa-hoc',
+      title: 'Phần 3: Tư duy Khoa học / Giải quyết vấn đề',
+      duration_minutes: 60,
+    },
   ];
 
-  const quickAnswerKey = orderedQuestions.map((q, idx) => ({
-    order: idx + 1,
-    id: q.id,
-    topic: q.topic,
-    difficulty: q.difficulty,
-    question_type: q.question_type,
-    answerText: formatCorrectAnswerText(q),
-  }));
+  for (const def of secDefs) {
+    const qs = result.questions.filter((q) => q.section === def.sec);
+    if (qs.length === 0) continue;
+    sections.push({
+      id: def.id,
+      title: def.title,
+      duration_minutes: def.duration_minutes,
+    });
+
+    for (const bq of qs) {
+      let passageId: string | undefined;
+      if (bq.group_id && bq.group_content) {
+        passageId = `p-${bq.group_id}`;
+        if (!passageSeen.has(passageId)) {
+          passageSeen.add(passageId);
+          passages.push({
+            id: passageId,
+            title: bq.group_title || bq.group_id,
+            section: def.title,
+            sectionId: def.id,
+            content: bq.group_content,
+            images: bq.group_images,
+          });
+        }
+      }
+
+      const qType = toAppQuestionType(bq.question_type);
+      questions.push({
+        id: `q-${bq.id}`,
+        type: qType,
+        section: def.title,
+        sectionId: def.id,
+        passageId,
+        prompt: `[ID: ${bq.id}] [${bq.difficulty}] ${bq.prompt}`,
+        images: bq.images,
+        options: bq.options,
+        correctOption:
+          qType === 'single_choice' && typeof bq.correctAnswer === 'string'
+            ? bq.correctAnswer
+            : undefined,
+        statements: bq.statements?.map((s) => ({
+          id: s.id,
+          text: s.text,
+          correct: Boolean(s.correct),
+        })),
+        wordBank: bq.wordBank,
+        blanks: bq.blanks,
+        correctAnswers:
+          qType === 'short_answer'
+            ? bq.acceptedAnswers && bq.acceptedAnswers.length > 0
+              ? bq.acceptedAnswers
+              : typeof bq.correctAnswer === 'string'
+              ? [bq.correctAnswer]
+              : undefined
+            : qType === 'multiple_choice_multi' && Array.isArray(bq.correctAnswer)
+            ? bq.correctAnswer
+            : undefined,
+        explanation: bq.explanation,
+      });
+    }
+  }
+
+  const totalDuration = sections.reduce((acc, s) => acc + s.duration_minutes, 0);
 
   return {
-    totalQuestions: orderedQuestions.length,
-    generatedAt: new Date().toISOString(),
-    matrixCells,
-    topicTotals,
-    difficultyTotals,
-    shortageNotes,
-    questions: orderedQuestions,
-    quickAnswerKey,
-  };
-}
-
-/**
- * Convert a generated MatrixExamResult into a standard Exam payload ready for Supabase / HomePage.
- */
-export function convertMatrixResultToExam(
-  result: MatrixExamResult,
-  title = `Đề trộn Ma trận Tư duy Toán học TSA (${result.totalQuestions} câu)`
-): Omit<Exam, 'id' | 'created_at'> {
-  const questions: Question[] = result.questions.map((q, idx) => {
-    const type: QuestionType =
-      q.question_type === 'multi_choice' ? 'multiple_choice_multi' : q.question_type;
-    return {
-      id: `tsa_mix_${q.id}_${idx + 1}`,
-      type,
-      section: 'Phần 1: Tư duy Toán học',
-      sectionId: 'MATH_THINKING',
-      prompt: `[ID: ${q.id}] ${q.prompt}`,
-      ...(q.images ? { images: q.images } : {}),
-      ...(q.options ? { options: q.options } : {}),
-      ...(type === 'single_choice' ? { correctOption: String(q.correctAnswer) } : {}),
-      ...(q.statements ? { statements: q.statements } : {}),
-      ...(q.wordBank ? { wordBank: q.wordBank } : {}),
-      ...(q.blanks ? { blanks: q.blanks } : {}),
-      ...(type === 'short_answer' || type === 'multiple_choice_multi'
-        ? {
-            correctAnswers:
-              q.acceptedAnswers ??
-              (Array.isArray(q.correctAnswer)
-                ? q.correctAnswer.map(String)
-                : [String(q.correctAnswer)]),
-          }
-        : {}),
-      explanation: [q.explanation, q.roundingNote].filter(Boolean).join(' '),
-    };
-  });
-
-  return {
-    title,
-    description: `Đề trộn tự động chuẩn Ma trận TSA (${result.totalQuestions} câu · 60 phút · Thang IRT / All-or-Nothing)`,
+    id: examId,
+    title:
+      title ||
+      `Đề trộn TSA (${result.questions.length} câu) — ${new Date().toLocaleDateString('vi-VN')}`,
+    description:
+      'Trộn từ Ngân hàng đề TSA chuẩn hóa (ID 6 chữ số, phân bổ ma trận & quy tắc All-or-Nothing).',
     exam_type: 'TSA',
-    section: 'Tư duy Toán học',
-    duration_minutes: 60,
-    sections: [
-      {
-        id: 'MATH_THINKING',
-        title: 'Phần 1: Tư duy Toán học',
-        duration_minutes: 60,
-        max_score: 40,
-      },
-    ],
-    passages: [],
+    duration_minutes: totalDuration || 60,
+    sections,
+    passages,
     questions,
+    created_at: new Date().toISOString(),
   };
 }
 
 /**
- * [CHỨC NĂNG 3] Tra cứu câu hỏi bằng 1 hoặc nhiều mã ID 6 chữ số
+ * CHỨC NĂNG 3: TRA CỨU CÂU HỎI BẰNG ID 6 CHỮ SỐ
  */
 export function lookupQuestionsByIds(
   bank: TsaBankQuestion[],
   query: string
-): { found: TsaBankQuestion[]; notFoundIds: number[]; parsedIds: number[] } {
+): { found: TsaBankQuestion[]; notFound: number[] } {
   const matches = query.match(/\b\d{6}\b/g) || [];
-  const parsedIds = Array.from(new Set(matches.map(Number)));
+  const requestedIds = Array.from(new Set(matches.map((m) => Number(m))));
   const byId = new Map(bank.map((q) => [q.id, q]));
-
   const found: TsaBankQuestion[] = [];
-  const notFoundIds: number[] = [];
-  for (const id of parsedIds) {
-    const q = byId.get(id);
-    if (q) found.push(q);
-    else notFoundIds.push(id);
+  const notFound: number[] = [];
+
+  for (const id of requestedIds) {
+    const hit = byId.get(id);
+    if (hit) found.push(hit);
+    else notFound.push(id);
   }
-  return { found, notFoundIds, parsedIds };
+  return { found, notFound };
+}
+
+/** Format answer concisely for table/export display */
+export function formatBankAnswer(q: TsaBankQuestion): string {
+  if (q.correctAnswer === MISSING_ANSWER_PLACEHOLDER) return MISSING_ANSWER_PLACEHOLDER;
+  if (typeof q.correctAnswer === 'string') return q.correctAnswer || MISSING_ANSWER_PLACEHOLDER;
+  if (Array.isArray(q.correctAnswer)) return q.correctAnswer.join(', ') || MISSING_ANSWER_PLACEHOLDER;
+  if (q.correctAnswer && typeof q.correctAnswer === 'object') {
+    const entries = Object.entries(q.correctAnswer);
+    if (entries.length === 0) return MISSING_ANSWER_PLACEHOLDER;
+    return entries
+      .map(([k, v]) => `${k}: ${typeof v === 'boolean' ? (v ? 'Đúng' : 'Sai') : v}`)
+      .join('; ');
+  }
+  return MISSING_ANSWER_PLACEHOLDER;
+}
+
+/** Export exact requested pipe-delimited Markdown table + summary count */
+export function formatBankAsStandardExport(questions: TsaBankQuestion[]): string {
+  const header =
+    'ID (6 số) | Phần | Dạng | Độ khó | Loại câu | Cụm ngữ liệu | Nội dung | Đáp án | Lưu ý định dạng/bẫy | Lời giải\n' +
+    '---|---|---|---|---|---|---|---|---|---';
+
+  const clean = (s?: string) => (s || '—').replace(/\r?\n/g, ' <br> ').replace(/\|/g, '\\|').trim();
+  const rows = questions.map((q) =>
+    [
+      q.id,
+      q.section,
+      q.topic,
+      q.difficulty,
+      q.question_type,
+      q.group_id || '—',
+      clean(q.prompt),
+      clean(formatBankAnswer(q)),
+      clean(q.roundingNote),
+      clean(q.explanation),
+    ].join(' | ')
+  );
+
+  const toan = questions.filter((q) => q.section === 'TOAN').length;
+  const doc = questions.filter((q) => q.section === 'DOC_HIEU').length;
+  const kh = questions.filter((q) => q.section === 'KHOA_HOC').length;
+
+  return `${header}\n${rows.join('\n')}\n\nTổng số câu đã nạp vào kho: ${questions.length} câu (Toán: ${toan}, Đọc hiểu: ${doc}, Khoa học: ${kh})`;
 }

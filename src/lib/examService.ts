@@ -168,7 +168,7 @@ export async function fetchExams(): Promise<{
     const seenIds = new Set<string>();
     const seenTitles = new Set<string>();
     const combined: Exam[] = [];
-    for (const ex of [...localExams, ...remote]) {
+    for (const ex of [...remote, ...localExams]) {
       if (hiddenIds.has(ex.id)) continue;
       const normTitle = ex.title.trim().toLowerCase();
       if (seenIds.has(ex.id) || seenTitles.has(normTitle)) continue;
@@ -509,7 +509,10 @@ export async function deleteExam(examId: string): Promise<{
   errorMessage?: string;
 }> {
   try {
-    if (examId === TSA_SAMPLE_EXAM_2026.id || examId === SAMPLE_EXAM.id) {
+    const isUuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(
+      examId
+    );
+    if (!isUuid) {
       hideExamIdLocally(examId);
     }
 
@@ -524,15 +527,13 @@ export async function deleteExam(examId: string): Promise<{
       // ignore on static hosting (e.g. Vercel)
     }
 
-    const isUuid = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(
-      examId
-    );
     if (isUuid) {
       const { error } = await supabase.from('exams').delete().eq('id', examId);
       if (error) {
         console.error('[deleteExam] Supabase error:', error);
         return { ok: false, errorMessage: error.message };
       }
+      hideExamIdLocally(examId);
     }
     return { ok: true };
   } catch (err) {

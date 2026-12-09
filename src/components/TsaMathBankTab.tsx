@@ -1,34 +1,38 @@
-import {
-  AlertTriangle,
-  CheckCircle2,
-  Database,
-  Download,
-  FilePlus2,
-  Search,
-  Shuffle,
-  Sparkles,
-  Trash2,
-  Upload,
-} from 'lucide-react';
 import React, { useEffect, useState } from 'react';
+import {
+  Database,
+  PlusCircle,
+  Shuffle,
+  Search,
+  Download,
+  UploadCloud,
+  Trash2,
+  CheckCircle2,
+  AlertTriangle,
+  Sparkles,
+  FileText,
+  Layers,
+} from 'lucide-react';
+import { MathText } from './MathText';
 import { TSA_SAMPLE_EXAM_2026 } from '../data/tsaSampleExam2026';
 import { upsertExam } from '../lib/examService';
+import type { Exam } from '../types/exam';
 import {
+  type MatrixExamResult,
+  type TsaBankQuestion,
+  type TsaDifficulty,
+  type TsaSection,
+  TSA_DIFFICULTY_LABELS,
+  TSA_QTYPE_LABELS,
+  TSA_SECTION_LABELS,
+  TSA_TOPIC_LABELS,
   convertMatrixResultToExam,
-  formatCorrectAnswerText,
+  formatBankAnswer,
+  formatBankAsStandardExport,
   generateMatrixExam,
   importQuestionsToBank,
   lookupQuestionsByIds,
-  TSA_DIFFICULTY_LABELS,
-  TSA_TOPIC_LABELS,
-  TSA_TYPE_LABELS,
-  type MatrixExamResult,
-  type TsaBankQuestion,
-  type TsaMathDifficulty,
-  type TsaMathTopic,
 } from '../lib/tsaMathBank';
-import type { Exam } from '../types/exam';
-import { MathText } from './MathText';
 
 const BANK_STORAGE_KEY = 'parabol_tsa_math_bank_v1';
 
@@ -41,12 +45,13 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
   repoExams,
   onExamPublished,
 }) => {
+  const [subTab, setSubTab] = useState<'import' | 'mix' | 'lookup'>('import');
   const [bank, setBank] = useState<TsaBankQuestion[]>(() => {
     try {
-      const saved = localStorage.getItem(BANK_STORAGE_KEY);
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+      const raw = localStorage.getItem(BANK_STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) return parsed;
       }
     } catch {
       // ignore
@@ -56,7 +61,8 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
 
   const [rawImportText, setRawImportText] = useState('');
   const [sourceLabel, setSourceLabel] = useState('Đề nhập mới');
-  const [mixCount, setMixCount] = useState(40);
+  const [lastImported, setLastImported] = useState<TsaBankQuestion[]>([]);
+  const [mixMode, setMixMode] = useState<MatrixExamResult['mode']>('FULL_100');
   const [mixResult, setMixResult] = useState<MatrixExamResult | null>(null);
   const [lookupQuery, setLookupQuery] = useState('');
   const [lookupResult, setLookupResult] = useState<ReturnType<typeof lookupQuestionsByIds> | null>(
@@ -74,7 +80,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
     }
   }, [bank]);
 
-  // Auto-seed & merge pre-built TSA Math Bank (/tsa-math-bank.json) + fallback sample/SHIBA
+  // Auto-seed & merge pre-built TSA Bank (/tsa-math-bank.json) + fallback sample/SHIBA
   useEffect(() => {
     let cancelled = false;
     const syncInitial = async () => {
@@ -83,20 +89,19 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
         const res = await fetch('/tsa-math-bank.json', { cache: 'no-store' });
         if (res.ok) {
           const data = await res.json();
-          if (Array.isArray(data)) {
-            prebuilt = data as TsaBankQuestion[];
-          }
+          if (Array.isArray(data)) prebuilt = data as TsaBankQuestion[];
         }
       } catch {
         // ignore
       }
 
-      if (prebuilt.length > 0) {
-        if (cancelled) return;
+      if (prebuilt.length > 0 && !cancelled) {
         setBank((prev) => {
           if (prev.length === 0) return prebuilt;
           const existingIds = new Set(prev.map((q) => q.id));
-          const existingKeys = new Set(prev.map((q) => `${q.sourceExam || ''}::${q.prompt.slice(0, 120)}`));
+          const existingKeys = new Set(
+            prev.map((q) => `${q.sourceExam || ''}::${q.prompt.slice(0, 120)}`)
+          );
           const additions: TsaBankQuestion[] = [];
           for (const q of prebuilt) {
             const key = `${q.sourceExam || ''}::${q.prompt.slice(0, 120)}`;
@@ -111,11 +116,21 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
         return;
       }
 
-      // Fallback seed only if bank is empty and /tsa-math-bank.json is absent
-      setBank((prev) => {
-        if (prev.length > 0) return prev;
-        return importQuestionsToBank(TSA_SAMPLE_EXAM_2026, [], 'TSA Sample 2026').bank;
-      });
+      // Fallback seed from TSA_SAMPLE_EXAM_2026 + /exams/tsa-2027-shiba-02.json
+      let current: TsaBankQuestion[] = [];
+      current = importQuestionsToBank(TSA_SAMPLE_EXAM_2026, current, 'TSA Sample 2026').bank;
+      try {
+        const shibaRes = await fetch('/exams/tsa-2027-shiba-02.json', { cache: 'no-store' });
+        if (shibaRes.ok) {
+          const shibaJson = await shibaRes.json();
+          current = importQuestionsToBank(shibaJson, current, 'SHIBA 02 - TSA 2027').bank;
+        }
+      } catch {
+        // ignore
+      }
+      if (!cancelled && current.length > 0) {
+        setBank((prev) => (prev.length > 0 ? prev : current));
+      }
     };
     void syncInitial();
     return () => {
@@ -123,30 +138,16 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
     };
   }, []);
 
-  const handleResetToPrebuiltBank = async () => {
-    setBanner(null);
-    try {
-      const res = await fetch('/tsa-math-bank.json', { cache: 'no-store' });
-      if (!res.ok) {
-        setBanner({ type: 'error', text: 'Không tìm thấy file /tsa-math-bank.json.' });
-        return;
-      }
-      const data = await res.json();
-      if (!Array.isArray(data) || data.length === 0) {
-        setBanner({ type: 'error', text: 'Kho mặc định trống.' });
-        return;
-      }
-      setBank(data as TsaBankQuestion[]);
-      setBanner({ type: 'success', text: `Đã đồng bộ lại toàn bộ ${data.length} câu hỏi từ kho chuẩn TSA.` });
-    } catch {
-      setBanner({ type: 'error', text: 'Lỗi khi tải /tsa-math-bank.json.' });
-    }
+  const sectionCounts = {
+    TOAN: bank.filter((q) => q.section === 'TOAN').length,
+    DOC_HIEU: bank.filter((q) => q.section === 'DOC_HIEU').length,
+    KHOA_HOC: bank.filter((q) => q.section === 'KHOA_HOC').length,
   };
 
   const handleImportSubmit = () => {
     setBanner(null);
     if (!rawImportText.trim()) {
-      setBanner({ type: 'error', text: 'Vui lòng dán JSON hoặc nội dung câu hỏi vào ô nhập.' });
+      setBanner({ type: 'error', text: 'Vui lòng dán danh sách câu hỏi (text/Markdown/JSON) vào ô nhập.' });
       return;
     }
     try {
@@ -156,90 +157,110 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
         return;
       }
       setBank(res.bank);
+      setLastImported(res.added);
       setRawImportText('');
+      const t = res.added.filter((q) => q.section === 'TOAN').length;
+      const d = res.added.filter((q) => q.section === 'DOC_HIEU').length;
+      const k = res.added.filter((q) => q.section === 'KHOA_HOC').length;
       setBanner({
         type: 'success',
-        text: `Đã nhập ${res.added.length} câu hỏi và gán mã ID 6 chữ số duy nhất (VD: ${res.added
-          .slice(0, 3)
-          .map((q) => q.id)
-          .join(', ')}).`,
+        text: `Tổng số câu đã nạp vào kho: ${res.bank.length} câu (Vừa nạp +${res.added.length}: Toán ${t}, Đọc hiểu ${d}, Khoa học ${k}).`,
       });
     } catch (err) {
-      setBanner({
-        type: 'error',
-        text: err instanceof Error ? err.message : 'Lỗi phân tích dữ liệu nhập.',
-      });
+      setBanner({ type: 'error', text: `Lỗi nạp đề: ${(err as Error).message}` });
     }
   };
 
-  const handleImportFromRepoExam = (examId: string) => {
-    const target = repoExams.find((e) => e.id === examId);
-    if (!target) return;
-    const res = importQuestionsToBank(target, bank, target.title);
+  const handleImportFromRepoExam = (exam: Exam) => {
+    setBanner(null);
+    const res = importQuestionsToBank(exam, bank, exam.title);
     setBank(res.bank);
+    setLastImported(res.added);
+    const t = res.added.filter((q) => q.section === 'TOAN').length;
+    const d = res.added.filter((q) => q.section === 'DOC_HIEU').length;
+    const k = res.added.filter((q) => q.section === 'KHOA_HOC').length;
     setBanner({
       type: 'success',
-      text: `Đã nạp ${res.added.length} câu Toán từ "${target.title}" vào Ngân hàng (gán ID 6 chữ số tự động).`,
+      text: `Đã nạp ${res.added.length} câu từ "${exam.title}" (Toán: ${t}, Đọc hiểu: ${d}, Khoa học: ${k}). Kho hiện có ${res.bank.length} câu.`,
     });
   };
 
-  const handleGenerateMatrix = () => {
+  const handleSyncPrebuilt = async () => {
+    setBanner(null);
+    try {
+      const res = await fetch('/tsa-math-bank.json', { cache: 'no-store' });
+      if (!res.ok) {
+        setBanner({ type: 'error', text: 'Chưa có file /tsa-math-bank.json, hãy nạp từ đề trên web hoặc dán câu hỏi.' });
+        return;
+      }
+      const data = (await res.json()) as TsaBankQuestion[];
+      setBank(data);
+      const t = data.filter((q) => q.section === 'TOAN').length;
+      const d = data.filter((q) => q.section === 'DOC_HIEU').length;
+      const k = data.filter((q) => q.section === 'KHOA_HOC').length;
+      setBanner({
+        type: 'success',
+        text: `Tổng số câu đã nạp vào kho: ${data.length} câu (Toán: ${t}, Đọc hiểu: ${d}, Khoa học: ${k}).`,
+      });
+    } catch {
+      setBanner({ type: 'error', text: 'Lỗi khi tải kho chuẩn.' });
+    }
+  };
+
+  const handleMixExam = () => {
     setBanner(null);
     if (bank.length === 0) {
       setBanner({ type: 'error', text: 'Ngân hàng đề đang trống.' });
       return;
     }
-    const result = generateMatrixExam(bank, mixCount);
+    const result = generateMatrixExam(bank, mixMode);
     setMixResult(result);
     setBanner({
       type: 'success',
-      text: `Đã trộn thành công đề ${result.totalQuestions} câu chuẩn Ma trận TSA (thang IRT / All-or-Nothing).`,
+      text: `Đã trộn đề ${result.questions.length} câu (không trùng ID 6 chữ số, giữ nguyên cụm ngữ liệu).`,
     });
   };
 
   const handlePublishMixedExam = async () => {
-    if (!mixResult) return;
+    if (!mixResult || mixResult.questions.length === 0) return;
     setPublishing(true);
-    const examPayload = convertMatrixResultToExam(mixResult);
-    const res = await upsertExam(examPayload);
-    setPublishing(false);
-    if (res.ok) {
+    setBanner(null);
+    try {
+      const examObj = convertMatrixResultToExam(mixResult);
+      await upsertExam(examObj);
       await onExamPublished();
       setBanner({
         type: 'success',
-        text: `Đã nạp thẳng "${examPayload.title}" lên Supabase & Trang chủ!`,
+        text: `Đã xuất bản "${examObj.title}" lên Supabase & trang chủ!`,
       });
-    } else {
-      setBanner({
-        type: 'error',
-        text: `Lỗi lưu đề trộn lên Supabase: ${res.errorMessage}`,
-      });
+    } catch (err) {
+      setBanner({ type: 'error', text: `Lỗi xuất bản: ${(err as Error).message}` });
+    } finally {
+      setPublishing(false);
     }
   };
 
-  const handleExportBankJson = () => {
-    const blob = new Blob([JSON.stringify(bank, null, 2)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `tsa-math-bank-${bank.length}-cau.json`;
-    a.click();
-    URL.revokeObjectURL(url);
-  };
-
   const handleLookup = () => {
-    if (!lookupQuery.trim()) return;
+    setBanner(null);
+    if (!lookupQuery.trim()) {
+      setBanner({ type: 'error', text: 'Nhập một hoặc nhiều mã ID 6 chữ số (vd: 100001, 284910).' });
+      return;
+    }
     const res = lookupQuestionsByIds(bank, lookupQuery);
     setLookupResult(res);
   };
 
-  const topicStats = (['GT', 'THXS', 'HH', 'DS'] as TsaMathTopic[]).map((t) => ({
-    topic: t,
-    label: TSA_TOPIC_LABELS[t],
-    count: bank.filter((q) => q.topic === t).length,
-  }));
+  const downloadFile = (content: string, filename: string, mime: string) => {
+    const blob = new Blob([content], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
 
-  const diffStats = (['M1', 'M2', 'M3'] as TsaMathDifficulty[]).map((d) => ({
+  const diffStats = (['M1', 'M2', 'M3'] as TsaDifficulty[]).map((d) => ({
     diff: d,
     count: bank.filter((q) => q.difficulty === d).length,
   }));
@@ -269,16 +290,16 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
           <div>
             <h2 className="font-display text-xl font-bold text-[#2a161b] dark:text-[#fff2f4] flex items-center gap-2">
               <Database className="w-5 h-5 text-crimson" />
-              Ngân hàng câu hỏi Tư duy Toán học TSA ({bank.length} câu)
+              Ngân hàng đề TSA chuẩn hóa ({bank.length} câu)
             </h2>
             <p className="text-xs text-[#6f4b54] dark:text-[#d9b8bf] mt-1">
-              Mỗi câu có mã ID 6 chữ số duy nhất (100000–999999), phân loại chuẩn Chuyên đề & Mức độ tư duy.
+              ID 6 chữ số duy nhất (100000–999999) · Toán (40c/60p) · Đọc hiểu (20c/30p) · Khoa học (40c/60p) · All-or-Nothing & IRT.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
-              onClick={() => void handleResetToPrebuiltBank()}
+              onClick={() => void handleSyncPrebuilt()}
               className="btn btn-outline btn-sm"
             >
               <Database className="w-3.5 h-3.5" />
@@ -286,383 +307,494 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
             </button>
             <button
               type="button"
-              onClick={handleExportBankJson}
+              onClick={() =>
+                downloadFile(
+                  formatBankAsStandardExport(bank),
+                  `tsa-bank-standard-${new Date().toISOString().slice(0, 10)}.md`,
+                  'text/markdown;charset=utf-8'
+                )
+              }
+              disabled={bank.length === 0}
+              className="btn btn-outline btn-sm"
+            >
+              <FileText className="w-3.5 h-3.5" />
+              Xuất bảng chuẩn (.md)
+            </button>
+            <button
+              type="button"
+              onClick={() =>
+                downloadFile(
+                  JSON.stringify(bank, null, 2),
+                  `tsa-bank-${new Date().toISOString().slice(0, 10)}.json`,
+                  'application/json'
+                )
+              }
               disabled={bank.length === 0}
               className="btn btn-outline btn-sm"
             >
               <Download className="w-3.5 h-3.5" />
-              Xuất JSON Ngân hàng
+              Xuất JSON
             </button>
             <button
               type="button"
               onClick={() => {
-                if (confirm('Xóa toàn bộ câu hỏi trong Ngân hàng local?')) {
+                if (confirm('Xóa toàn bộ câu hỏi trong Ngân hàng đề cục bộ?')) {
                   setBank([]);
+                  setLastImported([]);
                   setMixResult(null);
                   setLookupResult(null);
                 }
               }}
-              className="btn btn-sm rounded-full border border-rose-200 text-rose-600 hover:bg-rose-50 dark:border-rose-900 dark:text-rose-400"
+              className="btn btn-outline btn-sm text-rose-600"
             >
               <Trash2 className="w-3.5 h-3.5" />
-              Xóa kho
+              Làm trống kho
             </button>
           </div>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          {topicStats.map((s) => (
+        {/* Section + Difficulty stats */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          {(['TOAN', 'DOC_HIEU', 'KHOA_HOC'] as TsaSection[]).map((sec) => (
             <div
-              key={s.topic}
-              className="rounded-2xl border border-[var(--line)] bg-[#fff6f7]/70 dark:bg-[#241219]/70 p-3"
+              key={sec}
+              className="rounded-2xl border border-[var(--line)] bg-[#fff8f9] dark:bg-[#231016] p-3"
             >
-              <div className="text-xs font-mono font-bold text-crimson">{s.topic}</div>
-              <div className="text-xs text-[#5e4249] dark:text-[#d9b8bf] truncate">{s.label}</div>
-              <div className="text-lg font-bold text-[#2a161b] dark:text-[#fff2f4] mt-1">
-                {s.count} câu
+              <div className="text-[11px] font-bold uppercase tracking-wider text-[#6f4b54] dark:text-[#d9b8bf]">
+                {sec}
+              </div>
+              <div className="text-xs text-[#2a161b] dark:text-[#fff2f4] mt-0.5">
+                {TSA_SECTION_LABELS[sec]}
+              </div>
+              <div className="text-2xl font-display font-bold text-crimson mt-1">
+                {sectionCounts[sec]} <span className="text-xs font-normal text-[#6f4b54]">câu</span>
               </div>
             </div>
           ))}
         </div>
 
-        <div className="flex flex-wrap gap-3 text-xs">
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <span className="font-semibold text-[#6f4b54] dark:text-[#d9b8bf]">Độ khó:</span>
           {diffStats.map((d) => (
             <span
               key={d.diff}
-              className="rounded-full border border-[var(--line)] bg-white dark:bg-[#241219] px-3 py-1 font-medium text-[#5e4249] dark:text-[#ebc9cf]"
+              className="rounded-full border border-[var(--line)] px-3 py-1 font-medium text-[#2a161b] dark:text-[#fff2f4]"
             >
-              <strong className="text-crimson font-mono">{d.diff}:</strong> {d.count} câu
+              {TSA_DIFFICULTY_LABELS[d.diff]}: <strong>{d.count}</strong>
             </span>
           ))}
         </div>
-      </div>
 
-      {/* CHỨC NĂNG 3: TRA CỨU CÂU HỎI BẰNG ID 6 CHỮ SỐ */}
-      <div className="rounded-3xl border border-[var(--line)] bg-white/90 dark:bg-[#1a0d12]/85 p-6 shadow-xs space-y-4">
-        <h3 className="font-display text-lg font-bold text-[#2a161b] dark:text-[#fff2f4] flex items-center gap-2">
-          <Search className="w-4 h-4 text-crimson" />
-          Chức năng 3: Tra cứu câu hỏi bằng ID 6 chữ số
-        </h3>
-        <div className="flex flex-col sm:flex-row gap-2.5">
-          <input
-            type="text"
-            value={lookupQuery}
-            onChange={(e) => setLookupQuery(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter') handleLookup();
-            }}
-            placeholder='VD: "Tra cứu 100015" hoặc "Xem 284910, 519204"...'
-            className="flex-1 rounded-full border border-[var(--line)] bg-white dark:bg-[#190c11] px-4 py-2 text-sm text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:outline-none"
-          />
-          <button type="button" onClick={handleLookup} className="btn btn-crimson btn-sm shrink-0">
+        {/* Sub-function Switcher */}
+        <div className="flex flex-wrap gap-2 pt-2 border-t border-[var(--line)]">
+          <button
+            type="button"
+            onClick={() => setSubTab('import')}
+            className={`btn btn-sm ${subTab === 'import' ? 'btn-primary' : 'btn-outline'}`}
+          >
+            <PlusCircle className="w-3.5 h-3.5" />
+            1. Nạp đề & Gán ID 6 chữ số
+          </button>
+          <button
+            type="button"
+            onClick={() => setSubTab('mix')}
+            className={`btn btn-sm ${subTab === 'mix' ? 'btn-primary' : 'btn-outline'}`}
+          >
+            <Shuffle className="w-3.5 h-3.5" />
+            2. Trộn đề chuẩn ma trận TSA
+          </button>
+          <button
+            type="button"
+            onClick={() => setSubTab('lookup')}
+            className={`btn btn-sm ${subTab === 'lookup' ? 'btn-primary' : 'btn-outline'}`}
+          >
             <Search className="w-3.5 h-3.5" />
-            Tra cứu ID
+            3. Tra cứu bằng ID 6 chữ số
           </button>
         </div>
-
-        {bank.length > 0 && (
-          <div className="flex flex-wrap items-center gap-1.5 text-xs text-[#6f4b54] dark:text-[#c49ba3]">
-            <span>ID mẫu trong kho:</span>
-            {bank.slice(0, 6).map((q) => (
-              <button
-                key={q.id}
-                type="button"
-                onClick={() => {
-                  const qStr = `Tra cứu ${q.id}`;
-                  setLookupQuery(qStr);
-                  setLookupResult(lookupQuestionsByIds(bank, qStr));
-                }}
-                className="rounded-full border border-[var(--line)] px-2.5 py-0.5 font-mono hover:border-crimson hover:text-crimson cursor-pointer"
-              >
-                {q.id}
-              </button>
-            ))}
-          </div>
-        )}
-
-        {lookupResult && (
-          <div className="space-y-3 pt-2">
-            {lookupResult.notFoundIds.length > 0 && (
-              <p className="text-xs text-rose-600 dark:text-rose-400">
-                Không tìm thấy ID: {lookupResult.notFoundIds.join(', ')}
-              </p>
-            )}
-            {lookupResult.found.map((q) => (
-              <div
-                key={q.id}
-                className="rounded-2xl border border-[var(--line)] bg-[#fff9fa] dark:bg-[#221017] p-4 space-y-3"
-              >
-                <div className="flex flex-wrap items-center gap-2 text-xs">
-                  <span className="rounded-full bg-crimson text-white px-2.5 py-0.5 font-mono font-bold">
-                    ID: {q.id}
-                  </span>
-                  <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5 font-semibold">
-                    {q.topic} — {TSA_TOPIC_LABELS[q.topic]}
-                  </span>
-                  <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5 font-semibold">
-                    {q.difficulty} — {TSA_DIFFICULTY_LABELS[q.difficulty]}
-                  </span>
-                  <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5">
-                    {TSA_TYPE_LABELS[q.question_type]}
-                  </span>
-                </div>
-                <div className="text-sm text-[#2a161b] dark:text-[#fff2f4] leading-relaxed">
-                  <MathText text={q.prompt} />
-                </div>
-                {q.images && q.images.length > 0 && (
-                  <div className="flex flex-wrap gap-2">
-                    {q.images.map((src, idx) => (
-                      <img
-                        key={idx}
-                        src={src}
-                        alt={`ID ${q.id}`}
-                        className="max-h-52 rounded-xl border border-[var(--line)] bg-white p-1"
-                      />
-                    ))}
-                  </div>
-                )}
-                <div className="rounded-xl bg-emerald-50/80 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 p-3 text-xs space-y-1">
-                  <div className="font-bold text-emerald-800 dark:text-emerald-300">
-                    Đáp án chuẩn: <MathText text={formatCorrectAnswerText(q)} />
-                  </div>
-                  {q.explanation && (
-                    <div className="text-emerald-900 dark:text-emerald-200">
-                      <strong>Lời giải:</strong> <MathText text={q.explanation} />
-                    </div>
-                  )}
-                  {q.roundingNote && (
-                    <div className="text-amber-700 dark:text-amber-300 font-medium">
-                      ⚠ {q.roundingNote}
-                    </div>
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
-        )}
       </div>
 
-      {/* CHỨC NĂNG 2: TRỘN ĐỀ CHUẨN MA TRẬN TSA */}
-      <div className="rounded-3xl border border-[var(--line)] bg-white/90 dark:bg-[#1a0d12]/85 p-6 shadow-xs space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <h3 className="font-display text-lg font-bold text-[#2a161b] dark:text-[#fff2f4] flex items-center gap-2">
-              <Shuffle className="w-4 h-4 text-crimson" />
-              Chức năng 2: Trộn đề ngẫu nhiên chuẩn Ma trận TSA
+      {/* CHỨC NĂNG 1: NHẬP ĐỀ */}
+      {subTab === 'import' && (
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div className="lg:col-span-2 rounded-3xl border border-[var(--line)] bg-white/90 dark:bg-[#1a0d12]/85 p-6 space-y-4">
+            <h3 className="font-display text-lg font-bold text-[#2a161b] dark:text-[#fff2f4]">
+              Dán danh sách câu hỏi (Toán / Đọc hiểu / Khoa học)
             </h3>
-            <p className="text-xs text-[#6f4b54] dark:text-[#d9b8bf] mt-0.5">
-              Phân bổ chuẩn GT (~40%), THXS (~22.5%), HH (~22.5%), DS (~15%) và M1 (25%), M2 (45%), M3 (30%).
+            <p className="text-xs text-[#6f4b54] dark:text-[#d9b8bf]">
+              Giữ nguyên 100% nội dung, LaTeX, bảng biểu và cụm ngữ liệu. Nếu đề gốc chưa có đáp án sẽ tự đánh dấu{' '}
+              <code>CHƯA CÓ ĐÁP ÁN GỐC</code>.
             </p>
+            <input
+              type="text"
+              value={sourceLabel}
+              onChange={(e) => setSourceLabel(e.target.value)}
+              placeholder="Tên nguồn đề (vd: Đề TSA số 01 - AECK)"
+              className="w-full rounded-xl border border-[var(--line)] bg-transparent px-3 py-2 text-sm"
+            />
+            <textarea
+              rows={10}
+              value={rawImportText}
+              onChange={(e) => setRawImportText(e.target.value)}
+              placeholder="Dán văn bản câu hỏi (Câu 1. [Mức 1] ... A. ... Đáp án: C) hoặc mảng JSON..."
+              className="w-full rounded-2xl border border-[var(--line)] bg-[#fffafb] dark:bg-[#14090d] p-3 text-sm font-mono"
+            />
+            <button type="button" onClick={handleImportSubmit} className="btn btn-primary btn-sm">
+              <Sparkles className="w-3.5 h-3.5" />
+              Gán ID 6 chữ số & Nạp vào Ngân hàng
+            </button>
+
+            {lastImported.length > 0 && (
+              <div className="pt-4 border-t border-[var(--line)] space-y-2">
+                <div className="text-xs font-bold text-[#2a161b] dark:text-[#fff2f4]">
+                  Vừa nạp {lastImported.length} câu (Bảng chuẩn):
+                </div>
+                <div className="overflow-x-auto max-h-80 rounded-xl border border-[var(--line)]">
+                  <table className="w-full text-[11px] text-left border-collapse">
+                    <thead className="bg-[#fff2f4] dark:bg-[#2a141b] sticky top-0">
+                      <tr>
+                        <th className="p-2 border-b border-[var(--line)]">ID (6 số)</th>
+                        <th className="p-2 border-b border-[var(--line)]">Phần</th>
+                        <th className="p-2 border-b border-[var(--line)]">Dạng</th>
+                        <th className="p-2 border-b border-[var(--line)]">Độ khó</th>
+                        <th className="p-2 border-b border-[var(--line)]">Loại câu</th>
+                        <th className="p-2 border-b border-[var(--line)]">Cụm</th>
+                        <th className="p-2 border-b border-[var(--line)]">Nội dung</th>
+                        <th className="p-2 border-b border-[var(--line)]">Đáp án</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {lastImported.slice(0, 50).map((q) => (
+                        <tr key={q.id} className="border-b border-[var(--line)]/50">
+                          <td className="p-2 font-mono font-bold text-crimson">{q.id}</td>
+                          <td className="p-2">{q.section}</td>
+                          <td className="p-2">{q.topic}</td>
+                          <td className="p-2 font-bold">{q.difficulty}</td>
+                          <td className="p-2">{q.question_type}</td>
+                          <td className="p-2 font-mono">{q.group_id || '—'}</td>
+                          <td className="p-2 max-w-xs truncate">{q.prompt}</td>
+                          <td className="p-2 font-semibold">{formatBankAnswer(q)}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <label className="text-xs font-medium text-[#5e4249] dark:text-[#ebc9cf]">
-              Số câu:
-            </label>
+          <div className="rounded-3xl border border-[var(--line)] bg-white/90 dark:bg-[#1a0d12]/85 p-6 space-y-3">
+            <h3 className="font-display text-lg font-bold text-[#2a161b] dark:text-[#fff2f4]">
+              Nạp nhanh từ đề trên hệ thống
+            </h3>
+            <p className="text-xs text-[#6f4b54] dark:text-[#d9b8bf]">
+              Trích xuất đủ 3 phần Toán, Đọc hiểu (kèm cụm DL_xx) và Khoa học (kèm cụm TN_xx/BH_xx).
+            </p>
+            <div className="space-y-2 max-h-80 overflow-y-auto pr-1">
+              {repoExams.map((ex) => (
+                <div
+                  key={ex.id}
+                  className="rounded-xl border border-[var(--line)] p-3 flex items-center justify-between gap-2"
+                >
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-[#2a161b] dark:text-[#fff2f4] truncate">
+                      {ex.title}
+                    </div>
+                    <div className="text-[11px] text-[#6f4b54] dark:text-[#d9b8bf]">
+                      {ex.questions?.length || 0} câu · {ex.sections?.length || 0} phần
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => handleImportFromRepoExam(ex)}
+                    className="btn btn-outline btn-sm shrink-0"
+                  >
+                    Nạp
+                  </button>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* CHỨC NĂNG 2: TRỘN ĐỀ */}
+      {subTab === 'mix' && (
+        <div className="rounded-3xl border border-[var(--line)] bg-white/90 dark:bg-[#1a0d12]/85 p-6 space-y-5">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="space-y-1">
+              <label className="text-xs font-bold uppercase tracking-wider text-[#6f4b54] dark:text-[#d9b8bf]">
+                Chế độ trộn đề chuẩn TSA
+              </label>
+              <div className="flex flex-wrap items-center gap-2">
+                <select
+                  value={mixMode}
+                  onChange={(e) => setMixMode(e.target.value as MatrixExamResult['mode'])}
+                  className="rounded-xl border border-[var(--line)] bg-transparent px-3 py-2 text-sm font-semibold"
+                >
+                  <option value="FULL_100">Đề TSA Chuẩn 100 câu (Toán 40 + Đọc hiểu 20 + Khoa học 40 · 150p)</option>
+                  <option value="TOAN_40">Chỉ Toán TSA 40 câu / 60 phút (Chuẩn ma trận)</option>
+                  <option value="DOC_HIEU_20">Chỉ Đọc hiểu 20 câu / 30 phút (Giữ cụm DL)</option>
+                  <option value="KHOA_HOC_40">Chỉ Khoa học 40 câu / 60 phút (Giữ cụm TN/BH)</option>
+                </select>
+                <button type="button" onClick={handleMixExam} className="btn btn-primary btn-sm">
+                  <Shuffle className="w-3.5 h-3.5" />
+                  Trộn đề ngay
+                </button>
+              </div>
+            </div>
+
+            {mixResult && (
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => void handlePublishMixedExam()}
+                  disabled={publishing}
+                  className="btn btn-primary btn-sm"
+                >
+                  <UploadCloud className="w-3.5 h-3.5" />
+                  {publishing ? 'Đang xuất bản...' : 'Đẩy đề trộn lên Web'}
+                </button>
+              </div>
+            )}
+          </div>
+
+          {mixResult && (
+            <div className="space-y-5 pt-3 border-t border-[var(--line)]">
+              {mixResult.notes.length > 0 && (
+                <div className="rounded-2xl border border-amber-300 bg-amber-50/70 dark:border-amber-800 dark:bg-amber-950/30 p-3 text-xs text-amber-800 dark:text-amber-200 space-y-1">
+                  <div className="font-bold">Ghi chú bù ma trận / số lượng kho:</div>
+                  {mixResult.notes.map((n, i) => (
+                    <div key={i}>• {n}</div>
+                  ))}
+                </div>
+              )}
+
+              {mixResult.matrix.length > 0 && (
+                <div>
+                  <h4 className="text-sm font-bold text-[#2a161b] dark:text-[#fff2f4] mb-2">
+                    1. Bảng ma trận Toán (ID 6 chữ số)
+                  </h4>
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-xs border-collapse border border-[var(--line)]">
+                      <thead>
+                        <tr className="bg-[#fff2f4] dark:bg-[#2a141b]">
+                          <th className="border border-[var(--line)] p-2 text-left">Chuyên đề</th>
+                          <th className="border border-[var(--line)] p-2">Mức độ</th>
+                          <th className="border border-[var(--line)] p-2">Chỉ tiêu</th>
+                          <th className="border border-[var(--line)] p-2">Thực tế</th>
+                          <th className="border border-[var(--line)] p-2 text-left">Danh sách ID 6 số</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {mixResult.matrix.map((row, idx) => (
+                          <tr key={idx}>
+                            <td className="border border-[var(--line)] p-2 font-medium">
+                              {TSA_TOPIC_LABELS[row.topic]}
+                            </td>
+                            <td className="border border-[var(--line)] p-2 text-center font-bold">
+                              {row.difficulty}
+                            </td>
+                            <td className="border border-[var(--line)] p-2 text-center">{row.target}</td>
+                            <td className="border border-[var(--line)] p-2 text-center font-bold text-crimson">
+                              {row.actual}
+                            </td>
+                            <td className="border border-[var(--line)] p-2 font-mono text-[11px]">
+                              {row.ids.join(', ') || '—'}
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              )}
+
+              <div>
+                <h4 className="text-sm font-bold text-[#2a161b] dark:text-[#fff2f4] mb-2">
+                  2. Đề thi xem trước ({mixResult.questions.length} câu, ẩn đáp án)
+                </h4>
+                <div className="space-y-3 max-h-96 overflow-y-auto pr-2">
+                  {mixResult.questions.map((q, idx) => (
+                    <div
+                      key={q.id}
+                      className="rounded-2xl border border-[var(--line)] p-4 bg-[#fffafb] dark:bg-[#14090d] space-y-2 text-sm"
+                    >
+                      <div className="flex flex-wrap items-center gap-2 text-xs">
+                        <span className="font-bold text-crimson">Câu {idx + 1}</span>
+                        <span className="font-mono rounded bg-[#ffe8ec] dark:bg-[#33131d] px-2 py-0.5 text-crimson font-bold">
+                          ID: {q.id}
+                        </span>
+                        <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.section}</span>
+                        <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.topic}</span>
+                        <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.difficulty}</span>
+                        {q.group_id && (
+                          <span className="rounded bg-blue-50 dark:bg-blue-950/40 px-2 py-0.5 text-blue-700 dark:text-blue-300 font-mono">
+                            Cụm: {q.group_id}
+                          </span>
+                        )}
+                      </div>
+                      <MathText text={q.prompt} />
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <h4 className="text-sm font-bold text-[#2a161b] dark:text-[#fff2f4] mb-2">
+                  3. Bảng đáp án nhanh đối chiếu
+                </h4>
+                <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 gap-2 text-xs">
+                  {mixResult.questions.map((q, idx) => (
+                    <div key={q.id} className="rounded-xl border border-[var(--line)] p-2">
+                      <span className="font-bold">Câu {idx + 1}</span>{' '}
+                      <span className="font-mono text-[#6f4b54]">({q.id})</span>:{' '}
+                      <strong className="text-crimson">{formatBankAnswer(q)}</strong>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* CHỨC NĂNG 3: TRA CỨU */}
+      {subTab === 'lookup' && (
+        <div className="rounded-3xl border border-[var(--line)] bg-white/90 dark:bg-[#1a0d12]/85 p-6 space-y-4">
+          <div className="flex flex-wrap gap-2">
             <input
-              type="number"
-              min={1}
-              max={Math.max(1, bank.length)}
-              value={mixCount}
-              onChange={(e) => setMixCount(Math.max(1, Number(e.target.value) || 40))}
-              className="w-20 rounded-full border border-[var(--line)] bg-white dark:bg-[#190c11] px-3 py-1.5 text-xs font-mono text-center"
+              type="text"
+              value={lookupQuery}
+              onChange={(e) => setLookupQuery(e.target.value)}
+              onKeyDown={(e) => e.key === 'Enter' && handleLookup()}
+              placeholder="Nhập mã ID 6 chữ số (vd: 100015, 284910)..."
+              className="flex-1 min-w-[240px] rounded-xl border border-[var(--line)] bg-transparent px-3 py-2 text-sm"
             />
-            <button type="button" onClick={handleGenerateMatrix} className="btn btn-crimson btn-sm">
-              <Sparkles className="w-3.5 h-3.5" />
-              Trộn đề Ma trận TSA
+            <button type="button" onClick={handleLookup} className="btn btn-primary btn-sm">
+              <Search className="w-3.5 h-3.5" />
+              Tra cứu
             </button>
           </div>
-        </div>
 
-        {mixResult && (
-          <div className="space-y-5 pt-2">
-            {mixResult.shortageNotes.length > 0 && (
-              <div className="rounded-2xl border border-amber-300 bg-amber-50/80 dark:border-amber-800 dark:bg-amber-950/30 p-3 text-xs text-amber-800 dark:text-amber-200 space-y-1">
-                <div className="font-bold">Ghi chú bù câu từ nhóm gần nhất:</div>
-                {mixResult.shortageNotes.map((note, idx) => (
-                  <div key={idx}>• {note}</div>
-                ))}
-              </div>
-            )}
-
-            {/* 1. Bảng ma trận đối chiếu */}
-            <div className="overflow-x-auto rounded-2xl border border-[var(--line)]">
-              <table className="w-full text-xs border-collapse">
-                <thead>
-                  <tr className="bg-[#fff3f5] dark:bg-[#2a141c]">
-                    <th className="border border-[var(--line)] p-2.5 text-left">Chuyên đề</th>
-                    <th className="border border-[var(--line)] p-2.5 text-left">M1 (Tái hiện)</th>
-                    <th className="border border-[var(--line)] p-2.5 text-left">M2 (Suy luận)</th>
-                    <th className="border border-[var(--line)] p-2.5 text-left">M3 (Bậc cao)</th>
-                    <th className="border border-[var(--line)] p-2.5 text-center">Tổng</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {(['GT', 'THXS', 'HH', 'DS'] as TsaMathTopic[]).map((t) => {
-                    const rowCells = (['M1', 'M2', 'M3'] as TsaMathDifficulty[]).map((d) =>
-                      mixResult.matrixCells.find((c) => c.topic === t && c.difficulty === d)
-                    );
-                    const total = mixResult.topicTotals[t];
-                    return (
-                      <tr key={t}>
-                        <td className="border border-[var(--line)] p-2.5 font-semibold">
-                          {t} ({TSA_TOPIC_LABELS[t]})
-                        </td>
-                        {rowCells.map((cell, cIdx) => (
-                          <td key={cIdx} className="border border-[var(--line)] p-2.5 font-mono">
-                            <div className="font-bold text-crimson">
-                              {cell?.actualCount ?? 0}/{cell?.targetCount ?? 0} câu
-                            </div>
-                            <div className="text-[11px] text-[#6f4b54] dark:text-[#c49ba3]">
-                              {cell?.selectedIds.join(', ') || '—'}
-                            </div>
-                          </td>
-                        ))}
-                        <td className="border border-[var(--line)] p-2.5 text-center font-bold">
-                          {total.actual}/{total.target}
-                        </td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
+          {!lookupResult && bank.length > 0 && (
+            <div className="text-xs text-[#6f4b54] dark:text-[#d9b8bf] flex flex-wrap items-center gap-2">
+              <span>Gợi ý ID hiện có:</span>
+              {bank.slice(0, 10).map((q) => (
+                <button
+                  key={q.id}
+                  type="button"
+                  onClick={() => {
+                    setLookupQuery(String(q.id));
+                    setLookupResult(lookupQuestionsByIds(bank, String(q.id)));
+                  }}
+                  className="font-mono rounded-lg border border-[var(--line)] px-2 py-0.5 hover:bg-[#fff2f4]"
+                >
+                  {q.id} ({q.section})
+                </button>
+              ))}
             </div>
+          )}
 
-            <div className="flex flex-wrap items-center gap-2">
-              <button
-                type="button"
-                disabled={publishing}
-                onClick={() => void handlePublishMixedExam()}
-                className="btn btn-crimson btn-sm"
-              >
-                <Upload className="w-3.5 h-3.5" />
-                {publishing ? 'Đang nạp lên Web...' : 'Nạp thẳng đề trộn lên Web (Supabase)'}
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  const payload = convertMatrixResultToExam(mixResult);
-                  const blob = new Blob([JSON.stringify(payload, null, 2)], {
-                    type: 'application/json',
-                  });
-                  const url = URL.createObjectURL(blob);
-                  const a = document.createElement('a');
-                  a.href = url;
-                  a.download = `tsa-mixed-${mixResult.totalQuestions}-cau.json`;
-                  a.click();
-                  URL.revokeObjectURL(url);
-                }}
-                className="btn btn-outline btn-sm"
-              >
-                <Download className="w-3.5 h-3.5" />
-                Tải JSON đề trộn
-              </button>
-            </div>
+          {lookupResult && (
+            <div className="space-y-4 pt-2">
+              {lookupResult.notFound.length > 0 && (
+                <div className="text-xs text-rose-600 font-medium">
+                  Không tìm thấy ID: {lookupResult.notFound.join(', ')}
+                </div>
+              )}
 
-            {/* 2. Nội dung đề thi hoàn chỉnh (ẩn đáp án) */}
-            <details className="rounded-2xl border border-[var(--line)] p-4">
-              <summary className="cursor-pointer font-semibold text-sm text-[#2a161b] dark:text-[#fff2f4]">
-                Xem nội dung đề thi hoàn chỉnh ({mixResult.totalQuestions} câu — ẩn đáp án)
-              </summary>
-              <div className="mt-4 space-y-4 max-h-[420px] overflow-y-auto pr-2">
-                {mixResult.questions.map((q, idx) => (
-                  <div
-                    key={q.id}
-                    className="rounded-xl border border-[var(--line)] bg-[#fff9fa]/70 dark:bg-[#221017]/70 p-3 text-sm space-y-2"
-                  >
-                    <div className="font-bold text-crimson text-xs font-mono">
-                      Câu {idx + 1} [ID: {q.id}] · {q.topic} · {q.difficulty}
-                    </div>
+              {lookupResult.found.map((q) => (
+                <div
+                  key={q.id}
+                  className="rounded-2xl border border-[var(--line)] p-5 bg-[#fffafb] dark:bg-[#14090d] space-y-3"
+                >
+                  <div className="flex flex-wrap items-center gap-2 text-xs">
+                    <span className="font-mono font-bold rounded-lg bg-crimson text-white px-2.5 py-1">
+                      ID: {q.id}
+                    </span>
+                    <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5 font-semibold">
+                      {q.section}
+                    </span>
+                    <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5 font-semibold">
+                      {TSA_TOPIC_LABELS[q.topic]}
+                    </span>
+                    <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5 font-semibold">
+                      {TSA_DIFFICULTY_LABELS[q.difficulty]}
+                    </span>
+                    <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5">
+                      {TSA_QTYPE_LABELS[q.question_type]}
+                    </span>
+                    {q.group_id && (
+                      <span className="rounded-full bg-blue-50 dark:bg-blue-950/40 px-2.5 py-0.5 font-mono text-blue-700 dark:text-blue-300">
+                        <Layers className="w-3 h-3 inline mr-1" />
+                        Cụm: {q.group_id}
+                      </span>
+                    )}
+                  </div>
+
+                  {q.group_content && (
+                    <details className="rounded-xl border border-[var(--line)] bg-white/70 dark:bg-[#1c0f14] p-3 text-xs">
+                      <summary className="cursor-pointer font-bold text-[#2a161b] dark:text-[#fff2f4]">
+                        Ngữ liệu cụm {q.group_id} {q.group_title ? `— ${q.group_title}` : ''}
+                      </summary>
+                      <div className="mt-2">
+                        <MathText text={q.group_content} />
+                      </div>
+                    </details>
+                  )}
+
+                  <div className="text-sm">
                     <MathText text={q.prompt} />
                   </div>
-                ))}
-              </div>
-            </details>
 
-            {/* 3. Bảng đáp án nhanh */}
-            <details className="rounded-2xl border border-[var(--line)] p-4">
-              <summary className="cursor-pointer font-semibold text-sm text-[#2a161b] dark:text-[#fff2f4]">
-                Xem bảng đáp án nhanh đối chiếu Câu ↔ ID 6 chữ số
-              </summary>
-              <div className="mt-3 overflow-x-auto max-h-[320px] overflow-y-auto">
-                <table className="w-full text-xs border-collapse">
-                  <thead>
-                    <tr className="bg-[#fff3f5] dark:bg-[#2a141c]">
-                      <th className="border border-[var(--line)] p-2">Câu</th>
-                      <th className="border border-[var(--line)] p-2">ID 6 chữ số</th>
-                      <th className="border border-[var(--line)] p-2">Chuyên đề / Mức</th>
-                      <th className="border border-[var(--line)] p-2 text-left">Đáp án chuẩn</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {mixResult.quickAnswerKey.map((row) => (
-                      <tr key={row.id}>
-                        <td className="border border-[var(--line)] p-2 text-center font-bold">
-                          {row.order}
-                        </td>
-                        <td className="border border-[var(--line)] p-2 text-center font-mono">
-                          {row.id}
-                        </td>
-                        <td className="border border-[var(--line)] p-2 text-center">
-                          {row.topic} / {row.difficulty}
-                        </td>
-                        <td className="border border-[var(--line)] p-2">
-                          <MathText text={row.answerText} />
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </details>
-          </div>
-        )}
-      </div>
+                  {q.images && q.images.length > 0 && (
+                    <div className="flex flex-wrap gap-3">
+                      {q.images.map((src, i) => (
+                        <img
+                          key={i}
+                          src={src}
+                          alt={`Hình câu ${q.id}`}
+                          className="max-h-56 rounded-xl border border-[var(--line)]"
+                        />
+                      ))}
+                    </div>
+                  )}
 
-      {/* CHỨC NĂNG 1: NHẬP ĐỀ & GÁN ID 6 CHỮ SỐ TỰ ĐỘNG */}
-      <div className="rounded-3xl border border-[var(--line)] bg-white/90 dark:bg-[#1a0d12]/85 p-6 shadow-xs space-y-4">
-        <h3 className="font-display text-lg font-bold text-[#2a161b] dark:text-[#fff2f4] flex items-center gap-2">
-          <FilePlus2 className="w-4 h-4 text-crimson" />
-          Chức năng 1: Nhập đề mới & Gán ID 6 chữ số tự động
-        </h3>
+                  {q.options && (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+                      {q.options.map((opt) => (
+                        <div key={opt.id} className="rounded-xl border border-[var(--line)] p-2.5">
+                          <strong>{opt.id}.</strong> <MathText text={opt.text} />
+                        </div>
+                      ))}
+                    </div>
+                  )}
 
-        {repoExams.length > 0 && (
-          <div className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="text-[#6f4b54] dark:text-[#d9b8bf]">Nạp nhanh từ đề trên Web:</span>
-            {repoExams.slice(0, 5).map((ex) => (
-              <button
-                key={ex.id}
-                type="button"
-                onClick={() => handleImportFromRepoExam(ex.id)}
-                className="rounded-full border border-[var(--line)] bg-white dark:bg-[#241219] px-3 py-1 hover:border-crimson hover:text-crimson cursor-pointer"
-              >
-                + {ex.title.slice(0, 38)}
-              </button>
-            ))}
-          </div>
-        )}
-
-        <div className="grid sm:grid-cols-[220px_1fr] gap-3 items-start">
-          <input
-            type="text"
-            value={sourceLabel}
-            onChange={(e) => setSourceLabel(e.target.value)}
-            placeholder="Nguồn đề (VD: SHIBA 03)"
-            className="rounded-full border border-[var(--line)] bg-white dark:bg-[#190c11] px-4 py-2 text-xs"
-          />
-          <textarea
-            rows={5}
-            value={rawImportText}
-            onChange={(e) => setRawImportText(e.target.value)}
-            placeholder='Dán mảng JSON câu hỏi, JSON đề TSA hoặc danh sách "Câu 1. ..." (hỗ trợ LaTeX $...$)'
-            className="w-full rounded-2xl border border-[var(--line)] bg-white dark:bg-[#190c11] p-3 text-xs font-mono"
-          />
+                  <div className="rounded-xl border border-emerald-300 bg-emerald-50/70 dark:border-emerald-800 dark:bg-emerald-950/30 p-3 text-xs space-y-1">
+                    <div>
+                      <strong>Đáp án chuẩn:</strong>{' '}
+                      <span className="font-bold text-emerald-700 dark:text-emerald-300">
+                        {formatBankAnswer(q)}
+                      </span>
+                    </div>
+                    {q.roundingNote && (
+                      <div className="text-amber-700 dark:text-amber-300">
+                        <strong>Lưu ý định dạng / bẫy:</strong> {q.roundingNote}
+                      </div>
+                    )}
+                    {q.explanation && (
+                      <div>
+                        <strong>Lời giải chi tiết:</strong> <MathText text={q.explanation} />
+                      </div>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
-        <button type="button" onClick={handleImportSubmit} className="btn btn-crimson btn-sm">
-          <FilePlus2 className="w-3.5 h-3.5" />
-          Phân loại & Gán ID 6 chữ số vào Ngân hàng
-        </button>
-      </div>
+      )}
     </div>
   );
 };
