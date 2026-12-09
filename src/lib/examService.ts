@@ -1,8 +1,47 @@
 import { SAMPLE_EXAM } from '../data/sampleExam';
 import { TSA_SAMPLE_EXAM_2026 } from '../data/tsaSampleExam2026';
 import type { AttemptRecord, Exam, ExamSection, Passage, Question } from '../types/exam';
+import { normalizeImportedExamJson } from '../utils/examJsonNormalizer';
 import { normalizeExamType } from '../utils/examTypes';
 import { supabase } from './supabase';
+
+async function fetchLocalManifestExams(): Promise<Exam[]> {
+  try {
+    const res = await fetch('/exams/manifest.json', { cache: 'no-store' });
+    if (!res.ok) return [];
+    const manifest = (await res.json()) as Array<{
+      id?: string;
+      title?: string;
+      file?: string;
+      created_at?: string;
+    }>;
+    if (!Array.isArray(manifest) || manifest.length === 0) return [];
+
+    const loaded = await Promise.all(
+      manifest.map(async (item) => {
+        if (!item?.file) return null;
+        try {
+          const examRes = await fetch(item.file, { cache: 'no-store' });
+          if (!examRes.ok) return null;
+          const rawJson = await examRes.json();
+          const { exam } = normalizeImportedExamJson(rawJson, 'TSA');
+          const built: Exam = {
+            ...exam,
+            id: item.id || String((rawJson as Record<string, unknown>).exam_id ?? crypto.randomUUID()),
+            title: item.title || exam.title,
+            created_at: item.created_at,
+          };
+          return built;
+        } catch {
+          return null;
+        }
+      })
+    );
+    return loaded.filter((e): e is Exam => e !== null && e.questions.length > 0);
+  } catch {
+    return [];
+  }
+}
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function normalizeExamRow(row: any): Exam {
@@ -74,6 +113,22 @@ export async function fetchExams(): Promise<{
   fromFallback: boolean;
   errorMessage?: string;
 }> {
+  const localExams = await fetchLocalManifestExams();
+
+  const mergeWithLocal = (remote: Exam[]) => {
+    const seenIds = new Set<string>();
+    const seenTitles = new Set<string>();
+    const combined: Exam[] = [];
+    for (const ex of [...localExams, ...remote]) {
+      const normTitle = ex.title.trim().toLowerCase();
+      if (seenIds.has(ex.id) || seenTitles.has(normTitle)) continue;
+      seenIds.add(ex.id);
+      seenTitles.add(normTitle);
+      combined.push(ex);
+    }
+    return combined;
+  };
+
   try {
     const { data, error } = await supabase
       .from('exams')
@@ -83,7 +138,7 @@ export async function fetchExams(): Promise<{
     if (error) {
       console.error('[fetchExams] Supabase error:', error);
       return {
-        exams: [TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM],
+        exams: mergeWithLocal([TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM]),
         fromFallback: true,
         errorMessage: error.message,
       };
@@ -91,7 +146,7 @@ export async function fetchExams(): Promise<{
 
     if (!data || data.length === 0) {
       return {
-        exams: [TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM],
+        exams: mergeWithLocal([TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM]),
         fromFallback: true,
       };
     }
@@ -99,25 +154,26 @@ export async function fetchExams(): Promise<{
     const normalized = data.map(normalizeExamRow).filter((e) => e.questions.length > 0);
     if (normalized.length === 0) {
       return {
-        exams: [TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM],
+        exams: mergeWithLocal([TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM]),
         fromFallback: true,
       };
     }
 
-    const hasSample2026 = normalized.some(
+    const merged = mergeWithLocal(normalized);
+    const hasSample2026 = merged.some(
       (e) =>
         e.id === TSA_SAMPLE_EXAM_2026.id ||
         e.title.trim().toLowerCase() === TSA_SAMPLE_EXAM_2026.title.trim().toLowerCase()
     );
 
     return {
-      exams: hasSample2026 ? normalized : [TSA_SAMPLE_EXAM_2026, ...normalized],
+      exams: hasSample2026 ? merged : [TSA_SAMPLE_EXAM_2026, ...merged],
       fromFallback: false,
     };
   } catch (err) {
     console.error('[fetchExams] Unexpected error:', err);
     return {
-      exams: [TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM],
+      exams: mergeWithLocal([TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM]),
       fromFallback: true,
       errorMessage: err instanceof Error ? err.message : 'Lỗi kết nối Supabase',
     };

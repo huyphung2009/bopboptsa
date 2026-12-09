@@ -681,6 +681,86 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     }
   };
 
+  const handleBackendAutoImportPdf = async () => {
+    setStatusBanner(null);
+    if (!pdfFile) {
+      setStatusBanner({ type: 'error', text: 'Vui lòng chọn file PDF đề thi trước.' });
+      return;
+    }
+
+    setExtractingPdf(true);
+    setExtractProgressText('Đang gửi PDF tới Backend 300 DPI Pipeline...');
+
+    try {
+      const arrayBuf = await pdfFile.arrayBuffer();
+      const bytes = new Uint8Array(arrayBuf);
+      let binary = '';
+      const chunkSize = 0x8000;
+      for (let i = 0; i < bytes.length; i += chunkSize) {
+        binary += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
+      }
+      const pdfBase64 = btoa(binary);
+
+      const res = await fetch('/api/import-pdf', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          fileName: pdfFile.name,
+          pdfBase64,
+          geminiKey: geminiApiKey.trim() || undefined,
+        }),
+      });
+
+      const data = (await res.json()) as {
+        ok: boolean;
+        error?: string;
+        result?: {
+          examId: string;
+          publicJsonUrl: string;
+          imagesCropped: number;
+          totalQuestions: number;
+          supabase?: { ok?: boolean; message?: string };
+        };
+      };
+
+      if (!res.ok || !data.ok || !data.result) {
+        throw new Error(data.error || `HTTP ${res.status}`);
+      }
+
+      setExtractProgressText('Đang tải lại danh sách đề thi...');
+      await loadRepo();
+
+      const examJsonRes = await fetch(data.result.publicJsonUrl, { cache: 'no-store' });
+      if (examJsonRes.ok) {
+        const rawJson = await examJsonRes.json();
+        const { exam: normalizedExam } = normalizeImportedExamJson(rawJson, examType);
+        setTitle(normalizedExam.title);
+        setDescription(normalizedExam.description);
+        setSection(normalizedExam.section || 'Tổng hợp');
+        setDurationMinutes(normalizedExam.duration_minutes);
+        if (normalizedExam.sections) setSections(normalizedExam.sections);
+        setPassages(normalizedExam.passages);
+        setQuestions(normalizedExam.questions);
+      }
+
+      setStatusBanner({
+        type: 'success',
+        text: `Đã tự động chuyển đổi PDF -> JSON chuẩn TSA (${data.result.totalQuestions} câu, cắt ${data.result.imagesCropped} ảnh 300 DPI) và nạp thẳng lên web!`,
+      });
+    } catch (err) {
+      setStatusBanner({
+        type: 'error',
+        text:
+          err instanceof Error
+            ? `Lỗi Backend PDF Pipeline: ${err.message}`
+            : 'Lỗi xử lý PDF trên backend.',
+      });
+    } finally {
+      setExtractingPdf(false);
+      setExtractProgressText('');
+    }
+  };
+
   const handleExtractPdf = async () => {
     setStatusBanner(null);
     if (!pdfFile) {
@@ -1716,6 +1796,18 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                       className="w-20 rounded-full border border-[var(--line)] bg-white dark:bg-[#190c11] px-3 py-1.5 text-xs font-mono text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:outline-none"
                     />
                   </div>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      void handleBackendAutoImportPdf();
+                    }}
+                    disabled={extractingPdf || !pdfFile}
+                    className="btn btn-outline btn-sm shrink-0"
+                    title="Chạy pipeline backend 300 DPI: cắt ảnh +20px padding, xuất JSON chuẩn TSA và nạp thẳng lên web"
+                  >
+                    <Upload className="w-3.5 h-3.5" />
+                    Import đề PDF (300 DPI)
+                  </button>
                   <button
                     type="button"
                     onClick={() => {

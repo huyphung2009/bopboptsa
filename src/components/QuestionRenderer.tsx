@@ -346,12 +346,25 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     const blanks = question.blanks ?? [];
     const wordBank = question.wordBank ?? [];
 
+    const wordBankCounts = wordBank.reduce<Record<string, number>>((acc, w) => {
+      acc[w] = (acc[w] || 0) + 1;
+      return acc;
+    }, {});
+
+    const usedWordCounts = Object.values(userMap).reduce<Record<string, number>>((acc, w) => {
+      if (w) acc[w] = (acc[w] || 0) + 1;
+      return acc;
+    }, {});
+
     const setBlankWord = (blankId: string, word: string) => {
       if (readOnly) return;
       const next = { ...userMap };
-      for (const key of Object.keys(next)) {
-        if (next[key] === word) {
-          delete next[key];
+      const maxAllowed = wordBankCounts[word] ?? 1;
+      if (maxAllowed <= 1) {
+        for (const key of Object.keys(next)) {
+          if (next[key] === word) {
+            delete next[key];
+          }
         }
       }
       next[blankId] = word;
@@ -367,7 +380,6 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     };
 
     const parts = question.prompt.split(/(\[\[[a-zA-Z0-9_-]+\]\])/g);
-    const usedWords = new Set(Object.values(userMap).filter(Boolean));
 
     return (
       <div className="space-y-5">
@@ -422,10 +434,10 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                         : 'border-dashed border-[#ef6c7e] dark:border-[#ef6c7e]/45 bg-white dark:bg-[#190c11] text-[#876870] min-w-[96px] justify-center'
                 }`}
               >
-                {filledWord || 'Chỗ trống'}
+                {filledWord ? <MathText text={filledWord} /> : 'Chỗ trống'}
                 {readOnly && !isCorrect && blankDef && (
                   <span className="ml-1 text-xs text-emerald-700 dark:text-emerald-400 font-semibold">
-                    ({blankDef.correctWord})
+                    (<MathText text={blankDef.correctWord} />)
                   </span>
                 )}
               </span>
@@ -441,35 +453,40 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
               Ngân hàng từ (kéo thả hoặc bấm chọn)
             </p>
             <div className="flex flex-wrap gap-2">
-              {wordBank.map((word) => {
-                const isUsed = usedWords.has(word);
-                const isSelected = selectedBankWord === word;
-                return (
-                  <button
-                    key={word}
-                    type="button"
-                    draggable={!isUsed}
-                    onDragStart={(e) => {
-                      e.dataTransfer.setData('text/plain', word);
-                    }}
-                    onClick={() => {
-                      if (isUsed) return;
-                      setSelectedBankWord((prev) => (prev === word ? null : word));
-                    }}
-                    disabled={isUsed}
-                    className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs sm:text-sm font-medium border transition-all ${
-                      isUsed
-                        ? 'bg-[#fff5f6] dark:bg-[#190c11] text-[#876870]/60 border-[var(--line)] cursor-not-allowed line-through'
-                        : isSelected
-                          ? 'bg-crimson text-white border-crimson shadow-xs cursor-pointer'
-                          : 'bg-[#fff6f7] dark:bg-[#2a141c] text-[#2a161b] dark:text-[#fff2f4] border-[var(--line)] hover:border-crimson/60 cursor-grab active:cursor-grabbing'
-                    }`}
-                  >
-                    <GripVertical className="w-3.5 h-3.5 opacity-45" />
-                    {word}
-                  </button>
-                );
-              })}
+              {(() => {
+                const seenSoFar: Record<string, number> = {};
+                return wordBank.map((word, wIdx) => {
+                  seenSoFar[word] = (seenSoFar[word] || 0) + 1;
+                  const usedCount = usedWordCounts[word] || 0;
+                  const isUsed = seenSoFar[word] <= usedCount;
+                  const isSelected = selectedBankWord === word && !isUsed;
+                  return (
+                    <button
+                      key={`${word}-${wIdx}`}
+                      type="button"
+                      draggable={!isUsed}
+                      onDragStart={(e) => {
+                        e.dataTransfer.setData('text/plain', word);
+                      }}
+                      onClick={() => {
+                        if (isUsed) return;
+                        setSelectedBankWord((prev) => (prev === word ? null : word));
+                      }}
+                      disabled={isUsed}
+                      className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs sm:text-sm font-medium border transition-all ${
+                        isUsed
+                          ? 'bg-[#fff5f6] dark:bg-[#190c11] text-[#876870]/60 border-[var(--line)] cursor-not-allowed line-through'
+                          : isSelected
+                            ? 'bg-crimson text-white border-crimson shadow-xs cursor-pointer'
+                            : 'bg-[#fff6f7] dark:bg-[#2a141c] text-[#2a161b] dark:text-[#fff2f4] border-[var(--line)] hover:border-crimson/60 cursor-grab active:cursor-grabbing'
+                      }`}
+                    >
+                      <GripVertical className="w-3.5 h-3.5 opacity-45" />
+                      <MathText text={word} />
+                    </button>
+                  );
+                });
+              })()}
             </div>
           </div>
         )}
