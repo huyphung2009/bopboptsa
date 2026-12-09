@@ -71,12 +71,17 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
   const [banner, setBanner] = useState<{ type: 'success' | 'error'; text: string } | null>(null);
   const [publishing, setPublishing] = useState(false);
 
-  // Persist bank to localStorage
+  // Persist bank to localStorage only when within browser ~3.5MB quota
   useEffect(() => {
     try {
-      localStorage.setItem(BANK_STORAGE_KEY, JSON.stringify(bank));
+      const serialized = JSON.stringify(bank);
+      if (serialized.length < 3_500_000) {
+        localStorage.setItem(BANK_STORAGE_KEY, serialized);
+      } else {
+        localStorage.removeItem(BANK_STORAGE_KEY);
+      }
     } catch {
-      // ignore
+      // ignore QuotaExceededError
     }
   }, [bank]);
 

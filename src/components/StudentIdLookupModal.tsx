@@ -120,7 +120,7 @@ export const StudentIdLookupModal: React.FC<StudentIdLookupModalProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-xs p-4">
+    <div className="fixed inset-0 z-[120] flex items-center justify-center bg-black/50 backdrop-blur-xs p-4">
       <div className="relative w-full max-w-4xl max-h-[90vh] overflow-hidden rounded-3xl border border-[var(--line)] bg-white dark:bg-[#1a0d12] shadow-2xl flex flex-col">
         {/* Header */}
         <div className="flex items-center justify-between gap-3 px-6 py-4 border-b border-[var(--line)] bg-[#fff8f9] dark:bg-[#231016]">
@@ -289,6 +289,20 @@ export const StudentIdLookupModal: React.FC<StudentIdLookupModalProps> = ({
                       <div key={st.id} className="rounded-xl border border-[var(--line)] p-2.5">
                         <strong>{st.id})</strong> <MathText text={st.text} />
                       </div>
+                    ))}
+                  </div>
+                )}
+
+                {q.wordBank && q.wordBank.length > 0 && (
+                  <div className="flex flex-wrap items-center gap-1.5 text-xs">
+                    <span className="font-semibold text-[#6f4b54]">Thẻ kéo thả:</span>
+                    {q.wordBank.map((w, i) => (
+                      <span
+                        key={i}
+                        className="rounded-lg border border-[var(--line)] bg-white dark:bg-[#1c0f14] px-2.5 py-1 font-medium"
+                      >
+                        <MathText text={w} />
+                      </span>
                     ))}
                   </div>
                 )}
