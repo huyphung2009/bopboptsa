@@ -110,17 +110,27 @@ export function detectExamTypeFromRaw(
   return fallbackType;
 }
 
-function normalizeQuestionType(rawType: unknown): QuestionType {
+function normalizeQuestionType(
+  rawType: unknown,
+  rawQuestion?: Record<string, unknown>
+): QuestionType {
   const t = String(rawType ?? '')
     .trim()
     .toLowerCase();
   if (t === 'multiple_choice_multi' || t === 'multiple_select' || t === 'checkbox') {
     return 'multiple_choice_multi';
   }
+  if (
+    t === 'multiple_choice' &&
+    rawQuestion &&
+    (Array.isArray(rawQuestion.correct_answer) || Array.isArray(rawQuestion.correctAnswers))
+  ) {
+    return 'multiple_choice_multi';
+  }
   if (t === 'true_false' || t === 'truefalse') {
     return 'true_false';
   }
-  if (t === 'drag_drop' || t === 'dragdrop') {
+  if (t === 'drag_drop' || t === 'dragdrop' || t === 'drag_and_drop') {
     return 'drag_drop';
   }
   if (t === 'short_answer' || t === 'shortanswer' || t === 'fill_in') {
@@ -186,7 +196,50 @@ export function normalizeImportedExamJson(
   }
 
   const raw = rawData as Record<string, unknown>;
-  const rawQuestions = raw.questions;
+  const rawSectionsList = Array.isArray(raw.sections)
+    ? raw.sections.filter((s): s is Record<string, unknown> => Boolean(s && typeof s === 'object'))
+    : [];
+
+  let rawQuestions: unknown[] = Array.isArray(raw.questions) ? raw.questions : [];
+  const nestedPassages: Record<string, unknown>[] = [];
+
+  if (rawQuestions.length === 0 && rawSectionsList.length > 0) {
+    const flattenedQuestions: Record<string, unknown>[] = [];
+    rawSectionsList.forEach((sec, secIdx) => {
+      const secId = String(sec.section_id ?? sec.id ?? `sec-${secIdx + 1}`);
+      const secTitle = String(
+        sec.section_name ?? sec.title ?? sec.name ?? `Phần ${secIdx + 1}`
+      ).trim();
+
+      if (Array.isArray(sec.passages)) {
+        for (const p of sec.passages) {
+          if (p && typeof p === 'object') {
+            const pObj = p as Record<string, unknown>;
+            nestedPassages.push({
+              ...pObj,
+              id: pObj.id ?? pObj.passage_id,
+              section: pObj.section ?? secTitle,
+              sectionId: pObj.sectionId ?? pObj.section_id ?? secId,
+            });
+          }
+        }
+      }
+
+      if (Array.isArray(sec.questions)) {
+        for (const q of sec.questions) {
+          if (q && typeof q === 'object') {
+            const qObj = q as Record<string, unknown>;
+            flattenedQuestions.push({
+              ...qObj,
+              section: qObj.section ?? qObj.section_name ?? secTitle,
+              sectionId: qObj.sectionId ?? qObj.section_id ?? secId,
+            });
+          }
+        }
+      }
+    });
+    rawQuestions = flattenedQuestions;
+  }
 
   if (!Array.isArray(rawQuestions) || rawQuestions.length === 0) {
     throw new Error(
@@ -199,9 +252,14 @@ export function normalizeImportedExamJson(
   const exam_type = detectExamTypeFromRaw(raw, fallbackExamType);
   let section = String(raw.section ?? 'Tổng hợp').trim() || 'Tổng hợp';
   const hasExplicitDuration =
-    raw.duration_minutes !== undefined || raw.duration !== undefined;
+    raw.total_duration_minutes !== undefined ||
+    raw.duration_minutes !== undefined ||
+    raw.duration !== undefined;
   const rawDuration = Number(
-    raw.duration_minutes ?? raw.duration ?? (exam_type === 'VACT' ? 150 : 60)
+    raw.total_duration_minutes ??
+      raw.duration_minutes ??
+      raw.duration ??
+      (exam_type === 'VACT' ? 150 : 60)
   );
   let duration_minutes =
     Number.isFinite(rawDuration) && rawDuration > 0
@@ -211,15 +269,19 @@ export function normalizeImportedExamJson(
         : 60;
   const anti_cheat = raw.anti_cheat !== false;
 
-  const passages: Passage[] = Array.isArray(raw.passages)
-    ? raw.passages
+  const rawPassagesSource =
+    Array.isArray(raw.passages) && raw.passages.length > 0 ? raw.passages : nestedPassages;
+
+  const passages: Passage[] = Array.isArray(rawPassagesSource)
+    ? rawPassagesSource
         .filter((p) => p && typeof p === 'object')
         .map((p, idx) => {
           const obj = p as Record<string, unknown>;
           return {
-            id: String(obj.id ?? `p${idx + 1}`),
+            id: String(obj.id ?? obj.passage_id ?? `p${idx + 1}`),
             title: String(obj.title ?? `Ngữ liệu ${idx + 1}`),
             section: String(obj.section ?? obj.subject ?? 'Tư duy Đọc hiểu'),
+            sectionId: obj.sectionId ? String(obj.sectionId) : undefined,
             content: String(obj.content ?? obj.text ?? ''),
             images: normalizeStringArray(obj.images),
           };
@@ -229,19 +291,14 @@ export function normalizeImportedExamJson(
   const passageMap = new Map<string, Passage>();
   for (const p of passages) passageMap.set(p.id, p);
 
-  let sections: ExamSection[] = Array.isArray(raw.sections)
-    ? raw.sections
-        .filter((s) => s && typeof s === 'object')
-        .map((s, idx) => {
-          const obj = s as Record<string, unknown>;
-          const d = Number(obj.duration_minutes ?? obj.duration ?? 30);
-          return {
-            id: String(obj.id ?? `sec-${idx + 1}`),
-            title: String(obj.title ?? obj.name ?? `Phần ${idx + 1}`),
-            duration_minutes: Number.isFinite(d) && d > 0 ? d : 30,
-          };
-        })
-    : [];
+  let sections: ExamSection[] = rawSectionsList.map((obj, idx) => {
+    const d = Number(obj.duration_minutes ?? obj.duration ?? 30);
+    return {
+      id: String(obj.id ?? obj.section_id ?? `sec-${idx + 1}`),
+      title: String(obj.title ?? obj.section_name ?? obj.name ?? `Phần ${idx + 1}`),
+      duration_minutes: Number.isFinite(d) && d > 0 ? d : 30,
+    };
+  });
 
   const seed = Date.now().toString(36);
   const questions: Question[] = rawQuestions.map((qItem, idx) => {
@@ -249,8 +306,11 @@ export function normalizeImportedExamJson(
       qItem && typeof qItem === 'object'
         ? (qItem as Record<string, unknown>)
         : {};
-    const type = normalizeQuestionType(q.type);
-    const prompt = String(q.prompt ?? q.question ?? q.content ?? '');
+    const type = normalizeQuestionType(q.type ?? q.question_type, q);
+    let prompt = String(q.prompt ?? q.question ?? q.content ?? '');
+    if (type === 'drag_drop') {
+      prompt = prompt.replace(/(?<!\[)\[(blank_[a-zA-Z0-9_-]+|b\d+)\](?!\])/g, '[[$1]]');
+    }
     const options = normalizeOptions(q.options);
     const safeOptions =
       (type === 'single_choice' || type === 'multiple_choice_multi') &&
@@ -290,19 +350,29 @@ export function normalizeImportedExamJson(
 
     const correctAnswers = Array.isArray(q.correctAnswers)
       ? q.correctAnswers.map(String)
-      : Array.isArray(q.correct_answer)
-        ? q.correct_answer.map(String)
+      : Array.isArray(q.accepted_answers) && q.accepted_answers.length > 0
+        ? q.accepted_answers.map(String)
+        : Array.isArray(q.correct_answer)
+          ? q.correct_answer.map(String)
+          : type === 'short_answer' && typeof q.correct_answer === 'string'
+            ? [q.correct_answer]
+            : undefined;
+
+    const rawStatements = Array.isArray(q.statements)
+      ? q.statements
+      : Array.isArray(q.sub_items)
+        ? q.sub_items
         : undefined;
 
-    const statements = Array.isArray(q.statements)
-      ? q.statements
+    const statements = rawStatements
+      ? rawStatements
           .filter((s) => s && typeof s === 'object')
           .map((s, sIdx) => {
             const st = s as Record<string, unknown>;
             return {
               id: String(st.id ?? `s${sIdx + 1}`),
               text: String(st.text ?? st.content ?? ''),
-              correct: Boolean(st.correct),
+              correct: Boolean(st.correct ?? st.correct_answer),
             };
           })
       : undefined;
@@ -317,10 +387,24 @@ export function normalizeImportedExamJson(
               correctWord: String(bl.correctWord ?? bl.answer ?? ''),
             };
           })
-      : undefined;
+      : type === 'drag_drop' &&
+          q.correct_answer &&
+          typeof q.correct_answer === 'object' &&
+          !Array.isArray(q.correct_answer)
+        ? Object.entries(q.correct_answer as Record<string, unknown>).map(([id, val]) => ({
+            id,
+            correctWord: String(val ?? ''),
+          }))
+        : undefined;
+
+    const rawWordBank = Array.isArray(q.wordBank)
+      ? q.wordBank
+      : Array.isArray(q.drag_pool)
+        ? q.drag_pool
+        : undefined;
 
     return {
-      id: String(q.id ?? `q_${seed}_${idx + 1}`),
+      id: String(q.id ?? q.question_id ?? `q_${seed}_${idx + 1}`),
       type,
       section: rawSecLabel || 'Tư duy Toán học',
       sectionId: rawSecId,
@@ -334,9 +418,15 @@ export function normalizeImportedExamJson(
           ? q.correct_answer
           : safeOptions[0]?.id,
       statements,
-      wordBank: Array.isArray(q.wordBank) ? q.wordBank.map(String) : undefined,
+      wordBank: rawWordBank ? rawWordBank.map(String) : undefined,
       blanks,
       correctAnswers,
+      placeholder:
+        q.input_type === 'text'
+          ? 'Nhập cụm từ trả lời...'
+          : q.unit
+            ? `Nhập số (${String(q.unit)})...`
+            : undefined,
       explanation: String(q.explanation ?? ''),
       points:
         Number.isFinite(Number(q.points)) && Number(q.points) > 0

@@ -1,0 +1,289 @@
+{
+  "exam_id": "TSA_2026_SAMPLE_01",
+  "title": "Đề thi mẫu Đánh giá tư duy (TSA - ĐHBK Hà Nội)",
+  "total_duration_minutes": 150,
+  "sections": [
+    {
+      "section_id": "MATH_THINKING",
+      "section_name": "Phần 1: Tư duy Toán học",
+      "duration_minutes": 60,
+      "passages": [],
+      "questions": [
+        {
+          "question_id": "M01",
+          "passage_id": null,
+          "question_type": "single_choice",
+          "content": "Cho hàm số $y = x^3 - 3x^2 + 2$. Giá trị cực tiểu của hàm số đã cho bằng:",
+          "options": [
+            { "id": "A", "text": "$-2$" },
+            { "id": "B", "text": "$2$" },
+            { "id": "C", "text": "$0$" },
+            { "id": "D", "text": "$-4$" }
+          ],
+          "correct_answer": "A",
+          "explanation": "Ta có $y' = 3x^2 - 6x = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$. Vì $y''(2) = 6(2) - 6 = 6 > 0$ nên hàm số đạt cực tiểu tại $x = 2$, với $y_{CT} = 2^3 - 3\\cdot 2^2 + 2 = -2$."
+        },
+        {
+          "question_id": "M02",
+          "passage_id": null,
+          "question_type": "multiple_choice",
+          "content": "Trong không gian $Oxyz$, cho mặt cầu $(S): (x - 1)^2 + (y + 2)^2 + (z - 3)^2 = 16$. Những khẳng định nào sau đây là đúng?",
+          "options": [
+            { "id": "A", "text": "Tâm của mặt cầu $(S)$ là $I(1; -2; 3)$." },
+            { "id": "B", "text": "Bán kính của mặt cầu $(S)$ bằng $16$." },
+            { "id": "C", "text": "Điểm $M(1; 2; 3)$ nằm trên mặt cầu $(S)$." },
+            { "id": "D", "text": "Mặt cầu $(S)$ tiếp xúc với mặt phẳng $(Oxy)$." }
+          ],
+          "correct_answer": ["A", "C"],
+          "explanation": "Mặt cầu $(S)$ có tâm $I(1; -2; 3)$ và bán kính $R = \\sqrt{16} = 4$ (nên A đúng, B sai). Thay tọa độ $M(1; 2; 3)$ vào phương trình $(S)$ được $0^2 + 4^2 + 0^2 = 16$ (C đúng). Khoảng cách từ $I$ đến $(Oxy)$ là $|z_I| = 3 \\neq 4$ nên không tiếp xúc (D sai)."
+        },
+        {
+          "question_id": "M03",
+          "passage_id": null,
+          "question_type": "true_false",
+          "content": "Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 2$ và công sai $d = 3$. Xác định tính đúng/sai của các mệnh đề sau:",
+          "sub_items": [
+            {
+              "id": "a",
+              "text": "Số hạng thứ $5$ của cấp số cộng là $u_5 = 14$.",
+              "correct_answer": true
+            },
+            {
+              "id": "b",
+              "text": "Số $100$ là một số hạng của cấp số cộng $(u_n)$.",
+              "correct_answer": false
+            },
+            {
+              "id": "c",
+              "text": "Tổng $10$ số hạng đầu tiên của cấp số cộng bằng $155$.",
+              "correct_answer": true
+            },
+            {
+              "id": "d",
+              "text": "Dãy số $(v_n)$ với $v_n = 2^{u_n}$ là một cấp số nhân có công bội $q = 8$.",
+              "correct_answer": true
+            }
+          ],
+          "explanation": "a) Đúng: $u_5 = 2 + 4\\cdot 3 = 14$. b) Sai: $2 + 3(n-1) = 100 \\Rightarrow 3(n-1) = 98$ không có nghiệm nguyên $n$. c) Đúng: $S_{10} = \\frac{10}{2}(2\\cdot 2 + 9\\cdot 3) = 155$. d) Đúng: $\\frac{v_{n+1}}{v_n} = 2^{u_{n+1} - u_n} = 2^3 = 8$."
+        },
+        {
+          "question_id": "M04",
+          "passage_id": null,
+          "question_type": "drag_and_drop",
+          "content": "Kéo thả giá trị thích hợp vào ô trống: Phương trình $\\log_2(x^2 - 3x + 2) = 1$ có hai nghiệm phân biệt là $x_1 =$ [blank_1] và $x_2 =$ [blank_2] (với $x_1 < x_2$).",
+          "drag_pool": ["0", "1", "2", "3", "-1"],
+          "correct_answer": {
+            "blank_1": "0",
+            "blank_2": "3"
+          },
+          "explanation": "Phương trình tương đương $x^2 - 3x + 2 = 2^1 \\Leftrightarrow x^2 - 3x = 0 \\Leftrightarrow x = 0$ hoặc $x = 3$. Cả hai giá trị đều thỏa mãn điều kiện $x^2 - 3x + 2 > 0$, do đó $x_1 = 0$ và $x_2 = 3$."
+        },
+        {
+          "question_id": "M05",
+          "passage_id": null,
+          "question_type": "short_answer",
+          "content": "Một chất điểm chuyển động thẳng với phương trình vận tốc $v(t) = 3t^2 + 4t$ (m/s), trong đó $t$ tính bằng giây. Tính quãng đường (mét) chất điểm đi được trong khoảng thời gian từ $t = 1$ s đến $t = 3$ s.",
+          "input_type": "number",
+          "unit": "m",
+          "correct_answer": "42",
+          "accepted_answers": ["42", "42.0", "42,0"],
+          "explanation": "Quãng đường đi được là $S = \\int_1^3 (3t^2 + 4t)\\,dt = \\left(t^3 + 2t^2\\right)\\Big|_1^3 = (27 + 18) - (1 + 2) = 42$ (m)."
+        }
+      ]
+    },
+    {
+      "section_id": "READING_COMP",
+      "section_name": "Phần 2: Tư duy Đọc hiểu",
+      "duration_minutes": 30,
+      "passages": [
+        {
+          "passage_id": "P_READ_01",
+          "title": "Pin thể rắn: Bước ngoặt năng lượng cho thế hệ xe điện mới",
+          "content": "[1] Trong hơn ba thập kỷ qua, pin lithium-ion (Li-ion) dùng chất điện phân lỏng giữ vai trò trụ cột cho thiết bị điện tử và xe điện. Tuy nhiên, công nghệ này đang tiệm cận giới hạn vật lý với mật độ năng lượng phổ biến 250–300 Wh/kg. Ngoài ra, dung môi hữu cơ dễ bay hơi trong chất điện phân lỏng tiềm ẩn nguy cơ cháy nổ khi pin va đập hoặc quá nhiệt, thúc đẩy giới khoa học phát triển pin thể rắn (solid-state battery).\n\n[2] Pin thể rắn thay thế hoàn toàn chất điện phân lỏng bằng chất điện phân rắn từ gốm oxit, vật liệu sunfua hoặc polyme. Cấu trúc này loại bỏ dung môi dễ cháy, nâng cao độ an toàn nhiệt trong điều kiện khắc nghiệt. Quan trọng hơn, chất điện phân rắn đủ cứng để ngăn chặn sự hình thành nhánh cây lithium (dendrite) gây đoản mạch. Nhờ kiểm soát được dendrite, nhà sản xuất có thể dùng cực dương kim loại lithium nguyên chất thay cho than chì, đẩy mật độ năng lượng lên 400–500 Wh/kg và rút ngắn thời gian sạc nhanh xuống dưới 15 phút.\n\n[3] Dù vậy, pin thể rắn vẫn đối mặt với nhiều thách thức kỹ thuật trước khi sản xuất đại trà. Thứ nhất, độ dẫn ion của chất điện phân rắn ở nhiệt độ phòng vẫn thấp hơn chất điện phân lỏng. Thứ hai, tiếp xúc giữa điện cực rắn và chất điện phân rắn thiếu tính linh hoạt; qua nhiều chu kỳ sạc-xả, điện cực giãn nở làm phát sinh các khe hở cơ học nhỏ, kéo theo điện trở giao diện tăng cao và làm suy giảm công suất pin. Thứ ba, vật liệu điện phân gốc sunfua rất nhạy cảm với độ ẩm và có thể sinh khí hydro sunfua độc hại khi gặp hơi nước, buộc dây chuyền sản xuất phải duy trì môi trường khí trơ cực khô tốn kém.\n\n[4] Để rút ngắn lộ trình từ phòng thí nghiệm ra thị trường, nhiều tập đoàn công nghệ và hãng xe đang triển khai chiến lược quá độ bằng pin bán thể rắn (semi-solid) kết hợp lớp phủ nano trung gian nhằm ổn định bề mặt tiếp xúc. Theo dự báo của các chuyên gia năng lượng, giai đoạn 2027–2030, pin thể rắn sẽ bắt đầu thương mại hóa trên các dòng xe điện cao cấp trước khi giảm giá thành để phổ cập rộng rãi."
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "R01",
+          "passage_id": "P_READ_01",
+          "question_type": "single_choice",
+          "content": "Theo đoạn [2], việc thay thế than chì bằng cực dương kim loại lithium nguyên chất trong pin thể rắn mang lại lợi ích trực tiếp nào sau đây?",
+          "options": [
+            { "id": "A", "text": "Loại bỏ hoàn toàn nhu cầu sử dụng vật liệu gốm oxit và sunfua." },
+            { "id": "B", "text": "Tăng mật độ năng lượng lên 400–500 Wh/kg và rút ngắn thời gian sạc." },
+            { "id": "C", "text": "Giảm điện trở giao diện khi pin vận hành ở nhiệt độ thấp." },
+            { "id": "D", "text": "Cho phép dây chuyền sản xuất hoạt động trong không khí ẩm bình thường." }
+          ],
+          "correct_answer": "B",
+          "explanation": "Câu cuối đoạn [2] nêu rõ: nhờ dùng cực dương kim loại lithium nguyên chất thay cho than chì, pin thể rắn có thể đẩy mật độ năng lượng lên 400–500 Wh/kg và rút ngắn thời gian sạc nhanh xuống dưới 15 phút."
+        },
+        {
+          "question_id": "R02",
+          "passage_id": "P_READ_01",
+          "question_type": "multiple_choice",
+          "content": "Theo đoạn [3], những rào cản nào hiện đang cản trở quá trình sản xuất và vận hành của pin thể rắn?",
+          "options": [
+            { "id": "A", "text": "Độ dẫn ion ở nhiệt độ phòng còn thấp hơn chất điện phân lỏng." },
+            { "id": "B", "text": "Dung môi hữu cơ trong chất điện phân rắn dễ bay hơi gây cháy nổ." },
+            { "id": "C", "text": "Sự giãn nở của điện cực tạo khe hở cơ học làm tăng điện trở giao diện." },
+            { "id": "D", "text": "Vật liệu sunfua đòi hỏi môi trường sản xuất khí trơ cực khô tốn kém." }
+          ],
+          "correct_answer": ["A", "C", "D"],
+          "explanation": "Đoạn [3] liệt kê 3 thách thức: độ dẫn ion ở nhiệt độ phòng thấp (A), khe hở cơ học làm tăng điện trở giao diện (C), và vật liệu sunfua cần môi trường khí trơ cực khô (D). Phương án B sai vì dung môi hữu cơ dễ bay hơi là nhược điểm của pin Li-ion truyền thống."
+        },
+        {
+          "question_id": "R03",
+          "passage_id": "P_READ_01",
+          "question_type": "true_false",
+          "content": "Dựa vào toàn bộ bài đọc, xác định tính đúng/sai của các nhận định sau:",
+          "sub_items": [
+            {
+              "id": "a",
+              "text": "Pin Li-ion truyền thống hiện nay đã đạt đến mức mật độ năng lượng 400–500 Wh/kg.",
+              "correct_answer": false
+            },
+            {
+              "id": "b",
+              "text": "Chất điện phân rắn giúp ngăn chặn sự hình thành nhánh cây lithium gây đoản mạch.",
+              "correct_answer": true
+            },
+            {
+              "id": "c",
+              "text": "Vật liệu điện phân gốc sunfua hoàn toàn trơ với độ ẩm trong không khí.",
+              "correct_answer": false
+            },
+            {
+              "id": "d",
+              "text": "Pin bán thể rắn được xem là giải pháp bước đệm trước khi phổ cập pin thể rắn hoàn toàn.",
+              "correct_answer": true
+            }
+          ],
+          "explanation": "a) Sai: đoạn [1] nêu pin Li-ion chỉ đạt khoảng 250–300 Wh/kg. b) Đúng: nêu tại đoạn [2]. c) Sai: đoạn [3] nêu vật liệu sunfua rất nhạy cảm với độ ẩm và có thể sinh khí độc. d) Đúng: nêu tại đoạn [4]."
+        },
+        {
+          "question_id": "R04",
+          "passage_id": "P_READ_01",
+          "question_type": "drag_and_drop",
+          "content": "Kéo thả cụm từ thích hợp từ bài đọc để hoàn thành đoạn tóm tắt sau: Chất điện phân rắn giúp ngăn chặn sự hình thành [blank_1] gây đoản mạch, trong khi pin [blank_2] được triển khai như bước đệm trước khi pin thể rắn thương mại hóa rộng rãi.",
+          "drag_pool": [
+            "nhánh cây lithium",
+            "bán thể rắn",
+            "dung môi hữu cơ",
+            "khí trơ cực khô",
+            "lớp phủ nano"
+          ],
+          "correct_answer": {
+            "blank_1": "nhánh cây lithium",
+            "blank_2": "bán thể rắn"
+          },
+          "explanation": "Theo đoạn [2], chất điện phân rắn ngăn chặn sự hình thành nhánh cây lithium (dendrite). Theo đoạn [4], pin bán thể rắn (semi-solid) là chiến lược quá độ làm bước đệm."
+        },
+        {
+          "question_id": "R05",
+          "passage_id": "P_READ_01",
+          "question_type": "short_answer",
+          "content": "Tìm một cụm từ (không quá 4 tiếng) trong đoạn [3] chỉ đại lượng bị tăng lên khi xuất hiện các khe hở cơ học giữa điện cực rắn và chất điện phân rắn.",
+          "input_type": "text",
+          "unit": null,
+          "correct_answer": "điện trở giao diện",
+          "accepted_answers": ["điện trở giao diện", "Điện trở giao diện"],
+          "explanation": "Câu 3 đoạn [3] viết: 'vật liệu điện cực giãn nở làm phát sinh các khe hở cơ học nhỏ, kéo theo điện trở giao diện tăng cao và làm suy giảm công suất pin'."
+        }
+      ]
+    },
+    {
+      "section_id": "SCIENTIFIC_THINKING",
+      "section_name": "Phần 3: Tư duy Khoa học / Giải quyết vấn đề",
+      "duration_minutes": 60,
+      "passages": [
+        {
+          "passage_id": "P_SCI_01",
+          "title": "Khảo sát động học phản ứng phân hủy hydrogen peroxide (H₂O₂)",
+          "content": "Hydrogen peroxide ($\\text{H}_2\\text{O}_2$) trong dung dịch nước tự phân hủy chậm theo phương trình:\n$$2\\text{H}_2\\text{O}_2(aq) \\xrightarrow{\\text{I}^-} 2\\text{H}_2\\text{O}(l) + \\text{O}_2(g)$$\n\nMột nhóm học sinh tiến hành khảo sát tốc độ phản ứng phân hủy $\\text{H}_2\\text{O}_2$ ở $25^\\circ\\text{C}$ với thể tích dung dịch không đổi $V = 100\\text{ mL} = 0{,}1\\text{ L}$, sử dụng ion $\\text{I}^-$ làm chất xúc tác. Nhóm thực hiện hai thí nghiệm với nồng độ ban đầu $[\\text{H}_2\\text{O}_2]_0 = 0{,}80\\text{ mol/L}$ nhưng thay đổi nồng độ chất xúc tác $[\\text{I}^-]_0$:\n- **Thí nghiệm 1**: $[\\text{I}^-]_0 = 0{,}02\\text{ mol/L}$.\n- **Thí nghiệm 2**: $[\\text{I}^-]_0 = 0{,}04\\text{ mol/L}$.\n\nKết quả đo nồng độ $\\text{H}_2\\text{O}_2$ còn lại theo thời gian $t$ được ghi lại trong Bảng 1:\n\n| Thời gian $t$ (s) | $0$ | $20$ | $40$ | $60$ | $80$ |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| **$[\\text{H}_2\\text{O}_2]$ ở Thí nghiệm 1 (mol/L)** | $0{,}80$ | $0{,}56$ | $0{,}40$ | $0{,}28$ | $0{,}20$ |\n| **$[\\text{H}_2\\text{O}_2]$ ở Thí nghiệm 2 (mol/L)** | $0{,}80$ | $0{,}40$ | $0{,}20$ | $0{,}10$ | $0{,}05$ |"
+        }
+      ],
+      "questions": [
+        {
+          "question_id": "S01",
+          "passage_id": "P_SCI_01",
+          "question_type": "single_choice",
+          "content": "Dựa vào Bảng 1, tốc độ trung bình phân hủy $\\text{H}_2\\text{O}_2$ (tính theo công thức $\\bar{v} = -\\frac{\\Delta [\\text{H}_2\\text{O}_2]}{\\Delta t}$) trong $40\\text{ s}$ đầu tiên của Thí nghiệm 1 là:",
+          "options": [
+            { "id": "A", "text": "$0{,}010\\text{ mol/(L}\\cdot\\text{s)}$" },
+            { "id": "B", "text": "$0{,}015\\text{ mol/(L}\\cdot\\text{s)}$" },
+            { "id": "C", "text": "$0{,}020\\text{ mol/(L}\\cdot\\text{s)}$" },
+            { "id": "D", "text": "$0{,}005\\text{ mol/(L}\\cdot\\text{s)}$" }
+          ],
+          "correct_answer": "A",
+          "explanation": "Trong $40\\text{ s}$ đầu của Thí nghiệm 1, nồng độ $\\text{H}_2\\text{O}_2$ giảm từ $0{,}80\\text{ mol/L}$ xuống $0{,}40\\text{ mol/L}$, nên $\\bar{v} = \\frac{0{,}80 - 0{,}40}{40} = 0{,}010\\text{ mol/(L}\\cdot\\text{s)}$."
+        },
+        {
+          "question_id": "S02",
+          "passage_id": "P_SCI_01",
+          "question_type": "multiple_choice",
+          "content": "Từ dữ liệu Bảng 1 và thông tin thí nghiệm, những kết luận nào sau đây là đúng?",
+          "options": [
+            { "id": "A", "text": "Chu kỳ bán hủy (thời gian để nồng độ giảm một nửa) của $\\text{H}_2\\text{O}_2$ ở Thí nghiệm 1 là $40\\text{ s}$." },
+            { "id": "B", "text": "Ion $\\text{I}^-$ bị tiêu hao hoàn toàn sau khi $\\text{H}_2\\text{O}_2$ phân hủy hết." },
+            { "id": "C", "text": "Khi tăng gấp đôi nồng độ xúc tác $\\text{I}^-$, chu kỳ bán hủy giảm đi một nửa." },
+            { "id": "D", "text": "Khi phản ứng kết thúc hoàn toàn, tổng lượng khí $\\text{O}_2$ thu được ở Thí nghiệm 2 nhiều gấp đôi Thí nghiệm 1." }
+          ],
+          "correct_answer": ["A", "C"],
+          "explanation": "Ở Thí nghiệm 1, nồng độ giảm từ $0{,}80 \\to 0{,}40 \\to 0{,}20\\text{ mol/L}$ sau mỗi $40\\text{ s}$ nên $t_{1/2} = 40\\text{ s}$ (A đúng). Ở Thí nghiệm 2 khi $[\\text{I}^-]_0$ tăng gấp đôi, nồng độ giảm một nửa chỉ sau $20\\text{ s}$ (C đúng). Xúc tác $\\text{I}^-$ không bị tiêu hao sau phản ứng (B sai) và lượng $\\text{H}_2\\text{O}_2$ ban đầu ở hai thí nghiệm bằng nhau nên tổng mol $\\text{O}_2$ thu được bằng nhau (D sai)."
+        },
+        {
+          "question_id": "S03",
+          "passage_id": "P_SCI_01",
+          "question_type": "true_false",
+          "content": "Xét Thí nghiệm 1 với thể tích dung dịch $V = 100\\text{ mL}$. Xác định tính đúng/sai của các mệnh đề sau:",
+          "sub_items": [
+            {
+              "id": "a",
+              "text": "Sau $80\\text{ s}$, có $75\\%$ lượng $\\text{H}_2\\text{O}_2$ ban đầu đã bị phân hủy.",
+              "correct_answer": true
+            },
+            {
+              "id": "b",
+              "text": "Số mol $\\text{H}_2\\text{O}_2$ đã phân hủy trong $40\\text{ s}$ đầu tiên là $0{,}04\\text{ mol}$.",
+              "correct_answer": true
+            },
+            {
+              "id": "c",
+              "text": "Thể tích khí $\\text{O}_2$ (ở điều kiện chuẩn $24{,}79\\text{ L/mol}$) thoát ra trong $40\\text{ s}$ đầu bằng $0{,}9916\\text{ L}$.",
+              "correct_answer": false
+            },
+            {
+              "id": "d",
+              "text": "Nếu tiếp tục đo đến $t = 120\\text{ s}$, nồng độ $\\text{H}_2\\text{O}_2$ còn lại xấp xỉ $0{,}10\\text{ mol/L}$.",
+              "correct_answer": true
+            }
+          ],
+          "explanation": "a) Đúng: $\\frac{0{,}80 - 0{,}20}{0{,}80}\\times 100\\% = 75\\%$. b) Đúng: $n_{\\text{H}_2\\text{O}_2\\text{ pư}} = (0{,}80 - 0{,}40)\\times 0{,}1 = 0{,}04\\text{ mol}$. c) Sai: $n_{\\text{O}_2} = \\frac{1}{2}n_{\\text{H}_2\\text{O}_2\\text{ pư}} = 0{,}02\\text{ mol} \\Rightarrow V_{\\text{O}_2} = 0{,}02\\times 24{,}79 = 0{,}4958\\text{ L}$. d) Đúng: sau thêm một chu kỳ bán hủy $40\\text{ s}$ nữa, nồng độ giảm từ $0{,}20$ xuống $0{,}10\\text{ mol/L}$."
+        },
+        {
+          "question_id": "S04",
+          "passage_id": "P_SCI_01",
+          "question_type": "drag_and_drop",
+          "content": "Kéo thả từ khóa/giá trị thích hợp vào ô trống: Trong phản ứng trên, chất xúc tác $\\text{I}^-$ làm [blank_1] năng lượng hoạt hóa của phản ứng. Ở Thí nghiệm 2, thời gian để nồng độ $\\text{H}_2\\text{O}_2$ giảm từ $0{,}40\\text{ mol/L}$ xuống $0{,}10\\text{ mol/L}$ là [blank_2] giây.",
+          "drag_pool": ["giảm", "tăng", "20", "40", "60"],
+          "correct_answer": {
+            "blank_1": "giảm",
+            "blank_2": "40"
+          },
+          "explanation": "Chất xúc tác làm giảm năng lượng hoạt hóa giúp phản ứng xảy ra nhanh hơn. Theo Bảng 1 ở Thí nghiệm 2, tại $t = 20\\text{ s}$ nồng độ là $0{,}40\\text{ mol/L}$ và tại $t = 60\\text{ s}$ là $0{,}10\\text{ mol/L}$, khoảng thời gian là $60 - 20 = 40\\text{ s}$."
+        },
+        {
+          "question_id": "S05",
+          "passage_id": "P_SCI_01",
+          "question_type": "short_answer",
+          "content": "Trong Thí nghiệm 1, tính tổng số mol khí $\\text{O}_2$ thu được trong $80\\text{ s}$ đầu tiên (biết thể tích dung dịch $V = 100\\text{ mL}$).",
+          "input_type": "number",
+          "unit": "mol",
+          "correct_answer": "0.03",
+          "accepted_answers": ["0.03", "0,03"],
+          "explanation": "Sau $80\\text{ s}$ ở Thí nghiệm 1, nồng độ $\\text{H}_2\\text{O}_2$ giảm $0{,}80 - 0{,}20 = 0{,}60\\text{ mol/L}$, tương ứng $n_{\\text{H}_2\\text{O}_2\\text{ pư}} = 0{,}60 \\times 0{,}1 = 0{,}06\\text{ mol}$. Suy ra $n_{\\text{O}_2} = \\frac{1}{2}n_{\\text{H}_2\\text{O}_2\\text{ pư}} = 0{,}03\\text{ mol}$."
+        }
+      ]
+    }
+  ]
+}

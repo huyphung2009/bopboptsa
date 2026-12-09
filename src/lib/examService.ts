@@ -1,4 +1,5 @@
 import { SAMPLE_EXAM } from '../data/sampleExam';
+import { TSA_SAMPLE_EXAM_2026 } from '../data/tsaSampleExam2026';
 import type { AttemptRecord, Exam, ExamSection, Passage, Question } from '../types/exam';
 import { normalizeExamType } from '../utils/examTypes';
 import { supabase } from './supabase';
@@ -82,7 +83,7 @@ export async function fetchExams(): Promise<{
     if (error) {
       console.error('[fetchExams] Supabase error:', error);
       return {
-        exams: [SAMPLE_EXAM],
+        exams: [TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM],
         fromFallback: true,
         errorMessage: error.message,
       };
@@ -90,7 +91,7 @@ export async function fetchExams(): Promise<{
 
     if (!data || data.length === 0) {
       return {
-        exams: [SAMPLE_EXAM],
+        exams: [TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM],
         fromFallback: true,
       };
     }
@@ -98,19 +99,25 @@ export async function fetchExams(): Promise<{
     const normalized = data.map(normalizeExamRow).filter((e) => e.questions.length > 0);
     if (normalized.length === 0) {
       return {
-        exams: [SAMPLE_EXAM],
+        exams: [TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM],
         fromFallback: true,
       };
     }
 
+    const hasSample2026 = normalized.some(
+      (e) =>
+        e.id === TSA_SAMPLE_EXAM_2026.id ||
+        e.title.trim().toLowerCase() === TSA_SAMPLE_EXAM_2026.title.trim().toLowerCase()
+    );
+
     return {
-      exams: normalized,
+      exams: hasSample2026 ? normalized : [TSA_SAMPLE_EXAM_2026, ...normalized],
       fromFallback: false,
     };
   } catch (err) {
     console.error('[fetchExams] Unexpected error:', err);
     return {
-      exams: [SAMPLE_EXAM],
+      exams: [TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM],
       fromFallback: true,
       errorMessage: err instanceof Error ? err.message : 'Lỗi kết nối Supabase',
     };
