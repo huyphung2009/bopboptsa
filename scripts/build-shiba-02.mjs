@@ -1,7 +1,7 @@
 import { renderAllShiba02Figures } from './render-shiba-02-figures.mjs';
 import { processAndSaveTsaExam } from './pdf-to-tsa.mjs';
 
-const imgs = renderAllShiba02Figures();
+const imgs = await renderAllShiba02Figures();
 
 const examJson = {
   exam_id: 'TSA_2027_SHIBA_02',
@@ -986,7 +986,7 @@ $$HCHO \\xrightarrow{+AgNO_3/NH_3} (NH_4)_2CO_3 + 4Ag$$
 $$\\underbrace{RCHO}_{R \\ne H} \\xrightarrow{+AgNO_3/NH_3} RCOONH_4 + 2Ag$$
 
 Trong thực tiễn, glucose không chỉ là nguồn năng lượng thiết yếu cho cơ thể sống mà còn được ứng dụng rộng rãi trong đời sống và công nghiệp. Trong công nghiệp thực phẩm, glucose tạo vị ngọt dịu, ít gắt, đồng thời cải thiện cấu trúc và độ ổn định của sản phẩm. Ngoài ra, glucose còn là nguyên liệu quan trọng trong sản xuất rượu etylic, acid hữu cơ và nhiều chế phẩm sinh học khác.`,
-          images: [imgs.sci_p7_glucose],
+          images: [imgs.sci_p7_glucose, imgs.sci_p7_glucoside],
         },
         {
           passage_id: 'P_SCI_08',
@@ -1006,7 +1006,7 @@ Cả áp suất không khí và áp suất hơi đều phụ thuộc vào nhiệ
 <table><tr><th>Nhiệt độ (°C)</th><th>Áp suất hơi ($kPa$)</th></tr><tr><td>$20$</td><td>$2,34$</td></tr><tr><td>$30$</td><td>$4,26$</td></tr><tr><td>$40$</td><td>$7,38$</td></tr><tr><td>$50$</td><td>$12,34$</td></tr><tr><td>$60$</td><td>$19,93$</td></tr><tr><td>$70$</td><td>$31,18$</td></tr><tr><td>$80$</td><td>$47,37$</td></tr><tr><td>$90$</td><td>$70,12$</td></tr><tr><td>$100$</td><td>$101,32$</td></tr></table>
 
 *(Hình 2. Lượng nước đã được dịch chuyển lên theo nhiệt độ — Các đường cong khác nhau thể hiện thể tích không khí ban đầu ở bình chứa phía dưới $V_0$ khác nhau. Hình 3. Đồ thị chỉ ra sự phụ thuộc của nhiệt độ và năng lượng mà khối nước đá ở bình dưới nhận được.)*`,
-          images: [imgs.sci_p8_moka, imgs.sci_p8_graphs],
+          images: [imgs.sci_p8_moka, imgs.sci_p8_fig2, imgs.sci_p8_fig3],
         },
       ],
       questions: [

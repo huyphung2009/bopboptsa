@@ -78,7 +78,7 @@ function slugify(input) {
 /**
  * Render a single PDF page to a 300-DPI PNG canvas.
  */
-async function renderPage300Dpi(page) {
+export async function renderPage300Dpi(page) {
   const viewport = page.getViewport({ scale: PDF_SCALE });
   const factory = new NodeCanvasFactory();
   const { canvas, context } = factory.create(viewport.width, viewport.height);
@@ -100,7 +100,7 @@ async function renderPage300Dpi(page) {
  * Crop a region from a 300-DPI page canvas using normalized [ymin, xmin, ymax, xmax] (0..1000)
  * and ALWAYS add CROP_PADDING_PX (20px) safety margin on all 4 sides.
  */
-function cropNormalizedBoxWithPadding(canvas, box2d, paddingPx = CROP_PADDING_PX) {
+export function cropNormalizedBoxWithPadding(canvas, box2d, paddingPx = CROP_PADDING_PX) {
   const [ymin, xmin, ymax, xmax] = box2d;
   const w = canvas.width;
   const h = canvas.height;
@@ -471,7 +471,48 @@ export async function processAndSaveTsaExam({
         .replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/, '$1-$2-4$3-8$4-$5')
         .slice(0, 36);
 
-      // Flatten passages and questions for Supabase `exams` table
+      // Upload local /exam-images/... files to Supabase Storage so deployed web (Vercel) can load them too
+      const uploadedUrlMap = new Map();
+      const uploadImageIfLocal = async (imgUrl) => {
+        if (!imgUrl || !imgUrl.startsWith('/exam-images/')) return imgUrl;
+        if (uploadedUrlMap.has(imgUrl)) return uploadedUrlMap.get(imgUrl);
+        const localFile = path.join(PUBLIC_DIR, imgUrl.replace(/^\//, ''));
+        if (!fs.existsSync(localFile)) return imgUrl;
+        try {
+          const storagePath = imgUrl.replace(/^\/exam-images\//, '');
+          const uploadRes = await fetch(
+            `${supabaseUrl}/storage/v1/object/exam-images/${storagePath}`,
+            {
+              method: 'POST',
+              headers: {
+                apikey: supabaseKey,
+                Authorization: `Bearer ${supabaseKey}`,
+                'Content-Type': 'image/png',
+                'x-upsert': 'true',
+              },
+              body: fs.readFileSync(localFile),
+            }
+          );
+          if (uploadRes.ok) {
+            const publicStorageUrl = `${supabaseUrl}/storage/v1/object/public/exam-images/${storagePath}`;
+            uploadedUrlMap.set(imgUrl, publicStorageUrl);
+            return publicStorageUrl;
+          }
+        } catch {
+          // ignore storage upload failure and keep local URL
+        }
+        return imgUrl;
+      };
+
+      const normalizeTypeForDb = (t) => {
+        if (t === 'multiple_choice' || t === 'multiple_choice_multi') return 'multiple_choice_multi';
+        if (t === 'drag_and_drop' || t === 'drag_drop') return 'drag_drop';
+        if (t === 'true_false') return 'true_false';
+        if (t === 'short_answer') return 'short_answer';
+        return 'single_choice';
+      };
+
+      // Flatten passages and questions into exact frontend `Exam` schema for Supabase `exams` table
       const allPassages = [];
       const allQuestions = [];
       const dbSections = [];
@@ -482,22 +523,87 @@ export async function processAndSaveTsaExam({
           duration_minutes: sec.duration_minutes,
         });
         for (const p of sec.passages || []) {
+          const mappedImgs = Array.isArray(p.images)
+            ? await Promise.all(p.images.map(uploadImageIfLocal))
+            : undefined;
           allPassages.push({
             id: p.passage_id,
             title: p.title,
             section: sec.section_name,
             sectionId: sec.section_id,
             content: p.content,
-            ...(p.images ? { images: p.images } : {}),
+            ...(mappedImgs && mappedImgs.length > 0 ? { images: mappedImgs } : {}),
           });
         }
         for (const q of sec.questions || []) {
+          const qType = normalizeTypeForDb(q.question_type || q.type);
+          let prompt = String(q.prompt ?? q.content ?? '');
+          if (qType === 'drag_drop') {
+            prompt = prompt.replace(/(?<!\[)\[(blank_[a-zA-Z0-9_-]+|b\d+)\](?!\])/g, '[[$1]]');
+          }
+          const mappedImgs = Array.isArray(q.images)
+            ? await Promise.all(q.images.map(uploadImageIfLocal))
+            : undefined;
+
+          const statements = Array.isArray(q.statements)
+            ? q.statements
+            : Array.isArray(q.sub_items)
+              ? q.sub_items.map((s, idx) => ({
+                  id: String(s.id ?? `s${idx + 1}`),
+                  text: String(s.text ?? ''),
+                  correct: Boolean(s.correct ?? s.correct_answer),
+                }))
+              : undefined;
+
+          const blanks = Array.isArray(q.blanks)
+            ? q.blanks
+            : qType === 'drag_drop' &&
+                q.correct_answer &&
+                typeof q.correct_answer === 'object' &&
+                !Array.isArray(q.correct_answer)
+              ? Object.entries(q.correct_answer).map(([id, val]) => ({
+                  id,
+                  correctWord: String(val ?? ''),
+                }))
+              : undefined;
+
+          const wordBank = Array.isArray(q.wordBank)
+            ? q.wordBank
+            : Array.isArray(q.drag_pool)
+              ? q.drag_pool
+              : undefined;
+
+          const correctAnswers = Array.isArray(q.correctAnswers)
+            ? q.correctAnswers
+            : Array.isArray(q.accepted_answers) && q.accepted_answers.length > 0
+              ? q.accepted_answers
+              : Array.isArray(q.correct_answer)
+                ? q.correct_answer
+                : qType === 'short_answer' && typeof q.correct_answer === 'string'
+                  ? [q.correct_answer]
+                  : undefined;
+
+          const correctOption =
+            q.correctOption ??
+            (typeof q.correct_answer === 'string' && qType === 'single_choice'
+              ? q.correct_answer
+              : undefined);
+
           allQuestions.push({
-            ...q,
-            id: q.question_id,
+            id: q.question_id || q.id,
+            type: qType,
             section: sec.section_name,
             sectionId: sec.section_id,
-            passageId: q.passage_id || undefined,
+            ...(q.passage_id ? { passageId: q.passage_id } : {}),
+            prompt,
+            ...(mappedImgs && mappedImgs.length > 0 ? { images: mappedImgs } : {}),
+            ...(Array.isArray(q.options) ? { options: q.options } : {}),
+            ...(correctOption ? { correctOption } : {}),
+            ...(statements ? { statements } : {}),
+            ...(wordBank ? { wordBank } : {}),
+            ...(blanks ? { blanks } : {}),
+            ...(correctAnswers ? { correctAnswers } : {}),
+            ...(q.explanation ? { explanation: q.explanation } : {}),
           });
         }
       }

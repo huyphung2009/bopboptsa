@@ -52,13 +52,13 @@ function normalizeExamRow(row: any): Exam {
         ? row.content
         : row;
 
-  const passages: Passage[] = Array.isArray(payload.passages)
+  const rawPassages = Array.isArray(payload.passages)
     ? payload.passages
     : Array.isArray(row.passages)
       ? row.passages
       : [];
 
-  const questions: Question[] = Array.isArray(payload.questions)
+  const rawQuestions = Array.isArray(payload.questions)
     ? payload.questions
     : Array.isArray(row.questions)
       ? row.questions
@@ -69,6 +69,31 @@ function normalizeExamRow(row: any): Exam {
     : Array.isArray(row.sections)
       ? row.sections
       : undefined;
+
+  const needsNormalization = rawQuestions.some(
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    (q: any) => q && typeof q === 'object' && (!q.prompt || !q.type)
+  );
+
+  let passages: Passage[] = rawPassages;
+  let questions: Question[] = rawQuestions;
+  if (needsNormalization && rawQuestions.length > 0) {
+    const { exam: normalized } = normalizeImportedExamJson(
+      {
+        title: row.title ?? payload.title,
+        description: row.description ?? payload.description,
+        exam_type: row.exam_type ?? payload.exam_type,
+        section: row.section ?? payload.section,
+        duration_minutes: row.duration_minutes ?? payload.duration_minutes,
+        sections,
+        passages: rawPassages,
+        questions: rawQuestions,
+      },
+      normalizeExamType(row.exam_type ?? payload.exam_type)
+    );
+    passages = normalized.passages;
+    questions = normalized.questions;
+  }
 
   return {
     id: String(row.id ?? payload.id ?? crypto.randomUUID()),
