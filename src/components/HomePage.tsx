@@ -43,6 +43,7 @@ import { LeaderboardModal } from './LeaderboardModal';
 import { LegalModal, type LegalTab } from './LegalModal';
 import { MistTyper } from './MistTyper';
 import { ParabolLogo } from './ParabolLogo';
+import { StudentIdLookupModal } from './StudentIdLookupModal';
 import { ParticleCanvas } from './ParticleCanvas';
 import { RankBadge, XpProgressBar } from './RankBadge';
 import { RanksModal } from './RanksModal';
@@ -134,6 +135,7 @@ export const HomePage: React.FC<HomePageProps> = ({
 
   const [scrolled, setScrolled] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [idLookupOpen, setIdLookupOpen] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 18);
@@ -275,6 +277,14 @@ export const HomePage: React.FC<HomePageProps> = ({
               >
                 <Flame className="w-3.5 h-3.5 text-crimson" />
                 Truy nã câu khó
+              </button>
+              <button
+                type="button"
+                onClick={() => setIdLookupOpen(true)}
+                className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13.5px] font-medium text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+              >
+                <Search className="w-3.5 h-3.5 text-crimson" />
+                Tra ID câu hỏi
               </button>
               <button
                 type="button"
@@ -447,6 +457,17 @@ export const HomePage: React.FC<HomePageProps> = ({
               >
                 <Flame className="w-4 h-4" />
                 Truy nã câu khó
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setDrawerOpen(false);
+                  setIdLookupOpen(true);
+                }}
+                className="w-full text-left rounded-2xl px-3.5 py-3 text-[15px] font-medium text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition flex items-center gap-2"
+              >
+                <Search className="w-4 h-4 text-crimson" />
+                Tra ID câu hỏi
               </button>
               <button
                 type="button"
@@ -1298,6 +1319,12 @@ export const HomePage: React.FC<HomePageProps> = ({
           setAuthNotice(notice);
           setAuthModalOpen(true);
         }}
+      />
+
+      <StudentIdLookupModal
+        isOpen={idLookupOpen}
+        onClose={() => setIdLookupOpen(false)}
+        exams={exams}
       />
     </div>
   );
