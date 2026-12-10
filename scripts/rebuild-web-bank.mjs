@@ -8,7 +8,7 @@ const toan = JSON.parse(fs.readFileSync(path.join(BANK, 'toan.json'), 'utf8'));
 const docHieu = JSON.parse(fs.readFileSync(path.join(BANK, 'doc_hieu.json'), 'utf8'));
 const khoaHoc = JSON.parse(fs.readFileSync(path.join(BANK, 'khoa_hoc.json'), 'utf8'));
 
-function mapToWebItem(q) {
+function mapToWebItem(q, sharedPassageImgs = new Set()) {
   const isTF = q.question_type === 'Dung_Sai_4_y';
   const isDrag = q.question_type === 'Keo_tha';
 
@@ -28,6 +28,9 @@ function mapToWebItem(q) {
     if (Array.isArray(q.options.blanks)) blanks = q.options.blanks;
   }
 
+  const groupImgs = sharedPassageImgs.size > 0 ? [...sharedPassageImgs] : undefined;
+  const distinctQImgs = (q.figures || []).filter((img) => !sharedPassageImgs.has(img));
+
   return {
     id: q.id,
     section: q.section,
@@ -36,9 +39,9 @@ function mapToWebItem(q) {
     question_type: q.question_type,
     group_id: q.passage_id || undefined,
     group_content: q.passage_text || undefined,
-    group_images: q.figures?.length ? q.figures : undefined,
+    group_images: groupImgs,
     prompt: q.content,
-    images: q.figures?.length ? q.figures : undefined,
+    images: distinctQImgs.length ? distinctQImgs : undefined,
     options,
     statements,
     wordBank,
@@ -51,7 +54,30 @@ function mapToWebItem(q) {
   };
 }
 
-const webBank = [...toan, ...docHieu, ...khoaHoc].map(mapToWebItem);
+// Compute shared passage images per passage_id so question.images never duplicates passage.images
+const passageSharedImgs = new Map();
+for (const q of [...docHieu, ...khoaHoc]) {
+  if (!q.passage_id) continue;
+  if (!passageSharedImgs.has(q.passage_id)) passageSharedImgs.set(q.passage_id, new Map());
+  const cntMap = passageSharedImgs.get(q.passage_id);
+  for (const img of q.figures || []) {
+    cntMap.set(img, (cntMap.get(img) || 0) + 1);
+  }
+}
+
+const getSharedSet = (pid) => {
+  if (!pid || !passageSharedImgs.has(pid)) return new Set();
+  const cntMap = passageSharedImgs.get(pid);
+  const shared = new Set();
+  for (const [img, cnt] of cntMap.entries()) {
+    if (cnt >= 2) shared.add(img);
+  }
+  return shared;
+};
+
+const webBank = [...toan, ...docHieu, ...khoaHoc].map((q) =>
+  mapToWebItem(q, getSharedSet(q.passage_id))
+);
 fs.writeFileSync(path.join(ROOT, 'public', 'tsa-math-bank.json'), JSON.stringify(webBank, null, 2), 'utf8');
 
 const withOpts = webBank.filter((x) => x.options?.length).length;

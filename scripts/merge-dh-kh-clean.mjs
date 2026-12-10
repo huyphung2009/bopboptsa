@@ -31,6 +31,46 @@ const PDF_MAP = {
     ROOT,
     'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 5 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
   ),
+  kh6_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 6 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh7_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 7 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh8_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 8 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh9_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 9 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh10_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 10 - TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh11_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 11 - TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh12_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 12 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh13_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 13 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh14_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 14 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh15_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 15 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải).-stamped.pdf'
+  ),
 };
 
 const pdfDocs = {};
@@ -117,6 +157,16 @@ for (const [fname, srcLabel] of [
   ['dh_sol_3.json', 'Đề 3 - Tư duy Đọc hiểu (TSA 2025)'],
   ['dh_sol_4.json', 'Đề 4 - Tư duy Đọc hiểu (TSA 2025)'],
   ['dh_sol_5.json', 'Đề 5 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_6.json', 'Đề 6 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_7.json', 'Đề 7 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_8.json', 'Đề 8 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_9.json', 'Đề 9 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_10.json', 'Đề 10 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_11.json', 'Đề 11 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_12.json', 'Đề 12 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_13.json', 'Đề 13 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_14.json', 'Đề 14 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_15.json', 'Đề 15 - Tư duy Đọc hiểu (TSA 2025)'],
 ]) {
   const fp = path.join(SCRATCH, fname);
   if (!fs.existsSync(fp)) continue;
@@ -147,6 +197,16 @@ for (const [fname, tag, srcLabel] of [
   ['kh_sol_3.json', 'kh3', 'Đề 3 - Tư duy Khoa học (TSA 2025)'],
   ['kh_sol_4.json', 'kh4', 'Đề 4 - Tư duy Khoa học (TSA 2025)'],
   ['kh_sol_5.json', 'kh5', 'Đề 5 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_6.json', 'kh6', 'Đề 6 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_7.json', 'kh7', 'Đề 7 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_8.json', 'kh8', 'Đề 8 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_9.json', 'kh9', 'Đề 9 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_10.json', 'kh10', 'Đề 10 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_11.json', 'kh11', 'Đề 11 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_12.json', 'kh12', 'Đề 12 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_13.json', 'kh13', 'Đề 13 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_14.json', 'kh14', 'Đề 14 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_15.json', 'kh15', 'Đề 15 - Tư duy Khoa học (TSA 2025)'],
 ]) {
   const fp = path.join(SCRATCH, fname);
   if (!fs.existsSync(fp)) continue;
