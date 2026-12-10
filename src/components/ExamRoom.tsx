@@ -972,21 +972,33 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                     showSplitScreen ? 'text-[15px]' : 'text-base sm:text-[17px]'
                   } ${strictMode ? 'select-none' : ''}`}
                 >
-                  <QuestionRenderer
-                    question={
-                      isPractice || isTestMode
-                        ? currentQuestion
-                        : ({
+                  {(() => {
+                    const passageImgSet = new Set(currentPassage?.images ?? []);
+                    const dedupedQuestion =
+                      currentQuestion.passageId &&
+                      passageImgSet.size > 0 &&
+                      currentQuestion.images?.length
+                        ? {
                             ...currentQuestion,
-                            correctOption: undefined,
-                            correctAnswers: undefined,
-                            explanation: undefined,
-                            statements: currentQuestion.statements?.map((s) => ({
-                              id: s.id,
-                              text: s.text,
-                              correct: false,
-                            })),
-                            blanks: currentQuestion.blanks?.map((b) => ({
+                            images: currentQuestion.images.filter((img) => !passageImgSet.has(img)),
+                          }
+                        : currentQuestion;
+                    return (
+                      <QuestionRenderer
+                        question={
+                          isPractice || isTestMode
+                            ? dedupedQuestion
+                            : ({
+                                ...dedupedQuestion,
+                                correctOption: undefined,
+                                correctAnswers: undefined,
+                                explanation: undefined,
+                                statements: dedupedQuestion.statements?.map((s) => ({
+                                  id: s.id,
+                                  text: s.text,
+                                  correct: false,
+                                })),
+                                blanks: dedupedQuestion.blanks?.map((b) => ({
                               id: b.id,
                               correctWord: '',
                             })),
@@ -1006,6 +1018,8 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                       })
                     }
                   />
+                    );
+                  })()}
                 </div>
 
                 {/* Test Mode Inline Answer Key */}

@@ -19,6 +19,18 @@ const PDF_MAP = {
     ROOT,
     'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 2 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
   ),
+  kh3_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 3 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh4_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 4 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh5_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 5 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
 };
 
 const pdfDocs = {};
@@ -102,8 +114,13 @@ function normalizeInteractiveOptions(raw) {
 for (const [fname, srcLabel] of [
   ['dh_sol_1.json', 'Đề 1 - Tư duy Đọc hiểu (TSA 2025)'],
   ['dh_sol_2.json', 'Đề 2 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_3.json', 'Đề 3 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_4.json', 'Đề 4 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_5.json', 'Đề 5 - Tư duy Đọc hiểu (TSA 2025)'],
 ]) {
-  const items = JSON.parse(fs.readFileSync(path.join(SCRATCH, fname), 'utf8'));
+  const fp = path.join(SCRATCH, fname);
+  if (!fs.existsSync(fp)) continue;
+  const items = JSON.parse(fs.readFileSync(fp, 'utf8'));
   for (const raw of items) {
     docHieu.push({
       id: allocId(),
@@ -127,8 +144,13 @@ let figCounter = 1;
 for (const [fname, tag, srcLabel] of [
   ['kh_sol_1.json', 'kh1', 'Đề 1 - Tư duy Khoa học (TSA 2025)'],
   ['kh_sol_2.json', 'kh2', 'Đề 2 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_3.json', 'kh3', 'Đề 3 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_4.json', 'kh4', 'Đề 4 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_5.json', 'kh5', 'Đề 5 - Tư duy Khoa học (TSA 2025)'],
 ]) {
-  const items = JSON.parse(fs.readFileSync(path.join(SCRATCH, fname), 'utf8'));
+  const fp = path.join(SCRATCH, fname);
+  if (!fs.existsSync(fp)) continue;
+  const items = JSON.parse(fs.readFileSync(fp, 'utf8'));
   for (const raw of items) {
     const figures = [];
     const figList = Array.isArray(raw.figures)

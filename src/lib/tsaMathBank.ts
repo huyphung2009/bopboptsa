@@ -679,6 +679,8 @@ export function convertMatrixResultToExam(result: MatrixExamResult, title?: stri
         }
       }
 
+      const passageImgSet = new Set(bq.group_images || []);
+      const distinctQImages = (bq.images || []).filter((img) => !passageImgSet.has(img));
       const qType = toAppQuestionType(bq.question_type);
       questions.push({
         id: `q-${bq.id}`,
@@ -687,7 +689,7 @@ export function convertMatrixResultToExam(result: MatrixExamResult, title?: stri
         sectionId: def.id,
         passageId,
         prompt: `[ID: ${bq.id}] ${bq.prompt}`,
-        images: bq.images,
+        images: distinctQImages.length > 0 ? distinctQImages : undefined,
         options: bq.options,
         correctOption:
           qType === 'single_choice' && typeof bq.correctAnswer === 'string'
