@@ -22,5 +22,5 @@ description: Trộn đề TSA từ 3 kho bank/toan.json, bank/doc_hieu.json, ban
    - Lưu file đề vào `exams/` (ví dụ `exams/de-tsa-mix-YYYYMMDD-HHMM.md`).
    - Xuất đầy đủ:
      1. Bảng kiểm kê ma trận + danh sách ID 6 chữ số (kèm ghi chú bù nếu có).
-     2. Nội dung đề thi hoàn chỉnh (gồm `passage_text` và `figures` cho các cụm Đọc hiểu/Khoa học, đánh số Câu 1 $\rightarrow$ Câu N kèm `[ID: xxxxxx]`, **ẩn đáp án**).
+     2. Nội dung đề thi hoàn chỉnh (gồm `passage_text` và `figures` cho các cụm Đọc hiểu/Khoa học, đánh số Câu 1 $\rightarrow$ Câu N kèm `[ID: xxxxxx]`, **ẩn độ khó `M1/M2/M3` và ẩn đáp án**).
      3. Bảng đáp án đối chiếu cuối đề theo Câu và ID 6 chữ số.

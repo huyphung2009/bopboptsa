@@ -632,7 +632,6 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                         </span>
                         <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.section}</span>
                         <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.topic}</span>
-                        <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.difficulty}</span>
                         {q.group_id && (
                           <span className="rounded bg-blue-50 dark:bg-blue-950/40 px-2 py-0.5 text-blue-700 dark:text-blue-300 font-mono">
                             Cụm: {q.group_id}

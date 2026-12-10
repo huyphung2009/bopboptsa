@@ -686,7 +686,7 @@ export function convertMatrixResultToExam(result: MatrixExamResult, title?: stri
         section: def.title,
         sectionId: def.id,
         passageId,
-        prompt: `[ID: ${bq.id}] [${bq.difficulty}] ${bq.prompt}`,
+        prompt: `[ID: ${bq.id}] ${bq.prompt}`,
         images: bq.images,
         options: bq.options,
         correctOption:

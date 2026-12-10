@@ -1,0 +1,175 @@
+import fs from 'fs';
+import path from 'path';
+import { createCanvas } from '@napi-rs/canvas';
+import * as pdfjs from 'pdfjs-dist/legacy/build/pdf.mjs';
+
+const ROOT = process.cwd();
+const BANK = path.join(ROOT, 'bank');
+const SCRATCH =
+  'C:/Users/HTPC/.gemini/antigravity/brain/dd1285b7-50d3-4b24-b7c1-5b85ff54d628/scratch';
+const IMG_OUT = path.join(ROOT, 'public', 'exam-images', 'tsa-kh');
+fs.mkdirSync(IMG_OUT, { recursive: true });
+
+const PDF_MAP = {
+  kh1_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 1 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+  kh2_sol: path.join(
+    ROOT,
+    'pdf_inbox/gdrive/đề luyện TSA 3 phần/Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Khoa Học/Bộ đề thi thử Đánh Giá Năng Lực TSA năm 2025 Phần Khoa Học/Lời giải/ĐỀ SỐ 2 - PHẦN TƯ DUY KHOA HỌC - GIẢI QUYẾT VẤN ĐỀ (Đáp án và lời giải)-stamped.pdf'
+  ),
+};
+
+const pdfDocs = {};
+const pageCache = new Map();
+const SCALE_300 = 300 / 72;
+
+async function cropFigure300Dpi(pageFile, boxNorm, outName) {
+  const m = String(pageFile || '').match(/^(kh\d_sol)_p(\d+)\.png$/);
+  if (!m || !Array.isArray(boxNorm) || boxNorm.length !== 4) return null;
+  const [, tag, pStr] = m;
+  const pageNum = Number(pStr);
+  const outPath = path.join(IMG_OUT, outName);
+  const publicUrl = `/exam-images/tsa-kh/${outName}`;
+  if (fs.existsSync(outPath)) return publicUrl;
+
+  if (!pdfDocs[tag] && PDF_MAP[tag] && fs.existsSync(PDF_MAP[tag])) {
+    pdfDocs[tag] = await pdfjs.getDocument({
+      data: new Uint8Array(fs.readFileSync(PDF_MAP[tag])),
+      verbosity: 0,
+    }).promise;
+  }
+  const doc = pdfDocs[tag];
+  if (!doc) return null;
+
+  const cacheKey = `${tag}_${pageNum}`;
+  let fullCanvas = pageCache.get(cacheKey);
+  if (!fullCanvas) {
+    const page = await doc.getPage(pageNum);
+    const vp = page.getViewport({ scale: SCALE_300 });
+    fullCanvas = createCanvas(Math.ceil(vp.width), Math.ceil(vp.height));
+    const ctx = fullCanvas.getContext('2d');
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(0, 0, fullCanvas.width, fullCanvas.height);
+    await page.render({ canvasContext: ctx, viewport: vp }).promise;
+    pageCache.set(cacheKey, fullCanvas);
+  }
+
+  const [x0, y0, x1, y1] = boxNorm;
+  const pad = 20;
+  const sx = Math.max(0, Math.floor(x0 * fullCanvas.width) - pad);
+  const sy = Math.max(0, Math.floor(y0 * fullCanvas.height) - pad);
+  const ex = Math.min(fullCanvas.width, Math.ceil(x1 * fullCanvas.width) + pad);
+  const ey = Math.min(fullCanvas.height, Math.ceil(y1 * fullCanvas.height) + pad);
+  const cw = Math.max(10, ex - sx);
+  const ch = Math.max(10, ey - sy);
+
+  const cropCanvas = createCanvas(cw, ch);
+  cropCanvas.getContext('2d').drawImage(fullCanvas, sx, sy, cw, ch, 0, 0, cw, ch);
+  fs.writeFileSync(outPath, cropCanvas.toBuffer('image/png'));
+  return publicUrl;
+}
+
+const toan = JSON.parse(fs.readFileSync(path.join(BANK, 'toan.json'), 'utf8'));
+let docHieu = JSON.parse(fs.readFileSync(path.join(BANK, 'doc_hieu.json'), 'utf8'));
+// Keep only ThinkLogic 4 clean base before appending dh_sol_1 & dh_sol_2
+docHieu = docHieu.filter((q) => q.source_pdf === 'Đề Đọc hiểu - Thi thử TSA lần 4.pdf');
+const khoaHoc = [];
+
+const usedIds = new Set([...toan, ...docHieu].map((q) => q.id));
+let nextId = 100001;
+const allocId = () => {
+  while (usedIds.has(nextId)) nextId++;
+  usedIds.add(nextId);
+  return nextId++;
+};
+
+function normalizeInteractiveOptions(raw) {
+  if (raw.question_type === 'Dung_Sai_4_y' && Array.isArray(raw.statements)) {
+    return raw.statements;
+  }
+  if (raw.question_type === 'Keo_tha') {
+    return {
+      wordBank: Array.isArray(raw.wordBank) ? raw.wordBank : raw.options?.wordBank || [],
+      blanks: Array.isArray(raw.blanks) ? raw.blanks : raw.options?.blanks || [],
+    };
+  }
+  if (Array.isArray(raw.options)) return raw.options;
+  return null;
+}
+
+for (const [fname, srcLabel] of [
+  ['dh_sol_1.json', 'Đề 1 - Tư duy Đọc hiểu (TSA 2025)'],
+  ['dh_sol_2.json', 'Đề 2 - Tư duy Đọc hiểu (TSA 2025)'],
+]) {
+  const items = JSON.parse(fs.readFileSync(path.join(SCRATCH, fname), 'utf8'));
+  for (const raw of items) {
+    docHieu.push({
+      id: allocId(),
+      section: 'DOC_HIEU',
+      passage_id: raw.passage_id,
+      passage_text: raw.passage_text,
+      topic: raw.topic,
+      difficulty: raw.difficulty,
+      question_type: raw.question_type,
+      content: raw.content,
+      options: normalizeInteractiveOptions(raw),
+      answer: raw.answer ?? 'CHUA_CO_DAP_AN',
+      format_note: raw.format_note || '',
+      solution: raw.solution || '',
+      source_pdf: srcLabel,
+    });
+  }
+}
+
+let figCounter = 1;
+for (const [fname, tag, srcLabel] of [
+  ['kh_sol_1.json', 'kh1', 'Đề 1 - Tư duy Khoa học (TSA 2025)'],
+  ['kh_sol_2.json', 'kh2', 'Đề 2 - Tư duy Khoa học (TSA 2025)'],
+]) {
+  const items = JSON.parse(fs.readFileSync(path.join(SCRATCH, fname), 'utf8'));
+  for (const raw of items) {
+    const figures = [];
+    const figList = Array.isArray(raw.figures)
+      ? raw.figures
+      : raw.figure
+      ? [raw.figure]
+      : [];
+    for (const f of figList) {
+      if (f && typeof f === 'object' && f.pageFile && Array.isArray(f.boxNorm)) {
+        const outName = `${tag}_q${String(raw.qNum).padStart(2, '0')}_${figCounter++}.png`;
+        const url = await cropFigure300Dpi(f.pageFile, f.boxNorm, outName);
+        if (url) figures.push(url);
+      }
+    }
+
+    khoaHoc.push({
+      id: allocId(),
+      section: 'KHOA_HOC',
+      subject: raw.subject,
+      passage_id: raw.passage_id,
+      passage_text: raw.passage_text,
+      figures,
+      topic: raw.topic,
+      difficulty: raw.difficulty,
+      question_type: raw.question_type,
+      content: raw.content,
+      options: normalizeInteractiveOptions(raw),
+      answer: raw.answer ?? 'CHUA_CO_DAP_AN',
+      format_note: raw.format_note || '',
+      solution: raw.solution || '',
+      source_pdf: srcLabel,
+    });
+  }
+}
+
+fs.writeFileSync(path.join(BANK, 'doc_hieu.json'), JSON.stringify(docHieu, null, 2), 'utf8');
+fs.writeFileSync(path.join(BANK, 'khoa_hoc.json'), JSON.stringify(khoaHoc, null, 2), 'utf8');
+
+// Audit all 3 banks
+const all = [...toan, ...docHieu, ...khoaHoc];
+const idSet = new Set(all.map((q) => q.id));
+console.log(
+  `Clean Audit -> TOAN:${toan.length} | DOC_HIEU:${docHieu.length} | KHOA_HOC:${khoaHoc.length} | TOTAL:${all.length} | UniqueIDs:${idSet.size}`
+);

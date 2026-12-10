@@ -8,9 +8,12 @@ trigger: always_on
    - Mỗi câu hỏi phải có `"id"` là số nguyên gồm đúng 6 chữ số từ `100000` đến `999999`.
    - Tuyệt đối không trùng `"id"` với bất kỳ câu hỏi nào đang có trong **cả 3 file**: `bank/toan.json`, `bank/doc_hieu.json`, `bank/khoa_hoc.json`.
 
-2. **Bảo toàn 100% nguyên bản**:
+2. **Bảo toàn 100% nguyên bản & Sạch tiêu đề/chân trang**:
    - Giữ nguyên vẹn 100% số lượng câu hỏi, ngữ liệu, bảng số liệu, biểu đồ, hình vẽ và công thức toán/khoa học (chuẩn hóa bằng LaTeX `$...$` / `$$...$$`).
    - Tuyệt đối KHÔNG cắt bớt câu, KHÔNG gộp câu, KHÔNG tự bịa câu hoặc bịa đáp án.
+   - Bắt buộc lọc bỏ các dòng header/footer, số trang, watermark và câu khẩu hiệu động viên ở đầu/cuối trang PDF (ví dụ: *"THẤT BẠI trong chuẩn bị..."*, *"Practice makes perfect"*, *"Chinh phục kì thi..."*).
+   - Chỉ cắt đúng vùng hình vẽ/đồ thị/sơ đồ thực tế (300 DPI + lề 20px), **TUYỆT ĐỐI KHÔNG** chụp nguyên cả trang chữ PDF làm ảnh minh họa.
+   - Đảm bảo giữ đủ `options` (A/B/C/D), `statements` (a/b/c/d Đúng/Sai), `wordBank` + `blanks` (`[[blank_1]]`) cho mọi câu hỏi tương tác.
    - Nếu đề gốc chưa có đáp án hoặc thiếu đáp án, ghi rõ `"answer": "CHUA_CO_DAP_AN"`.
 
 3. **Cấu trúc bắt buộc cho từng phần**:
