@@ -122,7 +122,7 @@ function formatHandbookSolution(item) {
 }
 
 let figCounter = 1;
-for (let n = 1; n <= 20; n++) {
+for (let n = 1; n <= 25; n++) {
   const fp = path.join(SCRATCH, `toan_3p_${n}.json`);
   if (!fs.existsSync(fp)) continue;
   const items = loadJson(fp);
