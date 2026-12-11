@@ -26,6 +26,10 @@ import {
   buildSectionDetailedReports,
   generateGeminiSectionAdvice,
 } from '../utils/sectionReportAdvisor';
+import {
+  analyzeTsaPerformance,
+  formatHandbookExplanation,
+} from '../utils/tsaRubricEngine';
 import { buildWeakPointPracticeExam } from '../utils/weakPointGenerator';
 import { CloudBackdrop } from './CloudBackdrop';
 import { LeaderboardModal } from './LeaderboardModal';
@@ -115,6 +119,10 @@ export const ResultView: React.FC<ResultViewProps> = ({
   );
   const sectionDetailedReports = useMemo(
     () => buildSectionDetailedReports(exam, result),
+    [exam, result]
+  );
+  const tsaAnalysis = useMemo(
+    () => analyzeTsaPerformance(exam, result),
     [exam, result]
   );
   const hasTrackedTimes = Boolean(
@@ -351,6 +359,116 @@ export const ResultView: React.FC<ResultViewProps> = ({
               }
               return null;
             })()}
+          </section>
+
+          {/* TSA Handbook Rubric & IRT Ranking Engine */}
+          <section className="glass-card rounded-[24px] p-5 sm:p-6 space-y-5">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <h2 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-crimson">
+                  Xếp hạng Năng lực &amp; Phân tích Chuẩn Cẩm nang TSA
+                </h2>
+                <p className="text-xs text-[#876870] dark:text-[#c49ba3] mt-0.5">
+                  Ước lượng năng lực theo trọng số IRT (M1:M2:M3 = 4:3:3) &amp; chuẩn xét tuyển ĐHBK Hà Nội
+                </p>
+              </div>
+              <span
+                className={`inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold ${tsaAnalysis.tierBadgeClass}`}
+              >
+                {tsaAnalysis.tierLabel}
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-4 gap-3">
+              <div className="rounded-2xl border border-[var(--line)] bg-[#fff6f7]/80 dark:bg-[#241219]/75 p-3.5">
+                <div className="text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3]">
+                  Điểm IRT ước lượng
+                </div>
+                <div className="text-2xl font-bold font-mono text-crimson dark:text-[#fbbac3] mt-1">
+                  {tsaAnalysis.irtEstimatedScore.toFixed(2)}
+                  <span className="text-xs font-normal text-[#876870]">
+                    /{tsaAnalysis.maxScale}
+                  </span>
+                </div>
+                <div className="text-[11px] text-[#5e4249] dark:text-[#ebc9cf] mt-0.5">
+                  Top {tsaAnalysis.percentileTop}% thí sinh
+                </div>
+              </div>
+
+              {tsaAnalysis.levelStats.map((lv) => (
+                <div
+                  key={lv.level}
+                  className="rounded-2xl border border-[var(--line)] bg-white/80 dark:bg-[#1d0f15]/75 p-3.5 space-y-1.5"
+                >
+                  <div className="flex items-center justify-between text-xs font-semibold text-[#2a161b] dark:text-[#fff2f4]">
+                    <span>{lv.shortLabel}</span>
+                    <span className="font-mono text-crimson dark:text-[#fbbac3]">
+                      {lv.correct}/{lv.total}
+                    </span>
+                  </div>
+                  <div className="h-2 w-full rounded-full bg-[#f5e3e6] dark:bg-[#311922] overflow-hidden">
+                    <div
+                      className="h-full rounded-full bg-crimson transition-all"
+                      style={{ width: `${lv.accuracyPct}%` }}
+                    />
+                  </div>
+                  <div className="flex items-center justify-between text-[11px] text-[#876870] dark:text-[#c49ba3]">
+                    <span>Đạt {lv.accuracyPct}%</span>
+                    <span>Chuẩn đề {lv.targetRatioPct}%</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div className="rounded-2xl border border-[var(--line)] bg-white/75 dark:bg-[#1d0f15]/70 p-4 space-y-2.5">
+                <div className="text-xs font-bold uppercase tracking-wider text-[#5e4249] dark:text-[#ebc9cf]">
+                  Điểm mạnh &amp; Điểm cần cải thiện theo Dạng bài
+                </div>
+                <div className="space-y-1.5">
+                  {tsaAnalysis.topicStats.slice(0, 6).map((t) => (
+                    <div
+                      key={`${t.domain}:${t.topicCode}`}
+                      className="flex items-center justify-between text-xs gap-2"
+                    >
+                      <span className="text-[#2a161b] dark:text-[#fff2f4] truncate">
+                        {t.topicLabel}
+                      </span>
+                      <div className="flex items-center gap-2 shrink-0 font-mono">
+                        <span className="text-[#876870]">
+                          {t.correct}/{t.total}
+                        </span>
+                        <span
+                          className={`px-1.5 py-0.5 rounded text-[11px] font-semibold ${
+                            t.accuracyPct >= 75
+                              ? 'bg-emerald-50 text-emerald-700'
+                              : t.accuracyPct >= 50
+                                ? 'bg-amber-50 text-amber-700'
+                                : 'bg-rose-50 text-rose-700'
+                          }`}
+                        >
+                          {t.accuracyPct}%
+                        </span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="rounded-2xl border border-[var(--line)] bg-[#fff9fa]/90 dark:bg-[#241219]/70 p-4 space-y-2">
+                <div className="text-xs font-bold uppercase tracking-wider text-crimson dark:text-[#fbbac3]">
+                  Lộ trình bứt phá theo Cẩm nang TSA
+                </div>
+                <p className="text-xs font-medium text-[#2a161b] dark:text-[#fff2f4]">
+                  {tsaAnalysis.hustReadiness}
+                </p>
+                <ul className="space-y-1.5 text-xs text-[#5e4249] dark:text-[#ebc9cf] list-disc pl-4">
+                  {tsaAnalysis.roadmap.map((step, i) => (
+                    <li key={i}>{step}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </section>
 
           {/* Detailed Section Report & Advisory */}
@@ -707,6 +825,16 @@ export const ResultView: React.FC<ResultViewProps> = ({
                         <span className="text-xs text-[#876870] dark:text-[#c49ba3]">
                           {q.section}
                         </span>
+                        {tsaAnalysis.questionRubrics[q.id] && (
+                          <>
+                            <span className="rounded-full border border-[var(--line)] bg-[#fff5f6] dark:bg-[#2a141c] px-2 py-0.5 text-[11px] font-medium text-[#5e4249] dark:text-[#ebc9cf]">
+                              {tsaAnalysis.questionRubrics[q.id].topicLabel}
+                            </span>
+                            <span className="rounded-full bg-amber-50 border border-amber-200 px-2 py-0.5 text-[11px] font-mono font-semibold text-amber-800">
+                              {tsaAnalysis.questionRubrics[q.id].level}
+                            </span>
+                          </>
+                        )}
                       </div>
 
                       <div className="flex flex-wrap items-center gap-2">
@@ -777,12 +905,18 @@ export const ResultView: React.FC<ResultViewProps> = ({
                       readOnly
                     />
 
-                    {q.explanation && (
+                    {(q.explanation || tsaAnalysis.questionRubrics[q.id]) && (
                       <div className="rounded-2xl border border-[#dc263e]/20 bg-[#fff5f6]/85 dark:bg-[#241219]/80 p-4 text-sm text-[#2a161b] dark:text-[#fff2f4] leading-relaxed">
                         <div className="text-[11px] font-semibold uppercase tracking-wider text-crimson dark:text-[#ef6c7e] mb-1">
-                          Lời giải
+                          Lời giải chuẩn Cẩm nang TSA
                         </div>
-                        <MathText text={q.explanation} />
+                        <MathText
+                          text={formatHandbookExplanation(
+                            q,
+                            q.explanation,
+                            passage
+                          )}
+                        />
                       </div>
                     )}
 
