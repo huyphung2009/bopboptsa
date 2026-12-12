@@ -1,0 +1,228 @@
+[
+  {
+    "id": "toan-mu-log",
+    "section": "Toán học",
+    "title": "Hàm số mũ, Logarit & Lãi suất thực tế",
+    "core_formulas": [
+      "$\\log_a b = x \\iff a^x = b, (a>0, a\\ne 1, b>0)$; $\\log_a 1=0$, $\\log_a a=1$, $a^{\\log_a b}=b$",
+      "$\\log_a(xy)=\\log_a x+\\log_a y$, $\\log_a\\frac{x}{y}=\\log_a x-\\log_a y$, $\\log_a x^r=r\\log_a x$ với $x,y>0$",
+      "Đổi cơ số: $\\log_a b=\\frac{\\log_c b}{\\log_c a}=\\frac{1}{\\log_b a}$; $\\log_a b\\cdot\\log_b c=\\log_a c$",
+      "Hàm mũ $y=a^x$ và hàm logarit $y=\\log_a x$ $(a>0,a\\ne1)$ ngược nhau, đơn điệu tăng nếu $a>1$, giảm nếu $0<a<1$; hàm mũ đi qua $(0,1)$, hàm logarit đi qua $(1,0)$",
+      "Cùng cơ số: $a^{f(x)}=a^{g(x)}\\iff f(x)=g(x)$; $\\log_a f(x)=\\log_a g(x)\\iff f(x)=g(x)>0$; bất phương trình giữ chiều nếu $a>1$, đổi chiều nếu $0<a<1$",
+      "Lãi kép: $A_n=P(1+r)^n$, $P$ là vốn gốc, $r$ là lãi suất mỗi kỳ, $n$ là số kỳ; lãi suất năm $R$ ghép $m$ lần/năm thì $r=R/m$, $n=m\\cdot t$",
+      "Lãi đơn: $A_n=P(1+rn)$; lãi kép liên tục: $A(t)=Pe^{rt}$, $e\\approx2,718$",
+      "Nhân vốn $k$ lần: $(1+r)^n=k\\iff n=\\frac{\\log k}{\\log(1+r)}$; quy tắc 70: thời gian gấp đôi $n\\approx\\frac{70}{r\\%}$ với $r\\%$ là lãi suất phần trăm mỗi kỳ",
+      "Gửi/trả đều cuối mỗi kỳ số tiền $m$ trong $n$ kỳ, lãi suất kỳ $r$: giá trị tương lai $A_n=m\\cdot\\frac{(1+r)^n-1}{r}$; khoản trả góp để trả nợ $P$: $m=\\frac{Pr(1+r)^n}{(1+r)^n-1}$"
+    ],
+    "tsa_tricks": [
+      "Casio fx-580VN X: tính $\\log_a b$ bằng $\\log b\\div\\log a$; giải phương trình bằng SOLVE (SHIFT CALC) hoặc TABLE, ưu tiên khi đáp án là số nguyên nhỏ.",
+      "Thử đáp án bằng CALC: thay lần lượt A-D vào phương trình gốc để loại trừ, nhanh hơn giải đại số dài; TSA trắc nghiệm 4 lựa chọn nên thế ngược là lợi thế thời gian.",
+      "Đặt ẩn phụ chuẩn: $t=a^x>0$ cho phương trình mũ đa thức, $t=\\log_a x$ cho phương trình logarit, đưa về phương trình bậc hai rồi lọc nghiệm theo điều kiện $t>0$.",
+      "Lấy $\\ln$ hai vế khi khác cơ số: $a^{f(x)}=b\\iff f(x)=\\frac{\\ln b}{\\ln a}$; dùng khi ẩn ở cả cơ số và số mũ hoặc hai vế khác cơ số.",
+      "Loại trừ bằng miền xác định và dấu: biểu thức trong log phải $>0$, $a^x>0$ luôn đúng, $\\log_a b$ cùng dấu với $b-1$ khi $a>1$; đáp án vi phạm loại ngay.",
+      "Lãi suất thực tế: quy đổi ngay $r=R/m$ và $n=m\\cdot t$ trước khi bấm máy; bấm thẳng $(1+r)^n\\times P$ bằng Casio, chú ý làm tròn lên kỳ nguyên.",
+      "Ước lượng nhanh: $\\log2\\approx0,3010$, $\\log3\\approx0,4771$, $\\ln2\\approx0,693$ và quy tắc 70 để khoanh vùng đáp án trước khi tính chính xác, tránh bấm nhầm."
+    ],
+    "common_traps": [
+      "Quên điều kiện $a>0,a\\ne1$ và biểu thức trong $\\log_a$ phải $>0$; nghiệm sinh ra do bình phương, mũ chẵn phải thử lại, nghiệm ngoại lai là bẫy kinh điển của TSA.",
+      "Nhầm $\\log_a(x+y)\\ne\\log_a x+\\log_a y$ và $\\log_a(x-y)\\ne\\log_a x-\\log_a y$; chỉ tách được tích, thương, lũy thừa.",
+      "Quên đổi chiều bất phương trình khi $0<a<1$: $a^{f(x)}>a^{g(x)}\\iff f(x)<g(x)$; tương tự với logarit cùng cơ số nhỏ hơn 1.",
+      "Bẫy kỳ hạn: lãi suất $7,2\\%$/năm ghép theo quý phải dùng $r=1,8\\%$/quý; dùng thẳng $7,2\\%$ cho mỗi quý là sai hoàn toàn.",
+      "Nhầm lãi đơn với lãi kép và nhầm tổng tiền cả gốc lẫn lãi với tiền lãi; đề hỏi 'tiền lãi' phải trừ vốn gốc $P$ ở bước cuối.",
+      "Nhầm $\\ln x=\\log_e x$, $\\lg x=\\log_{10}x$ với $\\log_a x$ tùy ý; đổi cơ số sai một bước là ra đáp án gần nhưng sai.",
+      "Làm tròn thời gian và tiền: $n>22,8$ phải lấy $23$ kỳ, không làm tròn xuống; số tiền trả góp thường làm tròn lên đồng ở kỳ cuối."
+    ],
+    "worked_example": {
+      "question": "Anh Nam gửi 200 triệu đồng vào ngân hàng với lãi suất $7,2\\%$/năm, lãi được nhập vốn theo quý. Hỏi sau ít nhất bao nhiêu quý thì tổng số tiền thu được lần đầu vượt quá 300 triệu đồng? A. 22 quý B. 23 quý C. 24 quý D. 25 quý",
+      "solution_steps": "Bước 1: Quy đổi kỳ quý: $r=7,2\\%/4=1,8\\%=0,018$, gọi số quý là $n$. Bước 2: Lãi kép: $200(1,018)^n>300\\iff(1,018)^n>1,5$. Bước 3: Lấy logarit hai vế: $n>\\frac{\\log1,5}{\\log1,018}\\approx22,8$ (bấm Casio log1,5 chia log1,018). Bước 4: Chọn $n$ nguyên nhỏ nhất là $23$, đáp án B; kiểm tra $200(1,018)^{22}\\approx296<300$ và $200(1,018)^{23}\\approx301>300$."
+    }
+  },
+  {
+    "id": "toan-tich-phan",
+    "section": "Toán học",
+    "title": "Nguyên hàm, Tích phân & Ứng dụng diện tích/thể tích",
+    "core_formulas": [
+      "Nguyên hàm: $F'(x)=f(x)$ trên khoảng $I$, họ nguyên hàm là $F(x)+C$, $C\\in\\mathbb{R}$. Tích phân xác định là một số, nguyên hàm là một họ hàm.",
+      "Bảng cơ bản: $\\int x^n dx=\\frac{x^{n+1}}{n+1}+C, n\\ne -1$; $\\int \\frac{dx}{x}=\\ln|x|+C$; $\\int e^x dx=e^x+C$; $\\int a^x dx=\\frac{a^x}{\\ln a}+C$; $\\int \\sin x dx=-\\cos x+C$; $\\int \\cos x dx=\\sin x+C$; $\\int \\frac{dx}{1+x^2}=\\arctan x+C$; $\\int \\frac{dx}{\\sqrt{1-x^2}}=\\arcsin x+C$.",
+      "Newton-Leibniz: $\\int_a^b f(x)dx=F(b)-F(a)$ nếu $F$ là nguyên hàm của $f$ liên tục trên $[a,b]$.",
+      "Tính chất: $\\int_a^b [\\alpha f(x)+\\beta g(x)]dx=\\alpha\\int_a^b f(x)dx+\\beta\\int_a^b g(x)dx$; $\\int_a^b f(x)dx=\\int_a^c f(x)dx+\\int_c^b f(x)dx$; $\\int_a^b f(x)dx=-\\int_b^a f(x)dx$.",
+      "Đổi biến số: $\\int f(u(x))u'(x)dx=\\int f(u)du$. Đặt $t=u(x)$, đổi cận theo $t$, không đổi ngược lại khi đã đổi cận.",
+      "Từng phần: $\\int u dv=uv-\\int v du$. Ưu tiên đặt $u$ theo thứ tự: hàm $\\ln$ > đa thức > $e^x$ > lượng giác.",
+      "Diện tích: Hình phẳng giới hạn bởi $y=f(x), y=g(x), x=a, x=b$: $S=\\int_a^b |f(x)-g(x)|dx$. Giới hạn bởi $y=f(x), y=0, x=a, x=b$: $S=\\int_a^b |f(x)|dx$.",
+      "Thể tích tròn xoay quanh $Ox$: $V=\\pi\\int_a^b [f(x)]^2dx$ khi $y=f(x)\\ge 0$ quay quanh $Ox$. Quanh $Oy$: $V=\\pi\\int_c^d [x(y)]^2dy$.",
+      "Ứng dụng chuyển động: Quãng đường $s=\\int_a^b |v(t)|dt$, độ dời $\\Delta x=\\int_a^b v(t)dt$.",
+      "Hàm chẵn/lẻ: $f$ chẵn trên $[-a,a]$ thì $\\int_{-a}^a f(x)dx=2\\int_0^a f(x)dx$; $f$ lẻ thì $\\int_{-a}^a f(x)dx=0$."
+    ],
+    "tsa_tricks": [
+      "Casio kiểm tra nguyên hàm trong 10 giây: Với mỗi đáp án $F_i(x)$, bấm đạo hàm số tại $x=0,1,2$ và so với $f(x)$ tại điểm đó; chỉ đáp án khớp mọi điểm mới đúng. Hoặc so $F_i(b)-F_i(a)$ với $\\int_a^b f(x)dx$ bấm trực tiếp.",
+      "Casio tính tích phân xác định: Nhập thẳng $\\int_a^b f(x)dx$ để ra số thập phân rồi đối chiếu 4 đáp án, chọn đáp án gần nhất. Dùng cho câu tính nhanh, tránh sai cận và sai dấu.",
+      "Tìm giao điểm bằng SOLVE: Bấm SOLVE $f(x)=g(x)$ để tìm cận $a,b$ chính xác, sau đó nhập $\\int_a^b |f(x)-g(x)|dx$ bằng phím trị tuyệt đối trên Casio.",
+      "Loại trừ đáp án diện tích/thể tích: $S\\ge 0$, $V\\ge 0$ và thể tích tròn xoay luôn có thừa số $\\pi$. Đáp án âm, thiếu $\\pi$ hoặc lớn bất thường so với hình bao ngoài bị loại ngay.",
+      "Mẹo dấu: Thử giá trị ở giữa hai nghiệm để biết dấu $f-g$. Chia tích phân tại mọi nghiệm của $f(x)-g(x)=0$ trong khoảng, bỏ trị tuyệt đối theo dấu từng đoạn.",
+      "Nhận diện đổi biến/từng phần: Thấy dạng $f(u)u'$ như $2x e^{x^2}$ hay $\\frac{\\cos x}{\\sin x}$ thì đặt $t=u$ ngay. Thấy tích đa thức với $e^x, \\sin x, \\cos x$ thì đặt $u$ là đa thức.",
+      "Dùng chẵn lẻ/chu kỳ để rút gọn: $\\int_{-a}^a f(x)dx$ với $f$ lẻ bằng $0$; $\\int_0^{2\\pi} \\sin x dx=0$; hàm tuần hoàn $T$ có $\\int_a^{a+T} f(x)dx=\\int_0^T f(x)dx$.",
+      "Kiểm tra bẫy thực tế: Nếu $\\int v dt=0$ nhưng $v$ đổi dấu thì đáp án $0$ là bẫy độ dời, quãng đường phải tính $\\int |v|dt$."
+    ],
+    "common_traps": [
+      "Quên $+C$ khi tìm nguyên hàm, hoặc nhầm nguyên hàm là một hàm với tích phân xác định là một số. Thiếu $C$ là sai hoàn toàn ở TSA.",
+      "Quên trị tuyệt đối: $\\int \\frac{dx}{x}=\\ln|x|+C$ chứ không phải $\\ln x+C$; diện tích và quãng đường quên $|f(x)|$ sẽ ra số âm hoặc $0$.",
+      "Không chia khoảng tại giao điểm: Cận diện tích là giao điểm của hai đồ thị, không phải cận đề cho sẵn. Quên chia tại điểm đổi dấu là bẫy kinh điển.",
+      "Thể tích quên $\\pi$ hoặc quên bình phương: $V=\\pi\\int_a^b [f(x)]^2dx$, không phải $\\int_a^b f(x)dx$. Nhầm bán kính với đường kính khi quay quanh đường khác $Ox$.",
+      "Đổi biến quên đổi cận hoặc quên $u'$: Đã đặt $t=u(x)$ phải đổi cả cận $a,b$ sang $t$ và $dx=dt/u'$. Sai một trong hai là sai toàn bộ.",
+      "Từng phần sai dấu: $\\int u dv=uv-\\int v du$, dấu trừ hay bị quên. Đặt $u$ ngược (đặt $u=e^x$ khi nhân đa thức) làm bài khó hơn.",
+      "Nhầm tích phân với diện tích khi $f<0$: Tích phân có thể âm nhưng diện tích luôn dương. TSA hay cho đồ thị nằm dưới $Ox$ để lừa.",
+      "Lỗi tập xác định khi bấm Casio: $\\ln 0$, $1/0$, $\\sqrt{x}$ với $x<0$ gây ERROR. Phải kiểm tra xác định trước khi bấm máy."
+    ],
+    "worked_example": {
+      "question": "Một vật chuyển động thẳng với vận tốc $v(t)=3t^2-6t$ (m/s), $t\\ge 0$. Quãng đường vật đi được từ $t=0$ đến $t=3$ giây là: A. $0$ m  B. $4$ m  C. $8$ m  D. $12$ m",
+      "solution_steps": "Bước 1 - Tìm dấu: $v(t)=3t(t-2)$ nên $v<0$ trên $(0,2)$, $v>0$ trên $(2,3)$; quãng đường $s=\\int_0^3 |v(t)|dt$, không phải $\\int_0^3 v(t)dt$. Bước 2 - Chia khoảng: $s=-\\int_0^2 v(t)dt+\\int_2^3 v(t)dt$. Bước 3 - Tính: Nguyên hàm $V(t)=t^3-3t^2$, nên $-\\int_0^2 v(t)dt=-[(8-12)-0]=4$ và $\\int_2^3 v(t)dt=(27-27)-(8-12)=4$. Bước 4 - Kết luận: $s=4+4=8$ m, chọn C. Bẫy là $\\int_0^3 v(t)dt=0$ chỉ là độ dời."
+    }
+  },
+  {
+    "id": "toan-oxyz",
+    "section": "Toán học",
+    "title": "Hình học không gian Oxyz & Góc, Khoảng cách",
+    "core_formulas": [
+      "$\\vec{AB}=\\vec{OB}-\\vec{OA}$, $\\vec{u}\\cdot\\vec{v}=|\\vec{u}||\\vec{v}|\\cos(\\vec{u},\\vec{v})$, $|\\vec{u}\\times\\vec{v}|=|\\vec{u}||\\vec{v}|\\sin(\\vec{u},\\vec{v})$",
+      "Mặt phẳng $(P): ax+by+cz+d=0$ có $\\vec{n}=(a,b,c)$; qua $M_0(x_0,y_0,z_0)$: $a(x-x_0)+b(y-y_0)+c(z-z_0)=0$",
+      "Khoảng cách điểm $M(x_0,y_0,z_0)$ đến $(P)$: $d(M,(P))=\\dfrac{|ax_0+by_0+cz_0+d|}{\\sqrt{a^2+b^2+c^2}}$",
+      "Đường thẳng $d$ qua $M_0$ với $\\vec{u}$: $d(M,d)=\\dfrac{|\\vec{u}\\times\\vec{M_0M}|}{|\\vec{u}|}$; hai đường thẳng chéo nhau $d_1,d_2$: $d(d_1,d_2)=\\dfrac{|(\\vec{u_1}\\times\\vec{u_2})\\cdot\\vec{M_1M_2}|}{|\\vec{u_1}\\times\\vec{u_2}|}$",
+      "Góc hai đường thẳng: $\\cos\\varphi=\\dfrac{|\\vec{u_1}\\cdot\\vec{u_2}|}{|\\vec{u_1}||\\vec{u_2}|}$, $0^\\circ\\le\\varphi\\le90^\\circ$",
+      "Góc đường thẳng - mặt phẳng: $\\sin\\varphi=\\dfrac{|\\vec{u}\\cdot\\vec{n}|}{|\\vec{u}||\\vec{n}|}$ (bù với góc giữa $\\vec{u}$ và $\\vec{n}$); góc hai mặt phẳng: $\\cos\\varphi=\\dfrac{|\\vec{n_1}\\cdot\\vec{n_2}|}{|\\vec{n_1}||\\vec{n_2}|}$",
+      "Song song: $\\vec{u_1}\\times\\vec{u_2}=\\vec{0}$; vuông góc: $\\vec{u_1}\\cdot\\vec{u_2}=0$; $d\\perp(P)\\iff\\vec{u}\\parallel\\vec{n}$; $d\\parallel(P)\\iff\\vec{u}\\cdot\\vec{n}=0$",
+      "Mặt cầu tâm $I(a,b,c)$ bán kính $R$: $(x-a)^2+(y-b)^2+(z-c)^2=R^2$; $d(I,(P))<R$ cắt nhau, $=R$ tiếp xúc, $>R$ không cắt",
+      "Diện tích $S_{ABC}=\\dfrac12|\\vec{AB}\\times\\vec{AC}|$; thể tích tứ diện $V=\\dfrac16|(\\vec{AB}\\times\\vec{AC})\\cdot\\vec{AD}|$",
+      "Hai mặt phẳng song song cùng $(a,b,c)$: $d=\\dfrac{|d_1-d_2|}{\\sqrt{a^2+b^2+c^2}}$; hai đường thẳng song song: $d=\\dfrac{|\\vec{u}\\times\\vec{M_1M_2}|}{|\\vec{u}|}$"
+    ],
+    "tsa_tricks": [
+      "Casio fx-880BTG: Menu Vector nhập $\\vec{u},\\vec{v}$ rồi tính $\\vec{u}\\cdot\\vec{v}$, $\\vec{u}\\times\\vec{v}$, $|\\vec{u}|$ để lấy tích vô hướng, tích có hướng, độ dài trong vài giây, tránh nhân nhầm dấu; kiểm tra song song/vuông góc bằng $\\vec{u}\\times\\vec{v}=\\vec{0}$ hay $\\vec{u}\\cdot\\vec{v}=0$.",
+      "Rút gọn pháp tuyến: sau khi tính $[\\vec{AB},\\vec{AC}]$ chia cho ước chung lớn nhất, giữ số nhỏ như $(-1,2,-1)$ thay vì $(-3,6,-3)$ để tính khoảng cách nhẩm nhanh và ít sai.",
+      "Loại trừ đáp án: góc trong TSA luôn lấy nhọn $0^\\circ$ đến $90^\\circ$, khoảng cách luôn $\\ge 0$; nếu $\\sin\\varphi>1$ hoặc $\\cos\\varphi<0$ cho góc đường thẳng/mặt phẳng thì loại ngay.",
+      "Mẹo hình chiếu: nếu một đầu mút của đường thẳng nằm trên mặt phẳng, $\\sin\\varphi=\\dfrac{d(\\text{đầu còn lại},(P))}{\\text{độ dài đoạn}}$ - dùng ngay khoảng cách vừa tính, không cần tích vô hướng.",
+      "Đặt hệ trục phụ: với hình chóp có cạnh bên vuông góc đáy, lăng trụ đứng, chóp đều, đặt gốc tại đỉnh vuông góc hoặc tâm đáy, trục trùng cạnh/đường cao để tọa độ toàn số $0,1,2$ - tính nhanh hơn dựng hình.",
+      "Kiểm tra thuộc bằng CALC: thay tọa độ điểm vào phương trình mặt phẳng hoặc tham số $t$ của đường thẳng để loại đáp án; điểm thuộc đường thẳng trong đề TSA thường cho $t$ nguyên đẹp.",
+      "Câu cực trị khoảng cách/góc: điểm đối xứng qua mặt phẳng hoặc hình chiếu vuông góc của điểm lên mặt phẳng/đường thẳng là ứng viên tối ưu - thử trước khi tối ưu hóa dài dòng."
+    ],
+    "common_traps": [
+      "Bẫy sin/cos: góc giữa đường thẳng và mặt phẳng là góc với hình chiếu, nên dùng $\\sin\\varphi=\\dfrac{|\\vec{u}\\cdot\\vec{n}|}{|\\vec{u}||\\vec{n}|}$; dùng cos như góc hai vectơ sẽ ra góc bù, sai đáp án.",
+      "Quên trị tuyệt đối: $\\cos$ góc hai đường thẳng, hai mặt phẳng phải lấy $|\\vec{u_1}\\cdot\\vec{u_2}|$ để ra góc nhọn; quên sẽ ra góc tù $>90^\\circ$ không có trong đáp án TSA.",
+      "Nhầm công thức điểm-đường thẳng trong không gian với mặt phẳng: phải dùng $\\dfrac{|\\vec{u}\\times\\vec{M_0M}|}{|\\vec{u}|}$ với $M_0$ là điểm thuộc đường thẳng, không phải điểm $M$ cần tính khoảng cách.",
+      "Lấy sai VTCP khi $d$ là giao tuyến hai mặt phẳng: $\\vec{u}=[\\vec{n_1},\\vec{n_2}]$, không phải $\\vec{n_1}$ hay $\\vec{n_2}$; tương tự hai đường thẳng chéo nhau không cùng nằm trên một mặt phẳng.",
+      "Hai mặt phẳng song song chưa chuẩn hóa hệ số: $ax+by+cz+d_1=0$ và $ax+by+cz+d_2=0$ phải cùng $(a,b,c)$ mới dùng $\\dfrac{|d_1-d_2|}{\\sqrt{a^2+b^2+c^2}}$; hệ số khác tỉ lệ phải quy về cùng tỉ lệ trước.",
+      "Đường thẳng song song/nằm trong mặt phẳng: $\\vec{u}\\cdot\\vec{n}=0$ chỉ cho song song hoặc nằm trong, muốn phân biệt phải thử một điểm thuộc $d$ có thỏa phương trình $(P)$ hay không.",
+      "Hai đường thẳng chéo nhau: mẫu $|\\vec{u_1}\\times\\vec{u_2}|=0$ khi song song thì công thức khoảng cách chéo nhau vô hiệu, phải chuyển sang công thức song song."
+    ],
+    "worked_example": {
+      "question": "Trong không gian $Oxyz$, cho $A(0,0,0)$, $B(1,2,3)$, $C(2,1,0)$, $D(1,1,2)$. Khoảng cách từ $D$ đến mặt phẳng $(ABC)$ và $\\sin$ góc giữa đường thẳng $AD$ với mặt phẳng $(ABC)$ lần lượt là: A. $\\dfrac{1}{\\sqrt6}$ và $\\dfrac16$ B. $\\dfrac{\\sqrt6}{3}$ và $\\dfrac{\\sqrt6}{6}$ C. $1$ và $\\dfrac13$ D. $\\dfrac13$ và $\\dfrac16$",
+      "solution_steps": "Bước 1: $\\vec{AB}=(1,2,3)$, $\\vec{AC}=(2,1,0)$ nên $\\vec{n}=[\\vec{AB},\\vec{AC}]=(-3,6,-3)\\parallel(-1,2,-1)$.\nBước 2: Mặt phẳng $(ABC)$ qua $A$: $-x+2y-z=0$.\nBước 3: $d(D,(ABC))=\\dfrac{|-1+2-2|}{\\sqrt{1+4+1}}=\\dfrac{1}{\\sqrt6}$.\nBước 4: $\\vec{AD}=(1,1,2)$, $\\sin\\varphi=\\dfrac{|\\vec{AD}\\cdot\\vec{n}|}{|\\vec{AD}||\\vec{n}|}=\\dfrac{1}{\\sqrt6\\cdot\\sqrt6}=\\dfrac16$. Chọn A."
+    }
+  },
+  {
+    "id": "toan-xac-suat",
+    "section": "Toán học",
+    "title": "Tổ hợp, Xác suất & Tư duy đếm",
+    "core_formulas": [
+      "Quy tắc cộng/nhân: $n_1+n_2+...+n_k$ cách cho phương án rời nhau; $n_1\\cdot n_2\\cdots n_k$ cách cho các công đoạn liên tiếp.",
+      "Hoán vị, chỉnh hợp, tổ hợp: $P_n=n!$; $A_n^k=\\frac{n!}{(n-k)!}$ (có thứ tự); $C_n^k=\\frac{n!}{k!(n-k)!}$ (không thứ tự), $C_n^k=C_n^{n-k}$.",
+      "Nhị thức Newton: $(a+b)^n=\\sum_{k=0}^{n} C_n^k a^{n-k}b^k$; hệ số của $x^k$ trong $(1+x)^n$ là $C_n^k$.",
+      "Xác suất cổ điển: $P(A)=\\frac{n(A)}{n(\\Omega)}$, $0\\le P(A)\\le 1$, $P(\\bar{A})=1-P(A)$.",
+      "Biến cố xung khắc: $P(A\\cup B)=P(A)+P(B)$; tổng quát $P(A\\cup B)=P(A)+P(B)-P(AB)$.",
+      "Độc lập: $P(AB)=P(A)P(B)$; có điều kiện $P(A|B)=\\frac{P(AB)}{P(B)}$, $P(AB)=P(A)P(B|A)$.",
+      "Bernoulli (lặp $n$ lần độc lập, xác suất $p$): $P(X=k)=C_n^k p^k(1-p)^{n-k}$, $k=0,...,n$.",
+      "Kỳ vọng và phương sai nhị thức: $E(X)=np$, $Var(X)=np(1-p)$; tổng quát $E(X)=\\sum x_i p_i$.",
+      "Đếm bù và phân hoạch: $n(A)=n(\\Omega)-n(\\bar{A})$; chia trường hợp theo số lượng, màu, vị trí rời nhau rồi cộng lại."
+    ],
+    "tsa_tricks": [
+      "Thấy 'ít nhất', 'tối đa', 'không có' -> tính biến cố đối $1-P$ trước, thường ngắn hơn liệt kê trực tiếp.",
+      "Loại trừ đáp án: xác suất phải trong [0,1], tổng các trường hợp rời nhau bằng 1, đáp án thường là phân số tối giản; ước lượng tỉ lệ để khoanh vùng.",
+      "Casio fx-580/880: dùng phím nCr, nPr hoặc MENU Xác suất > COMB/PERM; tính $C_n^k$ trực tiếp, tránh bấm giai thừa dài gây tràn số.",
+      "Casio Bernoulli: dùng phân phối nhị thức hoặc tính $C_n^k p^k(1-p)^{n-k}$ từng $k$; với $n$ lớn dùng bù $P(X\\ge k)=1-P(X<k)$.",
+      "Nhận diện thứ tự: chọn người/vật không xếp chỗ -> $C_n^k$; xếp hàng, mật khẩu, số tự nhiên -> $A_n^k$ hoặc $P_n$; vòng tròn -> $(n-1)!$.",
+      "Đối xứng tổ hợp: dùng $C_n^k=C_n^{n-k}$ để $k$ nhỏ, bấm máy nhanh và giảm sai số; tổng $\\sum C_n^k=2^n$ để kiểm tra.",
+      "Đếm có điều kiện vị trí: cố định vị trí đặc biệt (chữ số 0 không đứng đầu, 2 người kề nhau coi là 1 khối) rồi đếm phần còn lại bằng quy tắc nhân.",
+      "TSA có 4 lựa chọn: thử trường hợp biên nhỏ hoặc kiểm tra tính nguyên, chẵn lẻ, tổng số cách để loại nhanh 1-2 đáp án sai."
+    ],
+    "common_traps": [
+      "Nhầm có thứ tự/không thứ tự: bốc bi chỉ quan tâm tập hợp là tổ hợp, xếp lên giá/hàng có thứ tự mới là chỉnh hợp.",
+      "Nhầm độc lập với xung khắc: xung khắc thì $P(AB)=0$ nên không độc lập (trừ khi xác suất bằng 0); độc lập vẫn có thể xảy ra đồng thời.",
+      "Quên chữ số 0 đứng đầu: số tự nhiên có $k$ chữ số thì chữ số đầu không chọn 0, các vị trí sau mới chọn từ các số còn lại.",
+      "Chia nhóm giống nhau gây trùng đếm: chia 4 người thành 2 nhóm 2 người không phân biệt phải chia $C_4^2$ cho 2.",
+      "Xác suất có điều kiện đổi không gian mẫu: $P(A|B)$ mẫu là $n(B)$ chứ không phải $n(\\Omega)$; đọc kỹ cụm 'biết rằng', 'với điều kiện'.",
+      "Lấy không hoàn lại làm xác suất thay đổi mỗi lần: không dùng lũy thừa $p^k$ như Bernoulli khi không hoàn lại.",
+      "Bẫy 'ít nhất một' cộng trùng: đếm trực tiếp các trường hợp giao nhau sẽ trùng; dùng bù hoặc bao hàm-loại trừ.",
+      "Hoán vị vòng tròn và vật giống nhau: xếp quanh bàn tròn cố định 1 vị trí nên $(n-1)!$; vật giống nhau phải chia cho giai thừa số trùng."
+    ],
+    "worked_example": {
+      "question": "Một hộp có 5 viên bi đỏ, 4 viên bi xanh và 3 viên bi vàng, các viên bi phân biệt. Lấy ngẫu nhiên 4 viên bi. Tính xác suất để lấy được đủ cả ba màu.",
+      "solution_steps": "Bước 1 - Mẫu: $n(\\Omega)=C_{12}^4=495$. Bước 2 - Phân hoạch đủ 3 màu với 4 viên phải có dạng 2-1-1: $C_5^2C_4^1C_3^1+C_5^1C_4^2C_3^1+C_5^1C_4^1C_3^2=120+90+60=270$. Bước 3 - Xác suất: $P=\\frac{270}{495}=\\frac{6}{11}$. Bước 4 - Kiểm tra: $0<P<1$ và dạng 2-1-1 là duy nhất nên không trùng đếm."
+    }
+  },
+  {
+    "id": "doc-hieu-chien-thuat",
+    "section": "Đọc hiểu",
+    "title": "Kỹ thuật đọc lướt (Skimming/Scanning) & Suy luận ngữ cảnh TSA",
+    "core_formulas": [
+      "$Skimming \\approx Ý\\ chính + Cấu\\ trúc\\ bài\\ (Mở\\ đầu \\rightarrow Vấn\\ đề, Thân \\rightarrow Luận\\ điểm, Kết \\rightarrow Kết\\ luận)$",
+      "$Scanning: Câu\\ hỏi \\rightarrow Từ\\ khóa \\rightarrow Vị\\ trí\\ trong\\ bài \\rightarrow Đối\\ chiếu\\ nguyên\\ văn$",
+      "$Suy\\ luận = Bằng\\ chứng\\ văn\\ bản + Logic\\ tối\\ thiểu \\; \\neq\\ Kiến\\ thức\\ ngoài\\ bài$",
+      "$Đáp\\ án\\ chuẩn\\ TSA = Đúng\\ phạm\\ vi \\land Đúng\\ chủ\\ thể \\land Không\\ suy\\ diễn\\ quá\\ đà$",
+      "$Thời\\ gian\\ vàng: 8-10\\ phút/passage = 2\\ phút\\ skim + 1\\ phút\\ đọc\\ câu\\ hỏi + 5-7\\ phút\\ scan\\ làm\\ bài$"
+    ],
+    "tsa_tricks": [
+      "Đọc câu hỏi trước 30s, gạch từ khóa đặc trưng: tên riêng, số liệu, năm, thuật ngữ lạ. Đọc bài không mục đích là bẫy tốn thời gian nhất của TSA.",
+      "Skim 60-90s: chỉ đọc tiêu đề, câu đầu và câu cuối mỗi đoạn, ghi 3-5 từ khóa/đoạn. Nắm khung: vấn đề - nguyên nhân - hệ quả - kết luận.",
+      "Scanning hình chữ Z: mắt quét nhanh, dừng khi thấy từ khóa hoặc từ đồng nghĩa (tăng/giảm, nguyên nhân/hậu quả, tuy nhiên). Khoanh 1-2 dòng quanh đó để đối chiếu.",
+      "Loại trừ 2 lớp: trước tiên loại đáp án trái văn bản hoặc thêm thông tin ngoài bài, sau đó loại đáp án quá tuyệt đối (luôn, tất cả, không bao giờ) nếu bài không khẳng định.",
+      "Câu ý chính/tác giả: ưu tiên đáp án bao quát toàn bài và đúng giọng điệu tác giả; loại đáp án chỉ đúng một đoạn hoặc cực đoan hơn tác giả.",
+      "Mỗi đáp án chọn phải chỉ được dòng bằng chứng. Không chỉ được bằng chứng thì đánh dấu tạm, làm câu khác, quay lại sau - tránh sa lầy 1 câu."
+    ],
+    "common_traps": [
+      "Bẫy nguyên văn sai phạm vi: đáp án chép đúng 1 câu nhưng câu hỏi hỏi ý toàn đoạn/toàn bài, hoặc ngược lại.",
+      "Bẫy đảo quan hệ: đổi chủ thể, đổi nguyên nhân thành hệ quả, đổi một số thành tất cả để nghe quen tai nhưng sai logic.",
+      "Bẫy phủ định: câu hỏi KHÔNG đúng, ngoại trừ, không đề cập - đọc nhanh dễ chọn đáp án đúng thay vì đáp án sai theo yêu cầu.",
+      "Bẫy suy luận quá đà: đáp án hợp lý ngoài đời thực nhưng văn bản không nêu, hoặc chỉ nêu ở mức gợi ý yếu.",
+      "Bẫy đa nghĩa ngữ cảnh: chọn nghĩa từ điển quen thuộc của từ thay vì nghĩa được định nghĩa bởi ví dụ, dấu hai chấm, dấu ngoặc ngay sau đó.",
+      "Bẫy số liệu: số đúng nhưng sai thời điểm, sai đơn vị, sai đối tượng so sánh - TSA rất hay trộn số liệu của 2 đoạn."
+    ],
+    "worked_example": {
+      "question": "Đoạn văn: Trong thập kỷ qua, sách điện tử được dự báo sẽ thay thế sách giấy nhờ tính tiện lợi và chi phí thấp. Tuy nhiên, nhiều nghiên cứu gần đây cho thấy người đọc vẫn ghi nhớ thông tin tốt hơn khi đọc trên giấy, đặc biệt với văn bản dài cần phân tích sâu. Nguyên nhân không nằm ở công nghệ mà ở thói quen tương tác vật lý: việc lật trang, đánh dấu và cảm nhận độ dày còn lại của cuốn sách giúp bộ não định vị thông tin theo không gian. Điều này không có nghĩa sách điện tử sẽ biến mất; chúng vẫn chiếm ưu thế trong tra cứu nhanh và đọc giải trí ngắn. Xu hướng tương lai vì vậy không phải thay thế, mà là phân công: giấy cho học tập sâu, màn hình cho tiếp cận nhanh. Câu hỏi: Theo đoạn văn, vì sao người đọc ghi nhớ tốt hơn khi đọc trên giấy? A. Vì sách giấy rẻ hơn và tiện lợi hơn sách điện tử. B. Vì thói quen tương tác vật lý giúp bộ não định vị thông tin theo không gian. C. Vì sách điện tử sẽ sớm bị thay thế hoàn toàn. D. Vì văn bản trên giấy luôn ngắn hơn trên màn hình.",
+      "solution_steps": "Bước 1 - Skim: Ý chính toàn bài là phân công chức năng giấy/màn hình, không phải thay thế tuyệt đối. Bước 2 - Scan: Gạch từ khóa ghi nhớ tốt hơn, trên giấy -> đoạn 2. Bước 3 - Đối chiếu ngữ cảnh: Cụm Nguyên nhân không nằm ở công nghệ mà ở thói quen tương tác vật lý... định vị thông tin theo không gian là bằng chứng trực tiếp; loại A vì trái văn bản (tiện lợi/rẻ là ưu điểm của sách điện tử), loại C vì quá tuyệt đối và trái đoạn cuối, loại D vì không được đề cập. Bước 4 - Kết luận: Chọn B."
+    }
+  },
+  {
+    "id": "khoa-hoc-phan-tich",
+    "section": "Khoa học",
+    "title": "Đọc hiểu biểu đồ số liệu, Bảng thực nghiệm & Suy luận logic",
+    "core_formulas": [
+      "Thay đổi tương đối: $\\Delta\\% = \\frac{X_{final}-X_{initial}}{X_{initial}}\\times100\\%$ (dấu + là tăng, dấu - là giảm)",
+      "Tỉ trọng / cơ cấu: $p_i = \\frac{X_i}{\\sum_i X_i}\\times100\\%$ ; tổng các tỉ trọng = $100\\%$",
+      "Trung bình cộng: $\\bar{X}=\\frac{\\sum X_i}{n}$ ; không lấy trung bình của các % khác mẫu số",
+      "Tăng trưởng kép CAGR: $g=\\left(\\frac{X_n}{X_0}\\right)^{1/n}-1$ với $n$ là số khoảng thời gian",
+      "Nội suy tuyến tính: $y=y_1+\\frac{y_2-y_1}{x_2-x_1}(x-x_1)$ ; chỉ dùng nội suy trong khoảng dữ liệu",
+      "Tương quan Pearson: $r\\in[-1,1]$ ; $|r|$ càng gần 1 càng chặt, $r>0$ đồng biến, $r<0$ nghịch biến",
+      "Nguyên lý biến kiểm soát: chỉ kết luận nhân quả khi 2 mẫu chỉ khác nhau đúng 1 biến độc lập"
+    ],
+    "tsa_tricks": [
+      "Đọc tiêu đề, đơn vị, trục, chú thích trước khi đọc đáp án; khoanh miền giá trị hợp lí để loại ngay đáp án cực đoan.",
+      "Ước lượng bậc độ lớn: làm tròn còn 2 chữ số có nghĩa, rút gọn phân số để tính nhẩm; chỉ bấm Casio khi 2 đáp án sát nhau.",
+      "Casio fx-880BTG/570VN: dùng TABLE kiểm tra xu hướng, CALC để nội suy nhanh; dùng STAT LinReg kiểm tra hệ số góc và r thay vì tính tay.",
+      "Loại trừ bằng tính đơn điệu: đồ thị tăng rồi giảm thì mọi khẳng định đơn điệu trên toàn khoảng đều sai.",
+      "Tìm cặp so sánh chuẩn trong bảng thực nghiệm: chỉ so 2 hàng giống hệt nhau trừ 1 yếu tố, đó là chìa khóa suy luận nhân quả TSA.",
+      "Đáp án chứa từ tuyệt đối như luôn luôn, chắc chắn, không bao giờ thường là bẫy; đáp án có điều kiện trong khoảng khảo sát thường đúng.",
+      "Kiểm tra chéo tổng: tỉ trọng cộng bằng 100%, % tăng liên tiếp phải nhân dồn (1+g1)(1+g2), không cộng %."
+    ],
+    "common_traps": [
+      "Tương quan không phải nhân quả: hai đại lượng cùng tăng theo thời gian có thể do biến thứ ba gây nhiễu.",
+      "Trục tung không bắt đầu từ 0 làm chênh lệch bị phóng đại; phải đọc con số, không đọc cảm tính chiều cao cột.",
+      "Nhầm điểm phần trăm với phần trăm: tăng từ 20% lên 30% là tăng 10 điểm phần trăm nhưng tăng tương đối 50%.",
+      "Ngoại suy ngoài miền dữ liệu: xu hướng trong khoảng đo không đảm bảo đúng ngoài khoảng, nhất là vùng bão hòa.",
+      "Trung bình của các tỉ lệ % khác mẫu số không bằng tỉ lệ % của tổng; phải quy về số tuyệt đối trước khi tính.",
+      "Bẫy đơn vị: klux, µmol, %, ‰, triệu tấn dễ lệch bậc 10; luôn đối chiếu đơn vị của đáp án.",
+      "Bẫy phá vỡ biến kiểm soát: đề thay đổi đồng thời 2 biến rồi bắt kết luận do 1 biến gây ra."
+    ],
+    "worked_example": {
+      "question": "Nghiên cứu quang hợp: Giữ nhiệt độ 25°C và CO2 0,04% không đổi, đo tốc độ quang hợp (µmol CO2/m2/s) theo cường độ ánh sáng (klux): 0→0; 5→4; 10→7; 20→10; 40→13; 80→14. Nhận định nào đúng? A. Tốc độ tỉ lệ thuận với ánh sáng trên toàn khoảng. B. Tăng ánh sáng 10→40 klux làm tốc độ tăng khoảng 86%. C. Ở 80 klux đã bão hòa nên tăng thêm ánh sáng chắc chắn không tăng tốc độ nữa. D. Tăng CO2 sẽ làm tăng tốc độ ở 0 klux.",
+      "solution_steps": "Bước 1 - Xác định biến kiểm soát: nhiệt độ và CO2 cố định nên chỉ ánh sáng thay đổi; ở 0 klux tốc độ bằng 0 nên D sai. Bước 2 - Kiểm tra tính tỉ lệ: ánh sáng gấp đôi nhưng tốc độ tăng chậm dần (4→7→10→13→14) nên A sai; C sai vì dùng từ chắc chắn và ngoại suy quá đà. Bước 3 - Tính % thay đổi: (13-7)/7×100% ≈ 85,7% ≈ 86% nên B đúng. Bước 4 - Kết luận: chọn B; TSA ưu tiên đáp án tính được trong miền dữ liệu và loại đáp án tuyệt đối."
+    }
+  }
+]

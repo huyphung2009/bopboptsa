@@ -1,4 +1,4 @@
-import fs from 'fs';
+﻿import fs from 'fs';
 import path from 'path';
 
 const ROOT = process.cwd();
@@ -20,7 +20,7 @@ function loadEnv() {
 
 const ENV = loadEnv();
 const GEMINI_API_KEY = ENV.GEMINI_API_KEY || ENV.VITE_GEMINI_API_KEY;
-const GEMINI_MODEL = ENV.GEMINI_MODEL || 'gemini-flash-latest';
+const GEMINI_MODEL = ENV.GEMINI_MODEL || 'gemini-3.6-flash';
 
 if (!GEMINI_API_KEY) {
   console.error('Missing GEMINI_API_KEY');
@@ -30,12 +30,12 @@ if (!GEMINI_API_KEY) {
 const NEED_ANS = (q) =>
   !q.answer ||
   String(q.answer).includes('CHUA_CO_DAP_AN') ||
-  String(q.answer).includes('CHƯA');
+  String(q.answer).includes('CHÆ¯A');
 
 const NEED_SOL = (q) =>
   !q.solution ||
   q.solution.trim().length < 150 ||
-  /chưa kèm lời giải|Đáp án chuẩn theo bảng đáp án|Đề gốc chưa kèm/i.test(q.solution);
+  /chÆ°a kÃ¨m lá»i giáº£i|ÄÃ¡p Ã¡n chuáº©n theo báº£ng Ä‘Ã¡p Ã¡n|Äá» gá»‘c chÆ°a kÃ¨m/i.test(q.solution);
 
 function imgToPart(url) {
   if (!url || typeof url !== 'string') return null;
@@ -88,27 +88,27 @@ async function solveBatch(batch) {
 
   const parts = [
     {
-      text: `Bạn là chuyên gia giải đề Đánh giá tư duy TSA (ĐHBK Hà Nội) theo chuẩn Cẩm nang TSA.
-Hãy giải CHÍNH XÁC từng câu hỏi trong JSON dưới đây (dựa vào đề bài, ngữ liệu chung trong "passages", và các hình ảnh đính kèm).
+      text: `Báº¡n lÃ  chuyÃªn gia giáº£i Ä‘á» ÄÃ¡nh giÃ¡ tÆ° duy TSA (ÄHBK HÃ  Ná»™i) theo chuáº©n Cáº©m nang TSA.
+HÃ£y giáº£i CHÃNH XÃC tá»«ng cÃ¢u há»i trong JSON dÆ°á»›i Ä‘Ã¢y (dá»±a vÃ o Ä‘á» bÃ i, ngá»¯ liá»‡u chung trong "passages", vÃ  cÃ¡c hÃ¬nh áº£nh Ä‘Ã­nh kÃ¨m).
 
-QUY TẮC BẮT BUỘC:
-1. Chỉ trả về một JSON array thuần túy (không markdown fence), mỗi phần tử gồm:
+QUY Táº®C Báº®T BUá»˜C:
+1. Chá»‰ tráº£ vá» má»™t JSON array thuáº§n tÃºy (khÃ´ng markdown fence), má»—i pháº§n tá»­ gá»“m:
    {
-     "id": <số nguyên 6 chữ số khớp chính xác>,
+     "id": <sá»‘ nguyÃªn 6 chá»¯ sá»‘ khá»›p chÃ­nh xÃ¡c>,
      "difficulty": "M1" | "M2" | "M3",
-     "answer": <đáp án chuẩn>,
-     "solution": "<lời giải chi tiết chuẩn Cẩm nang TSA bằng LaTeX $...$>"
+     "answer": <Ä‘Ã¡p Ã¡n chuáº©n>,
+     "solution": "<lá»i giáº£i chi tiáº¿t chuáº©n Cáº©m nang TSA báº±ng LaTeX $...$>"
    }
-2. Nếu "existing_answer" đã có giá trị (khác null), hãy GIỮ NGUYÊN đáp án đó (chỉ chuẩn hóa trình bày nếu cần) và viết lời giải chi tiết chứng minh chặt chẽ dẫn tới đáp án đó. Nếu "existing_answer" là null, hãy tự tính toán/suy luận thật chính xác để tìm đáp án đúng nhất!
-3. Định dạng "answer" theo loại câu hỏi:
+2. Náº¿u "existing_answer" Ä‘Ã£ cÃ³ giÃ¡ trá»‹ (khÃ¡c null), hÃ£y GIá»® NGUYÃŠN Ä‘Ã¡p Ã¡n Ä‘Ã³ (chá»‰ chuáº©n hÃ³a trÃ¬nh bÃ y náº¿u cáº§n) vÃ  viáº¿t lá»i giáº£i chi tiáº¿t chá»©ng minh cháº·t cháº½ dáº«n tá»›i Ä‘Ã¡p Ã¡n Ä‘Ã³. Náº¿u "existing_answer" lÃ  null, hÃ£y tá»± tÃ­nh toÃ¡n/suy luáº­n tháº­t chÃ­nh xÃ¡c Ä‘á»ƒ tÃ¬m Ä‘Ã¡p Ã¡n Ä‘Ãºng nháº¥t!
+3. Äá»‹nh dáº¡ng "answer" theo loáº¡i cÃ¢u há»i:
    - Trac_nghiem_1_dap_an: "A" | "B" | "C" | "D"
-   - Chon_nhieu_dap_an: ["A", "C"] (mảng chữ cái in hoa)
-   - Dung_Sai_4_y: {"a": true, "b": false, "c": true, ...} (khớp đúng id các ý trong options)
-   - Keo_tha / Dien_dap_an_ngan: chuỗi đáp án ngắn gọn, chính xác (ví dụ "15" hoặc "0,36" hoặc "vật lý | năng lượng")
-4. Cấu trúc "solution" (bắt buộc đủ 3 mục, rõ ràng, dễ hiểu, có công thức LaTeX $...$):
-   "**1. Nhận diện dạng bài & Cấp độ tư duy:** ...\\n**2. Dữ kiện & Bẫy cần lưu ý:** ...\\n**3. Các bước suy luận chi tiết:**\\n..."
+   - Chon_nhieu_dap_an: ["A", "C"] (máº£ng chá»¯ cÃ¡i in hoa)
+   - Dung_Sai_4_y: {"a": true, "b": false, "c": true, ...} (khá»›p Ä‘Ãºng id cÃ¡c Ã½ trong options)
+   - Keo_tha / Dien_dap_an_ngan: chuá»—i Ä‘Ã¡p Ã¡n ngáº¯n gá»n, chÃ­nh xÃ¡c (vÃ­ dá»¥ "15" hoáº·c "0,36" hoáº·c "váº­t lÃ½ | nÄƒng lÆ°á»£ng")
+4. Cáº¥u trÃºc "solution" (báº¯t buá»™c Ä‘á»§ 3 má»¥c, rÃµ rÃ ng, dá»… hiá»ƒu, cÃ³ cÃ´ng thá»©c LaTeX $...$):
+   "**1. Nháº­n diá»‡n dáº¡ng bÃ i & Cáº¥p Ä‘á»™ tÆ° duy:** ...\\n**2. Dá»¯ kiá»‡n & Báº«y cáº§n lÆ°u Ã½:** ...\\n**3. CÃ¡c bÆ°á»›c suy luáº­n chi tiáº¿t:**\\n..."
 
-DỮ LIỆU CẦN GIẢI:
+Dá»® LIá»†U Cáº¦N GIáº¢I:
 ${JSON.stringify(promptObj)}`,
     },
   ];
@@ -117,7 +117,7 @@ ${JSON.stringify(promptObj)}`,
   let imgCount = 0;
   for (const [u, part] of imgMap.entries()) {
     if (imgCount >= 8) break;
-    parts.push({ text: `[Hình ảnh: ${u}]` });
+    parts.push({ text: `[HÃ¬nh áº£nh: ${u}]` });
     parts.push(part);
     imgCount++;
   }
@@ -219,3 +219,4 @@ for (const fp of files) {
 }
 
 console.log(`\nDone! Total updated with detailed solutions/answers: ${solvedCount}`);
+
