@@ -1,0 +1,503 @@
+{
+  "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped",
+  "title": "1. chương 1 - Bài 3 -Hàm số lượng giác (Đề)-stamped",
+  "description": "Đề TSA chuẩn hóa 300 DPI (17 câu).",
+  "exam_type": "TSA",
+  "section": "Phần 1: Tư duy Toán học",
+  "duration_minutes": 60,
+  "anti_cheat": true,
+  "sections": [
+    {
+      "id": "MATH_THINKING",
+      "title": "Phần 1: Tư duy Toán học",
+      "duration_minutes": 60
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q001",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một dao động điều hoà có phương trình li độ dao động là: $x = A\\cos(\\omega t + \\varphi)$, trong đó $t$ là thời gian tính bằng giây, $A$ là biên độ dao động và $x$ là li độ dao động đều được tính bằng centimet. Khi đó, chu kì $T$ của dao động là $T = \\frac{2\\pi}{\\omega}$. Với $A = 3\\text{ cm}, \\varphi = 0$, ta có:",
+      "media_url": "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_001.png",
+      "images": [
+        "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_001.png"
+      ],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Đúng/Sai - Mức 2]\n[Bẫy thường gặp: Nhầm lẫn giữa hàm sin và cos, pha ban đầu dẫn đến giá trị li độ sai lệch ở các thời điểm đặc biệt.]\n[Giải chi tiết]: Với $x = 3\\cos\\left(\\frac{2\\pi}{T}t\\right)$:\n- Tại $t = 0$: $x = 3\\cos(0) = 3$.\n- Tại $t = \\frac{T}{4}$: $x = 3\\cos\\left(\\frac{\\pi}{2}\\right) = 0$.\n- Tại $t = \\frac{T}{2}$: $x = 3\\cos(\\pi) = -3$.\n- Tại $t = \\frac{3T}{4}$: $x = 3\\cos\\left(\\frac{3\\pi}{2}\\right) = 0$.\n- Tại $t = T$: $x = 3\\cos(2\\pi) = 3$.\nDo đó mệnh đề a đúng. Mệnh đề b mô tả chính xác đồ thị của hàm số cosinus với biên độ 3 trên đoạn $[0; 2T]$.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Giá trị của li độ khi $t = 0, t = \\frac{T}{4}, t = \\frac{T}{2}, t = \\frac{3T}{4}, t = T$ là $3, 0, -3, 0, 3$",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Đồ thị biểu diễn li độ của dao động điều hoà trên đoạn $[0; 2T]$ là:",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q002",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một dao động điều hoà có phương trình li độ dao động là: $x = A\\cos(\\omega t + \\varphi)$, trong đó $t$ là thời gian tính bằng giây, $A$ là biên độ dao động và $x$ là li độ dao động đều được tính bằng centimet. Khi đó, chu kì $T$ của dao động là $T = \\frac{2\\pi}{\\omega}$. Với $A = 3\\text{ cm}, \\varphi = -\\frac{\\pi}{2}$, ta có:",
+      "media_url": "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_002.png",
+      "images": [
+        "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_002.png"
+      ],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Đúng/Sai - Mức 2]\n[Bẫy thường gặp: Tính sai giá trị lượng giác của góc khi có pha ban đầu $\\varphi = -\\frac{\\pi}{2}$.]\n[Giải chi tiết]: Với $x = 3\\cos\\left(\\frac{2\\pi}{T}t - \\frac{\\pi}{2}\\right) = 3\\sin\\left(\\frac{2\\pi}{T}t\\right)$:\n- Tại $t = 0$: $x = 3\\sin(0) = 0$.\n- Tại $t = \\frac{T}{4}$: $x = 3\\sin\\left(\\frac{\\pi}{2}\\right) = 3$.\n- Tại $t = \\frac{T}{2}$: $x = 3\\sin(\\pi) = 0$.\n- Tại $t = \\frac{3T}{4}$: $x = 3\\sin\\left(\\frac{3\\pi}{2}\\right) = -3$.\n- Tại $t = T$: $x = 3\\sin(2\\pi) = 0$.\nMệnh đề a đúng. Mệnh đề b biểu diễn đúng đồ thị hàm số $x = 3\\sin\\left(\\frac{2\\pi}{T}t\\right)$ trên đoạn $[0; 2T]$.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Giá trị của li độ khi $t = 0, t = \\frac{T}{4}, t = \\frac{T}{2}, t = \\frac{3T}{4}, t = T$ là $0, 3, 0, -3, 0$",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Đồ thị biểu diễn li độ của dao động điều hoà trên đoạn $[0; 2T]$ là:",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q003",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Khi đu quay hoạt động, vận tốc theo phương ngang của một cabin $M$ phụ thuộc vào góc lượng giác $\\alpha = (Ox, OM)$ theo hàm số $v_x = 0,3\\sin\\alpha (\\text{m/s})$ (Hình 11).",
+      "media_url": "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_003.png",
+      "images": [
+        "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_003.png"
+      ],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Đúng/Sai - Mức 2]\n[Bẫy thường gặp: Xác định sai tính đơn điệu của hàm số sin trên khoảng $[\\pi, 2\\pi]$.]\n[Giải chi tiết]: \n- Ta có $v_x = 0,3\\sin\\alpha$. Vì $-1 \\le \\sin\\alpha \\le 1$ nên $-0,3 \\le v_x \\le 0,3$. Giá trị lớn nhất là $0,3$, nhỏ nhất là $-0,3$. Mệnh đề a đúng.\n- Trên đoạn $[\\pi, 2\\pi]$, hàm số $\\sin\\alpha$ đồng biến (tăng từ $-1$ lên $0$ rồi từ $0$ lên $1$). Do đó $v_x$ tăng khi $\\pi \\le \\alpha \\le 2\\pi$. Mệnh đề b đúng.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Giá trị lớn nhất của $v_x$ là $0,3$ và giá trị nhỏ nhất của $v_x$ là $-0,3$",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "$v_x$ tăng khi $\\pi \\le \\alpha \\le 2\\pi$.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q004",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Giả sử khi một cơn sóng biển đi qua một cái cọc ở ngoài khơi, chiều cao của nước được mô hình hoá bởi hàm số $h(t) = 90\\cos\\left(\\frac{\\pi}{10}t\\right)$, trong đó $h(t)$ là độ cao tính bằng centimet trên mực nước biển trung bình tại thời điểm $t$ giây.",
+      "media_url": null,
+      "images": [],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Đúng/Sai - Mức 2]\n[Bẫy thường gặp: Nhầm lẫn công thức tính chu kì $T = \\frac{2\\pi}{\\omega}$ và nhầm lẫn giữa biên độ với chiều cao sóng (chiều cao sóng bằng 2 lần biên độ).]\n[Giải chi tiết]:\n- Hệ số góc $\\omega = \\frac{\\pi}{10}$. Chu kì của sóng là $T = \\frac{2\\pi}{\\omega} = \\frac{2\\pi}{\\frac{\\pi}{10}} = 20$ (giây). Do đó mệnh đề a sai.\n- Biên độ của hàm số là $A = 90\\text{ cm}$. Chiều cao của sóng (khoảng cách từ đỉnh sóng đến chân sóng) phải là $2A = 2 \\times 90 = 180\\text{ cm}$. Do đó mệnh đề b sai.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Chu kì của sóng là $T = 30$ (giây).",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Chiều cao của sóng là $90\\text{cm}$.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q005",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Huyết áp là áp lực máu cần thiết tác động lên thành động mạch nhằm đưa máu đi nuôi dưỡng các mô trong cơ thể. Nhờ lực co bóp của tim và sức cản của động mạch mà huyết áp được tạo ra. Giả sử huyết áp của một người thay đổi theo thời gian được cho bởi công thức: $p(t) = 120 + 15\\cos 150\\pi t$ trong đó $p(t)$ là huyết áp tính theo đơn vị $\\text{mmHg}$ (milimét thuỷ ngân) và thời gian $t$ tính theo đơn vị phút. Huyết áp cao nhất và huyết áp thấp nhất lần lượt được gọi là huyết áp tâm thu và huyết áp tâm trương, chỉ số huyết áp được viết là huyết áp tâm thu/huyết áp tâm trương.",
+      "media_url": null,
+      "images": [],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Đúng/Sai - Mức 2]\n[Bẫy thường gặp: Tính nhầm giá trị lớn nhất và nhỏ nhất của biểu thức chứa hàm lượng giác khi có hằng số cộng thêm.]\n[Giải chi tiết]:\n- Hàm số $p(t) = 120 + 15\\cos 150\\pi t$ chứa hàm lượng giác cosin với hệ số $\\omega = 150\\pi$ nên đây là một hàm số tuần hoàn. Mệnh đề a đúng.\n- Ta có $-1 \\le \\cos 150\\pi t \\le 1 \\implies 120 - 15 \\le p(t) \\le 120 + 15 \\implies 105 \\le p(t) \\le 135$.\n- Huyết áp tâm thu (cao nhất) là $135\\text{ mmHg}$, huyết áp tâm trương (thấp nhất) là $105\\text{ mmHg}$. Chỉ số huyết áp là $135/105$, không phải $145/105$. Mệnh đề b sai.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "$p(t)$ là một hàm số tuần hoàn.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Chỉ số huyết áp của người đó là $145/105$.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q006",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một con lắc lò xo dao động điều hoà quanh vị trí cân bằng theo phương trình $y = 25\\sin 4\\pi t$ ở đó $y$ được được tính bằng centimet còn thời gian $t$ được tính bằng giây.",
+      "media_url": null,
+      "images": [],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M1",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Đúng/Sai - Mức 1]\n[Bẫy thường gặp: Không có đủ mệnh đề để đánh giá trong đề gốc.]\n[Giải chi tiết]: Đề bài chưa cung cấp các mệnh đề a, b cho câu 6.",
+      "points": 1,
+      "statements": []
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q007",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Xét các mệnh đề sau về dao động của con lắc lò xo (tham khảo hình vẽ ở trang 6):",
+      "media_url": "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_004.png",
+      "images": [
+        "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_004.png"
+      ],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": "LY",
+      "explanation": "[Dạng câu & Cấp độ: Hiểu/Vận dụng thấp]\n[Giải chi tiết]: Dựa vào hình vẽ và lý thuyết dao động điều hoà, phân tích từng mệnh đề.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Chu kỉ dao động của con lắc lò xo là $T = 2$.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Tần số dao động của con lắc trong một giây là $f = 2\\text{ Hz}$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Khoảng cách giữa điểm cao nhất và thấp nhất của con lắc là $25\\text{cm}$.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q008",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Hằng ngày, Mặt Trời chiếu sáng, bóng của một toà chung cư cao $40\\text{ m}$ trên mặt đất, độ dài bóng của toà nhà này được tính bằng công thức $S(t) = 40\\left|\\cot \\frac{\\pi}{12}t\\right|$, ở đó $S$ được tính bằng mét, còn $t$ là số giờ tính từ 6 giờ sáng.",
+      "media_url": null,
+      "images": [],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: Thay giá trị thời gian $t$ vào công thức và tính toán các mệnh đề.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Độ dài bóng của toà nhà tại các thời điểm 8 giờ sáng và 12 giờ trưa là $40\\sqrt{3}\\text{ m}$ và $0\\text{ m}$.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Độ dài bóng của toà nhà tại các thời điểm 5 giờ 45 phút chiều xấp xỉ $65\\text{ m}$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Độ dài bóng của toà nhà bằng chiều cao toà nhà vào lúc 9 giờ sáng.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Thời gian gần tới 7 giờ tối cũng là lúc bóng của toà nhà che phủ đến tận đường chân trời.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q009",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một vòng quay trò chơi có bán kính $57\\text{ m}$, trục quay cách mặt đất $57,5\\text{ m}$, quay đều mỗi vòng hết 15 phút. Khi vòng quay quay đều, khoảng cách $h(\\text{m})$ từ một cabin gắn tại điểm $A$ của vòng quay đến mặt đất được tính bởi công thức: $h(t) = 57\\sin\\left(\\frac{2\\pi}{15}t - \\frac{\\pi}{2}\\right) + 57,5$ với $t$ là thời gian quay của vòng quay tính bằng phút ($t \\ge 0$) Hình 12.",
+      "media_url": "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_005.png",
+      "images": [
+        "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_005.png"
+      ],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: Phân tích chu kì, giá trị của hàm số $h(t)$ tại các thời điểm cụ thể.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "chu kỉ của hàm số $h(t)$ là 20 phút.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Khi $t = 0$ (phút) thì khoảng cách từ cabin đến mặt đất bằng $0,25\\text{m}$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Khi quay một vòng lần thứ nhất tính từ thời điểm $t = 0$ (phút), thì sau 5 phút cabin ở vị trí cao nhất là $86\\text{ m}$.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q010",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Độ sâu $h(\\text{m})$ của mực nước ở một cảng biển vào thời điểm $t$ (giờ) sau khi thuỷ triều lên lần đầu tiên trong ngày được tính xấp xỉ bởi công thức $h(t) = 0,8\\cos 0,5t + 4$. (Theo https://noc.ac.uk/files/documents/business/an-introduction-to-tidalmodelling.pdf)",
+      "media_url": null,
+      "images": [],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: Thay giá trị thời điểm vào phương trình độ sâu nước.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Độ sâu của nước vào thời điểm $t = 2$ là khoảng 5,59 mét.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Tại các thời điểm $t = \\frac{4\\pi}{3}, t = \\frac{10\\pi}{3}, t = \\frac{2\\pi}{3}$ giờ thì tàu có thể hạ thủy.",
+          "correct": "CHUA_CO_DAP_AN"
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q011",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho vận tốc $v(\\text{cm}/\\text{s})$ của một con lắc đơn theo thời gian $t$ (giây) được cho bởi công thức $v = -3\\sin\\left(1,5t + \\frac{\\pi}{3}\\right)$ (Theo https://www.britannica.com/science/simple-harmonic-motion)",
+      "media_url": null,
+      "images": [],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M3",
+      "subject": "LY",
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: Giải phương trình lượng giác để tìm thời điểm.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Các thời điểm $t$ mà tại đó vận tốc con lắc đạt giá trị lớn nhất là $t_1 = \\frac{7\\pi}{9}, t_2 = \\frac{19\\pi}{9}, t_3 = \\frac{31\\pi}{9}, \\dots$",
+          "correct": "CHUA_CO_DAP_AN"
+        },
+        {
+          "id": "b",
+          "text": "Các thời điểm $t$ mà tại đó vận tốc con lắc bằng $1,5\\text{ cm}/\\text{s}$ là $t_1 = \\frac{5\\pi}{9}, t_2 = \\pi, t_3 = \\frac{17\\pi}{9}, t_4 = \\frac{7\\pi}{3}, \\dots$",
+          "correct": "CHUA_CO_DAP_AN"
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q012",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Huyết áp là áp lực cần thiết tác động lên thành của động mạch để đưa máu từ tim đến nuôi dưỡng các mô trong cơ thể. Huyết áp được tạo ra do lực bóp của cơ tim và sức cản của thành động mạch. Mỗi lần tim đập, huyết áp của chúng ta tăng rồi giảm giữa các nhịp. Huyết áp tối đa và huyết áp tối thiểu được gọi tương ứng là huyết áp tâm thu và tâm trương. Chỉ số huyết áp của chúng ta được viết là huyết áp tâm thu/huyết áp tâm trương. Chỉ số huyết áp 120/80 là bình thường. Giả sử huyết áp của một người nào đó được mô hình hoá bởi hàm số $p(t) = 115 + 25\\sin(160\\pi t)$ trong đó $p(t)$ là huyết áp tính theo đơn vị $\\text{mmHg}$ (milimét thuỷ ngân) và thời gian $t$ tính theo phút.",
+      "media_url": null,
+      "images": [],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: Phân tích tần số góc của hàm số để tìm nhịp tim và biên độ để tìm chỉ số huyết áp.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Nhịp tim mỗi phút là 80.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Chỉ số huyết áp của người này cao hơn mức bình thường.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q013",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Khoảng cách từ tâm một guồng nước đến mặt nước và bán kính của guồng đều bằng $3\\text{ m}$. Xét gầu $G$ của guồng. Ban đầu gầu $G$ nằm ở vị trí $A$ (Hình 12).\nGuồng nước quay hết mỗi vòng trong 30 giây. Có một số thời điểm $t$ trong 1 phút đầu, khoảng cách của gầu đến mặt nước bằng $1,5\\text{ m}$. Tính tổng của các thời điểm đó (làm tròn đến hàng chục).\nTrả lời: .........................",
+      "media_url": "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_006.png",
+      "images": [
+        "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_006.png"
+      ],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: Thiết lập hàm số biểu diễn khoảng cách từ gầu nước đến mặt nước theo thời gian $t$, sau đó giải phương trình lượng giác.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q014",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong Hình 13, một chiếc máy bay $A$ bay ở độ cao $500\\text{ m}$ theo một đường thẳng đi ngang qua phía trên trạm quan sát $T$ ở mặt đất. Hình chiếu vuông góc của $A$ lên mặt đất là $H$, $\\alpha$ là góc lượng giác $(Tx, TA) (0 < \\alpha < \\pi)$.\nBiết với $\\frac{\\pi}{6} < \\alpha < \\frac{2\\pi}{3}$ thì $x_H$ nằm trong khoảng có độ dài bao nhiêu? Làm tròn kết quả đến hàng đơn vị.\nTrả lời: .........................",
+      "media_url": "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_007.png",
+      "images": [
+        "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_007.png"
+      ],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: Dùng tỉ số lượng giác của góc nhọn/góc tù để biểu diễn $x_H$ theo $\\alpha$ và đánh giá khoảng giá trị.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "m",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q015",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một chất điểm dao động điều hoà theo phương trình $s = 3\\sin\\left(\\frac{\\pi}{2}t\\right)$ với $s$ tính bằng $\\text{cm}$ và $t$ tính bằng giây. Dựa vào đồ thị của hàm số sin, hãy xác định ở các thời điểm $t$ nguyên nào trong 4 giây đầu thì $s \\le -\\frac{3}{2}$.\nTrả lời: .........................",
+      "media_url": null,
+      "images": [],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M2",
+      "subject": "LY",
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: Giải bất phương trình $3\\sin\\left(\\frac{\\pi}{2}t\\right) \\le -\\frac{3}{2}$ với $t \\in [0, 4]$ và $t \\in \\mathbb{Z}$.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q016",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong Hình 1, cây xanh $AB$ nằm trên đường xích đạo được trồng vuông góc với mặt đất và có chiều cao $5\\text{ m}$. Bóng của cây là $BE$. Vào ngày xuân phân và hạ phân, điểm $E$ di chuyển trên đường thẳng $Bx$. Góc thiên đỉnh $\\theta_x = (AB, AE)$ phụ thuộc vào vị trí của Mặt Trời và thay đổi theo thời gian trong ngày theo công thức $\\theta_x(t) = \\frac{\\pi}{12}(t - 12) \\text{ rad}$ với $t$ là thời gian trong ngày (theo đơn vị giờ, $6 < t < 18$).\n(Theo https://www.sciencedirect.com/topics/engineering/solar-hour-angle)\nCó bao nhiêu thời điểm $t$ nguyên mà tại đó bóng cây phủ qua vị trí tường rào $N$ biết $N$ nằm trên trục $Bx$ với toạ độ là $x_N = -4\\text{ (m)}$.\nTrả lời: .........................",
+      "media_url": "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_008.png",
+      "images": [
+        "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_008.png"
+      ],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: Thiết lập hệ thức lượng trong tam giác vuông để tìm độ dài bóng cây $BE$ theo góc $\\theta_x$, từ đó giải phương trình tìm thời điểm $t$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped-q017",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một thanh xà gỗ hình chữ nhật được cắt ra từ một khối gỗ hình trụ có đường kính $30\\text{ cm}$.\nTìm góc để diện tích mặt cắt của thanh xà gỗ là lớn nhất (làm tròn kết quả đến hàng đơn vị).\nTrả lời: .........................",
+      "media_url": "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_009.png",
+      "images": [
+        "/images/exams/tsa-1-chuong-1-bai-3-ham-so-luong-giac-de-stamped/fig_009.png"
+      ],
+      "topic": "Ham_so_luong_giac",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: Biểu diễn diện tích hình chữ nhật qua hàm số lượng giác theo góc $\\theta$, sau đó tìm giá trị lớn nhất bằng đạo hàm hoặc bất đẳng lượng giác.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "^{\\circ}",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    }
+  ],
+  "created_at": "2026-12-12T05:42:18.282009+00:00"
+}

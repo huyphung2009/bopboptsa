@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """
 Strict TSA Autonomous PDF -> JSON & Image Pipeline.
 
@@ -13,7 +13,7 @@ Features:
      (with input_type, unit, accepted_answers)
 5. Duplicate image prevention: if question.passage_id is not None and question.media_url == passage.media_url,
    strip it from the question (keep on passage only). Also supports cleaning all existing JSONs.
-6. TSA Handbook PDFs (`Sách TSA`, `Cẩm nang`, etc.):
+6. TSA Handbook PDFs (`SÃ¡ch TSA`, `Cáº©m nang`, etc.):
    - Extracts rubric, 3 cognitive levels (M1/M2/M3), taxonomy, scoring/percentile benchmarks -> `tsa_rubric.json`
    - Extracts 100% of example/practice questions into `bank/*.json` and `public/exams/`.
 """
@@ -55,16 +55,16 @@ MANIFEST_PATH = PUBLIC_EXAMS_DIR / "manifest.json"
 RUBRIC_PATH = ROOT / "tsa_rubric.json"
 PUBLIC_RUBRIC_PATH = ROOT / "public" / "tsa_rubric.json"
 
-GEMINI_MODEL = "gemini-3.5-flash-lite"
+GEMINI_MODEL = "gemini-3.7-flash"
 DPI_RENDER = 300
 DPI_AI_PREVIEW = 150
 CROP_PADDING_PX = 20
 
 VALID_SECTIONS = ("MATH_THINKING", "READING_COMP", "SCIENTIFIC_THINKING")
 SECTION_TITLES = {
-    "MATH_THINKING": "Phần 1: Tư duy Toán học",
-    "READING_COMP": "Phần 2: Tư duy Đọc hiểu",
-    "SCIENTIFIC_THINKING": "Phần 3: Tư duy Khoa học",
+    "MATH_THINKING": "Pháº§n 1: TÆ° duy ToÃ¡n há»c",
+    "READING_COMP": "Pháº§n 2: TÆ° duy Äá»c hiá»ƒu",
+    "SCIENTIFIC_THINKING": "Pháº§n 3: TÆ° duy Khoa há»c",
 }
 SECTION_DURATIONS = {
     "MATH_THINKING": 60,
@@ -80,7 +80,7 @@ VALID_TYPES = (
 )
 
 HANDBOOK_PATTERN = re.compile(
-    r"(cẩm\s*nang|cam\s*nang|sách\s*tsa|sach\s*tsa|tổng\s*ôn|110\s*chủ\s*đề|ebook|red-series)",
+    r"(cáº©m\s*nang|cam\s*nang|sÃ¡ch\s*tsa|sach\s*tsa|tá»•ng\s*Ã´n|110\s*chá»§\s*Ä‘á»|ebook|red-series)",
     re.IGNORECASE,
 )
 
@@ -104,7 +104,7 @@ def sha256_file(path: Path) -> str:
 def slugify(text: str, max_len: int = 48) -> str:
     norm = unicodedata.normalize("NFD", text)
     ascii_str = "".join(c for c in norm if unicodedata.category(c) != "Mn")
-    ascii_str = ascii_str.replace("đ", "d").replace("Đ", "D").lower()
+    ascii_str = ascii_str.replace("Ä‘", "d").replace("Ä", "D").lower()
     slug = re.sub(r"[^a-z0-9]+", "-", ascii_str).strip("-")
     return slug[:max_len].strip("-") or "tsa-exam"
 
@@ -431,22 +431,22 @@ def call_gemini_json(
     raise RuntimeError(f"Gemini call failed after {retries} attempts: {last_err}")
 
 
-EXAM_SYSTEM_PROMPT = """Bạn là chuyên gia số hóa đề thi Đánh giá Tư duy (TSA - Đại học Bách khoa Hà Nội).
-Hãy trích xuất 100% nguyên bản câu hỏi, ngữ liệu, bảng số liệu (dạng Markdown/HTML table sạch), công thức toán/hóa/lý (chuẩn LaTeX `$...$` hoặc `$$...$$`).
-TUYỆT ĐỐI KHÔNG:
-- Không tóm tắt, không cắt bớt câu, không tự bịa câu hoặc bịa đáp án.
-- Không giữ lại header/footer, số trang, watermark, hoặc khẩu hiệu động viên.
-- Nếu câu không có đáp án trong đề, ghi `correctOption: "CHUA_CO_DAP_AN"` hoặc `accepted_answers: ["CHUA_CO_DAP_AN"]`.
+EXAM_SYSTEM_PROMPT = """Báº¡n lÃ  chuyÃªn gia sá»‘ hÃ³a Ä‘á» thi ÄÃ¡nh giÃ¡ TÆ° duy (TSA - Äáº¡i há»c BÃ¡ch khoa HÃ  Ná»™i).
+HÃ£y trÃ­ch xuáº¥t 100% nguyÃªn báº£n cÃ¢u há»i, ngá»¯ liá»‡u, báº£ng sá»‘ liá»‡u (dáº¡ng Markdown/HTML table sáº¡ch), cÃ´ng thá»©c toÃ¡n/hÃ³a/lÃ½ (chuáº©n LaTeX `$...$` hoáº·c `$$...$$`).
+TUYá»†T Äá»I KHÃ”NG:
+- KhÃ´ng tÃ³m táº¯t, khÃ´ng cáº¯t bá»›t cÃ¢u, khÃ´ng tá»± bá»‹a cÃ¢u hoáº·c bá»‹a Ä‘Ã¡p Ã¡n.
+- KhÃ´ng giá»¯ láº¡i header/footer, sá»‘ trang, watermark, hoáº·c kháº©u hiá»‡u Ä‘á»™ng viÃªn.
+- Náº¿u cÃ¢u khÃ´ng cÃ³ Ä‘Ã¡p Ã¡n trong Ä‘á», ghi `correctOption: "CHUA_CO_DAP_AN"` hoáº·c `accepted_answers: ["CHUA_CO_DAP_AN"]`.
 
-CẤU TRÚC BẮT BUỘC (JSON):
+Cáº¤U TRÃšC Báº®T BUá»˜C (JSON):
 {
-  "title": "Tên đề thi",
+  "title": "TÃªn Ä‘á» thi",
   "passages": [
     {
       "id": "p1",
-      "title": "Tiêu đề ngữ liệu / thí nghiệm",
+      "title": "TiÃªu Ä‘á» ngá»¯ liá»‡u / thÃ­ nghiá»‡m",
       "sectionId": "READING_COMP" | "SCIENTIFIC_THINKING" | "MATH_THINKING",
-      "content": "Toàn văn ngữ liệu 100% nguyên bản...",
+      "content": "ToÃ n vÄƒn ngá»¯ liá»‡u 100% nguyÃªn báº£n...",
       "figure_page": 1,
       "figure_bbox": [ymin, xmin, ymax, xmax]
     }
@@ -457,30 +457,30 @@ CẤU TRÚC BẮT BUỘC (JSON):
       "sectionId": "MATH_THINKING" | "READING_COMP" | "SCIENTIFIC_THINKING",
       "type": "single_choice" | "multiple_choice" | "true_false" | "drag_and_drop" | "short_answer",
       "passage_id": "p1" | null,
-      "prompt": "Nội dung câu hỏi nguyên bản (với drag_and_drop dùng [[blank_1]], [[blank_2]]...)",
+      "prompt": "Ná»™i dung cÃ¢u há»i nguyÃªn báº£n (vá»›i drag_and_drop dÃ¹ng [[blank_1]], [[blank_2]]...)",
       "options": [{"id": "A", "text": "..."}, ...],
       "correctOption": "A",
       "correct_answers": ["A", "C"],
       "statements": [{"id": "a", "text": "...", "correct": true}, ...],
-      "wordBank": ["từ 1", "từ 2"],
-      "blanks": [{"id": "blank_1", "correctWord": "từ 1"}],
+      "wordBank": ["tá»« 1", "tá»« 2"],
+      "blanks": [{"id": "blank_1", "correctWord": "tá»« 1"}],
       "input_type": "number" | "text",
       "unit": "cm" | null,
       "accepted_answers": ["12.5", "12,5"],
       "topic": "Giai_tich_Ham_so | ...",
       "difficulty": "M1" | "M2" | "M3",
       "subject": "LY" | "HOA" | "SINH" | null,
-      "explanation": "[Dạng câu & Cấp độ: ...]\\n[Bẫy thường gặp: ...]\\n[Giải chi tiết]: ...\\n[Loại trừ đáp án nhiễu]: ...",
+      "explanation": "[Dáº¡ng cÃ¢u & Cáº¥p Ä‘á»™: ...]\\n[Báº«y thÆ°á»ng gáº·p: ...]\\n[Giáº£i chi tiáº¿t]: ...\\n[Loáº¡i trá»« Ä‘Ã¡p Ã¡n nhiá»…u]: ...",
       "figure_page": 2,
       "figure_bbox": [ymin, xmin, ymax, xmax]
     }
   ]
 }
 
-QUY TẮC HÌNH ẢNH (`figure_page`, `figure_bbox`):
-- `figure_page` là số trang PDF thực tế (1-indexed theo danh sách trang được gửi).
-- `figure_bbox` là tọa độ chuẩn hóa `[ymin, xmin, ymax, xmax]` từ 0 đến 1000 CHỈ BAO QUANH vùng hình vẽ/đồ thị/sơ đồ/bảng ảnh thực tế (KHÔNG chụp cả trang chữ). Nếu không có hình, để `figure_page: null, figure_bbox: null`.
-- Nếu hình thuộc ngữ liệu (`passage`), chỉ gắn `figure_bbox` vào `passage`, KHÔNG gắn lại vào các câu hỏi con có `passage_id` đó.
+QUY Táº®C HÃŒNH áº¢NH (`figure_page`, `figure_bbox`):
+- `figure_page` lÃ  sá»‘ trang PDF thá»±c táº¿ (1-indexed theo danh sÃ¡ch trang Ä‘Æ°á»£c gá»­i).
+- `figure_bbox` lÃ  tá»a Ä‘á»™ chuáº©n hÃ³a `[ymin, xmin, ymax, xmax]` tá»« 0 Ä‘áº¿n 1000 CHá»ˆ BAO QUANH vÃ¹ng hÃ¬nh váº½/Ä‘á»“ thá»‹/sÆ¡ Ä‘á»“/báº£ng áº£nh thá»±c táº¿ (KHÃ”NG chá»¥p cáº£ trang chá»¯). Náº¿u khÃ´ng cÃ³ hÃ¬nh, Ä‘á»ƒ `figure_page: null, figure_bbox: null`.
+- Náº¿u hÃ¬nh thuá»™c ngá»¯ liá»‡u (`passage`), chá»‰ gáº¯n `figure_bbox` vÃ o `passage`, KHÃ”NG gáº¯n láº¡i vÃ o cÃ¡c cÃ¢u há»i con cÃ³ `passage_id` Ä‘Ã³.
 """
 
 
@@ -525,7 +525,7 @@ def normalize_extracted_exam(
         passages.append(
             {
                 "id": pid,
-                "title": str(p.get("title") or f"Ngữ liệu {idx + 1}").strip(),
+                "title": str(p.get("title") or f"Ngá»¯ liá»‡u {idx + 1}").strip(),
                 "section": SECTION_TITLES[sec_id],
                 "sectionId": sec_id,
                 "content": str(p.get("content") or "").strip(),
@@ -620,9 +620,9 @@ def normalize_extracted_exam(
     exam_obj = {
         "id": exam_id,
         "title": title,
-        "description": f"Đề TSA chuẩn hóa 300 DPI ({len(questions)} câu).",
+        "description": f"Äá» TSA chuáº©n hÃ³a 300 DPI ({len(questions)} cÃ¢u).",
         "exam_type": "TSA",
-        "section": "Tổng hợp" if len(sections) > 1 else sections[0]["title"],
+        "section": "Tá»•ng há»£p" if len(sections) > 1 else sections[0]["title"],
         "duration_minutes": sum(s["duration_minutes"] for s in sections),
         "anti_cheat": True,
         "sections": sections,
@@ -760,7 +760,7 @@ def append_exam_to_bank(exam_obj: dict[str, Any], source_name: str) -> dict[str,
             json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8"
         )
 
-    # Sync public/tsa-math-bank.json so "Đồng bộ kho chuẩn" on web reflects new questions immediately
+    # Sync public/tsa-math-bank.json so "Äá»“ng bá»™ kho chuáº©n" on web reflects new questions immediately
     rebuild_script = ROOT / "scripts" / "rebuild-web-bank.mjs"
     if rebuild_script.exists():
         import subprocess
@@ -838,12 +838,12 @@ def extract_pdf_exam(
                 page_texts.append(f"--- TRANG {p_num} ---\n{txt[:4500]}")
 
         prompt_note = (
-            f"Đây là các trang {start + 1} đến {end} (tổng {total_pages} trang) của tài liệu '{pdf_path.name}'. "
-            f"Hãy dùng số trang thực tế ({start + 1}..{end}) cho `figure_page`. "
-            "Trích xuất toàn bộ ngữ liệu và câu hỏi xuất hiện trong các trang này."
+            f"ÄÃ¢y lÃ  cÃ¡c trang {start + 1} Ä‘áº¿n {end} (tá»•ng {total_pages} trang) cá»§a tÃ i liá»‡u '{pdf_path.name}'. "
+            f"HÃ£y dÃ¹ng sá»‘ trang thá»±c táº¿ ({start + 1}..{end}) cho `figure_page`. "
+            "TrÃ­ch xuáº¥t toÃ n bá»™ ngá»¯ liá»‡u vÃ  cÃ¢u há»i xuáº¥t hiá»‡n trong cÃ¡c trang nÃ y."
         )
         if page_texts:
-            prompt_note += "\n\nText tham chiếu từ PDF:\n" + "\n".join(page_texts)
+            prompt_note += "\n\nText tham chiáº¿u tá»« PDF:\n" + "\n".join(page_texts)
         contents.append(prompt_note)
 
         batch_res = call_gemini_json(client, contents, EXAM_SYSTEM_PROMPT)
@@ -863,37 +863,37 @@ def extract_pdf_exam(
     return exam_obj, cropped_count
 
 
-RUBRIC_SYSTEM_PROMPT = """Bạn là chuyên gia phân tích Cẩm nang Đánh giá Tư duy (TSA - ĐHBK Hà Nội).
-Từ các trang Cẩm nang được cung cấp, hãy trích xuất chuẩn hóa thành JSON rubric TSA gồm:
+RUBRIC_SYSTEM_PROMPT = """Báº¡n lÃ  chuyÃªn gia phÃ¢n tÃ­ch Cáº©m nang ÄÃ¡nh giÃ¡ TÆ° duy (TSA - ÄHBK HÃ  Ná»™i).
+Tá»« cÃ¡c trang Cáº©m nang Ä‘Æ°á»£c cung cáº¥p, hÃ£y trÃ­ch xuáº¥t chuáº©n hÃ³a thÃ nh JSON rubric TSA gá»“m:
 {
   "version": "2025-2026",
   "cognitive_levels": [
     {
       "code": "M1",
-      "name": "Tư duy tái hiện",
+      "name": "TÆ° duy tÃ¡i hiá»‡n",
       "ratio_pct": 40,
       "irt_weight": 1.0,
       "verbs": ["..."],
       "description": "..."
     },
-    {"code": "M2", "name": "Tư duy suy luận", "ratio_pct": 30, "irt_weight": 1.3, "verbs": ["..."], "description": "..."},
-    {"code": "M3", "name": "Tư duy bậc cao", "ratio_pct": 30, "irt_weight": 1.65, "verbs": ["..."], "description": "..."}
+    {"code": "M2", "name": "TÆ° duy suy luáº­n", "ratio_pct": 30, "irt_weight": 1.3, "verbs": ["..."], "description": "..."},
+    {"code": "M3", "name": "TÆ° duy báº­c cao", "ratio_pct": 30, "irt_weight": 1.65, "verbs": ["..."], "description": "..."}
   ],
   "sections": {
-    "MATH_THINKING": {"title": "Tư duy Toán học", "questions": 40, "duration_minutes": 60, "topics": ["..."]},
-    "READING_COMP": {"title": "Tư duy Đọc hiểu", "questions": 20, "duration_minutes": 30, "topics": ["..."]},
-    "SCIENTIFIC_THINKING": {"title": "Tư duy Khoa học", "questions": 40, "duration_minutes": 60, "topics": ["..."]}
+    "MATH_THINKING": {"title": "TÆ° duy ToÃ¡n há»c", "questions": 40, "duration_minutes": 60, "topics": ["..."]},
+    "READING_COMP": {"title": "TÆ° duy Äá»c hiá»ƒu", "questions": 20, "duration_minutes": 30, "topics": ["..."]},
+    "SCIENTIFIC_THINKING": {"title": "TÆ° duy Khoa há»c", "questions": 40, "duration_minutes": 60, "topics": ["..."]}
   },
   "percentile_benchmarks": [
-    {"min_score": 85, "percentile_top": 1, "tier": "Top 1% · Xuất sắc", "hust_readiness": "..."},
-    {"min_score": 75, "percentile_top": 5, "tier": "Top 5% · Rất tốt", "hust_readiness": "..."},
-    {"min_score": 65, "percentile_top": 15, "tier": "Top 15% · Khá giỏi", "hust_readiness": "..."},
-    {"min_score": 55, "percentile_top": 35, "tier": "Top 35% · Trung bình khá", "hust_readiness": "..."},
-    {"min_score": 45, "percentile_top": 60, "tier": "Top 60% · Trung bình", "hust_readiness": "..."},
-    {"min_score": 0, "percentile_top": 80, "tier": "Cần củng cố nền tảng", "hust_readiness": "..."}
+    {"min_score": 85, "percentile_top": 1, "tier": "Top 1% Â· Xuáº¥t sáº¯c", "hust_readiness": "..."},
+    {"min_score": 75, "percentile_top": 5, "tier": "Top 5% Â· Ráº¥t tá»‘t", "hust_readiness": "..."},
+    {"min_score": 65, "percentile_top": 15, "tier": "Top 15% Â· KhÃ¡ giá»i", "hust_readiness": "..."},
+    {"min_score": 55, "percentile_top": 35, "tier": "Top 35% Â· Trung bÃ¬nh khÃ¡", "hust_readiness": "..."},
+    {"min_score": 45, "percentile_top": 60, "tier": "Top 60% Â· Trung bÃ¬nh", "hust_readiness": "..."},
+    {"min_score": 0, "percentile_top": 80, "tier": "Cáº§n cá»§ng cá»‘ ná»n táº£ng", "hust_readiness": "..."}
   ],
   "explanation_template": {
-    "steps": ["Dạng câu & Cấp độ", "Bẫy thường gặp", "Giải chi tiết (LaTeX)", "Loại trừ đáp án nhiễu"]
+    "steps": ["Dáº¡ng cÃ¢u & Cáº¥p Ä‘á»™", "Báº«y thÆ°á»ng gáº·p", "Giáº£i chi tiáº¿t (LaTeX)", "Loáº¡i trá»« Ä‘Ã¡p Ã¡n nhiá»…u"]
   }
 }
 """
@@ -909,11 +909,11 @@ def process_handbook_pdf(pdf_path: Path, client: genai.Client) -> dict[str, Any]
     total_pages = len(doc)
 
     rubric_keywords = re.compile(
-        r"(cấp độ|tái hiện|suy luận|bậc cao|bảng điểm|phân vị|thang điểm|cấu trúc|irt|ma trận|thời gian làm bài)",
+        r"(cáº¥p Ä‘á»™|tÃ¡i hiá»‡n|suy luáº­n|báº­c cao|báº£ng Ä‘iá»ƒm|phÃ¢n vá»‹|thang Ä‘iá»ƒm|cáº¥u trÃºc|irt|ma tráº­n|thá»i gian lÃ m bÃ i)",
         re.IGNORECASE,
     )
     exercise_keywords = re.compile(
-        r"(câu\s+\d+|ví dụ\s+\d+|bài tập|lời giải|đáp án|chủ đề\s+\d+)",
+        r"(cÃ¢u\s+\d+|vÃ­ dá»¥\s+\d+|bÃ i táº­p|lá»i giáº£i|Ä‘Ã¡p Ã¡n|chá»§ Ä‘á»\s+\d+)",
         re.IGNORECASE,
     )
 
@@ -939,7 +939,7 @@ def process_handbook_pdf(pdf_path: Path, client: genai.Client) -> dict[str, Any]
         img.save(buf, format="JPEG", quality=85)
         rubric_contents.append(types.Part.from_bytes(data=buf.getvalue(), mime_type="image/jpeg"))
     rubric_contents.append(
-        f"Trích xuất rubric, 3 cấp độ tư duy, phân bố chủ đề và bảng điểm/phân vị TSA từ {pdf_path.name}."
+        f"TrÃ­ch xuáº¥t rubric, 3 cáº¥p Ä‘á»™ tÆ° duy, phÃ¢n bá»‘ chá»§ Ä‘á» vÃ  báº£ng Ä‘iá»ƒm/phÃ¢n vá»‹ TSA tá»« {pdf_path.name}."
     )
     rubric_data = call_gemini_json(client, rubric_contents, RUBRIC_SYSTEM_PROMPT)
     rubric_data["source"] = pdf_path.name
@@ -976,9 +976,9 @@ def process_handbook_pdf(pdf_path: Path, client: genai.Client) -> dict[str, Any]
             if t:
                 txts.append(f"--- TRANG {p_num} ---\n{t[:3000]}")
         contents.append(
-            f"Trích xuất 100% câu hỏi ví dụ và bài tập luyện tập từ các trang {[x + 1 for x in batch]} của '{pdf_path.name}'. "
-            "Nếu trang chỉ là mục lục/bìa/lý thuyết không có câu hỏi, trả về passages: [], questions: []. "
-            "Dùng đúng số trang thực tế cho `figure_page`.\n" + "\n".join(txts)
+            f"TrÃ­ch xuáº¥t 100% cÃ¢u há»i vÃ­ dá»¥ vÃ  bÃ i táº­p luyá»‡n táº­p tá»« cÃ¡c trang {[x + 1 for x in batch]} cá»§a '{pdf_path.name}'. "
+            "Náº¿u trang chá»‰ lÃ  má»¥c lá»¥c/bÃ¬a/lÃ½ thuyáº¿t khÃ´ng cÃ³ cÃ¢u há»i, tráº£ vá» passages: [], questions: []. "
+            "DÃ¹ng Ä‘Ãºng sá»‘ trang thá»±c táº¿ cho `figure_page`.\n" + "\n".join(txts)
         )
         prepared_batches.append((batch, contents))
 
@@ -1005,7 +1005,7 @@ def process_handbook_pdf(pdf_path: Path, client: genai.Client) -> dict[str, Any]
     if all_questions:
         exam_obj, cropped = normalize_extracted_exam(
             exam_id=exam_id,
-            title=f"Cẩm nang & Bài tập TSA: {pdf_path.stem}",
+            title=f"Cáº©m nang & BÃ i táº­p TSA: {pdf_path.stem}",
             raw_passages=all_passages,
             raw_questions=all_questions,
             doc=doc,
@@ -1136,3 +1136,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+
