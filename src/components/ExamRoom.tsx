@@ -973,14 +973,27 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                   } ${strictMode ? 'select-none' : ''}`}
                 >
                   {(() => {
-                    const passageImgSet = new Set(currentPassage?.images ?? []);
+                    const passageImgSet = new Set([
+                      ...(currentPassage?.images ?? []),
+                      ...(currentPassage?.media_url ? [currentPassage.media_url] : []),
+                    ]);
+                    const hasPassageRef = Boolean(
+                      currentQuestion.passageId || currentQuestion.passage_id
+                    );
                     const dedupedQuestion =
-                      currentQuestion.passageId &&
+                      hasPassageRef &&
                       passageImgSet.size > 0 &&
-                      currentQuestion.images?.length
+                      (currentQuestion.images?.length || currentQuestion.media_url)
                         ? {
                             ...currentQuestion,
-                            images: currentQuestion.images.filter((img) => !passageImgSet.has(img)),
+                            images: (currentQuestion.images ?? []).filter(
+                              (img) => !passageImgSet.has(img)
+                            ),
+                            media_url:
+                              currentQuestion.media_url &&
+                              passageImgSet.has(currentQuestion.media_url)
+                                ? null
+                                : currentQuestion.media_url,
                           }
                         : currentQuestion;
                     return (

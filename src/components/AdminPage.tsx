@@ -77,6 +77,7 @@ const ADMIN_DRAFT_STORAGE_KEY = 'parabol-admin-exam-draft-v1';
 const GEMINI_KEY_STORAGE = 'parabol-gemini-api-key';
 const GEMINI_MODEL_STORAGE = 'parabol-gemini-model';
 const GEMINI_MODEL_PRESETS = [
+  'gemini-flash-latest',
   'gemini-2.5-flash',
   'gemini-3-flash-preview',
   'gemini-3.1-pro-preview',
@@ -212,8 +213,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
   // AI PDF Importer state
   const [geminiApiKey, setGeminiApiKey] = useState<string>(() => {
-    if (typeof window === 'undefined') return '';
-    return localStorage.getItem(GEMINI_KEY_STORAGE) ?? '';
+    const envKey = (import.meta.env.VITE_GEMINI_API_KEY as string | undefined) ?? '';
+    if (typeof window === 'undefined') return envKey;
+    return localStorage.getItem(GEMINI_KEY_STORAGE) || envKey;
   });
   const [geminiModel, setGeminiModel] = useState<string>(() => {
     if (typeof window === 'undefined') return DEFAULT_GEMINI_MODEL;
@@ -241,6 +243,8 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   });
   const [showApiKey, setShowApiKey] = useState(false);
   const [pdfFile, setPdfFile] = useState<File | null>(null);
+  const [driveUrl, setDriveUrl] = useState<string>('');
+  const [ingestingDrive, setIngestingDrive] = useState(false);
   const [expectedQuestionCount, setExpectedQuestionCount] = useState<string>('');
   const [isDraggingPdf, setIsDraggingPdf] = useState(false);
   const [extractingPdf, setExtractingPdf] = useState(false);
@@ -679,6 +683,43 @@ export const AdminPage: React.FC<AdminPageProps> = ({
         type: 'error',
         text: `Không thể lưu lên Supabase: ${res.errorMessage}`,
       });
+    }
+  };
+
+  const handleIngestDrive = async () => {
+    setStatusBanner(null);
+    if (!driveUrl.trim()) {
+      setStatusBanner({ type: 'error', text: 'Vui lòng dán link Google Drive (folder hoặc file PDF công khai).' });
+      return;
+    }
+    setIngestingDrive(true);
+    try {
+      const res = await fetch('/api/admin/ingest-drive', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ driveUrl: driveUrl.trim() }),
+      });
+      const data = (await res.json()) as {
+        ok: boolean;
+        output?: string;
+        error?: string;
+      };
+      if (!res.ok || !data.ok) {
+        throw new Error(data.error || 'Không thể nạp đề từ Google Drive');
+      }
+      setDriveUrl('');
+      await loadRepo();
+      setStatusBanner({
+        type: 'success',
+        text: `Đã tải & nạp đề từ Google Drive thành công! ${data.output?.split('\n').filter((l) => l.includes('[SUMMARY]')).pop() ?? ''}`,
+      });
+    } catch (err) {
+      setStatusBanner({
+        type: 'error',
+        text: err instanceof Error ? `Lỗi Google Drive ingest: ${err.message}` : 'Lỗi Google Drive ingest.',
+      });
+    } finally {
+      setIngestingDrive(false);
     }
   };
 
@@ -1847,6 +1888,28 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     {extractingPdf ? 'Đang bóc tách...' : 'Bóc tách đề từ PDF'}
                   </button>
                 </div>
+              </div>
+
+              {/* Google Drive Folder / File Ingest */}
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 rounded-2xl border border-[var(--line)] bg-[#fff6f7]/80 dark:bg-[#190c11]/70 p-3.5">
+                <input
+                  type="url"
+                  value={driveUrl}
+                  onChange={(e) => setDriveUrl(e.target.value)}
+                  placeholder="Dán link Google Drive (folder hoặc file PDF công khai)..."
+                  className="flex-1 rounded-full border border-[var(--line)] bg-white dark:bg-[#190c11] px-4 py-2 text-xs text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:outline-none"
+                />
+                <button
+                  type="button"
+                  onClick={() => {
+                    void handleIngestDrive();
+                  }}
+                  disabled={ingestingDrive || !driveUrl.trim()}
+                  className="btn btn-crimson btn-sm shrink-0"
+                >
+                  <Upload className="w-3.5 h-3.5" />
+                  {ingestingDrive ? 'Đang tải & nạp...' : 'Nạp từ Google Drive'}
+                </button>
               </div>
 
               {extractingPdf && (

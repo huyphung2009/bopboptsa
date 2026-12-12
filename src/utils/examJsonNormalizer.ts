@@ -277,13 +277,19 @@ export function normalizeImportedExamJson(
         .filter((p) => p && typeof p === 'object')
         .map((p, idx) => {
           const obj = p as Record<string, unknown>;
+          const pMediaUrl =
+            typeof obj.media_url === 'string' && obj.media_url.trim()
+              ? obj.media_url.trim()
+              : null;
+          const pImages = normalizeStringArray(obj.images);
           return {
             id: String(obj.id ?? obj.passage_id ?? `p${idx + 1}`),
             title: String(obj.title ?? `Ngữ liệu ${idx + 1}`),
             section: String(obj.section ?? obj.subject ?? 'Tư duy Đọc hiểu'),
             sectionId: obj.sectionId ? String(obj.sectionId) : undefined,
             content: String(obj.content ?? obj.text ?? ''),
-            images: normalizeStringArray(obj.images),
+            images: pImages.length > 0 ? pImages : pMediaUrl ? [pMediaUrl] : [],
+            media_url: pMediaUrl ?? (pImages[0] ?? null),
           };
         })
     : [];
@@ -403,14 +409,34 @@ export function normalizeImportedExamJson(
         ? q.drag_pool
         : undefined;
 
+    const rawQImages = normalizeStringArray(q.images);
+    const rawQMediaUrl =
+      typeof q.media_url === 'string' && q.media_url.trim() ? q.media_url.trim() : null;
+    const combinedQImages =
+      rawQImages.length > 0 ? rawQImages : rawQMediaUrl ? [rawQMediaUrl] : [];
+    const passageImgSet = new Set([
+      ...(matchedPassage?.images ?? []),
+      ...(matchedPassage?.media_url ? [matchedPassage.media_url] : []),
+    ]);
+    const dedupedQImages =
+      passageId && passageImgSet.size > 0
+        ? combinedQImages.filter((img) => !passageImgSet.has(img))
+        : combinedQImages;
+    const dedupedQMediaUrl =
+      rawQMediaUrl && (!passageId || !passageImgSet.has(rawQMediaUrl))
+        ? rawQMediaUrl
+        : dedupedQImages[0] ?? null;
+
     return {
       id: String(q.id ?? q.question_id ?? `q_${seed}_${idx + 1}`),
       type,
       section: rawSecLabel || 'Tư duy Toán học',
       sectionId: rawSecId,
       passageId,
+      passage_id: passageId ?? null,
       prompt,
-      images: normalizeStringArray(q.images),
+      images: dedupedQImages,
+      media_url: dedupedQMediaUrl,
       options: safeOptions.length > 0 ? safeOptions : undefined,
       correctOption: q.correctOption
         ? String(q.correctOption)

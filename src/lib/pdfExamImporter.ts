@@ -18,7 +18,7 @@ const CROP_MARGIN_NORM = 20; // 2% of 0..1000 normalized coordinates
 
 const MAX_PDF_BYTES = 20 * 1024 * 1024; // 20MB
 const LARGE_PDF_BYTES = 1.5 * 1024 * 1024; // 1.5MB
-export const DEFAULT_GEMINI_MODEL = 'gemini-2.5-flash';
+export const DEFAULT_GEMINI_MODEL = 'gemini-flash-latest';
 
 function buildGeminiEndpoint(model?: string): string {
   const cleanModel = (model?.trim() || DEFAULT_GEMINI_MODEL).replace(/^models\//, '');

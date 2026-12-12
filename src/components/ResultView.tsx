@@ -29,6 +29,7 @@ import {
 import {
   analyzeTsaPerformance,
   formatHandbookExplanation,
+  loadTsaRubricFromPublic,
 } from '../utils/tsaRubricEngine';
 import { buildWeakPointPracticeExam } from '../utils/weakPointGenerator';
 import { CloudBackdrop } from './CloudBackdrop';
@@ -96,6 +97,14 @@ export const ResultView: React.FC<ResultViewProps> = ({
   const [loadingAiAdvice, setLoadingAiAdvice] = useState(false);
   const [aiAdviceError, setAiAdviceError] = useState<string | null>(null);
 
+  const [rubricTick, setRubricTick] = useState(0);
+
+  useEffect(() => {
+    void loadTsaRubricFromPublic().then((ok) => {
+      if (ok) setRubricTick((t) => t + 1);
+    });
+  }, []);
+
   useEffect(() => {
     const ids = exam.questions.map((q) => q.id);
     if (ids.length === 0) return;
@@ -123,7 +132,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
   );
   const tsaAnalysis = useMemo(
     () => analyzeTsaPerformance(exam, result),
-    [exam, result]
+    [exam, result, rubricTick]
   );
   const hasTrackedTimes = Boolean(
     result.questionTimes && Object.keys(result.questionTimes).length > 0
@@ -133,9 +142,12 @@ export const ResultView: React.FC<ResultViewProps> = ({
     setAiAdviceError(null);
     let apiKey = '';
     try {
-      apiKey = localStorage.getItem('parabol-gemini-api-key') || '';
+      apiKey =
+        localStorage.getItem('parabol-gemini-api-key') ||
+        (import.meta.env.VITE_GEMINI_API_KEY as string | undefined) ||
+        '';
     } catch {
-      apiKey = '';
+      apiKey = (import.meta.env.VITE_GEMINI_API_KEY as string | undefined) || '';
     }
     if (!apiKey.trim()) {
       const entered = window.prompt(
@@ -153,7 +165,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
     setLoadingAiAdvice(true);
     try {
       const model =
-        localStorage.getItem('parabol-gemini-model') || 'gemini-3.8-flash';
+        localStorage.getItem('parabol-gemini-model') || 'gemini-flash-latest';
       const advice = await generateGeminiSectionAdvice({
         apiKey,
         model,
@@ -900,7 +912,20 @@ export const ResultView: React.FC<ResultViewProps> = ({
                     )}
 
                     <QuestionRenderer
-                      question={q}
+                      question={(() => {
+                        if (!passage || (!q.passageId && !q.passage_id)) return q;
+                        const pSet = new Set([
+                          ...(passage.images ?? []),
+                          ...(passage.media_url ? [passage.media_url] : []),
+                        ]);
+                        if (pSet.size === 0) return q;
+                        return {
+                          ...q,
+                          images: (q.images ?? []).filter((img) => !pSet.has(img)),
+                          media_url:
+                            q.media_url && pSet.has(q.media_url) ? null : q.media_url,
+                        };
+                      })()}
                       answer={result.answers[q.id]}
                       readOnly
                     />

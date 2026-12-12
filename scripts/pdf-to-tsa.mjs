@@ -193,7 +193,7 @@ async function detectLocalGraphicBoxes(page) {
 /**
  * Call Gemini Vision / PDF API to extract TSA JSON + exact bounding boxes.
  */
-async function extractWithGemini(pdfBytes, geminiKey, model = 'gemini-2.5-flash') {
+async function extractWithGemini(pdfBytes, geminiKey, model = 'gemini-flash-latest') {
   const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
   const pdfBase64 = Buffer.from(pdfBytes).toString('base64');
 

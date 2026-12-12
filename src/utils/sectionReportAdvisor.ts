@@ -211,9 +211,9 @@ export async function generateGeminiSectionAdvice(params: {
   result: ExamAttemptResult;
   reports: SectionDetailedReport[];
 }): Promise<Record<string, { currentAbility: string; quickAdvice: string[] }>> {
-  const { apiKey, model = 'gemini-3.8-flash', exam, result, reports } = params;
+  const { apiKey, model = 'gemini-flash-latest', exam, result, reports } = params;
   const cleanModel = model.replace(/^models\//, '');
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cleanModel)}:generateContent?key=${encodeURIComponent(apiKey.trim())}`;
+  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cleanModel)}:generateContent`;
 
   const summaryInput = reports.map((r) => {
     const wrongIds = new Set(
@@ -250,7 +250,10 @@ Trả về JSON thuần theo đúng dạng object map theo sectionId:
 
   const res = await fetch(endpoint, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers: {
+      'Content-Type': 'application/json',
+      'X-goog-api-key': apiKey.trim(),
+    },
     body: JSON.stringify({
       contents: [{ parts: [{ text: prompt }] }],
       generationConfig: {

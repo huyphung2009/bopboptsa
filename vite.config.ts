@@ -74,6 +74,77 @@ function pdfImportApiPlugin(): Plugin {
       }
     });
 
+    middlewares.use('/api/admin/ingest-drive', async (req, res, next) => {
+      if (req.method !== 'POST') {
+        next();
+        return;
+      }
+      try {
+        const chunks: Buffer[] = [];
+        for await (const chunk of req) {
+          chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
+        }
+        const bodyStr = Buffer.concat(chunks).toString('utf8');
+        const payload = (bodyStr ? JSON.parse(bodyStr) : {}) as {
+          driveUrl?: string;
+          maxFiles?: number;
+        };
+
+        const fs = await import('node:fs');
+        const path = await import('node:path');
+        const { spawn } = await import('node:child_process');
+
+        const venvPy = path.join(process.cwd(), '.venv', 'Scripts', 'python.exe');
+        const pythonExe = fs.existsSync(venvPy) ? venvPy : 'python';
+        const args = [path.join(process.cwd(), 'scripts', 'pipeline.py')];
+        if (payload.driveUrl && payload.driveUrl.trim()) {
+          args.push('--drive-url', payload.driveUrl.trim());
+        }
+        if (payload.maxFiles && Number.isFinite(payload.maxFiles) && payload.maxFiles > 0) {
+          args.push('--max-files', String(payload.maxFiles));
+        }
+
+        const result = await new Promise<{ code: number; stdout: string; stderr: string }>(
+          (resolve) => {
+            const child = spawn(pythonExe, args, {
+              cwd: process.cwd(),
+              env: { ...process.env, PYTHONIOENCODING: 'utf-8' },
+            });
+            let stdout = '';
+            let stderr = '';
+            child.stdout.on('data', (d) => {
+              stdout += d.toString();
+            });
+            child.stderr.on('data', (d) => {
+              stderr += d.toString();
+            });
+            child.on('close', (code) => {
+              resolve({ code: code ?? 1, stdout, stderr });
+            });
+          }
+        );
+
+        res.statusCode = result.code === 0 ? 200 : 500;
+        res.setHeader('Content-Type', 'application/json');
+        res.end(
+          JSON.stringify({
+            ok: result.code === 0,
+            output: result.stdout,
+            error: result.code === 0 ? undefined : result.stderr || 'Pipeline failed',
+          })
+        );
+      } catch (err) {
+        res.statusCode = 500;
+        res.setHeader('Content-Type', 'application/json');
+        res.end(
+          JSON.stringify({
+            ok: false,
+            error: err instanceof Error ? err.message : 'Lỗi nạp Google Drive',
+          })
+        );
+      }
+    });
+
     middlewares.use('/api/delete-exam', async (req, res, next) => {
       if (req.method !== 'POST') {
         next();

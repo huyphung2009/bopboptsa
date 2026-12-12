@@ -21,6 +21,7 @@ export interface Passage {
   sectionId?: string;
   content: string;
   images?: string[];
+  media_url?: string | null;
 }
 
 export interface ChoiceOption {
@@ -45,8 +46,10 @@ export interface Question {
   section: string;
   sectionId?: string;
   passageId?: string;
+  passage_id?: string | null;
   prompt: string;
   images?: string[];
+  media_url?: string | null;
   // single_choice
   options?: ChoiceOption[];
   correctOption?: string;
@@ -57,6 +60,9 @@ export interface Question {
   blanks?: DragDropBlank[];
   // short_answer
   correctAnswers?: string[];
+  accepted_answers?: string[];
+  input_type?: 'number' | 'text';
+  unit?: string | null;
   placeholder?: string;
   // explanation
   explanation?: string;

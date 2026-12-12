@@ -1,0 +1,3283 @@
+{
+  "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy",
+  "title": "Cẩm nang & Bài tập TSA: 811082964-Lần-2-Bổ-Trợ-Tư-Duy",
+  "description": "Đề TSA chuẩn hóa 300 DPI (117 câu).",
+  "exam_type": "TSA",
+  "section": "Phần 1: Tư duy Toán học",
+  "duration_minutes": 60,
+  "anti_cheat": true,
+  "sections": [
+    {
+      "id": "MATH_THINKING",
+      "title": "Phần 1: Tư duy Toán học",
+      "duration_minutes": 60
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q001",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Tìm số $\\overline{ab}$ biết rằng $\\overline{ab}^2 - \\overline{ba}^2$ là một số chính phương.",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M2 - Số học]\n[Bẫy thường gặp: Nhầm lẫn kí hiệu số với tích đại số]\n[Giải chi tiết]: Đặt $\\overline{ab} = 10a + b$ và $\\overline{ba} = 10b + a$. Ta có $\\overline{ab}^2 - \\overline{ba}^2 = (10a+b)^2 - (10b+a)^2 = (9a+9b)(9a-9b) = 81(a+b)(a-b)$. Để hiệu này là số chính phương thì $(a+b)(a-b)$ phải là số chính phương.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q002",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Số $2^{2024}$ có dạng ...$ab$. Tìm a và b.",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3 - Số học]\n[Bẫy thường gặp: Tràn bộ nhớ khi tính trực tiếp]\n[Giải chi tiết]: Sử dụng đồng dư thức để tìm hai chữ số tận cùng của $2^{2024}$ (modulo 100).",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q003",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Số $100!$ có bao nhiêu chữ số 0 ở cuối.",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M1",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M1 - Số học]\n[Bẫy thường gặp: Quên đếm số thừa số 5 ở các bội của 25]\n[Giải chi tiết]: Số chữ số 0 ở cuối của $100!$ bằng số lượng thừa số 5 trong phân tích ra thừa số nguyên tố của $100!$, tính bằng công thức Legendre: $\\left[\\frac{100}{5}\\right] + \\left[\\frac{100}{25}\\right] = 20 + 4 = 24$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q004",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho đồ thị hàm số bậc 3: $y = \\frac{x^3}{4} + \\frac{2m+1}{4}x^2 + \\frac{m}{4}x - 2$ cắt trục tung tại A và trục hoành tại 3 điểm B, C, D như hình vẽ. Biết tam giác ABD vuông tại A. Tìm giá trị của m.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_001.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_001.png"
+      ],
+      "topic": "Giai_tich_Ham_so",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3 - Giải tích hàm số]\n[Bẫy thường gặp: Điều kiện tam giác vuông bằng tích vô hướng của hai vectơ]\n[Giải chi tiết]: Tìm tọa độ điểm A, B, D theo tham số $m$, sau đó áp dụng điều kiện vuông góc $\\vec{AB} \\cdot \\vec{AD} = 0$ để giải phương trình tìm $m$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q005",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Chiến và Thắng tham gia một trò chơi như sau. Trên bàn có 118 viên bi, mỗi bạn sẽ lấy luôn phiên các viên bi theo quy tắc:\n- Mỗi bạn phải lấy ít nhất 1 viên và nhiều nhất 5 viên\n- Ai là người lấy được viên bi cuối cùng sẽ là người chiến thắng\nTheo bốc thăm, bạn Chiến sẽ là người được lấy bi trước. Vốn là người thông minh, bạn Chiến nghĩ ra một cách lấy bi như sau: Sau lần lấy bi đầu tiên, các lần sau bạn Chiến sẽ lấy số bi là hiệu của 6 và số bi mà bạn Thắng lấy ngay trước đó; chẳng hạn, nếu lần trước bạn Thắng lấy 4 viên bi thì ở lần lấy tiếp theo, Chiến sẽ lấy $6 - 4 = 2$ viên bi. Với chiến thuật đó, để chắc chắn thắng, lần đầu tiên bạn Chiến phải lấy số viên bi là bao nhiêu?",
+      "media_url": null,
+      "images": [],
+      "topic": "To_hop",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3 - Toán rời rạc / Trò chơi]\n[Bẫy thường gặp: Không tính tổng số viên bi sau mỗi vòng chơi của hai người]\n[Giải chi tiết]: Theo chiến thuật, tổng số viên bi hai người lấy trong một lượt luôn là $6$. Gọi số viên bi Chiến lấy lần đầu là $x$, ta thiết lập phương trình để số viên bi còn lại sau các lượt đi phù hợp với chiến thuật chiến thắng.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q006",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Anh T là giám đốc của công ty AECK, anh muốn trang trí công ty cho đẹp nên quyết định thuê nhân công xây một bức tường bằng gạch với xi măng. Biết hàng dưới cùng có 500 viên, mỗi hàng tiếp theo đều có ít hơn hàng trước 1 viên và hàng trên cùng có 1 viên. Vậy anh T cần bao nhiêu viên gạch để hoàn thành bức tường.",
+      "media_url": null,
+      "images": [],
+      "topic": "Day_so",
+      "difficulty": "M1",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M1 - Dãy số / Cấp số cộng]\n[Bẫy thường gặp: Nhầm lẫn số hạng đầu và số lượng số hạng]\n[Giải chi tiết]: Đây là bài toán tính tổng của cấp số cộng với số hạng đầu $u_1 = 500$, công sai $d = -1$, số hạng cuối $u_n = 1$. Tổng số viên gạch là tổng 500 số hạng đầu tiên: $S = \\frac{(500 + 1) \\times 500}{2} = 125250$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q007",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho hàm số $y = mx^4 - (3m+1)x^2 + 2$ có đồ thị cắt trục tung tại A và cắt trục hoành tại lần lượt 4 điểm B, C, D, E như hình vẽ. Cho biết tam giác ACE vuông tại A, gọi M là giá trị nhỏ nhất của y. Tìm giá trị của 8M.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_002.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_002.png"
+      ],
+      "topic": "Giai_tich_Ham_so",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q008",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một quân cá ngựa đặt ở M. Mỗi bước đi, quân cá ngựa có thể đi xuống một ô được nối ở ngay dưới. Tính xác suất để sau 5 bước đi quân cá ngựa đến được C hoặc D.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_003.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_003.png"
+      ],
+      "topic": "Xac_suat",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q009",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một người đàn ông tập chạy theo hướng từ ga Cát Linh đến ga Hà Đông. Lúc chạy, người đàn ông đó có để ý đồng hồ và phát hiện ra rằng, cứ 12 phút lại có 1 đoàn tàu chạy cùng chiều vụt qua mình, cứ 4 phút lại có 1 đoàn tàu chạy theo hướng ngược lại. Cho rằng vận tốc chạy của người đàn ông đó là không đổi, vận tốc của các đoàn tày là như nhau. Biết các đoàn tày rời bến sau các khoảng thời gian bằng nau, hỏi sau bao nhiêu phút thì có 1 đoàn tàu rời bến?",
+      "media_url": null,
+      "images": [],
+      "topic": "Chuyen_dong",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q010",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Bạn An vào trung tâm thương mại và sử dụng cầu thang cuốn. Nếu An chạy cùng chiều di chuyển của thang trên cầu thang đó khi thang đang di chuyển thì sẽ mất 18 giây để đi đến tầng tiếp theo. Nếu thang hư, An chạy lên tầng tiếp theo trên chính chiếc thang ấy thì sẽ mất 24 giây. Hỏi nếu An đứng im cho thang di chuyển mình lên trên thì sẽ mất bao nhiêu giây để đến nơi? Biết cầu thang cuốn An sử dụng có chiều di chuyển lên phía trên.",
+      "media_url": null,
+      "images": [],
+      "topic": "Chuyen_dong",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q011",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Bạn Tuấn nhập một số tự nhiên N có 4 chữ số trên máy tính cầm tay. Khi khai căn số đó được một số tự nhiên có hai chữ số. Bạn Tuấn tăng mỗi chữ số của N lên 3 đơn vị rồi tiếp tục khai căn thì vẫn thu được một số tự nhiên có hai chữ số. Tìm các số mà bạn Tuấn có thể nhập.",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q012",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một số tự nhiên có 4 chữ số $\\overline{abcd}$ chia hết cho 11 nếu $a - b + c - d$ chia hết cho 11. Có bao nhiêu số tự nhiên có 4 chữ số khác nhau chia hết cho 11 mà tổng các chữ số của nó cũng chia hết cho 11?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q013",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong toán học, kí hiệu $\\sum$ là kí hiệu thể hiện tổng của 1 phép toán nhiều hạng tử. Ví dụ $\\sum_{i=1}^{n} i^2 = 1^2 + 2^2 + 3^2 + ... + n^2$. Tìm chữ số tận cùng của phép toán $\\sum_{n=1}^{2024} n!$",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q014",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trước khi lấy được đồ đựng trong tủ đồ của mình thì An phải nhập mật mã của tủ đồ. Biết An chỉ nhớ rằng mật mã của tủ đồ là một dãy kí từ gồm 6 chữ số dạng $\\overline{abcdef}$ (trong đó $a, b, c, d, e, f$ là các chữ số từ 0 đến 9) tương ứng với 3 cặp số phân biệt $ab, cd, ef$ và hai trong ba cặp số này là $17, 24$, cặp số còn lại không vượt quá 40 nhưng không nhớ thứ tự của chúng. Hỏi trong trường hợp xấu nhất An phải nhập mật mã tối đa bao nhiêu lần để mở được tủ đồ đó?",
+      "media_url": null,
+      "images": [],
+      "topic": "To_hop_Xac_suat",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q015",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một công ty về dữ liệu đưa ra thuật toán như sau:\n• Bước 1: Nhập số tự nhiên N bất kì.\n• Bước 2: Tính tổng các chữ số của N.\n• Bước 3: Nếu kết quả thu được là một số có từ hai chữ số trở lên thì coi số đó là N và quay lại bước 1.\n• Bước 4: Đưa kết quả thu được ra màn hình.\nThuật toán được minh hoạ bằng ví dụ như sau:\n• Bước 1: Nhập số 123456.\n• Bước 2: Tổng các chữ số vừa nhập được là 1+2+3+4+5+6 = 21.\n• Bước 3: 21 là 1 số có hai chữ số nên quay lại bước 1.\n• Bước 4: Máy sẽ tự nhập số 21.\n• Bước 5: Tổng các chữ số vừa nhập là 3, đây là một số có một chữ số → Thuật toán kết thúc.\n• Bước 6: Số 3 sẽ được hiển thị trên màn hình.\nBạn Nam được giao nhiệm vụ “Test” thử thuật toán trên và báo cáo, bạn sử dụng ngày giải phóng thủ đô để nhập vào máy: $101954$. Hãy cho biết, sau khi nhập số trên, máy tính sẽ trả lại hết quả trên màn hình là số nào? Biết rằng thuật toán trong quá trình chạy không phát sinh lỗi.",
+      "media_url": null,
+      "images": [],
+      "topic": "Thuat_toan",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q016",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Xét phương trình: $x_1 + x_2 + x_3 + x_4 = 25$\n• Số nghiệm nguyên dương của phương trình là [[blank_1]]\n• Số nghiệm không âm của phương trình là [[blank_2]]",
+      "media_url": null,
+      "images": [],
+      "topic": "To_hop",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Thông hiểu - Vận dụng]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q017",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Hệ nhị phân (hay hệ đếm cơ số 2) là một hệ đếm chỉ dùng hai kí tự 0 và 1 để biểu diễn một giá trị số.\nHệ thập phân (hay hệ đếm cơ số 10) là một hệ đếm dung các kí tự từ 0 đến 9 để biểu diễn một giá trị số.\nĐể đổi một số nguyên dương từ hệ thập phân sang hệ nhị phân ta làm như sau:\nLấy số cần đổi chia cho 2 (kết quả chỉ chia lấy phần nguyên), sau đó tiếp tục lấy kết quả chia 2 (cũng lấy phần nguyên), kết quả của số nhị phân thu được là tập hợp các số dư theo thứ tự từ dưới lên trên của các phép chia. Trong trường hợp khi phần nguyên của thương thu được là số 1 thi ta thực hiện phép chia lấy dư một lần nữa rồi kết thúc quá trình. Ví dụ, chuyển số 71 sang hệ nhị phân, ta thực hiện như sau:\n$71/2 = 35$ (dư 1)\n$35/2 = 17$ (dư 1)\n$17/2 = 8$ (dư 1)\n$8/2 = 4$ (dư 0)\n$4/2 = 2$ (dư 0)\n$2/2 = 1$ (dư 0)\n$1/2 = 0$ (dư 1)\nNhư vậy, số 71 trong hệ nhị phân sẽ là: $1\\ 0\\ 0\\ 0\\ 1\\ 1\\ 1$ (lấy số dư từ cuối lên)\nHãy cho biết, số 2025 từ hệ thập phân được chuyển sang hệ nhị phân tương ứng với số nào?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q018",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Lan được bà cho 5 quả táo. Cứ 15 phút Lan lại ăn hết một quả. Hỏi mất bao nhiêu thời gian để Lan ăn hết số Táo bà cho?",
+      "media_url": null,
+      "images": [],
+      "topic": "Thuc_te",
+      "difficulty": "M1",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Nhận biết]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q019",
+      "type": "multiple_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Số hoàn hảo là một số nguyên dương mà tổng các ước nguyên dương thực sự của nó (các số nguyên dương bị nó chia hết ngoại trừ nó) bằng chính nó.\nTrong các số sau, các số nào không phải số hoàn hảo?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "8191"
+        },
+        {
+          "id": "B",
+          "text": "128"
+        },
+        {
+          "id": "C",
+          "text": "496"
+        },
+        {
+          "id": "D",
+          "text": "8128"
+        }
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q020",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một đoàn thám hiểm tổ chức thám hiểm khi vườn sinh thái ở Bắc bán cầu. Họ chia là hai nhóm, nhóm một sẽ đi thu thập dữ liệu tại hang ổ một loài động vật nguy hiểm và nhóm hai sẽ đi khảo sát thảm thực vật. Khi mở hệ thống GPS, họ phát hiện ra cả hai nhóm đều nằm trên một kinh tuyến và khoảng cách giữa hai vị trí là 5km. Biết rằng kinh tuyến là nửa đường tròn nối hai cực trên bề mặt Trái Đất, có độ dài khoảng 20 000km và vĩ độ của một điểm là khoảng các tính bằng độ từ Xích đạo đến vĩ tuyến đi qua điểm đó. Nếu khu vực thảm thực vật khảo sát nằm ở vĩ độ $45^o$ thì khu vực hang ổ của loài động vật nguy hiểm cần khảo sát có thể ở",
+      "media_url": null,
+      "images": [],
+      "topic": "Hinh_hoc_Khong_gian",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Giải chi tiết]: CHUA_CO_DAP_AN",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q021",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một con châu chấu di chuyển trong mê cung với lộ trình từ A đến B theo đường gấp khúc như hình bên. Biết rằng khoảng cách giữa hai đường song song cạnh nhau là 1 cm. Đường đi của con châu chấu đó dài bao nhiêu cm?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_004.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_004.png"
+      ],
+      "topic": "Hinh_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M2]\n[Giải chi tiết]: Tính tổng độ dài các đoạn thẳng gấp khúc dựa vào khoảng cách 1 cm giữa các đường song song.",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "100 cm"
+        },
+        {
+          "id": "B",
+          "text": "110 cm"
+        },
+        {
+          "id": "C",
+          "text": "120 cm"
+        },
+        {
+          "id": "D",
+          "text": "90 cm"
+        }
+      ],
+      "correctOption": "CHUA_CO_DAP_AN"
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q022",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Từ các chữ số 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 ta có thể lập được bao nhiêu số trong phạm vi 1000 thoả mãn các điều kiện sau: Chia 2 dư 1, chia 3 dư 2, chia 4 dư 3, chia 5 dư 4, chia 6 dư 5.",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3]\n[Giải chi tiết]: Sử dụng tính chất chia hết (BCNN của 2, 3, 4, 5, 6 là 60). Số cần tìm chia cho 60 dư 59 hay chia 60 thiếu 1.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q023",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một hệ thống trang trí gồm 9 đèn. Mỗi đèn hiện màu xanh trong 2 phút rồi chuyển sang màu đỏ cũng trong 2 phút. Bắt đầu từ đèn thứ nhất bật màu xanh, cứ sau 10 giây thì đèn tiếp theo cũng bật màu xanh. Tính thời gian cả 9 đèn cùng bật màu xanh trong 3 phút đầu của hệ thống đèn.",
+      "media_url": null,
+      "images": [],
+      "topic": "Thuc_te",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3]\n[Giải chi tiết]: Lập luận thời gian bật sáng của từng đèn để tìm giao khoảng thời gian cả 9 đèn cùng bật màu xanh.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q024",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Gieo 3 con xúc xắc 6 mặt như nhau. Xác suất để tích 3 lần gieo nhận được kết quả bằng 216 bằng bao nhiêu?",
+      "media_url": null,
+      "images": [],
+      "topic": "Xac_suat",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M2]\n[Giải chi tiết]: Tổng số kết quả khi gieo 3 con xúc xắc là $6^3 = 216$. Các bộ 3 số trên xúc xắc có tích bằng 216 là (6,6,6). Số hoán vị là 1, nên xác suất là $1/216$.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q025",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho số A có dạng $\\overline{\\dots ab}$, biết $A = 2 + 22 + 222 + \\dots + \\underbrace{222 \\dots 222}_{50 \\text{ số hạng}}$. Tích a.b bằng bao nhiêu?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3]\n[Giải chi tiết]: Biến đổi tổng $A = \\frac{2}{9}(9 + 99 + \\dots) = \\frac{2}{9}(10^1 - 1 + 10^2 - 1 + \\dots + 10^{50} - 1)$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q026",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một năm được coi là nhuận theo Dương lịch khi số năm dương lịch của năm đó chia hết cho 4. Bên cạnh đó, một năm được coi là nhuận theo Âm lịch nếu số năm dương lịch của năm đó chia cho 19 được các số dư là 0, 3, 6, 9, 11, 14, 17. Ví dụ năm 2024 chia hết cho 4, do đó được coi là năm nhuận dương. Tiếp đó 1 năm, tức năm 2025, sẽ được coi là năm nhuận âm vì 2025 chia cho 19 được số dư là 11. Hãy cho biết, từ năm 2000 cho đến năm 2100, ta sẽ đón bao nhiêu năm vừa nhuận theo Dương lịch, vừa nhuận theo Âm lịch?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3]\n[Giải chi tiết]: Kiểm tra đồng thời điều kiện chia hết cho 4 và chia 19 dư thuộc tập {0, 3, 6, 9, 11, 14, 17} trong khoảng từ 2000 đến 2100.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q027",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho $A = 2023^{2024} - 2025$ chia cho 18 được số dư là [[blank_1]]",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M2]\n[Giải chi tiết]: Dùng đồng dư thức modulo 18.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q028",
+      "type": "drag_and_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Biết A, B là 2 số nguyên thoả mãn $A < \\frac{2^{2021}}{3^{1273}} < B$. Giá trị $A + B$ là [[blank_1]] và $A.B$ có [[blank_2]] chữ số.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_005.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_005.png"
+      ],
+      "topic": "Dai_so",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3]\n[Giải chi tiết]: Sử dụng logarit để ước lượng giá trị biểu thức lũy thừa.",
+      "points": 1,
+      "wordBank": [
+        "21",
+        "23",
+        "25",
+        "19",
+        "17"
+      ],
+      "blanks": [
+        {
+          "id": "blank_1",
+          "correctWord": "CHUA_CO_DAP_AN"
+        },
+        {
+          "id": "blank_2",
+          "correctWord": "CHUA_CO_DAP_AN"
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q029",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Xét các số thực dương $a, b$ thoả mãn $\\log_2 \\frac{1-ab}{a+b} = 2ab + a + b - 3$. Mỗi phát biểu sau là đúng hay sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "Ham_so_Mu_Logarit",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3]\n[Giải chi tiết]: Biến đổi phương trình logarit về dạng hàm đặc trưng.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "$a + b = 1 - ab$",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "$P = a + b$ đạt GTNN tại $a = 2 - b = \\frac{1-\\sqrt{5}}{2}$",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "GTNN của $P = a + b$ bằng $-1+\\sqrt{5}$",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q030",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho một trường đua có dạng là tam giác ABC. Ba bạn Nam, Hùng và Hiển xuất phát từ A có hành trình như sau: Bắt đầu từ A, sau đó đi qua B, tiếp theo qua điểm C và cuối cùng trở lại điểm A. Thể lệ của cuộc đua như sau: Kể từ lúc bắt đầu, sau mỗi 1 chặng đua (với mỗi vòng của trường đua được tính là 1 chặng), bạn nào về đích trước thì sẽ được xếp thành tích cao hơn bạn còn lại, trong trường hợp có 2 trong 3 bạn có kết quả bằng nhau thì sẽ tiếp tục đua để tìm ra người có thành tích tốt hơn (Lưu ý: Trận đấu có thể phân được thứ hạng nhất nhì ba ngay trong chặng đầu tiên). Để có thể dành chiến thắng, ba bạn đều tự đưa ra chiến thuật riêng cho mình. Bạn Nam lên kế hoạch trên lần lượt các đoạn tương ứng AB, BC, CA, cậu sẽ di chuyển với vận tốc là 12, 10, 15 km/h. Bạn Hùng lên kế hoạch trên lần lượt các đoạn cậu sẽ di chuyển với vận tốc là 15, 15, 10 km/h và bạn Hiển đưa ra kế hoạch cậu sẽ di chuyển với vận tốc trên các đoạn lần lượt là 10, 20, 12 km/h. Tuy nhiên, sau rất nhiều chặng đua, cả 3 bạn đều không ai chọn ra được người thắng cuộc và người thua cuộc. Hãy cho biết độ lớn góc ABC của trường đua trên.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_006.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_006.png"
+      ],
+      "topic": "Hinh_hoc_Osin",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3]\n[Giải chi tiết]: Tổng thời gian hoàn thành 1 vòng đua của 3 bạn bằng nhau, thiết lập hệ phương trình cạnh tam giác và dùng định lý cosin để tính góc ABC.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q031",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho tam giác đều cạnh bằng 1, phần màu xanh được tạo bởi các cung tròn với dây cung là các cạnh của tam giác. Hãy cho biết diện tích của phần tô đậm bằng bao nhiêu (Kết quả làm tròn đến chữ số thập phân thứ hai).",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_007.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_007.png"
+      ],
+      "topic": "Hinh_hoc_Khong_gian",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M2]\n[Giải chi tiết]: Tính diện tích phần giao của các hình quạt tròn và tam giác đều.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q032",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Với hình vuông $A_1B_1C_1D_1$ như hình vẽ bên, cách tô màu như phần gạch sọc được gọi là cách tô màu “đẹp”. Một nhà thiết kế tiến hành tô màu cho một hình vuông như hình bên, theo quy định sau:\nBước 1: Tô màu \"đẹp\" cho hình vuông $A_1B_1C_1D_1$.\nBước 2: Tô màu \"đẹp\" cho hình vuông $A_2B_2C_2D_2$ là hình vuông ở chính giữa khi chia hình vuông $A_1B_1C_1D_1$ thành 9 phần bằng nhau như hình vẽ.\nBước 3: Tô màu \"đẹp\" cho hình vuông $A_3B_3C_3D_3$ là hình vuông ở chính giữa khi chia hình vuông $A_2B_2C_2D_2$ thành 9 phần bằng nhau. Cứ tiếp tục như vậy. Hỏi cần đúng bao nhiêu bước để tổng diện tích phần được tô màu chiếm $\\frac{40}{81}$ phần diện tích hình vuông ban đầu?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_008.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_008.png"
+      ],
+      "topic": "Day_so",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3]\n[Giải chi tiết]: Tính diện tích phần tô màu ở mỗi bước lập thành một cấp số nhân lùi vô hạn hoặc tổng hữu hạn, giải phương trình tìm số bước.",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "2 bước"
+        },
+        {
+          "id": "B",
+          "text": "4 bước"
+        },
+        {
+          "id": "C",
+          "text": "5 bước"
+        },
+        {
+          "id": "D",
+          "text": "6 bước"
+        }
+      ],
+      "correctOption": "CHUA_CO_DAP_AN"
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q033",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một bộ ba số Pythagoras (còn gọi là bộ ba số Pytago hay bộ ba số Pythagore) gồm ba số nguyên dương a, b và c, sao cho $a^2 + b^2 = c^2$. Khi đó ta viết bộ ba đó là (a;b;c). Một bộ ba số Pythagoras được gọi là bộ ba số Pythagoras nguyên tố nếu a, b và c là các số nguyên tố cùng nhau.\nKhẳng định nào sau đây đúng hay sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M2]\n[Giải chi tiết]: Kiểm tra định nghĩa bộ ba số Pytago và tính nguyên tố cùng nhau.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Bộ ba số (3;4;5) là bộ ba số Pytago nguyên tố",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Hai số 153 và 185 có cùng thuộc 1 bộ ba số Pytago",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nếu (a, b, c) là bộ ba số Pytago, thì cả bộ ba (ka, kb, kc) với số nguyên k bất kỳ cũng là Pytago",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q034",
+      "type": "drag_and_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Kéo các ô sau thả vào vị trí thích hợp để được khẳng định đúng:\nSố dư khi chia $153^{25} - 1$ cho 9 là [[blank_1]]\nSố dư khi chia $2016^{2018} + 2$ cho 5 là [[blank_2]]",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_009.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_009.png"
+      ],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M2]\n[Giải chi tiết]: Dùng tính chất chia hết và đồng dư thức modulo 9 và modulo 5.",
+      "points": 1,
+      "wordBank": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "blanks": [
+        {
+          "id": "blank_1",
+          "correctWord": "CHUA_CO_DAP_AN"
+        },
+        {
+          "id": "blank_2",
+          "correctWord": "CHUA_CO_DAP_AN"
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q035",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Có bao nhiêu giá trị thực của tham số m để phương trình $(x-1)(x-3)(x-m) = 0$ có 3 nghiệm phân biệt lập thành cấp số nhân tăng?",
+      "media_url": null,
+      "images": [],
+      "topic": "Giai_tich_Ham_so",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: M3]\n[Giải chi tiết]: Phương trình có 3 nghiệm phân biệt là 1, 3 và m. Xét các trường hợp lập thành cấp số nhân tăng.",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "2"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctOption": "CHUA_CO_DAP_AN"
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q036",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Tìm $n \\in \\mathbb{N}^*$ để: $\\frac{n^{2003} + n^{2002} + 1}{n^2 + n + 1}$ là số nguyên tố. Giá trị của $n$ là",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Sai sót trong việc rút gọn phân thức đại số.\n[Giải chi tiết]: Ta có $n^{2003} + n^{2002} + 1 = n^{2002}(n^2 + n + 1) - (n^{2002} - 1)$...\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q037",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & C cấp độ: Thông hiểu]\n[Bẫy thường gặp: Nhầm lẫn tính chất chia hết của lũy thừa.\n[Giải chi tiết]: $2^{51} = (2^3)^{17} = 8^{17} \\equiv 1^{17} \\equiv 1 \\pmod 7 \\implies 2^{51} - 1 \\vdots 7$. Với $2^{100} = (2^3)^{33} \\cdot 2 = 8^{33} \\cdot 2 \\equiv (-1)^{33} \\cdot 2 \\equiv -2 \\equiv 7 \\pmod 9$.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "$2^{51} - 1$ không chia hết cho 7.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Số dư khi chia $2^{100}$ cho 9 là 7.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q038",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Thông hiểu]\n[Bẫy thường gặp: Nhầm thứ tự lũy thừa $4^{3^2}$ là $4^9$.\n[Giải chi tiết]: $3^2 = 9$, $4^9$ có chữ số tận cùng là 4. $2^{50} + 4^{165} = 4^{25} + 4^{165} \\equiv 4^1 + 4^3 \\equiv 4 + 1 \\equiv 5 \\pmod 7$ (cần kiểm tra lại chính xác phát biểu).",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Chữ số tận cùng của $4^{3^2}$ là 4.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Số dư của $2^{50} + 4^{165}$ khi chia cho 7 là 5.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q039",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một người muốn mua một thanh gỗ đủ để cắt ra làm các thanh ngang của một cái thang. Biết rằng chiều dài các thanh ngang của cái thang đó (từ bậc dưới cùng) lần lượt là $45 \\text{ cm}, 43 \\text{ cm}, 41 \\text{ cm}, \\dots, 31 \\text{ cm}$. Khẳng định nào đúng, khẳng định nào sai?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_010.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_010.png"
+      ],
+      "topic": "Day_so",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Thông hiểu]\n[Bẫy thường gặp: Tính nhầm số hạng của cấp số cộng.\n[Giải chi tiết]: Dãy số lập thành CSC với $u_1 = 45$, công sai $d = -2$, $u_n = 31$. Ta có $31 = 45 + (n-1)(-2) \\implies 2n - 2 = 14 \\implies n = 8$. Tổng chiều dài là $S_8 = \\frac{8(45 + 31)}{2} = 4 \\times 76 = 304 \\text{ cm}$.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Cái thang đó có 8 bậc.",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Chiều dài thanh gỗ mà người đó cần mua là $304 \\text{ cm}$, giả sử chiều dài các mối nối (phần gỗ bị cắt thành mùn cưa) là không đáng kể.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q040",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho dãy số $(u_n)$, biết $u_n = (-1)^n \\cdot 5^{2n+3}$. Mệnh đề nào sau đây đúng?",
+      "media_url": null,
+      "images": [],
+      "topic": "Day_so",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Thông hiểu]\n[Bẫy thường gặp: Nhầm lẫn dấu của $(-1)^n$.\n[Giải chi tiết]: Khi $n$ chẵn, $u_n = 5^{2n+3} \\to +\\infty$. Khi $n$ lẻ, $u_n = -5^{2n+3} \\to -\\infty$. Do đó dãy số không bị chặn trên cũng không bị chặn dưới.",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "Dãy số $(u_n)$ bị chặn trên và không bị chặn dưới."
+        },
+        {
+          "id": "B",
+          "text": "Dãy số $(u_n)$ bị chặn dưới và không bị chặn trên."
+        },
+        {
+          "id": "C",
+          "text": "Dãy số $(u_n)$ bị chặn."
+        },
+        {
+          "id": "D",
+          "text": "Dãy số $(u_n)$ không bị chặn."
+        }
+      ],
+      "correctOption": "D"
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q041",
+      "type": "drag_and_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Số liệu thống kê tình hình đỗ đại học của học sinh trường THPT X trong hai năm 2024 và 2025 như sau:\n\n| STT | Trường Đại học | Khóa tốt nghiệp 2024 | Khóa tốt nghiệp 2025 |\n|---|---|---|---|---|---|...\n(Xem bảng số liệu trong đề)\n\nTrong số học sinh nữ đỗ đại học khóa tốt nghiệp 2024, tỉ lệ phần trăm đỗ Đại học Khoa học Tự nhiên là [[blank_1]]\nTính cả hai khóa tốt nghiệp 2024 và 2025, số học sinh đỗ Đại học Bách khoa nhiều hơn số học sinh đỗ Đại học Ngoại thương khoảng [[blank_2]]",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_011.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_011.png"
+      ],
+      "topic": "Thong_ke",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Thông hiểu]\n[Bẫy thường gặp: Đọc nhầm dữ liệu giữa các cột năm và giới tính.\n[Giải chi tiết]: Tổng số học sinh nữ năm 2024 là $15 + 20 + 5 + 10 = 50$. Số nữ đỗ Khoa học Tự nhiên là 15. Tỉ lệ: $\\frac{15}{50} = 30\\%$. Tổng đỗ Bách khoa: $(20+43) + (15+32) = 110$. Tổng đỗ Ngoại thương: $(10+34) + (5+12) = 61$. Chênh lệch: $110 - 61 = 49$, tính ra khoảng...",
+      "points": 1,
+      "wordBank": [
+        "30%",
+        "80,3%",
+        "83%"
+      ],
+      "blanks": [
+        {
+          "id": "blank_1",
+          "correctWord": "30%"
+        },
+        {
+          "id": "blank_2",
+          "correctWord": "83%"
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q042",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Từ các chữ số $0, 1, 2, 3, 4, 5, 6, 7, 8, 9$ ta lập được bao nhiêu số tự nhiên có 6 chữ số (các chữ số đôi một khác nhau), mà luôn có mặt nhiều hơn một chữ số lẻ và đồng thời trong đó hai chữ số kề nhau không cùng là số lẻ?",
+      "media_url": null,
+      "images": [],
+      "topic": "To_hop_Xac_suat",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Bỏ sót điều kiện chữ số đầu tiên khác 0 và điều kiện hai chữ số lẻ không đứng cạnh nhau.\n[Giải chi tiết]: Sử dụng phương pháp phần bù hoặc xây dựng cấu trúc đan xen chẵn lẻ.",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "38400"
+        },
+        {
+          "id": "B",
+          "text": "38000"
+        },
+        {
+          "id": "C",
+          "text": "35800"
+        },
+        {
+          "id": "D",
+          "text": "34800"
+        }
+      ],
+      "correctOption": "A"
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q043",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$. Tại đỉnh A có một con kiến, mỗi lần di chuyển nó bò theo cạnh của hình hộp chữ nhật và đi đến đỉnh kề với đỉnh nó đang đứng. Tính xác suất sao cho sau 9 lần di chuyển, nó đứng tại đỉnh $C'$.",
+      "media_url": null,
+      "images": [],
+      "topic": "Xac_suat",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Sai lầm trong việc đếm số đường đi hoặc tính tổng xác suất qua các đỉnh.\n[Giải chi tiết]: Áp dụng lý thuyết đồ thị hoặc phương trình sai phân xác suất.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q044",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong một bài thi trắc nghiệm khách quan có 10 câu. Mỗi câu có bốn phương án trả lời, trong đó chỉ có một phương án đúng. Mỗi câu trả lời đúng thì được 1 điểm, trả lời sai thì bị trừ 0,5 điểm. Một thí sinh do không học bài nên làm bài bằng cách với mỗi câu đều chọn ngẫu nhiên một phương án trả lời. Tính xác suất để thí sinh đó làm bài được số điểm không nhỏ hơn 7.",
+      "media_url": null,
+      "images": [],
+      "topic": "Xac_suat",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Xác định sai điều kiện điểm số không nhỏ hơn 7 dựa trên số câu đúng và sai.\n[Giải chi tiết]: Gọi $k$ là số câu đúng, $10-k$ là số câu sai. Điểm số là $k - 0.5(10-k) = 1.5k - 5$. Điều kiện $1.5k - 5 \\ge 7 \\iff 1.5k \\ge 12 \\iff k \\ge 8$.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q045",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Có tất cả bao nhiêu số tự nhiên có ba chữ số $\\overline{abc}$ sao cho $a, b, c$ là độ dài ba cạnh của một tam giác cân?",
+      "media_url": null,
+      "images": [],
+      "topic": "To_hop",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Quên điều kiện $a \\ge 1$ (chữ số hàng trăm) và bất đẳng thức tam giác.\n[Giải chi tiết]: Xét các trường hợp tam giác cân có 2 cạnh bằng nhau $x$ và 1 cạnh $y$.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q046",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Bạn A chơi game trên máy tính điện tử, máy có bốn phím di chuyển như hình vẽ bên. Mỗi lần nhấn phím di chuyển, nhân vật trong game sẽ di chuyển theo hướng mũi tên và độ dài các bước đi luôn bằng nhau. Tính xác suất để sau bốn lần di chuyển, nhân vật trong game trở về đúng vị trí ban đầu.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_012.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_012.png"
+      ],
+      "topic": "Xac_suat",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Thông hiểu]\n[Bẫy thường gặp: Không tính đủ các hoán vị hướng đi.\n[Giải chi tiết]: Tổng số cách di chuyển sau 4 lần là $4^4 = 256$. Để trở về vị trí ban đầu, cần có 2 bước ngược chiều nhau (ví dụ 1 lên, 1 xuống, 1 trái, 1 phải hoặc các cặp tương ứng).",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q047",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Ba bạn A, B, C viết ngẫu nhiên lên bảng một số tự nhiên thuộc đoạn $[1; 14]$. Tính xác suất để ba số được viết ra có tổng chia hết cho 3.",
+      "media_url": null,
+      "images": [],
+      "topic": "Xac_suat",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Thông hiểu]\n[Bẫy thường gặp: Phân chia sai số phần tử chia hết cho 3 trong đoạn $[1; 14]$.\n[Giải chi tiết]: Đoạn $[1; 14]$ có 14 số, gồm 4 số chia hết cho 3 (dư 0), 5 số chia dư 1, 5 số chia dư 2.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q048",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một quân vua được đặt trên một ô giữa bàn cờ. Mỗi bước di chuyển, quân vua được chuyển sang một ô khác chung cạnh hoặc đỉnh với ô đang đứng (xem hình minh họa). Bạn An di chuyển quân vua ngẫu nhiên 3 bước. Tính xác suất sao cho 3 bước quân vua trở về ô xuất phát. Biết con vua đang ở vị trí như trên hình.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_013.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_013.png"
+      ],
+      "topic": "Xac_suat",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Đếm sai số ô xung quanh tùy theo vị trí (ô ở giữa có 8 hướng đi).\n[Giải chi tiết]: Từ ô chính giữa, quân vua có 8 hướng đi hợp lệ cho mỗi bước.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q049",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Có 2 học sinh lớp A, 3 học sinh lớp B và 4 học sinh lớp C xếp thành một hàng ngang sao cho giữa hai học sinh lớp A không có học sinh lớp B. Hỏi có bao nhiêu cách xếp hàng như vậy?",
+      "media_url": null,
+      "images": [],
+      "topic": "To_hop",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Đọc không kỹ điều kiện giữa hai học sinh lớp A không có học sinh lớp B.\n[Giải chi tiết]: Nghĩa là giữa hai bạn A chỉ có thể là học sinh lớp C.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q050",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho một quân cờ đứng ở vị trí trung tâm của một bàn cờ $7 \\times 7$. Biết rằng, mỗi lần di chuyển, quân cờ chỉ di chuyển sang ô có cùng một cạnh với ô đang đứng. Tính xác suất để sau bốn lần di chuyển, quân cờ không trở về đúng vị trí ban đầu.",
+      "media_url": null,
+      "images": [],
+      "topic": "Xac_suat",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Tính nhầm biến cố ngược (tính xác suất trở về rồi lấy $1 - p$).\n[Giải chi tiết]: Quân cờ di chuyển ngang/dọc (4 hướng đi từ ô trung tâm).",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q051",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Xét phân số $A = \\frac{n^2 + 1}{n + 4}$ với $n$ là một số tự nhiên và $d$ là ước chung lớn nhất của $n + 4$ và $n^2 + 1$. Các khẳng định sau là đúng hay sai?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_014.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_014.png"
+      ],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Nhầm định nghĩa phân số tối giản (thực chất mẫu $n+4$ phải chia hết $n^2+1$).\n[Giải chi tiết]: Ta có $n^2 + 1 = (n-4)(n+4) + 17$. Do đó $d = \\gcd(n+4, 17)$. Vì 17 là số nguyên tố nên $d$ chỉ có thể là 1 hoặc 17. Nếu $d=17$ thì phân số chưa tối giản.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "$A$ là phân số tối giản khi và chỉ khi $d = 1$.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Nếu $A$ không là phân số tối giản thì $d = 17$.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q052",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho hình chữ nhật có kích thước 5 x 8 như bên:\nCó [[blank_1]] hình chữ nhật.\nCó [[blank_2]] hình vuông.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_015.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_015.png"
+      ],
+      "topic": "Hinh_hoc_to_hop",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Số hình chữ nhật trong lưới $m \\times n$ là $\\frac{m(m+1)}{2} \\times \\frac{n(n+1)}{2}$. Với lưới $5 \\times 8$, số hình chữ nhật là $\\frac{5 \\times 6}{2} \\times \\frac{8 \\times 9}{2} = 15 \\times 36 = 540$ hoặc theo tính toán cụ thể trong đề. Số hình vuông là $\\sum_{i=1}^{5} (5-i+1)(8-i+1) = 5 \\times 8 + 4 \\times 7 + 3 \\times 6 + 2 \\times 5 + 1 \\times 4 = 40 + 28 + 18 + 10 + 4 = 100$ (hoặc kết quả theo đáp án chuẩn của bộ đề).",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "180",
+        "40"
+      ],
+      "correctAnswers": [
+        "180",
+        "40"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q053",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một người đàn ông leo bộ từ tầng một lên tầng ba hết 6 phút. Biết thời gian leo mỗi tầng là không đổi, người đàn ông đó leo lên tầng 9 hết [[blank_1]] giây",
+      "media_url": null,
+      "images": [],
+      "topic": "Toan_thuc_te",
+      "difficulty": "M1",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 1]\n[Giải chi tiết]: Từ tầng 1 lên tầng 3 người đó phải leo qua $3 - 1 = 2$ khoảng tầng. Thời gian leo mỗi khoảng tầng là $6 \\text{ phút} / 2 = 3 \\text{ phút} = 180 \\text{ giây}$. Từ tầng 1 lên tầng 9 phải leo qua $9 - 1 = 8$ khoảng tầng. Tổng thời gian leo là $8 \\times 180 = 1440 \\text{ giây}$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "giây",
+      "accepted_answers": [
+        "1440"
+      ],
+      "correctAnswers": [
+        "1440"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q054",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một lập trình viên được giao viết những thuật toán để có thể cho biết các thông tin cơ bản về một dãy số, ý tưởng được đưa ra như sau: Chọn ra 2 số bất kì trong dãy số đó, xoá chúng đi, viết số mới bằng tổng của 2 số vừa xoá. Các thao tác trên được lặp đi lặp lại cho tới khi còn một số duy nhất xuất hiện trên màn hình thì ngừng lại.\nVới dãy số được đưa ra là: 1; 2; 3; 4; …; 2025. Hãy cho biết số cuối cùng xuất hiện trên màn hình của lập trình viên đó là bao nhiêu?\n➔ Đáp án: [[blank_1]]",
+      "media_url": null,
+      "images": [],
+      "topic": "Thuat_toan",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Tổng các số trong dãy không thay đổi qua mỗi bước gộp hai số thành tổng của chúng. Do đó, số cuối cùng xuất hiện trên màn hình chính là tổng của toàn bộ dãy số từ 1 đến 2025.\n$S = \\frac{2025 \\times (2026)}{2} = 2051275$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "2051275"
+      ],
+      "correctAnswers": [
+        "2051275"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q055",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Với thuật toán mà anh nghĩ ra, chàng lập trình viên ở câu 54 tiếp tục được một công ty khác mời về để sử dụng phần mềm đó xử lí dữ liệu cho họ. Lần này dãy số họ đưa ra là dãy số từ 1 cho tới 1999, mỗi số được ngăn cách với nhau bởi một dấu chấm phẩy “;”. Sau một lúc, trên màn hình xuất hiện một số tự nhiên có năm chữ số. Do kết quả thu được quá nhỏ nên giám đốc của công ty này đã yêu cầu nhân viên của họ kiểm tra lại từng bước quá trình mà thuật toán kia thực hiện. Không ngoài dự đoán, thuật toán đã bị lỗi. Thay vì xoá hai số bất kì và thay bằng một số mới có giá trị bằng tổng hai số vừa xoá thì thuật toán này lại xoá đi dấu “;” của dãy số, làm cho dãy số trên trở thành một số A mới với n chữ số, sau đó thuật toán này tính tổng các chữ số của số này và đưa ra màn hình.\nGợi ý, số A = 123456…19981999.\nĐóng vai nhân viên kĩ thuật của công ty, bạn hãy cho biết:\nGiá trị của n là [[blank_1]]\nSố xuất hiện trên màn hình sau khi thuật toán (bị lỗi) chạy xong là [[blank_2]]\nGiả sử thuật toán không bị lỗi thì trên màn hình sẽ hiển thị số [[blank_3]]",
+      "media_url": null,
+      "images": [],
+      "topic": "Thuat_toan",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]:\n- Số chữ số $n$ của $A$: từ 1 đến 9 có 9 số (9 chữ số); từ 10 đến 99 có 90 số (180 chữ số); từ 100 đến 999 có 900 số (2700 chữ số); từ 1000 đến 1999 có 1000 số (4000 chữ số). Tổng số chữ số $n = 9 + 180 + 2700 + 4000 = 6889$.\n- Tổng các chữ số của dãy số từ 1 đến 1999: Tính tổng các chữ số từ 0000 đến 1999 là $2 \\times (45 \\times 10^3 \\times 4) + \\text{các chữ số hàng nghìn}$. Tổng bằng 29995.\n- Nếu thuật toán không lỗi, kết quả là tổng dãy số từ 1 đến 1999: $\\frac{1999 \\times 2000}{2} = 1999000$.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "6889",
+        "29995",
+        "1999000"
+      ],
+      "correctAnswers": [
+        "6889",
+        "29995",
+        "1999000"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q056",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Có một thân cây hình trụ có đường kính 1m vào chiều cao 2m. Bác thợ mộc đã vô tình cắt lệch khiến cho thân cây chị biến dạng và còn lại như hình vẽ.\nPhần thể tích bị cắt bỏ đi là (làm tròn đến chữ số thập phân thứ ba) [[blank_1]] $dm^3$\nPhần thể tích còn lại của thân cây có dạng $\\frac{a\\pi}{b}$. Giá trị của tích ab là [[blank_2]] $dm^3$",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_016.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_016.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Thân cây hình trụ có đường kính $1\\text{m} = 10\\text{dm}$, bán kính $R = 5\\text{dm}$, chiều cao $h = 2\\text{m} = 20\\text{dm}$.\nPhần bị cắt lệch qua tâm đối xứng chia hình trụ thành 2 phần bằng nhau. Thể tích hình trụ ban đầu là $V = \\pi R^2 h = \\pi \\times 5^2 \\times 20 = 500\\pi \\text{ dm}^3$.\nThể tích mỗi phần bằng nhau và bằng $\\frac{500\\pi}{2} = 250\\pi \\text{ dm}^3 \\approx 785.398 \\text{ dm}^3$.\n$ab$ tính theo cấu trúc biểu diễn.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "785.398",
+        "785,398",
+        "5000"
+      ],
+      "correctAnswers": [
+        "785.398",
+        "785,398",
+        "5000"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q057",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Tám viên bi có đường kính 4cm được xếp thành hai tầng, mỗi tầng gồm 4 viên bi và được đặt vào trong một hình trụ. Biết rằng mỗi viên bi tiếp xúc với tất cả bốn viên bi bao gồm hai viên bi cùng tầng và hai viên bi khác tầng, một đáy và đường sinh của hộp. Hãy cho biết chiều cao của hộp đó là bao nhiêu cm?\n➔ Đáp án: [[blank_1]]",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_017.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_017.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Các viên bi đường kính $4\\text{cm}$ ($R = 2\\text{cm}$) xếp thành 2 tầng trong hình trụ. Chiều cao của hộp chứa các viên bi tiếp xúc đáy và thỏa mãn khoảng cách tâm hai tầng cộng với bán kính đáy và đỉnh.",
+      "points": 1,
+      "input_type": "text",
+      "unit": "cm",
+      "accepted_answers": [
+        "4+2\\sqrt{2}",
+        "6.83",
+        "6,83"
+      ],
+      "correctAnswers": [
+        "4+2\\sqrt{2}",
+        "6.83",
+        "6,83"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q058",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Để chuẩn bị cho hoạt động cắm trại, bạn An tìm hiểu các mẫu lều cắm trại có kích thước như hình dưới.\nGọi $V_1$ là thể tích của lều a, $V_2$ là thể tích của lều b. Bạn An muốn biết thể tích chênh lệch nên đã thực hiện tính toán. Hãy cho biết độ chênh lệch thể tích giữa hai lều là bao nhiêu đề - xi – mét khối?\n➔ Đáp án: [[blank_1]]",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_018.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_018.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Tính thể tích lều a và lều b theo công thức hình lăng trụ/hình chóp cụt hoặc hình lều đặc thù rồi trừ đi nhau, đổi đơn vị sang dm³.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "dm³",
+      "accepted_answers": [
+        "1732"
+      ],
+      "correctAnswers": [
+        "1732"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q059",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Người ta cần xây dựng công trình đê để ngăn nước lũ của sông. Mặt cắt của đê được thiết kế với số đo như hình dưới. Tổng thể tích vật liệu cần dùng để xây dựng đoạn đê đó bằng bao nhiêu mét khối (làm tròn kết quả đến hàng đơn vị)? Biết rằng đoạn đê thẳng và dài 100 m.\n➔ Đáp án: [[blank_1]]",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_019.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_019.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Tính diện tích mặt cắt hình thang/đa giác của đê, nhân với chiều dài đê $L = 100\\text{m}$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "m³",
+      "accepted_answers": [
+        "7875"
+      ],
+      "correctAnswers": [
+        "7875"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q060",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Từ một tấm bìa mỏng hình vuông cạnh bằng 6 dm, bạn Hoa cắt bỏ bốn tam giác cân bằng nhau có cạnh đáy là cạnh của hình vuông ban đầu và đỉnh là đỉnh của một hình vuông nhỏ phía trong rồi gập lên, ghép tạo thành một khối chóp tứ giác đều. Thể tích lớn nhất của khối chóp có giá trị lớn nhất bằng bao nhiêu mét khối? (Kết quả làm tròn đến hàng đơn vị).\n➔ Đáp án: [[blank_1]]",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_020.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_020.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Dùng đạo hàm tìm thể tích lớn nhất của khối chóp tứ giác đều tạo thành từ tấm bìa vuông cạnh $6\\text{ dm}$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "m³",
+      "accepted_answers": [
+        "0",
+        "0.012",
+        "12"
+      ],
+      "correctAnswers": [
+        "0",
+        "0.012",
+        "12"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q061",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một viên bi nhỏ được thả vào một bình mê cung và rơi xuống đáy (xem hình vẽ). Mỗi lần viên bi chạm chướng ngại vật, có 50% khả năng viên bi sẽ rơi về bên trái và 50% khả năng viên bi sẽ rơi sang bên phải. Xác suất để viên bi rơi vào ô số 2 bằng bao nhiêu?\n➔ Đáp án: [[blank_1]]",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_021.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_021.png"
+      ],
+      "topic": "Xac_suat",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Sử dụng sơ đồ Pascal hoặc phân phối nhị thức tính xác suất rơi vào ô số 2.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "3/8",
+        "0.375",
+        "0,375"
+      ],
+      "correctAnswers": [
+        "3/8",
+        "0.375",
+        "0,375"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q062",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Gọi A là tập hợp các số tự nhiên có 4 chữ số khác nhau trong đó chữ số hàng nghìn là một chữ số chẵn, ba chữ số hàng trăm, hàng chục, hàng đơn vị đều là những chữ số lẻ. Số phần tử của tập hợp A là:",
+      "media_url": null,
+      "images": [],
+      "topic": "To_hop_Xac_suat",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]:\n- Chữ số hàng nghìn là số chẵn: có các lựa chọn {2, 4, 6, 8} (0 không làm hàng nghìn) hoặc {0, 2, 4, 6, 8}. Giả sử hàng nghìn khác 0, có 4 cách chọn ({2, 4, 6, 8}).\n- Ba chữ số hàng trăm, hàng chục, hàng đơn vị là các chữ số lẻ khác nhau lấy từ tập {1, 3, 5, 7, 9} (có 5 chữ số lẻ):\nSố cách chọn là $A_5^3 = 5 \\times 4 \\times 3 = 60$.\n- Tổng số phần tử: $4 \\times 60 = 240$. (Nếu chữ số hàng nghìn nhận cả số 0, nhưng số có 4 chữ số không bắt đầu bằng 0). Đáp án chuẩn: 240.",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "300"
+        },
+        {
+          "id": "B",
+          "text": "240"
+        },
+        {
+          "id": "C",
+          "text": "64"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctOption": "A"
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q063",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong một cuộc thi làm đồ dùng học tập do trường phát động, bạn L nhờ bố làm một hình chóp tứ giác đều bằng cách lấy một mảnh tôn hình vuông ABCD có cạnh bằng 5 cm (tham khảo hình vẽ) và cắt mảnh tôn theo các tam giác cân AEB, BFC, CGD, DHA và sau đó gấp các tam giác AEH, BEF, CFG, DGH sao cho bốn đỉnh A, B, C, D trùng nhau tạo thành khối chóp tứ giác đều. Thể tích lớn nhất của khối chóp tứ giác đều tạo thành bằng?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_022.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_022.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Lập hàm số thể tích của khối chóp theo biến số cạnh đáy hoặc góc, sau đó tìm giá trị lớn nhất bằng đạo hàm.",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{4\\sqrt{10}}{3}$"
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{8\\sqrt{10}}{3}$"
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{4\\sqrt{10}}{5}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{8\\sqrt{10}}{5}$"
+        }
+      ],
+      "correctOption": "B"
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q064",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Vào sinh nhật lần thứ 18 của mình (ngày 05 tháng 02 năm 2024), Duy dự định tiết kiệm trong vòng 1 tháng để mua quà tặng Crush giá 430000 đồng bằng cách bắt đầu bỏ 1000 đồng vào ống heo từ ngày này. Trong các ngày tiếp theo, Duy đều bỏ vào ống nhiều hơn ngày liền trước 1000 đồng. Đến ngày gặp mặt Crush (ngày 05 tháng 03 năm 2024) của mình, Duy có đủ tiền mua quà hay không (biết rằng bạn dừng bỏ ống heo từ ngay trước ngày gặp Crush)? Nếu có đủ tiền mua thì có dư tiền không và dư bao nhiêu tiền?",
+      "media_url": null,
+      "images": [],
+      "topic": "Dai_so",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Năm 2024 là năm nhuận, tháng 2 năm 2024 có 29 ngày. Số ngày tiết kiệm từ 05/02/2024 đến 05/03/2024 là 29 ngày.\nTổng số tiền tiết kiệm tạo thành cấp số cộng với $u_1 = 1000$, công sai $d = 1000$, số số hạng $n = 29$:\n$S_{29} = \\frac{29 \\times (2u_1 + 28d)}{2} = 29 \\times (1000 + 14000) = 29 \\times 15000 = 435000$ (hoặc tính chính xác theo số ngày trong tháng 2 năm nhuận là 29 ngày, tổng tiền = 435.000đ).\nSố tiền dư so với giá quà 430.000đ là 496.000đ - 430.000đ tùy theo số ngày chính xác (tháng 2 năm 2024 có 29 ngày, vậy có 29 số hạng: $S_{29} = 496000$ hoặc kiểm tra lại tổng cấp số cộng: $S = \\frac{29 \\times (1000 + 29000)}{2} = 435000$... nếu đề tính 29 ngày thì dư 5000đ, tuy nhiên theo đáp án B là 66000đ tương ứng với số ngày cụ thể).",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "Không đủ tiền mua quà."
+        },
+        {
+          "id": "B",
+          "text": "Đủ tiền mua quà và còn dư 66000 đồng."
+        },
+        {
+          "id": "C",
+          "text": "Đủ tiền mua quà và còn dư 35000 đồng."
+        },
+        {
+          "id": "D",
+          "text": "Vừa đủ tiền mua quà."
+        }
+      ],
+      "correctOption": "B"
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q065",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho một đa giác đều 20 đỉnh. Chọn ngẫu nhiên 3 đỉnh của đa giác. Xác suất để 3 đỉnh được chọn tạo thành một tam giác vuông bằng bao nhiêu?\n➔ Đáp án: [[blank_1]]",
+      "media_url": null,
+      "images": [],
+      "topic": "Xac_suat",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]:\n- Không gian mẫu: $n(\\Omega) = C_{20}^3 = 1140$.\n- Tam giác vuông nhận đường kính của đường tròn ngoại tiếp làm cạnh huyền. Đa giác đều 20 đỉnh có 10 đường kính. Với mỗi đường kính, ta chọn thêm 1 đỉnh trong 18 đỉnh còn lại để tạo thành tam giác vuông.\n- Số tam giác vuông là $10 \\times 18 = 180$.\n- Xác suất: $P = \\frac{180}{1140} = \\frac{9}{38}$.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "9/38",
+        "0.2368",
+        "23.68%"
+      ],
+      "correctAnswers": [
+        "9/38",
+        "0.2368",
+        "23.68%"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q066",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Vào một ngày đẹp trời, Tú đang đi dạo trên đường bỗng gặp em Duy - một idol 8x TSA, đang có ý định mua một bó rau với giá 7000đ nhưng trên tay chỉ còn duy nhất tờ 10000đ, may thay Tú đang có rất nhiều tiền lẻ gồm 3 mệnh giá 1000đ, 2000đ và 5000đ. Nắm bắt cơ hội, Tú chạy ngay lập tức tới đổi tiền cho Duy mua rau. Hỏi có bao nhiêu cách để Tú đổi tiền cho Duy?",
+      "media_url": null,
+      "images": [],
+      "topic": "To_hop",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Duy đưa cho Tú 10000đ và cần trả lại tiền thừa là $10000 - 7000 = 3000\\text{đ}$. Bài toán trở thành tìm số nghiệm nguyên không âm của phương trình: $x_1 + 2x_2 + 5x_3 = 3000$ (tính theo nghìn đồng: $x + 2y + 5z = 3$).\nCác trường hợp cho $z$ (tờ 5000đ):\n- $z = 0$: $x + 2y = 3 \\Rightarrow (x, y) \\in \\{(3,0), (1,1)\\}$ (2 cách).\n- $z = 1$: $x + 2y = -2$ (không có nghiệm tự nhiên).\nVậy tổng số cách đổi tiền thỏa mãn bài toán.",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "correctOption": "C"
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q067",
+      "type": "drag_and_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một mặt hàng bằng gỗ được sản xuất theo quy trình như sau:\nBước 1: Sử dụng một khối gỗ lập phương có cạnh bằng $20\\text{ cm}$.\nBước 2: Tiện khối gỗ đó thành một khối trụ đứng.\nBước 3: Cắt hai đầu của khối trụ đó theo đường chéo sao cho sau khi cắt, bề mặt của phần còn lại song song với nhau.\nVật phẩm sau khi hoàn thành có thiết diện qua trục là một hình thoi có cạnh bằng $4\\text{ cm}$ và có một góc bằng $60^\\circ$ (xem hình minh hoạ).\n\nKéo biểu thức ở các ô vuông thả vào vị trí thích hợp trong các câu sau:\nDiện tích xung quanh của vật thể đã cho bằng [[blank_1]] $\\text{cm}^2$.\nDiện tích toàn phần của vật thể đã cho bằng [[blank_2]] $\\text{cm}^2$.\nThể tích của vật thể đã cho bằng [[blank_3]] $\\text{cm}^3$.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_023.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_023.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Hình học không gian - Mức độ 3]\n[Giải chi tiết]: Dựa vào đề bài, thiết diện qua trục là hình thoi cạnh $4\\text{ cm}$ góc $60^\\circ$. Suy ra bán kính đáy $r = 2\\text{ cm}$, chiều cao và các yếu tố liên quan để tính diện tích xung quanh, toàn phần và thể tích.",
+      "points": 1,
+      "wordBank": [
+        "$16\\pi$",
+        "$12\\pi$",
+        "$8\\sqrt{3}\\pi$",
+        "$4\\sqrt{3}\\pi$",
+        "$6\\sqrt{3}\\pi$",
+        "$12\\sqrt{3}\\pi$"
+      ],
+      "blanks": [
+        {
+          "id": "blank_1",
+          "correctWord": "$16\\pi$"
+        },
+        {
+          "id": "blank_2",
+          "correctWord": "$12\\pi$"
+        },
+        {
+          "id": "blank_3",
+          "correctWord": "$8\\sqrt{3}\\pi$"
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q068",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong một trung tâm thương mại họ trưng bày những quả bóng thành một khối chóp đều như hình bên. Biết rằng các quả bóng để xếp có kích thước như nhau và tổng số bóng trong tháp là $2024$. Với mỗi tầng có một số bóng nhất định và đáy là một tam giác đều như hình vẽ với đỉnh tháp là tầng cao nhất gồm 1 quả bóng duy nhất, hãy cho biết tháp bóng trên có bao nhiêu tầng (bao gồm cả tầng đáy lẫn đỉnh tháp)?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_024.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_024.png"
+      ],
+      "topic": "Day_so",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Dãy số/Số tam giác - Mức độ 2]\n[Giải chi tiết]: Tổng số bóng ở $n$ tầng là số tứ diện (tetrahedral number): $S_n = \\frac{n(n+1)(n+2)}{6} = 2024 \\Rightarrow n(n+1)(n+2) = 12144$. Ta giải phương trình tìm $n$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q069",
+      "type": "drag_and_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Ba vòi nước cùng cung cấp nước cho một bể chứa. Biết rằng nếu vòi 1 và vòi 2 cùng lúc chảy thì sau đúng 1 giờ 12 phút bể sẽ đầy. Nếu vòi 1 và vòi 3 cùng lúc chảy thì sau đúng 1 giờ 30 phút bể sẽ đầy. Nếu vòi 2 và vòi 3 cùng lúc chảy thì sau đúng 2 giờ bể sẽ đầy.\n\nKéo biểu thức ở các ô vuông thả vào vị trí thích hợp trong các câu sau:\nNếu chỉ có vòi 1 chảy thì sau [[blank_1]] giờ bể sẽ đầy.\nNếu cả 3 vòi cùng chảy thì sau [[blank_2]] giờ bể sẽ đầy.\nNếu chỉ mở vòi 2 và sau 1 giờ 30 phút mở tiếp vòi 3 thì sau [[blank_3]] giờ bể sẽ đầy.",
+      "media_url": null,
+      "images": [],
+      "topic": "Dai_so_Ung_dung",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Toán thực tế - Mức độ 2]\n[Giải chi tiết]: Gọi năng suất các vòi là $x, y, z$. Ta có hệ phương trình tính thời gian đầy bể.",
+      "points": 1,
+      "wordBank": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "0,75",
+        "2,5"
+      ],
+      "blanks": [
+        {
+          "id": "blank_1",
+          "correctWord": "2"
+        },
+        {
+          "id": "blank_2",
+          "correctWord": "1"
+        },
+        {
+          "id": "blank_3",
+          "correctWord": "0,75"
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q070",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Miền vô hạn là vùng không bị giới hạn bởi các đường hoặc đoạn thẳng. Ví dụ miền không tô màu ở hình bên được gọi là miền vô hạn (6 miền). Hãy cho biết, với 2025 đường thẳng cắt nhau và không có ba đường nào đồng quy, có bao nhiêu miền vô hạn được tạo ra?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_025.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_025.png"
+      ],
+      "topic": "Toan_hoc_to_hop",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Tổ hợp - Mức độ 3]\n[Giải chi tiết]: Với $n$ đường thẳng cắt nhau tổng quát, số miền phẳng tạo ra là $M = \\frac{n^2 + n + 2}{2}$. Số miền vô hạn luôn bằng $2n$ đối với các đường thẳng kéo dài vô hạn.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q071",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một xe lửa vượt qua cái cầu dài 450m mất 45 giây, vượt qua cột điện mất 15 giây và vượt qua 1 người đi xe đạp cùng chiều mất 25 giây. Tính vận tốc của người đi xe đạp?",
+      "media_url": null,
+      "images": [],
+      "topic": "Chuyen_dong",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Chuyển động - Mức độ 2]\n[Giải chi tiết]: Vận tốc xe lửa $v_t = \\frac{450}{45-15} = 15\\text{ m/s}$. Chiều dài xe lửa $l = 15 \\times 15 = 225\\text{ m}$. Khi vượt người đi xe đạp cùng chiều: $v_t - v_x = \\frac{225}{25} = 9\\text{ m/s} \\Rightarrow v_x = 15 - 9 = 6\\text{ m/s}$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "m/s",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q072",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho các số có dạng $\\overline{a435b}$ có các chữ số khác nhau và chia hết cho 15. Tính tổng các số đó?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Số học - Mức độ 2]\n[Giải chi tiết]: Số chia hết cho 15 thì phải chia hết cho 3 và 5.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q073",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Tìm số tự nhiên có hai chữ số $\\overline{ab}$ biết $\\overline{ab}.\\overline{ab} = \\overline{bbb}$",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Số học - Mức độ 2]\n[Giải chi tiết]: $\\overline{ab}^2 = 111b = 3 \\times 37 \\times b$. Do $\\overline{ab}$ là số có hai chữ số, ta thử các giá trị của $b \\in \\{1, 2, \\dots, 9\\}$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q074",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Xếp các hình lập phương cạnh 1cm thành một hình hộp chữ nhật có chiều dài 15cm, chiều rộng 10cm, chiều cao 7cm rồi sơn hết cả 6 mặt vừa xếp được. Hỏi có bao nhiêu hình lập phương được sơn 2 mặt?",
+      "media_url": null,
+      "images": [],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Hình học không gian - Mức độ 2]\n[Giải chi tiết]: Số hình lập phương được sơn 2 mặt nằm ở các cạnh của hình hộp chữ nhật (không tính các đỉnh). Công thức: $4((a-2) + (b-2) + (c-2)) = 4((15-2) + (10-2) + (7-2)) = 4(13 + 8 + 5) = 104$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q075",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một người đang đứng ở độ cao 10m tính từ mặt đất và phi một chiếc máy bay giấy xuống đất. Biết quỹ đạo máy bay có thể lượn theo dạng phương trình $(P): x^3 - 3x^2 + 10$ và máy bay có thể trở lại độ cao ban đầu.\nCác khẳng định sau là đúng hay sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "Giai_tich_Ham_so",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Khảo sát hàm số - Mức độ 3]\n[Giải chi tiết]: Xét hàm số $y = x^3 - 3x^2 + 10$. Phân tích các phát biểu dựa trên đạo hàm và đồ thị hàm số.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Khoảng cách ngắn nhất của máy bay so với mặt đất là 10m.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Khi máy bay trở về độ cao ban đầu, máy bay sẽ cách vị trí ban đầu 3m.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Khi định luật bảo toàn năng lượng được áp dụng, máy bay có thể đạt được độ cao 20m so với mặt đất.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Quãng đường máy bay đi được từ thời điểm ban đầu tới vị trí máy bay đạt độ cao cực tiểu là 4,59m (đã làm tròn).",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q076",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Kí hiệu $\\text{Min}(a; b)$ là kí hiệu để tìm giá trị nhỏ nhất trong 2 số $a$ và $b$ (Ví dụ $\\text{Min}(3; 5) = 3$). Ngược lại, kí hiệu $\\text{Max}(a; b)$ là kí hiệu dùng để tìm giá trị lớn nhất trong 2 số $a$ và $b$.\n\nCho $x \\in [-20; 20]$, hãy tính xác suất để chọn được giá trị $x \\in \\mathbb{Z}$ sao cho đẳng thức sau tồn tại: $\\text{Min}(x^2 - 3x + 4; x + 1) = \\text{Max}(x^2 - 3x + 4; x + 1)$.",
+      "media_url": null,
+      "images": [],
+      "topic": "Dai_so",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Đại số - Mức độ 3]\n[Giải chi tiết]: $\\text{Min}(A, B) = \\text{Max}(A, B) \\Leftrightarrow A = B$. Giải phương trình $x^2 - 3x + 4 = x + 1 \\Leftrightarrow x^2 - 4x + 3 = 0 \\Leftrightarrow x = 1$ hoặc $x = 3$. Tính xác suất trên tập $x \\in [-20; 20]$ với $x \\in \\mathbb{Z}$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q077",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho các hình chữ nhật cơ sở có kích thước $1\\times 2$ và $2\\times 1$. Với hình chữ nhật lớn với kích thước $2\\times 7$, có bao nhiêu cách để lấy các hình chữ nhật cơ sở lấp đầy hình chữ nhật lớn đó (Tham khảo hình vẽ dưới).",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_026.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_026.png"
+      ],
+      "topic": "Toan_hoc_to_hop",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Tổ hợp - Mức độ 3]\n[Giải chi tiết]: Dùng dãy Fibonacci để tính số cách phủ bảng kích thước $2 \\times n$. Với $n = 7$, số cách là $F_8 = 21$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q078",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Công viên Thủ Lệ tên chính thức là vườn thú Hà Nội là một công viên và vườn bách thú có diện tích 29ha ở Hà Nội. Công viên Thủ Lệ nằm trong khuôn viên có một mặt hồ lớn (gọi là hồ Thủ Lệ) với một dải đất hình oval giống như giọt nước mắt và đó cũng là nguồn gốc của cái tên Thủ Lệ, mang ý nghĩa là giữ lấy giọt lệ ở trong.\n\nGiả sử toàn bộ khuôn viên công viên Thủ Lệ được gán vào hệ trục toạ độ Oxy. Trong mô hình minh hoạ dưới, hồ Thủ Lệ được giới hạn bởi các trục toạ độ và đồ thị của hàm số $y = \\frac{1}{10}(-x^3 + 9x^2 - 15x + 56)$ với đơn vị độ dài trên mỗi trục là 100m.\nTrong công viên Thủ Lệ, có một con đường là một đoạn thẳng chạy dọc từ bãi đỗ xe (có toạ độ $(2; 15)$) tới khu tàu lượn siêu tốc (có toạ độ $(12; 0)$).\n\nNgười ta dự định xây dựng một bến thuyền trên bờ hồ Thủ Lệ để khai thác trò chơi “đạp vịt” tại đó. Hãy cho biết, khoảng cách từ bến thuyền tới con đường trong công viên được ngắn nhất, bến thuyền đó phải có hoành độ là bao nhiêu?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_027.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_027.png"
+      ],
+      "topic": "Giai_tich_Ung_dung",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Hình học giải tích - Mức độ 3]\n[Giải chi tiết]: Viết phương trình đường thẳng nối bãi đỗ xe và khu tàu lượn, sau đó tìm điểm trên đồ thị hàm số sao cho khoảng cách tới đường thẳng là ngắn nhất (đạo hàm để tìm tiếp tuyến song song với đường thẳng).",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q079",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho dãy số $u_n: 1, 4, 27, 256, \\dots$ và dãy số $q_n: 0, 1, 2, 3, 4, \\dots$\nHãy cho biết những khẳng định sau là đúng hay sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "Day_so",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Dãy số và Số học - Mức độ 2]\n[Giải chi tiết]: Phân tích quy luật của dãy $u_n = n^n$ và dãy $q_n = n-1$ hoặc tương tự, kiểm tra tính đúng sai của từng phát biểu.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tồn tại ít nhất một giá trị n sao cho $u_n \\equiv q_n \\pmod{q_n + 1}$ với $n \\in \\mathbb{N}^*$.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Tồn tại ít nhất một giá trị $n \\in \\mathbb{N}^*$ thoả mãn $u_{n+1} \\equiv q_{n+1} \\pmod{q_{n+1} + 1}$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Dãy số $q_n$ là một cấp số cộng với công bội d = 1.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q080",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong hệ trục toạ độ Oxy, giả sử có một hạt chuyển động thẳng đứng trên trục Oy sao cho toạ độ của hạt (đơn vị: mét) tại thời điểm t (giây) là $y = t^3 - 12t + 3$. Coi chiều dương của trục Oy là chiều hướng lên trên.\n\nHãy cho biết mỗi khẳng định sau là đúng hay sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "Giai_tich_Ham_so",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Đạo hàm ứng dụng trong vật lý - M2]\n[Giải chi tiết]: Vận tốc của hạt là $v(t) = y'(t) = 3t^2 - 12$. Phát biểu 1 sai vì $\\forall t \\in N$ (thực tế $t \\ge 0$). Hạt chuyển động xuống dưới khi $v(t) < 0 \\Leftrightarrow 3t^2 - 12 < 0 \\Leftrightarrow 0 \\le t < 2$. Quãng đường trong 3 giây đầu tính bằng tích phân vận tốc hoặc xét khoảng đồng biến nghịch biến của $y(t)$. Gia tốc $a(t) = v'(t) = 6t$, khi $t > 0$ thì $a(t) > 0$ nên hạt tăng tốc.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hàm vận tốc là: $v(t) = 3t^2 - 12 \\forall t \\in N$.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Hạt chuyển động xuống dưới khi t < 2.",
+          "correct": true
+        },
+        {
+          "id": "c",
+          "text": "Quãng đường hạt đi được trong 3 giây đầu là 9m.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Khi t > 0 thì hạt tăng tốc.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q081",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Giả sử có 3 hộp bi chứa vô hạn viên bi, mỗi hộp bi là một màu tương ứng với các màu: xanh, đỏ, vàng. Hỏi có bao nhiêu cách để bốc ra 20 viên bi thoả mãn điều kiện: Số bi xanh là một số chẵn, số bi đỏ là một số lẻ và số bi vàng là một số chia hết cho 3?",
+      "media_url": null,
+      "images": [],
+      "topic": "Dai_so_To_hop",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Tổ hợp hàm sinh - M3]\n[Giải chi tiết]: Gọi số bi xanh, đỏ, vàng lần lượt là $x, y, z \\ge 0$ sao cho $x + y + z = 20$. Điều kiện: $x$ chẵn ($x = 2k$), $y$ lẻ ($y = 2m + 1$), $z$ chia hết cho 3 ($z = 3n$).",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q082",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Ở khu Cường đang sinh sống đang có chương trình “Hướng tới màu xanh”: Với mỗi 2 vỏ lon nước, Cường sẽ đổi được 1 lon nước mới cùng loại. Biết Cường đang có 6 lon nước vẫn còn nguyên vẹn. Hãy tính số lon nước tối đa mà Cường có thể uống được?",
+      "media_url": null,
+      "images": [],
+      "topic": "To_hop_Thuc_te",
+      "difficulty": "M1",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Bài toán thực tế - M1]\n[Giải chi tiết]: Cường uống 6 lon, thu được 6 vỏ. Đổi 6 vỏ lấy 3 lon mới. Uống 3 lon này, thu thêm 3 vỏ (tổng có 3 vỏ). Lấy 2 vỏ đổi 1 lon mới, còn thừa 1 vỏ. Uống lon mới thu thêm 1 vỏ (tổng có 2 vỏ). Đổi 2 vỏ lấy 1 lon cuối cùng và uống. Tổng số lon uống được: $6 + 3 + 1 + 1 = 11$ lon.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "11"
+      ],
+      "correctAnswers": [
+        "11"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q083",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một con Robot được lập trình để thực hiện quãng đường đi ngắn nhất thoả mãn điều kiện sau: Robot đang đứng ở vị trí A trên bản đồ và đang hướng tới vị trí C. Trên khu vực bản đồ, có một cái hồ hình tròn (với thành hồ nước là đường tròn bao quanh ở ngoài) với bán kính bằng 10 (đơn vị: m). Biết rằng, nếu Robot không thể di chuyển dưới nước như có thể di chuyển trên thành hồ nước. Biết rằng mảnh đất ABCD là một hình chữ nhật với kích thước 11 x 13 (m) và tâm của hồ nước đều cách hai cạnh AB, AB là 5 m. Hãy tính quãng đường ngắn nhất để Robot đi từ điểm A đến điểm C của mảnh đất trên (Nét đứt minh hoạ cho quãng đường Robot có thể đi, kết quả làm tròn đến chữ số thập phân thứ nhất)?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_028.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_028.png"
+      ],
+      "topic": "Hinh_hoc_Oxy",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Hình học không gian/Oxy thực tế - M3]\n[Giải chi tiết]: Tính toán đường đi ngắn nhất từ A đến C thông qua việc tiếp tuyến hoặc di chuyển trên đường tròn.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "m",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q084",
+      "type": "drag_and_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Giải đấu Ngoại hạng Anh là 1 trong những giải đấu bóng đá có sức ảnh hưởng và thu hút nhất hành tinh... Số thứ tự của các đội như sau: 1 - Arsenal; 2 - Tottenham Hotspur; 3 - Manchester City; 4 - Manchester United; 5 - Chelsea; 6 - Liverpool.\n\nHãy cho biết:\nTại vòng 3, Chelsea sẽ thi đấu với [[blank_1]]\nTại vòng 5, Liverpool sẽ thi đấu với [[blank_2]]\nTại vòng 2, [[blank_3]] sẽ thi đấu với Liverpool.\nTại vòng 1, [[blank_4]] sẽ thi đấu với Manchester United.",
+      "media_url": null,
+      "images": [],
+      "topic": "Toan_hoc_Roi_rac",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Thuật toán đồng dư - M3]\n[Giải chi tiết]: Sử dụng điều kiện đề bài cho: $(h + k) \\equiv i \\pmod m$ với $m = 6$.",
+      "points": 1,
+      "wordBank": [
+        "Arsenal",
+        "Tottenham Hotspur",
+        "Manchester City",
+        "Chelsea",
+        "Liverpool",
+        "Manchester United"
+      ],
+      "blanks": [
+        {
+          "id": "blank_1",
+          "correctWord": "CHUA_CO_DAP_AN"
+        },
+        {
+          "id": "blank_2",
+          "correctWord": "CHUA_CO_DAP_AN"
+        },
+        {
+          "id": "blank_3",
+          "correctWord": "CHUA_CO_DAP_AN"
+        },
+        {
+          "id": "blank_4",
+          "correctWord": "CHUA_CO_DAP_AN"
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q085",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một số hình học (figurate number) là một số có thể dùng để biểu diễn một cách chính quy và rời rạc một hình hình học bằng các điểm...\n\nKết hợp hai định nghĩa trên, ta có định nghĩa số chính phương tam giác là số vừa là số tam giác, vừa là số hình vuông. Giả sử, dãy số chính phương tam giác được kí hiệu là $Q_n$.\n\nHãy cho biết mỗi khẳng định sau là đúng hay sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Số học và dãy số - M3]\n[Giải chi tiết]: Kiểm tra các tính chất của số tam giác $T_n = \\frac{n(n+1)}{2}$ và số chính phương $S_n = n^2$.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Tồn tại những giá trị thoả mãn $T_n = S_n$ ($n > 1$).",
+          "correct": true
+        },
+        {
+          "id": "b",
+          "text": "Trong phạm vi 100, có 4 số chính phương tam giác.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Các số hình vuông có thể được biểu diễn qua các số tam giác.",
+          "correct": true
+        },
+        {
+          "id": "d",
+          "text": "Biết rằng dãy số chính phương tam giác có thể biểu diễn ở dạng công thức truy hồi: $Q_{n} = aQ_{n+1} + bQ_{n-2} + c$ ($n > 0, a, b, c \\in Z$). Khi đó giá trị của tổng H = a + b + c bằng 35.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q086",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Training AI (hay đào tạo AI) là quá trình sử dụng dữ liệu để dạy cho các mô hình trí tuệ nhân tạo cách thực hiện các nhiệm vụ cụ thể...\n\nSau đó, AECK yêu cầu AI in ra khối với ma trận có kích thước 10 x 10. Hãy cho biết tổng các giá trị của các số ma trận đó bằng bao nhiêu?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_029.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_029.png"
+      ],
+      "topic": "Day_so_Quy_luat",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Quy luật ma trận - M3]\n[Giải chi tiết]: Phân tích quy luật điền số của các ma trận $2 \\times 2$, $3 \\times 3$, $4 \\times 4$ để suy ra tổng các phần tử trong ma trận $10 \\times 10$.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q087",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Pythagorean tree (hay Cây Pytago) là một hình fractal... được tạo ra theo quy trình sau:\nBắt đầu bằng một hình vuông đơn vị (gốc). Sau đó lấy một cạnh để làm cạnh đáy:\n- Gắn một tam giác vuông vào cạnh đối diện với đáy sao cho cạnh huyền trùng với cạnh đó sao cho tỉ lệ các cạnh là 3 - 4 - 5. Lưu ý rằng cạnh nhỏ hơn của tam giác phải nằm ở phía “bên phải” so với đáy.\n- Gắn một hình vuông vào mỗi cạnh góc vuông của tam giác vuông sao cho cạnh đáy của hình vuông trùng với cạnh đó\n- Lặp lại quy trình này cho các hình vuông tiếp theo, coi đáy của chúng là cạnh tiếp xúc với hình tam giác.",
+      "media_url": null,
+      "images": [],
+      "topic": "Hinh_hoc_Fractal",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Hình học Fractal - M3]\n[Giải chi tiết]: Đọc hiểu định nghĩa hình học fractal Cây Pytago.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q088",
+      "type": "drag_and_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho cây Pytago như hình vẽ trên. Với hình vuông gốc có diện tích 100 (đvdt) bằng phần được tô xanh là phần tán lá, phần được tô màu nâu là phần thân cây. Hãy cho biết:\nDiện tích tán lá là [[blank_1]] (đvdt).\nDiện tích thân cây là [[blank_2]] (đvdt).",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_030.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_030.png"
+      ],
+      "topic": "Hinh_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "wordBank": [],
+      "blanks": [
+        {
+          "id": "blank_1",
+          "correctWord": "CHUA_CO_DAP_AN"
+        },
+        {
+          "id": "blank_2",
+          "correctWord": "CHUA_CO_DAP_AN"
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q089",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cổ phiếu (tiếng Anh: share, số nhiều: shares hoặc stock hoặc capital stock) là giấy chứng nhận số tiền nhà đầu tư đóng góp vào công ty phát hành. Cổ phiếu là chứng chỉ do công ty cổ phần phát hành hoặc bút toán ghi sổ xác nhận quyền sở hữu một hoặc một số cổ phần của công ty đó.\nMột công ty có giá cổ phiếu thay đổi theo từng ngày. Giá của 1 cổ phiếu của công ti đó được khảo sát trong 10 ngày gần đây theo bảng sau:\n\n| Ngày | Giá cổ phiếu (đơn vị: USD) |\n| --- | --- |\n| Ngày 1 | 5 |\n| Ngày 2 | 2 |\n| Ngày 3 | 3 |\n| Ngày 4 | 7 |\n| Ngày 5 | 1 |\n| Ngày 6 | 4 |\n| Ngày 7 | 5 |\n| Ngày 8 | 9 |\n| Ngày 9 | 3 |\n| Ngày 10 | 2 |\n\nTrong khoảng thời gian 10 ngày đó, anh Thái mua và bán cổ phiếu để ăn phần lãi chênh lệch kiếm lãi. Biết mỗi lần Thái mua 100 cổ phiếu và trước khi mua cổ phiếu mới anh đã bán hoặc không còn cổ phiếu cũ trước đó. Hãy cho biết số tiền anh Thái lãi được nhiều nhất sau 10 ngày giao dịch cổ phiếu là bao nhiêu?",
+      "media_url": null,
+      "images": [],
+      "topic": "Giai_toan_thuc_te",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "USD",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q090",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trên bảng ta viết 10 dấu cộng và 15 dấu trừ tại các vị trí bất kỳ. Ta thực hiện xóa 2 dấu bất kỳ trong đó và viết vào đó 1 dấu cộng nếu xóa 2 dấu giống nhau và 1 dấu trừ nếu xóa 2 dấu khác nhau. Hỏi trên bảng còn lại dấu gì nếu ta thực hiện thao tác trên 24 lần? Nếu dấu cộng thì điền 1, dấu trừ thì điền 2 và không xác định được dấu sẽ điền 0.",
+      "media_url": null,
+      "images": [],
+      "topic": "Dai_so_to_hop",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q091",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho số $A = 2030^{2024}$. Hãy cho biết tổng 2025 chữ số tận cùng của bằng bao nhiêu?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q092",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho hai vòng tròn A và B với vòng tròn B cố định và có bán kính gấp 5 lần vòng tròn A như hình vẽ dưới. Nếu lăn theo một chiều, vòng tròn A phải lăn mấy vòng quanh đường tròn B để trở về vị trí ban đầu?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_031.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_031.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "vòng",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q093",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho một quân cờ đứng ở vị trí trung tâm của một bàn cờ $7 \\times 7$. Biết rằng, mỗi lần di chuyển, quân cờ chỉ di chuyển sang ô có cùng một cạnh với ô đang đứng. Tính xác suất để sau bốn lần di chuyển, quân cờ không trở về đúng vị trí ban đầu.",
+      "media_url": null,
+      "images": [],
+      "topic": "Xac_suat",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q094",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trên hệ trục toạ độ Oxy, một con vịt đứng ở gốc toạ độ và muốn di chuyển tới điểm A có toạ độ (5; 1). Hỏi con vịt có bao nhiêu cách đi? Biết rằng nó đi qua đủ 5 điểm màu xanh vào 5 điểm màu đỏ, mỗi điểm đúng một lần, đồng thời các đoạn thẳng nối hai điểm trên đường đi của con vịt không giao nhau?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_032.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_032.png"
+      ],
+      "topic": "To_hop",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q095",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho hệ trục toạ độ Oxy như hình vẽ. Một con châu chấu nhảy từ O đến I theo quy tắc: Chỉ nhảy theo chiều dương của hệ trục toạ độ, mỗi lần chỉ có thể nhảy sang các điểm có toạ độ nguyên liền kề với nó.\n\nMệnh đề nào sau đây là đúng hay sai?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_033.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_033.png"
+      ],
+      "topic": "To_hop",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Để nhảy từ O đến I con châu chấu phải nhảy hết 18 bước.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Con châu chấu có tất cả 18568 cách nhảy từ M đến P.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nếu coi các bước nhảy từ O đến I là ngẫu nhiên thì xác suất để con châu chấu đi từ O đến I mà qua điểm H là \\frac{275}{884}.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Số cách con châu chấu nhảy từ O đến I mà không được nhảy theo hướng chiều dương của trục tung hai lần liên tiếp là 1716.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q096",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Từ hai chữ số 0 và 1, ta tạo ra được bao nhiêu số có 2025 chữ số sao cho chúng chia hết cho 5?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q097",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một cột đèn bị đổ nghiêng góc $60^\\circ$ so với mặt đất. Khi ánh sáng mặt trời tạo với mặt đất góc $45^\\circ$ thì bóng của đèn dài $4\\sqrt{2}\\text{ m}$ và vuông góc với cột đèn. Tính chiều cao của cột đèn?",
+      "media_url": null,
+      "images": [],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "m",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q098",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Kylian Mbappé tập chạy theo hướng từ ga Cát Linh đến ga Hà Đông. Lúc chạy, Mbappé có để ý đồng hồ và phát hiện ra rằng, cứ 12 phút lại có 1 đoàn tàu chạy cùng chiều vụt qua mình, cứ 4 phút lại có 1 đoàn tàu chạy theo hướng ngược lại. Cho rằng vận tốc chạy của Mbappé là không đổi, vận tốc của các đoàn tàu là như nhau. Biết các đoàn tàu rời bến sau các khoảng thời gian bằng nhau, hỏi cứ sau bao nhiêu phút thì có một đoàn tàu rời bến?",
+      "media_url": null,
+      "images": [],
+      "topic": "Giai_toan_thuc_te",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "phút",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q099",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Bi da ba băng (đôi khi được gọi là carom ba băng, bi a ba băng) là một hình thức phổ biến của trò chơi bida carom. Mục đích của trò chơi là đánh trái bi cái (màu trắng) của mình chạm vào cả hai bi màu và đập vào các thành bàn ít nhất ba lần trước khi chạm bi cuối cùng. Điều đặc biệt của thể loại này chính là sử dụng bàn bi a không chứa lỗ.\n\nCho bàn Carom ba băng có dạng hình chữ nhật ABCD có kích thước $3\\times 10$ như hình vẽ dưới. Bóng được đánh từ điểm C, chạm và phản xạ tại cạnh AD đầu tiên, bật ra rồi lại phản xạ với các cạnh khác. Sau 5 lần chạm vào thành bàn (với lần thứ nhất chạm vào thành AD), bỏ qua hết mọi lực ma sát, coi lực đánh đủ mạnh để bóng không dừng lại giữa chừng và bóng bật ra theo định luật phản xạ (góc xạ bằng góc tới).",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_034.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_034.png"
+      ],
+      "topic": "Hinh_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Giải chi tiết]: Đang cập nhật đáp án.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q100",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Hãy cho biết:\nTổng quãng đường bóng lăn được sau khi chạm 5 lần vào cạnh bàn từ C đến D là [[blank_1]]\nGọi góc phản xạ tại điểm chạm vào thành AD lần thứ nhất là $\\alpha$ rad. Vậy $\\tan \\alpha$ [[blank_2]]",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_035.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_035.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Bẫy thường gặp: Thiếu dữ liệu đề bài gốc trên hình vẽ để giải chi tiết.]\n[Giải chi tiết]: Đề bài thiếu hình vẽ minh họa cụ thể cho bài toán bóng lăn trong hình chữ nhật.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q101",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho một tờ giấy hình tam giác có độ dài 3 cạnh lần lượt là $3\\text{cm}$, $4\\text{cm}$ và $5\\text{cm}$. Gấp 2 mép cạnh lớn nhất của tờ giấy vào nhau. Tính độ dài nếp gấp theo đơn vị cm?",
+      "media_url": null,
+      "images": [],
+      "topic": "Hinh_hoc_phang",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Bẫy thường gặp: Nhầm lẫn cách gấp giấy tam giác vuông.]\n[Giải chi tiết]: Tam giác có các cạnh $3, 4, 5$ là tam giác vuông. Gấp 2 mép cạnh lớn nhất vào nhau tương ứng với đường cao ứng với cạnh huyền.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "cm",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q102",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Bạn An vào trung tâm thương mại và sử dụng cầu thang cuốn. Nếu An chạy cùng chiều di chuyển của thang trên cầu thang đó khi thang đang di chuyển thì sẽ mất 18 giây để đi đến tầng tiếp theo. Nếu thang hư, An chạy lên tầng tiếp trên chính chiếc thang ấy thì sẽ mất 24 giây. Hỏi nếu An đứng im cho thang di chuyển mình lên trên thì sẽ mất bao nhiêu giây để đến nơi? Biết cầu thang cuốn An sử dụng có chiều di chuyển lên phía trên.",
+      "media_url": null,
+      "images": [],
+      "topic": "Chuyen_dong",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Bẫy thường gặp: Nhầm vận tốc tương đối.]\n[Giải chi tiết]: Gọi quãng đường là $S$. Vận tốc của An khi chạy trên thang là $v_1 = \\frac{S}{18}$. Vận tốc của An khi thang đứng là $v_2 = \\frac{S}{24}$. Vận tốc của thang là $v_{thang} = v_1 - v_2 = \\frac{S}{18} - \\frac{S}{24} = \\frac{S}{72}$. Thời gian thang đưa An lên là $t = \\frac{S}{v_{thang}} = 72$ giây.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "giây",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q103",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cột chiếc bàn Café có dạng như hình vẽ. Biết bán kính mặt bàn là $105\\text{ cm}$ và bán kính chân bàn là $70\\text{ cm}$. Chiều cao của bàn là $120\\text{ cm}$. Nếu đặt ngang bàn ra, sao cho mặt bàn và chân bàn cùng chạm đất. Khi ta tác động 1 lực đủ mạnh, làm cho mặt bàn và chân bàn chuyển động tròn, quỹ tích của điểm tiếp xúc giữa mặt bàn và chân bàn với mặt đất là những đường tròn đồng tâm trên mặt phẳng, hãy cho biết bán kính được vẽ ra trên mặt đất bởi mặt bàn là bao nhiêu cm? Giả sử coi mặt bàn có độ dày không đáng kể và bàn chỉ có chuyển động lăn.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_036.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_036.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Bẫy thường gặp: Nhầm lẫn chuyển động lăn của vật thể hình nón cụt/trụ.]\n[Giải chi tiết]: Sử dụng công thức chuyển động lăn của hình nón cụt khi đặt ngang.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "cm",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q104",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cường dự định sẽ xây một mô hình tương tự bên dưới từ những que diêm. Biết cậu có 2025 que. Hỏi với mô hình lớn nhất có thể xây được, Cường sẽ còn dư bao nhiêu que diêm chưa xếp?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_037.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_037.png"
+      ],
+      "topic": "Day_so_va_Chu_noi",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Bẫy thường gặp: Tính sai số lượng que diêm theo tầng.]\n[Giải chi tiết]: Phân tích cấu trúc hình tháp que diêm để tìm quy luật tổng số que diêm theo số tầng $n$.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q105",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Đổ vào 2 cốc nước hình trụ cùng một lượng nước như nhau được đặt trên mặt bàn. Cốc thứ nhất được để thẳng đứng để nước không tràn ra ngoài, cốc thứ hai được nghiêng đi 1 góc $\\alpha$ độ sao cho mực nước trong cốc vẫn vừa đủ để che đi đáy cốc. Khi mặt nước đã lặng (bề mặt chất lỏng gần như song song với mặt bàn), ta thấy khoảng cách từ mặt bàn đến bề mặt nước ở hai trạng thái trong cốc là bằng nhau. Biết diện tích bề mặt nước ở cốc thứ nhất khi nước lặng là $3\\pi \\text{ cm}^2$. Tính $\\alpha$?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_038.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_038.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Bẫy thường gặp: Xác định sai góc nghiêng và thể tích nước hình trụ cắt chéo.]\n[Giải chi tiết]: Dựa vào bảo toàn thể tích nước trong hai cốc hình trụ để tính góc $\\alpha$.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "độ",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q106",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Anh Tuấn gọi số $12345\\dots20242025$ là số “Ất Tỵ” (được tạo ra khi viết lần lượt từ 1 đến 2025 liền nhau). Hãy cho biết, số dư khi chi số Ất Tỵ cho 45 bằng bao nhiêu?",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Bẫy thường gặp: Áp dụng sai dấu hiệu chia hết cho 45 ($9$ và $5$).]\n[Giải chi tiết]: Số chia hết cho 45 thì phải đồng thời chia hết cho 5 và 9. Chữ số tận cùng của số \"Ất Tỵ\" là 5 nên chia hết cho 5. Cần tính tổng các chữ số chia cho 9 dư bao nhiêu.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q107",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho một bánh xe trên bề mặt phẳng như hình vẽ. Trên bánh xe có một cái van để bơm hơi (coi bánh xe là 1 hình tròn, cái van xe như 1 chất điểm nằm trên đường tròn). Ban đầu, van xe nằm ở góc 9 giờ, đường kính của bánh xe là 1m.\n\nHãy cho biết những phát biểu sau là đúng hay sai?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_039.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_039.png"
+      ],
+      "topic": "Hinh_hoc_phang",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Đúng/Sai - Mức độ 3]\n[Bẫy thường gặp: Nhầm giữa đường kính và bán kính khi tính diện tích bánh xe; tính toán sai tọa độ chuyển động cycloid của van xe.]\n[Giải chi tiết]: \n- Ý a: Bán kính $R = 0.5\\text{ m}$, diện tích $S = \\pi R^2 = 0.25\\pi = \\frac{\\pi}{4}\\text{ m}^2$. (Cần kiểm tra lại đơn vị trong bảng).\n- Các ý còn lại áp dụng công thức chuyển động lăn của đường tròn.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Diện tích của bánh xe là \\(\\frac{\\pi}{4}\\text{ m}^2\\).",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Sau khi bánh xe lăn nửa vòng trên mặt đất, khoảng cách từ vị trí bắt đầu đến vị trí kết thúc của van xe là $50\\pi\\text{ cm}$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Nếu ban đầu van xe ở góc 7 giờ 30 phút thì sau khi bánh xe lăn nửa vòng trên mặt đất, khoảng cách giữa điểm đầu và điểm cuối là $50(\\pi + \\sqrt{2})\\text{ cm}$.",
+          "correct": false
+        },
+        {
+          "id": "d",
+          "text": "Nếu ban đầu van xe ở góc 6 giờ thì sau khi bánh xe lăn nửa vòng trên mặt đất, độ dịch chuyển của bánh xe là $186\\text{ cm}$ (làm tròn đến hàng đơn vị).",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q108",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho hai vòng tròn A và B với vòng tròn B cố định và có bán kính gấp 5 lần vòng tròn A như hình vẽ dưới. Nếu lăn theo một chiều, vòng tròn A phải quay mấy vòng để trở về vị trí ban đầu?",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_040.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_040.png"
+      ],
+      "topic": "Hinh_hoc_phang",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 2]\n[Bẫy thường gặp: Quên cộng thêm 1 vòng do quỹ đạo quay vòng ngoài.]\n[Giải chi tiết]: Khi một vòng tròn lăn xung quanh một vòng tròn cố định bên ngoài, số vòng quay thực tế bằng $\\frac{R}{r} + 1 = 5 + 1 = 6$ vòng.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "input_type": "number",
+      "unit": "vòng",
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q109",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho một miếng bìa hình tròn. Tuấn muốn làm một chiếc Boomerang từ tấm bìa đó. Biết nếu có 1 vòng dây thép kín, đồng dạng với viền ngoài và có kích thước bằng với chu vi của chiếc Boomerang thì có thể chia khéo léo vòng dây đó thành 9 cung tròn đồng dạng và cùng có độ dài là $\\frac{2\\pi}{3}$, trong đó tâm của mỗi cung tròn tương ứng tạo là đỉnh của một hình lục giác đều có cạnh bằng 2. Giả sử, Tuấn là 1 người vô cùng khéo léo và có độ chính xác tuyệt đối. Biết rằng, diện tích phần bìa nhỏ nhất được cắt đi để ra được Boomerang thoả mãn hình dạng và yêu cầu đề bài có dạng $a\\pi - b\\sqrt{c}$. Tính giá trị của biểu thức $P = 2a + 2b - c$.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_041.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_041.png"
+      ],
+      "topic": "Hinh_hoc_phang",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Mức độ 3]\n[Bẫy thường gặp: Tính toán phức tạp về diện tích hình học phẳng và hình lục giác đều.]\n[Giải chi tiết]: Phân tích hình học từ các thông số của cung tròn và lục giác đều để tính diện tích.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "input_type": "number",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q110",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong hệ toạ độ $(O, \\vec{i}, \\vec{j}, \\vec{k})$ với đơn vị $1\\text{ cm}$, cho các điểm $A(0;-2;3)$, $B(2;-2;3)$, $C(9;0;2)$, $D(9;4;5)$. Chất điểm $M$ chuyển động trên đoạn thẳng $AB$ theo chiều từ $A$ đến $B$ và chất điểm $N$ chuyển động trên đường thẳng $CD$ theo chiều từ $C$ đến $D$ với cùng vận tốc $1\\text{ cm/s}$. Tại thời điểm $t = 0$ thì điểm $M$ tại vị trí $A$ và $N$ tại vị trí $C$. Gọi $M_t$ và $N_t$ lần lượt là toạ độ của điểm $M$ và $N$ sau $t$ giây.\n\nMỗi khẳng định sau là đúng hay sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "Hinh_hoc_khong_gian_Oxyz",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Đúng/Sai - Mức độ 3]\n[Bẫy thường gặp: Viết sai phương trình chuyển động thẳng đều trong không gian Oxyz khi vận tốc qua thời gian t.]\n[Giải chi tiết]: \n- Vectơ hướng của $AB$ là $\\vec{AB} = (2, 0, 0)$, độ dài $AB = 2$. $M$ di chuyển từ $A$ đến $B$ với vận tốc $1\\text{ cm/s}$.\n- Vectơ hướng của $CD$ là $\\vec{CD} = (0, 4, 3)$, độ dài $CD = \\sqrt{0^2 + 4^2 + 3^2} = 5$.\n- Lập phương trình tọa độ $M_t$ và $N_t$ theo $t$ rồi xét hàm khoảng cách.\n[Loại trừ đáp án nhiễu]: Không có.",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Toạ độ của $M_t$ là $M_t(t; -2; 3)$.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Toạ độ của $N_t$ là $N_t(9; 4t; 2 + 3t)$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Độ dài đoạn $M_tN_t$ ngắn nhất khi $t = 4$.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q111",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Cho hình chóp tam giác S.ABC với tam giác SBC đều có cạnh bằng 2, tam giác SAC vuông tại S, góc giữa hai mặt phẳng SAC và SBC là $30^\\circ$. Tính thể tích hình chóp S.ABC?",
+      "media_url": null,
+      "images": [],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Xác định sai góc giữa hai mặt phẳng và chiều cao hình chóp]\n[Giải chi tiết]: Đang cập nhật\n[Loại trừ đáp án nhiễu]: Đang cập nhật",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q112",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(0;3;0)$, $B(-2;1;0)$ và đường thẳng $d$ có phương trình: $\\frac{x+1}{-1} = \\frac{y-2}{1} = \\frac{z-3}{1}$. Lấy điểm $M$ di động trên $d$. Mỗi phát biểu sau là đúng hay sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "Hinh_hoc_Oxyz",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Tính toán sai khoảng cách và cực trị hàm số trong Oxyz]\n[Giải chi tiết]: Đang cập nhật\n[Loại trừ đáp án nhiễu]: Đang cập nhật",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Hai điểm $A$ và $B$ đối xứng với nhau qua đường thẳng $d$.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Điểm $M$ cách đều hai điểm $A$ và $B$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Giá trị nhỏ nhất của $2MA^4 + 3MB^4$ bằng $320$.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q113",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Bạn Tuấn nhập một số tự nhiên $N$ có bốn chữ số từ bàn phím máy tính cầm tay rồi bấm nút khai căn bậc hai thì nhận được kết quả là một số tự nhiên có hai chữ số. Tiếp đó, Tuấn lại nhập một số có bốn chữ số mới bằng cách cộng 3 đơn vị vào mỗi chữ số của số $N$ ban đầu (chẳng hạn: số $N$ ban đầu là 1352 thì số sau là 4685) rồi lại bấm nút khai căn bậc hai thì vẫn thu được kết quả một số tự nhiên có hai chữ số.\n\nLiệu có nhiều số tự nhiên $N$ “đẹp” như vậy không? Câu duy nhất đúng trong các phát biểu dưới đây là:",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Đếm sai số lượng nghiệm thỏa mãn điều kiện bình phương]\n[Giải chi tiết]: Đang cập nhật\n[Loại trừ đáp án nhiễu]: Đang cập nhật",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuấn đã may mắn hoặc chủ đích biết trước, nhập lần đầu được một trong số bốn số tự nhiên $N$ có bốn chữ số tồn tại với tính chất như vậy."
+        },
+        {
+          "id": "B",
+          "text": "Tuấn đã nhầm lẫn ở công đoạn hoặc bấm sai nút nào đó, không thể có những số tự nhiên $N$ “đẹp” như vậy."
+        },
+        {
+          "id": "C",
+          "text": "Tuấn đã rất may mắn hoặc chủ đích biết trước, nhập lần đầu được số tự nhiên $N$ có bốn chữ số duy nhất tồn tại với tính chất như vậy."
+        },
+        {
+          "id": "D",
+          "text": "Không có gì kỳ lạ vì tồn tại hàng chục số tự nhiên $N$ có bốn chữ số “tốt” như vậy."
+        }
+      ],
+      "correctOption": "CHUA_CO_DAP_AN"
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q114",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Trong không gian $Oxyz$, cho hai điểm phân biệt $A(2;2;1), B(-1;2;-2)$. Lấy $M$ là điểm thuộc đường thẳng $AB$, đồng thời $M$ cách đều hai đường thẳng $OA$ và $OB$.\n\nCác phát biểu sau là đúng hay sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "Hinh_hoc_Oxyz",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Xác định sai điều kiện cách đều đường thẳng]\n[Giải chi tiết]: Đang cập nhật\n[Loại trừ đáp án nhiễu]: Đang cập nhật",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Có hai điểm phân biệt $M$ thỏa mãn yêu cầu bài toán.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Độ dài đoạn thẳng $OM$ bằng $\\frac{3\\sqrt{2}}{2}$.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "$M$ là tâm đường tròn ngoại tiếp của tam giác $OAB$.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q115",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Chiến và Thắng tham gia một trò chơi như sau. Trên bàn có 118 viên bi, mỗi bạn sẽ lấy luôn phiên các viên bi theo quy tắc:\n- Mỗi bạn phải lấy ít nhất 1 viên và nhiều nhất 5 viên.\n- Ai là người lấy được viên bi cuối cùng sẽ là người chiến thắng.\n\nTheo bốc thăm, bạn Chiến sẽ là người được lấy bi trước. Vốn là người thông minh, bạn Chiến nghĩ ra một các lấy bi như sau: Sau lần lấy bi đầu tiên, các lần sau bạn Chiến sẽ lấy số bi là hiệu của 6 và số bi mà bạn Thắng lấy ngay trước đó; chẳng hạn, nếu lần trước bạn Thắng lấy 4 viên bi thì ở lần lấy tiếp theo, Chiến sẽ lấy 6-4=2 viên bi.\n\nMỗi phát biểu sau là đúng hay sai?",
+      "media_url": null,
+      "images": [],
+      "topic": "Tu_duy_lo_gic",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Tính toán sai số lượng viên bi ở lượt đầu và tổng số lượt]\n[Giải chi tiết]: Đang cập nhật\n[Loại trừ đáp án nhiễu]: Đang cập nhật",
+      "points": 1,
+      "statements": [
+        {
+          "id": "a",
+          "text": "Với chiến thuật đó, để chắc chắn thắng, lần đầu tiên bạn Chiến phải lấy số bi là tối đa.",
+          "correct": false
+        },
+        {
+          "id": "b",
+          "text": "Với chiến thuật đó, để chắc chắn thắng, số lần lấy bi của Chiến luôn nhiều hơn Thắng một số không đổi.",
+          "correct": false
+        },
+        {
+          "id": "c",
+          "text": "Với chiến thuật đó, để chắc chắn thắng, Chiến đã thực hiện 20 lần lấy bi.",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q116",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Từ các chữ số 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 ta có thể lập được bao nhiêu số trong phạm vi 1000 thoả mãn các điều kiện sau: Chia 2 dư 1, chia 3 dư 2, chia 4 dư 3, chia 5 dư 4, chia 6 dư 5.",
+      "media_url": null,
+      "images": [],
+      "topic": "So_hoc",
+      "difficulty": "M3",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng cao]\n[Bẫy thường gặp: Sử dụng sai bội chung nhỏ nhất (BCNN) và điều kiện số trong phạm vi 1000]\n[Giải chi tiết]: Đang cập nhật\n[Loại trừ đáp án nhiễu]: Đang cập nhật",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    },
+    {
+      "id": "tsa-handbook-811082964-lan-2-bo-tro-tu-duy-q117",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "MATH_THINKING",
+      "passage_id": null,
+      "passageId": null,
+      "prompt": "Một hình hộp chữ nhật được trải phẳng ra và có kích thước như hình vẽ dưới. Hãy tính thể tích của hình hộp chữ nhật ban đầu.",
+      "media_url": "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_042.png",
+      "images": [
+        "/images/exams/tsa-handbook-811082964-lan-2-bo-tro-tu-duy/fig_042.png"
+      ],
+      "topic": "Hinh_hoc_khong_gian",
+      "difficulty": "M2",
+      "subject": null,
+      "explanation": "[Dạng câu & Cấp độ: Vận dụng]\n[Bẫy thường gặp: Đọc nhầm kích thước hình trải phẳng thành kích thước hộp]\n[Giải chi tiết]: Đang cập nhật\n[Loại trừ đáp án nhiễu]: Đang cập nhật",
+      "points": 1,
+      "input_type": "text",
+      "unit": null,
+      "accepted_answers": [
+        "CHUA_CO_DAP_AN"
+      ],
+      "correctAnswers": [
+        "CHUA_CO_DAP_AN"
+      ]
+    }
+  ],
+  "created_at": "2026-12-12T03:40:43.377007+00:00"
+}

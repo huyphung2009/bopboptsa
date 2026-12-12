@@ -76,6 +76,58 @@ const LEVEL_META: Record<
   },
 };
 
+export interface RuntimeTsaRubricJson {
+  cognitive_levels?: Array<{
+    code?: ThinkingLevel;
+    name?: string;
+    ratio_pct?: number;
+    irt_weight?: number;
+    verbs?: string[];
+  }>;
+  percentile_benchmarks?: Array<{
+    min_score?: number;
+    percentile_top?: number;
+    tier?: string;
+    hust_readiness?: string;
+  }>;
+}
+
+let runtimeBenchmarks: RuntimeTsaRubricJson['percentile_benchmarks'] | null = null;
+let rubricLoaded = false;
+
+export async function loadTsaRubricFromPublic(): Promise<boolean> {
+  if (rubricLoaded || typeof fetch !== 'function') return rubricLoaded;
+  try {
+    const res = await fetch('/tsa_rubric.json');
+    if (!res.ok) return false;
+    const data = (await res.json()) as RuntimeTsaRubricJson;
+    if (Array.isArray(data.cognitive_levels)) {
+      for (const lvl of data.cognitive_levels) {
+        if (lvl.code && LEVEL_META[lvl.code]) {
+          if (typeof lvl.irt_weight === 'number' && lvl.irt_weight > 0) {
+            LEVEL_META[lvl.code].weight = lvl.irt_weight;
+          }
+          if (typeof lvl.ratio_pct === 'number' && lvl.ratio_pct > 0) {
+            LEVEL_META[lvl.code].targetRatioPct = lvl.ratio_pct;
+          }
+          if (Array.isArray(lvl.verbs) && lvl.verbs.length > 0) {
+            LEVEL_META[lvl.code].verbs = lvl.verbs.join(', ');
+          }
+        }
+      }
+    }
+    if (Array.isArray(data.percentile_benchmarks) && data.percentile_benchmarks.length > 0) {
+      runtimeBenchmarks = [...data.percentile_benchmarks].sort(
+        (a, b) => (b.min_score ?? 0) - (a.min_score ?? 0)
+      );
+    }
+    rubricLoaded = true;
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function detectTsaDomain(q: Pick<Question, 'section' | 'sectionId'>, passage?: Passage): TsaDomain {
   const s = `${q.section ?? ''} ${q.sectionId ?? ''} ${passage?.section ?? ''}`.toLowerCase();
   if (s.includes('đọc') || s.includes('doc_hieu') || s.includes('doc-hieu') || s.includes('reading')) {
@@ -429,6 +481,15 @@ export function analyzeTsaPerformance(
     tierLabel = 'Top 60% · Trung bình';
     tierBadgeClass = 'bg-orange-50 border-orange-200 text-orange-800';
     hustReadiness = 'Tập trung tối đa vào nhóm câu M1 (chiếm 40% đề) để không mất điểm nền tảng.';
+  }
+
+  if (runtimeBenchmarks && runtimeBenchmarks.length > 0) {
+    const matched = runtimeBenchmarks.find((b) => score100 >= (b.min_score ?? 0));
+    if (matched) {
+      if (typeof matched.percentile_top === 'number') percentileTop = matched.percentile_top;
+      if (matched.tier) tierLabel = matched.tier;
+      if (matched.hust_readiness) hustReadiness = matched.hust_readiness;
+    }
   }
 
   const levelStats: ThinkingLevelStat[] = (['M1', 'M2', 'M3'] as ThinkingLevel[]).map((lvl) => {
