@@ -759,6 +759,14 @@ def append_exam_to_bank(exam_obj: dict[str, Any], source_name: str) -> dict[str,
         (BANK_DIR / fname).write_text(
             json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8"
         )
+
+    # Sync public/tsa-math-bank.json so "Đồng bộ kho chuẩn" on web reflects new questions immediately
+    rebuild_script = ROOT / "scripts" / "rebuild-web-bank.mjs"
+    if rebuild_script.exists():
+        import subprocess
+
+        subprocess.run(["node", str(rebuild_script)], cwd=str(ROOT), check=False)
+
     return added
 
 
