@@ -228,6 +228,11 @@ async function processPdf(pdfPath, sourceLabel, tag) {
   const khoaHoc = loadJson(path.join(BANK, 'khoa_hoc.json')).filter((q) => q.source_pdf !== sourceLabel);
 
   const usedIds = new Set([...toan, ...docHieu, ...khoaHoc].map((q) => Number(q.id)));
+  const seenContent = new Set(
+    [...toan, ...docHieu, ...khoaHoc]
+      .map((q) => String(q.content || '').toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 140))
+      .filter((k) => k.length > 20)
+  );
   let nextId = 100000;
   function allocId() {
     while (usedIds.has(nextId)) nextId++;
@@ -253,9 +258,15 @@ async function processPdf(pdfPath, sourceLabel, tag) {
     }
   }
 
-  let addedToan = 0, addedDh = 0, addedKh = 0;
+  let addedToan = 0, addedDh = 0, addedKh = 0, skippedDup = 0;
   for (const raw of extracted) {
     if (!raw.content || !String(raw.content).trim()) continue;
+    const normKey = String(raw.content).toLowerCase().replace(/\s+/g, ' ').trim().slice(0, 140);
+    if (normKey.length > 20 && seenContent.has(normKey)) {
+      skippedDup++;
+      continue;
+    }
+    if (normKey.length > 20) seenContent.add(normKey);
     const sec = raw.section === 'DOC_HIEU' ? 'DOC_HIEU' : raw.section === 'KHOA_HOC' ? 'KHOA_HOC' : 'TOAN';
     const qFigs = [];
     for (const f of raw.figures || []) {
