@@ -55,7 +55,7 @@ function parseMathSegments(input: string): MathSegment[] {
   return segments;
 }
 
-function renderKatex(latex: string, displayMode: boolean): string {
+function renderKatex(latex: string, displayMode: boolean): string { if (!latex || typeof latex !== typeof String()) return String();
   try {
     return katex.renderToString(latex, {
       displayMode,
@@ -71,7 +71,7 @@ function renderInlineMathSpan(text: string): React.ReactNode {
   if (!text) return null;
   const segments = parseMathSegments(text);
   return segments.map((seg, idx) => {
-    if (seg.type === 'text') {
+    if (!seg.content) return null; if (seg.type === 'text') {
       return <React.Fragment key={idx}>{seg.content}</React.Fragment>;
     }
     const html = renderKatex(seg.content, seg.type === 'block');

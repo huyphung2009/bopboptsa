@@ -246,7 +246,7 @@ export const StudentIdLookupModal: React.FC<StudentIdLookupModalProps> = ({
                 </div>
 
                 {q.group_content && (
-                  <details className="rounded-xl border border-[var(--line)] bg-white/80 dark:bg-[#1c0f14] p-3 text-xs">
+                  <details open className="rounded-xl border border-[var(--line)] bg-white/80 dark:bg-[#1c0f14] p-3 text-xs">
                     <summary className="cursor-pointer font-bold text-[#2a161b] dark:text-[#fff2f4]">
                       Xem ngữ liệu cụm {q.group_id} {q.group_title ? `— ${q.group_title}` : ''}
                     </summary>
