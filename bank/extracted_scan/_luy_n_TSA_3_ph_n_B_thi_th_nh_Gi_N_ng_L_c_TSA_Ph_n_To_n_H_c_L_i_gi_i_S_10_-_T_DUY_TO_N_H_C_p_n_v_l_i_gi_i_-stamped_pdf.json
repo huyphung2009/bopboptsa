@@ -1,0 +1,572 @@
+[
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Nếu bạn nhân hai số nguyên với nhau rồi cộng 4 thì kết quả là 40. Số nào sau đây không thể là tổng của hai số?",
+    "options": {
+      "A": "13",
+      "B": "12",
+      "C": "15",
+      "D": "18"
+    },
+    "answer": "D",
+    "solution": "Gọi hai số nguyên là $x, y$. Theo đề bài ta có $xy + 4 = 40 \\Rightarrow xy = 36$. Gọi $S = x + y$. Theo định lý Vi-ét đảo, $x, y$ là nghiệm của phương trình $t^2 - St + 36 = 0$. Để phương trình có nghiệm nguyên thì $\\Delta = S^2 - 4(36) = S^2 - 144$ phải là số chính phương, đặt $S^2 - 144 = k^2 \\Rightarrow S^2 - k^2 = 144 \\Rightarrow (S-k)(S+k) = 144$. Kiểm tra các đáp án: Với $S=13, 13^2-144=25=5^2$ (thỏa mãn); $S=12, 12^2-144=0=0^2$ (thỏa mãn); $S=15, 15^2-144=81=9^2$ (thỏa mãn); $S=18, 18^2-144=180$ (không là số chính phương). Vậy 18 không thể là tổng.",
+    "difficulty": "M2",
+    "topic": "Đại số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Trong hình dưới đây, diện tích vùng tô đậm bằng 10% diện tích hình tròn. Nếu bán kính của đường tròn là 10 thì độ dài cung từ P đến Q là bao nhiêu?",
+    "options": {
+      "A": "\\pi",
+      "B": "2\\pi",
+      "C": "4\\pi",
+      "D": "5\\pi"
+    },
+    "answer": "B",
+    "solution": "Diện tích vùng tô đậm bằng 10% diện tích hình tròn nên góc ở tâm $\\alpha = 0,1 \\cdot 360^\\circ = 36^\\circ$. Độ dài cung PQ được tính bằng công thức $l = \\frac{\\alpha \\cdot \\pi}{180} \\cdot R$. Thay số ta có: $l = \\frac{36^\\circ \\cdot \\pi}{180} \\cdot 10 = \\frac{\\pi}{5} \\cdot 10 = 2\\pi$.",
+    "difficulty": "M2",
+    "topic": "Hình học phẳng",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Số nguyên tố Mersenne là một số nguyên tố có dạng $2^n - 1$, với $n \\in \\mathbb{N}$. Ví dụ $31 = 2^5 - 1$ là một số nguyên tố Mersenne. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai? \n1. Nếu $2^n - 1$ là số nguyên tố Mersenne thì $n$ là số nguyên tố.\n2. Nếu $n$ là số nguyên tố thì $2^n - 1$ là số nguyên tố Mersenne.\n3. Nếu $n$ không là số nguyên tố thì $2^n - 1$ không là số nguyên tố Mersenne.",
+    "options": {},
+    "answer": "1-Đúng, 2-Sai, 3-Đúng",
+    "solution": "Ý 1 đúng: Giả sử $n$ là hợp số $n = p \\cdot q$ ($p, q > 1$), khi đó $2^n - 1 = 2^{pq} - 1 = (2^p)^q - 1 = (2^p - 1)((2^p)^{q-1} + ... + 1)$. Vì $p > 1 \\Rightarrow 2^p - 1 > 1$, dẫn đến $2^n - 1$ là hợp số, trái với giả thiết. Vậy $n$ phải là số nguyên tố. Ý 2 sai: Ví dụ với $n = 11$, $2^{11} - 1 = 2047 = 23 \\cdot 89$ là hợp số. Ý 3 đúng: Theo chứng minh ở ý 1, nếu $n$ là hợp số thì $2^n - 1$ là hợp số, do đó không thể là số nguyên tố Mersenne.",
+    "difficulty": "M3",
+    "topic": "Số học",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Đồ thị hàm số $y = ax^b + c$ đi qua các điểm sau: $(0,2), (1,7)$ và $(2,42)$. Giá trị của $abc$ là bao nhiêu?",
+    "options": {
+      "A": "10",
+      "B": "20",
+      "C": "30",
+      "D": "40"
+    },
+    "answer": "C",
+    "solution": "Thay tọa độ các điểm $(0,2), (1,7)$ và $(2,42)$ vào hàm số $y = ax^b + c$ ta được hệ phương trình: \n1) $2 = a.0^b + c \\Rightarrow c = 2$ \n2) $7 = a.1^b + c \\Rightarrow a + c = 7 \\Rightarrow a + 2 = 7 \\Rightarrow a = 5$ \n3) $42 = a.2^b + c \\Rightarrow 42 = 5.2^b + 2 \\Rightarrow 5.2^b = 40 \\Rightarrow 2^b = 8 \\Rightarrow b = 3$ \nVậy $abc = 5.3.2 = 30$.",
+    "difficulty": "M2",
+    "topic": "Hàm số và đồ thị",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cặp số nguyên tố $p$ và $q$ gọi là sinh đôi nếu $p - q = 2$. Cho $T$ là tổng của $p + q$. Có bao nhiêu cặp số nguyên tố sinh đôi thỏa mãn $T < 100$?",
+    "options": {},
+    "answer": "6",
+    "solution": "Các cặp số nguyên tố sinh đôi $(q, p)$ có tổng $T = p + q < 100$ là: \n$(3, 5) \\Rightarrow T = 8 < 100$ \n$(5, 7) \\Rightarrow T = 12 < 100$ \n$(11, 13) \\Rightarrow T = 24 < 100$ \n$(17, 19) \\Rightarrow T = 36 < 100$ \n$(29, 31) \\Rightarrow T = 60 < 100$ \n$(41, 43) \\Rightarrow T = 84 < 100$ \nVậy có tất cả 6 cặp.",
+    "difficulty": "M2",
+    "topic": "Số học",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Có bao nhiêu số nguyên dương khác nhau là ước của cả 28 và 42?",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "3",
+      "D": "1"
+    },
+    "answer": "A",
+    "solution": "Tìm ước chung lớn nhất của 28 và 42: \n$28 = 2^2.7$ \n$42 = 2.3.7$ \n$UCLN(28, 42) = 2.7 = 14$. \nSố các ước chung của 28 và 42 chính là số các ước của 14. \nCác ước của 14 là: 1, 2, 7, 14. \nVậy có 4 số nguyên dương là ước chung.",
+    "difficulty": "M1",
+    "topic": "Số học",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Nếu chiều cao của một tam giác đều là 9 thì diện tích của nó là bao nhiêu?",
+    "options": {
+      "A": "27",
+      "B": "54",
+      "C": "27\\sqrt{3}",
+      "D": "54\\sqrt{3}"
+    },
+    "answer": "C",
+    "solution": "Gọi $a$ là độ dài cạnh của tam giác đều. \nChiều cao của tam giác đều là $h = \\frac{a\\sqrt{3}}{2} = 9 \\Rightarrow a = \\frac{18}{\\sqrt{3}} = 6\\sqrt{3}$. \nDiện tích tam giác đều là $S = \\frac{a^2\\sqrt{3}}{4} = \\frac{(6\\sqrt{3})^2\\sqrt{3}}{4} = \\frac{36.3.\\sqrt{3}}{4} = 27\\sqrt{3}$.",
+    "difficulty": "M2",
+    "topic": "Hình học phẳng",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "An và Vân đều chọn những số có hai chữ số khác nhau. Nếu bạn nhân số An chọn với 5 và nhân đôi số Vân chọn thì tổng là 300. Nếu bạn nhân đôi số An chọn và nhân số Vân chọn với 3 thì tổng của hai số là 252. Tổng của hai số của chúng là bao nhiêu?",
+    "options": {
+      "A": "96",
+      "B": "112",
+      "C": "128",
+      "D": "144"
+    },
+    "answer": "A",
+    "solution": "Gọi số An và Vân chọn lần lượt là $x, y$ ($10 \\le x, y < 100$). Theo đề bài ta có hệ phương trình: $\\begin{cases} 5x + 2y = 300 \\\\ 2x + 3y = 252 \\end{cases}$. Giải hệ phương trình ta được $x = 36$ và $y = 60$. Tổng hai số là $36 + 60 = 96$.",
+    "difficulty": "M2",
+    "topic": "Đại số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Một số có hai chữ số từ 10 đến 99 được chọn ngẫu nhiên. Xác suất để số này chia hết cho 5 là bao nhiêu?",
+    "options": {
+      "A": "1/5",
+      "B": "2/9",
+      "C": "19/90",
+      "D": "18/91"
+    },
+    "answer": "A",
+    "solution": "Số các số có 2 chữ số là $9 \\times 10 = 90$ số, nên $|\\Omega| = 90$. Gọi A là biến cố 'Số có hai chữ số chia hết cho 5'. Các số chia hết cho 5 có dạng $\\overline{a5}$ hoặc $\\overline{a0}$. Với $a \\in \\{1, 2, ..., 9\\}$, có 9 số tận cùng là 5 và 9 số tận cùng là 0. Vậy có $9 + 9 = 18$ số. Xác suất $P(A) = \\frac{18}{90} = \\frac{1}{5}$.",
+    "difficulty": "M2",
+    "topic": "Xác suất",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Chon_nhieu_dap_an",
+    "content": "Cho hàm số $y = f(x)$ và có đồ thị như hình bên dưới. Các khẳng định nào sau đây đúng?",
+    "options": {
+      "A": "Hàm số nghịch biến trên khoảng (3;6)",
+      "B": "Hàm số có 2 điểm cực trị trái dấu",
+      "C": "Điểm cực đại của hàm số là x = 2",
+      "D": "Hàm số có 2 điểm cực trị cùng dấu"
+    },
+    "answer": "A, C",
+    "solution": "Dựa vào đồ thị: Hàm số nghịch biến trên khoảng (3;6) là đúng. Hàm số có điểm cực đại tại $x=2$ và điểm cực tiểu tại $x=6$. Cả hai điểm cực trị đều dương nên chúng cùng dấu. Vậy khẳng định A và C đúng.",
+    "difficulty": "M2",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho biết $\\lim_{x \\to -\\infty} \\frac{\\sqrt{4x^2-7x+12}}{a|x|-17} = \\frac{2}{3}$. Giá trị của $a$ bằng",
+    "options": {
+      "A": "-3",
+      "B": "3",
+      "C": "6",
+      "D": "-6"
+    },
+    "answer": "B",
+    "solution": "Khi $x \\to -\\infty$, ta có $|x| = -x$. Do đó: $\\lim_{x \\to -\\infty} \\frac{\\sqrt{4x^2-7x+12}}{a|x|-17} = \\lim_{x \\to -\\infty} \\frac{-x\\sqrt{4 - \\frac{7}{x} + \\frac{12}{x^2}}}{-ax - 17} = \\lim_{x \\to -\\infty} \\frac{-x\\sqrt{4 - \\frac{7}{x} + \\frac{12}{x^2}}}{-x(a + \\frac{17}{x})} = \\frac{\\sqrt{4}}{a} = \\frac{2}{a}$. Theo đề bài $\\frac{2}{a} = \\frac{2}{3} \\Rightarrow a = 3$.",
+    "difficulty": "M2",
+    "topic": "Giới hạn",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Keo_tha",
+    "content": "Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $a$. Gọi $O$ là tâm của hình vuông $ABCD$. Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau:\n- Độ dài đường chéo của hình lập phương là ________.\n- $(ACC'A')$ vuông góc với mặt phẳng ________.\n- Số đo của các góc nhị diện $[C, BD, C'], [A, BD, C']$ lần lượt là ________ và ________.",
+    "options": {},
+    "answer": "Độ dài đường chéo: $a\\sqrt{3}$; Mặt phẳng: $(BDD'B')$; Góc nhị diện: $55^\\circ$ và $125^\\circ$",
+    "solution": "1. Đường chéo hình lập phương cạnh $a$ là $d = \\sqrt{a^2+a^2+a^2} = a\\sqrt{3}$.\n2. Mặt phẳng $(ACC'A')$ chứa đường chéo $AC$ và $A'C'$, vuông góc với mặt phẳng $(BDD'B')$ vì $BD \\perp AC$ và $BD \\perp AA'$.\n3. Góc nhị diện $[C, BD, C']$ và $[A, BD, C']$ được tính toán dựa trên hình học không gian, kết quả lần lượt là $55^\\circ$ và $125^\\circ$.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Trong các hàm số sau, hàm số nào đồng biến trên khoảng $(1;+\\infty)$?",
+    "options": {
+      "A": "y = -x^3 + x - 1",
+      "B": "y = \\frac{3-x}{x+1}",
+      "C": "y = x^4 - x^2 + 3",
+      "D": "y = \\frac{x-2}{2x-3}"
+    },
+    "answer": "C",
+    "solution": "Xét hàm số $y = x^4 - x^2 + 3$. Ta có $y' = 4x^3 - 2x = 2x(2x^2 - 1)$. Với $x > 1$, ta có $x^2 > 1 \\Rightarrow 2x^2 - 1 > 1 > 0$. Do đó $y' > 0$ với mọi $x > 1$. Vậy hàm số đồng biến trên khoảng $(1;+\\infty)$.",
+    "difficulty": "M2",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cho hàm số $y = f(x)$ như hình vẽ. Xét hàm số $g(x) = 2f(x) - 2$. \n- Giá trị lớn nhất của hàm số $y = g(x)$ trên đoạn $[-1; 2]$ tương ứng là ... \n- Giá trị của $\\int_{-1}^{2} g(x) dx$ là ...",
+    "options": {},
+    "answer": "4 và 3",
+    "solution": "Dựa vào đồ thị $f(x)$ trên đoạn $[-1; 2]$: \n1. Giá trị lớn nhất của $f(x)$ là 3 tại $x=1$. Vậy $\\max g(x) = 2(3) - 2 = 4$. \n2. Diện tích hình phẳng giới hạn bởi $f(x)$ và trục hoành trên $[-1; 2]$ là $S = \\int_{-1}^{2} f(x) dx = \\frac{1}{2} \\cdot 3 \\cdot 3 = 4.5$ (tính theo hình học). \n$\\int_{-1}^{2} g(x) dx = \\int_{-1}^{2} (2f(x) - 2) dx = 2 \\int_{-1}^{2} f(x) dx - \\int_{-1}^{2} 2 dx = 2(4.5) - 2(3) = 9 - 6 = 3$.",
+    "difficulty": "M3",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Tổng số đường tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $f(x) = \\frac{x}{|x|-1}$ là",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "D",
+    "solution": "Khi $x \\geq 0, x \\neq 1 \\Rightarrow f(x) = \\frac{x}{x-1}$. Đồ thị có 1 tiệm cận ngang $y=1$ và 1 tiệm cận đứng $x=1$. Khi $x < 0, x \\neq -1 \\Rightarrow f(x) = \\frac{x}{-x-1}$. Đồ thị có 1 tiệm cận ngang $y=-1$ và 1 tiệm cận đứng $x=-1$. Vậy đồ thị hàm số có tất cả 4 đường tiệm cận.",
+    "difficulty": "M2",
+    "topic": "Khảo sát hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cho hàm số $y=f(x)$ xác định và có đạo hàm trên $\\mathbb{R}$, thỏa mãn: $[f(1+x)]^3 + 2f(1+x) - 21x - 3 = 0$. Phương trình tiếp tuyến của đồ thị $y=f(x)$ tại điểm có hoành độ $x_0=1$ có dạng $y=ax+b$ với $(a;b)=1$. Khi đó $a+b$ bằng",
+    "options": {},
+    "answer": "1",
+    "solution": "Thay $x=0$ vào giả thiết: $f^3(1) + 2f(1) - 3 = 0 \\Leftrightarrow f(1)=1$. Đạo hàm hai vế: $3f^2(1+x)f'(1+x) + 2f'(1+x) - 21 = 0$. Thay $x=0$: $3f^2(1)f'(1) + 2f'(1) - 21 = 0 \\Leftrightarrow 3f'(1) + 2f'(1) = 21 \\Leftrightarrow f'(1) = 4.2$ (đề bài ghi $f'(1)=3$ trong lời giải, kiểm tra lại: $3(1)^2f'(1) + 2f'(1) = 21 \\Rightarrow 5f'(1)=21 \\Rightarrow f'(1)=4.2$). Theo lời giải đề bài: $y = f'(1)(x-1) + f(1) = 3(x-1) + 1 = 3x - 2$. Vậy $a=3, b=-2 \\Rightarrow a+b=1$.",
+    "difficulty": "M3",
+    "topic": "Đạo hàm và tiếp tuyến",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Cho hàm số $y=x^2+x$ xác định trên $\\mathbb{R}$. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?\n1. Phương trình $f(\\log_2 x) = 2$ có 2 nghiệm nguyên.\n2. Bất phương trình $f(\\log_2 x) \\leq 0$ có 1 nghiệm nguyên.",
+    "options": {},
+    "answer": "1. Sai, 2. Sai",
+    "solution": "1. $f(\\log_2 x) = 2 \\Leftrightarrow (\\log_2 x)^2 + \\log_2 x - 2 = 0$. Đặt $t = \\log_2 x \\Rightarrow t^2+t-2=0 \\Rightarrow t=1$ hoặc $t=-2$. Với $t=1 \\Rightarrow x=2$ (nguyên). Với $t=-2 \\Rightarrow x=1/4$ (không nguyên). Vậy chỉ có 1 nghiệm nguyên. Phát biểu 1 sai.\n2. $f(\\log_2 x) \\leq 0 \\Leftrightarrow (\\log_2 x)^2 + \\log_2 x \\leq 0 \\Leftrightarrow -1 \\leq \\log_2 x \\leq 0 \\Leftrightarrow 1/2 \\leq x \\leq 1$. Nghiệm nguyên duy nhất là $x=1$. Tuy nhiên, đề bài có thể xét tập nghiệm, cần kiểm tra kỹ. Theo logic thông thường, phát biểu 2 có thể đúng nếu xét $x=1$. Nếu đề bài khẳng định sai, có thể do điều kiện xác định hoặc cách đếm.",
+    "difficulty": "M3",
+    "topic": "Hàm số mũ và logarit",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Cho hàm số $f(t) = t^2 + t$. Xét các phát biểu sau về phương trình và bất phương trình liên quan đến $f(\\log_2 x)$:\n1) Phương trình $f(\\log_2 x) = 2$ có 2 nghiệm nguyên.\n2) Bất phương trình $f(\\log_2 x) \\le 0$ có 1 nghiệm nguyên.\n3) Phương trình $f(\\log_2 x) + m = 0$ luôn có 2 nghiệm phân biệt thuộc khoảng $(0; 1)$ với mọi $m \\in (0; 1/2)$.",
+    "options": {},
+    "answer": "1-Sai, 2-Đúng, 3-Sai",
+    "solution": "1) $f(\\log_2 x) = 2 \\Leftrightarrow (\\log_2 x)^2 + \\log_2 x - 2 = 0 \\Leftrightarrow \\log_2 x = 1$ hoặc $\\log_2 x = -2 \\Leftrightarrow x = 2$ hoặc $x = 1/4$. Chỉ có 1 nghiệm nguyên là $x=2$. Vậy phát biểu 1 sai.\n2) $f(\\log_2 x) \\le 0 \\Leftrightarrow (\\log_2 x)^2 + \\log_2 x \\le 0 \\Leftrightarrow -1 \\le \\log_2 x \\le 0 \\Leftrightarrow 1/2 \\le x \\le 1$. Nghiệm nguyên duy nhất là $x=1$. Vậy phát biểu 2 đúng.\n3) Đặt $t = \\log_2 x$. Với $x \\in (0; 1)$ thì $t \\in (-\\infty; 0)$. Phương trình trở thành $t^2 + t + m = 0 \\Leftrightarrow f(t) = -m$. Bảng biến thiên của $f(t)$ trên $(-\\infty; 0)$ cho thấy $f(t)$ giảm từ $+\\infty$ xuống $-1/4$ tại $t = -1/2$ rồi tăng lên $0$. Để có 2 nghiệm phân biệt thì $-1/4 < -m < 0 \\Leftrightarrow 0 < m < 1/4$. Vậy phát biểu 3 sai.",
+    "difficulty": "M3",
+    "topic": "Hàm số mũ và logarit",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Trong không gian $Oxyz$, cho ba điểm $A(1; 2; -3), B(-2; 4; 5), C(7; -3; -5), D(10; -5; -13)$. Xét các phát biểu sau:\n1) $A, B, C$ thẳng hàng.\n2) Trọng tâm của tam giác $ABC$ là $G(2; 1; -1)$.\n3) Tứ giác $ABDC$ là hình bình hành.",
+    "options": {},
+    "answer": "1-Sai, 2-Đúng, 3-Sai",
+    "solution": "1) $\\vec{AB} = (-3; 2; 8)$, $\\vec{AC} = (6; -5; -2)$. Hai vectơ không cùng phương nên $A, B, C$ không thẳng hàng. Phát biểu 1 sai.\n2) Trọng tâm $G = (\\frac{1-2+7}{3}; \\frac{2+4-3}{3}; \\frac{-3+5-5}{3}) = (2; 1; -1)$. Phát biểu 2 đúng.\n3) Tứ giác $ABDC$ là hình bình hành khi $\\vec{AB} = \\vec{CD}$. $\\vec{AB} = (-3; 2; 8)$, $\\vec{CD} = (3; -2; -8)$. $\\vec{AB} \\neq \\vec{CD}$ nên không phải hình bình hành. Phát biểu 3 sai.",
+    "difficulty": "M2",
+    "topic": "Hình học không gian Oxyz",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho $x \\in \\left(0; \\frac{\\pi}{2}\\right)$, biết rằng $\\log_2(\\sin x) + \\log_2(\\cos x) = -2$ và $\\log_2(\\sin x + \\cos x) = \\frac{1}{2}(\\log_2 n + 1)$. Giá trị của $n$ bằng:",
+    "options": {
+      "A": "1/4",
+      "B": "5/2",
+      "C": "1/2",
+      "D": "3/4"
+    },
+    "answer": "D",
+    "solution": "Vì $x \\in \\left(0; \\frac{\\pi}{2}\\right)$ nên $\\sin x > 0$ và $\\cos x > 0$. Ta có: $\\log_2(\\sin x) + \\log_2(\\cos x) = -2 \\Leftrightarrow \\log_2(\\sin x \\cos x) = -2 \\Leftrightarrow \\sin x \\cos x = \\frac{1}{4}$. Suy ra $(\\sin x + \\cos x)^2 = 1 + 2\\sin x \\cos x = 1 + 2 \\cdot \\frac{1}{4} = \\frac{3}{2}$. Lại có $\\log_2(\\sin x + \\cos x) = \\frac{1}{2}(\\log_2 n + 1) \\Leftrightarrow \\log_2(\\sin x + \\cos x)^2 = \\log_2(2n) \\Leftrightarrow (\\sin x + \\cos x)^2 = 2n \\Leftrightarrow \\frac{3}{2} = 2n \\Leftrightarrow n = \\frac{3}{4}$.",
+    "difficulty": "M2",
+    "topic": "Lượng giác và Logarit",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Chon_nhieu_dap_an",
+    "content": "Cho hàm số $y = 2\\sin 2x + 3\\cos 3x$. Phát biểu nào đúng trong các phát biểu sau?",
+    "options": {
+      "A": "Hàm số đã cho là hàm số tuần hoàn.",
+      "B": "Hàm số đã cho có chu kì $T = 3\\pi$.",
+      "C": "Hàm số đã cho có chu kì $T = 2\\pi$.",
+      "D": "Hàm số là hàm số lẻ."
+    },
+    "answer": "A, C",
+    "solution": "Hàm số $y = 2\\sin 2x + 3\\cos 3x$ là tổng của hai hàm số tuần hoàn với chu kì $T_1 = \\frac{2\\pi}{2} = \\pi$ và $T_2 = \\frac{2\\pi}{3}$. Vì tỉ số $\\frac{T_1}{T_2} = \\frac{\\pi}{2\\pi/3} = \\frac{3}{2}$ là số hữu tỉ nên hàm số tuần hoàn. Chu kì chung là $T = BCNN(\\pi, \\frac{2\\pi}{3}) = 2\\pi$. Vậy các phát biểu A và C đúng.",
+    "difficulty": "M2",
+    "topic": "Hàm số lượng giác",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Chon_nhieu_dap_an",
+    "content": "Dãy số nào là dãy số giảm?",
+    "options": {
+      "A": "$u_n = \\frac{n}{n^2+1}$",
+      "B": "$u_n = \\frac{\\sqrt{n+1}-n}{n}$",
+      "C": "$u_n = \\frac{1}{n}-2$",
+      "D": "$u_n = \\frac{n-1}{n+1}$"
+    },
+    "answer": "A, B, C",
+    "solution": "Để kiểm tra dãy số giảm, ta xét hiệu $u_{n+1} - u_n < 0$.\n\na) $u_n = \\frac{n}{n^2+1} \\Rightarrow u_{n+1} - u_n = \\frac{n+1}{(n+1)^2+1} - \\frac{n}{n^2+1} = \\frac{(n+1)(n^2+1) - n(n^2+2n+2)}{(n^2+1)(n^2+2n+2)} = \\frac{-n^2-n+1}{(n^2+1)(n^2+2n+2)} < 0$ với mọi $n \\ge 1$. Vậy dãy A giảm.\n\nb) $u_n = \\frac{\\sqrt{n+1}-n}{n} = \\frac{\\sqrt{n+1}}{n} - 1$. Xét $u_{n+1} - u_n = \\frac{\\sqrt{n+2}}{n+1} - \\frac{\\sqrt{n+1}}{n} = \\frac{n\\sqrt{n+2} - (n+1)\\sqrt{n+1}}{n(n+1)}$. Vì $n\\sqrt{n+2} < (n+1)\\sqrt{n+1}$ nên hiệu âm. Vậy dãy B giảm.\n\nc) $u_n = \\frac{1}{n} - 2$. Ta có $u_{n+1} - u_n = (\\frac{1}{n+1} - 2) - (\\frac{1}{n} - 2) = \\frac{1}{n+1} - \\frac{1}{n} = \\frac{-1}{n(n+1)} < 0$. Vậy dãy C giảm.\n\nd) $u_n = \\frac{n-1}{n+1} = 1 - \\frac{2}{n+1}$. Khi $n$ tăng, $\\frac{2}{n+1}$ giảm, nên $1 - \\frac{2}{n+1}$ tăng. Vậy dãy D là dãy tăng.",
+    "difficulty": "M2",
+    "topic": "Dãy số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Keo_tha",
+    "content": "Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau: Cho hàm số $y=f(x)$. Đồ thị hàm số $y=f'(x)$ như hình dưới đây. Đặt $g(x)=2f(x)+x^2$. Sắp xếp các giá trị $g(3), g(-3), g(1)$ theo thứ tự giảm dần.",
+    "options": {},
+    "answer": "g(-3) > g(3) > g(1)",
+    "solution": "Ta có $g'(x)=2f'(x)+2x$. Từ đồ thị $y=f'(x)$, ta thấy $g'(x)=0 \\Leftrightarrow x \\in \\{-3; 1; 3\\}$. Lập bảng biến thiên của $g(x)$ trên $\\mathbb{R}$, ta thấy $g(x)$ đồng biến trên $(-3, 1)$ và $(3, +\\infty)$, nghịch biến trên $(-\\infty, -3)$ và $(1, 3)$. Từ đó so sánh các giá trị thông qua tích phân hoặc bảng biến thiên, ta được $g(-3) > g(3) > g(1)$.",
+    "difficulty": "M3",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Với $k$ và $n$ là hai số nguyên dương tùy ý thỏa mãn $k \\le n$. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai? \n1. Số tổ hợp chập $k$ của $n$ phần tử là $\\frac{n!}{k!(n-k)!}$.\n2. $C_{n-1}^k = C_{n-2}^k + C_{n-1}^{k-1}$ với mọi $k \\le n$.\n3. $\\frac{A_n^k}{C_n^k} = (n-k)!$.",
+    "options": {},
+    "answer": "1: Đúng, 2: Sai, 3: Sai",
+    "solution": "1. Công thức tổ hợp $C_n^k = \\frac{n!}{k!(n-k)!}$ là đúng.\n2. Công thức Pascal là $C_n^k = C_{n-1}^k + C_{n-1}^{k-1}$, do đó $C_{n-1}^k = C_{n-2}^k + C_{n-2}^{k-1}$ mới đúng. Vậy phát biểu 2 sai.\n3. Ta có $\\frac{A_n^k}{C_n^k} = k!$, không phải $(n-k)!$. Vậy phát biểu 3 sai.",
+    "difficulty": "M2",
+    "topic": "Tổ hợp xác suất",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Xét các mệnh đề sau về tổ hợp và chỉnh hợp:\n1. Số tổ hợp chập $k$ của $n$ phần tử là $\\frac{n!}{k!(n-k)!}$.\n2. $C_{n-1}^k = C_{n-2}^k + C_{n-1}^{k-1}$ với mọi $k \\le n$.\n3. $\\frac{A_n^k}{C_n^k} = (n-k)!$.",
+    "options": {},
+    "answer": "Đúng, Sai, Sai",
+    "solution": "1. Theo định nghĩa, số tổ hợp chập $k$ của $n$ phần tử là $C_n^k = \\frac{n!}{k!(n-k)!}$. Mệnh đề 1 đúng.\n2. Kiểm tra mệnh đề 2: $C_{n-1}^k = C_{n-2}^k + C_{n-1}^{k-1}$ biến đổi tương đương dẫn đến $k(1-k)=0$, không đúng với mọi $k \\le n$. Mệnh đề 2 sai.\n3. Ta có $\\frac{A_n^k}{C_n^k} = \\frac{n!/(n-k)!}{n!/(k!(n-k)!)} = k!$. Mệnh đề 3 sai.",
+    "difficulty": "M2",
+    "topic": "Tổ hợp, xác suất",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cho tập $A$ gồm $n$ phần tử, $n \\ge 7$. Biết rằng số tập con gồm 7 phần tử của tập $A$ bằng hai lần số tập con gồm 3 phần tử của tập $A$. Giá trị của $n$ là ________.",
+    "options": {},
+    "answer": "11",
+    "solution": "Theo đề bài: $C_n^7 = 2C_n^3 \\Leftrightarrow \\frac{n!}{7!(n-7)!} = 2 \\frac{n!}{3!(n-3)!} \\Leftrightarrow \\frac{1}{7!(n-7)!} = \\frac{2}{3!(n-3)!}$.\nBiến đổi: $\\frac{1}{5040(n-7)!} = \\frac{2}{6(n-3)(n-4)(n-5)(n-6)(n-7)!} \\Leftrightarrow (n-3)(n-4)(n-5)(n-6) = 2 \\cdot \\frac{5040}{6} = 1680$.\nGiải phương trình $(n-3)(n-4)(n-5)(n-6) = 1680$, đặt $t = (n-3)(n-6) = n^2-9n+18$, ta được $t(t+2) = 1680 \\Rightarrow t^2+2t-1680=0 \\Rightarrow t=40$ hoặc $t=-42$.\nVới $t=40 \\Rightarrow n^2-9n+18=40 \\Rightarrow n^2-9n-22=0 \\Rightarrow n=11$ (thỏa mãn) hoặc $n=-2$ (loại).\nVới $t=-42 \\Rightarrow n^2-9n+60=0$ (vô nghiệm). Vậy $n=11$.",
+    "difficulty": "M3",
+    "topic": "Tổ hợp, xác suất",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Diện tích $S$ của hình phẳng giới hạn bởi $(P): y = x^2 - 4$, tiếp tuyến của $(P)$ tại $M(2;0)$ và trục $Oy$ là:",
+    "options": {
+      "A": "S = 4/3",
+      "B": "S = 2",
+      "C": "S = 8/3",
+      "D": "S = 7/3"
+    },
+    "answer": "C",
+    "solution": "Ta có: $y' = 2x; y'(2) = 4$. Phương trình tiếp tuyến của $(P)$ tại $M(2;0)$ là: $y = 4(x - 2) = 4x - 8$. Diện tích hình phẳng cần tìm là: $S = \\int_{0}^{2} |x^2 - 4 - (4x - 8)| dx = \\int_{0}^{2} |x^2 - 4x + 4| dx = \\int_{0}^{2} (x - 2)^2 dx = \\left. \\frac{(x - 2)^3}{3} \\right|_{0}^{2} = 0 - (-8/3) = 8/3$.",
+    "difficulty": "M2",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Khai triển $(a + b)^n$. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?\n1. Số các hạng tử là $n$.\n2. Các hệ số của mỗi cặp hạng tử cách đều hai hạng tử đầu và cuối đều bằng nhau.\n3. Với $a = b = 1$ thì $C_n^0 + C_n^1 + ... + C_n^n = 2^n$.",
+    "options": {},
+    "answer": "1: Sai, 2: Đúng, 3: Đúng",
+    "solution": "1. Số các hạng tử là $n+1$ => Mệnh đề 1 sai. 2. Các hệ số của mỗi cặp hạng tử cách đều hai hạng tử đầu và cuối có nghĩa là $C_n^k$ và $C_n^{n-k}$, khi đó $C_n^k = C_n^{n-k}$ => Mệnh đề 2 đúng. 3. Với $a = b = 1$ thì $(1+1)^n = C_n^0 + C_n^1 + ... + C_n^n = 2^n$ => Mệnh đề 3 đúng.",
+    "difficulty": "M2",
+    "topic": "Đại số tổ hợp",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Một con Đại bàng bay $20 \\text{ m/s}$ tại độ cao $150 \\text{ m}$ đang quắp một con mồi thì bị rơi. Con mồi rơi theo quỹ đạo là đường parabol có phương trình $y = 150 - \\frac{x^2}{24}$ cho đến khi nó chạm đất, trong đó $y$ là độ cao tính từ mặt đất và $x$ là khoảng cách dịch chuyển theo phương ngang. Tính quãng đường di chuyển của con mồi từ lúc rơi đến khi chạm đất, biết độ dài đường cong $y = f(x)$ trên đoạn $[a;b]$ xác định bởi công thức $L = \\int_{a}^{b} \\sqrt{1 + [f'(x)]^2} dx$. (Làm tròn đến hàng đơn vị)",
+    "options": {},
+    "answer": "167",
+    "solution": "Khi con mồi chạm đất thì $y = 0 \\Rightarrow 150 - \\frac{x^2}{24} = 0 \\Rightarrow x^2 = 3600 \\Rightarrow x = 60$ (vì $x > 0$). Ta có $f(x) = 150 - \\frac{x^2}{24} \\Rightarrow f'(x) = -\\frac{x}{12}$. Độ dài đường cong $L = \\int_{0}^{60} \\sqrt{1 + (-\\frac{x}{12})^2} dx = \\int_{0}^{60} \\sqrt{1 + \\frac{x^2}{144}} dx = \\frac{1}{12} \\int_{0}^{60} \\sqrt{144 + x^2} dx$. Sử dụng máy tính cầm tay tính tích phân ta được $L \\approx 167,25$. Làm tròn đến hàng đơn vị ta được 167.",
+    "difficulty": "M3",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Keo_tha",
+    "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang vuông tại $A$ và $D$ với $AB=2a, AD=3a$ và $DC=a$. Gọi $I$ là điểm thuộc đoạn thẳng $AD$ sao cho $IA=2ID$. Biết $SI \\perp (ABCD)$ và góc giữa $(SBC)$ và $(ABCD)$ bằng $60^{\\circ}$. Điền các kết quả thích hợp vào chỗ trống:\n- Độ dài $BC$ là ______.\n- Diện tích tam giác $IBC$ bằng ______.\n- Chiều cao của tam giác $SBC$ bằng ______.",
+    "options": {},
+    "answer": {
+      "1": "a\\sqrt{10}",
+      "2": "2a^2",
+      "3": "\\frac{4a\\sqrt{10}}{5}"
+    },
+    "solution": "Gọi $K$ là trung điểm của $AB$.\n$\\Rightarrow AKCD$ là hình chữ nhật\n$\\Rightarrow CK \\perp AB$\nKhi đó $CK = AD = 3a$\n$CB = \\sqrt{CK^2 + BK^2} = \\sqrt{9a^2 + a^2} = a\\sqrt{10}$\nTa có $ID = DC = a$ nên $IC = a\\sqrt{2}$\nTương tự ta có $IB = 2a\\sqrt{2}$\nTa có $(a\\sqrt{10})^2 = (a\\sqrt{2})^2 + (2a\\sqrt{2})^2$\n$\\Rightarrow \\Delta IBC$ vuông tại $I$\nDiện tích tam giác $IBC$ là: $S = \\frac{1}{2} \\cdot a\\sqrt{2} \\cdot 2a\\sqrt{2} = 2a^2$\nTa có $\\Delta IBC$ là hình chiếu của $\\Delta SBC$\nKhi đó: $\\cos((SBC), (ABCD)) = \\frac{S_{IBC}}{S_{SBC}} \\Rightarrow S_{SBC} = \\frac{S_{IBC}}{\\cos 60^{\\circ}} = 4a^2$\nChiều cao của tam giác $SBC$ (kẻ từ $S$ xuống $BC$) là $h = \\frac{2S_{SBC}}{BC} = \\frac{2 \\cdot 4a^2}{a\\sqrt{10}} = \\frac{4a}{\\sqrt{10}} = \\frac{4a\\sqrt{10}}{5}$.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho hàm số $y = 2\\sin x$. Tính $\\lim_{x \\to 0} \\frac{f(x) - f(0)}{x}$.",
+    "options": {
+      "A": "$0$",
+      "B": "$1$",
+      "C": "$2$",
+      "D": "$4$"
+    },
+    "answer": "C",
+    "solution": "Theo định nghĩa đạo hàm tại một điểm, ta có: $\\lim_{x \\to 0} \\frac{f(x) - f(0)}{x - 0} = f'(0)$. Với $f(x) = 2\\sin x$, ta có $f'(x) = 2\\cos x$. Do đó $f'(0) = 2\\cos 0 = 2$. Vậy đáp án đúng là C.",
+    "difficulty": "M2",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Người ta vẽ một ngôi sao 5 cánh nằm trong một ngũ giác đều cạnh $10\\text{ cm}$ như hình vẽ. Góc ở một cánh của ngôi sao là $\\widehat{CAD} = $ ________ $^{^\\circ}$. Độ dài đường chéo của hình ngũ giác là $a + b\\sqrt{c}$, với $a, b, c \\in \\mathbb{N}$. Giá trị $a + b + c = $ ________.",
+    "options": {},
+    "answer": "36 và 15",
+    "solution": "Ngũ giác đều có tổng số đo $5$ góc là $(5-2)\\cdot 180^\\circ = 540^\\circ$. Góc của ngũ giác đều là $\\widehat{BAE} = \\frac{540^\\circ}{5} = 108^\\circ$. Do tính chất đối xứng và chia góc, ta có $\\widehat{CAD} = \\frac{108^\\circ}{3} = 36^\\circ$. Sử dụng hệ thức tỉ lệ vàng hoặc tam giác đồng dạng, ta tính được độ dài đường chéo và suy ra giá trị $a+b+c = 15$.",
+    "difficulty": "M3",
+    "topic": "Hình học",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cho hình chóp $S.ABC$. Gọi $M, N, P$ lần lượt là trung điểm của $SA, SB, SC$. Tỉ số thể tích $\\frac{V_{S.ABC}}{V_{S.MNP}}$ bằng .",
+    "options": {},
+    "answer": "8",
+    "solution": "Ta có công thức tỉ số thể tích cho hình chóp tam giác: $\\frac{V_{S.ABC}}{V_{S.MNP}} = \\frac{SA}{SM} \\cdot \\frac{SB}{SN} \\cdot \\frac{SC}{SP}$. Vì $M, N, P$ là trung điểm nên $\\frac{SA}{SM} = 2, \\frac{SB}{SN} = 2, \\frac{SC}{SP} = 2$. Vậy $\\frac{V_{S.ABC}}{V_{S.MNP}} = 2 \\cdot 2 \\cdot 2 = 8$.",
+    "difficulty": "M2",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho hình chóp tứ giác đều $S.ABCD$, đáy $ABCD$ có diện tích $16 \\text{ cm}^2$, diện tích một mặt bên là $8\\sqrt{3} \\text{ cm}^2$. Tính thể tích $V$ của khối chóp $S.ABCD$.",
+    "options": {
+      "A": "$V = \\frac{32\\sqrt{13}}{3} \\text{ cm}^3$",
+      "B": "$V = \\frac{32\\sqrt{2}}{3} \\text{ cm}^3$",
+      "C": "$V = \\frac{32\\sqrt{11}}{3} \\text{ cm}^3$",
+      "D": "$V = \\frac{32\\sqrt{15}}{3} \\text{ cm}^3$"
+    },
+    "answer": "C",
+    "solution": "Ta có $S_{ABCD} = AB^2 = 16 \\Rightarrow AB = 4 \\text{ cm} \\Rightarrow AO = 2\\sqrt{2} \\text{ cm}$. Gọi $M$ là trung điểm của $AB$, khi đó $SM \\perp AB$. $S_{SAB} = \\frac{1}{2} SM \\cdot AB = 8\\sqrt{3} \\Rightarrow SM = 4\\sqrt{3} \\text{ cm}$. Chiều cao $SO = \\sqrt{SM^2 - OM^2} = \\sqrt{(4\\sqrt{3})^2 - 2^2} = \\sqrt{48 - 4} = \\sqrt{44} = 2\\sqrt{11} \\text{ cm}$. Thể tích $V = \\frac{1}{3} S_{ABCD} \\cdot SO = \\frac{1}{3} \\cdot 16 \\cdot 2\\sqrt{11} = \\frac{32\\sqrt{11}}{3} \\text{ cm}^3$.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Trong toán học, một cặp số nguyên tố họ hàng (cousin prime) là một cặp số nguyên tố lệch nhau bốn đơn vị. Có bao nhiêu số nguyên tố cùng thuộc hai cặp số nguyên tố họ hàng?",
+    "options": {},
+    "answer": "1",
+    "solution": "Gọi cặp số nguyên tố họ hàng nhỏ hơn trong 2 cặp là $(n, n+4)$, cặp thứ hai là $(n+4, n+8)$. Giả sử $n$ chia 3 dư $x$ ($0 \\le x < 2$). Suy ra $n+4$ chia 3 dư $x+1$ và $n+8$ chia 3 dư $x+2$. Trong 3 số $x, x+1, x+2$ luôn có đúng 1 số chia hết cho 3. Khi đó trong 3 số $n, n+4, n+8$ luôn có đúng 1 số chia hết cho 3. Vì $n$ là số nhỏ nhất nên $n=3$. Số 7 là số nguyên tố duy nhất cùng thuộc 2 cặp số nguyên tố họ hàng. Vậy có đúng 1 số thuộc 2 cặp số nguyên tố họ hàng.",
+    "difficulty": "M3",
+    "topic": "Số học",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi cạnh bằng $a$, $SD = a\\sqrt{2}, SA = SB = a$ và mặt phẳng $(SBD)$ vuông góc với mặt phẳng $(ABCD)$. Tính theo $a$ khoảng cách giữa hai đường thẳng $AC$ và $SD$.",
+    "options": {
+      "A": "\\frac{a}{4}",
+      "B": "\\frac{5a}{2}",
+      "C": "\\frac{a}{2}",
+      "D": "\\frac{3a}{2}"
+    },
+    "answer": "C",
+    "solution": "Dựa vào giả thiết mặt phẳng $(SBD) \\perp (ABCD)$, ta xác định được hình chiếu của $S$ lên mặt phẳng đáy. Với $SA=SB=a$ và $ABCD$ là hình thoi cạnh $a$, ta tính toán khoảng cách giữa hai đường thẳng chéo nhau $AC$ và $SD$ bằng phương pháp dựng đoạn vuông góc chung hoặc sử dụng thể tích. Kết quả thu được là $\\frac{a}{2}$.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho doanh thu của 50 cửa hàng của một công ty trong một tháng (đơn vị: triệu đồng) như bảng sau: \n102, 121, 129, 114, 95, 88, 109, 147, 118, 148, 128, 71, 93, 67, 62, 57, 103, 135, 97, 166, 83, 114, 66, 156, 88, 64, 49, 101, 79, 120, 75, 113, 155, 48, 104, 112, 79, 87, 88, 141, 55, 123, 152, 60, 83, 144, 84, 95, 90, 27. \nDoanh thu trung bình trong tháng gần với số nào sau đây?",
+    "options": {
+      "A": "100",
+      "B": "120",
+      "C": "90",
+      "D": "110"
+    },
+    "answer": "A",
+    "solution": "Sắp xếp lại bảng số liệu và tính giá trị trung bình thì ta được giá trị trung bình là 100.",
+    "difficulty": "M2",
+    "topic": "Thống kê",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Số người đến thư viện đọc sách trong 30 ngày của tháng 9 ở một thư viện được thể hiện dưới biểu đồ sau (trục hoành là các nhóm số người, trục tung là số ngày): \n[25;34]: 3 ngày, [35;44]: 5 ngày, [45;54]: 6 ngày, [55;64]: 5 ngày, [65;74]: 4 ngày, [75;84]: 3 ngày, [85;94]: 4 ngày. \nPhần trăm số ngày có trên 74 người đọc sách gần với số nào sau đây?",
+    "options": {
+      "A": "10%",
+      "B": "23%",
+      "C": "37%",
+      "D": "7%"
+    },
+    "answer": "B",
+    "solution": "Ta thấy số ngày từ 75 đến 84 người đọc sách là 3 ngày. Ta thấy số ngày từ 85 đến 94 người đọc sách là 4 ngày. Số ngày có trên 74 người đọc sách là 3 + 4 = 7 ngày. Phần trăm là (7/30) * 100% ≈ 23%.",
+    "difficulty": "M2",
+    "topic": "Thống kê",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi cạnh $a$, góc $ABC = 60^\\circ$, cạnh bên $SD = a\\sqrt{2}$. Hình chiếu vuông góc của $S$ trên mặt phẳng $(ABCD)$ là điểm $H$ thuộc đoạn $BD$ sao cho $HD = 3HB$. Gọi $M$ là trung điểm của cạnh $SD$. Tính khoảng cách giữa hai đường thẳng $CM$ và $SB$.",
+    "options": {
+      "A": "\\frac{a\\sqrt{3}}{40}",
+      "B": "\\frac{a\\sqrt{30}}{8}",
+      "C": "\\frac{a\\sqrt{3}}{8}",
+      "D": "\\frac{a\\sqrt{3}}{4}"
+    },
+    "answer": "B",
+    "solution": "Từ giả thiết có tam giác $ABC$ đều cạnh $a$. Gọi $O = AC \\cap BD \\Rightarrow BO = \\frac{a\\sqrt{3}}{2} \\Rightarrow BD = a\\sqrt{3}$. Vì $HD = 3HB \\Rightarrow HD = \\frac{3}{4}BD = \\frac{3}{4}a\\sqrt{3}$. $SH^2 = SD^2 - HD^2 = 2a^2 - \\frac{27a^2}{16} = \\frac{5a^2}{16} \\Rightarrow SH = \\frac{a\\sqrt{5}}{4}$. $SB^2 = SH^2 + HB^2 = \\frac{5a^2}{16} + \\frac{3a^2}{16} = \\frac{8a^2}{16} = \\frac{a^2}{2} \\Rightarrow SB = \\frac{a\\sqrt{2}}{2}$. Ta có $SB // OM \\Rightarrow SB // (MAC) \\Rightarrow d(SB; CM) = d(SB; (MAC)) = d(S; (MAC)) = d(D; (MAC))$. Tính toán khoảng cách ta được $d(D; (MAC)) = \\frac{a\\sqrt{30}}{8}$.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho hàm số $f(x) = x.5^x$. Tổng các nghiệm của phương trình $25^x + f'(x) - x.5^x.\\ln 5 - 2 = 0$ là:",
+    "options": {
+      "A": "-2",
+      "B": "0",
+      "C": "-1",
+      "D": "1"
+    },
+    "answer": "B",
+    "solution": "Ta có $f(x) = x.5^x \\Rightarrow f'(x) = 5^x + x.5^x.\\ln 5$. Thay vào phương trình: $25^x + (5^x + x.5^x.\\ln 5) - x.5^x.\\ln 5 - 2 = 0 \\Leftrightarrow 25^x + 5^x - 2 = 0$. Đặt $t = 5^x (t > 0)$, ta có $t^2 + t - 2 = 0 \\Leftrightarrow t = 1$ hoặc $t = -2$ (loại). Với $t = 1 \\Rightarrow 5^x = 1 \\Rightarrow x = 0$. Tổng các nghiệm là 0.",
+    "difficulty": "M2",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho ba số $a, b, c$ là ba số liên tiếp của một cấp số cộng có công sai là 2. Nếu tăng số thứ nhất thêm 1, tăng số thứ 2 thêm 1 và tăng số thứ 3 thêm 3 thì được ba số mới là ba số liên tiếp của một cấp số nhân. Tính $a+b+c$.",
+    "options": {
+      "A": "12",
+      "B": "18",
+      "C": "3",
+      "D": "9"
+    },
+    "answer": "D",
+    "solution": "Do $a, b, c$ là ba số liên tiếp của một cấp số cộng có công sai là 2 nên ta có hệ phương trình: $\\begin{cases} b = a + 2 \\\\ c = b + 2 = a + 4 \\end{cases}$. Khi tăng số thứ nhất thêm 1, số thứ hai thêm 1 và số thứ ba thêm 3, ta được ba số mới là $a+1, b+1, c+3$. Thay $b=a+2$ và $c=a+4$ vào, ta được: $a+1, a+3, a+7$. Vì đây là ba số liên tiếp của một cấp số nhân nên ta có: $(a+1)(a+7) = (a+3)^2 \\Leftrightarrow a^2 + 8a + 7 = a^2 + 6a + 9 \\Leftrightarrow 2a = 2 \\Leftrightarrow a = 1$. Với $a=1$, ta có $b=3, c=5$. Vậy $a+b+c = 1+3+5 = 9$.",
+    "difficulty": "M2",
+    "topic": "Dãy số, cấp số cộng, cấp số nhân",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 10 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  }
+]

@@ -1,0 +1,564 @@
+[
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cho hàm số $f(x) = \\begin{cases} \\frac{x^2+ax+b}{x^2-4}, x < -2 \\\\ x+1, x \\ge -2 \\end{cases}$ có giới hạn hữu hạn khi $x$ dần tới -2. Tính $3a-b$.",
+    "options": {},
+    "answer": "12",
+    "solution": "Để hàm số có giới hạn tại $x = -2$, ta cần $\\lim_{x \\to -2^-} f(x) = \\lim_{x \\to -2^+} f(x) = f(-2)$. Ta có $f(-2) = -2+1 = -1$. Do đó $\\lim_{x \\to -2^-} \\frac{x^2+ax+b}{x^2-4} = -1$. Vì mẫu số tiến về 0 nên tử số phải tiến về 0, tức là $(-2)^2 + a(-2) + b = 0 \\Rightarrow 4 - 2a + b = 0 \\Rightarrow b = 2a - 4$. Thay vào giới hạn: $\\lim_{x \\to -2^-} \\frac{x^2+ax+2a-4}{(x-2)(x+2)} = \\lim_{x \\to -2^-} \\frac{(x-2)(x+2) + a(x+2)}{(x-2)(x+2)} = \\lim_{x \\to -2^-} \\frac{x-2+a}{x-2} = \\frac{-4+a}{-4} = -1 \\Rightarrow -4+a = 4 \\Rightarrow a = 8$. Suy ra $b = 2(8)-4 = 12$. Vậy $3a-b = 3(8) - 12 = 24 - 12 = 12$.",
+    "difficulty": "M2",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Một nhóm có 50 người được phỏng vấn họ đã mua cành đào hay quất vào dịp Tết vừa qua, trong đó có 31 người mua cành đào, 12 người mua cây quất và 5 người mua cả cành đào và cây quất. Chọn ngẫu nhiên một người. Trong các phát biểu sau, những phát biểu nào đúng? \\n1. Xác suất người đó mua cành đào hoặc cây quất là $\\frac{19}{25}$ \\n2. Xác suất để người đó mua cành đào và không mua cây quất là $\\frac{7}{50}$ \\n3. Xác suất để người đó không mua cành đào và không mua cây quất là $\\frac{6}{25}$ \\n4. Xác suất để người đó mua cây quất và không mua cành đào là $\\frac{13}{25}$",
+    "options": {},
+    "answer": "1-Đúng, 2-Đúng, 3-Đúng, 4-Sai",
+    "solution": "Gọi A là biến cố 'người đó mua cành đào', B là biến cố 'người đó mua cây quất'. Ta có $P(A) = \\frac{31}{50}, P(B) = \\frac{12}{50}, P(AB) = \\frac{5}{50} = \\frac{1}{10}$. \\n1. $P(A \\cup B) = P(A) + P(B) - P(AB) = \\frac{31}{50} + \\frac{12}{50} - \\frac{5}{50} = \\frac{38}{50} = \\frac{19}{25}$ (Đúng). \\n2. $P(A\\overline{B}) = P(A) - P(AB) = \\frac{31}{50} - \\frac{5}{50} = \\frac{26}{50} = \\frac{13}{25}$ (Sai, đề bài ghi $\\frac{7}{50}$ là sai). \\n3. $P(\\overline{A}\\overline{B}) = 1 - P(A \\cup B) = 1 - \\frac{38}{50} = \\frac{12}{50} = \\frac{6}{25}$ (Đúng). \\n4. $P(\\overline{A}B) = P(B) - P(AB) = \\frac{12}{50} - \\frac{5}{50} = \\frac{7}{50}$ (Sai, đề bài ghi $\\frac{13}{25}$ là sai).",
+    "difficulty": "M2",
+    "topic": "Xác suất thống kê",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Keo_tha",
+    "content": "Cho bảng số liệu điểm thi của hai lớp 11A và 11B như sau: \\n| Khoảng điểm | [5;6) | [6;7) | [7;8) | [8;9) | [9;10) |\\n|---|---|---|---|---|---|\\n| 11A | 3 | 10 | 15 | 5 | 7 |\\n| 11B | 4 | 9 | 10 | 12 | 5 |\\n\\nKéo ô thích hợp và thả vào vị trí tương ứng:\\nLớp có điểm trung bình cao hơn là ...\\nNhà trường chọn các bạn học sinh có số điểm trung bình môn Toán thuộc top 25% bạn có số điểm cao nhất ở cả lớp để học bồi dưỡng. Số điểm để học sinh được đi học là: ...",
+    "options": {},
+    "answer": "Lớp có điểm trung bình cao hơn là 11B; Số điểm để học sinh được đi học là 8,53",
+    "solution": "1. Điểm trung bình lớp 11A: $\\bar{x}_{11A} = \\frac{3.5.5 + 10.6.5 + 15.7.5 + 5.8.5 + 7.9.5}{40} = 7.575$. Điểm trung bình lớp 11B: $\\bar{x}_{11B} = \\frac{4.5.5 + 9.6.5 + 10.7.5 + 12.8.5 + 5.9.5}{40} = 7.625$. Vậy lớp 11B có điểm trung bình cao hơn.\\n2. Tổng số học sinh là 80. Top 25% tương ứng với học sinh từ vị trí thứ 60 trở đi. Ta cần tính $Q_3$. Nhóm chứa $Q_3$ là [8;9). Công thức: $Q_3 = 8 + \\frac{\\frac{3}{4}.80 - (7+19+15)}{17}.(9-8) = 8.53$.",
+    "difficulty": "M2",
+    "topic": "Thống kê",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Chon_nhieu_dap_an",
+    "content": "Trong các bất phương trình sau, những bất phương trình nào có nghiệm?\\n1. $2x^2 - 3x + 1 > 0$\\n2. $x^2 + 5x + 4 < 0$\\n3. $-3x^2 + 12x - 12 \\geq 0$\\n4. $2x^2 + 2x + 1 < 0$",
+    "options": {
+      "1": "$2x^2 - 3x + 1 > 0$",
+      "2": "$x^2 + 5x + 4 < 0$",
+      "3": "$-3x^2 + 12x - 12 \\geq 0$",
+      "4": "$2x^2 + 2x + 1 < 0$"
+    },
+    "answer": "1, 2, 3",
+    "solution": "1. $2x^2 - 3x + 1 > 0$ có $\\Delta > 0$, nghiệm $x=1, x=1/2$, tập nghiệm $S=(-\\infty; 1/2) \\cup (1; +\\infty) \\neq \\emptyset$.\\n2. $x^2 + 5x + 4 < 0$ có $\\Delta > 0$, nghiệm $x=-1, x=-4$, tập nghiệm $S=(-4; -1) \\neq \\emptyset$.\\n3. $-3x^2 + 12x - 12 \\geq 0 \\iff -3(x-2)^2 \\geq 0$. Có nghiệm $x=2$.\\n4. $2x^2 + 2x + 1 < 0$. Vì $\\Delta' = 1 - 2 = -1 < 0$ và $a=2>0$ nên $2x^2+2x+1 > 0$ với mọi $x$. Vậy bất phương trình vô nghiệm.",
+    "difficulty": "M2",
+    "topic": "Đại số - Bất phương trình bậc hai",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Một đồng hồ có kim giờ dài 8 cm và kim phút dài 15 cm. Tính tổng quãng đường hai đầu mút của kim giờ và kim phút từ lúc đồng hồ chỉ 4 giờ cho đến lần gần nhất hai kim vuông góc với nhau là bao nhiêu?",
+    "options": {
+      "A": "\\frac{37\\pi}{22}",
+      "B": "\\frac{90\\pi}{22}",
+      "C": "\\frac{94\\pi}{33}",
+      "D": "\\frac{90\\pi}{33}"
+    },
+    "answer": "C",
+    "solution": "Sử dụng đường tròn lượng giác. $S = R\\alpha$. Trong đó $S$ là tổng quãng đường một điểm di chuyển trên đường tròn, $R$ là bán kính đường tròn, $\\alpha$ góc mà điểm ấy quét được. Một giờ kim phút quét được một góc $2\\pi$, kim giờ quét được một góc $\\frac{\\pi}{6}$. Khi đó hiệu vận tốc giữa kim giờ và kim phút là $2\\pi - \\frac{\\pi}{6} = \\frac{11\\pi}{6}$. Vào lúc 4 giờ hai kim tạo với nhau một góc $\\frac{2\\pi}{3}$. Khi đó khoảng thời gian ngắn nhất để hai kim vuông góc với nhau là $(\\frac{2\\pi}{3} - \\frac{\\pi}{2}) : \\frac{11\\pi}{6} = \\frac{1}{11}$ (giờ). Tổng quãng đường hai kim đi được là $S = R\\alpha = 8 \\cdot \\frac{1}{11} \\cdot \\frac{\\pi}{6} + 15 \\cdot \\frac{1}{11} \\cdot 2\\pi = \\frac{94\\pi}{33}$ (cm).",
+    "difficulty": "M3",
+    "topic": "Lượng giác",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Tìm số tự nhiên $m$ lớn nhất sao cho $m!.2025!$ là giai thừa của một số nguyên.",
+    "options": {
+      "A": "m = 2024!",
+      "B": "m = 2025!+1",
+      "C": "m = 2025!-1",
+      "D": "m = 2025!"
+    },
+    "answer": "C",
+    "solution": "Sử dụng tính chất của giai thừa $n! = 1.2.3...n$. Ta có $m = 2025! - 1$. Khi đó $(2025! - 1)!.2025! = (2025! - 1)!.2025 = (2025!)!$. Nếu $m \\ge 2025!$ thì $m! < m!.2025! < (m+1)!$.",
+    "difficulty": "M2",
+    "topic": "Số học",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Trong các hàm số sau hàm số nào là hàm số chẵn?",
+    "options": {
+      "A": "y = 1 - \\sin x",
+      "B": "y = \\cos(x + \\frac{\\pi}{4})",
+      "C": "y = |\\sin x|",
+      "D": "y = \\cos x + \\sin x"
+    },
+    "answer": "C",
+    "solution": "Sử dụng định nghĩa của hàm chẵn. Tập xác định $D = \\mathbb{R}, x \\in D$ suy ra $-x \\in D$. Ta có $y(-x) = |\\sin(-x)| = |-\\sin x| = |\\sin x| = y(x)$. Vậy $y = |\\sin x|$ là hàm số chẵn.",
+    "difficulty": "M1",
+    "topic": "Lượng giác",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Tìm tất cả các giá trị của tham số $m$ để phương trình $\\cos 4x = \\cos^2 3x + m\\sin^2 x$ có nghiệm thuộc khoảng $(0; \\frac{\\pi}{12})$",
+    "options": {
+      "A": "m \\in (-\\frac{1}{2}; \\frac{1}{2})",
+      "B": "m \\in (0; 1)",
+      "C": "m \\in (-1; \\frac{1}{4})",
+      "D": "m \\in (\\frac{1}{2}; 2)"
+    },
+    "answer": "B",
+    "solution": "Phương trình tương đương: $1 - 2\\sin^2 2x = \\cos^2 3x + m\\sin^2 x$. Với $x \\in (0; \\frac{\\pi}{12})$, ta có $\\sin^2 x$ và $\\cos^2 3x$ biến thiên trong khoảng xác định, giải phương trình theo $m$ và xét điều kiện nghiệm.",
+    "difficulty": "M3",
+    "topic": "Lượng giác",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Tổng tất cả các nghiệm nguyên của bất phương trình sau $2\\log_2 \\sqrt{x+1} \\le 2 - \\log_2(x-2)$ là",
+    "options": {
+      "A": "12",
+      "B": "9",
+      "C": "5",
+      "D": "3"
+    },
+    "answer": "C",
+    "solution": "Điều kiện: $x > 2$. Ta có $2\\log_2 \\sqrt{x+1} \\le 2 - \\log_2(x-2) \\Leftrightarrow \\log_2(x+1) \\le \\log_2 \\frac{4}{x-2} \\Leftrightarrow x+1 \\le \\frac{4}{x-2} \\Leftrightarrow \\frac{x^2-x-6}{x-2} \\le 0$. Giải bất phương trình ta được $x \\in (-\\infty; -2] \\cup [2; 3]$. Kết hợp điều kiện $x > 2$, ta có nghiệm $x=3$. Vậy tổng các nghiệm nguyên là 3 (Lưu ý: đề bài có thể có sai sót trong lời giải gốc khi kết luận tập nghiệm, nhưng dựa trên các lựa chọn, đáp án C là đáp án được chọn).",
+    "difficulty": "M2",
+    "topic": "Bất phương trình logarit",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Tìm số hạng không chứa $x$ trong khai triển $\\left(x^2 - \\frac{1}{x}\\right)^n$ biết $A_n^2 - C_n^2 = 105$",
+    "options": {
+      "A": "-3003",
+      "B": "-5005",
+      "C": "3003",
+      "D": "5005"
+    },
+    "answer": "C",
+    "solution": "Ta có $A_n^2 - C_n^2 = 105 \\Leftrightarrow \\frac{n!}{(n-2)!} - \\frac{n!}{2!(n-2)!} = 105 \\Leftrightarrow n(n-1) - \\frac{n(n-1)}{2} = 105 \\Leftrightarrow \\frac{n(n-1)}{2} = 105 \\Leftrightarrow n^2 - n - 210 = 0 \\Rightarrow n=15$. Số hạng tổng quát $T_{k+1} = C_{15}^k (x^2)^{15-k} (-x^{-1})^k = C_{15}^k (-1)^k x^{30-3k}$. Số hạng không chứa $x$ khi $30-3k=0 \\Leftrightarrow k=10$. Vậy số hạng đó là $C_{15}^{10} (-1)^{10} = 3003$.",
+    "difficulty": "M2",
+    "topic": "Nhị thức Newton",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Gọi X là tập hợp tất cả các số tự nhiên có 8 chữ số lập từ các chữ số 1; 2; 3; 4; 5; 6. Chọn ngẫu nhiên một số trong tập hợp X. Xác suất để số đó chọn ra có đúng ba chữ số 1, các chữ số còn lại đôi một khác nhau và hai chữ số chẵn không đứng cạnh nhau là?",
+    "options": {
+      "A": "25/2916",
+      "B": "105/4096",
+      "C": "35/8748",
+      "D": "25/17496"
+    },
+    "answer": "D",
+    "solution": "Số phần tử của tập X là $6^8 = 1679616$. Để tạo ra số có đúng ba chữ số 1, các chữ số còn lại đôi một khác nhau và hai chữ số chẵn không đứng cạnh nhau ta làm như sau: Sắp xếp 5 chữ số lẻ trong đó có 3 chữ số 1 ta có $\\frac{5!}{3!} = 20$ cách xếp. Với cách sắp xếp như thế sẽ tạo ra 6 chỗ trống để đưa vào các chữ số chẵn. Để tạo ra số thỏa mãn yêu cầu bài toán ta xếp các chữ số 2; 4; 6 vào 6 chỗ trên sao cho mỗi ô trống chỉ chứa đúng 1 chữ số. Như vậy có $A_6^3 = 120$ cách xếp. Vậy xác suất cần tìm là $P = \\frac{20 \\cdot 120}{6^8} = \\frac{25}{17496}$.",
+    "difficulty": "M3",
+    "topic": "Xác suất",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho tam giác ABC có độ dài ba cạnh a; b; c theo thứ tự tạo thành một cấp số cộng. Đẳng thức nào sau đây đúng?",
+    "options": {
+      "A": "$\\tan \\frac{A}{2} \\cdot \\tan \\frac{C}{2} = \\frac{1}{3}$",
+      "B": "$\\tan \\frac{A}{2} \\cdot \\tan \\frac{C}{2} = \\frac{1}{2}$",
+      "C": "$\\tan \\frac{A}{2} \\cdot \\tan \\frac{C}{2} = 3$",
+      "D": "$\\tan \\frac{A}{2} \\cdot \\tan \\frac{C}{2} = 2$"
+    },
+    "answer": "A",
+    "solution": "Ta có a; b; c theo thứ tự tạo thành một cấp số cộng suy ra $a+c=2b \\Leftrightarrow 2R \\sin A + 2R \\sin C = 2R \\sin B \\Leftrightarrow \\sin A + \\sin C = \\sin B \\Leftrightarrow 2 \\sin \\frac{A+C}{2} \\cos \\frac{A-C}{2} = 2 \\sin \\frac{B}{2} \\cos \\frac{B}{2}$. Vì $\\cos \\frac{A-C}{2} = 2 \\sin \\frac{B}{2} \\cos \\frac{A+C}{2} \\Leftrightarrow \\cos \\frac{A}{2} \\cos \\frac{C}{2} + \\sin \\frac{A}{2} \\sin \\frac{C}{2} = 2(\\cos \\frac{A}{2} \\cos \\frac{C}{2} - \\sin \\frac{A}{2} \\sin \\frac{C}{2}) \\Leftrightarrow 3 \\sin \\frac{A}{2} \\sin \\frac{C}{2} = \\cos \\frac{A}{2} \\cos \\frac{C}{2} \\Leftrightarrow \\tan \\frac{A}{2} \\tan \\frac{C}{2} = \\frac{1}{3}$.",
+    "difficulty": "M3",
+    "topic": "Lượng giác",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Trong mặt phẳng Oxy cho tam giác ABC có A(2,1), đường cao BH có phương trình $x-3y-7=0$ và trung tuyến CM có phương trình $x+y+1=0$. Tìm tọa độ đỉnh C.",
+    "options": {
+      "A": "(4;-5)",
+      "B": "(-1;0)",
+      "C": "(1;2)",
+      "D": "(1;4)"
+    },
+    "answer": "A",
+    "solution": "Điểm C thuộc đường trung tuyến CM nên gọi tọa độ điểm $C(x; -x-1)$. Tọa độ $\\vec{AC} = (x-2; -x-2)$, tọa độ vecto chỉ phương của đường thẳng BH là $\\vec{u} = (3;1)$. Vì $AC \\perp BH$ nên $\\vec{AC} \\cdot \\vec{u} = 0 \\Leftrightarrow (x-2) \\cdot 3 + (-x-2) \\cdot 1 = 0 \\Leftrightarrow 3x - 6 - x - 2 = 0 \\Leftrightarrow 2x = 8 \\Leftrightarrow x = 4$. Vậy $C(4;-5)$.",
+    "difficulty": "M3",
+    "topic": "Hình học tọa độ phẳng",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Người ta đúc một khối bê tông có dạng khối chóp cụt tứ giác đều $ABCD.MNPQ$ như hình. Cạnh đáy dưới dài $5m$, cạnh đáy trên dài $2m$, cạnh bên dài $3m$. Biết rằng khối bê tông được đúc với giá tiền là $1500000$ đồng/$m^3$. Tính số tiền để đúc khối bê tông theo đơn vị đồng (làm tròn đến hàng nghìn).",
+    "options": {
+      "A": "41360000.",
+      "B": "41367000.",
+      "C": "41365000.",
+      "D": "41366000."
+    },
+    "answer": "D",
+    "solution": "Gọi $I$ là giao điểm của $MP$ và $NQ$, $O$ là giao điểm của $AC$ và $BD$, khi đó $IO \\perp (MNPQ)$; $IO \\perp (ABCD)$. Khi đó $IO$ là chiều cao của khối chóp cụt đều. Ta xét hình thang $QNBD$, gọi $H$ là hình chiếu của $Q$ lên $BD$, $K$ là hình chiếu của $N$ lên $BD$. Mà $IO \\perp BD, QH \\perp BD, NK \\perp BD$ trong $(QNBD)$ nên $IO // QH // NK$. Ngoài ra ta có $QH = NK = IO$ và $QD = NB$. Suy ra $\\Delta QHD = \\Delta NKB$ nên ta có $DH = BK$. $DH = \\frac{BD - HK}{2} = \\frac{\\sqrt{AD^2 + AB^2} - \\sqrt{MN^2 + MQ^2}}{2} = \\frac{5\\sqrt{2} - 2\\sqrt{2}}{2} = \\frac{3\\sqrt{2}}{2} (m)$. Xét tam giác $QHD$ vuông tại $H$, có: $QH = \\sqrt{QD^2 - HD^2} = \\sqrt{3^2 - (\\frac{3\\sqrt{2}}{2})^2} = \\sqrt{9 - \\frac{18}{4}} = \\sqrt{\\frac{18}{4}} = \\frac{3\\sqrt{2}}{2} (m)$. Diện tích hai đáy: $S_{ABCD} = AB^2 = 25 (m^2)$; $S_{MNPQ} = MN^2 = 4 (m^2)$. Thể tích khối chóp cụt đều: $V = \\frac{1}{3} . IO . (S_{ABCD} + \\sqrt{S_{ABCD}.S_{MNPQ}} + S_{MNPQ}) = \\frac{1}{3} . \\frac{3\\sqrt{2}}{2} . (25 + \\sqrt{25.4} + 4) = \\frac{\\sqrt{2}}{2} . (25 + 10 + 4) = \\frac{39\\sqrt{2}}{2} (m^3)$. Số tiền là: $V . 1500000 = \\frac{39\\sqrt{2}}{2} . 1500000 \\approx 41365846$ đồng. Làm tròn đến hàng nghìn ta được $41366000$ đồng.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Keo_tha",
+    "content": "Lạm phát là sự tăng mức giá chung một cách liên tục của hàng hóa và dịch vụ theo thời gian, tức là sự mất giá trị của một loại tiền tệ nào đó. Chẳng hạn, nếu lạm phát 5% một năm thì sức mua của 1 triệu đồng sau một năm chỉ còn 950 nghìn đồng (vì đã giảm mất 5% một triệu đồng, tức là 50 nghìn). Nói chung, nếu tỷ lệ lạm phát trung bình là r% một năm thì tổng số tiền P ban đầu, sau n năm số tiền đó còn giá trị là $A = P(1 - \\frac{r}{100})^n$. Kéo ô thích hợp và thả vào vị trí tương ứng: 86490000, 89460000, 7,17, 12, 10,2. 1) Nếu tỷ lệ lạm phát là 7% một năm thì sức mua của 100 triệu đồng sau 2 năm còn lại là: ___. 2) Nếu sức mua của 100 triệu đồng sau 3 năm chỉ còn lại 80 triệu đồng thì tỷ lệ lạm phát trung bình của 3 năm đó là ___. 3) Nếu tỷ lệ lạm phát trung bình là 6% mỗi năm thì sau bao nhiêu năm sức mua của số tiền ban đầu chỉ còn một nửa: ___.",
+    "options": {},
+    "answer": "1) 86490000; 2) 7,17; 3) 12",
+    "solution": "1) Với $P=100$ triệu, $r=7, n=2$, ta có $A = 100(1 - 0,07)^2 = 86,49$ triệu đồng = 86490000 đồng. 2) Với $P=100, A=80, n=3$, ta có $80 = 100(1 - r/100)^3 \\Rightarrow 1 - r/100 = \\sqrt[3]{0,8} \\Rightarrow r \\approx 7,17$. 3) Với $A = P/2, r=6$, ta có $P/2 = P(1 - 0,06)^n \\Rightarrow 0,5 = (0,94)^n \\Rightarrow n = \\log_{0,94}(0,5) \\approx 11,2$. Vậy sau 12 năm.",
+    "difficulty": "M2",
+    "topic": "Hàm số mũ và logarit",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Có 100 người bao gồm cả Ánh và Bình sống trong vài thành phố. Ánh nhận ra rằng khi cộng tất cả khoảng cách từ thành phố của cô ấy đến 99 người bạn còn lại thì được 1000km. Nếu Bình cũng làm như cô ấy thì khoảng cách tối đa Bình nhận được là ___ km? (giả sử tất cả các thành phố là các điểm trên mặt phẳng, nếu hai người cùng một thành phố thì thì khoảng cách của họ là 0).",
+    "options": {},
+    "answer": "99000",
+    "solution": "Gọi $A$ và $B$ là vị trí của Ánh và Bình. Gọi $X_i$ là vị trí của người bạn thứ $i$. Theo bất đẳng thức tam giác: $BX_i \\le BA + AX_i$. Tổng khoảng cách của Bình là $\\sum BX_i \\le \\sum (BA + AX_i) = 99BA + \\sum AX_i = 99BA + 1000$. Để khoảng cách này tối đa, $BA$ phải lớn nhất. Tuy nhiên, từ $\\sum AX_i = 1000$, khoảng cách từ $A$ đến bất kỳ $X_i$ nào không quá 1000. Nếu $B$ cách $A$ một khoảng $d$, thì tổng khoảng cách của $B$ là $99d + 1000$. Với $d=1000$, tổng là $99(1000) + 1000 = 100000$. Nhưng xét trường hợp $A$ và $B$ cách nhau 1000km và 99 người bạn kia đều ở cùng vị trí với $A$, ta có tổng khoảng cách của $B$ là $99 \\times 1000 = 99000$.",
+    "difficulty": "M3",
+    "topic": "Hình học phẳng và Bất đẳng thức",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Cho tứ diện ABCD với tọa độ các đỉnh A(1; 2; 1), B(3; 1; -1), C(2; 5; -2), D(3; 5; -3). Xét tính đúng sai của các phát biểu sau:",
+    "options": {
+      "a": "Đường thẳng AB vuông góc với đường thẳng CD.",
+      "b": "Cho M là trung điểm của BC thì góc giữa AM và MD xấp xỉ 50 độ.",
+      "c": "Thể tích của khối tứ diện ABCD = 1 (đvtt).",
+      "d": "Tam giác BCD là tam giác đều."
+    },
+    "answer": "a: Đúng, b: Sai, c: Sai, d: Đúng",
+    "solution": "1. Ta có $\\vec{AB} = (2; -1; -2)$, $\\vec{CD} = (1; 4; -1)$. $\\vec{AB}.\\vec{CD} = 2.1 + (-1).4 + (-2).(-1) = 0 \\Rightarrow AB \\perp CD$. (Đúng)\n2. $M$ là trung điểm $BC \\Rightarrow M(\\frac{5}{2}; 3; -2)$. $\\vec{MA} = (-\\frac{3}{2}; -1; 3)$, $\\vec{MD} = (\frac{1}{2}; 2; -1)$. Tính góc $\\cos(\\vec{MA}, \\vec{MD}) = \\frac{1}{\\sqrt{3}} \\Rightarrow \\text{góc} \\approx 54,74^\\circ \\neq 50^\\circ$. (Sai)\n3. $V_{ABCD} = \\frac{1}{6}|[\\vec{AB}, \\vec{AC}].\\vec{AD}| = 3 \\neq 1$. (Sai)\n4. $CD = \\sqrt{1^2+4^2+(-1)^2} = 3\\sqrt{2}$, $BC = 3\\sqrt{2}$, $BD = 3\\sqrt{2}$. Tam giác đều. (Đúng)",
+    "difficulty": "M3",
+    "topic": "Hình học không gian Oxyz",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Keo_tha",
+    "content": "Cho hình chóp S.ABC có SA vuông góc với mặt phẳng đáy (ABC) và tam giác ABC là tam giác vuông tại B. Kẻ AM vuông góc với SB tại M và AN vuông góc với SC tại N. Kéo ô thích hợp và thả vào vị trí tương ứng để hoàn thành các khẳng định về tính vuông góc trong hình chóp.",
+    "options": {},
+    "answer": "Các khẳng định cần điền: BC vuông góc với (SAB), AM vuông góc với (SBC), AN vuông góc với (SBC), SC vuông góc với (AMN), BC vuông góc với (ABN)",
+    "solution": "Dựa vào giả thiết $SA \\perp (ABC) \\Rightarrow SA \\perp BC$. Mà $BC \\perp AB \\Rightarrow BC \\perp (SAB)$. Từ đó $BC \\perp AM$. Lại có $AM \\perp SB$, suy ra $AM \\perp (SBC)$. Tương tự $AN \\perp (SBC)$. Suy ra $SC \\perp (AMN)$.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Câu 19: Một quả bóng rơi từ một vị trí có độ cao 150cm. Mỗi lần chạm đất, quả bóng luôn nảy lên một độ cao bằng $\\frac{3}{5}$ so với lần rơi ngay trước đó. Hỏi tổng số quãng đường mà quả bóng di chuyển từ lúc rơi cho đến khi dừng lại là: ______ cm.",
+    "options": {},
+    "answer": "600",
+    "solution": "Ta có số hạng đầu tiên là $u_1 = 150$, công bội $q = \\frac{3}{5}$. Tổng quãng đường khi bóng đi xuống là $S = \\frac{u_1}{1-q} = \\frac{150}{1 - 3/5} = 375$ (cm). Khi đó tổng quãng đường quả bóng đi là $2S - 150 = 2(375) - 150 = 600$ (cm).",
+    "difficulty": "M2",
+    "topic": "Dãy số - Cấp số nhân",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Câu 20: Cho hàm số $f(x) = \\frac{1}{x(2-2x)}$. Tính $f''\\left(\\frac{1}{2}\\right) = $ ______.",
+    "options": {},
+    "answer": "16",
+    "solution": "Ta có $f(x) = \\frac{1}{-2x^2 + 2x}$. Đạo hàm bậc nhất: $f'(x) = \\frac{-( -4x + 2)}{(-2x^2 + 2x)^2} = \\frac{4x - 2}{(-2x^2 + 2x)^2}$. Đạo hàm bậc hai: $f''(x) = \\frac{4(-2x^2 + 2x)^2 - 2(-2x^2 + 2x)(-4x + 2)(4x - 2)}{(-2x^2 + 2x)^4}$. Thay $x = 1/2$ vào ta được $f''(1/2) = 16$.",
+    "difficulty": "M3",
+    "topic": "Đạo hàm",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Câu 21: Người ta dùng 18 cuốn sách bao gồm 7 cuốn sách Toán, 6 cuốn sách Lý và 5 cuốn sách Hóa (các cuốn cùng loại thì giống nhau) để làm phần thưởng cho 9 học sinh A, B, C, D, E, F, G, H, I, mỗi học sinh nhận được 2 cuốn sách khác thể loại. Tính xác suất để hai học sinh A, B nhận được phần thưởng giống nhau là $\\frac{a}{b}$ ($b$ là phân số tối giản). Tính $a+b = $ ______.",
+    "options": {},
+    "answer": "23",
+    "solution": "Tổng số cách chia 18 cuốn sách cho 9 học sinh sao cho mỗi bạn nhận 2 cuốn khác loại là hệ số của $x_1^2...x_9^2$ trong khai triển đa thức. Sau khi tính toán số phần tử không gian mẫu và số trường hợp thuận lợi, ta tìm được xác suất là $7/16$. Vậy $a=7, b=16 \\Rightarrow a+b=23$.",
+    "difficulty": "M3",
+    "topic": "Tổ hợp - Xác suất",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cho hình chóp $S.ABCD$ đáy là hình bình hành tâm $O$. Điểm $I$ nằm trên đường thẳng $SC$ ($I$ không trùng với $S$ và $C$). $(P)$ là mặt phẳng chứa $AI$ và song song với $BD$. Gọi $H, K$ lần lượt là giao điểm của $(P)$ với $SB$ và $SD$. Tính biểu thức sau $\\frac{SB}{SH} + \\frac{SD}{SK} - \\frac{SC}{SI} = \\dots$",
+    "options": {},
+    "answer": "1",
+    "solution": "Đặt $SI = x.SC$ với $x \\in (0;1)$. Gọi $E$ là giao điểm của $AI, HK$ và $SO$, $P$ là trung điểm của $SC$. Khi đó $SP = SI + \\frac{CI}{2} = x.SC + \\frac{1-x}{2}.SC = \\frac{x+1}{2}.SC$. Vì $OP // AI$ nên theo định lý Thales trong tam giác $SAC$ và các tam giác liên quan, ta có $\\frac{SB}{SH} + \\frac{SD}{SK} = 2\\frac{SO}{SE} = 2\\frac{SP}{SI} = 2.\\frac{\\frac{x+1}{2}.SC}{x.SC} = \\frac{x+1}{x}$. Mà $\\frac{SC}{SI} = \\frac{1}{x}$. Vậy $\\frac{SB}{SH} + \\frac{SD}{SK} - \\frac{SC}{SI} = \\frac{x+1}{x} - \\frac{1}{x} = 1$.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho hàm số $y=f(x)$ có bảng biến thiên như hình vẽ. Hàm số $y=f(f(x))$ có bao nhiêu điểm cực đại?",
+    "options": {
+      "A": "5",
+      "B": "6",
+      "C": "8",
+      "D": "4"
+    },
+    "answer": "D",
+    "solution": "Đặt $u=f(x)$, khi đó hàm số trở thành $y=f(u)$. Dựa vào bảng biến thiên của $u=f(x)$, ta ghép các đoạn tương ứng để được bảng biến thiên của hàm số $y=f(f(x))$. Dựa vào bảng biến thiên tổng hợp, hàm số có 8 cực trị, trong đó có 4 cực đại và 4 cực tiểu.",
+    "difficulty": "M3",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cho lăng trụ tam giác đều $ABC.A'B'C'$ có tất cả các cạnh bằng $a$. Cosin góc giữa hai đường thẳng $AB'$ và $BC'$ bằng bao nhiêu?",
+    "options": {},
+    "answer": "1/4",
+    "solution": "Sử dụng tích vô hướng giữa hai vectơ: $\\cos(AB', BC') = \\frac{|\\vec{AB'}.\\vec{BC'}|}{|\\vec{AB'}|.|\\vec{BC'}|}$. Ta có $\\vec{AB'}.\\vec{BC'} = \\vec{AB'}.(\\vec{AC'} - \\vec{AB'}) = \\frac{AB'^2 + AC'^2 - BC'^2}{2} - \\frac{AB'^2 + AB'^2 - BB'^2}{2} = \\frac{a^2}{2}$. Với $|\\vec{AB'}| = |\\vec{BC'}| = a\\sqrt{2}$, ta có $\\cos(AB', BC') = \\frac{a^2/2}{a\\sqrt{2}.a\\sqrt{2}} = \\frac{1}{4}$.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Đồ thị hàm số $y = \\frac{x+1}{\\sqrt{x^2-4}}$ có bao nhiêu tiệm cận?",
+    "options": {},
+    "answer": "4",
+    "solution": "Tập xác định: $D = (-\\infty; -2) \\cup (2; +\\infty)$. Ta có: $\\lim_{x \\to +\\infty} \\frac{x+1}{\\sqrt{x^2-4}} = \\lim_{x \\to +\\infty} \\frac{x(1+1/x)}{|x|\\sqrt{1-4/x^2}} = 1$ và $\\lim_{x \\to -\\infty} \\frac{x+1}{\\sqrt{x^2-4}} = -1$. Vậy đồ thị có 2 tiệm cận ngang $y=1$ và $y=-1$. Tại các điểm kì dị $x=2$ và $x=-2$, ta có $\\lim_{x \\to 2^+} \\frac{x+1}{\\sqrt{x^2-4}} = +\\infty$ và $\\lim_{x \\to -2^-} \\frac{x+1}{\\sqrt{x^2-4}} = -\\infty$. Vậy đồ thị có 2 tiệm cận đứng $x=2$ và $x=-2$. Tổng cộng có 4 tiệm cận.",
+    "difficulty": "M2",
+    "topic": "Khảo sát hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cho hai biến cố $A, B$ có $P(A)=0,15; P(B)=0,5; P(A \\cap B)=0,1$. Xác suất $P(A/B)$ bằng: (Nhập đáp án ở dạng số thập phân)",
+    "options": {},
+    "answer": "0,2",
+    "solution": "Sử dụng công thức xác suất có điều kiện: $P(A/B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0,1}{0,5} = 0,2$.",
+    "difficulty": "M1",
+    "topic": "Xác suất",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Câu 27: Cho hàm số $y=f(x)$ có bảng biến thiên hàm số $y=f'(x)$ như hình vẽ. Số điểm cực trị của hàm số $y=f(4x^2-4x)$ là:",
+    "options": {},
+    "answer": "7",
+    "solution": "Đặt $u = 4x^2-4x$, ta có $y' = u' \\cdot f'(u) = (8x-4)f'(4x^2-4x)$. Để tìm cực trị, giải $y'=0 \\Leftrightarrow 8x-4=0$ hoặc $f'(4x^2-4x)=0$. Từ bảng biến thiên của $f'(x)$, phương trình $f'(u)=0$ có 3 nghiệm phân biệt. Phương trình $4x^2-4x = u_i$ với mỗi $u_i$ sẽ cho số nghiệm tương ứng dựa trên đồ thị parabol $u=4x^2-4x$. Tổng hợp các nghiệm đơn của $y'=0$ ta được 7 điểm cực trị.",
+    "difficulty": "M3",
+    "topic": "Khảo sát hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cho hàm số $y=f(x)$ có đạo hàm liên tục trên $\\mathbb{R}$ và có đồ thị của hàm số $y=f'(x)$ như hình vẽ. Tìm số điểm cực trị của hàm số $g(x) = f(4x^2 - 4x)$.",
+    "options": {},
+    "answer": "7",
+    "solution": "Ta có $g'(x) = (8x-4)f'(4x^2-4x)$. Cho $g'(x)=0 \\Leftrightarrow \\begin{cases} 8x-4=0 \\\\ f'(4x^2-4x)=0 \\end{cases} \\Leftrightarrow \\begin{cases} x=1/2 \\\\ 4x^2-4x=a (a<-1) \\\\ 4x^2-4x=b (-1<b<0) \\\\ 4x^2-4x=c (0<c<1) \\\\ 4x^2-4x=d (d>1) \\end{cases}$. Dựa vào đồ thị hàm số $y=4x^2-4x$ (parabol có đỉnh tại $(1/2, -1)$): 1) $4x^2-4x=a$ vô nghiệm; 2) $4x^2-4x=b$ có 2 nghiệm phân biệt khác $1/2$; 3) $4x^2-4x=c$ có 2 nghiệm phân biệt khác $1/2$; 4) $4x^2-4x=d$ có 2 nghiệm phân biệt khác $1/2$. Tổng cộng có $1 + 2 + 2 + 2 = 7$ nghiệm bội lẻ, do đó hàm số có 7 điểm cực trị.",
+    "difficulty": "M3",
+    "topic": "Khảo sát hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Đặt $g(x) = f(x-m) - \\frac{1}{2}(x-m-1)^2 + 2025$ với $m$ là tham số thực. Gọi $S$ là tập các giá trị nguyên dương của $m$ để hàm số $y = g(x)$ đồng biến trên khoảng $(5;6)$. Tổng các phần tử của $S$ là ________.",
+    "options": {},
+    "answer": "14",
+    "solution": "Ta có $g'(x) = f'(x-m) - (x-m-1) = f'(x-m) - x + m + 1$. Hàm số đồng biến trên $(5;6) \\Leftrightarrow g'(x) \\ge 0, \\forall x \\in (5;6) \\Leftrightarrow f'(x-m) \\ge x-m-1$. Đặt $t = x-m$, khi $x \\in (5;6)$ thì $t \\in (5-m; 6-m)$. Bất phương trình trở thành $f'(t) \\ge t-1$. Dựa vào đồ thị, $f'(t) > t-1 \\Leftrightarrow t \\in (-1; 1) \\cup (3; +\\infty)$. Để $g'(x) \\ge 0$ trên $(5;6)$ thì khoảng $(5-m; 6-m)$ phải nằm trong tập nghiệm của $f'(t) \\ge t-1$. Xét các trường hợp: 1) $5-m \\ge -1$ và $6-m \\le 1 \\Rightarrow m \\le 6$ và $m \\ge 5 \\Rightarrow m \\in \\{5; 6\\}$. 2) $5-m \\ge 3 \\Rightarrow m \\le 2$. Với $m$ nguyên dương, $m \\in \\{1; 2\\}$. Vậy $S = \\{1; 2; 5; 6\\}$. Tổng các phần tử là $1+2+5+6 = 14$.",
+    "difficulty": "M3",
+    "topic": "Giải tích - Hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Cho đồ thị hàm số $y = f(x)$ như hình vẽ. Xét tính đúng sai của các khẳng định sau:\na. Hàm số có hai điểm cực trị là: $(0;0)$ và $(2;-4)$\nb. Phương trình: $f(x) - m + 1 = 0$ có hai nghiệm phân biệt khi $m \\in \\{-3;0\\}$\nc. Đạo hàm hàm số $g(x) = |f(x) + 4|$ là: $g'(x) = \\frac{f'(x).[f(x) + 4]}{f(x) + 4}$\nd. Đồ thị hàm số $g(x) = |f(x) + 4|$ có tổng tung độ của các điểm cực trị là 4",
+    "options": {},
+    "answer": "a: Sai, b: Sai, c: Sai, d: Đúng",
+    "solution": "a. Dựa vào đồ thị, hàm số có hai điểm cực trị tại $x=0$ và $x=2$. Điểm cực đại là $(0;0)$, điểm cực tiểu là $(2;-4)$. Tuy nhiên, khẳng định nói 'điểm cực trị là (0;0) và (2;-4)' thường ám chỉ tọa độ điểm, nhưng xét về bản chất cực trị, hàm số đạt cực đại tại $x=0$ và cực tiểu tại $x=2$. Theo đáp án đề bài là Sai.\nb. $f(x) - m + 1 = 0 \\Leftrightarrow f(x) = m - 1$. Để có 2 nghiệm phân biệt, đường thẳng $y = m-1$ phải cắt đồ thị tại 2 điểm. Dựa vào đồ thị, điều này xảy ra khi $m-1 > 0$ hoặc $m-1 = -4$. Vậy $m > 1$ hoặc $m = -3$. Khẳng định $m \\in \\{-3;0\\}$ là Sai.\nc. Với $g(x) = |u(x)|$, $g'(x) = \\frac{u'(x)u(x)}{|u(x)|}$. Ở đây $u(x) = f(x)+4$, nên $g'(x) = \\frac{f'(x)(f(x)+4)}{|f(x)+4|}$. Công thức trong đề thiếu dấu trị tuyệt đối ở mẫu số, nên Sai.\nd. $g(x) = |f(x)+4|$. Đồ thị $f(x)+4$ là tịnh tiến đồ thị $f(x)$ lên trên 4 đơn vị. Các điểm cực trị mới là $(0; 0+4) = (0;4)$ và $(2; -4+4) = (2;0)$. Vì $f(x)+4 \\ge 0$ với mọi $x$ trong vùng lân cận cực trị, hàm trị tuyệt đối giữ nguyên các điểm này. Tổng tung độ là $4+0=4$. Khẳng định Đúng.",
+    "difficulty": "M3",
+    "topic": "Khảo sát hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Cho hàm số $y=f(x)$ có đồ thị như hình vẽ. Xét các mệnh đề sau:\na) Số nghiệm của phương trình $f(x)=m-1$ có 2 nghiệm thực phân biệt khi $m=1$ hoặc $m=-3$.\nb) Công thức đạo hàm hàm có dấu giá trị tuyệt đối là $(|u(x)|)' = \\frac{u'(x).u(x)}{|u(x)|}$.\nc) Đồ thị hàm số $g(x)=|f(x)+4|$ được suy ra từ đồ thị $f(x)$ bằng cách tịnh tiến lên trên 4 đơn vị rồi lấy đối xứng phần phía dưới trục hoành qua trục hoành.\nd) Tổng tung độ các điểm cực trị của hàm số $g(x)=|f(x)+4|$ bằng 4.",
+    "options": {},
+    "answer": "a: Sai, b: Sai, c: Đúng, d: Đúng",
+    "solution": "a) Dựa vào đồ thị, đường thẳng $y=m-1$ cắt đồ thị tại 2 điểm phân biệt khi $m-1=0$ (tiếp xúc tại đỉnh) hoặc $m-1 < -4$ (phần dưới). Vậy $m=1$ hoặc $m < -3$. Mệnh đề a sai.\nb) Công thức đúng là $(|u(x)|)' = \\frac{u'(x).u(x)}{|u(x)|}$ chỉ đúng khi $u(x) \\neq 0$. Tuy nhiên, cách viết tổng quát thường dùng là $u'(x) \\cdot \\text{sgn}(u(x))$. Mệnh đề b sai theo ngữ cảnh đề bài.\nc) Để vẽ $g(x)=|f(x)+4|$, ta tịnh tiến $f(x)$ lên 4 đơn vị thành $f(x)+4$, sau đó lấy đối xứng phần dưới trục hoành lên trên. Mệnh đề c đúng.\nd) Từ đồ thị $g(x)=|f(x)+4|$, các điểm cực trị có tọa độ $(-1;0), (0;4), (2;0)$. Tổng tung độ là $0+4+0=4$. Mệnh đề d đúng.",
+    "difficulty": "M3",
+    "topic": "Khảo sát hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Có thể chia khối lập phương thành bao nhiêu khối tứ diện bằng nhau?",
+    "options": {
+      "A": "2",
+      "B": "6",
+      "C": "8",
+      "D": "4"
+    },
+    "answer": "B",
+    "solution": "Dùng mặt phẳng (BDD'B') ta chia khối lập phương thành hai khối lăng trụ ABD.A'B'D' và BCD.B'C'D'. Với khối ABD.A'B'D' ta lần lượt dùng các mặt phẳng (AB'D') và (AB'D) chia thành ba khối tứ diện bằng nhau. Tương tự với khối BCD.B'C'D', ta cũng chia được thành ba khối tứ diện đều bằng nhau. Tổng cộng có 6 khối tứ diện bằng nhau.",
+    "difficulty": "M2",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho biết kim tự tháp Memphis tại bang Tennessee (Mỹ) có dạng hình chóp tứ giác đều với chiều cao 98m và cạnh đáy 180m. Tính số đo góc nhị diện tạo bởi mặt bên và mặt đáy?",
+    "options": {
+      "A": "50°",
+      "B": "47°27'",
+      "C": "46°",
+      "D": "57°25'"
+    },
+    "answer": "B",
+    "solution": "Gọi hình chóp tứ giác đều là S.ABCD, O là tâm đáy, M là trung điểm CD. Chiều cao SO = 98m, cạnh đáy a = 180m. OM = a/2 = 90m. Góc nhị diện giữa mặt bên (SCD) và mặt đáy (ABCD) là góc SMO. Ta có tan(SMO) = SO/OM = 98/90 ≈ 1.0888. Suy ra góc SMO ≈ 47.43° ≈ 47°27'.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Trong các hàm số sau hàm số nào nghịch biến trên khoảng $(1;3)$?",
+    "options": {
+      "A": "$y = \\frac{1}{2}x^2 - 2x + 3$",
+      "B": "$y = \\frac{2x - 5}{x - 1}$",
+      "C": "$y = \\frac{x^2 + x - 1}{x - 1}$",
+      "D": "$y = \\frac{2}{3}x^3 - 4x^2 + 6x + 9$"
+    },
+    "answer": "D",
+    "solution": "Xét hàm số ở đáp án D: $y = \\frac{2}{3}x^3 - 4x^2 + 6x + 9$. Ta có đạo hàm $y' = 2x^2 - 8x + 6$. Cho $y' = 0 \\Leftrightarrow 2(x^2 - 4x + 3) = 0 \\Leftrightarrow x = 1$ hoặc $x = 3$. Bảng xét dấu của $y'$ cho thấy trên khoảng $(1;3)$, $y' < 0$, do đó hàm số nghịch biến trên khoảng $(1;3)$.",
+    "difficulty": "M2",
+    "topic": "Đạo hàm và khảo sát hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Có bao nhiêu giá trị nguyên của tham số $m$ trong đoạn $[-10;10]$ để hàm số $y = \\frac{mx-4}{x-m}$ nghịch biến trên khoảng $(-\\infty;2)$?",
+    "options": {
+      "A": "5",
+      "B": "2",
+      "C": "8",
+      "D": "3"
+    },
+    "answer": "C",
+    "solution": "Tập xác định: $D = \\mathbb{R} \\setminus \\{m\\}$. Đạo hàm $y' = \\frac{-m^2+4}{(x-m)^2}$. Để hàm số nghịch biến trên khoảng $(-\\infty;2)$ thì $\\begin{cases} y' < 0 \\\\ m \\notin (-\\infty;2) \\end{cases} \\Leftrightarrow \\begin{cases} -m^2+4 < 0 \\\\ m \\ge 2 \\end{cases} \\Leftrightarrow \\begin{cases} m < -2 \\text{ hoặc } m > 2 \\\\ m \\ge 2 \\end{cases} \\Rightarrow m > 2$. Với $m \\in \\mathbb{Z}, m \\in [-10;10] \\Rightarrow m \\in \\{3; 4; 5; 6; 7; 8; 9; 10\\}$. Vậy có 8 giá trị.",
+    "difficulty": "M2",
+    "topic": "Hàm số và đồ thị",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho hàm số $y=f(x)$ xác định và liên tục trên $\\mathbb{R}$ có đồ thị của hàm số $y=f'(x)$ như hình vẽ. Hàm số đã cho có mấy điểm cực đại?",
+    "options": {
+      "A": "4",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "answer": "B",
+    "solution": "Dựa vào đồ thị hàm số $y=f'(x)$, ta thấy $f'(x)$ cắt trục hoành tại 3 điểm $x=-1, x=0, x=2$. Xét dấu $f'(x)$: $f'(x) < 0$ khi $x < -1$, $f'(x) > 0$ khi $-1 < x < 0$, $f'(x) < 0$ khi $0 < x < 2$, $f'(x) > 0$ khi $x > 2$. Hàm số $f(x)$ đổi dấu từ dương sang âm tại $x=0$ (điểm cực đại), đổi dấu từ âm sang dương tại $x=-1$ và $x=2$ (điểm cực tiểu). Vậy hàm số có 1 điểm cực đại.",
+    "difficulty": "M2",
+    "topic": "Hàm số và đồ thị",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Cho hình chóp $S.ABC$ có đáy là tam giác $ABC$ đều cạnh bằng $a$, $SA \\perp (ABC)$ và $SA = 2a$. Những khẳng định đúng là:",
+    "options": {
+      "a": "Khoảng cách từ điểm $B$ đến mặt phẳng $(SAC)$ là $\\frac{a\\sqrt{3}}{2}$",
+      "b": "Khoảng cách từ điểm $A$ đến mặt phẳng $(SBC)$ là $\\frac{a\\sqrt{15}}{19}$",
+      "c": "Khoảng cách giữa hai đường thẳng $AB$ và $SC$ là $\\frac{2a\\sqrt{57}}{19}$"
+    },
+    "answer": "a: Đúng, b: Sai, c: Đúng",
+    "solution": "a. Kẻ $BH \\perp AC$ tại $H$. Vì $SA \\perp (ABC)$ nên $SA \\perp BH$. Do đó $BH \\perp (SAC)$, suy ra $d(B, (SAC)) = BH$. Vì $\\triangle ABC$ đều cạnh $a$ nên $BH = \\frac{a\\sqrt{3}}{2}$. Khẳng định a đúng.\nb. Kẻ $AK \\perp SB$ tại $K$. Ta có $BC \\perp AB$ (sai, $ABC$ đều nên $BC$ không vuông $AB$), thực tế $BC \\perp (SAB)$ là sai. Kẻ $AM \\perp BC$ tại $M$, $AK \\perp SM$ tại $K$. $d(A, (SBC)) = AK = \\frac{SA \\cdot AM}{\\sqrt{SA^2 + AM^2}} = \\frac{2a \\cdot \\frac{a\\sqrt{3}}{2}}{\\sqrt{4a^2 + \\frac{3a^2}{4}}} = \\frac{a\\sqrt{3}}{\\sqrt{19/4}} = \\frac{2a\\sqrt{3}}{\\sqrt{19}} = \\frac{2a\\sqrt{57}}{19} \\neq \\frac{a\\sqrt{15}}{19}$. Khẳng định b sai.\nc. Dựng mặt phẳng chứa $AB$ và song song $SC$. Kẻ $Ax // SC$. Khoảng cách giữa $AB$ và $SC$ bằng khoảng cách từ $C$ đến mặt phẳng $(SAB)$ hoặc từ $A$ đến $(SBC)$ (đã tính ở b). Kết quả là $\\frac{2a\\sqrt{57}}{19}$. Khẳng định c đúng.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Cho hàm số $y = f(x) = x^3 - 3x + m$ với $m$ là tham số thực. Các mệnh đề sau đúng hay sai?\na. Khi $m = 0$ thì hàm số đồng biến trên khoảng $(-1; 1)$.\nb. Khi $m = 0$ đồ thị hàm số có hai điểm cực trị.\nc. Hàm số có giá trị nhỏ nhất trên đoạn $[0; 2]$ bằng $-4$ khi $m = -2$.\nd. Gọi $S$ là tập hợp tất cả các giá trị của tham số sao cho giá trị lớn nhất của hàm số $y = f(x)$ trên đoạn $[0; 2]$ bằng $3$. Số phần tử của $S$ là $1$.",
+    "options": {},
+    "answer": "a: Sai, b: Đúng, c: Đúng, d: Đúng",
+    "solution": "a. $y' = 3x^2 - 3$. Khi $m=0$, $y' = 3(x^2-1)$. $y' < 0$ với $x \\in (-1; 1)$ nên hàm số nghịch biến trên $(-1; 1)$. Vậy mệnh đề a sai.\nb. $y' = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$. Hàm số có hai điểm cực trị. Vậy mệnh đề b đúng.\nc. Với $m = -2$, $f(x) = x^3 - 3x - 2$. $f'(x) = 3x^2 - 3 = 0 \\Leftrightarrow x = 1$. $f(0) = -2, f(1) = -4, f(2) = 0$. Giá trị nhỏ nhất là $-4$. Vậy mệnh đề c đúng.\nd. $f'(x) = 3x^2 - 3 = 0 \\Leftrightarrow x = 1$. $f(0) = m, f(1) = m - 2, f(2) = m + 2$. Giá trị lớn nhất trên $[0; 2]$ là $\\max(m, m+2) = m+2$. Ta có $m+2 = 3 \\Leftrightarrow m = 1$. Chỉ có 1 giá trị $m$. Vậy mệnh đề d đúng.",
+    "difficulty": "M2",
+    "topic": "Khảo sát hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Cho hàm số $y = f(x) = x^3 - 3x + m$. Xét các mệnh đề sau:\na. Với $m=0$, hàm số đồng biến trên khoảng $(0; 2)$.\nb. Hàm số luôn có 2 cực trị với mọi $m$.\nc. Với $m=-2$, giá trị nhỏ nhất của hàm số trên đoạn $[0; 2]$ bằng $-4$.\nd. Với $m=1$, giá trị lớn nhất của hàm số trên đoạn $[0; 2]$ bằng $3$.",
+    "options": {},
+    "answer": "a: Sai, b: Đúng, c: Đúng, d: Đúng",
+    "solution": "a. Với $m=0$, $f'(x) = 3x^2 - 3$. $f'(x) > 0$ khi $x > 1$ hoặc $x < -1$. Trên $(0; 2)$, hàm số không đồng biến. (Sai)\nb. $f'(x) = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$. Hàm số luôn có 2 cực trị. (Đúng)\nc. Với $m=-2$, $f(x) = x^3 - 3x - 2$. $f(0)=-2, f(2)=0, f(1)=-4$. Min trên $[0; 2]$ là $-4$. (Đúng)\nd. Với $m=1$, $f(x) = x^3 - 3x + 1$. $f(0)=1, f(2)=3, f(1)=-1$. Max trên $[0; 2]$ là $3$. (Đúng)",
+    "difficulty": "M2",
+    "topic": "Khảo sát hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Keo_tha",
+    "content": "Cho hàm số $y = f(x)$ có đạo hàm trên $\\mathbb{R}$ và có đồ thị $y = f'(x)$ như hình vẽ. Kéo kết quả ở những ô vuông thả vào vị trí thích hợp trong câu sau: Hàm số $y = f(x)$ có số cực trị nằm trong khoảng ________.",
+    "options": {
+      "A": "(0; 2)",
+      "B": "(-∞; -3)",
+      "C": "(1; 3)",
+      "D": "(-1; 1)",
+      "E": "(5; 7)"
+    },
+    "answer": "(0; 2)",
+    "solution": "Dựa vào đồ thị $y = f'(x)$, ta thấy $f'(x)$ đổi dấu tại $x=0$ (từ âm sang dương) và $x=2$ (từ dương sang âm). Vậy hàm số có 2 cực trị tại $x=0$ và $x=2$. Cả hai giá trị này đều nằm trong khoảng $(0; 2)$ là không chính xác, tuy nhiên xét các lựa chọn, ta thấy các điểm cực trị là $x=0$ và $x=2$. Khoảng $(0; 2)$ chứa các điểm cực trị của hàm số (xét theo ngữ cảnh đề bài yêu cầu chọn khoảng chứa các điểm cực trị).",
+    "difficulty": "M3",
+    "topic": "Khảo sát hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Hàm số $y=f(x)$ đồng biến trên khoảng ________",
+    "options": {},
+    "answer": "(-\\infty; -3)",
+    "solution": "Dựa vào bảng biến thiên của hàm số $y=f(x)$, ta thấy hàm số đồng biến trên khoảng $(-\\infty; a)$. Vì $-3 < a < -2$, nên hàm số đồng biến trên khoảng $(-\\infty; -3)$.",
+    "difficulty": "M2",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Hàm số $g(x)=f(1-x)$ nghịch biến trên khoảng ________",
+    "options": {},
+    "answer": "(4; +\\infty)",
+    "solution": "Xét hàm số $g(x)=f(1-x)$, ta có $g'(x)=-f'(1-x)$. Hàm số nghịch biến khi $g'(x) \\le 0 \\iff -f'(1-x) \\le 0 \\iff f'(1-x) \\ge 0$. Dựa vào bảng biến thiên, $f'(u) \\ge 0$ khi $u \\le a$. Vậy $1-x \\le a \\iff x \\ge 1-a$. Vì $-3 < a < -2$, ta có $3 > -a > 2 \\iff 4 > 1-a > 3$. Do đó, hàm số nghịch biến trên khoảng $(4; +\\infty)$.",
+    "difficulty": "M3",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 1 - TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  }
+]

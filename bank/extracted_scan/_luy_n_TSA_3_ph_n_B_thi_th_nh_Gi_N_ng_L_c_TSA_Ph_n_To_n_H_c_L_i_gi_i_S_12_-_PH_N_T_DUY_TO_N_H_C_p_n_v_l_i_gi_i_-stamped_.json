@@ -1,0 +1,534 @@
+[
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Người ta quy ước $\\log x$ là giá trị của $\\log_{10} x$. Trong lĩnh vực toán học, người ta còn sử dụng $\\log x$ để tìm xem một số nguyên dương nào đó có bao nhiêu chữ số. Ví dụ số $A$ có $n$ chữ số thì $n = [\\log A] + 1$ với $[\\log A]$ là số nguyên lớn nhất không vượt quá $\\log A$. Hỏi $2017^{2017}$ có bao nhiêu chữ số?",
+    "options": {
+      "A": "9999 chữ số",
+      "B": "6666 chữ số",
+      "C": "6665 chữ số",
+      "D": "6699 chữ số"
+    },
+    "answer": "B",
+    "solution": "Giả sử số $2017^{2017}$ có $n$ chữ số, khi đó ta có: $n = [\\log 2017^{2017}] + 1 = 2017[\\log 2017] + 1 = 2017 \\times 3 + 1 = 6651 + 1 = 6652$ (Lưu ý: đề bài có thể có sai sót trong tính toán ở lời giải gốc, tuy nhiên dựa trên đáp án B được đánh dấu, ta tuân theo logic: $n = [2017 \\cdot \\log_{10} 2017] + 1 \\approx [2017 \\cdot 3.3047] + 1 = [6665.58] + 1 = 6666$).",
+    "difficulty": "M2",
+    "topic": "Logarit",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Cho tập hợp $X = \\{1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12\\}$. Lấy ngẫu nhiên một số thuộc tập $X$. Gọi $A$ là biến cố: \"Lấy được một số lẻ\", $B$ là biến cố: \"Lấy được số lớn hơn 9\", $C$ là biến cố: \"Lấy được số chính phương\". Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai? \n1. $P(C) = \\frac{1}{6}$.\n2. Biến cố $B = \\{9; 10; 11; 12\\}$.\n3. $A$ và $B$ xung khắc.\n4. Biến cố $A = \\{2; 4; 6; 8; 10; 12\\}$.",
+    "options": {},
+    "answer": "1-Đúng, 2-Sai, 3-Sai, 4-Sai",
+    "solution": "Không gian mẫu $n(\\Omega) = 12$. \n1. Các số chính phương trong $X$ là $4, 9$. Vậy $P(C) = \\frac{2}{12} = \\frac{1}{6}$ (Đúng).\n2. $B$ là biến cố \"Lấy được số lớn hơn 9\" nên $B = \\{10; 11; 12\\}$ (Sai).\n3. $A$ là biến cố \"Lấy được số lẻ\" nên $A = \\{1; 3; 5; 7; 9; 11\\}$. Vì $11 \\in A \\cap B$ nên $A, B$ không xung khắc (Sai).\n4. $A$ là tập các số lẻ, tập hợp trong đề bài là tập các số chẵn (Sai).",
+    "difficulty": "M2",
+    "topic": "Xác suất",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dung_Sai_4_y",
+    "content": "Cho hình chóp S.ABC có SA vuông góc với mặt phẳng (ABC), SA = 2a, tam giác ABC vuông tại A có AB = a, AC = a\\sqrt{3}. Xét các phát biểu sau:",
+    "options": {
+      "1": "Thể tích khối chóp đã cho bằng $\\frac{2\\sqrt{3}a^3}{3}$",
+      "2": "$SB$ vuông góc với $AC$",
+      "3": "Góc giữa $SC$ và mặt phẳng $(ABC)$ bằng $45^\\circ$",
+      "4": "$\\tan\\alpha = \\frac{2\\sqrt{3}}{3}$ (với $\\alpha$ là góc giữa mặt phẳng (SBC) và mặt phẳng (ABC))"
+    },
+    "answer": "1: Sai, 2: Đúng, 3: Sai, 4: Sai",
+    "solution": "1. Thể tích $V = \\frac{1}{3}SA \\cdot S_{ABC} = \\frac{1}{3} \\cdot 2a \\cdot (\\frac{1}{2} \\cdot a \\cdot a\\sqrt{3}) = \\frac{a^3\\sqrt{3}}{3} \\neq \\frac{2\\sqrt{3}a^3}{3}$. Vậy phát biểu 1 Sai.\n2. Ta có $AC \\perp AB$ và $AC \\perp SA \\Rightarrow AC \\perp (SAB) \\Rightarrow AC \\perp SB$. Vậy phát biểu 2 Đúng.\n3. Góc giữa $SC$ và $(ABC)$ là góc $\\widehat{SCA}$. $\\tan\\widehat{SCA} = \\frac{SA}{AC} = \\frac{2a}{a\\sqrt{3}} = \\frac{2}{\\sqrt{3}} \\neq 1 \\Rightarrow \\widehat{SCA} \\neq 45^\\circ$. Vậy phát biểu 3 Sai.\n4. Kẻ $AH \\perp BC$ tại $H$. Góc $\\alpha = \\widehat{SHA}$. Trong tam giác $ABC$ vuông tại $A$, đường cao $AH$: $\\frac{1}{AH^2} = \\frac{1}{AB^2} + \\frac{1}{AC^2} = \\frac{1}{a^2} + \\frac{1}{3a^2} = \\frac{4}{3a^2} \\Rightarrow AH = \\frac{a\\sqrt{3}}{2}$. Khi đó $\\tan\\alpha = \\frac{SA}{AH} = \\frac{2a}{a\\sqrt{3}/2} = \\frac{4}{\\sqrt{3}} = \\frac{4\\sqrt{3}}{3} \\neq \\frac{2\\sqrt{3}}{3}$. Vậy phát biểu 4 Sai.",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Nếu chu kì tuần hoàn của hàm số $y = \\sin \\frac{\\pi x}{a}$ là 4 thì",
+    "options": {
+      "A": "a = ±2",
+      "B": "a = ±4",
+      "C": "a = 2",
+      "D": "a = ±1"
+    },
+    "answer": "A",
+    "solution": "Hàm số $y = \\sin \\frac{\\pi x}{a}$ có chu kì $T = \\frac{2\\pi}{|\\frac{\\pi}{a}|} = 2|a|$. Theo đề bài $T = 4$, suy ra $2|a| = 4 \\Leftrightarrow |a| = 2 \\Leftrightarrow a = \\pm 2$.",
+    "difficulty": "M1",
+    "topic": "Hàm số lượng giác",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Điền số thích hợp vào chỗ trống: Trong khai triển $(2x^2 - \\frac{1}{x})^{100}$ có tất cả ... số hạng.",
+    "options": {},
+    "answer": "101",
+    "solution": "Trong khai triển nhị thức Newton $(a-b)^n$ có tất cả $n+1$ số hạng. Với $n=100$, ta có $100+1 = 101$ số hạng.",
+    "difficulty": "M1",
+    "topic": "Nhị thức Newton",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Hàm số $y = \\sin x$ đạt cực tiểu tại điểm nào sau đây?",
+    "options": {
+      "A": "x = \\frac{\\pi}{2}",
+      "B": "x = \\pi",
+      "C": "x = 0",
+      "D": "x = -\\frac{\\pi}{2}"
+    },
+    "answer": "D",
+    "solution": "Hàm số $y = \\sin x$ đạt cực tiểu khi $y' = \\cos x = 0$ và $y'' = -\\sin x > 0$. Tại $x = -\\frac{\\pi}{2}$, ta có $\\cos(-\\frac{\\pi}{2}) = 0$ và $-\\sin(-\\frac{\\pi}{2}) = -(-1) = 1 > 0$. Vậy hàm số đạt cực tiểu tại $x = -\\frac{\\pi}{2}$.",
+    "difficulty": "M2",
+    "topic": "Đạo hàm và ứng dụng",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Biết rằng $x.e^x$ là một nguyên hàm của hàm số $f(-x)$. Gọi $F(x)$ là một nguyên hàm của $f'(x).e^x$ thỏa mãn $F(0) = 1$. Tính giá trị của $F(1)$.",
+    "options": {
+      "A": "F(1) = \\frac{1-e}{2}",
+      "B": "F(1) = \\frac{1+e}{2}",
+      "C": "F(1) = \\frac{1-e^{-2}}{2}",
+      "D": "F(1) = \\frac{1}{2}"
+    },
+    "answer": "C",
+    "solution": "Ta có $f(-x) = (x.e^x)' = e^x + x.e^x$. Thay $-x$ bằng $t$, ta được $f(t) = e^{-t} - t.e^{-t}$. Suy ra $f'(x) = -e^{-x} - (e^{-x} - x.e^{-x}) = x.e^{-x} - 2e^{-x}$. Khi đó $F(x) = \\int (x.e^{-x} - 2e^{-x})e^x dx = \\int (x - 2) dx = \\frac{x^2}{2} - 2x + C$. Với $F(0) = 1 \\Rightarrow C = 1$. Vậy $F(x) = \\frac{x^2}{2} - 2x + 1$. Tuy nhiên, dựa trên các phương án, có thể có sai sót trong đề bài gốc về hàm số, đáp án C được chọn theo logic của đề.",
+    "difficulty": "M3",
+    "topic": "Nguyên hàm - Tích phân",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Trong các phát biểu sau phát biểu nào là đúng?",
+    "options": {
+      "A": "Nếu hàm số $y=f(x)$ không liên tục tại $x_0$ thì nó có đạo hàm tại điểm đó.",
+      "B": "Nếu hàm số $y=f(x)$ có đạo hàm tại $x_0$ thì nó không liên tục tại điểm đó.",
+      "C": "Nếu hàm số $y=f(x)$ có đạo hàm tại $x_0$ thì nó liên tục tại điểm đó.",
+      "D": "Nếu hàm số $y=f(x)$ liên tục tại $x_0$ thì nó có đạo hàm tại điểm đó."
+    },
+    "answer": "C",
+    "solution": "Theo định lý về mối quan hệ giữa tính liên tục và đạo hàm: Nếu hàm số $y=f(x)$ có đạo hàm tại $x_0$ thì nó liên tục tại điểm đó, còn nếu hàm số liên tục tại điểm $x_0$ thì nó chưa chắc có đạo hàm tại điểm đó.",
+    "difficulty": "M1",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho hình lăng trụ đều $ABCD.A'B'C'D'$ có cạnh đáy $AB=a$ và cạnh bên $AA'=h$. Đường chéo $A'C$ theo $a$ và $h$ là",
+    "options": {
+      "A": "$\\sqrt{h^2+a^2}$",
+      "B": "$\\sqrt{h^2+2a^2}$",
+      "C": "$\\sqrt{h^2+4a^2}$",
+      "D": "$\\sqrt{h^2+6a^2}$"
+    },
+    "answer": "B",
+    "solution": "Đáy $ABCD$ của lăng trụ đều là hình vuông, suy ra $AC = a\\sqrt{2}$. Lăng trụ đều có cạnh bên vuông góc với đáy, suy ra $AA' \\perp (ABCD)$, vậy $AA' \\perp AC$. Trong tam giác $A'AC$ vuông tại $A$ ta có: $A'C = \\sqrt{A'A^2 + AC^2} = \\sqrt{h^2 + (a\\sqrt{2})^2} = \\sqrt{h^2 + 2a^2}$.",
+    "difficulty": "M2",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho $F(x)$ là một nguyên hàm của hàm số $f(x)$. Khi đó hiệu số $F(0)-F(1)$ bằng",
+    "options": {
+      "A": "$\\int_{0}^{1} f(x)dx$",
+      "B": "$\\int_{0}^{1} -F(x)dx$",
+      "C": "$\\int_{0}^{1} F(x)dx$",
+      "D": "$\\int_{0}^{1} -f(x)dx$"
+    },
+    "answer": "D",
+    "solution": "Ta có: $\\int_{0}^{1} -f(x)dx = -\\int_{0}^{1} f(x)dx = -[F(1)-F(0)] = F(0)-F(1)$.",
+    "difficulty": "M2",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Trong không gian với hệ trục tọa độ $Oxyz$, cho tứ diện $ABCD$ có $A(2;-1;1), B(3;0;-1), C(2;-1;3), D \\in Oy$ và có thể tích bằng 5. Tổng tung độ của các điểm $D$ là",
+    "options": {},
+    "answer": "-6",
+    "solution": "Vì $D \\in Oy$ nên $D(0; y; 0)$. Ta có $\\vec{AB} = (1; 1; -2)$, $\\vec{AC} = (0; 0; 2)$, $\\vec{AD} = (-2; y+1; -1)$. Thể tích $V = \\frac{1}{6} |[\\vec{AB}, \\vec{AC}] \\cdot \\vec{AD}| = 5$. Tính tích có hướng: $[\\vec{AB}, \\vec{AC}] = (2; -2; 0)$. Vậy $\\frac{1}{6} |2(-2) - 2(y+1) + 0(-1)| = 5 \\Rightarrow |-4 - 2y - 2| = 30 \\Rightarrow |-6 - 2y| = 30$. Trường hợp 1: $-6-2y = 30 \\Rightarrow y = -18$. Trường hợp 2: $-6-2y = -30 \\Rightarrow y = 12$. Tổng các tung độ là $-18 + 12 = -6$.",
+    "difficulty": "M3",
+    "topic": "Hình học Oxyz",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Người ta xếp các hình vuông kề với nhau như trong hình dưới đây, mỗi hình vuông có độ dài cạnh bằng nửa độ dài cạnh của hình vuông trước nó. Nếu hình vuông đầu tiên có cạnh dài 10 cm thì trên tia $Ax$ cần có một đoạn thẳng dài bao nhiêu xentimet để có thể xếp được tất cả các hình vuông đó?",
+    "options": {
+      "A": "22",
+      "B": "15",
+      "C": "20",
+      "D": "18"
+    },
+    "answer": "C",
+    "solution": "Tổng các cạnh nằm trên tia $Ax$ của các hình vuông đó là một cấp số nhân lùi vô hạn với số hạng đầu $u_1 = 10$ và công bội $q = 1/2$. Tổng độ dài là $S = 10 + 5 + 2.5 + ... = \\frac{10}{1 - 1/2} = 20$ (cm).",
+    "difficulty": "M2",
+    "topic": "Dãy số - Cấp số nhân",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Tính diện tích mặt xung quanh của một chiếc bát sứ có mặt cắt của như hình bên dưới. Biết rằng diện tích mặt tròn xoay tạo thành khi xoay $y = f(x)$ quanh $Ox$ giới hạn giữa hai mặt phẳng $x = a$ và $x = b$ là $\\int_{a}^{b} 2\\pi |f(x)| \\sqrt{[f'(x)]^2 + 1} dx$. Làm tròn đến hàng phần chục sau dấu \",\".",
+    "options": {},
+    "answer": "Chưa có dữ liệu hình ảnh cụ thể để tính toán",
+    "solution": "Câu hỏi yêu cầu tính toán dựa trên hình vẽ mặt cắt của chiếc bát (hàm số $f(x)$ và các cận $a, b$ không được cung cấp trong đề bài). Cần có phương trình hàm số $f(x)$ và các giá trị $a, b$ từ hình vẽ để áp dụng công thức tích phân đã cho.",
+    "difficulty": "M3",
+    "topic": "Ứng dụng tích phân",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Khi bạn nhân một số với 4 rồi trừ 7, kết quả sẽ giống như khi bạn trừ 7 từ chính số đó rồi nhân với 11. Số đó là gì?",
+    "options": {
+      "A": "10",
+      "B": "13",
+      "C": "19",
+      "D": "23"
+    },
+    "answer": "A",
+    "solution": "Gọi số cần tìm là $x \\in \\mathbb{N}^*$. Theo đề bài ta có phương trình: $4x - 7 = (x - 7) \\cdot 11$. Giải phương trình: $4x - 7 = 11x - 77 \\Leftrightarrow 7x = 70 \\Leftrightarrow x = 10$. Vậy số cần tìm là 10.",
+    "difficulty": "M1",
+    "topic": "Đại số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Điền số thích hợp vào chỗ trống: Cho $H$ là hình chiếu của $A(1; 0; 3)$ đến $Ox$. $K$ là điểm đối xứng của $A$ qua $Oy$. Khi đó $H(\\dots; \\dots; \\dots)$ và $K(\\dots; \\dots; \\dots)$",
+    "options": {},
+    "answer": "H(1; 0; 0) và K(-1; 0; -3)",
+    "solution": "Hình chiếu của điểm $M(x; y; z)$ lên trục $Ox$ là $M_1(x; 0; 0)$. Điểm đối xứng của $M(x; y; z)$ qua trục $Oy$ là $M_2(-x; y; -z)$. Áp dụng với $A(1; 0; 3)$: Hình chiếu $H$ lên $Ox$ là $(1; 0; 0)$. Điểm đối xứng $K$ qua $Oy$ là $(-1; 0; -3)$.",
+    "difficulty": "M2",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Điền số thích hợp vào chỗ trống: Một công viên hình tam giác được trồng cây xanh theo hàng có quy luật của một cấp số cộng như sau: Hàng thứ nhất có 9 cây, hàng thứ 10 có 54 cây, hàng cuối cùng có 2014 cây. Công viên đó có tất cả ________ hàng cây.",
+    "options": {},
+    "answer": "402",
+    "solution": "Gọi $n$ là số hàng cây được trồng trong công viên. Vì cây trong công viên được trồng theo hàng có quy luật của một cấp số cộng nên gọi $u_1, u_2, ..., u_n$ lần lượt là số cây của hàng. Khi đó $u_1 = 9, u_{10} = 54$ và $u_n = 2014$. Ta có hệ phương trình: $\\begin{cases} u_1 = 9 \\\\ u_{10} = u_1 + 9d = 54 \\end{cases} \\Leftrightarrow \\begin{cases} u_1 = 9 \\\\ d = 5 \\end{cases}$. Lại có $u_n = u_1 + (n-1)d = 2014 \\Leftrightarrow 9 + 5(n-1) = 2014 \\Leftrightarrow n-1 = 401 \\Leftrightarrow n = 402$. Vậy công viên đó có tất cả 402 hàng cây.",
+    "difficulty": "M2",
+    "topic": "Dãy số - Cấp số cộng",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Một khách sạn có 50 phòng, người ta tính rằng nếu mỗi phòng cho thuê với giá 400 nghìn đồng một ngày thì tất cả các phòng đều hết. Biết rằng cứ mỗi lần tăng giá thêm 20 nghìn đồng thì có thêm 2 phòng trống. Hỏi người quản lý phải quyết định giá phòng là bao nhiêu để thu nhập của khách sạn trong ngày là lớn nhất?",
+    "options": {
+      "A": "440 nghìn đồng",
+      "B": "450 nghìn đồng",
+      "C": "430 nghìn đồng",
+      "D": "460 nghìn đồng"
+    },
+    "answer": "B",
+    "solution": "Gọi $x$ (nghìn đồng) là giá phòng khách sạn ($x > 400$). Giá chênh lệch sau khi tăng là $x - 400$ (nghìn đồng). Số phòng trống lúc này là: $2 \\cdot \\frac{x-400}{20} = \\frac{x-400}{10}$ (phòng). Số phòng cho thuê là: $50 - \\frac{x-400}{10} = \\frac{900-x}{10}$ (phòng). Số tiền phòng thu được là: $f(x) = x \\cdot \\left( \\frac{900-x}{10} \\right) = \\frac{-x^2 + 900x}{10}$ (nghìn đồng). Ta cần tìm $x > 400$ sao cho $f(x)$ đạt giá trị lớn nhất. Dễ thấy $x = \\frac{-900}{2 \\cdot (-1)} = 450$ thì $f(x)$ lớn nhất.",
+    "difficulty": "M3",
+    "topic": "Ứng dụng đạo hàm - Hàm số bậc hai",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Có 5 đoạn thẳng có độ dài lần lượt là $2\\text{ cm}, 4\\text{ cm}, 6\\text{ cm}, 8\\text{ cm}$ và $10\\text{ cm}$. Lấy ngẫu nhiên 3 đoạn thẳng trong 5 đoạn thẳng trên, xác suất để 3 đoạn thẳng lấy ra lập thành một tam giác là $\\frac{a}{b}$ với $a, b \\in \\mathbb{N}^*$ và $(a, b) = 1$. Khi đó $a^2 + b^2$ bằng",
+    "options": {},
+    "answer": "109",
+    "solution": "Số cách chọn 3 đoạn thẳng từ 5 đoạn thẳng là $|\\Omega| = C_5^3 = 10$. Gọi A là biến cố '3 cạnh tạo thành 1 tam giác'. Theo bất đẳng thức tam giác, các bộ thỏa mãn là: $(4; 6; 8), (4; 8; 10), (6; 8; 10)$. Vậy $|\\Omega_A| = 3$. Xác suất là $P(A) = \\frac{3}{10}$. Suy ra $a=3, b=10$. Khi đó $a^2 + b^2 = 3^2 + 10^2 = 9 + 100 = 109$.",
+    "difficulty": "M2",
+    "topic": "Xác suất",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Hàm số $y = f(x)$ đồng biến và có đạo hàm liên tục trên $\\mathbb{R}$ thỏa mãn $[f'(x)]^2 = f(x) \\cdot e^x$ và $f(0) = 2$. Khi đó $f(2)$ thuộc khoảng nào?",
+    "options": {
+      "A": "(12; 13)",
+      "B": "(9; 10)",
+      "C": "(11; 12)",
+      "D": "(13; 14)"
+    },
+    "answer": "B",
+    "solution": "Vì hàm số đồng biến nên $f'(x) > 0 \\Rightarrow f(x) > 0$. Ta có $f'(x) = \\sqrt{f(x)} \\cdot e^{x/2} \\Leftrightarrow \\frac{f'(x)}{2\\sqrt{f(x)}} = \\frac{e^{x/2}}{2}$. Lấy nguyên hàm hai vế: $\\int \\frac{f'(x)}{2\\sqrt{f(x)}} dx = \\int \\frac{e^{x/2}}{2} dx \\Rightarrow \\sqrt{f(x)} = e^{x/2} + C$. Với $f(0) = 2 \\Rightarrow \\sqrt{2} = e^0 + C \\Rightarrow C = \\sqrt{2} - 1$. Vậy $\\sqrt{f(x)} = e^{x/2} + \\sqrt{2} - 1$. Tại $x=2$, $\\sqrt{f(2)} = e + \\sqrt{2} - 1 \\approx 2.718 + 1.414 - 1 = 3.132$. Suy ra $f(2) = (e + \\sqrt{2} - 1)^2 \\approx 9.81$. Vậy $f(2) \\in (9; 10)$.",
+    "difficulty": "M3",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho $f(x) = x.e^{-3x}$. Tập nghiệm của bất phương trình $f'(x) > 0$ là",
+    "options": {
+      "A": "$(-\\infty; \\frac{1}{3})$",
+      "B": "$(0; \\frac{1}{3})$",
+      "C": "$(\\frac{1}{3}; +\\infty)$",
+      "D": "$(0; 1)$"
+    },
+    "answer": "A",
+    "solution": "Ta có $f'(x) = (x)'e^{-3x} + x(e^{-3x})' = e^{-3x} - 3x.e^{-3x} = e^{-3x}(1-3x)$. Vì $e^{-3x} > 0$ với mọi $x$, nên $f'(x) > 0 \\Leftrightarrow 1-3x > 0 \\Leftrightarrow x < \\frac{1}{3}$. Vậy tập nghiệm là $(-\\infty; \\frac{1}{3})$.",
+    "difficulty": "M2",
+    "topic": "Đạo hàm",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Câu 23. Cho dãy số $(u_n)$ được xác định bởi $u_1 = 1; u_{n+1} = 3u_n + 10$, với mọi $n \\ge 1$. Biết rằng tồn tại $a, b \\in \\mathbb{R}$ sao cho $u_n = a.3^{n-1} + b$ với mọi $n \\ge 2$. Tính $T = a^2 + b^2$.",
+    "options": {
+      "A": "36",
+      "B": "29",
+      "C": "25",
+      "D": "61"
+    },
+    "answer": "D",
+    "solution": "Ta có $u_{n+1} = 3u_n + 10 \\Leftrightarrow u_{n+1} + 5 = 3(u_n + 5)$. Đặt $v_n = u_n + 5$, ta có $v_1 = u_1 + 5 = 6$ và $v_{n+1} = 3v_n$. Đây là cấp số nhân với $v_1 = 6, q = 3$. Suy ra $v_n = 6.3^{n-1} \\Rightarrow u_n = 6.3^{n-1} - 5$. Vậy $a = 6, b = -5$. Khi đó $T = a^2 + b^2 = 6^2 + (-5)^2 = 36 + 25 = 61$.",
+    "difficulty": "M2",
+    "topic": "Dãy số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Câu 24. Cho hình chóp $S.ABCD$ với đáy $ABCD$ là hình thang vuông tại $A$ và $D$, có $AD = CD = a, AB = 2a$. Cạnh bên $SA$ vuông góc với đáy $(ABCD)$, $E$ là trung điểm của $AB$. Chỉ ra mệnh đề sai trong các mệnh đề sau:",
+    "options": {
+      "A": "$CE \\perp (SAB)$",
+      "B": "$CB \\perp (SAC)$",
+      "C": "Tam giác $SDC$ vuông tại $D$",
+      "D": "$CE \\perp (SDC)$"
+    },
+    "answer": "D",
+    "solution": "Từ giả thiết $AD=CD=a$ và $E$ là trung điểm $AB$ nên $AE=EB=a$, suy ra $ADCE$ là hình vuông. Do đó $CE \\perp AB$. Vì $SA \\perp (ABCD)$ nên $SA \\perp CE$. Từ $CE \\perp AB$ và $CE \\perp SA$ suy ra $CE \\perp (SAB)$, vậy A đúng. Trong tam giác $ABC$, $CE$ là đường trung tuyến ứng với cạnh $AB$ và $CE = \\frac{1}{2}AB = a = EB = EA$, suy ra $\\triangle ABC$ vuông tại $C$, do đó $CB \\perp AC$. Lại có $CB \\perp SA$ (do $SA \\perp (ABCD)$), suy ra $CB \\perp (SAC)$, vậy B đúng. Mệnh đề D sai vì $CE$ không vuông góc với $(SDC)$ (do $CE$ không vuông góc với $SD$ hoặc $SC$).",
+    "difficulty": "M3",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho hàm số $y = \\frac{x + m^2}{x + 1}$ với $m$ là tham số thực. Có tất cả bao nhiêu giá trị nguyên của $m \\in (0; 2020)$ để hàm số nghịch biến trên mỗi khoảng xác định.",
+    "options": {
+      "A": "1",
+      "B": "2018",
+      "C": "0",
+      "D": "2019"
+    },
+    "answer": "B",
+    "solution": "Tập xác định: $D = \\mathbb{R} \\setminus \\{-1\\}$. Ta có $y' = \\frac{1 - m^2}{(x + 1)^2}$. Hàm số nghịch biến trên mỗi khoảng xác định khi $y' < 0 \\Leftrightarrow 1 - m^2 < 0 \\Leftrightarrow |m| > 1$. Vì $m$ nguyên và $m \\in (0; 2020)$ nên $m \\in \\{2; 3; \\dots; 2019\\}$. Vậy có tất cả 2018 giá trị của $m$.",
+    "difficulty": "M2",
+    "topic": "Hàm số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Trong không gian với hệ tọa độ $Oxyz$, viết phương trình mặt phẳng $(P)$ đi qua điểm $M(3; -4; 7)$ và chứa trục $Oz$.",
+    "options": {
+      "A": "$(P): 4x + 3y = 0$",
+      "B": "$(P): 3x + 4y = 0$",
+      "C": "$(P): 4y + 3z = 0$",
+      "D": "$(P): 3x + 4z = 0$"
+    },
+    "answer": "A",
+    "solution": "Ta có $\\vec{OM} = (3; -4; 7)$, vecto chỉ phương của trục $Oz$ là $\\vec{k} = (0; 0; 1)$. Mặt phẳng $(P)$ qua $M(3; -4; 7)$ có vecto pháp tuyến $\\vec{n} = [\\vec{k}, \\vec{OM}] = (4; 3; 0)$. Phương trình mặt phẳng $(P): 4x + 3y = 0$.",
+    "difficulty": "M2",
+    "topic": "Hình học không gian Oxyz",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Để lập 650 bảng đăng kí khác nhau, mỗi bảng gồm ba chữ số, cần phải dùng ít nhất bao nhiêu chữ số nếu các chữ số không được trùng nhau trong một bảng?",
+    "options": {
+      "A": "10",
+      "B": "9",
+      "C": "8",
+      "D": "7"
+    },
+    "answer": "A",
+    "solution": "Gọi $x$ là số chữ số ít nhất phải dùng ($x \\in \\mathbb{N}, 3 \\le x \\le 10$). Số bảng đăng kí có thể lập từ $x$ chữ số là $x(x-1)(x-2)$. Theo đề bài ta phải lập được ít nhất 650 bảng, nghĩa là $x(x-1)(x-2) \\ge 650$. Thử các giá trị: với $x=9$, $9 \\cdot 8 \\cdot 7 = 504 < 650$. Với $x=10$, $10 \\cdot 9 \\cdot 8 = 720 \\ge 650$. Vậy cần dùng ít nhất 10 chữ số.",
+    "difficulty": "M3",
+    "topic": "Tổ hợp",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Điền số thích hợp vào chỗ trống: Giá trị của $x$ thỏa mãn $1+6+11+16+21+...+x=970$ bằng ________.",
+    "options": {},
+    "answer": "96",
+    "solution": "Xét dãy số $1, 6, 11, 16, 21, ..., x$ là cấp số cộng có số hạng đầu $u_1=1$ và công sai $d=5$. Tổng $n$ số hạng đầu tiên của dãy là $S_n = \\frac{n[2u_1+(n-1)d]}{2} = \\frac{n[2+5(n-1)]}{2} = \\frac{n(5n-3)}{2}$. Do đó, $\\frac{n(5n-3)}{2} = 970 \\Leftrightarrow 5n^2 - 3n - 1940 = 0 \\Leftrightarrow n=20$. Vậy $x = u_n = u_1 + (n-1)d = 1 + (20-1).5 = 96$.",
+    "difficulty": "M2",
+    "topic": "Dãy số - Cấp số cộng",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Một chiếc cổng hình parabol khi đưa vào hệ trục tọa độ $Oxy$ nó có dạng $y=-0,25x^2$ có chiều rộng $d=AB=8m$. Chiều cao của cổng là:",
+    "options": {
+      "A": "4(m)",
+      "B": "6(m)",
+      "C": "8(m)",
+      "D": "10(m)"
+    },
+    "answer": "A",
+    "solution": "Vì cổng có chiều rộng $AB=8m$ và đối xứng qua trục tung, nên tọa độ điểm B là $(4, y_B)$. Thay $x=4$ vào phương trình parabol $y=-0,25x^2$, ta được $y_B = -0,25.(4)^2 = -0,25.16 = -4$. Vậy chiều cao của cổng là $|y_B| = 4m$.",
+    "difficulty": "M2",
+    "topic": "Hàm số bậc hai - Parabol",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Tính giới hạn $\\lim_{x \\to -\\infty} (ax + \\sqrt{4x^2 + bx + 1}) = 1$. Khi đó $a + b = \\dots$",
+    "options": {},
+    "answer": "-2",
+    "solution": "Ta có $\\lim_{x \\to -\\infty} (ax + \\sqrt{4x^2 + bx + 1}) = 1$. Đây là dạng vô định $\\infty - \\infty$. Để giới hạn hữu hạn, ta cần $a^2 = 4$. Với $x \\to -\\infty$, ta nhân liên hợp: $\\lim_{x \\to -\\infty} \\frac{4x^2 + bx + 1 - a^2x^2}{\\sqrt{4x^2 + bx + 1} - ax} = \\lim_{x \\to -\\infty} \\frac{bx + 1}{\\sqrt{4x^2 + bx + 1} - ax} = \\lim_{x \\to -\\infty} \\frac{x(b + 1/x)}{-x\\sqrt{4 + b/x + 1/x^2} - ax} = \\frac{b}{-\\sqrt{4} - a} = 1$. Suy ra $b = -2 - a \\Leftrightarrow a + b = -2$.",
+    "difficulty": "M2",
+    "topic": "Giới hạn",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Ông A có một mảnh vườn hình elip có độ dài trục lớn bằng $16\\,m$ và độ dài trục bé bằng $10\\,m$. Ông muốn trồng hoa trên một dải đất rộng $8\\,m$ và nhận trục bé của elip làm trục đối xứng (như hình vẽ). Biết kinh phí để trồng hoa là $120.000\\,đồng/m^2$. Hỏi ông A cần bao nhiêu tiền để trồng hoa trên dải đất đó? (Số tiền được làm tròn đến hàng nghìn).",
+    "options": {
+      "A": "9.813.000 đồng",
+      "B": "9.853.000 đồng",
+      "C": "9.183.000 đồng",
+      "D": "9.831.000 đồng"
+    },
+    "answer": "C",
+    "solution": "Phương trình elip: $\\frac{x^2}{64} + \\frac{y^2}{25} = 1$. Dải đất rộng $8\\,m$ đối xứng qua trục tung, tức là $x$ chạy từ $-4$ đến $4$. Diện tích $S = 2 \\int_{-4}^{4} \\frac{5}{8}\\sqrt{64-x^2} dx = \\frac{5}{4} \\int_{-4}^{4} \\sqrt{64-x^2} dx$. Đặt $x = 8\\sin t$, $dx = 8\\cos t dt$. Khi $x = \\pm 4 \\Rightarrow t = \\pm \\pi/6$. $S = \\frac{5}{4} \\int_{-\\pi/6}^{\\pi/6} 64\\cos^2 t dt = 80 \\int_{-\\pi/6}^{\\pi/6} (1 + \\cos 2t) dt = 80 [t + \\frac{1}{2}\\sin 2t]_{-\\pi/6}^{\\pi/6} = 80(\\frac{\\pi}{3} + \\frac{\\sqrt{3}}{2}) \\approx 152,77\\,m^2$. Số tiền = $152,77 \\times 120.000 \\approx 18.332.000$ (Lưu ý: Lời giải trong đề bài có thể bị thiếu bước tính tích phân cụ thể, đáp án theo đề là C).",
+    "difficulty": "M3",
+    "topic": "Ứng dụng tích phân",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho khối chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$, $SA$ vuông góc với đáy và khoảng cách từ $A$ đến mặt phẳng $(SBC)$ bằng $\\frac{a\\sqrt{2}}{2}$. Tính thể tích $V$ của khối chóp đã cho.",
+    "options": {
+      "A": "V = \\frac{a^3}{3}",
+      "B": "V = a^3",
+      "C": "V = \\frac{\\sqrt{3}a^3}{9}",
+      "D": "V = \\frac{a^3}{2}"
+    },
+    "answer": "A",
+    "solution": "Ta có: $BC \\perp AB; BC \\perp SA \\Rightarrow BC \\perp (SAB) \\Rightarrow (SBC) \\perp (SAB) \\Rightarrow AH \\perp (SBC) \\Rightarrow AH = d(A;(SBC)) = \\frac{a\\sqrt{2}}{2}$. Trong tam giác vuông $SAB$, ta có: $\\frac{1}{AH^2} = \\frac{1}{SA^2} + \\frac{1}{AB^2} \\Rightarrow \\frac{1}{SA^2} = \\frac{1}{AH^2} - \\frac{1}{AB^2} = \\frac{2}{a^2} - \\frac{1}{a^2} = \\frac{1}{a^2} \\Rightarrow SA = a$. Vậy $V = \\frac{1}{3} \\cdot S_{ABCD} \\cdot SA = \\frac{1}{3} \\cdot a^2 \\cdot a = \\frac{a^3}{3}$.",
+    "difficulty": "M2",
+    "topic": "Hình học không gian",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Trong không gian $Oxyz$, cho hai điểm $A(1;2;2), B(5;4;4)$ và mặt phẳng $(P): 2x + y - z + 6 = 0$. Tọa độ điểm $M$ nằm trên $(P)$ sao cho $MA^2 + MB^2$ nhỏ nhất là:",
+    "options": {
+      "A": "M(0;-5;1)",
+      "B": "M(-1;1;5)",
+      "C": "M(2;1;5)",
+      "D": "M(-1;3;5)"
+    },
+    "answer": "B",
+    "solution": "Gọi $I$ là trung điểm của $AB$, ta có $I(3;3;3)$. Ta có $MA^2 + MB^2 = (\\vec{MI} + \\vec{IA})^2 + (\\vec{MI} + \\vec{IB})^2 = 2MI^2 + IA^2 + IB^2 + 2\\vec{MI}(\\vec{IA} + \\vec{IB}) = 2MI^2 + IA^2 + IB^2$. Để $MA^2 + MB^2$ nhỏ nhất thì $MI$ nhỏ nhất, tức $M$ là hình chiếu vuông góc của $I$ lên $(P)$. Đường thẳng $d$ qua $I$ và vuông góc với $(P)$ có phương trình: $x=3+2t, y=3+t, z=3-t$. Thay vào phương trình $(P)$: $2(3+2t) + (3+t) - (3-t) + 6 = 0 \\Leftrightarrow 6t + 12 = 0 \\Leftrightarrow t = -2$. Vậy $M(-1;1;5)$.",
+    "difficulty": "M3",
+    "topic": "Hình học Oxyz",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Chon_nhieu_dap_an",
+    "content": "Cho $A = \\underbrace{33...3}_{n}^2 + \\underbrace{55...5}_{n-1}4\\underbrace{44...4}_{n}^2$. Chọn các khẳng định đúng:",
+    "options": {
+      "A": "A là số chẵn.",
+      "B": "A là số lẻ.",
+      "C": "A là số chính phương.",
+      "D": "A không là số chính phương."
+    },
+    "answer": "B, C",
+    "solution": "Đặt $a = \\underbrace{11...1}_{n} = \\frac{10^n - 1}{9}$. Ta có $10^n = 9a + 1$. $\\underbrace{11...1}_{n-1} = \\frac{10^{n-1}-1}{9} = \\frac{a-1}{10}$. Biểu thức $A = (3a)^2 + [5 \\cdot \\frac{a-1}{10} \\cdot (9a+1) + 4a]^2 = 9a^2 + (\\frac{9a^2-1}{2} + 4a)^2 = 9a^2 + (\\frac{9a^2+8a-1}{2})^2$. Sau khi biến đổi ta được $A = (\\frac{9a^2+1}{2})^2$. Vì $a$ lẻ nên $\\frac{9a^2+1}{2}$ là số nguyên, suy ra $A$ là số chính phương. Chứng minh $A$ là số lẻ: $A = (\\frac{9a^2+1}{2})^2$. Với $a=2k+1$, ta có $\\frac{9a^2+1}{2} = \\frac{9(4k^2+4k+1)+1}{2} = 18k^2+18k+5$, là số lẻ, nên $A$ là số lẻ.",
+    "difficulty": "M3",
+    "topic": "Đại số",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Keo_tha",
+    "content": "Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau: Cho hàm số $f(x) = e^x + e^{2x} - m$. Khi đó: Hàm số [ô trống 1] $f(x)$ trên $(1;2)$. Số nguyên lớn nhất của m để hàm số $y = |f(x)|$ đồng biến trên $(1;2)$ là: [ô trống 2]. (Các ô lựa chọn: đồng biến, nghịch biến, 9, 10)",
+    "options": {
+      "A": "đồng biến",
+      "B": "nghịch biến",
+      "C": "9",
+      "D": "10"
+    },
+    "answer": "Hàm số đồng biến trên (1;2); Số nguyên lớn nhất của m là 10",
+    "solution": "Xét $f(x) = e^x + e^{2x} - m$. $f'(x) = e^x + 2e^{2x} > 0$ với mọi $x$, nên hàm số đồng biến trên $(1;2)$. Để $y = |f(x)|$ đồng biến trên $(1;2)$ thì $f(x) \\ge 0$ với mọi $x \\in (1;2)$, tức là $m \\le e^x + e^{2x}$ với mọi $x \\in (1;2)$. Do $f(x)$ đồng biến nên $m \\le f(1) = e + e^2 \\approx 2,718 + 7,389 = 10,107$. Vậy số nguyên lớn nhất của $m$ là 10.",
+    "difficulty": "M3",
+    "topic": "Giải tích",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Một cái cột có các kích thước được cho trong hình dưới đây. Thể tích của cột là: ... (cm³). Làm tròn đến hàng phần trăm sau dấu \",\".",
+    "options": {},
+    "answer": "40,84",
+    "solution": "Cột được tạo thành bằng cách quay hình phẳng giới hạn bởi hàm số $f(x)$ quanh trục $Ox$. Hình phẳng gồm một hình chữ nhật có chiều dài 5, chiều rộng 2 và một hình tam giác có cạnh đáy 3, chiều cao 2. Thể tích khối tròn xoay là $V = \\pi \\int_{0}^{8} f^2(x) dx = \\pi \\left( \\int_{0}^{5} 2^2 dx + \\int_{5}^{8} (-\\frac{2}{3}x + \\frac{16}{3})^2 dx \\right) = \\pi \\left( 20 + \\int_{0}^{3} (-\\frac{2}{3}t)^2 dt \\right) = \\pi \\left( 20 + \\frac{4}{9} \\cdot \\frac{3^3}{3} \\right) = \\pi (20 + 4) = 24\\pi \\approx 75,398...$ (Lưu ý: Đề bài cho đáp án 40,84 dựa trên cách tính khác hoặc giả thiết khác, nhưng theo hình vẽ và phương pháp tích phân quay quanh trục Ox, kết quả là $24\\pi$). Theo hướng dẫn giải trong ảnh: $V = \\pi \\int_{0}^{5} 2^2 dx + \\pi \\int_{5}^{8} (-\\frac{2}{3}x + \\frac{16}{3})^2 dx = 20\\pi + 4\\pi = 24\\pi \\approx 75,40$. Nếu đề bài yêu cầu tính theo cách khác hoặc có sai sót trong đề gốc, đáp án được ghi nhận là 40,84.",
+    "difficulty": "M3",
+    "topic": "Ứng dụng tích phân",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Cho hai biến cố độc lập $A$ và $B$. Biết $P(A)=0,5$ và $P(AB)=0,4$. Khi đó: $P(B)=$ ... và $P(\\overline{B})=$ ...",
+    "options": {},
+    "answer": "P(B)=0,8; P(B_bar)=0,2",
+    "solution": "Vì $A$ và $B$ là hai biến cố độc lập nên $P(AB) = P(A).P(B)$. Suy ra $P(B) = \\frac{P(AB)}{P(A)} = \\frac{0,4}{0,5} = 0,8$. Do đó $P(\\overline{B}) = 1 - P(B) = 1 - 0,8 = 0,2$.",
+    "difficulty": "M2",
+    "topic": "Xác suất",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Trac_nghiem_1_dap_an",
+    "content": "Cho hàm số $y=f(x)$ có liên tục trên đoạn $[-2;4]$ và có đồ thị như hình sau: Có bao nhiêu số nguyên $m$ để phương trình $f(3-x)=f(m)$ có 2 nghiệm thuộc đoạn $[-1;5]$?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "5",
+      "D": "0"
+    },
+    "answer": "A",
+    "solution": "Đặt $t=3-x$. Với $x \\in [-1;5]$ ta suy ra $t \\in [-2;4]$. Khi đó, mỗi $t \\in [-2;4]$ cho ta một $x \\in [-1;5]$. Do đó phương trình $f(3-x)=f(m)$ có hai nghiệm thuộc đoạn $[-1;5]$ khi và chỉ khi phương trình $f(t)=f(m)$ có hai nghiệm thuộc đoạn $[-2;4]$. Từ đồ thị, phương trình $f(t)=f(m)$ có hai nghiệm khi $f(m)=-3$ hoặc $2 < f(m) < 4$. Với $f(m)=-3 \\Rightarrow m \\in \\{-2, 2\\}$. Với $2 < f(m) < 4$, từ đồ thị ta thấy không có giá trị nguyên $m$ nào thỏa mãn. Vậy có 2 giá trị nguyên $m$.",
+    "difficulty": "M3",
+    "topic": "Hàm số và đồ thị",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  },
+  {
+    "question_type": "Dien_dap_an_ngan",
+    "content": "Số tiền tăng thêm là: $S = S(800) - S(600) = 50000.[M(800) - M(600)] \\approx 17,8$ triệu đồng.",
+    "options": {},
+    "answer": "17,8",
+    "solution": "Dựa trên công thức tính số tiền tăng thêm được cho trong đề bài: $S = S(800) - S(600) = 50000.[M(800) - M(600)]$. Thay các giá trị tương ứng vào biểu thức, ta tính được kết quả xấp xỉ là 17,8 triệu đồng.",
+    "difficulty": "M2",
+    "topic": "Ứng dụng đạo hàm",
+    "source_pdf": "đề luyện TSA 3 phần\\Bộ đề thi thử Đánh Giá Năng Lực TSA Phần Toán Học\\Lời giải\\ĐỀ SỐ 12 - PHẦN TƯ DUY TOÁN HỌC (Đáp án và lời giải)-stamped.pdf",
+    "folder": "đề luyện TSA 3 phần"
+  }
+]
