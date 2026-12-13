@@ -26,7 +26,15 @@ function mapToWebItem(q, sharedPassageImgs = new Set()) {
   } else if (q.options && typeof q.options === 'object') {
     if (Array.isArray(q.options.wordBank)) wordBank = q.options.wordBank;
     if (Array.isArray(q.options.blanks)) blanks = q.options.blanks;
+    if (!wordBank && !blanks) {
+      const entries = Object.entries(q.options).map(([k, v]) => ({ id: k, text: String(v) }));
+      if (entries.length) { if (isTF) statements = entries; else options = entries; }
+    }
   }
+
+    if ((!statements || !statements.length) && Array.isArray(q.statements) && q.statements.length) statements = q.statements;
+  if ((!wordBank || !wordBank.length) && Array.isArray(q.wordBank) && q.wordBank.length) wordBank = q.wordBank;
+  if ((!blanks || !blanks.length) && Array.isArray(q.blanks) && q.blanks.length) blanks = q.blanks;
 
   const groupImgs = sharedPassageImgs.size > 0 ? [...sharedPassageImgs] : undefined;
   const distinctQImgs = (q.figures || []).filter((img) => !sharedPassageImgs.has(img));
