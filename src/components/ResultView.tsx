@@ -130,6 +130,41 @@ export const ResultView: React.FC<ResultViewProps> = ({
     () => buildSectionDetailedReports(exam, result),
     [exam, result]
   );
+  const isScoreUnreleased = useMemo(() => {
+    if (isTestMode || !exam.access_code?.trim()) return false;
+    if (!exam.access_expires_at) return true;
+    const t = new Date(exam.access_expires_at).getTime();
+    return !Number.isFinite(t) || t > Date.now();
+  }, [exam.access_code, exam.access_expires_at, isTestMode]);
+
+  const scoreReleaseNotice = useMemo(() => {
+    const d = exam.access_expires_at ? new Date(exam.access_expires_at) : null;
+    if (d && Number.isFinite(d.getTime()) && d.getTime() > Date.now()) {
+      const dd = String(d.getDate()).padStart(2, '0');
+      const mm = String(d.getMonth() + 1).padStart(2, '0');
+      return 'K\u1ebft qu\u1ea3 thi th\u1eed s\u1ebd \u0111\u01b0\u1ee3c c\u1eadp nh\u1eadt v\u00e0o ng\u00e0y ' + dd + '/' + mm + '/' + d.getFullYear();
+    }
+    return 'K\u1ebft qu\u1ea3 thi th\u1eed s\u1ebd \u0111\u01b0\u1ee3c c\u1eadp nh\u1eadt khi qu\u1ea3n tr\u1ecb vi\u00ean c\u00f4ng b\u1ed1 \u0111i\u1ec3m';
+  }, [exam.access_expires_at]);
+
+  const rankingBreakdownRows = useMemo(() => {
+    const pal = ['#2563eb', '#16a34a', '#f59e0b', '#8b5cf6'];
+    if (!sectionDetailedReports.length) {
+      return [{ key: 'all', label: exam.section || 'T\u1ed5ng h\u1ee3p', count: result.correctCount, dot: '#2563eb' }];
+    }
+    return sectionDetailedReports.map((sec, i) => {
+      const lo = (sec.title || '').toLowerCase();
+      const [label, dot] = lo.includes('to\u00e1n')
+        ? ['T\u01b0 duy to\u00e1n h\u1ecdc', '#2563eb']
+        : lo.includes('\u0111\u1ecdc')
+          ? ['T\u01b0 duy \u0111\u1ecdc hi\u1ec3u', '#16a34a']
+          : (lo.includes('khoa h\u1ecdc') || lo.includes('gi\u1ea3i quy\u1ebft'))
+            ? ['T\u01b0 duy khoa h\u1ecdc', '#f59e0b']
+            : [sec.title, pal[i % pal.length]];
+      return { key: sec.sectionId || String(i), label, count: sec.correctCount, dot };
+    });
+  }, [sectionDetailedReports, exam.section, result.correctCount]);
+
   const tsaAnalysis = useMemo(
     () => analyzeTsaPerformance(exam, result),
     [exam, result, rubricTick]
@@ -200,13 +235,13 @@ export const ResultView: React.FC<ResultViewProps> = ({
             </button>
 
             <div className="flex items-center gap-2">
-              <button
+              {!isScoreUnreleased && (<button
                 onClick={() => setShowLeaderboard(true)}
                 className="btn btn-pill btn-sm"
               >
                 <Trophy className="w-3.5 h-3.5 text-amber-500" />
                 Bảng xếp hạng
-              </button>
+              </button>)}
               <button
                 onClick={onRetry}
                 className="btn btn-crimson btn-sm"
@@ -251,7 +286,58 @@ export const ResultView: React.FC<ResultViewProps> = ({
             </section>
           )}
 
-          {/* Level Up / +XP Banner */}
+          {isScoreUnreleased ? (<div className="space-y-5">
+<section className="glass-card rounded-[22px] px-5 py-4 flex flex-wrap items-center justify-between gap-3">
+  <div className="min-w-0">
+    <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-crimson">\u0110\u00e3 ghi nh\u1eadn b\u00e0i l\u00e0m</p>
+    <h1 className="text-base sm:text-lg font-semibold text-[#2a161b] dark:text-white truncate">{result.examTitle}</h1>
+    <p className="text-xs text-[#876870]">Th\u00ed sinh: <strong className="text-[#2a161b] dark:text-white">{result.studentName}</strong></p>
+  </div>
+  <div className="text-xs">
+    {saveStatus === 'saving' ? <span className="inline-flex items-center gap-1.5 text-[#876870]"><Clock className="w-3.5 h-3.5 animate-spin" /> \u0110ang l\u01b0u...</span>
+    : saveStatus === 'saved' ? <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 font-medium text-emerald-700"><CloudCheck className="w-3.5 h-3.5" /> \u0110\u00e3 l\u01b0u k\u1ebft qu\u1ea3</span>
+    : <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-50 border border-rose-200 px-3 py-1 font-medium text-rose-700"><CloudOff className="w-3.5 h-3.5" /> {saveError || 'Ch\u01b0a \u0111\u1ed3ng b\u1ed9'}</span>}
+  </div>
+</section>
+<section className="rounded-[22px] border border-black/[0.08] dark:border-white/10 bg-white dark:bg-[#1a0f14] p-5 sm:p-7 shadow-sm space-y-5">
+  <div className="flex flex-wrap items-center justify-between gap-2">
+    <h2 className="text-sm sm:text-base font-bold uppercase tracking-wide text-[#1f2937] dark:text-white">D\u1eee LI\u1ec6U X\u1ebeP H\u1ea0NG \u0110I\u1ec2M THI</h2>
+    <p className="text-xs sm:text-sm font-medium text-[#6b7280] dark:text-[#c49ba5]">{scoreReleaseNotice}</p>
+  </div>
+  <div className="rounded-2xl bg-[#f8f9fb] dark:bg-white/[0.03] border border-black/[0.04] p-4 sm:p-6">
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+      <div className="space-y-3">
+        <div className="flex items-center justify-between px-1">
+          <span className="text-sm font-bold text-[#1f2937] dark:text-white">S\u1ed1 c\u00e2u \u0111\u00fang:</span>
+          <span className="text-sm font-bold text-[#e11d48]">{result.correctCount} / {result.totalQuestions} c\u00e2u</span>
+        </div>
+        <div className="space-y-2">{rankingBreakdownRows.map((r) => (
+          <div key={r.key} className="flex items-center justify-between gap-3 rounded-xl bg-white dark:bg-white/[0.05] border border-black/[0.04] px-3.5 py-2.5 shadow-sm">
+            <span className="inline-flex items-center gap-2.5 text-sm text-[#374151] dark:text-[#f3e5e8] min-w-0">
+              <span className="w-2 h-2 rounded-full shrink-0" style={{ backgroundColor: r.dot }} /><span className="truncate">{r.label}</span>
+            </span>
+            <span className="text-sm font-bold text-[#1f2937] dark:text-white tabular-nums shrink-0">{r.count}</span>
+          </div>
+        ))}</div>
+      </div>
+      <div className="flex flex-col items-center justify-center py-2 text-center">
+        <span className="text-xs font-bold uppercase tracking-wider text-[#6b7280]">T\u1ed4NG \u0110I\u1ec2M</span>
+        <div className="mt-1 text-5xl sm:text-6xl font-extrabold text-[#e11d48] leading-none">??</div>
+        <span className="mt-3 inline-flex items-center rounded-full bg-[#e5e7eb] dark:bg-white/10 px-4 py-1 text-xs font-bold text-[#4b5563] dark:text-[#f3e5e8]">TOP ?%</span>
+      </div>
+      <div className="space-y-2">{['Kho\u1ea3ng \u0111i\u1ec3m c\u1ee7a b\u1ea1n','C\u00f9ng kho\u1ea3ng \u0111i\u1ec3m','Th\u1ea5p h\u01a1n b\u1ea1n','Cao h\u01a1n b\u1ea1n'].map((lb) => (
+        <div key={lb} className="flex items-center justify-between gap-3 rounded-xl bg-white dark:bg-white/[0.05] border border-black/[0.04] px-4 py-2.5 shadow-sm">
+          <span className="text-sm text-[#374151] dark:text-[#f3e5e8]">{lb}</span>
+          <span className="text-sm font-bold text-[#1f2937] dark:text-white">?</span>
+        </div>
+      ))}</div>
+    </div>
+  </div>
+  <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs text-[#6b7280] dark:text-[#c49ba5]">
+    <span>B\u00e0i l\u00e0m \u0111\u00e3 \u0111\u01b0\u1ee3c kh\u00f3a theo m\u00e3 thi. \u0110i\u1ec3m quy \u0111\u1ed5i, ph\u1ed5 \u0111i\u1ec3m v\u00e0 \u0111\u00e1p \u00e1n s\u1ebd m\u1edf khi c\u00f4ng b\u1ed1.</span>
+    <button type="button" onClick={onBackHome} className="btn btn-crimson btn-sm shrink-0"><ArrowLeft className="w-3.5 h-3.5" /> Quay v\u1ec1 Kho \u0111\u1ec1 thi</button>
+  </div>
+</section></div>) : (<>{/* Level Up / +XP Banner */}
           {xpAward && (
             <section
               className={`glass-card rounded-[24px] p-5 transition-all ${
@@ -967,7 +1053,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
               })
             )}
           </section>
-        </main>
+        </>)}</main>
       </div>
 
       <LeaderboardModal
