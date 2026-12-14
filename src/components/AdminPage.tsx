@@ -195,6 +195,8 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   const [copiedBulkCodes, setCopiedBulkCodes] = useState(false);
   const [quickCodeExam, setQuickCodeExam] = useState<Exam | null>(null);
   const [quickCodeInput, setQuickCodeInput] = useState('');
+  const [quickCodeHideScore, setQuickCodeHideScore] = useState(true);
+  const [quickCodeReleaseDate, setQuickCodeReleaseDate] = useState('');
   const [savingQuickCode, setSavingQuickCode] = useState(false);
   const [sections, setSections] = useState<ExamSection[]>([]);
   const [passages, setPassages] = useState<Passage[]>([]);
@@ -1376,7 +1378,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                 return (
                   <div
                     key={exam.id}
-                    className={`lift-card glass-card rounded-[22px] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-colors ${
+                    className={`lift-card glass-card rounded-[22px] p-4 sm:p-5 flex flex-col gap-3.5 transition-colors ${
                       isSelected
                         ? 'border-crimson/60 bg-[#ffeff1]/50 dark:bg-[#dc263e]/15'
                         : ''
@@ -1415,20 +1417,18 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                         <h3 className="text-sm sm:text-base font-medium text-[#2a161b] dark:text-white truncate">
                           {exam.title}
                         </h3>
-                        <div className="flex items-center gap-4 text-xs text-[#876870] dark:text-[#c49ba3] font-mono">
-                          <span className="inline-flex items-center gap-1">
-                            <FileText className="w-3.5 h-3.5 text-crimson" />
+                        <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-[#876870] dark:text-[#c49ba3] font-mono">
+                          <span className="inline-flex items-center gap-1 whitespace-nowrap"><FileText className="w-3.5 h-3.5 text-crimson" />
                             {exam.questions.length} câu hỏi
                           </span>
-                          <span className="inline-flex items-center gap-1">
-                            <Clock className="w-3.5 h-3.5 text-crimson" />
+                          <span className="inline-flex items-center gap-1 whitespace-nowrap"><Clock className="w-3.5 h-3.5 text-crimson" />
                             {exam.duration_minutes} phút
                           </span>
                         </div>
                       </div>
                     </div>
 
-                    <div className="flex flex-wrap items-center gap-2 shrink-0">
+                    <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-[var(--line)]/70">
                       <button
                         type="button"
                         onClick={() => {
@@ -1455,6 +1455,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                         onClick={() => {
                           setQuickCodeExam(exam);
                           setQuickCodeInput(exam.access_code || '');
+const exp = exam.access_expires_at ? new Date(exam.access_expires_at).getTime() : NaN;
+setQuickCodeHideScore(!(Boolean(exam.access_code) && Number.isFinite(exp) && exp <= Date.now()));
+setQuickCodeReleaseDate(Number.isFinite(exp) && exp > Date.now() ? String(exam.access_expires_at).slice(0, 10) : '');
                         }}
                         className={`btn btn-pill btn-sm ${
                           exam.access_code
@@ -3116,7 +3119,8 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                   🎲 Tạo mã
                 </button>
               </div>
-              <div className="flex flex-wrap items-center justify-end gap-2 pt-1">
+              <div className="rounded-xl border border-[var(--line)] bg-[#fff9fa] dark:bg-white/[0.03] p-3 space-y-2"><label className="flex items-start gap-2 cursor-pointer"><input type="checkbox" checked={quickCodeHideScore} onChange={(e) => setQuickCodeHideScore(e.target.checked)} className="mt-0.5 h-4 w-4 rounded text-crimson" /><span className="text-xs text-[#2a161b] dark:text-white"><strong>Ẩn điểm tổng &amp; đáp án (chờ công bố)</strong><span className="block text-[11px] text-[#876870]">Chỉ hiện số câu đúng từng phần; tổng điểm hiện ?? và TOP ?%.</span></span></label>{quickCodeHideScore && (<div className="flex items-center justify-between gap-2 pt-1"><span className="text-xs text-[#5e4249]">Ngày công bố:</span><input type="date" value={quickCodeReleaseDate} onChange={(e) => setQuickCodeReleaseDate(e.target.value)} className="rounded-lg border border-[var(--line)] px-2 py-1 text-xs" /></div>)}</div>
+<div className="flex flex-wrap items-center justify-end gap-2 pt-1">
                 {quickCodeExam.access_code && (
                   <button
                     type="button"
@@ -3126,8 +3130,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                       try {
                         const res = await updateExamAccessCode({
                           examId: quickCodeExam.id,
-                          accessCode: null,
-                        });
+                          accessCode: null, codeExpiresAt: null });
                         if (!res.ok) {
                           setStatusBanner({
                             type: 'error',
@@ -3161,10 +3164,8 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     setSavingQuickCode(true);
                     try {
                       const clean = quickCodeInput.trim().toUpperCase();
-                      const res = await updateExamAccessCode({
-                        examId: quickCodeExam.id,
-                        accessCode: clean || null,
-                      });
+                      const codeExpiresAt = !clean ? null : quickCodeHideScore ? (quickCodeReleaseDate ? `${quickCodeReleaseDate}T23:59:59+07:00` : null) : '2000-01-01T00:00:00.000Z';
+const res = await updateExamAccessCode({ examId: quickCodeExam.id, accessCode: clean || null, codeExpiresAt });
                       if (!res.ok) {
                         setStatusBanner({
                           type: 'error',

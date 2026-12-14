@@ -228,9 +228,9 @@ export const HomePage: React.FC<HomePageProps> = ({
           scrolled ? 'is-scrolled' : ''
         }`}
       >
-        <div className="pointer-events-auto mx-auto flex h-[54px] sm:h-[58px] max-w-[1220px] items-center justify-between gap-3 rounded-full site-nav-pill pl-4 sm:pl-6 pr-2 sm:pr-2.5">
+        <div className="pointer-events-auto mx-auto flex h-[54px] sm:h-[58px] max-w-[1460px] items-center justify-between gap-3 rounded-full site-nav-pill pl-4 sm:pl-6 pr-2 sm:pr-2.5">
           {/* Left: Brand + Desktop Navigation */}
-          <div className="flex items-center gap-5 lg:gap-7 min-w-0">
+          <div className="flex items-center gap-3 xl:gap-4 min-w-0">
             <a
               href="#top"
               onClick={(e) => {
@@ -242,11 +242,11 @@ export const HomePage: React.FC<HomePageProps> = ({
               <ParabolLogo size={26} />
             </a>
 
-            <nav className="hidden xl:flex items-center gap-0.5" aria-label="Điều hướng chính">
+            <nav className="hidden xl:flex items-center gap-0.5 shrink-0" aria-label="Điều hướng chính">
               <button
                 type="button"
                 onClick={() => scrollToSection('exam-library')}
-                className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="rounded-full px-2 py-1.5 text-[12px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 Kho đề thi
               </button>
@@ -257,7 +257,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   setLeaderboardInitialTab('xp');
                   setLeaderboardOpen(true);
                 }}
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full px-2 py-1.5 text-[12px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 <Trophy className="w-3.5 h-3.5 text-amber-500 shrink-0" />
                 Bảng xếp hạng
@@ -265,7 +265,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => setRanksModalOpen(true)}
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full px-2 py-1.5 text-[12px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 <Award className="w-3.5 h-3.5 text-crimson shrink-0" />
                 Cấp bậc &amp; Danh hiệu
@@ -273,7 +273,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={onOpenBounty}
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap font-medium text-crimson bg-[#fff5f6] hover:bg-[#ffe8ec] transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full px-2 py-1.5 text-[12px] whitespace-nowrap shrink-0 font-medium text-crimson bg-[#fff5f6] hover:bg-[#ffe8ec] transition-all cursor-pointer"
               >
                 <Flame className="w-3.5 h-3.5 text-crimson shrink-0" />
                 Truy nã câu khó
@@ -281,7 +281,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => setIdLookupOpen(true)}
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap font-medium text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full px-2 py-1.5 text-[12px] whitespace-nowrap shrink-0 font-medium text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 <Search className="w-3.5 h-3.5 text-crimson shrink-0" />
                 Tra ID câu hỏi
@@ -289,7 +289,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => setCompareModalOpen(true)}
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full px-2 py-1.5 text-[12px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 <Compass className="w-3.5 h-3.5 text-crimson shrink-0" />
                 So kè cửa đỗ
@@ -297,7 +297,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => scrollToSection('manifesto')}
-                className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="rounded-full px-2 py-1.5 text-[12px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 Giới thiệu
               </button>
@@ -339,7 +339,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                       {(userDisplayName[0] || 'U').toUpperCase()}
                     </div>
                   )}
-                  <div className="hidden md:flex flex-col min-w-[115px] max-w-[170px] gap-0.5">
+                  <div className="hidden md:flex flex-col min-w-0 max-w-[215px] gap-0.5">
                     <div className="flex items-center gap-1.5">
                       <span className="text-xs font-semibold text-[#2a161b] truncate">
                         {userDisplayName}
