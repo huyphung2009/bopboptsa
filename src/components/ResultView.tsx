@@ -26,11 +26,6 @@ import {
   buildSectionDetailedReports,
   generateGeminiSectionAdvice,
 } from '../utils/sectionReportAdvisor';
-import {
-  analyzeTsaPerformance,
-  formatHandbookExplanation,
-  loadTsaRubricFromPublic,
-} from '../utils/tsaRubricEngine';
 import { buildWeakPointPracticeExam } from '../utils/weakPointGenerator';
 import { CloudBackdrop } from './CloudBackdrop';
 import { LeaderboardModal } from './LeaderboardModal';
@@ -97,14 +92,6 @@ export const ResultView: React.FC<ResultViewProps> = ({
   const [loadingAiAdvice, setLoadingAiAdvice] = useState(false);
   const [aiAdviceError, setAiAdviceError] = useState<string | null>(null);
 
-  const [rubricTick, setRubricTick] = useState(0);
-
-  useEffect(() => {
-    void loadTsaRubricFromPublic().then((ok) => {
-      if (ok) setRubricTick((t) => t + 1);
-    });
-  }, []);
-
   useEffect(() => {
     const ids = exam.questions.map((q) => q.id);
     if (ids.length === 0) return;
@@ -130,45 +117,6 @@ export const ResultView: React.FC<ResultViewProps> = ({
     () => buildSectionDetailedReports(exam, result),
     [exam, result]
   );
-  const isScoreUnreleased = useMemo(() => {
-    if (isTestMode || !exam.access_code?.trim()) return false;
-    if (!exam.access_expires_at) return true;
-    const t = new Date(exam.access_expires_at).getTime();
-    return !Number.isFinite(t) || t > Date.now();
-  }, [exam.access_code, exam.access_expires_at, isTestMode]);
-
-  const scoreReleaseNotice = useMemo(() => {
-    const d = exam.access_expires_at ? new Date(exam.access_expires_at) : null;
-    if (d && Number.isFinite(d.getTime()) && d.getTime() > Date.now()) {
-      const dd = String(d.getDate()).padStart(2, '0');
-      const mm = String(d.getMonth() + 1).padStart(2, '0');
-      return 'Kết quả thi thử sẽ được cập nhật vào ngày ' + dd + '/' + mm + '/' + d.getFullYear();
-    }
-    return 'Kết quả thi thử sẽ được cập nhật khi quản trị viên công bố điểm';
-  }, [exam.access_expires_at]);
-
-  const rankingBreakdownRows = useMemo(() => {
-    const pal = ['#2563eb', '#16a34a', '#f59e0b', '#8b5cf6'];
-    if (!sectionDetailedReports.length) {
-      return [{ key: 'all', label: exam.section || 'Tổng hợp', count: result.correctCount, dot: '#2563eb' }];
-    }
-    return sectionDetailedReports.map((sec, i) => {
-      const lo = (sec.title || '').toLowerCase();
-      const [label, dot] = lo.includes('toán')
-        ? ['Tư duy toán học', '#2563eb']
-        : lo.includes('đọc')
-          ? ['Tư duy đọc hiểu', '#16a34a']
-          : (lo.includes('khoa học') || lo.includes('giải quyết'))
-            ? ['Tư duy khoa học', '#f59e0b']
-            : [sec.title, pal[i % pal.length]];
-      return { key: sec.sectionId || String(i), label, count: sec.correctCount, dot };
-    });
-  }, [sectionDetailedReports, exam.section, result.correctCount]);
-
-  const tsaAnalysis = useMemo(
-    () => analyzeTsaPerformance(exam, result),
-    [exam, result, rubricTick]
-  );
   const hasTrackedTimes = Boolean(
     result.questionTimes && Object.keys(result.questionTimes).length > 0
   );
@@ -177,12 +125,9 @@ export const ResultView: React.FC<ResultViewProps> = ({
     setAiAdviceError(null);
     let apiKey = '';
     try {
-      apiKey =
-        localStorage.getItem('parabol-gemini-api-key') ||
-        (import.meta.env.VITE_GEMINI_API_KEY as string | undefined) ||
-        '';
+      apiKey = localStorage.getItem('parabol-gemini-api-key') || '';
     } catch {
-      apiKey = (import.meta.env.VITE_GEMINI_API_KEY as string | undefined) || '';
+      apiKey = '';
     }
     if (!apiKey.trim()) {
       const entered = window.prompt(
@@ -200,7 +145,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
     setLoadingAiAdvice(true);
     try {
       const model =
-        localStorage.getItem('parabol-gemini-model') || 'gemini-flash-latest';
+        localStorage.getItem('parabol-gemini-model') || 'gemini-3.8-flash';
       const advice = await generateGeminiSectionAdvice({
         apiKey,
         model,
@@ -235,13 +180,13 @@ export const ResultView: React.FC<ResultViewProps> = ({
             </button>
 
             <div className="flex items-center gap-2">
-              {!isScoreUnreleased && (<button
+              <button
                 onClick={() => setShowLeaderboard(true)}
                 className="btn btn-pill btn-sm"
               >
                 <Trophy className="w-3.5 h-3.5 text-amber-500" />
                 Bảng xếp hạng
-              </button>)}
+              </button>
               <button
                 onClick={onRetry}
                 className="btn btn-crimson btn-sm"
@@ -286,58 +231,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
             </section>
           )}
 
-          {isScoreUnreleased ? (<div className="space-y-5">
-<section className="glass-card rounded-[22px] px-5 py-4 flex flex-wrap items-center justify-between gap-3">
-  <div className="min-w-0">
-    <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-crimson">Đã ghi nhận bài làm</p>
-    <h1 className="text-base sm:text-lg font-semibold text-[#2a161b] dark:text-white truncate">{result.examTitle}</h1>
-    <p className="text-xs text-[#876870]">Thí sinh: <strong className="text-[#2a161b] dark:text-white">{result.studentName}</strong></p>
-  </div>
-  <div className="text-xs">
-    {saveStatus === 'saving' ? <span className="inline-flex items-center gap-1.5 text-[#876870]"><Clock className="w-3.5 h-3.5 animate-spin" /> Đang lưu...</span>
-    : saveStatus === 'saved' ? <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 font-medium text-emerald-700"><CloudCheck className="w-3.5 h-3.5" /> Đã lưu kết quả</span>
-    : <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-50 border border-rose-200 px-3 py-1 font-medium text-rose-700"><CloudOff className="w-3.5 h-3.5" /> {saveError || 'Chưa đồng bộ'}</span>}
-  </div>
-</section>
-<section className="rounded-[22px] border border-black/[0.08] dark:border-white/10 bg-white dark:bg-[#1a0f14] p-5 sm:p-7 shadow-sm space-y-5">
-  <div className="flex flex-wrap items-center justify-between gap-2">
-    <h2 className="text-sm sm:text-base font-bold uppercase tracking-wide text-[#1f2937] dark:text-white">DỮ LIỆU XẾP HẠNG ĐIỂM THI</h2>
-    <p className="text-xs sm:text-sm font-medium text-[#6b7280] dark:text-[#c49ba5]">{scoreReleaseNotice}</p>
-  </div>
-  <div className="rounded-2xl bg-[#f8f9fb] dark:bg-white/[0.03] border border-black/[0.04] p-4 sm:p-6">
-    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
-      <div className="space-y-3">
-        <div className="flex items-center justify-between px-1">
-          <span className="text-sm font-bold text-[#1f2937] dark:text-white">Số câu đúng:</span>
-          <span className="text-sm font-bold text-[#e11d48]">{result.correctCount} / {result.totalQuestions} câu</span>
-        </div>
-        <div className="space-y-2">{rankingBreakdownRows.map((r) => (
-          <div key={r.key} className="flex items-center justify-between gap-3 rounded-xl bg-white dark:bg-white/[0.05] border border-black/[0.04] px-3.5 py-2.5 shadow-sm">
-            <span className="inline-flex items-center gap-2.5 text-sm text-[#374151] dark:text-[#f3e5e8] min-w-0">
-              <span className="w-2 h-2 rounded-full shrink-0" style={{ backgroundColor: r.dot }} /><span className="truncate">{r.label}</span>
-            </span>
-            <span className="text-sm font-bold text-[#1f2937] dark:text-white tabular-nums shrink-0">{r.count}</span>
-          </div>
-        ))}</div>
-      </div>
-      <div className="flex flex-col items-center justify-center py-2 text-center">
-        <span className="text-xs font-bold uppercase tracking-wider text-[#6b7280]">TỔNG ĐIỂM</span>
-        <div className="mt-1 text-5xl sm:text-6xl font-extrabold text-[#e11d48] leading-none">??</div>
-        <span className="mt-3 inline-flex items-center rounded-full bg-[#e5e7eb] dark:bg-white/10 px-4 py-1 text-xs font-bold text-[#4b5563] dark:text-[#f3e5e8]">TOP ?%</span>
-      </div>
-      <div className="space-y-2">{['Khoảng điểm của bạn','Cùng khoảng điểm','Thấp hơn bạn','Cao hơn bạn'].map((lb) => (
-        <div key={lb} className="flex items-center justify-between gap-3 rounded-xl bg-white dark:bg-white/[0.05] border border-black/[0.04] px-4 py-2.5 shadow-sm">
-          <span className="text-sm text-[#374151] dark:text-[#f3e5e8]">{lb}</span>
-          <span className="text-sm font-bold text-[#1f2937] dark:text-white">?</span>
-        </div>
-      ))}</div>
-    </div>
-  </div>
-  <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs text-[#6b7280] dark:text-[#c49ba5]">
-    <span>Bài làm đã được khóa theo mã thi. Điểm quy đổi, phổ điểm và đáp án sẽ mở khi công bố.</span>
-    <button type="button" onClick={onBackHome} className="btn btn-crimson btn-sm shrink-0"><ArrowLeft className="w-3.5 h-3.5" /> Quay về Kho đề thi</button>
-  </div>
-</section></div>) : (<>{/* Level Up / +XP Banner */}
+          {/* Level Up / +XP Banner */}
           {xpAward && (
             <section
               className={`glass-card rounded-[24px] p-5 transition-all ${
@@ -457,116 +351,6 @@ export const ResultView: React.FC<ResultViewProps> = ({
               }
               return null;
             })()}
-          </section>
-
-          {/* TSA Handbook Rubric & IRT Ranking Engine */}
-          <section className="glass-card rounded-[24px] p-5 sm:p-6 space-y-5">
-            <div className="flex flex-wrap items-start justify-between gap-3">
-              <div>
-                <h2 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-crimson">
-                  Xếp hạng Năng lực &amp; Phân tích Chuẩn Cẩm nang TSA
-                </h2>
-                <p className="text-xs text-[#876870] dark:text-[#c49ba3] mt-0.5">
-                  Ước lượng năng lực theo trọng số IRT (M1:M2:M3 = 4:3:3) &amp; chuẩn xét tuyển ĐHBK Hà Nội
-                </p>
-              </div>
-              <span
-                className={`inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold ${tsaAnalysis.tierBadgeClass}`}
-              >
-                {tsaAnalysis.tierLabel}
-              </span>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-4 gap-3">
-              <div className="rounded-2xl border border-[var(--line)] bg-[#fff6f7]/80 dark:bg-[#241219]/75 p-3.5">
-                <div className="text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3]">
-                  Điểm IRT ước lượng
-                </div>
-                <div className="text-2xl font-bold font-mono text-crimson dark:text-[#fbbac3] mt-1">
-                  {tsaAnalysis.irtEstimatedScore.toFixed(2)}
-                  <span className="text-xs font-normal text-[#876870]">
-                    /{tsaAnalysis.maxScale}
-                  </span>
-                </div>
-                <div className="text-[11px] text-[#5e4249] dark:text-[#ebc9cf] mt-0.5">
-                  Top {tsaAnalysis.percentileTop}% thí sinh
-                </div>
-              </div>
-
-              {tsaAnalysis.levelStats.map((lv) => (
-                <div
-                  key={lv.level}
-                  className="rounded-2xl border border-[var(--line)] bg-white/80 dark:bg-[#1d0f15]/75 p-3.5 space-y-1.5"
-                >
-                  <div className="flex items-center justify-between text-xs font-semibold text-[#2a161b] dark:text-[#fff2f4]">
-                    <span>{lv.shortLabel}</span>
-                    <span className="font-mono text-crimson dark:text-[#fbbac3]">
-                      {lv.correct}/{lv.total}
-                    </span>
-                  </div>
-                  <div className="h-2 w-full rounded-full bg-[#f5e3e6] dark:bg-[#311922] overflow-hidden">
-                    <div
-                      className="h-full rounded-full bg-crimson transition-all"
-                      style={{ width: `${lv.accuracyPct}%` }}
-                    />
-                  </div>
-                  <div className="flex items-center justify-between text-[11px] text-[#876870] dark:text-[#c49ba3]">
-                    <span>Đạt {lv.accuracyPct}%</span>
-                    <span>Chuẩn đề {lv.targetRatioPct}%</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div className="rounded-2xl border border-[var(--line)] bg-white/75 dark:bg-[#1d0f15]/70 p-4 space-y-2.5">
-                <div className="text-xs font-bold uppercase tracking-wider text-[#5e4249] dark:text-[#ebc9cf]">
-                  Điểm mạnh &amp; Điểm cần cải thiện theo Dạng bài
-                </div>
-                <div className="space-y-1.5">
-                  {tsaAnalysis.topicStats.slice(0, 6).map((t) => (
-                    <div
-                      key={`${t.domain}:${t.topicCode}`}
-                      className="flex items-center justify-between text-xs gap-2"
-                    >
-                      <span className="text-[#2a161b] dark:text-[#fff2f4] truncate">
-                        {t.topicLabel}
-                      </span>
-                      <div className="flex items-center gap-2 shrink-0 font-mono">
-                        <span className="text-[#876870]">
-                          {t.correct}/{t.total}
-                        </span>
-                        <span
-                          className={`px-1.5 py-0.5 rounded text-[11px] font-semibold ${
-                            t.accuracyPct >= 75
-                              ? 'bg-emerald-50 text-emerald-700'
-                              : t.accuracyPct >= 50
-                                ? 'bg-amber-50 text-amber-700'
-                                : 'bg-rose-50 text-rose-700'
-                          }`}
-                        >
-                          {t.accuracyPct}%
-                        </span>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="rounded-2xl border border-[var(--line)] bg-[#fff9fa]/90 dark:bg-[#241219]/70 p-4 space-y-2">
-                <div className="text-xs font-bold uppercase tracking-wider text-crimson dark:text-[#fbbac3]">
-                  Lộ trình bứt phá theo Cẩm nang TSA
-                </div>
-                <p className="text-xs font-medium text-[#2a161b] dark:text-[#fff2f4]">
-                  {tsaAnalysis.hustReadiness}
-                </p>
-                <ul className="space-y-1.5 text-xs text-[#5e4249] dark:text-[#ebc9cf] list-disc pl-4">
-                  {tsaAnalysis.roadmap.map((step, i) => (
-                    <li key={i}>{step}</li>
-                  ))}
-                </ul>
-              </div>
-            </div>
           </section>
 
           {/* Detailed Section Report & Advisory */}
@@ -923,16 +707,6 @@ export const ResultView: React.FC<ResultViewProps> = ({
                         <span className="text-xs text-[#876870] dark:text-[#c49ba3]">
                           {q.section}
                         </span>
-                        {tsaAnalysis.questionRubrics[q.id] && (
-                          <>
-                            <span className="rounded-full border border-[var(--line)] bg-[#fff5f6] dark:bg-[#2a141c] px-2 py-0.5 text-[11px] font-medium text-[#5e4249] dark:text-[#ebc9cf]">
-                              {tsaAnalysis.questionRubrics[q.id].topicLabel}
-                            </span>
-                            <span className="rounded-full bg-amber-50 border border-amber-200 px-2 py-0.5 text-[11px] font-mono font-semibold text-amber-800">
-                              {tsaAnalysis.questionRubrics[q.id].level}
-                            </span>
-                          </>
-                        )}
                       </div>
 
                       <div className="flex flex-wrap items-center gap-2">
@@ -998,36 +772,17 @@ export const ResultView: React.FC<ResultViewProps> = ({
                     )}
 
                     <QuestionRenderer
-                      question={(() => {
-                        if (!passage || (!q.passageId && !q.passage_id)) return q;
-                        const pSet = new Set([
-                          ...(passage.images ?? []),
-                          ...(passage.media_url ? [passage.media_url] : []),
-                        ]);
-                        if (pSet.size === 0) return q;
-                        return {
-                          ...q,
-                          images: (q.images ?? []).filter((img) => !pSet.has(img)),
-                          media_url:
-                            q.media_url && pSet.has(q.media_url) ? null : q.media_url,
-                        };
-                      })()}
+                      question={q}
                       answer={result.answers[q.id]}
                       readOnly
                     />
 
-                    {(q.explanation || tsaAnalysis.questionRubrics[q.id]) && (
+                    {q.explanation && (
                       <div className="rounded-2xl border border-[#dc263e]/20 bg-[#fff5f6]/85 dark:bg-[#241219]/80 p-4 text-sm text-[#2a161b] dark:text-[#fff2f4] leading-relaxed">
                         <div className="text-[11px] font-semibold uppercase tracking-wider text-crimson dark:text-[#ef6c7e] mb-1">
-                          Lời giải chuẩn Cẩm nang TSA
+                          Lời giải
                         </div>
-                        <MathText
-                          text={formatHandbookExplanation(
-                            q,
-                            q.explanation,
-                            passage
-                          )}
-                        />
+                        <MathText text={q.explanation} />
                       </div>
                     )}
 
@@ -1053,7 +808,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
               })
             )}
           </section>
-        </>)}</main>
+        </main>
       </div>
 
       <LeaderboardModal

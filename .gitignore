@@ -9,13 +9,13 @@ lerna-debug.log*
 
 # Dependencies & Build
 node_modules/
-.venv/
 dist/
 dist-ssr/
 
 # Environment variables
-.env*
-!.env.example
+.env
+.env.local
+.env.*.local
 *.local
 
 # Editor directories and files
@@ -33,7 +33,9 @@ dist-ssr/
 pdf_inbox/
 processed_pdfs/
 
-bank/*_v1_backup/
-pdf_inbox/
-
-public/tsa_images/
+.env
+.env*
+scripts/pipeline/.env
+*.pdf
+__pycache__/
+*.pyc

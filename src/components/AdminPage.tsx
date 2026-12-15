@@ -77,7 +77,6 @@ const ADMIN_DRAFT_STORAGE_KEY = 'parabol-admin-exam-draft-v1';
 const GEMINI_KEY_STORAGE = 'parabol-gemini-api-key';
 const GEMINI_MODEL_STORAGE = 'parabol-gemini-model';
 const GEMINI_MODEL_PRESETS = [
-  'gemini-flash-latest',
   'gemini-2.5-flash',
   'gemini-3-flash-preview',
   'gemini-3.1-pro-preview',
@@ -195,8 +194,6 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   const [copiedBulkCodes, setCopiedBulkCodes] = useState(false);
   const [quickCodeExam, setQuickCodeExam] = useState<Exam | null>(null);
   const [quickCodeInput, setQuickCodeInput] = useState('');
-  const [quickCodeHideScore, setQuickCodeHideScore] = useState(true);
-  const [quickCodeReleaseDate, setQuickCodeReleaseDate] = useState('');
   const [savingQuickCode, setSavingQuickCode] = useState(false);
   const [sections, setSections] = useState<ExamSection[]>([]);
   const [passages, setPassages] = useState<Passage[]>([]);
@@ -215,9 +212,8 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
   // AI PDF Importer state
   const [geminiApiKey, setGeminiApiKey] = useState<string>(() => {
-    const envKey = (import.meta.env.VITE_GEMINI_API_KEY as string | undefined) ?? '';
-    if (typeof window === 'undefined') return envKey;
-    return localStorage.getItem(GEMINI_KEY_STORAGE) || envKey;
+    if (typeof window === 'undefined') return '';
+    return localStorage.getItem(GEMINI_KEY_STORAGE) ?? '';
   });
   const [geminiModel, setGeminiModel] = useState<string>(() => {
     if (typeof window === 'undefined') return DEFAULT_GEMINI_MODEL;
@@ -245,8 +241,6 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   });
   const [showApiKey, setShowApiKey] = useState(false);
   const [pdfFile, setPdfFile] = useState<File | null>(null);
-  const [driveUrl, setDriveUrl] = useState<string>('');
-  const [ingestingDrive, setIngestingDrive] = useState(false);
   const [expectedQuestionCount, setExpectedQuestionCount] = useState<string>('');
   const [isDraggingPdf, setIsDraggingPdf] = useState(false);
   const [extractingPdf, setExtractingPdf] = useState(false);
@@ -685,43 +679,6 @@ export const AdminPage: React.FC<AdminPageProps> = ({
         type: 'error',
         text: `Không thể lưu lên Supabase: ${res.errorMessage}`,
       });
-    }
-  };
-
-  const handleIngestDrive = async () => {
-    setStatusBanner(null);
-    if (!driveUrl.trim()) {
-      setStatusBanner({ type: 'error', text: 'Vui lòng dán link Google Drive (folder hoặc file PDF công khai).' });
-      return;
-    }
-    setIngestingDrive(true);
-    try {
-      const res = await fetch('/api/admin/ingest-drive', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ driveUrl: driveUrl.trim() }),
-      });
-      const data = (await res.json()) as {
-        ok: boolean;
-        output?: string;
-        error?: string;
-      };
-      if (!res.ok || !data.ok) {
-        throw new Error(data.error || 'Không thể nạp đề từ Google Drive');
-      }
-      setDriveUrl('');
-      await loadRepo();
-      setStatusBanner({
-        type: 'success',
-        text: `Đã tải & nạp đề từ Google Drive thành công! ${data.output?.split('\n').filter((l) => l.includes('[SUMMARY]')).pop() ?? ''}`,
-      });
-    } catch (err) {
-      setStatusBanner({
-        type: 'error',
-        text: err instanceof Error ? `Lỗi Google Drive ingest: ${err.message}` : 'Lỗi Google Drive ingest.',
-      });
-    } finally {
-      setIngestingDrive(false);
     }
   };
 
@@ -1378,7 +1335,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                 return (
                   <div
                     key={exam.id}
-                    className={`lift-card glass-card rounded-[22px] p-4 sm:p-5 flex flex-col gap-3.5 transition-colors ${
+                    className={`lift-card glass-card rounded-[22px] p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-colors ${
                       isSelected
                         ? 'border-crimson/60 bg-[#ffeff1]/50 dark:bg-[#dc263e]/15'
                         : ''
@@ -1417,18 +1374,20 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                         <h3 className="text-sm sm:text-base font-medium text-[#2a161b] dark:text-white truncate">
                           {exam.title}
                         </h3>
-                        <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-[#876870] dark:text-[#c49ba3] font-mono">
-                          <span className="inline-flex items-center gap-1 whitespace-nowrap"><FileText className="w-3.5 h-3.5 text-crimson" />
+                        <div className="flex items-center gap-4 text-xs text-[#876870] dark:text-[#c49ba3] font-mono">
+                          <span className="inline-flex items-center gap-1">
+                            <FileText className="w-3.5 h-3.5 text-crimson" />
                             {exam.questions.length} câu hỏi
                           </span>
-                          <span className="inline-flex items-center gap-1 whitespace-nowrap"><Clock className="w-3.5 h-3.5 text-crimson" />
+                          <span className="inline-flex items-center gap-1">
+                            <Clock className="w-3.5 h-3.5 text-crimson" />
                             {exam.duration_minutes} phút
                           </span>
                         </div>
                       </div>
                     </div>
 
-                    <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-[var(--line)]/70">
+                    <div className="flex flex-wrap items-center gap-2 shrink-0">
                       <button
                         type="button"
                         onClick={() => {
@@ -1455,9 +1414,6 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                         onClick={() => {
                           setQuickCodeExam(exam);
                           setQuickCodeInput(exam.access_code || '');
-const exp = exam.access_expires_at ? new Date(exam.access_expires_at).getTime() : NaN;
-setQuickCodeHideScore(!(Boolean(exam.access_code) && Number.isFinite(exp) && exp <= Date.now()));
-setQuickCodeReleaseDate(Number.isFinite(exp) && exp > Date.now() ? String(exam.access_expires_at).slice(0, 10) : '');
                         }}
                         className={`btn btn-pill btn-sm ${
                           exam.access_code
@@ -1891,28 +1847,6 @@ setQuickCodeReleaseDate(Number.isFinite(exp) && exp > Date.now() ? String(exam.a
                     {extractingPdf ? 'Đang bóc tách...' : 'Bóc tách đề từ PDF'}
                   </button>
                 </div>
-              </div>
-
-              {/* Google Drive Folder / File Ingest */}
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 rounded-2xl border border-[var(--line)] bg-[#fff6f7]/80 dark:bg-[#190c11]/70 p-3.5">
-                <input
-                  type="url"
-                  value={driveUrl}
-                  onChange={(e) => setDriveUrl(e.target.value)}
-                  placeholder="Dán link Google Drive (folder hoặc file PDF công khai)..."
-                  className="flex-1 rounded-full border border-[var(--line)] bg-white dark:bg-[#190c11] px-4 py-2 text-xs text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:outline-none"
-                />
-                <button
-                  type="button"
-                  onClick={() => {
-                    void handleIngestDrive();
-                  }}
-                  disabled={ingestingDrive || !driveUrl.trim()}
-                  className="btn btn-crimson btn-sm shrink-0"
-                >
-                  <Upload className="w-3.5 h-3.5" />
-                  {ingestingDrive ? 'Đang tải & nạp...' : 'Nạp từ Google Drive'}
-                </button>
               </div>
 
               {extractingPdf && (
@@ -3119,8 +3053,7 @@ setQuickCodeReleaseDate(Number.isFinite(exp) && exp > Date.now() ? String(exam.a
                   🎲 Tạo mã
                 </button>
               </div>
-              <div className="rounded-xl border border-[var(--line)] bg-[#fff9fa] dark:bg-white/[0.03] p-3 space-y-2"><label className="flex items-start gap-2 cursor-pointer"><input type="checkbox" checked={quickCodeHideScore} onChange={(e) => setQuickCodeHideScore(e.target.checked)} className="mt-0.5 h-4 w-4 rounded text-crimson" /><span className="text-xs text-[#2a161b] dark:text-white"><strong>Ẩn điểm tổng &amp; đáp án (chờ công bố)</strong><span className="block text-[11px] text-[#876870]">Chỉ hiện số câu đúng từng phần; tổng điểm hiện ?? và TOP ?%.</span></span></label>{quickCodeHideScore && (<div className="flex items-center justify-between gap-2 pt-1"><span className="text-xs text-[#5e4249]">Ngày công bố:</span><input type="date" value={quickCodeReleaseDate} onChange={(e) => setQuickCodeReleaseDate(e.target.value)} className="rounded-lg border border-[var(--line)] px-2 py-1 text-xs" /></div>)}</div>
-<div className="flex flex-wrap items-center justify-end gap-2 pt-1">
+              <div className="flex flex-wrap items-center justify-end gap-2 pt-1">
                 {quickCodeExam.access_code && (
                   <button
                     type="button"
@@ -3130,7 +3063,8 @@ setQuickCodeReleaseDate(Number.isFinite(exp) && exp > Date.now() ? String(exam.a
                       try {
                         const res = await updateExamAccessCode({
                           examId: quickCodeExam.id,
-                          accessCode: null, codeExpiresAt: null });
+                          accessCode: null,
+                        });
                         if (!res.ok) {
                           setStatusBanner({
                             type: 'error',
@@ -3164,8 +3098,10 @@ setQuickCodeReleaseDate(Number.isFinite(exp) && exp > Date.now() ? String(exam.a
                     setSavingQuickCode(true);
                     try {
                       const clean = quickCodeInput.trim().toUpperCase();
-                      const codeExpiresAt = !clean ? null : quickCodeHideScore ? (quickCodeReleaseDate ? `${quickCodeReleaseDate}T23:59:59+07:00` : null) : '2000-01-01T00:00:00.000Z';
-const res = await updateExamAccessCode({ examId: quickCodeExam.id, accessCode: clean || null, codeExpiresAt });
+                      const res = await updateExamAccessCode({
+                        examId: quickCodeExam.id,
+                        accessCode: clean || null,
+                      });
                       if (!res.ok) {
                         setStatusBanner({
                           type: 'error',
