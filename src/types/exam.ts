@@ -39,6 +39,13 @@ export interface DragDropBlank {
   correctWord: string;
 }
 
+export interface AnswerMeta {
+  source?: string;
+  is_ai_answer?: boolean;
+  badge_label?: string;
+  key_conflict?: boolean;
+}
+
 export interface Question {
   id: string;
   type: QuestionType;
@@ -61,6 +68,7 @@ export interface Question {
   // explanation
   explanation?: string;
   points?: number;
+  answer_meta?: AnswerMeta;
 }
 
 export interface Exam {
@@ -74,6 +82,8 @@ export interface Exam {
   continuous_mode?: boolean;
   access_code?: string | null;
   access_expires_at?: string | null;
+  irt_release_mode?: 'immediate' | 'scheduled' | 'hidden';
+  irt_release_at?: string | null;
   max_attempts_per_user?: number | null;
   sections?: ExamSection[];
   passages: Passage[];

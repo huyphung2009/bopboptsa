@@ -1045,16 +1045,16 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     <div className="min-h-screen bg-[#fff7f8] dark:bg-[#13090d] text-[#2a161b] dark:text-[#fff2f4] pb-20">
       {/* Frosted Header */}
       <header className="sticky top-0 z-20 backdrop-blur-xl bg-white/80 dark:bg-[#190c11]/85 border-b border-[var(--line)]">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 min-w-0">
-            <ParabolLogo size={24} showText={false} className="shrink-0" />
-            <h1 className="text-sm sm:text-base font-semibold tracking-tight text-crimson truncate">
-              Quản trị Parabol
-            </h1>
+        <div className="relative max-w-6xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5 min-w-0 shrink-0">
+            <ParabolLogo size={24} className="shrink-0" />
+            <span className="rounded-full border border-crimson/20 bg-[#ffeff1]/80 dark:bg-[#241219] px-2.5 py-1 text-[11px] font-semibold text-crimson whitespace-nowrap">
+              {isSuperAdmin ? 'Super Admin' : 'Quản trị viên'}
+            </span>
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
-            <div className="hidden sm:flex rounded-full bg-[#ffeff1]/80 dark:bg-[#241219] border border-[var(--line)] p-1">
+            <div className="absolute top-full left-0 right-0 flex max-w-6xl mx-auto px-4 overflow-x-auto rounded-b-2xl border-x border-b border-[var(--line)] bg-white/95 dark:bg-[#190c11]/95 backdrop-blur-xl p-1.5 whitespace-nowrap">
               <button
                 type="button"
                 onClick={() => setActiveTab('repo')}
@@ -1168,81 +1168,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
           </div>
         </div>
 
-        {/* Mobile Tabs */}
-        <div
-          className={`sm:hidden grid border-t border-[var(--line)] bg-white/90 dark:bg-[#190c11] ${
-            isSuperAdmin ? 'grid-cols-5' : 'grid-cols-4'
-          }`}
-        >
-          <button
-            type="button"
-            onClick={() => setActiveTab('repo')}
-            className={`py-2.5 text-xs font-semibold border-b-2 ${
-              activeTab === 'repo'
-                ? 'border-crimson text-crimson dark:text-[#fbbac3]'
-                : 'border-transparent text-[#876870]'
-            }`}
-          >
-            Kho đề ({repoExams.length})
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('editor')}
-            className={`py-2.5 text-xs font-semibold border-b-2 ${
-              activeTab === 'editor'
-                ? 'border-crimson text-crimson dark:text-[#fbbac3]'
-                : 'border-transparent text-[#876870]'
-            }`}
-          >
-            {editingId ? 'Sửa đề' : 'Tạo đề mới'}
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('benchmarks')}
-            className={`py-2.5 text-xs font-semibold border-b-2 ${
-              activeTab === 'benchmarks'
-                ? 'border-crimson text-crimson dark:text-[#fbbac3]'
-                : 'border-transparent text-[#876870]'
-            }`}
-          >
-            Điểm chuẩn
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('analytics')}
-            className={`py-2.5 text-xs font-semibold border-b-2 ${
-              activeTab === 'analytics'
-                ? 'border-crimson text-crimson dark:text-[#fbbac3]'
-                : 'border-transparent text-[#876870]'
-            }`}
-          >
-            Phổ điểm
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('math_bank')}
-            className={`py-2.5 text-xs font-semibold border-b-2 ${
-              activeTab === 'math_bank'
-                ? 'border-crimson text-crimson dark:text-[#fbbac3]'
-                : 'border-transparent text-[#876870]'
-            }`}
-          >
-            Ngân hàng Toán
-          </button>
-          {isSuperAdmin && (
-            <button
-              type="button"
-              onClick={() => setActiveTab('admins')}
-              className={`py-2.5 text-xs font-semibold border-b-2 ${
-                activeTab === 'admins'
-                  ? 'border-crimson text-crimson dark:text-[#fbbac3]'
-                  : 'border-transparent text-[#876870]'
-              }`}
-            >
-              Quản lý QTV
-            </button>
-          )}
-        </div>
+        <div className="h-10 sm:h-11" />
       </header>
 
       <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-8">
