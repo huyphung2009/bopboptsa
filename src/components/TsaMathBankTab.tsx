@@ -119,7 +119,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
         const res = await fetch('/tsa-math-bank.json', { cache: 'no-store' });
         if (res.ok) {
           const data = await res.json();
-          if (Array.isArray(data)) prebuilt = data as TsaBankQuestion[];
+          if (Array.isArray(data)) prebuilt = importQuestionsToBank(data, [], 'Ngân hàng dựng sẵn').bank;
         }
       } catch {
         // ignore

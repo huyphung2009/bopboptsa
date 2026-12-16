@@ -329,11 +329,7 @@ export function importQuestionsToBank(
           ? Object.fromEntries(Object.entries(answer).filter(([, v]) => typeof v === 'string' || typeof v === 'boolean'))
           : '';
     if (correctAnswer === '' || (Array.isArray(correctAnswer) && correctAnswer.length === 0)) {
-      if (qType === 'Chon_nhieu_dap_an' && Array.isArray(raw.correctAnswers)) {
-        correctAnswer = raw.correctAnswers as string[];
-      } else if (qType === 'Dien_dap_an_ngan' && Array.isArray(raw.correctAnswers) && raw.correctAnswers.length > 0) {
-        correctAnswer = String(raw.correctAnswers[0]);
-      } else if (qType === 'Dung_Sai_4_y' && statements.length > 0) {
+      if (qType === 'Dung_Sai_4_y' && statements.length > 0) {
         const hasAll = statements.every((s) => typeof s.correct === 'boolean');
         if (hasAll) {
           const map: Record<string, boolean> = {};
