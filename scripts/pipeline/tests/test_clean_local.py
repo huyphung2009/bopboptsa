@@ -30,26 +30,26 @@ class CleanLocalTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             public_dir = Path(tmp)
             # 1. Font error
-            q_font = {"id": 100001, "section": "TOAN", "content": "Hàm số \u220e(x)"}
-            self.assertIn("font_error_square", clean_local.check_rejection(q_font, "toan.json", public_dir))
+            q_font = {"id": 100001, "section": "TOAN", "content": "Hàm số \u220e(x) không liên tục"}
+            self.assertIn("broken_math_font", clean_local.check_rejection(q_font, "toan.json", public_dir))
 
             # 2. DOC_HIEU missing passage
-            q_dh = {"id": 100002, "section": "DOC_HIEU", "passage_text": "   ", "content": "Ý chính?"}
+            q_dh = {"id": 100002, "section": "DOC_HIEU", "passage_text": "   ", "content": "Ý chính của đoạn văn trên là gì?"}
             self.assertIn("doc_hieu_missing_passage", clean_local.check_rejection(q_dh, "doc_hieu.json", public_dir))
 
             # 3. Drag-drop empty options
-            q_dd = {"id": 100003, "section": "TOAN", "question_type": "Keo_tha", "options": [], "content": "Kéo thả"}
+            q_dd = {"id": 100003, "section": "TOAN", "question_type": "Keo_tha", "options": [], "content": "Kéo thả đáp án thích hợp vào ô trống."}
             self.assertIn("drag_drop_empty_options", clean_local.check_rejection(q_dd, "toan.json", public_dir))
 
             # 4. Missing figure file & missing figure reference
-            q_fig_file = {"id": 100004, "section": "TOAN", "figures": ["/exam-images/missing.png"], "content": "Cho đồ thị"}
+            q_fig_file = {"id": 100004, "section": "TOAN", "figures": ["/exam-images/missing.png"], "content": "Cho đồ thị hàm số như hình vẽ."}
             self.assertTrue(any(r.startswith("missing_figure_file:") for r in clean_local.check_rejection(q_fig_file, "toan.json", public_dir)))
 
             q_fig_ref = {"id": 100005, "section": "TOAN", "figures": [], "content": "Cho đồ thị như hình vẽ bên."}
             self.assertIn("missing_figure_reference", clean_local.check_rejection(q_fig_ref, "toan.json", public_dir))
 
             # 5. Valid question passes
-            q_ok = {"id": 100006, "section": "TOAN", "question_type": "Trac_nghiem_1_dap_an", "figures": [], "content": "Tính $2+2$."}
+            q_ok = {"id": 100006, "section": "TOAN", "question_type": "Trac_nghiem_1_dap_an", "figures": [], "content": "Tính giá trị biểu thức $2+2$."}
             self.assertEqual([], clean_local.check_rejection(q_ok, "toan.json", public_dir))
 
     def test_parse_tail_answer_table_and_blocks(self) -> None:
@@ -76,8 +76,8 @@ class CleanLocalTests(unittest.TestCase):
             bank_path = root / "toan.json"
             rejected_path = root / "rejected" / "toan.json"
             items = [
-                {"id": 100001, "section": "TOAN", "content": "Câu hỏi sạch", "figures": [], "answer": "A"},
-                {"id": 100002, "section": "TOAN", "content": "Lỗi \u220e font", "figures": [], "answer": "B"},
+                {"id": 100001, "section": "TOAN", "content": "Câu hỏi sạch đầy đủ nội dung", "figures": [], "answer": "A"},
+                {"id": 100002, "section": "TOAN", "content": "Lỗi \u220e font trong câu hỏi", "figures": [], "answer": "B"},
             ]
             bank_path.write_text(json.dumps(items, ensure_ascii=False), encoding="utf-8")
             stats = clean_local.process_file(bank_path, rejected_path, root, {}, {}, skip_pdf=True, dry_run=False)
@@ -86,7 +86,7 @@ class CleanLocalTests(unittest.TestCase):
             self.assertEqual(len(json.loads(bank_path.read_text(encoding="utf-8"))), 1)
             rej = json.loads(rejected_path.read_text(encoding="utf-8"))
             self.assertEqual(len(rej), 1)
-            self.assertEqual(rej[0]["reject_reasons"], ["font_error_square"])
+            self.assertEqual(rej[0]["reject_reasons"], ["broken_math_font"])
 
 
 if __name__ == "__main__":

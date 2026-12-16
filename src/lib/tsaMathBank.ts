@@ -20,7 +20,8 @@ export type TsaDocHieuTopic =
 export type TsaKhoaHocTopic =
   | 'Bieu_do_So_lieu'
   | 'Thi_nghiem_Nghien_cuu'
-  | 'Tranh_luan_Quan_diem';
+  | 'Tranh_luan_Quan_diem'
+  | 'Tinh_toan_Lien_mon';
 
 export type TsaTopic = TsaToanTopic | TsaDocHieuTopic | TsaKhoaHocTopic;
 export type TsaDifficulty = 'M1' | 'M2' | 'M3';
@@ -78,7 +79,13 @@ export const TSA_TOPIC_LABELS: Record<TsaTopic, string> = {
   Bieu_do_So_lieu: 'Biểu đồ & Số liệu',
   Thi_nghiem_Nghien_cuu: 'Thí nghiệm & Nghiên cứu',
   Tranh_luan_Quan_diem: 'Tranh luận & Quan điểm',
+  Tinh_toan_Lien_mon: 'Tính toán liên môn',
 };
+
+export function formatTopicLabel(topic: string): string {
+  if (topic in TSA_TOPIC_LABELS) return TSA_TOPIC_LABELS[topic as TsaTopic];
+  return topic.replace(/_/g, ' ').trim();
+}
 
 export const TSA_DIFFICULTY_LABELS: Record<TsaDifficulty, string> = {
   M1: 'M1 - Tái hiện',
@@ -256,8 +263,38 @@ function buildGroupCode(section: TsaSection, index: number, title = ''): string 
   return `TN_${num}`;
 }
 
+const WATERMARK_RES: RegExp[] = [
+  /(?:TSA\s*\d{4}\s*)?Luyện\s+Thi\s+Đánh\s+Giá\s+Tư\s+Duy\s+TSA(?:\s*\d+\s*Trang)?(?:\s*Hệ\s+Thống\s+LABSTUDY)?(?:\s*Làm\s+chủ\s+tri\s+thức\s+bứt\s+phá\s+tư\s+duy)?/gi,
+  /\b(?:Hệ\s+Thống\s+)?LABSTUDY(?:\.vn)?\b/gi,
+  /Học\s+tương\s+tác\s+S-REAL\s+trên\s+Classin/gi,
+  /Xem\s+lại\s+bài\s+giảng\s+và\s+làm\s+bài\s+tập\s+trên\s+ssstudy\.vn/gi,
+  /\bssstudy\.vn\b/gi,
+  /\bClassin\b/gi,
+  /THẤT\s+BẠI\s+trong\s+chuẩn\s+bị[^\n]*/gi,
+  /Khóa\s+học\s+chỉ\s+dành\s+cho\s+học\s+sinh\s+có\s+MỤC\s+TIÊU[^\n]*/gi,
+  /KHÓA\s*H\s*ỌC\s*:?/gi,
+  /KHÓA\s+LUYỆN\s+THI/gi,
+  /ÔN\s+THI\s+ĐÁNH\s+GIÁ\s+TƯ\s+DUY(?:\s*ĐH\s*BK\s*HN(?:\s*\d{4})?)?/gi,
+  /ĐH\s*BK\s*HN(?:\s*\d{4})?/gi,
+  /[\[(]\s*[DB]edu\s*[-–—]\s*TSA\s*\d*\s*[\])]/gi,
+];
+
+function stripWatermarks(text: string): string {
+  let out = text;
+  for (const re of WATERMARK_RES) {
+    out = out.replace(re, ' ');
+  }
+  return out.replace(/[ \t]{2,}/g, ' ').replace(/ *\n */g, '\n').trim();
+}
+
+const BROKEN_FONT_RE = /\u220e|[\uE000-\uF8FF]|\|\|\s*\|\||\{\s*\}/;
+const DISJOINT_MATH_RE = /(?:^|\s)(?:[A-Za-z0-9+\-*/=()]|\{\})(?:\s+(?:[A-Za-z0-9+\-*/=()]|\{\})){5,}(?=\s|$)/;
+const LEAKED_SOL_RE = /(Đáp\s+án\s+đúng\s+là|Phương\s+pháp\s+giải|Lời\s+giải(?:\s+chi\s+tiết)?|Hướng\s+dẫn\s+giải)/i;
+const VALID_START_RE = /^[A-ZÀ-ỸĐ0-9$\(\[\{"'“‘]/;
+const JUNK_ANSWER_RE = /Kéo\s+biểu\s+thức|\[Dedu|Chọn\s+đáp\s+án/i;
+
 function hasBrokenFontChar(value: unknown): boolean {
-  if (typeof value === 'string') return value.includes('∎');
+  if (typeof value === 'string') return BROKEN_FONT_RE.test(value) || DISJOINT_MATH_RE.test(value);
   if (Array.isArray(value)) return value.some(hasBrokenFontChar);
   if (value && typeof value === 'object') {
     return Object.values(value).some(hasBrokenFontChar);
@@ -266,16 +303,26 @@ function hasBrokenFontChar(value: unknown): boolean {
 }
 
 function hasValidBankAnswer(answer: TsaBankQuestion['correctAnswer']): boolean {
-  const isMissingText = (v: string) =>
-    !v.trim() || v === MISSING_ANSWER_PLACEHOLDER || v === 'CHUA_CO_DAP_AN';
+  const isInvalidText = (v: string) => {
+    const s = v.trim();
+    return (
+      !s ||
+      s === MISSING_ANSWER_PLACEHOLDER ||
+      s === 'CHUA_CO_DAP_AN' ||
+      s.length > 100 ||
+      JUNK_ANSWER_RE.test(s)
+    );
+  };
 
-  if (typeof answer === 'string') return !isMissingText(answer);
-  if (Array.isArray(answer)) return answer.length > 0 && answer.some((v) => !isMissingText(v));
+  if (typeof answer === 'string') return !isInvalidText(answer);
+  if (Array.isArray(answer)) return answer.length > 0 && answer.some((v) => !isInvalidText(v));
   if (answer && typeof answer === 'object') return Object.keys(answer).length > 0;
   return false;
 }
 
 export function isValidBankQuestion(q: TsaBankQuestion): boolean {
+  const prompt = (q.prompt || '').trim();
+  if (prompt.length < 15 || !VALID_START_RE.test(prompt) || LEAKED_SOL_RE.test(prompt)) return false;
   if (!hasValidBankAnswer(q.correctAnswer)) return false;
   if (!q.explanation || !q.explanation.trim()) return false;
   if (q.section === 'DOC_HIEU' && (!q.group_content || !q.group_content.trim())) return false;
@@ -386,6 +433,25 @@ export function importQuestionsToBank(
       }
     }
 
+    let cleanPrompt = stripWatermarks(prompt.replace(/\[Mức\s*[123]\]\s*/gi, '').trim());
+    let explanation = raw.explanation
+      ? stripWatermarks(String(raw.explanation))
+      : raw.solution
+        ? stripWatermarks(String(raw.solution))
+        : undefined;
+
+    const leakedMatch = LEAKED_SOL_RE.exec(cleanPrompt);
+    if (leakedMatch) {
+      if (/^đáp\s+án\s+đúng\s+là/i.test(leakedMatch[1])) return;
+      const before = cleanPrompt.slice(0, leakedMatch.index).trim();
+      const after = stripWatermarks(cleanPrompt.slice(leakedMatch.index + leakedMatch[0].length))
+        .replace(/^[:.\-\s]+/, '')
+        .trim();
+      if (before.length < 15 || after.length < 12) return;
+      cleanPrompt = before;
+      if (!explanation) explanation = after;
+    }
+
     const item: TsaBankQuestion = {
       id: 0,
       section,
@@ -394,9 +460,9 @@ export function importQuestionsToBank(
       question_type: qType,
       group_id,
       group_title,
-      group_content,
+      group_content: group_content ? stripWatermarks(group_content) : undefined,
       group_images: Array.isArray(group_images) ? group_images.filter((v): v is string => typeof v === 'string') : [],
-      prompt: prompt.replace(/\[Mức\s*[123]\]\s*/gi, '').trim(),
+      prompt: cleanPrompt,
       images: Array.from(new Set([
         ...(Array.isArray(raw.images) ? raw.images.filter((v): v is string => typeof v === 'string' && !!v.trim()) : []),
         ...(typeof raw.image_url === 'string' && raw.image_url.trim() ? [raw.image_url] : []),
@@ -421,11 +487,7 @@ export function importQuestionsToBank(
         ? raw.correctAnswers.filter((v) => v != null).map(String)
         : [],
       roundingNote: extractRoundingNote(prompt, qType, raw.roundingNote ? String(raw.roundingNote) : undefined),
-      explanation: raw.explanation
-        ? String(raw.explanation)
-        : raw.solution
-          ? String(raw.solution)
-          : undefined,
+      explanation,
       sourceExam: raw.sourceExam
         ? String(raw.sourceExam)
         : raw.source_pdf

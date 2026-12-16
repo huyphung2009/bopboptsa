@@ -69,7 +69,33 @@ WATERMARK_PATTERNS: tuple[re.Pattern[str], ...] = (
         re.IGNORECASE,
     ),
     re.compile(r"THẤT\s+BẠI\s+trong\s+chuẩn\s+bị[^\n]*", re.IGNORECASE),
+    re.compile(
+        r"Khóa\s+học\s+chỉ\s+dành\s+cho\s+học\s+sinh\s+có\s+MỤC\s+TIÊU[^\n]*",
+        re.IGNORECASE,
+    ),
+    # Extra watermarks & tags requested
+    re.compile(r"KHÓA\s*H\s*ỌC\s*:?", re.IGNORECASE),
+    re.compile(r"KHÓA\s+LUYỆN\s+THI", re.IGNORECASE),
+    re.compile(
+        r"ÔN\s+THI\s+ĐÁNH\s+GIÁ\s+TƯ\s+DUY(?:\s*ĐH\s*BK\s*HN(?:\s*\d{4})?)?",
+        re.IGNORECASE,
+    ),
+    re.compile(r"ĐH\s*BK\s*HN(?:\s*\d{4})?", re.IGNORECASE),
+    re.compile(r"[\[(]\s*[DB]edu\s*[-–—]\s*TSA\s*\d*\s*[\])]", re.IGNORECASE),
 )
+
+BROKEN_FONT_RE = re.compile(
+    r"\u220e|[\uE000-\uF8FF]|\|\|\s*\|\||\{\s*\}"
+)
+DISJOINT_MATH_RE = re.compile(
+    r"(?:^|\s)(?:[A-Za-z0-9+\-*/=()]|\{\})(?:\s+(?:[A-Za-z0-9+\-*/=()]|\{\})){5,}(?=\s|$)"
+)
+LEAKED_SOL_RE = re.compile(
+    r"(Đáp\s+án\s+đúng\s+là|Phương\s+pháp\s+giải|Lời\s+giải(?:\s+chi\s+tiết)?|Hướng\s+dẫn\s+giải)",
+    re.IGNORECASE,
+)
+VALID_START_RE = re.compile(r"^[A-ZÀ-ỸĐ0-9$\(\[\{\"'“‘]")
+JUNK_ANSWER_RE = re.compile(r"Kéo\s+biểu\s+thức|\[Dedu|Chọn\s+đáp\s+án", re.IGNORECASE)
 
 MISSING_FIG_REF_RE = re.compile(
     r"(?:như\s+hình\s+(?:vẽ\s+)?(?:bên|dưới|sau)?|"
@@ -139,27 +165,83 @@ def iter_strings(value: Any):
                 yield from iter_strings(v)
 
 
+def has_broken_math_font(text: str) -> bool:
+    if not text:
+        return False
+    return bool(BROKEN_FONT_RE.search(text) or DISJOINT_MATH_RE.search(text))
+
+
+def split_leaked_solution(q: dict[str, Any]) -> bool:
+    """Try splitting leaked answer/solution from stem into explanation/solution.
+    Returns False if leaked marker exists and cannot be cleanly separated.
+    """
+    field = "prompt" if "prompt" in q else ("content" if "content" in q else "question")
+    stem = (q.get(field) or "").strip()
+    m = LEAKED_SOL_RE.search(stem)
+    if not m:
+        return True
+
+    before = stem[: m.start()].strip()
+    after = strip_watermarks(stem[m.end() :]).lstrip(" :.-\n\t").strip()
+    if m.group(1).lower().startswith("đáp án đúng là"):
+        return False
+    if len(before) < 15 or len(after) < 12 or has_broken_math_font(after):
+        return False
+
+    q[field] = before
+    if "prompt" in q:
+        if not (q.get("explanation") or "").strip():
+            q["explanation"] = after
+    else:
+        if not (q.get("solution") or "").strip():
+            q["solution"] = after
+    return True
+
+
 def check_rejection(q: dict[str, Any], filename: str, public_dir: Path) -> list[str]:
     """Return list of rejection reason codes; empty list means keep."""
     reasons: list[str] = []
 
-    if any("\u220e" in s for s in iter_strings(q)):
-        reasons.append("font_error_square")
+    if any(has_broken_math_font(s) for s in iter_strings(q)):
+        reasons.append("broken_math_font")
+
+    stem = (q.get("prompt") or q.get("content") or q.get("question") or "").strip()
+    if len(stem) < 15 or not VALID_START_RE.match(stem):
+        reasons.append("truncated_or_invalid_prompt")
+
+    if LEAKED_SOL_RE.search(stem):
+        reasons.append("leaked_answer_or_solution")
 
     section = (q.get("section") or q.get("subject") or "").upper()
     if section == "DOC_HIEU" or filename == "doc_hieu.json":
-        passage = (q.get("passage_text") or q.get("passage") or "").strip()
+        passage = (q.get("passage_text") or q.get("passage") or q.get("group_content") or "").strip()
         if not passage:
             reasons.append("doc_hieu_missing_passage")
 
     qtype = q.get("question_type") or q.get("type") or ""
     if qtype in {"Keo_tha", "drag_drop"}:
-        opts = q.get("options")
+        opts = q.get("options") or q.get("wordBank")
         if not opts:
             reasons.append("drag_drop_empty_options")
 
+    ans = q.get("correctAnswer") if "correctAnswer" in q else q.get("answer")
+    if isinstance(ans, str):
+        ans_s = ans.strip()
+        if (
+            not ans_s
+            or ans_s in {"CHUA_CO_DAP_AN", "CHƯA CÓ ĐÁP ÁN GỐC"}
+            or len(ans_s) > 100
+            or JUNK_ANSWER_RE.search(ans_s)
+        ):
+            reasons.append("junk_or_invalid_answer")
+    elif ans is None or (isinstance(ans, (list, dict)) and len(ans) == 0):
+        if filename == "tsa-math-bank.json":
+            reasons.append("junk_or_invalid_answer")
+
     # Missing figure check: broken local file path OR explicit figure reference with no figures
     figs = q.get("figures")
+    if figs is None:
+        figs = q.get("images")
     if figs is None and q.get("image_url"):
         figs = [q["image_url"]]
     figs = figs or []
@@ -173,7 +255,7 @@ def check_rejection(q: dict[str, Any], filename: str, public_dir: Path) -> list[
                     reasons.append(f"missing_figure_file:{url}")
                     break
     else:
-        combined = f"{q.get('content') or ''}\n{q.get('passage_text') or q.get('passage') or ''}"
+        combined = f"{stem}\n{q.get('passage_text') or q.get('passage') or q.get('group_content') or ''}"
         if MISSING_FIG_REF_RE.search(combined) and not INLINE_IMAGE_RE.search(combined):
             reasons.append("missing_figure_reference")
 
@@ -430,7 +512,10 @@ def process_file(
         if wm_changed:
             stats["watermarks_cleaned"] += 1
 
+        split_ok = split_leaked_solution(cleaned_item)
         reasons = check_rejection(cleaned_item, bank_path.name, public_dir)
+        if not split_ok and "leaked_answer_or_solution" not in reasons:
+            reasons.append("leaked_answer_or_solution")
         if reasons:
             rejected_item = dict(cleaned_item)
             rejected_item["reject_reasons"] = reasons
