@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { importQuestionsToBank, formatBankAnswer, extractRoundingNote, formatTopicLabel } from '../src/lib/tsaMathBank.ts';
+import { importQuestionsToBank, formatBankAnswer, formatBankAnswerForLatex, extractRoundingNote, formatTopicLabel } from '../src/lib/tsaMathBank.ts';
 import { isMarqueeSupporter } from '../src/utils/marquee.ts';
 
 test('preserves interchange passage and image URL', () => {
@@ -28,11 +28,16 @@ test('filters out invalid questions missing answer, explanation, passage for DOC
     { id: 100024, section: 'TOAN', question: 'Cho hàm số có đồ thị như Hình 1 bên dưới.', answer: '5', explanation: 'Có lời giải' },
     { id: 100025, section: 'TOAN', question: 'Đánh giá nhận định ĐÁNH GIÁ Đúng hay Sai sau đây.', answer: '5', explanation: 'Có lời giải' },
     { id: 100026, section: 'TOAN', question: 'Theo bài báo về GPT-4 trong xã hội hiện đại.', answer: '5', explanation: 'Có lời giải' },
+    { id: 100027, section: 'TOAN', question: 'Tính giá trị hàm số tại x = 1.', answer: '......', explanation: 'Có lời giải' },
+    { id: 100028, section: 'TOAN', question: 'Tìm nghiệm của phương trình x + 1 = 0.', answer: 'đất', explanation: 'Có lời giải' },
+    { id: 100029, section: 'TOAN', question: 'Tìm giá trị lớn nhất của hàm số y = x + 1.', answer: 'Giá trị lớn nhất của biểu thức này dài hơn bốn mươi ký tự rất nhiều.', explanation: 'Có lời giải' },
+    { id: 100030, section: 'TOAN', question: 'Hòa tan NaCl vào dung dịch bão hòa.', answer: '5', explanation: 'Có lời giải' },
   ], []);
   assert.equal(added.length, 2);
   assert.equal(added[0].id, 100015);
-  assert.equal(added[1].id, 100026);
+  assert.equal(added[1].id, 100030);
   assert.equal(added[1].section, 'KHOA_HOC');
+  assert.equal(formatBankAnswerForLatex({ correctAnswer: '\\sqrt{3}' }), '$\\sqrt{3}$');
   assert.equal(formatTopicLabel('Giai_tich_Ham_so'), 'Giải tích & Hàm số');
   assert.equal(formatTopicLabel('Dai_so_So_hoc'), 'Đại số, Dãy số & Số học');
   assert.equal(formatTopicLabel('To_hop_Xac_suat'), 'Tổ hợp - Xác suất - Thống kê');

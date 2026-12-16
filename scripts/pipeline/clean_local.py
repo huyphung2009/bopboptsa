@@ -101,10 +101,20 @@ LEAKED_JUNK_SNIPPET_RE = re.compile(
     re.IGNORECASE,
 )
 CAU_PREFIX_RE = re.compile(r"^\s*Câu\s+\d+\s*[:.]\s*", re.IGNORECASE)
-NON_MATH_SUBJECT_RE = re.compile(
-    r"(?:\bGPT-4\b|văn\s+bản|bài\s+báo|văn\s+học|xã\s+hội)",
+NON_MATH_READING_RE = re.compile(
+    r"(?:Theo\s+đoạn|đoạn\s*\[|nhân\s+vật|tác\s+giả|văn\s+bản|bài\s+đọc|tác\s+phẩm|ý\s+chính|bài\s+báo|văn\s+học|xã\s+hội)",
     re.IGNORECASE,
 )
+NON_MATH_SCIENCE_RE = re.compile(
+    r"(?:dung\s+dịch|bão\s+hòa|chất\s+tan|hòa\s+tan|\bNaCl\b|muối\s+ăn|phản\s+ứng|nguyên\s+tử|phân\s+tử|tế\s+bào|điện\s+trở|enzim|quang\s+hợp|khí\s+hậu|sinh\s+vật|\bđất\b|\bGPT-4\b)",
+    re.IGNORECASE,
+)
+MATH_SIGNAL_RE = re.compile(
+    r"(?:\$|hàm\s+số|phương\s+trình|bất\s+phương\s+trình|tích\s+phân|nguyên\s+hàm|đạo\s+hàm|giới\s+hạn|\blim\b|xác\s+suất|tổ\s+hợp|tam\s+giác|\bhình\b|vectơ|tọa\s+độ|mặt\s+phẳng|đường\s+thẳng|số\s+nguyên|nghiệm|diện\s+tích|thể\s+tích|cấp\s+số|\blog\b|\bsin\b|\bcos\b|tập\s+hợp|chia\s+hết|số\s+phức|\d+\s*[+\-*/^=]\s*\d+)",
+    re.IGNORECASE,
+)
+DOTS_ONLY_ANSWER_RE = re.compile(r"^\s*[.\-_…\s]+\s*$")
+MATH_OR_NUM_ANSWER_RE = re.compile(r"[0-9$\\+\-*/^=()\[\]π]|^(?:[ABCD]|Đúng|Sai)$", re.IGNORECASE)
 TF_ANSWER_PATTERN_RE = re.compile(r"\ba\)\s*(?:Đúng|Sai)\b", re.IGNORECASE)
 
 MISSING_FIG_REF_RE = re.compile(
@@ -192,12 +202,20 @@ def split_leaked_solution(q: dict[str, Any]) -> bool:
     q[field] = stem
 
     sec = (q.get("section") or q.get("subject") or "").upper()
-    if sec == "TOAN" and NON_MATH_SUBJECT_RE.search(stem):
-        new_sec = "DOC_HIEU" if (q.get("passage_text") or q.get("passage") or q.get("group_content")) else "KHOA_HOC"
-        if "section" in q:
-            q["section"] = new_sec
-        if "subject" in q:
-            q["subject"] = new_sec
+    if sec == "TOAN":
+        has_passage = bool((q.get("passage_text") or q.get("passage") or q.get("group_content") or "").strip())
+        if NON_MATH_READING_RE.search(stem):
+            new_sec = "DOC_HIEU" if has_passage else "TOAN"
+            if new_sec != "TOAN":
+                if "section" in q:
+                    q["section"] = new_sec
+                if "subject" in q:
+                    q["subject"] = new_sec
+        elif NON_MATH_SCIENCE_RE.search(stem) and not MATH_SIGNAL_RE.search(stem):
+            if "section" in q:
+                q["section"] = "KHOA_HOC"
+            if "subject" in q:
+                q["subject"] = "KHOA_HOC"
 
     m = LEAKED_SOL_RE.search(stem)
     if not m:
@@ -238,8 +256,9 @@ def check_rejection(q: dict[str, Any], filename: str, public_dir: Path) -> list[
         reasons.append("leaked_answer_or_solution")
 
     section = (q.get("section") or q.get("subject") or "").upper()
-    if section == "TOAN" and NON_MATH_SUBJECT_RE.search(stem):
-        reasons.append("misclassified_non_math_subject")
+    if section == "TOAN":
+        if NON_MATH_READING_RE.search(stem) or NON_MATH_SCIENCE_RE.search(stem) or not MATH_SIGNAL_RE.search(stem):
+            reasons.append("misclassified_non_math_subject")
 
     if section == "DOC_HIEU" or filename == "doc_hieu.json":
         passage = (q.get("passage_text") or q.get("passage") or q.get("group_content") or "").strip()
@@ -257,11 +276,16 @@ def check_rejection(q: dict[str, Any], filename: str, public_dir: Path) -> list[
         ans_s = ans.strip()
         if (
             not ans_s
+            or DOTS_ONLY_ANSWER_RE.match(ans_s)
             or ans_s in {"CHUA_CO_DAP_AN", "CHƯA CÓ ĐÁP ÁN GỐC"}
             or len(ans_s) > 100
             or JUNK_ANSWER_RE.search(ans_s)
         ):
             reasons.append("junk_or_invalid_answer")
+        elif section == "TOAN" and not MATH_OR_NUM_ANSWER_RE.search(ans_s):
+            reasons.append("junk_prose_answer_in_math")
+        elif qtype in {"Dien_dap_an_ngan", "short_answer", "Trac_nghiem_1_dap_an", "single_choice"} and len(ans_s) > 40:
+            reasons.append("answer_too_long")
         elif ans_s.upper() in {"A", "B", "C", "D"}:
             opts = q.get("options") or []
             if len(opts) < 4:

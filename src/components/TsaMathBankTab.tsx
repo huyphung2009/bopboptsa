@@ -29,6 +29,7 @@ import {
   TSA_TOPIC_LABELS,
   convertMatrixResultToExam,
   formatBankAnswer,
+  formatBankAnswerForLatex,
   formatBankAsStandardExport,
   formatTopicLabel,
   generateMatrixExam,
@@ -640,7 +641,6 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                         </span>
                         <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.section}</span>
                         <span className="rounded border border-[var(--line)] px-2 py-0.5">{formatTopicLabel(q.topic)}</span>
-                        <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.difficulty}</span>
                         {q.group_id && (
                           <span className="rounded bg-blue-50 dark:bg-blue-950/40 px-2 py-0.5 text-blue-700 dark:text-blue-300 font-mono">
                             Cụm: {q.group_id}
@@ -648,6 +648,44 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                         )}
                       </div>
                       <MathText text={stripQuestionDisplayTags(q.prompt)} />
+                      {q.images && q.images.length > 0 && (
+                        <div className="flex flex-wrap gap-3">
+                          {q.images.map((src, i) => (
+                            <img
+                              key={i}
+                              src={src}
+                              alt={`Hình câu ${q.id}`}
+                              className="max-h-48 rounded-xl border border-[var(--line)]"
+                            />
+                          ))}
+                        </div>
+                      )}
+                      {q.options && q.options.length > 0 && (
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs">
+                          {q.options.map((opt) => (
+                            <div
+                              key={opt.id}
+                              className="rounded-xl border border-[var(--line)] bg-white/70 dark:bg-[#1c0f14] px-3 py-2 flex items-start gap-1.5"
+                            >
+                              <strong className="text-crimson shrink-0">{opt.id}.</strong>
+                              <MathText text={opt.text} />
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                      {q.statements && q.statements.length > 0 && (
+                        <div className="space-y-1 pt-1 text-xs">
+                          {q.statements.map((st) => (
+                            <div
+                              key={st.id}
+                              className="rounded-xl border border-[var(--line)] bg-white/70 dark:bg-[#1c0f14] px-3 py-1.5 flex items-start gap-1.5"
+                            >
+                              <strong className="text-crimson shrink-0">{st.id})</strong>
+                              <MathText text={st.text} />
+                            </div>
+                          ))}
+                        </div>
+                      )}
                     </div>
                   ))}
                 </div>
@@ -662,7 +700,9 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                     <div key={q.id} className="rounded-xl border border-[var(--line)] p-2">
                       <span className="font-bold">Câu {idx + 1}</span>{' '}
                       <span className="font-mono text-[#6f4b54]">({q.id})</span>:{' '}
-                      <strong className="text-crimson">{formatBankAnswer(q)}</strong>
+                      <strong className="text-crimson inline-block">
+                        <MathText text={formatBankAnswerForLatex(q)} />
+                      </strong>
                     </div>
                   ))}
                 </div>
@@ -730,10 +770,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                       {q.section}
                     </span>
                     <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5 font-semibold">
-                      {TSA_TOPIC_LABELS[q.topic]}
-                    </span>
-                    <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5 font-semibold">
-                      {TSA_DIFFICULTY_LABELS[q.difficulty]}
+                      {formatTopicLabel(q.topic)}
                     </span>
                     <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5">
                       {TSA_QTYPE_LABELS[q.question_type]}

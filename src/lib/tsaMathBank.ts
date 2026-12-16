@@ -148,14 +148,17 @@ export function generateUnique6DigitId(usedIds: Set<number>): number {
   throw new Error('Không thể cấp phát ID 6 chữ số.');
 }
 
+const NON_MATH_READING_RE = /(?:Theo\s+đoạn|đoạn\s*\[|nhân\s+vật|tác\s+giả|văn\s+bản|bài\s+đọc|tác\s+phẩm|ý\s+chính|bài\s+báo|văn\s+học|xã\s+hội)/i;
+const NON_MATH_SCIENCE_RE = /(?:dung\s+dịch|bão\s+hòa|chất\s+tan|hòa\s+tan|\bNaCl\b|muối\s+ăn|phản\s+ứng|nguyên\s+tử|phân\s+tử|tế\s+bào|điện\s+trở|enzim|quang\s+hợp|khí\s+hậu|sinh\s+vật|\bđất\b|\bGPT-4\b)/i;
+const MATH_SIGNAL_RE = /(?:\$|hàm\s+số|phương\s+trình|bất\s+phương\s+trình|tích\s+phân|nguyên\s+hàm|đạo\s+hàm|giới\s+hạn|\blim\b|xác\s+suất|tổ\s+hợp|tam\s+giác|\bhình\b|vectơ|tọa\s+độ|mặt\s+phẳng|đường\s+thẳng|số\s+nguyên|nghiệm|diện\s+tích|thể\s+tích|cấp\s+số|\blog\b|\bsin\b|\bcos\b|tập\s+hợp|chia\s+hết|số\s+phức|\d+\s*[+\-*/^=]\s*\d+)/i;
+
 function normalizeSection(raw?: string, text = ''): TsaSection {
   const s = (raw || '').toUpperCase().trim();
-  const nonMath = /(?:\bGPT-4\b|văn\s+bản|bài\s+báo|văn\s+học|xã\s+hội)/i.test(text);
+  const isReading = NON_MATH_READING_RE.test(text);
+  const isScience = NON_MATH_SCIENCE_RE.test(text);
   if (s === 'TOAN' || s === 'MATH_THINKING') {
-    if (!nonMath) return 'TOAN';
-    return /đoạn\s+văn|tác\s+giả|ý\s+chính|tiêu\s+đề|ngữ\s+liệu|đọc\s+hiểu|văn\s+học/i.test(text)
-      ? 'DOC_HIEU'
-      : 'KHOA_HOC';
+    if (!isReading && (!isScience || MATH_SIGNAL_RE.test(text))) return 'TOAN';
+    return isReading ? 'DOC_HIEU' : 'KHOA_HOC';
   }
   if (s === 'DOC_HIEU' || s === 'READING_COMP') return 'DOC_HIEU';
   if (s === 'KHOA_HOC' || s === 'SCIENTIFIC_THINKING') return 'KHOA_HOC';
@@ -313,7 +316,8 @@ const JUNK_ANSWER_RE = /Kéo\s+biểu\s+thức|\[Dedu|Chọn\s+đáp\s+án/i;
 const LEAKED_JUNK_SNIPPET_RE = /(?:Đáp\s+án\s+|ĐÁNH\s+GIÁ\s+Đúng\s+hay\s+Sai|o\s+Đúng\s*\|\s*Sai|\|\s*A\.\s*Đúng\s*\|\s*B\.\s*Sai)/i;
 const MISSING_FIG_REF_RE = /(?:Hình\s+\d+|như\s+hình\s+vẽ|đồ\s+thị\s+bên|bảng\s+biến\s+thiên\s+sau)/i;
 const TF_ANSWER_PATTERN_RE = /\ba\)\s*(?:Đúng|Sai)\b/i;
-const NON_MATH_SUBJECT_RE = /(?:\bGPT-4\b|văn\s+bản|bài\s+báo|văn\s+học|xã\s+hội)/i;
+const DOTS_ONLY_ANSWER_RE = /^\s*[.\-_…\s]+\s*$/;
+const MATH_OR_NUM_ANSWER_RE = /[0-9$\\+\-*/^=()\[\]π]|^(?:[ABCD]|Đúng|Sai)$/i;
 
 function hasBrokenFontChar(value: unknown): boolean {
   if (typeof value === 'string') return BROKEN_FONT_RE.test(value) || DISJOINT_MATH_RE.test(value);
@@ -329,6 +333,7 @@ function hasValidBankAnswer(answer: TsaBankQuestion['correctAnswer']): boolean {
     const s = v.trim();
     return (
       !s ||
+      DOTS_ONLY_ANSWER_RE.test(s) ||
       s === MISSING_ANSWER_PLACEHOLDER ||
       s === 'CHUA_CO_DAP_AN' ||
       s.length > 100 ||
@@ -345,13 +350,26 @@ function hasValidBankAnswer(answer: TsaBankQuestion['correctAnswer']): boolean {
 export function isValidBankQuestion(q: TsaBankQuestion): boolean {
   const prompt = (q.prompt || '').trim();
   if (prompt.length < 15 || !VALID_START_RE.test(prompt) || LEAKED_SOL_RE.test(prompt)) return false;
-  if (q.section === 'TOAN' && NON_MATH_SUBJECT_RE.test(prompt)) return false;
+  if (
+    q.section === 'TOAN' &&
+    (NON_MATH_READING_RE.test(prompt) || NON_MATH_SCIENCE_RE.test(prompt) || !MATH_SIGNAL_RE.test(prompt))
+  ) {
+    return false;
+  }
   if (!hasValidBankAnswer(q.correctAnswer)) return false;
   if (!q.explanation || !q.explanation.trim()) return false;
   if (q.section === 'DOC_HIEU' && (!q.group_content || !q.group_content.trim())) return false;
 
-  if (typeof q.correctAnswer === 'string' && /^[ABCD]$/i.test(q.correctAnswer.trim())) {
-    if (!q.options || q.options.length < 4) return false;
+  if (typeof q.correctAnswer === 'string') {
+    const ans = q.correctAnswer.trim();
+    if (q.section === 'TOAN' && !MATH_OR_NUM_ANSWER_RE.test(ans)) return false;
+    if (
+      (q.question_type === 'Dien_dap_an_ngan' || q.question_type === 'Trac_nghiem_1_dap_an') &&
+      ans.length > 40
+    ) {
+      return false;
+    }
+    if (/^[ABCD]$/i.test(ans) && (!q.options || q.options.length < 4)) return false;
   }
 
   const isTf =
@@ -957,6 +975,16 @@ export function formatBankAnswer(q: TsaBankQuestion): string {
       .join('; ');
   }
   return 'Chưa có đáp án';
+}
+
+/** Wrap bare LaTeX commands in $...$ so KaTeX renders quick-answer tables cleanly */
+export function formatBankAnswerForLatex(q: TsaBankQuestion): string {
+  const raw = formatBankAnswer(q);
+  if (!raw || raw.includes('$')) return raw;
+  if (/\\(?:sqrt|frac|text|pi|cdot|times|pm|infty|le|ge|ne|alpha|beta|gamma|Delta|sin|cos|tan|log|ln)\b/.test(raw)) {
+    return `$${raw}$`;
+  }
+  return raw;
 }
 
 /** Export exact requested pipe-delimited Markdown table + summary count */
