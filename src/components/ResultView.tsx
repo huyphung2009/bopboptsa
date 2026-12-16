@@ -19,6 +19,7 @@ import {
   type BountySolutionRecord,
 } from '../lib/bountyService';
 import type { Exam, ExamAttemptResult } from '../types/exam';
+import { useIrtVisibility } from '../lib/irtVisibility';
 import { analyzeTimeBlackHoles, formatShortMinSec } from '../utils/blackHole';
 import { getRankByXp } from '../utils/ranks';
 import { formatDuration, getExamMinValidSeconds } from '../utils/scoring';
@@ -74,6 +75,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
   onRequireAuth,
   onStartWeakPointPractice,
 }) => {
+  const canSeeIrt = useIrtVisibility()(exam);
   const [showLeaderboard, setShowLeaderboard] = useState(false);
   const [reportTarget, setReportTarget] = useState<{
     examId: string;
@@ -315,7 +317,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
                     Điểm {result.examType} (/{result.displayMaxScore})
                   </div>
                   <div className="text-3xl sm:text-4xl font-bold font-mono text-crimson dark:text-[#fbbac3] mt-0.5">
-                    {result.displayScore.toFixed(2)}
+                    {canSeeIrt ? result.displayScore.toFixed(2) : 'Điểm IRT đang được ẩn'}
                   </div>
                 </div>
                 <div className="h-12 w-px bg-[var(--line)]" />
@@ -354,7 +356,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
           </section>
 
           {/* Detailed Section Report & Advisory */}
-          {sectionDetailedReports.length > 0 && (
+          {canSeeIrt && sectionDetailedReports.length > 0 && (
             <section className="glass-card rounded-[24px] p-5 sm:p-6 space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div>

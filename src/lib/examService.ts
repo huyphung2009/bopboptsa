@@ -136,6 +136,8 @@ function normalizeExamRow(row: any): Exam {
         payload.continuousMode ??
         false
     ),
+    irt_release_mode: row.irt_release_mode ?? payload.irt_release_mode,
+    irt_release_at: row.irt_release_at ?? payload.irt_release_at ?? null,
     access_code: row.access_code ?? payload.access_code ?? null,
     access_expires_at:
       row.code_expires_at ??

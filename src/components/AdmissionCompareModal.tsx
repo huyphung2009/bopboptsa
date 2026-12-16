@@ -16,6 +16,7 @@ import {
   type AdmissionBenchmark,
 } from '../lib/benchmarkService';
 import { fetchUserAttempts } from '../lib/examService';
+import { useIrtVisibility } from '../lib/irtVisibility';
 import type { TargetGoalPayload, UserProfile } from '../lib/profileService';
 import type { AttemptRecord, Exam } from '../types/exam';
 import { normalizeExamType } from '../utils/examTypes';
@@ -114,6 +115,7 @@ export const AdmissionCompareModal: React.FC<AdmissionCompareModalProps> = ({
   onSetAsGoal,
   onRequireAuth,
 }) => {
+  const canSeeIrt = useIrtVisibility();
   const [activeTab, setActiveTab] = useState<CompareTab>('by_major');
   const [benchmarks, setBenchmarks] = useState<AdmissionBenchmark[]>([]);
   const [fromFallback, setFromFallback] = useState(false);
@@ -179,7 +181,7 @@ export const AdmissionCompareModal: React.FC<AdmissionCompareModalProps> = ({
 
   // Average of 3 most recent valid attempts per exam type
   const autoAverages = useMemo(() => {
-    const valid = attempts.filter(isValidAttempt);
+    const valid = attempts.filter((attempt) => isValidAttempt(attempt) && canSeeIrt(examLookup[attempt.exam_id]));
     const avgs: Partial<Record<MethodKey, { avg: number; count: number }>> = {};
 
     for (const cfg of METHOD_CONFIGS) {
@@ -203,15 +205,15 @@ export const AdmissionCompareModal: React.FC<AdmissionCompareModalProps> = ({
       }
     }
     return avgs;
-  }, [attempts, examLookup]);
+  }, [attempts, examLookup, canSeeIrt]);
 
   useEffect(() => {
-    setSimScores((prev) => ({
-      TSA: autoAverages.TSA?.avg ?? prev.TSA,
-      HSA: autoAverages.HSA?.avg ?? prev.HSA,
-      VACT: autoAverages.VACT?.avg ?? prev.VACT,
-      THPTQG: autoAverages.THPTQG?.avg ?? prev.THPTQG,
-    }));
+    setSimScores({
+      TSA: autoAverages.TSA?.avg ?? 75,
+      HSA: autoAverages.HSA?.avg ?? 105,
+      VACT: autoAverages.VACT?.avg ?? 900,
+      THPTQG: autoAverages.THPTQG?.avg ?? 26.5,
+    });
   }, [autoAverages]);
 
   // Tab 1 filtering & sync

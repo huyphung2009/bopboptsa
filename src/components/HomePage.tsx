@@ -246,7 +246,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => scrollToSection('exam-library')}
-                className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 Kho đề thi
               </button>
@@ -257,7 +257,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   setLeaderboardInitialTab('xp');
                   setLeaderboardOpen(true);
                 }}
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 <Trophy className="w-3.5 h-3.5 text-amber-500 shrink-0" />
                 Bảng xếp hạng
@@ -265,7 +265,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => setRanksModalOpen(true)}
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 <Award className="w-3.5 h-3.5 text-crimson shrink-0" />
                 Cấp bậc &amp; Danh hiệu
@@ -273,7 +273,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={onOpenBounty}
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap font-medium text-crimson bg-[#fff5f6] hover:bg-[#ffe8ec] transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 font-medium text-crimson bg-[#fff5f6] hover:bg-[#ffe8ec] transition-all cursor-pointer"
               >
                 <Flame className="w-3.5 h-3.5 text-crimson shrink-0" />
                 Truy nã câu khó
@@ -281,7 +281,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => setIdLookupOpen(true)}
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap font-medium text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 font-medium text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 <Search className="w-3.5 h-3.5 text-crimson shrink-0" />
                 Tra ID câu hỏi
@@ -289,7 +289,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => setCompareModalOpen(true)}
-                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 <Compass className="w-3.5 h-3.5 text-crimson shrink-0" />
                 So kè cửa đỗ
@@ -297,7 +297,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <button
                 type="button"
                 onClick={() => scrollToSection('manifesto')}
-                className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+                className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
                 Giới thiệu
               </button>
@@ -309,7 +309,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <button
               type="button"
               onClick={onOpenAdmin}
-              className={`hidden sm:inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] font-medium transition-all cursor-pointer ${
+              className={`hidden sm:inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 font-medium transition-all cursor-pointer ${
                 isAdmin || isSuperAdmin
                   ? 'bg-[#ffeff1] text-[#b91c30] hover:bg-[#ffe0e4]'
                   : 'text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson'

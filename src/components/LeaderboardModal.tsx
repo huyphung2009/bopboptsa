@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { getLeaderboard } from '../lib/examService';
+import { useIrtVisibility } from '../lib/irtVisibility';
 import {
   fetchGlobalXpLeaderboard,
   fetchProfilesByIds,
@@ -136,6 +137,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
   refreshKey = 0,
   onClose,
 }) => {
+  const canSeeIrt = useIrtVisibility();
   const [activeTab, setActiveTab] = useState<'xp' | 'exam'>(initialTab);
   const [selectedExamId, setSelectedExamId] = useState<string>(
     initialExam?.id ?? exams[0]?.id ?? ''
@@ -288,7 +290,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
     name: a.student_name || 'Thí sinh ẩn danh',
     avatarUrl: a.avatar_url,
     xp: a.user_id && profilesMap[a.user_id] ? profilesMap[a.user_id].xp ?? 0 : 0,
-    primaryMetric: `${scaleScoreFrom100(Number(a.score ?? 0), examMaxScale).toFixed(2)}/${examMaxScale}`,
+    primaryMetric: canSeeIrt(selectedExam) ? `${scaleScoreFrom100(Number(a.score ?? 0), examMaxScale).toFixed(2)}/${examMaxScale}` : 'Điểm IRT đang được ẩn',
     secondaryMetric: `${a.correct_count ?? '-'}/${a.total_questions ?? '-'} · ${
       a.time_spent_seconds !== undefined && a.time_spent_seconds !== null
         ? formatDuration(a.time_spent_seconds)
@@ -573,7 +575,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
                               </div>
                             </td>
                             <td className="py-2.5 px-3 text-right font-bold font-mono text-crimson dark:text-[#fbbac3]">
-                              {scaleScoreFrom100(Number(item.score ?? 0), examMaxScale).toFixed(2)}
+                              {canSeeIrt(selectedExam) ? scaleScoreFrom100(Number(item.score ?? 0), examMaxScale).toFixed(2) : 'Điểm IRT đang được ẩn'}
                             </td>
                             <td className="py-2.5 px-3 text-right text-xs font-mono text-[#876870] dark:text-[#c49ba3]">
                               {item.correct_count ?? '-'}/{item.total_questions ?? '-'}
@@ -621,7 +623,7 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
               </span>
             </span>
             <span className="font-mono font-bold text-[#2a161b] dark:text-white">
-              {Number(rankedExamAttempts[myExamIndex]?.score ?? 0).toFixed(2)} đ
+              {canSeeIrt(selectedExam) ? `${Number(rankedExamAttempts[myExamIndex]?.score ?? 0).toFixed(2)} đ` : 'Điểm IRT đang được ẩn'}
             </span>
           </div>
         )}

@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import React, { useEffect, useMemo, useState } from 'react';
 import { fetchUserAttempts } from '../lib/examService';
+import { useIrtVisibility } from '../lib/irtVisibility';
 import type { UserProfile } from '../lib/profileService';
 import type { AttemptRecord, Exam } from '../types/exam';
 import { normalizeExamType } from '../utils/examTypes';
@@ -43,6 +44,7 @@ export const TargetGoalWidget: React.FC<TargetGoalWidgetProps> = ({
   onOpenModal,
   onOpenCompare,
 }) => {
+  const canSeeIrt = useIrtVisibility();
   const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
 
   useEffect(() => {
@@ -75,6 +77,7 @@ export const TargetGoalWidget: React.FC<TargetGoalWidgetProps> = ({
   const recentAvg = useMemo(() => {
     const valid = attempts.filter(
       (a) =>
+        canSeeIrt(examLookup[a.exam_id]) &&
         !a.is_flagged &&
         !a.is_cheating &&
         a.status !== 'violated' &&
@@ -94,7 +97,7 @@ export const TargetGoalWidget: React.FC<TargetGoalWidgetProps> = ({
       avg: Math.round((sum / recent5.length) * 100) / 100,
       count: recent5.length,
     };
-  }, [attempts, examLookup, targetType]);
+  }, [attempts, examLookup, targetType, canSeeIrt]);
 
   // Empty state banner
   if (!hasGoal) {

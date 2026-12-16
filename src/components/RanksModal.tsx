@@ -37,6 +37,7 @@ import {
 } from '../utils/achievements';
 import { getRankByXp, RANK_TIERS } from '../utils/ranks';
 import { ProgressChartCard } from './ProgressChartCard';
+import { useIrtVisibility } from '../lib/irtVisibility';
 import { RankBadge, XpProgressBar } from './RankBadge';
 
 interface RanksModalProps {
@@ -109,6 +110,7 @@ export const RanksModal: React.FC<RanksModalProps> = ({
   onOpenWrongBook,
   onStartWeakPointPractice,
 }) => {
+  const canSeeIrt = useIrtVisibility();
   const [activeTab, setActiveTab] = useState<ProfileTab>('progress');
   const [weakPracticeCount, setWeakPracticeCount] = useState<10 | 15 | 20>(15);
   const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
@@ -187,6 +189,7 @@ export const RanksModal: React.FC<RanksModalProps> = ({
         : benchCutoff ?? (targetType === 'HSA' ? 110 : targetType === 'VACT' ? 900 : 80);
 
     const recentValid = attempts
+      .filter((a) => canSeeIrt(examMap.get(a.exam_id)))
       .filter((a) => !a.is_flagged && !a.is_cheating && (a.violation_count ?? 0) <= 3)
       .map((a) => {
         const ex = examMap.get(a.exam_id);
@@ -220,7 +223,7 @@ export const RanksModal: React.FC<RanksModalProps> = ({
       gap,
       recentList: recentValid.slice(0, 4),
     };
-  }, [attempts, exams, benchmarks, profile, quickExamType]);
+  }, [attempts, exams, benchmarks, profile, quickExamType, canSeeIrt]);
 
   const weakProfile = useMemo(
     () => analyzeWeakestProfile({ attempts, exams }),
@@ -545,6 +548,7 @@ export const RanksModal: React.FC<RanksModalProps> = ({
                   </div>
                 )}
 
+                {attempts.some((attempt) => !canSeeIrt(exams.find((exam) => exam.id === attempt.exam_id))) && <p className="text-sm text-[#876870]">Điểm IRT đang được ẩn</p>}
                 {goalRoadmap.recentList.length > 0 && (
                   <div className="pt-2 border-t border-[var(--line)] space-y-1.5">
                     <div className="text-[10.5px] font-semibold uppercase tracking-wider text-[#876870]">
@@ -573,7 +577,7 @@ export const RanksModal: React.FC<RanksModalProps> = ({
               </section>
 
               <ProgressChartCard
-                attempts={attempts}
+                attempts={attempts.filter((attempt) => canSeeIrt(exams.find((exam) => exam.id === attempt.exam_id)))}
                 exams={exams}
                 loading={loadingData}
               />

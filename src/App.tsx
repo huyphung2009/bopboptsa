@@ -14,6 +14,8 @@ import { ResultView, type XpAwardSummary } from './components/ResultView';
 import { WrongNotebookModal } from './components/WrongNotebookModal';
 import { evaluateAndUnlockAchievements } from './lib/achievementService';
 import { recordQuestionStats } from './lib/bountyService';
+import { IrtVisibilityContext } from './lib/irtVisibility';
+import { isIrtScoreReleased } from './utils/examRelease';
 import { fetchExams, getLeaderboard, submitAttempt } from './lib/examService';
 import {
   awardExamXp,
@@ -54,6 +56,35 @@ export function App() {
   const [profile, setProfile] = useState<UserProfile | null>(null);
   const [isAdmin, setIsAdmin] = useState(false);
   const [isSuperAdmin, setIsSuperAdmin] = useState(false);
+  const [irtHidden, setIrtHidden] = useState(true);
+  const [irtSettingsError, setIrtSettingsError] = useState<string | null>(null);
+
+  const loadIrtSettings = useCallback(async () => {
+    try {
+      const { data, error } = await supabase.from('app_settings').select('hide_irt').eq('id', 1).single();
+      if (error || typeof data?.hide_irt !== 'boolean') throw error ?? new Error('Thiếu cấu hình IRT');
+      setIrtHidden(data.hide_irt);
+      setIrtSettingsError(null);
+    } catch {
+      setIrtHidden(true);
+      setIrtSettingsError('Không tải được cấu hình IRT. Điểm đang được ẩn.');
+    }
+  }, []);
+
+  useEffect(() => {
+    void loadIrtSettings();
+    const onFocus = () => void loadIrtSettings();
+    window.addEventListener('focus', onFocus);
+    const timer = window.setInterval(onFocus, 30000);
+    return () => { window.removeEventListener('focus', onFocus); window.clearInterval(timer); };
+  }, [loadIrtSettings]);
+
+  const updateIrtHidden = async (hidden: boolean) => {
+    const { error } = await supabase.from('app_settings').update({ hide_irt: hidden }).eq('id', 1).select().single();
+    if (error) throw new Error(error.message);
+    setIrtHidden(hidden);
+    setIrtSettingsError(null);
+  };
 
   const [studentName, setStudentName] = useState('');
   const [activeExam, setActiveExam] = useState<Exam | null>(null);
@@ -419,6 +450,9 @@ export function App() {
           userEmail={user?.email}
           isAdmin={isAdmin}
           isSuperAdmin={isSuperAdmin}
+          irtHidden={irtHidden}
+          irtSettingsError={irtSettingsError}
+          onUpdateIrtHidden={updateIrtHidden}
           onBackHome={() => setView('home')}
           onTestExam={(exam) => handleStartExam(exam, undefined, 'exam', true)}
           onExamCreated={() => {
@@ -448,7 +482,7 @@ export function App() {
   if (view === 'result' && activeExam && attemptResult) {
     return (
       <>
-        <ResultView
+        <IrtVisibilityContext.Provider value={{ hidden: irtHidden, isSuperAdmin }}><ResultView
           exam={activeExam}
           exams={exams}
           result={attemptResult}
@@ -466,7 +500,7 @@ export function App() {
             setGlobalAuthNotice(notice);
             setGlobalAuthOpen(true);
           }}
-        />
+        /></IrtVisibilityContext.Provider>
         <AuthModal
           isOpen={globalAuthOpen}
           onClose={() => {
@@ -494,7 +528,7 @@ export function App() {
         />
         <MascotCompanion
           view="result"
-          latestScore={attemptResult.score100}
+          latestScore={isIrtScoreReleased(activeExam, isSuperAdmin, Date.now(), irtHidden) ? attemptResult.score100 : undefined}
           blackHoleCount={analyzeTimeBlackHoles(activeExam, attemptResult).items.length}
           isWrongBookOpen={wrongBookOpen}
           onOpenWrongBook={() => setWrongBookOpen(true)}
@@ -514,7 +548,7 @@ export function App() {
 
   return (
     <>
-      <HomePage
+      <IrtVisibilityContext.Provider value={{ hidden: irtHidden, isSuperAdmin }}><HomePage
         exams={exams}
         loading={loadingExams}
         fromFallback={fromFallback}
@@ -531,7 +565,7 @@ export function App() {
         onSignOut={handleSignOut}
         onSaveTargetGoal={handleSaveTargetGoal}
         leaderboardRefreshKey={leaderboardRefreshKey}
-      />
+      /></IrtVisibilityContext.Provider>
       <AuthModal
         isOpen={globalAuthOpen}
         onClose={() => {

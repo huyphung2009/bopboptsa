@@ -13,8 +13,9 @@ export function getIrtReleaseMode(exam: Exam): IrtReleaseMode {
   return 'hidden';
 }
 
-export function isIrtScoreReleased(exam: Exam, isTestMode = false, now = Date.now()): boolean {
-  if (isTestMode) return true;
+export function isIrtScoreReleased(exam: Exam, isSuperAdmin = false, now = Date.now(), globallyHidden = false): boolean {
+  if (isSuperAdmin) return true;
+  if (globallyHidden) return false;
   const mode = getIrtReleaseMode(exam);
   if (mode === 'immediate') return true;
   if (mode === 'hidden') return false;

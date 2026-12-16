@@ -58,6 +58,8 @@ import { BenchmarkAdminTab } from './BenchmarkAdminTab';
 import { CloudBackdrop } from './CloudBackdrop';
 import { ExamAnalyticsTab } from './ExamAnalyticsTab';
 import { ParabolLogo } from './ParabolLogo';
+import { supabase } from '../lib/supabase';
+import { getIrtReleaseMode } from '../utils/examRelease';
 import { MathText } from './MathText';
 import { MergeExamsModal } from './MergeExamsModal';
 import { QuestionEditorCard } from './QuestionEditorCard';
@@ -67,6 +69,9 @@ interface AdminPageProps {
   userEmail?: string | null;
   isAdmin?: boolean;
   isSuperAdmin?: boolean;
+  irtHidden: boolean;
+  irtSettingsError: string | null;
+  onUpdateIrtHidden: (hidden: boolean) => Promise<void>;
   onBackHome: () => void;
   onExamCreated: () => void;
   onTestExam?: (exam: Exam) => void;
@@ -123,6 +128,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({
   userEmail,
   isAdmin = false,
   isSuperAdmin = false,
+  irtHidden,
+  irtSettingsError,
+  onUpdateIrtHidden,
   onBackHome,
   onExamCreated,
   onTestExam,
@@ -136,6 +144,8 @@ export const AdminPage: React.FC<AdminPageProps> = ({
     if (isEmailAdmin) return true;
     return sessionStorage.getItem(ADMIN_SESSION_KEY) === 'true';
   });
+  const [irtSaving, setIrtSaving] = useState(false);
+  const [irtUpdateError, setIrtUpdateError] = useState<string | null>(null);
   const [password, setPassword] = useState('');
   const [authError, setAuthError] = useState('');
 
@@ -1172,6 +1182,15 @@ export const AdminPage: React.FC<AdminPageProps> = ({
       </header>
 
       <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-8">
+        {isSuperAdmin && (
+          <section className="mb-5 rounded-2xl border border-[var(--line)] bg-white p-4 flex flex-wrap items-center justify-between gap-3">
+            <div><h2 className="font-semibold">Ẩn điểm IRT toàn hệ thống</h2><p className="text-xs text-[#876870]">Khi bật, học sinh không nhìn thấy điểm IRT; Super Admin vẫn xem được.</p>{(irtUpdateError || irtSettingsError) && <p role="alert" className="text-xs text-rose-600">{irtUpdateError || irtSettingsError}</p>}</div>
+            <button type="button" role="switch" aria-checked={irtHidden} disabled={irtSaving} onClick={async () => {
+              setIrtSaving(true); setIrtUpdateError(null);
+              try { await onUpdateIrtHidden(!irtHidden); } catch (error) { setIrtUpdateError(error instanceof Error ? error.message : 'Không thể lưu cấu hình IRT'); } finally { setIrtSaving(false); }
+            }} className={`rounded-full px-4 py-2 text-sm font-semibold ${irtHidden ? 'bg-crimson text-white' : 'bg-gray-100 text-gray-700'}`}>{irtSaving ? 'Đang lưu...' : irtHidden ? 'Bật ẩn' : 'Tắt ẩn'}</button>
+          </section>
+        )}
         {/* TAB 1: REPO MANAGER */}
         {activeTab === 'repo' && (
           <div className="space-y-6">
@@ -1314,6 +1333,12 @@ export const AdminPage: React.FC<AdminPageProps> = ({
                     </div>
 
                     <div className="flex flex-wrap items-center gap-2 shrink-0">
+                      {isSuperAdmin && !exam.is_sample && <button type="button" className="btn btn-pill btn-sm" onClick={async () => {
+                        const mode = getIrtReleaseMode(exam) === 'hidden' ? 'immediate' : 'hidden';
+                        const { error } = await supabase.from('exams').update({ irt_release_mode: mode }).eq('id', exam.id).select('id').single();
+                        if (error) { setStatusBanner({ type: 'error', text: `Không lưu được trạng thái IRT: ${error.message}` }); return; }
+                        await loadRepo(); onExamCreated();
+                      }}>{getIrtReleaseMode(exam) === 'hidden' ? 'Hiện điểm IRT' : 'Ẩn điểm IRT'}</button>}
                       <button
                         type="button"
                         onClick={() => {

@@ -20,6 +20,12 @@ test('scheduled release remains hidden until its UTC time', () => {
   assert.equal(isIrtScoreReleased(value, false, Date.parse('2026-01-01T00:00:00Z')), true);
 });
 
+test('global hide overrides exam release except for super admin', () => {
+  const value = exam({ irt_release_mode: 'immediate' });
+  assert.equal(isIrtScoreReleased(value, false, 0, true), false);
+  assert.equal(isIrtScoreReleased(value, true, 0, true), true);
+});
+
 test('hidden mode never releases IRT score', () => {
   assert.equal(isIrtScoreReleased(exam({ irt_release_mode: 'hidden' })), false);
 });
