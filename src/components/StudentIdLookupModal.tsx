@@ -13,12 +13,12 @@ import { MathText } from './MathText';
 import type { Exam } from '../types/exam';
 import {
   type TsaBankQuestion,
-  TSA_DIFFICULTY_LABELS,
   TSA_QTYPE_LABELS,
-  TSA_TOPIC_LABELS,
   formatBankAnswer,
+  formatTopicLabel,
   importQuestionsToBank,
   lookupQuestionsByIds,
+  stripQuestionDisplayTags,
 } from '../lib/tsaMathBank';
 
 const BANK_STORAGE_KEY = 'parabol_tsa_math_bank_v1';
@@ -229,10 +229,7 @@ export const StudentIdLookupModal: React.FC<StudentIdLookupModalProps> = ({
                     {q.section}
                   </span>
                   <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5 font-semibold">
-                    {TSA_TOPIC_LABELS[q.topic]}
-                  </span>
-                  <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5 font-semibold">
-                    {TSA_DIFFICULTY_LABELS[q.difficulty]}
+                    {formatTopicLabel(q.topic)}
                   </span>
                   <span className="rounded-full border border-[var(--line)] px-2.5 py-0.5">
                     {TSA_QTYPE_LABELS[q.question_type]}
@@ -257,7 +254,7 @@ export const StudentIdLookupModal: React.FC<StudentIdLookupModalProps> = ({
                 )}
 
                 <div className="text-sm leading-relaxed">
-                  <MathText text={q.prompt} />
+                  <MathText text={stripQuestionDisplayTags(q.prompt)} />
                 </div>
 
                 {q.images && q.images.length > 0 && (

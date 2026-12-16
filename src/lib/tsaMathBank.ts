@@ -287,6 +287,16 @@ const WATERMARK_RES: RegExp[] = [
   /[\[(]\s*[DB]edu\s*[-–—]\s*TSA\s*\d*\s*[\])]/gi,
 ];
 
+export function stripQuestionDisplayTags(text: string): string {
+  return text
+    .replace(/\[M[123]\]\s*/gi, '')
+    .replace(/\[Mức\s*[123]\]\s*/gi, '')
+    .replace(/\(HSA\s*&\s*TSA\s*VN\)\s*/gi, '')
+    .replace(/(^|\s)Bài\s+\d+\s*\.\s*/gi, '$1')
+    .replace(/[ \t]{2,}/g, ' ')
+    .trim();
+}
+
 function stripWatermarks(text: string): string {
   let out = text;
   for (const re of WATERMARK_RES) {
@@ -472,11 +482,12 @@ export function importQuestionsToBank(
       }
     }
 
-    let cleanPrompt = stripWatermarks(
-      prompt
-        .replace(/\[Mức\s*[123]\]\s*/gi, '')
-        .replace(/^\s*Câu\s+\d+\s*[:.]\s*/i, '')
-        .trim()
+    let cleanPrompt = stripQuestionDisplayTags(
+      stripWatermarks(
+        prompt
+          .replace(/^\s*Câu\s+\d+\s*[:.]\s*/i, '')
+          .trim()
+      )
     );
     let explanation = raw.explanation
       ? stripWatermarks(String(raw.explanation))
@@ -862,7 +873,7 @@ export function convertMatrixResultToExam(result: MatrixExamResult, title?: stri
         section: def.title,
         sectionId: def.id,
         passageId,
-        prompt: `[ID: ${bq.id}] [${bq.difficulty}] ${bq.prompt}`,
+        prompt: `[ID: ${bq.id}] ${stripQuestionDisplayTags(bq.prompt)}`,
         images: bq.images,
         options: bq.options,
         correctOption:

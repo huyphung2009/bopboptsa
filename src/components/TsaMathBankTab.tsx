@@ -34,6 +34,7 @@ import {
   generateMatrixExam,
   importQuestionsToBank,
   lookupQuestionsByIds,
+  stripQuestionDisplayTags,
 } from '../lib/tsaMathBank';
 
 const BANK_STORAGE_KEY = 'parabol_tsa_math_bank_v1';
@@ -484,7 +485,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                           <td className="p-2 font-bold">{q.difficulty}</td>
                           <td className="p-2">{q.question_type}</td>
                           <td className="p-2 font-mono">{q.group_id || '—'}</td>
-                          <td className="p-2 max-w-xs truncate">{q.prompt}</td>
+                          <td className="p-2 max-w-xs truncate">{stripQuestionDisplayTags(q.prompt)}</td>
                           <td className="p-2 font-semibold">{formatBankAnswer(q)}</td>
                         </tr>
                       ))}
@@ -646,7 +647,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                           </span>
                         )}
                       </div>
-                      <MathText text={q.prompt} />
+                      <MathText text={stripQuestionDisplayTags(q.prompt)} />
                     </div>
                   ))}
                 </div>
@@ -760,7 +761,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                   )}
 
                   <div className="text-sm">
-                    <MathText text={q.prompt} />
+                    <MathText text={stripQuestionDisplayTags(q.prompt)} />
                   </div>
 
                   {q.images && q.images.length > 0 && (

@@ -3,6 +3,7 @@ import React, { useState } from 'react';
 import type { Question, UserAnswerValue } from '../types/exam';
 import { ExamImageGallery } from './ExamImageGallery';
 import { MathText } from './MathText';
+import { stripQuestionDisplayTags } from '../lib/tsaMathBank';
 
 interface QuestionRendererProps {
   question: Question;
@@ -29,7 +30,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     return (
       <div className="space-y-5">
         <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
-          <MathText text={question.prompt} />
+          <MathText text={stripQuestionDisplayTags(question.prompt)} />
         </div>
         <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
 
@@ -141,7 +142,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             ☑ Chọn nhiều đáp án đúng
           </span>
           <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
-            <MathText text={question.prompt} />
+            <MathText text={stripQuestionDisplayTags(question.prompt)} />
           </div>
           <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
         </div>
@@ -258,7 +259,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     return (
       <div className="space-y-5">
         <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
-          <MathText text={question.prompt} />
+          <MathText text={stripQuestionDisplayTags(question.prompt)} />
         </div>
         <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
 
@@ -379,7 +380,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
       onChange?.(next);
     };
 
-    const parts = question.prompt.split(/(\[\[[a-zA-Z0-9_-]+\]\])/g);
+    const parts = stripQuestionDisplayTags(question.prompt).split(/(\[\[[a-zA-Z0-9_-]+\]\])/g);
 
     return (
       <div className="space-y-5">
@@ -499,7 +500,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   return (
     <div className="space-y-5">
       <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
-        <MathText text={question.prompt} />
+        <MathText text={stripQuestionDisplayTags(question.prompt)} />
       </div>
       <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
 
