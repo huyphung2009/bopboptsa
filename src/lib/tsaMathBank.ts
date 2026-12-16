@@ -236,19 +236,14 @@ export function toAppQuestionType(t: TsaQuestionType): QuestionType {
   return 'single_choice';
 }
 
-export function extractRoundingNote(text: string, qType: TsaQuestionType, existing?: string): string {
+export function extractRoundingNote(text: string, _qType: TsaQuestionType, existing?: string): string {
   const notes: string[] = [];
-  if (existing && existing.trim()) notes.push(existing.trim());
+  if (existing) notes.push(...existing.split(' | ').map((note) => note.trim()).filter((note) => note && !/All-or-Nothing/i.test(note)));
   const roundMatches = text.match(/\(([^)]*(?:làm tròn|đơn vị|hàng phần|chữ số thập phân|lấy\s*π|pi\s*=)[^)]*)\)/gi);
   if (roundMatches) {
     for (const m of roundMatches) {
       const clean = m.replace(/^\(|\)$/g, '').trim();
       if (!notes.some((n) => n.includes(clean))) notes.push(clean);
-    }
-  }
-  if (qType === 'Dung_Sai_4_y' || qType === 'Chon_nhieu_dap_an' || qType === 'Keo_tha') {
-    if (!notes.some((n) => /All-or-Nothing/i.test(n))) {
-      notes.push('Quy tắc All-or-Nothing: phải đúng toàn bộ các ý/ô mới được tính điểm tối đa.');
     }
   }
   return notes.join(' | ');
@@ -259,6 +254,47 @@ function buildGroupCode(section: TsaSection, index: number, title = ''): string 
   if (section === 'DOC_HIEU') return `DL_${num}`;
   if (/biểu đồ|số liệu/i.test(title)) return `BH_${num}`;
   return `TN_${num}`;
+}
+
+function hasBrokenFontChar(value: unknown): boolean {
+  if (typeof value === 'string') return value.includes('∎');
+  if (Array.isArray(value)) return value.some(hasBrokenFontChar);
+  if (value && typeof value === 'object') {
+    return Object.values(value).some(hasBrokenFontChar);
+  }
+  return false;
+}
+
+function hasValidBankAnswer(answer: TsaBankQuestion['correctAnswer']): boolean {
+  const isMissingText = (v: string) =>
+    !v.trim() || v === MISSING_ANSWER_PLACEHOLDER || v === 'CHUA_CO_DAP_AN';
+
+  if (typeof answer === 'string') return !isMissingText(answer);
+  if (Array.isArray(answer)) return answer.length > 0 && answer.some((v) => !isMissingText(v));
+  if (answer && typeof answer === 'object') return Object.keys(answer).length > 0;
+  return false;
+}
+
+export function isValidBankQuestion(q: TsaBankQuestion): boolean {
+  if (!hasValidBankAnswer(q.correctAnswer)) return false;
+  if (!q.explanation || !q.explanation.trim()) return false;
+  if (q.section === 'DOC_HIEU' && (!q.group_content || !q.group_content.trim())) return false;
+  if (
+    hasBrokenFontChar([
+      q.prompt,
+      q.group_title,
+      q.group_content,
+      q.explanation,
+      q.options,
+      q.statements,
+      q.wordBank,
+      q.blanks,
+      q.correctAnswer,
+    ])
+  ) {
+    return false;
+  }
+  return true;
 }
 
 /**
@@ -277,8 +313,8 @@ export function importQuestionsToBank(
     if (!prompt) return;
 
     const section = normalizeSection(
-      raw.section ? String(raw.section) : undefined,
-      `${prompt} ${String(raw.group_content || '')}`
+      raw.section ? String(raw.section) : raw.subject ? String(raw.subject) : undefined,
+      `${prompt} ${String(raw.group_content || raw.passage || '')}`
     );
     const qType = mapExamQuestionType(
       typeof raw.question_type === 'string' ? raw.question_type : typeof raw.type === 'string' ? raw.type :
@@ -295,12 +331,6 @@ export function importQuestionsToBank(
       id: String(b.id ?? i + 1), correctWord: String(b.correctWord ?? ''),
     }));
 
-    const rawId = Number(raw.id);
-    const id =
-      Number.isInteger(rawId) && rawId >= 100000 && rawId <= 999999 && !usedIds.has(rawId)
-        ? (usedIds.add(rawId), rawId)
-        : generateUnique6DigitId(usedIds);
-
     const diff = classifyDifficulty(
       `${prompt} ${String(raw.explanation || '')}`,
       raw.difficulty ? String(raw.difficulty) : undefined
@@ -309,7 +339,7 @@ export function importQuestionsToBank(
 
     let group_id = raw.group_id ? String(raw.group_id) : undefined;
     let group_title = raw.group_title ? String(raw.group_title) : undefined;
-    let group_content = raw.group_content ? String(raw.group_content) : undefined;
+    let group_content = typeof raw.group_content === 'string' ? raw.group_content : typeof raw.passage === 'string' ? raw.passage : undefined;
     let group_images = Array.isArray(raw.group_images) ? (raw.group_images as string[]) : undefined;
 
     if (raw.passageId && passageMap?.has(String(raw.passageId))) {
@@ -357,7 +387,7 @@ export function importQuestionsToBank(
     }
 
     const item: TsaBankQuestion = {
-      id,
+      id: 0,
       section,
       topic,
       difficulty: diff,
@@ -367,7 +397,10 @@ export function importQuestionsToBank(
       group_content,
       group_images: Array.isArray(group_images) ? group_images.filter((v): v is string => typeof v === 'string') : [],
       prompt: prompt.replace(/\[Mức\s*[123]\]\s*/gi, '').trim(),
-      images: Array.isArray(raw.images) ? raw.images.filter((v): v is string => typeof v === 'string') : [],
+      images: Array.from(new Set([
+        ...(Array.isArray(raw.images) ? raw.images.filter((v): v is string => typeof v === 'string' && !!v.trim()) : []),
+        ...(typeof raw.image_url === 'string' && raw.image_url.trim() ? [raw.image_url] : []),
+      ])),
       options: Array.isArray(raw.options)
         ? raw.options.filter((v) => v != null).map((v, i) => {
             const option: Record<string, unknown> = typeof v === 'object' ? v as Record<string, unknown> : { text: v };
@@ -399,6 +432,13 @@ export function importQuestionsToBank(
           ? String(raw.source_pdf)
           : sourceLabel,
     };
+    if (!isValidBankQuestion(item)) return;
+
+    const rawId = Number(raw.id);
+    item.id =
+      Number.isInteger(rawId) && rawId >= 100000 && rawId <= 999999 && !usedIds.has(rawId)
+        ? (usedIds.add(rawId), rawId)
+        : generateUnique6DigitId(usedIds);
     added.push(item);
   };
 
@@ -789,7 +829,7 @@ export function formatBankAnswer(q: TsaBankQuestion): string {
   const formatValue = (value: string) =>
     !value.trim() || value === MISSING_ANSWER_PLACEHOLDER || value === 'CHUA_CO_DAP_AN'
       ? 'Chưa có đáp án'
-      : value;
+      : value.replace(/\bblank_(\d+)\b/gi, 'Ô trống $1');
   if (typeof q.correctAnswer === 'string') return formatValue(q.correctAnswer);
   if (Array.isArray(q.correctAnswer)) return q.correctAnswer.map(formatValue).join(', ') || 'Chưa có đáp án';
   if (q.correctAnswer && typeof q.correctAnswer === 'object') {

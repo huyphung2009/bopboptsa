@@ -204,7 +204,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
         setBanner({ type: 'error', text: 'Chưa có file /tsa-math-bank.json, hãy nạp từ đề trên web hoặc dán câu hỏi.' });
         return;
       }
-      const data = (await res.json()) as TsaBankQuestion[];
+      const data = importQuestionsToBank(await res.json(), [], 'Ngân hàng dựng sẵn').bank;
       setBank(data);
       const t = data.filter((q) => q.section === 'TOAN').length;
       const d = data.filter((q) => q.section === 'DOC_HIEU').length;
@@ -747,10 +747,13 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                   {q.group_content && (
                     <details className="rounded-xl border border-[var(--line)] bg-white/70 dark:bg-[#1c0f14] p-3 text-xs">
                       <summary className="cursor-pointer font-bold text-[#2a161b] dark:text-[#fff2f4]">
-                        Ngữ liệu cụm {q.group_id} {q.group_title ? `— ${q.group_title}` : ''}
+                        Ngữ liệu {q.group_id ? `cụm ${q.group_id}` : ''} {q.group_title ? `— ${q.group_title}` : ''}
                       </summary>
                       <div className="mt-2">
                         <MathText text={q.group_content} />
+                        {q.group_images?.map((src, i) => (
+                          <img key={i} src={src} alt={`Hình ngữ liệu câu ${q.id}`} className="max-h-56 rounded-xl border border-[var(--line)]" />
+                        ))}
                       </div>
                     </details>
                   )}
@@ -783,12 +786,12 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                   )}
 
                   <div className="rounded-xl border border-emerald-300 bg-emerald-50/70 dark:border-emerald-800 dark:bg-emerald-950/30 p-3 text-xs space-y-1">
-                    <div>
-                      <strong>Đáp án chuẩn:</strong>{' '}
-                      <span className="font-bold text-emerald-700 dark:text-emerald-300">
-                        {formatBankAnswer(q)}
-                      </span>
-                    </div>
+                    {formatBankAnswer(q) !== 'Chưa có đáp án' && (
+                      <div>
+                        <strong>Đáp án chuẩn:</strong>{' '}
+                        <MathText className="font-bold text-emerald-700 dark:text-emerald-300" text={formatBankAnswer(q)} />
+                      </div>
+                    )}
                     {q.roundingNote && (
                       <div className="text-amber-700 dark:text-amber-300">
                         <strong>Lưu ý định dạng / bẫy:</strong> {q.roundingNote}

@@ -1183,7 +1183,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
       <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-8">
         {isSuperAdmin && (
-          <section className="mb-5 rounded-2xl border border-[var(--line)] bg-white p-4 flex flex-wrap items-center justify-between gap-3">
+          <section className="mb-5 rounded-2xl border border-[var(--line)] bg-white p-4 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-between">
             <div><h2 className="font-semibold">Ẩn điểm IRT toàn hệ thống</h2><p className="text-xs text-[#876870]">Khi bật, học sinh không nhìn thấy điểm IRT; Super Admin vẫn xem được.</p>{(irtUpdateError || irtSettingsError) && <p role="alert" className="text-xs text-rose-600">{irtUpdateError || irtSettingsError}</p>}</div>
             <button type="button" role="switch" aria-checked={irtHidden} disabled={irtSaving} onClick={async () => {
               setIrtSaving(true); setIrtUpdateError(null);
