@@ -30,6 +30,7 @@ import {
   convertMatrixResultToExam,
   formatBankAnswer,
   formatBankAsStandardExport,
+  formatTopicLabel,
   generateMatrixExam,
   importQuestionsToBank,
   lookupQuestionsByIds,
@@ -479,7 +480,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                         <tr key={q.id} className="border-b border-[var(--line)]/50">
                           <td className="p-2 font-mono font-bold text-crimson">{q.id}</td>
                           <td className="p-2">{q.section}</td>
-                          <td className="p-2">{q.topic}</td>
+                          <td className="p-2">{formatTopicLabel(q.topic)}</td>
                           <td className="p-2 font-bold">{q.difficulty}</td>
                           <td className="p-2">{q.question_type}</td>
                           <td className="p-2 font-mono">{q.group_id || '—'}</td>
@@ -637,7 +638,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                           ID: {q.id}
                         </span>
                         <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.section}</span>
-                        <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.topic}</span>
+                        <span className="rounded border border-[var(--line)] px-2 py-0.5">{formatTopicLabel(q.topic)}</span>
                         <span className="rounded border border-[var(--line)] px-2 py-0.5">{q.difficulty}</span>
                         {q.group_id && (
                           <span className="rounded bg-blue-50 dark:bg-blue-950/40 px-2 py-0.5 text-blue-700 dark:text-blue-300 font-mono">

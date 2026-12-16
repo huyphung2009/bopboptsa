@@ -96,11 +96,23 @@ LEAKED_SOL_RE = re.compile(
 )
 VALID_START_RE = re.compile(r"^[A-ZÀ-ỸĐ0-9$\(\[\{\"'“‘]")
 JUNK_ANSWER_RE = re.compile(r"Kéo\s+biểu\s+thức|\[Dedu|Chọn\s+đáp\s+án", re.IGNORECASE)
+LEAKED_JUNK_SNIPPET_RE = re.compile(
+    r"(?:Đáp\s+án\s+|ĐÁNH\s+GIÁ\s+Đúng\s+hay\s+Sai|o\s+Đúng\s*\|\s*Sai|\|\s*A\.\s*Đúng\s*\|\s*B\.\s*Sai)",
+    re.IGNORECASE,
+)
+CAU_PREFIX_RE = re.compile(r"^\s*Câu\s+\d+\s*[:.]\s*", re.IGNORECASE)
+NON_MATH_SUBJECT_RE = re.compile(
+    r"(?:\bGPT-4\b|văn\s+bản|bài\s+báo|văn\s+học|xã\s+hội)",
+    re.IGNORECASE,
+)
+TF_ANSWER_PATTERN_RE = re.compile(r"\ba\)\s*(?:Đúng|Sai)\b", re.IGNORECASE)
 
 MISSING_FIG_REF_RE = re.compile(
-    r"(?:như\s+hình\s+(?:vẽ\s+)?(?:bên|dưới|sau)?|"
+    r"(?:Hình\s+\d+|"
+    r"như\s+hình\s+(?:vẽ\s+)?(?:bên|dưới|sau)?|"
     r"hình\s+vẽ\s+(?:bên|dưới|sau)|"
     r"đồ\s+thị\s+(?:bên|dưới|sau)|"
+    r"bảng\s+biến\s+thiên\s+(?:bên|dưới|sau)|"
     r"sơ\s+đồ\s+(?:bên|dưới|sau)|"
     r"biểu\s+đồ\s+(?:bên|dưới|sau)|"
     r"hình\s+bên(?:\s+dưới)?)",
@@ -176,7 +188,17 @@ def split_leaked_solution(q: dict[str, Any]) -> bool:
     Returns False if leaked marker exists and cannot be cleanly separated.
     """
     field = "prompt" if "prompt" in q else ("content" if "content" in q else "question")
-    stem = (q.get(field) or "").strip()
+    stem = CAU_PREFIX_RE.sub("", (q.get(field) or "").strip()).strip()
+    q[field] = stem
+
+    sec = (q.get("section") or q.get("subject") or "").upper()
+    if sec == "TOAN" and NON_MATH_SUBJECT_RE.search(stem):
+        new_sec = "DOC_HIEU" if (q.get("passage_text") or q.get("passage") or q.get("group_content")) else "KHOA_HOC"
+        if "section" in q:
+            q["section"] = new_sec
+        if "subject" in q:
+            q["subject"] = new_sec
+
     m = LEAKED_SOL_RE.search(stem)
     if not m:
         return True
@@ -205,6 +227,9 @@ def check_rejection(q: dict[str, Any], filename: str, public_dir: Path) -> list[
     if any(has_broken_math_font(s) for s in iter_strings(q)):
         reasons.append("broken_math_font")
 
+    if any(LEAKED_JUNK_SNIPPET_RE.search(s) for s in iter_strings(q)):
+        reasons.append("leaked_answer_or_eval_snippet")
+
     stem = (q.get("prompt") or q.get("content") or q.get("question") or "").strip()
     if len(stem) < 15 or not VALID_START_RE.match(stem):
         reasons.append("truncated_or_invalid_prompt")
@@ -213,6 +238,9 @@ def check_rejection(q: dict[str, Any], filename: str, public_dir: Path) -> list[
         reasons.append("leaked_answer_or_solution")
 
     section = (q.get("section") or q.get("subject") or "").upper()
+    if section == "TOAN" and NON_MATH_SUBJECT_RE.search(stem):
+        reasons.append("misclassified_non_math_subject")
+
     if section == "DOC_HIEU" or filename == "doc_hieu.json":
         passage = (q.get("passage_text") or q.get("passage") or q.get("group_content") or "").strip()
         if not passage:
@@ -234,15 +262,30 @@ def check_rejection(q: dict[str, Any], filename: str, public_dir: Path) -> list[
             or JUNK_ANSWER_RE.search(ans_s)
         ):
             reasons.append("junk_or_invalid_answer")
+        elif ans_s.upper() in {"A", "B", "C", "D"}:
+            opts = q.get("options") or []
+            if len(opts) < 4:
+                reasons.append("single_choice_missing_4_options")
     elif ans is None or (isinstance(ans, (list, dict)) and len(ans) == 0):
         if filename == "tsa-math-bank.json":
             reasons.append("junk_or_invalid_answer")
 
+    is_tf = qtype in {"Dung_Sai_4_y", "true_false"} or (
+        isinstance(ans, str) and bool(TF_ANSWER_PATTERN_RE.search(ans))
+    )
+    if is_tf:
+        stmts = q.get("statements") or q.get("sub_items") or []
+        stmt_ids = {str(s.get("id", "")).strip().lower() for s in stmts if isinstance(s, dict)}
+        if len(stmts) < 4 or not {"a", "b", "c", "d"}.issubset(stmt_ids):
+            reasons.append("true_false_missing_4_statements")
+        if isinstance(ans, str) and len(ans.strip()) > 40:
+            reasons.append("true_false_answer_too_long")
+
     # Missing figure check: broken local file path OR explicit figure reference with no figures
     figs = q.get("figures")
-    if figs is None:
-        figs = q.get("images")
-    if figs is None and q.get("image_url"):
+    if not figs:
+        figs = q.get("images") or q.get("group_images")
+    if not figs and q.get("image_url"):
         figs = [q["image_url"]]
     figs = figs or []
 

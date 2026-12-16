@@ -84,6 +84,8 @@ export const TSA_TOPIC_LABELS: Record<TsaTopic, string> = {
 
 export function formatTopicLabel(topic: string): string {
   if (topic in TSA_TOPIC_LABELS) return TSA_TOPIC_LABELS[topic as TsaTopic];
+  if (topic === 'Dai_so_So_hoc') return TSA_TOPIC_LABELS.Dai_so_Day_so_So_hoc;
+  if (topic === 'To_hop_Xac_suat') return TSA_TOPIC_LABELS.To_hop_Xac_suat_Thong_ke;
   return topic.replace(/_/g, ' ').trim();
 }
 
@@ -148,7 +150,13 @@ export function generateUnique6DigitId(usedIds: Set<number>): number {
 
 function normalizeSection(raw?: string, text = ''): TsaSection {
   const s = (raw || '').toUpperCase().trim();
-  if (s === 'TOAN' || s === 'MATH_THINKING') return 'TOAN';
+  const nonMath = /(?:\bGPT-4\b|văn\s+bản|bài\s+báo|văn\s+học|xã\s+hội)/i.test(text);
+  if (s === 'TOAN' || s === 'MATH_THINKING') {
+    if (!nonMath) return 'TOAN';
+    return /đoạn\s+văn|tác\s+giả|ý\s+chính|tiêu\s+đề|ngữ\s+liệu|đọc\s+hiểu|văn\s+học/i.test(text)
+      ? 'DOC_HIEU'
+      : 'KHOA_HOC';
+  }
   if (s === 'DOC_HIEU' || s === 'READING_COMP') return 'DOC_HIEU';
   if (s === 'KHOA_HOC' || s === 'SCIENTIFIC_THINKING') return 'KHOA_HOC';
 
@@ -168,9 +176,9 @@ export function classifyTopic(section: TsaSection, text: string, explicit?: stri
   }
   // Backward-compat short codes
   if (explicit === 'GT') return 'Giai_tich_Ham_so';
-  if (explicit === 'THXS') return 'To_hop_Xac_suat_Thong_ke';
+  if (explicit === 'THXS' || explicit === 'To_hop_Xac_suat') return 'To_hop_Xac_suat_Thong_ke';
   if (explicit === 'HH') return 'Hinh_hoc_Oxyz';
-  if (explicit === 'DS') return 'Dai_so_Day_so_So_hoc';
+  if (explicit === 'DS' || explicit === 'Dai_so_So_hoc') return 'Dai_so_Day_so_So_hoc';
 
   const t = text.toLowerCase();
   if (section === 'DOC_HIEU') {
@@ -292,6 +300,10 @@ const DISJOINT_MATH_RE = /(?:^|\s)(?:[A-Za-z0-9+\-*/=()]|\{\})(?:\s+(?:[A-Za-z0-
 const LEAKED_SOL_RE = /(Đáp\s+án\s+đúng\s+là|Phương\s+pháp\s+giải|Lời\s+giải(?:\s+chi\s+tiết)?|Hướng\s+dẫn\s+giải)/i;
 const VALID_START_RE = /^[A-ZÀ-ỸĐ0-9$\(\[\{"'“‘]/;
 const JUNK_ANSWER_RE = /Kéo\s+biểu\s+thức|\[Dedu|Chọn\s+đáp\s+án/i;
+const LEAKED_JUNK_SNIPPET_RE = /(?:Đáp\s+án\s+|ĐÁNH\s+GIÁ\s+Đúng\s+hay\s+Sai|o\s+Đúng\s*\|\s*Sai|\|\s*A\.\s*Đúng\s*\|\s*B\.\s*Sai)/i;
+const MISSING_FIG_REF_RE = /(?:Hình\s+\d+|như\s+hình\s+vẽ|đồ\s+thị\s+bên|bảng\s+biến\s+thiên\s+sau)/i;
+const TF_ANSWER_PATTERN_RE = /\ba\)\s*(?:Đúng|Sai)\b/i;
+const NON_MATH_SUBJECT_RE = /(?:\bGPT-4\b|văn\s+bản|bài\s+báo|văn\s+học|xã\s+hội)/i;
 
 function hasBrokenFontChar(value: unknown): boolean {
   if (typeof value === 'string') return BROKEN_FONT_RE.test(value) || DISJOINT_MATH_RE.test(value);
@@ -323,24 +335,51 @@ function hasValidBankAnswer(answer: TsaBankQuestion['correctAnswer']): boolean {
 export function isValidBankQuestion(q: TsaBankQuestion): boolean {
   const prompt = (q.prompt || '').trim();
   if (prompt.length < 15 || !VALID_START_RE.test(prompt) || LEAKED_SOL_RE.test(prompt)) return false;
+  if (q.section === 'TOAN' && NON_MATH_SUBJECT_RE.test(prompt)) return false;
   if (!hasValidBankAnswer(q.correctAnswer)) return false;
   if (!q.explanation || !q.explanation.trim()) return false;
   if (q.section === 'DOC_HIEU' && (!q.group_content || !q.group_content.trim())) return false;
-  if (
-    hasBrokenFontChar([
-      q.prompt,
-      q.group_title,
-      q.group_content,
-      q.explanation,
-      q.options,
-      q.statements,
-      q.wordBank,
-      q.blanks,
-      q.correctAnswer,
-    ])
-  ) {
-    return false;
+
+  if (typeof q.correctAnswer === 'string' && /^[ABCD]$/i.test(q.correctAnswer.trim())) {
+    if (!q.options || q.options.length < 4) return false;
   }
+
+  const isTf =
+    q.question_type === 'Dung_Sai_4_y' ||
+    (typeof q.correctAnswer === 'string' && TF_ANSWER_PATTERN_RE.test(q.correctAnswer));
+  if (isTf) {
+    const stmtIds = new Set((q.statements || []).map((s) => s.id.trim().toLowerCase()));
+    if (!q.statements || q.statements.length < 4 || !['a', 'b', 'c', 'd'].every((id) => stmtIds.has(id))) {
+      return false;
+    }
+    if (typeof q.correctAnswer === 'string' && q.correctAnswer.trim().length > 40) return false;
+  }
+
+  const hasImages = (q.images && q.images.length > 0) || (q.group_images && q.group_images.length > 0);
+  if (!hasImages && MISSING_FIG_REF_RE.test(prompt)) return false;
+
+  const allFields = [
+    q.prompt,
+    q.group_title,
+    q.group_content,
+    q.explanation,
+    q.options,
+    q.statements,
+    q.wordBank,
+    q.blanks,
+    q.correctAnswer,
+  ];
+  if (hasBrokenFontChar(allFields)) return false;
+  const checkLeaked = (v: unknown): boolean =>
+    typeof v === 'string'
+      ? LEAKED_JUNK_SNIPPET_RE.test(v)
+      : Array.isArray(v)
+        ? v.some(checkLeaked)
+        : v && typeof v === 'object'
+          ? Object.values(v).some(checkLeaked)
+          : false;
+  if (checkLeaked(allFields)) return false;
+
   return true;
 }
 
@@ -433,7 +472,12 @@ export function importQuestionsToBank(
       }
     }
 
-    let cleanPrompt = stripWatermarks(prompt.replace(/\[Mức\s*[123]\]\s*/gi, '').trim());
+    let cleanPrompt = stripWatermarks(
+      prompt
+        .replace(/\[Mức\s*[123]\]\s*/gi, '')
+        .replace(/^\s*Câu\s+\d+\s*[:.]\s*/i, '')
+        .trim()
+    );
     let explanation = raw.explanation
       ? stripWatermarks(String(raw.explanation))
       : raw.solution

@@ -16,17 +16,26 @@ test('filters out invalid questions missing answer, explanation, passage for DOC
     { id: 100012, section: 'TOAN', question: 'Câu hỏi thiếu lời giải chi tiết.', answer: 'A' },
     { id: 100013, section: 'TOAN', question: 'Câu hỏi bị lỗi font ∎ trong đề.', answer: 'A', explanation: 'Có lời giải' },
     { id: 100014, section: 'DOC_HIEU', question: 'Câu hỏi đọc hiểu thiếu ngữ liệu.', answer: 'A', explanation: 'Có lời giải' },
-    { id: 100015, section: 'DOC_HIEU', passage: 'Đoạn văn hợp lệ', question: 'Câu hỏi đọc hiểu hợp lệ đầy đủ.', answer: 'A', explanation: 'Có lời giải' },
+    { id: 100015, section: 'DOC_HIEU', passage: 'Đoạn văn hợp lệ', question: 'Câu hỏi đọc hiểu hợp lệ đầy đủ.', options: [{ id: 'A', text: '1' }, { id: 'B', text: '2' }, { id: 'C', text: '3' }, { id: 'D', text: '4' }], answer: 'A', explanation: 'Có lời giải' },
     { id: 100016, section: 'TOAN', question: 'Câu hỏi bị lỗi || || trong đề.', answer: 'A', explanation: 'Có lời giải' },
     { id: 100017, section: 'TOAN', question: 'Cho dãy số {} n u thỏa mãn.', answer: 'A', explanation: 'Có lời giải' },
     { id: 100018, section: 'TOAN', question: 'Biểu thức 1 ( 2 2 ) - - f x x x bị lỗi.', answer: 'A', explanation: 'Có lời giải' },
     { id: 100019, section: 'TOAN', question: 'Quá ngắn', answer: 'A', explanation: 'Có lời giải' },
     { id: 100020, section: 'TOAN', question: 'cắt đầu chữ thường nên bị loại.', answer: 'A', explanation: 'Có lời giải' },
     { id: 100021, section: 'TOAN', question: 'Câu hỏi có đáp án rác hợp lệ.', answer: 'Kéo biểu thức vào ô trống', explanation: 'Có lời giải' },
+    { id: 100022, section: 'TOAN', question: 'Câu hỏi trắc nghiệm thiếu lựa chọn.', options: [{ id: 'A', text: '1' }, { id: 'B', text: '2' }], answer: 'A', explanation: 'Có lời giải' },
+    { id: 100023, section: 'TOAN', question: 'Câu hỏi Đúng/Sai thiếu mệnh đề.', type: 'true_false', statements: [{ id: 'a', text: 'Ý 1', correct: true }], answer: 'a) Đúng', explanation: 'Có lời giải' },
+    { id: 100024, section: 'TOAN', question: 'Cho hàm số có đồ thị như Hình 1 bên dưới.', answer: '5', explanation: 'Có lời giải' },
+    { id: 100025, section: 'TOAN', question: 'Đánh giá nhận định ĐÁNH GIÁ Đúng hay Sai sau đây.', answer: '5', explanation: 'Có lời giải' },
+    { id: 100026, section: 'TOAN', question: 'Theo bài báo về GPT-4 trong xã hội hiện đại.', answer: '5', explanation: 'Có lời giải' },
   ], []);
-  assert.equal(added.length, 1);
+  assert.equal(added.length, 2);
   assert.equal(added[0].id, 100015);
+  assert.equal(added[1].id, 100026);
+  assert.equal(added[1].section, 'KHOA_HOC');
   assert.equal(formatTopicLabel('Giai_tich_Ham_so'), 'Giải tích & Hàm số');
+  assert.equal(formatTopicLabel('Dai_so_So_hoc'), 'Đại số, Dãy số & Số học');
+  assert.equal(formatTopicLabel('To_hop_Xac_suat'), 'Tổ hợp - Xác suất - Thống kê');
   assert.equal(formatTopicLabel('Tinh_toan_Lien_mon'), 'Tính toán liên môn');
 });
 

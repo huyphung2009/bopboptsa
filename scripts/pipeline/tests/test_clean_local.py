@@ -76,8 +76,8 @@ class CleanLocalTests(unittest.TestCase):
             bank_path = root / "toan.json"
             rejected_path = root / "rejected" / "toan.json"
             items = [
-                {"id": 100001, "section": "TOAN", "content": "Câu hỏi sạch đầy đủ nội dung", "figures": [], "answer": "A"},
-                {"id": 100002, "section": "TOAN", "content": "Lỗi \u220e font trong câu hỏi", "figures": [], "answer": "B"},
+                {"id": 100001, "section": "TOAN", "content": "Câu hỏi sạch đầy đủ nội dung", "figures": [], "options": [{"id": "A", "text": "1"}, {"id": "B", "text": "2"}, {"id": "C", "text": "3"}, {"id": "D", "text": "4"}], "answer": "A"},
+                {"id": 100002, "section": "TOAN", "content": "Lỗi \u220e font trong câu hỏi", "figures": [], "answer": "42"},
             ]
             bank_path.write_text(json.dumps(items, ensure_ascii=False), encoding="utf-8")
             stats = clean_local.process_file(bank_path, rejected_path, root, {}, {}, skip_pdf=True, dry_run=False)
