@@ -222,7 +222,9 @@ export function mapExamQuestionType(type?: QuestionType | string): TsaQuestionTy
   }
   if (type === 'true_false' || type === 'Dung_Sai_4_y') return 'Dung_Sai_4_y';
   if (type === 'drag_drop' || type === 'Keo_tha') return 'Keo_tha';
-  if (type === 'short_answer' || type === 'Dien_dap_an_ngan') return 'Dien_dap_an_ngan';
+  if (type === 'short_answer' || type === 'Dien_dap_an_ngan' || type === 'Dien_khuyet') {
+    return 'Dien_dap_an_ngan';
+  }
   return 'Trac_nghiem_1_dap_an';
 }
 
@@ -279,8 +281,19 @@ export function importQuestionsToBank(
       `${prompt} ${String(raw.group_content || '')}`
     );
     const qType = mapExamQuestionType(
-      (raw.question_type as string) || (raw.type as string) || (raw.statements ? 'true_false' : raw.blanks ? 'drag_drop' : raw.options ? 'single_choice' : 'short_answer')
+      typeof raw.question_type === 'string' ? raw.question_type : typeof raw.type === 'string' ? raw.type :
+        Array.isArray(raw.statements) ? 'true_false' : Array.isArray(raw.blanks) ? 'drag_drop' : raw.options ? 'single_choice' : 'short_answer'
     );
+    const records = (value: unknown): Record<string, unknown>[] => Array.isArray(value)
+      ? value.filter((item): item is Record<string, unknown> => !!item && typeof item === 'object' && !Array.isArray(item))
+      : [];
+    const statements = records(raw.statements).map((s, i) => ({
+      id: String(s.id ?? i + 1), text: String(s.text ?? ''),
+      correct: typeof s.correct === 'boolean' ? s.correct : null,
+    }));
+    const blanks = records(raw.blanks).map((b, i) => ({
+      id: String(b.id ?? i + 1), correctWord: String(b.correctWord ?? ''),
+    }));
 
     const rawId = Number(raw.id);
     const id =
@@ -307,30 +320,35 @@ export function importQuestionsToBank(
       group_images = pInfo.passage.images;
     }
 
-    let correctAnswer = (raw.correctAnswer ?? raw.correctOption ?? raw.correctAnswers) as TsaBankQuestion['correctAnswer'];
-    if (correctAnswer === undefined || correctAnswer === null || correctAnswer === '') {
+    const answer = raw.correctAnswer ?? raw.correctOption ?? raw.correctAnswers ?? raw.answer;
+    let correctAnswer: TsaBankQuestion['correctAnswer'] = typeof answer === 'string' || typeof answer === 'number' || typeof answer === 'boolean'
+      ? String(answer)
+      : Array.isArray(answer)
+        ? answer.filter((v) => v != null).map(String)
+        : answer && typeof answer === 'object'
+          ? Object.fromEntries(Object.entries(answer).filter(([, v]) => typeof v === 'string' || typeof v === 'boolean'))
+          : '';
+    if (correctAnswer === '' || (Array.isArray(correctAnswer) && correctAnswer.length === 0)) {
       if (qType === 'Chon_nhieu_dap_an' && Array.isArray(raw.correctAnswers)) {
         correctAnswer = raw.correctAnswers as string[];
       } else if (qType === 'Dien_dap_an_ngan' && Array.isArray(raw.correctAnswers) && raw.correctAnswers.length > 0) {
         correctAnswer = String(raw.correctAnswers[0]);
-      } else if (qType === 'Dung_Sai_4_y' && Array.isArray(raw.statements)) {
-        const hasAll = (raw.statements as Array<{ correct?: boolean | null }>).every(
-          (s) => typeof s.correct === 'boolean'
-        );
+      } else if (qType === 'Dung_Sai_4_y' && statements.length > 0) {
+        const hasAll = statements.every((s) => typeof s.correct === 'boolean');
         if (hasAll) {
           const map: Record<string, boolean> = {};
-          for (const st of raw.statements as Array<{ id: string; correct: boolean }>) {
+          for (const st of statements) {
             map[st.id] = Boolean(st.correct);
           }
           correctAnswer = map;
         } else {
           correctAnswer = MISSING_ANSWER_PLACEHOLDER;
         }
-      } else if (qType === 'Keo_tha' && Array.isArray(raw.blanks)) {
-        const hasAll = (raw.blanks as Array<{ correctWord?: string }>).every((b) => Boolean(b.correctWord));
+      } else if (qType === 'Keo_tha' && blanks.length > 0) {
+        const hasAll = blanks.every((b) => Boolean(b.correctWord));
         if (hasAll) {
           const map: Record<string, string> = {};
-          for (const b of raw.blanks as Array<{ id: string; correctWord: string }>) {
+          for (const b of blanks) {
             map[b.id] = b.correctWord;
           }
           correctAnswer = map;
@@ -351,24 +369,39 @@ export function importQuestionsToBank(
       group_id,
       group_title,
       group_content,
-      group_images,
+      group_images: Array.isArray(group_images) ? group_images.filter((v): v is string => typeof v === 'string') : [],
       prompt: prompt.replace(/\[Mức\s*[123]\]\s*/gi, '').trim(),
-      images: Array.isArray(raw.images) ? (raw.images as string[]) : undefined,
-      options: Array.isArray(raw.options) ? (raw.options as { id: string; text: string }[]) : undefined,
-      statements: Array.isArray(raw.statements)
-        ? (raw.statements as { id: string; text: string; correct: boolean | null }[])
-        : undefined,
-      wordBank: Array.isArray(raw.wordBank) ? (raw.wordBank as string[]) : undefined,
-      blanks: Array.isArray(raw.blanks) ? (raw.blanks as { id: string; correctWord: string }[]) : undefined,
+      images: Array.isArray(raw.images) ? raw.images.filter((v): v is string => typeof v === 'string') : [],
+      options: Array.isArray(raw.options)
+        ? raw.options.filter((v) => v != null).map((v, i) => {
+            const option: Record<string, unknown> = typeof v === 'object' ? v as Record<string, unknown> : { text: v };
+            return { id: String(option.id ?? String.fromCharCode(65 + i)), text: String(option.text ?? '') };
+          })
+        : raw.options && typeof raw.options === 'object'
+          ? Object.entries(raw.options as Record<string, unknown>)
+              .filter(([, text]) => text != null && String(text).trim() !== '')
+              .map(([id, text]) => ({ id, text: String(text) }))
+          : [],
+      statements,
+      wordBank: Array.isArray(raw.wordBank) ? raw.wordBank.filter((v) => v != null).map(String) : [],
+      blanks,
       correctAnswer,
       acceptedAnswers: Array.isArray(raw.acceptedAnswers)
-        ? (raw.acceptedAnswers as string[])
+        ? raw.acceptedAnswers.filter((v) => v != null).map(String)
         : Array.isArray(raw.correctAnswers)
-        ? (raw.correctAnswers as string[])
-        : undefined,
+        ? raw.correctAnswers.filter((v) => v != null).map(String)
+        : [],
       roundingNote: extractRoundingNote(prompt, qType, raw.roundingNote ? String(raw.roundingNote) : undefined),
-      explanation: raw.explanation ? String(raw.explanation) : undefined,
-      sourceExam: raw.sourceExam ? String(raw.sourceExam) : sourceLabel,
+      explanation: raw.explanation
+        ? String(raw.explanation)
+        : raw.solution
+          ? String(raw.solution)
+          : undefined,
+      sourceExam: raw.sourceExam
+        ? String(raw.sourceExam)
+        : raw.source_pdf
+          ? String(raw.source_pdf)
+          : sourceLabel,
     };
     added.push(item);
   };
@@ -397,17 +430,18 @@ export function importQuestionsToBank(
       let dlIdx = 1;
       let khIdx = 1;
       const passageMap = new Map<string, { code: string; passage: Passage }>();
-      for (const p of obj.passages || []) {
-        const secHint = normalizeSection(p.section, `${p.title} ${p.content}`);
+      for (const p of Array.isArray(obj.passages) ? obj.passages : []) {
+        if (!p || typeof p !== 'object') continue;
+        const secHint = normalizeSection(typeof p.section === 'string' ? p.section : undefined, `${p.title ?? ''} ${p.content ?? ''}`);
         const code =
           secHint === 'DOC_HIEU'
-            ? buildGroupCode('DOC_HIEU', dlIdx++, p.title)
-            : buildGroupCode('KHOA_HOC', khIdx++, p.title);
+            ? buildGroupCode('DOC_HIEU', dlIdx++, String(p.title ?? ''))
+            : buildGroupCode('KHOA_HOC', khIdx++, String(p.title ?? ''));
         passageMap.set(p.id, { code, passage: p });
       }
       for (const q of obj.questions) {
         if (q && typeof q === 'object') {
-          const secCode = normalizeSection(q.section, q.prompt);
+          const secCode = normalizeSection(typeof q.section === 'string' ? q.section : undefined, typeof q.prompt === 'string' ? q.prompt : '');
           pushNormalized(
             {
               ...(q as unknown as Record<string, unknown>),

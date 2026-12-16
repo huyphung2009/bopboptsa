@@ -17,6 +17,7 @@ import { MathText } from './MathText';
 import { TSA_SAMPLE_EXAM_2026 } from '../data/tsaSampleExam2026';
 import { upsertExam } from '../lib/examService';
 import type { Exam } from '../types/exam';
+import { loadBundledBankQuestions } from '../lib/bankJsonLoader';
 import {
   type MatrixExamResult,
   type TsaBankQuestion,
@@ -51,7 +52,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
       const raw = localStorage.getItem(BANK_STORAGE_KEY);
       if (raw) {
         const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed)) return parsed;
+        if (Array.isArray(parsed)) return importQuestionsToBank(parsed, [], 'Ngân hàng đã lưu').bank;
       }
     } catch {
       // ignore
@@ -85,10 +86,34 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
     }
   }, [bank]);
 
-  // Auto-seed & merge pre-built TSA Bank (/tsa-math-bank.json) + fallback sample/SHIBA
+  // Auto-seed from bank/*.json (import.meta.glob) + /tsa-math-bank.json + sample/SHIBA
   useEffect(() => {
     let cancelled = false;
+    const mergeIntoBank = (incoming: TsaBankQuestion[]) => {
+      if (incoming.length === 0) return;
+      setBank((prev) => {
+        if (prev.length === 0) return incoming;
+        const existingIds = new Set(prev.map((q) => q.id));
+        const existingKeys = new Set(
+          prev.map((q) => `${q.sourceExam || ''}::${q.prompt.slice(0, 120)}`)
+        );
+        const additions: TsaBankQuestion[] = [];
+        for (const q of incoming) {
+          const key = `${q.sourceExam || ''}::${q.prompt.slice(0, 120)}`;
+          if (!existingIds.has(q.id) && !existingKeys.has(key)) {
+            existingIds.add(q.id);
+            existingKeys.add(key);
+            additions.push(q);
+          }
+        }
+        return additions.length > 0 ? [...prev, ...additions] : prev;
+      });
+    };
+
     const syncInitial = async () => {
+      const bundled = loadBundledBankQuestions();
+      if (!cancelled && bundled.length > 0) mergeIntoBank(bundled);
+
       let prebuilt: TsaBankQuestion[] = [];
       try {
         const res = await fetch('/tsa-math-bank.json', { cache: 'no-store' });
@@ -99,29 +124,10 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
       } catch {
         // ignore
       }
+      if (!cancelled && prebuilt.length > 0) mergeIntoBank(prebuilt);
 
-      if (prebuilt.length > 0 && !cancelled) {
-        setBank((prev) => {
-          if (prev.length === 0) return prebuilt;
-          const existingIds = new Set(prev.map((q) => q.id));
-          const existingKeys = new Set(
-            prev.map((q) => `${q.sourceExam || ''}::${q.prompt.slice(0, 120)}`)
-          );
-          const additions: TsaBankQuestion[] = [];
-          for (const q of prebuilt) {
-            const key = `${q.sourceExam || ''}::${q.prompt.slice(0, 120)}`;
-            if (!existingIds.has(q.id) && !existingKeys.has(key)) {
-              existingIds.add(q.id);
-              existingKeys.add(key);
-              additions.push(q);
-            }
-          }
-          return additions.length > 0 ? [...prev, ...additions] : prev;
-        });
-        return;
-      }
+      if (bundled.length > 0 || prebuilt.length > 0) return;
 
-      // Fallback seed from TSA_SAMPLE_EXAM_2026 + /exams/tsa-2027-shiba-02.json
       let current: TsaBankQuestion[] = [];
       current = importQuestionsToBank(TSA_SAMPLE_EXAM_2026, current, 'TSA Sample 2026').bank;
       try {
