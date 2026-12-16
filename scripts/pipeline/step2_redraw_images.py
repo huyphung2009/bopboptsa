@@ -1,68 +1,89 @@
-#!/usr/bin/env python3
-"""Classify extracted images and safely redraw simple charts from structured data."""
-from __future__ import annotations
-import base64, json, os, shutil, subprocess, sys, tempfile
+"""Vision classification; controlled matplotlib renderer in a timed subprocess."""
+import json
+import subprocess
+import sys
 from pathlib import Path
-from dotenv import load_dotenv
-from openai import OpenAI
+from common import *
 
-HERE=Path(__file__).resolve().parent; ROOT=HERE.parent.parent; load_dotenv(HERE/".env")
-
-
-def redraw(spec, destination):
+def render(spec, target):
     import matplotlib
-    matplotlib.use("Agg")
+    matplotlib.use('Agg')
     import matplotlib.pyplot as plt
-    fig, ax = plt.subplots(figsize=(8,5), dpi=180)
-    ax.set_facecolor("white"); fig.patch.set_facecolor("white")
-    kind=spec.get("kind", "line")
-    for series in spec.get("series", []):
-        xs=series.get("x", []); ys=series.get("y", [])
-        if len(xs)!=len(ys) or len(xs)>1000: raise ValueError("Invalid chart series")
-        if kind=="bar": ax.bar(xs,ys,label=series.get("label"))
-        elif kind=="scatter": ax.scatter(xs,ys,label=series.get("label"))
-        else: ax.plot(xs,ys,marker="o",label=series.get("label"))
-    ax.set(title=str(spec.get("title", ""))[:200], xlabel=str(spec.get("xlabel", ""))[:100], ylabel=str(spec.get("ylabel", ""))[:100]); ax.grid(True,alpha=.25)
-    if any(s.get("label") for s in spec.get("series", [])): ax.legend()
-    fig.tight_layout(); fig.savefig(destination, facecolor="white"); plt.close(fig)
+    fig, ax = plt.subplots(figsize=(8, 6), facecolor='white')
+    series = spec.get('series', [])
+    if not series or len(series) > 100:
+        raise ValueError('No trustworthy numeric series')
+    for item in series:
+        x, y = item['x'], item['y']
+        if len(x) != len(y) or len(x) > 10000:
+            raise ValueError('Invalid numeric series')
+        if any(not isinstance(v, (int, float)) or isinstance(v, bool) for v in [*x, *y]):
+            raise ValueError('Numeric coordinates required')
+        kind = item.get('kind', 'line')
+        if kind not in {'line', 'bar', 'scatter'}:
+            raise ValueError('Unsupported plot type')
+        getattr(ax, 'plot' if kind == 'line' else kind)(x, y, label=item.get('label', ''))
+    ax.set(xlabel=spec.get('xlabel', ''), ylabel=spec.get('ylabel', ''), title=spec.get('title', ''))
+    if spec.get('equal_aspect'):
+        ax.set_aspect('equal', adjustable='datalim')
+    if any(s.get('label') for s in series):
+        ax.legend()
+    ax.grid(alpha=.2)
+    fig.tight_layout()
+    fig.savefig(target, dpi=220, facecolor='white')
+    plt.close(fig)
 
+def process_image(image, context, cfg):
+    from PIL import Image
+    source = Path(image['_local'])
+    public = Path(cfg['PUBLIC_IMG_DIR']) / 'pipeline'
+    public.mkdir(parents=True, exist_ok=True)
+    target = public / source.name
+    with Image.open(source) as bitmap:
+        bitmap.convert('RGB').save(target)
+    image.update(url='/pipeline/' + target.name, is_redrawn=False, needs_manual_check=False)
+    try:
+        result = chat_json(cfg, '''Classify this exam image. Return {classification:"CLEAN"|"CHART_WATERMARKED"|"COMPLEX_ILLUSTRATION", confident:boolean, spec:{title,xlabel,ylabel,equal_aspect,series:[{kind:"line"|"bar"|"scatter",x:[number],y:[number],label}]}}. For watermarked charts/graphs/geometry recover exact data or sample exact equations into numeric series. If data cannot be recovered confidently set confident=false. No executable code. Context: ''' + context, image=source, retries=2)
+        kind = result.get('classification')
+        if kind == 'CLEAN':
+            image['needs_manual_check'] = not result.get('confident', False)
+        elif kind == 'CHART_WATERMARKED' and result.get('confident'):
+            spec_path = source.with_suffix('.plot.json')
+            write(spec_path, result['spec'])
+            redrawn = public / (source.stem + '_redrawn.png')
+            for attempt in range(3):
+                try:
+                    subprocess.run([sys.executable, str(Path(__file__).resolve()), '--render', str(spec_path), str(redrawn)], check=True, timeout=45, capture_output=True)
+                    with Image.open(redrawn) as bitmap:
+                        bitmap.verify()
+                    image.update(url='/pipeline/' + redrawn.name, is_redrawn=True, needs_manual_check=True)
+                    break
+                except (subprocess.SubprocessError, OSError, ValueError):
+                    if attempt == 2:
+                        raise ValueError('Redraw failed')
+        else:
+            image['needs_manual_check'] = True
+    except Exception:
+        image['needs_manual_check'] = True
+    return image
 
-def main():
-    key=os.getenv("VISION_API_KEY", "").strip(); base=os.getenv("VISION_BASE_URL", os.getenv("DEEPSEEK_BASE_URL", "")).strip()
-    if not key or not base: print("VISION_API_KEY and VISION_BASE_URL (or DEEPSEEK_BASE_URL) are required",file=sys.stderr); return 2
-    client=OpenAI(api_key=key,base_url=base)
-    image_dir=Path(os.getenv("PUBLIC_IMG_DIR", str(ROOT/"public"/"images"/"exams"))); out=Path(os.getenv("OUTPUT_JSON_DIR",str(ROOT/"data"/"output")))
-    for path in sorted(out.glob("*.json")):
-        try: exam=json.loads(path.read_text(encoding="utf-8"))
-        except (OSError,json.JSONDecodeError): continue
-        by_id={str(q.get("question_id")):q for sec in exam.get("sections",[]) for q in sec.get("questions",[])}
-        for image in sorted(image_dir.glob("*.png")):
-            qid=image.stem.split("_")[0]
-            if qid not in by_id or image.stem.endswith("_redrawn"): continue
-            q=by_id[qid]; data=base64.b64encode(image.read_bytes()).decode()
-            prompt="Classify image as CLEAN, CHART_WATERMARKED, or COMPLEX_ILLUSTRATION. Return JSON {classification, chart:{kind,title,xlabel,ylabel,series:[{label,x:[numbers],y:[numbers]}]} or null}. Extract data only when legible; do not invent. Context: "+str(q.get("content",""))[:2000]
-            resp=client.chat.completions.create(model=os.getenv("VISION_MODEL","deepseek-v4.1-flash-1017"),response_format={"type":"json_object"},messages=[{"role":"user","content":[{"type":"text","text":prompt},{"type":"image_url","image_url":{"url":"data:image/png;base64,"+data}}]}])
-            result=json.loads(resp.choices[0].message.content); classification=result.get("classification")
-            q.setdefault("images",[])
-            if classification=="CLEAN":
-                dest=image_dir/image.name
-                if image.resolve()!=dest.resolve(): shutil.copy2(image,dest)
-                q["needs_manual_check"]=False
-            elif classification=="CHART_WATERMARKED" and isinstance(result.get("chart"),dict):
-                dest=image.with_name(image.stem+"_redrawn.png"); ok=False
-                for _ in range(2):
-                    try:
-                        with tempfile.TemporaryDirectory() as td:
-                            script=Path(td)/"draw.py"; script.write_text("import json,sys; sys.path.insert(0,"+repr(str(HERE))+ "); from step2_redraw_images import redraw; redraw(json.load(open(sys.argv[1])),sys.argv[2])",encoding="utf-8")
-                            spec=Path(td)/"spec.json"; spec.write_text(json.dumps(result["chart"]),encoding="utf-8")
-                            subprocess.run([sys.executable,"-I",str(script),str(spec),str(dest)],check=True,timeout=30,cwd=str(HERE))
-                        ok=dest.is_file();
-                        if ok: break
-                    except (subprocess.SubprocessError,OSError,ValueError): pass
-                if ok:
-                    q["images"]=[dest.name if x==image.name else x for x in q["images"]]; q["is_redrawn"]=True; q["needs_manual_check"]=False
-                else: q["needs_manual_check"]=True
-            else: q["needs_manual_check"]=True
-        path.write_text(json.dumps(exam,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    return 0
-if __name__=="__main__": raise SystemExit(main())
+def run(cfg):
+    require(cfg, 'PUBLIC_IMG_DIR', 'VISION_API_KEY')
+    for path in stage_files(cfg, 'step1'):
+        output = Path(cfg['OUTPUT_JSON_DIR']) / '.work' / 'step2' / path.name
+        if output.exists():
+            continue
+        exam = read(path)
+        for item in records(exam):
+            context = item.get('content', '')
+            if item.get('question_id') and item.get('passage_id'):
+                context += '\n' + next((p.get('content', '') for s in exam['sections'] for p in s.get('passages', []) if p['passage_id'] == item['passage_id']), '')
+            for image in item.get('images', []):
+                process_image(image, context, cfg)
+        write(output, exam)
+
+if __name__ == '__main__':
+    if len(sys.argv) == 4 and sys.argv[1] == '--render':
+        render(read(sys.argv[2]), sys.argv[3])
+    else:
+        run(config())
