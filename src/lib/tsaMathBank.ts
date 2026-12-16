@@ -981,7 +981,7 @@ export function formatBankAnswer(q: TsaBankQuestion): string {
 export function formatBankAnswerForLatex(q: TsaBankQuestion): string {
   const raw = formatBankAnswer(q);
   if (!raw || raw.includes('$')) return raw;
-  if (/\\(?:sqrt|frac|text|pi|cdot|times|pm|infty|le|ge|ne|alpha|beta|gamma|Delta|sin|cos|tan|log|ln)\b/.test(raw)) {
+  if (/\\(?:sqrt|frac|text|pi|cdot|times|pm|mp|infty|approx|le|ge|neq|ne|cup|cap|in|notin|subset|forall|exists|rightarrow|Rightarrow|Leftrightarrow|sum|int|lim|alpha|beta|gamma|Delta|sin|cos|tan|log|ln)\b/.test(raw)) {
     return `$${raw}$`;
   }
   return raw;
