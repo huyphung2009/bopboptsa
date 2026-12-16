@@ -150,7 +150,7 @@ export function generateUnique6DigitId(usedIds: Set<number>): number {
 
 const NON_MATH_READING_RE = /(?:Theo\s+đoạn|đoạn\s*\[|nhân\s+vật|tác\s+giả|văn\s+bản|bài\s+đọc|tác\s+phẩm|ý\s+chính|bài\s+báo|văn\s+học|xã\s+hội)/i;
 const NON_MATH_SCIENCE_RE = /(?:dung\s+dịch|bão\s+hòa|chất\s+tan|hòa\s+tan|\bNaCl\b|muối\s+ăn|phản\s+ứng|nguyên\s+tử|phân\s+tử|tế\s+bào|điện\s+trở|enzim|quang\s+hợp|khí\s+hậu|sinh\s+vật|\bđất\b|\bGPT-4\b)/i;
-const MATH_SIGNAL_RE = /(?:\$|hàm\s+số|phương\s+trình|bất\s+phương\s+trình|tích\s+phân|nguyên\s+hàm|đạo\s+hàm|giới\s+hạn|\blim\b|xác\s+suất|tổ\s+hợp|tam\s+giác|\bhình\b|vectơ|tọa\s+độ|mặt\s+phẳng|đường\s+thẳng|số\s+nguyên|nghiệm|diện\s+tích|thể\s+tích|cấp\s+số|\blog\b|\bsin\b|\bcos\b|tập\s+hợp|chia\s+hết|số\s+phức|\d+\s*[+\-*/^=]\s*\d+)/i;
+const MATH_SIGNAL_RE = /(?:\$|hàm\s+số|phương\s+trình|bất\s+phương\s+trình|tích\s+phân|nguyên\s+hàm|đạo\s+hàm|giới\s+hạn|\blim\b|xác\s+suất|tổ\s+hợp|tam\s+giác|\bhình\b|vectơ|tọa\s+độ|mặt\s+phẳng|đường\s+thẳng|số\s+nguyên|nghiệm|diện\s+tích|thể\s+tích|cấp\s+số|\blog\b|\bsin\b|\bcos\b|tập\s+hợp|chia\s+hết|số\s+phức|bao\s+nhiêu\s+cách|cách\s+xếp|cách\s+chọn|số\s+cách|mỗi\s+cặp|bao\s+nhiêu\s+người|\d+\s*[+\-*/^=]\s*\d+)/i;
 
 function normalizeSection(raw?: string, text = ''): TsaSection {
   const s = (raw || '').toUpperCase().trim();
@@ -283,7 +283,7 @@ const WATERMARK_RES: RegExp[] = [
   /\bClassin\b/gi,
   /THẤT\s+BẠI\s+trong\s+chuẩn\s+bị[^\n]*/gi,
   /Khóa\s+học\s+chỉ\s+dành\s+cho\s+học\s+sinh\s+có\s+MỤC\s+TIÊU[^\n]*/gi,
-  /KHÓA\s*H\s*ỌC\s*:?/gi,
+  /KHÓA\s*H\s*ỌC\s*:/gi,
   /KHÓA\s+LUYỆN\s+THI/gi,
   /ÔN\s+THI\s+ĐÁNH\s+GIÁ\s+TƯ\s+DUY(?:\s*ĐH\s*BK\s*HN(?:\s*\d{4})?)?/gi,
   /ĐH\s*BK\s*HN(?:\s*\d{4})?/gi,

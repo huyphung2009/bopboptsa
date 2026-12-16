@@ -1,1 +1,1386 @@
-﻿[]
+[
+  {
+    "id": 100000,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "prompt": "Cô dâu và chú rể mời 4 người bạn đứng thành một hàng ngang để chụp ảnh cùng. Có bao nhiêu cách xếp hàng nếu cô dâu đứng ở phía bên trái chú rể?",
+    "options": [
+      {
+        "id": "A",
+        "text": "240"
+      },
+      {
+        "id": "B",
+        "text": "360"
+      },
+      {
+        "id": "C",
+        "text": "480"
+      },
+      {
+        "id": "D",
+        "text": "600"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tổng số cách xếp 6 người thành một hàng ngang là $6! = 720$ cách.\nDo vai trò đối xứng giữa bên trái và bên phải, có đúng một nửa số cách xếp mà cô dâu đứng bên trái chú rể.\nSố cách thỏa mãn là $\\frac{720}{2} = 360$ cách. Chọn B.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100001,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "prompt": "Khi bắn một tên lửa, xác suất để nó bị đánh chặn là $\\frac{1}{3}$. Nếu nó không bị đánh chặn thì xác suất trúng mục tiêu là $\\frac{3}{4}$. Nếu bắn độc lập ba tên lửa, xác suất để tất cả trúng mục tiêu bằng:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{12}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{9}{64}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Xác suất để 1 tên lửa không bị đánh chặn là $1 - \\frac{1}{3} = \\frac{2}{3}$.\nXác suất để 1 tên lửa trúng mục tiêu là $p = \\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{1}{2}$.\nDo 3 lần bắn độc lập, xác suất cả 3 tên lửa đều trúng là $p^3 = \\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$. Chọn B.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100002,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "prompt": "Gọi $S$ là tập hợp các ước nguyên dương của $43200$. Lấy ngẫu nhiên hai phần tử thuộc $S$. Xác suất để hai phần tử lấy được là hai số không chia hết cho $5$ bằng [[blank_1]].",
+    "wordBank": [
+      "9/83",
+      "14/83",
+      "7/83",
+      "1/3"
+    ],
+    "blanks": [
+      {
+        "id": "blank_1",
+        "correctWord": "9/83"
+      }
+    ],
+    "correctAnswer": {
+      "blank_1": "9/83"
+    },
+    "explanation": "Ta có $43200 = 2^6 \\cdot 3^3 \\cdot 5^2$, nên số phần tử của $S$ là $(6+1)(3+1)(2+1) = 84$.\nSố ước không chia hết cho $5$ là $(6+1)(3+1) = 28$.\nXác suất cần tìm là $\\frac{C_{28}^2}{C_{84}^2} = \\frac{28 \\cdot 27}{84 \\cdot 83} = \\frac{9}{83}$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100003,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "prompt": "Có 7 người cần lên tàu, trong đó có 4 toa tàu trống, mỗi toa tàu chứa đủ cả 7 người. Xác suất để mỗi toa tàu có ít nhất một người bằng:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{4096}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{525}{1024}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{15}{512}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{480}{2401}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Số cách xếp tùy ý 7 người vào 4 toa là $4^7 = 16384$.\nTheo nguyên lý bù trừ, số cách xếp sao cho cả 4 toa đều có người là $4^7 - C_4^1 3^7 + C_4^2 2^7 - C_4^3 1^7 = 8400$.\nXác suất cần tìm là $\\frac{8400}{16384} = \\frac{525}{1024}$. Chọn B.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100004,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "prompt": "Gọi $S$ là tập hợp tất cả các số tự nhiên có năm chữ số. Một số thuộc $S$ được gọi là “số đẹp” nếu chữ số ở hàng trăm bằng trung bình cộng của hai chữ số ở hàng đơn vị và hàng chục nghìn. Chọn ngẫu nhiên một số từ $S$, xác suất để số được chọn là “số đẹp” bằng:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{9}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{20}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{9}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{20}$"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Số phần tử của $S$ là $9 \\cdot 10^4 = 90000$. Với số $\\overline{abcde}$, điều kiện $c = \\frac{a+e}{2}$ xảy ra khi $a, e$ cùng tính chẵn lẻ.\nSố cặp $(a, e)$ cùng lẻ là $5 \\cdot 5 = 25$, cùng chẵn là $4 \\cdot 5 = 20$, tổng cộng $45$ cặp (mỗi cặp cho duy nhất 1 giá trị $c$).\nCác chữ số $b, d$ có $10 \\cdot 10 = 100$ cách chọn, nên xác suất là $\\frac{45 \\cdot 100}{90000} = \\frac{1}{20}$. Chọn D.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100005,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Có 15 sinh viên tham gia một khóa học mùa hè. Hàng ngày có 3 sinh viên ở lại sau giờ học để làm vệ sinh phòng học. Sau khóa học người ta nhận thấy, mỗi cặp hai sinh viên bất kỳ đều chỉ làm vệ sinh cùng nhau đúng một lần. Khóa học kéo dài bao nhiêu ngày?",
+    "correctAnswer": "35",
+    "acceptedAnswers": [
+      "35"
+    ],
+    "explanation": "Tổng số cặp hai sinh viên khác nhau trong 15 sinh viên là $C_{15}^2 = 105$ cặp.\nMỗi ngày có 3 sinh viên cùng trực nên tạo ra $C_3^2 = 3$ cặp.\nVì mỗi cặp chỉ trực cùng nhau đúng 1 lần, số ngày của khóa học là $\\frac{105}{3} = 35$ ngày.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100006,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "prompt": "Có bao nhiêu người tham gia vào cuộc đấu cờ theo thể thức vòng tròn một lượt, biết rằng cuộc đấu có tất cả 84 ván và có hai người bỏ cuộc khi mỗi người đã thi đấu đúng ba ván?",
+    "options": [
+      {
+        "id": "A",
+        "text": "13"
+      },
+      {
+        "id": "B",
+        "text": "14"
+      },
+      {
+        "id": "C",
+        "text": "15"
+      },
+      {
+        "id": "D",
+        "text": "16"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Gọi $n$ là số người tham gia ban đầu. Còn lại $n-2$ người thi đấu đủ với nhau tạo thành $C_{n-2}^2$ ván.\nNếu hai người bỏ cuộc chưa đấu với nhau, tổng số ván là $C_{n-2}^2 + 3 + 3 = 84 \\Rightarrow C_{n-2}^2 = 78$.\nGiải $(n-2)(n-3) = 156 = 13 \\cdot 12 \\Rightarrow n - 2 = 13 \\Rightarrow n = 15$. Chọn C.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100007,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Mỗi giây, thang máy có $50\\%$ cơ hội đi lên và $50\\%$ cơ hội đi xuống (mỗi lần 1 tầng). Nếu thang máy đang ở tầng 15 thì xác suất để 5 giây sau thang máy ở tầng 18 bằng bao nhiêu?",
+    "correctAnswer": "5/32",
+    "acceptedAnswers": [
+      "5/32",
+      "0,15625",
+      "0.15625"
+    ],
+    "explanation": "Gọi $u$ là số lần đi lên và $d$ là số lần đi xuống trong 5 giây, ta có $u + d = 5$ và $u - d = 18 - 15 = 3$.\nGiải hệ thu được $u = 4$ và $d = 1$.\nXác suất cần tìm là $C_5^4 \\cdot (0{,}5)^4 \\cdot (0{,}5)^1 = \\frac{5}{32}$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100008,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "prompt": "Cho một bảng hình chữ nhật kích thước $10 \\times 9$ gồm $90$ ô vuông đơn vị. Chọn ngẫu nhiên một hình chữ nhật được tạo bởi các ô vuông đơn vị đó. Xác suất để hình được chọn là hình vuông bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{15}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{10}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2}{3}$"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Tổng số hình chữ nhật tạo từ lưới $10 \\times 9$ là $C_{11}^2 \\cdot C_{10}^2 = 55 \\cdot 45 = 2475$.\nSố hình vuông cạnh $k$ ($1 \\le k \\le 9$) là $\\sum_{k=1}^9 (11-k)(10-k) = 330$.\nXác suất cần tìm là $\\frac{330}{2475} = \\frac{2}{15}$. Chọn B.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100009,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "prompt": "Có 12 cây nến được xếp thành một hàng ngang. Người ta muốn chọn ra 4 cây nến để đốt sao cho không có hai cây nến cạnh nhau nào bị đốt. Có bao nhiêu cách chọn khác nhau?",
+    "options": [
+      {
+        "id": "A",
+        "text": "84"
+      },
+      {
+        "id": "B",
+        "text": "126"
+      },
+      {
+        "id": "C",
+        "text": "70"
+      },
+      {
+        "id": "D",
+        "text": "495"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đặt 8 cây nến không bị đốt tạo thành 9 khoảng trống (gồm 7 khoảng giữa và 2 đầu mút).\nĐể không có 2 cây nến đốt nào cạnh nhau, ta chọn 4 khoảng trống trong 9 khoảng để đặt 4 cây nến.\nSố cách chọn là $C_9^4 = 126$ cách. Chọn B.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100010,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Chọn ngẫu nhiên một số tự nhiên trong đoạn $[1; 3000]$. Xác suất để số được chọn là ước của $256^2$ hoặc $269^2$ bằng bao nhiêu?",
+    "correctAnswer": "13/3000",
+    "acceptedAnswers": [
+      "13/3000"
+    ],
+    "explanation": "Ta có $256^2 = 2^{16}$, các ước trong $[1; 3000]$ là $2^0, 2^1, \\dots, 2^{11}$ ($2^{11}=2048$), gồm 12 số.\nSố $269$ nguyên tố nên ước của $269^2$ trong $[1; 3000]$ chỉ có $1$ và $269$ ($269^2 = 72361 > 3000$).\nHai tập giao nhau tại $\\{1\\}$, nên có $12 + 2 - 1 = 13$ số thỏa mãn; xác suất là $\\frac{13}{3000}$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100011,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Chọn ngẫu nhiên một số Palindrome (số đối xứng) nằm giữa $1000$ và $10000$. Xác suất để số đó chia hết cho $7$ bằng bao nhiêu?",
+    "correctAnswer": "1/5",
+    "acceptedAnswers": [
+      "1/5",
+      "0,2",
+      "0.2"
+    ],
+    "explanation": "Số đối xứng có dạng $\\overline{abba}$ ($1 \\le a \\le 9, 0 \\le b \\le 9$), gồm $9 \\cdot 10 = 90$ số.\nTa có $\\overline{abba} = 1001a + 110b$. Vì $1001 = 7 \\cdot 143$ chia hết cho $7$, nên $\\overline{abba} \\vdots 7 \\Leftrightarrow b \\vdots 7 \\Leftrightarrow b \\in \\{0, 7\\}$.\nCó $9 \\cdot 2 = 18$ số thỏa mãn, nên xác suất là $\\frac{18}{90} = \\frac{1}{5}$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100012,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Số lượng các số hạng nguyên trong khai triển $(\\sqrt{3} + \\sqrt{5})^{124}$ là bao nhiêu?",
+    "correctAnswer": "63",
+    "acceptedAnswers": [
+      "63"
+    ],
+    "explanation": "Số hạng tổng quát của khai triển là $T_{k+1} = C_{124}^k (\\sqrt{3})^{124-k} (\\sqrt{5})^k$ với $0 \\le k \\le 124$.\nSố hạng này là số nguyên khi $124 - k$ và $k$ đều chẵn, tức $k$ là số chẵn.\nSố giá trị $k \\in \\{0, 2, 4, \\dots, 124\\}$ là $\\frac{124}{2} + 1 = 63$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100013,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Hệ số của số hạng chứa $x^4$ trong khai triển $(1 + 2x + 3x^2)^{10}$ bằng bao nhiêu?",
+    "correctAnswer": "8085",
+    "acceptedAnswers": [
+      "8085"
+    ],
+    "explanation": "Số hạng chứa $x^4$ ứng với $a$ lần $3x^2$ và $b$ lần $2x$ sao cho $2a + b = 4$.\nCác bộ $(a, b)$ tương ứng cho hệ số: $(2,0) \\to C_{10}^2 \\cdot 3^2 = 405$; $(1,2) \\to \\frac{10!}{1!2!7!} \\cdot 3 \\cdot 2^2 = 4320$; $(0,4) \\to C_{10}^4 \\cdot 2^4 = 3360$.\nTổng hệ số là $405 + 4320 + 3360 = 8085$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100014,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Tồn tại duy nhất số tự nhiên có bốn chữ số $N$ thỏa mãn $9N = \\overline{N'}$ với $\\overline{N'}$ là số viết theo thứ tự đảo ngược các chữ số của $N$. Tổng các chữ số của $N$ bằng bao nhiêu?",
+    "correctAnswer": "18",
+    "acceptedAnswers": [
+      "18"
+    ],
+    "explanation": "Đặt $N = \\overline{abcd}$ ($a \\ge 1$). Vì $9N$ có 4 chữ số nên $a = 1$, suy ra chữ số tận cùng $d = 9$.\nKhi đó $9(1000 + 100b + 10c + 9) = 9000 + 100c + 10b + 1 \\Rightarrow 890b + 80 = 90c$.\nVì $b \\ge 0$ và $c \\le 9$, suy ra $b = 0, c = 8$, nên $N = 1089$ và tổng chữ số là $1+0+8+9 = 18$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100015,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Gọi $S$ là tập hợp các số tự nhiên có hai chữ số mà mỗi số đó có số lượng ước nguyên dương là số lẻ. Tổng các phần tử thuộc tập $S$ là bao nhiêu?",
+    "correctAnswer": "271",
+    "acceptedAnswers": [
+      "271"
+    ],
+    "explanation": "Một số nguyên dương có số ước lẻ khi và chỉ khi số đó là số chính phương.\nCác số chính phương có hai chữ số là $16, 25, 36, 49, 64, 81$.\nTổng các phần tử của $S$ là $16 + 25 + 36 + 49 + 64 + 81 = 271$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100016,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Ông Bedu đang nghĩ về một số nguyên dương có các tính chất: số đó nhỏ hơn 4 đơn vị so với bình phương của một số nguyên dương nào đó, và tất cả các ước nguyên tố của nó đều là số có 2 chữ số. Giá trị nhỏ nhất của số đó bằng bao nhiêu?",
+    "correctAnswer": "221",
+    "acceptedAnswers": [
+      "221"
+    ],
+    "explanation": "Số cần tìm có dạng $n = k^2 - 4 = (k-2)(k+2)$, với mọi ước nguyên tố $\\ge 11$.\nDo $k-2$ không thể bằng $1$ (khi đó $k+2=5$ có 1 chữ số), nên $k-2 \\ge 11 \\Rightarrow k \\ge 13$.\nThử $k=13 \\Rightarrow 11 \\cdot 15$ (loại vì chia hết cho $3, 5$); $k=15 \\Rightarrow 13 \\cdot 17 = 221$ (thỏa mãn). Vậy giá trị nhỏ nhất là $221$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100017,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Cho số tự nhiên $k = 2 \\cdot 5 \\cdot 8 \\cdot 11 \\cdots 2006$. Số chữ số $0$ tận cùng của $k$ là bao nhiêu?",
+    "correctAnswer": "168",
+    "acceptedAnswers": [
+      "168"
+    ],
+    "explanation": "Các thừa số lập thành cấp số cộng công sai $3$. Số thừa số chia hết cho $5$ là $5, 20, \\dots, 2000$ ($134$ số).\nTrong đó có $27$ số chia hết cho $25$ (bước $75$: $50, 125, \\dots, 2000$), $6$ số chia hết cho $125$ ($125, \\dots, 2000$) và $1$ số chia hết cho $625$ ($1250$).\nVậy $v_5(k) = 134 + 27 + 6 + 1 = 168 < v_2(k)$, suy ra $k$ có $168$ chữ số $0$ tận cùng.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100018,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Bạn An muốn nhân một số tự nhiên với $2023$. Do sơ suất nên khi bấm máy tính bạn An đã bấm thiếu số $0$ trong số $2023$ nên giá trị thu được kém giá trị chính xác $3643200$. Số bạn An muốn nhân với $2023$ là bao nhiêu?",
+    "correctAnswer": "2024",
+    "acceptedAnswers": [
+      "2024"
+    ],
+    "explanation": "Gọi số cần nhân là $x$. Khi bấm thiếu số $0$, An đã nhân $x$ với $223$.\nTheo đề bài, $2023x - 223x = 3643200 \\Leftrightarrow 1800x = 3643200$.\nSuy ra $x = \\frac{3643200}{1800} = 2024$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100019,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "prompt": "Có bốn số tự nhiên có dạng $\\overline{abcd}, \\overline{abc}, \\overline{ab}, a$ có tổng bằng $2023$. Giá trị của $a + b + c + d$ bằng bao nhiêu?",
+    "correctAnswer": "13",
+    "acceptedAnswers": [
+      "13"
+    ],
+    "explanation": "Ta có $\\overline{abcd} + \\overline{abc} + \\overline{ab} + a = 1111a + 111b + 11c + d = 2023$.\nVì $1 \\le a \\le 9$, suy ra $a = 1$, khi đó $111b + 11c + d = 912$.\nTiếp tục suy ra $b = 8$, còn $11c + d = 24 \\Rightarrow c = 2, d = 2$, nên $a+b+c+d = 1+8+2+2 = 13$.",
+    "sourceExam": "BEDU 32.pdf"
+  },
+  {
+    "id": 100020,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "DL_01",
+    "group_title": "BỨC THƯ TRONG HỘP THIẾC",
+    "group_content": "[1] Cuối tháng sáu, Phương về nhà bà nội để giúp dọn căn gác trước mùa mưa. Căn gác thấp, nóng và có mùi giấy cũ. Bà bảo cứ bỏ những hộp carton đã mục, nhưng giữ lại sách có tên ông nội. Khi kéo một chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu. Trên nắp không có tên, chỉ có ba vạch bút mực xanh đã nhòe.\n[2] Trong hộp là mười hai lá thư, tất cả đều do một người ký tên “Hưng” viết cho ông nội. Phương biết chú Hưng là em trai út của bố. Trong trí nhớ của cô, chú sống ở miền Nam, vài năm mới về quê một lần và hầu như không nhắc chuyện cũ. Người lớn trong nhà cũng ít nói về quãng thời gian chú rời quê. Phương từng nghe một câu ngắn gọn từ họ hàng: “Nó bỏ đi vì cãi nhau với ông.” Câu ấy lâu dần trở thành toàn bộ câu chuyện trong đầu cô.\n[3] Lá thư đầu tiên đề tháng 8 năm 2004. Hưng viết rằng đã tìm được việc ở một xưởng in, lương chưa cao nhưng đủ thuê phòng. Chú hỏi sức khỏe của bà, hỏi cây khế sau bếp còn ra quả không, rồi cuối thư viết: “Con biết bố chưa muốn nghe, nhưng con vẫn muốn nói rằng con không bỏ nhà để quên nhà.” Lá thứ hai được viết ba tháng sau. Chú kể đã gửi tiền về nhờ một người quen nhưng không biết ông có nhận hay không.\n[4] Phương đọc nhanh hơn. Cô bắt đầu gạch dưới những câu có vẻ chứng minh rằng chú Hưng đã cố liên lạc. Ở lá thứ tư, Hưng viết: “Nếu bố không muốn trả lời thì con hiểu.” Ở lá thứ sáu: “Con đã viết địa chỉ mới ở ngoài phong bì.” Đến lá thứ tám, chú kể đã đứng ở đầu ngõ một buổi chiều nhưng không bước vào. Phương thấy bực thay cho chú. Cô nghĩ câu chuyện “bỏ nhà” rõ ràng đã được kể quá đơn giản.\n[5] Bà nội lên gác mang nước. Thấy những lá thư trên sàn, bà ngồi xuống rất lâu rồi mới nói: “Con đọc thì đọc, nhưng đừng dùng thư để xử án.” Phương ngạc nhiên. Bà giải thích rằng những lá trong hộp đều là thư Hưng viết nhưng không gửi, hoặc viết xong rồi mang về sau này. Một số lá khác thực sự đã gửi thì không nằm ở đây. Ông nội từng nhận hai lá rồi trả lại nguyên phong bì. Cũng có lần ông nhờ người gọi Hưng về khi bà ốm, nhưng Hưng không về kịp.\n[6] Phương nhìn lại những dòng mình vừa gạch dưới. Cô nhận ra mình đã đọc thư để tìm bằng chứng cho một kết luận mới, giống như trước đây cô từng tin vào một kết luận cũ chỉ vì nghe người khác kể. Những lá thư cho cô biết Hưng đã nghĩ gì khi viết; chúng không tự động cho biết ông nội đã đọc gì, hiểu gì hay vì sao hai người đều im lặng. Khoảng trống giữa hai phía vẫn còn nguyên.\n[7] Bà kể thêm rằng ông nội rất nóng tính nhưng không phải lúc nào cũng cứng rắn như con cháu nhớ. Những năm cuối đời, ông từng hỏi bà xem Hưng có còn làm ở xưởng in không. Ông không gọi điện. Hưng cũng không gọi. Hai người giữ những câu hỏi của mình ở hai nơi khác nhau. “Có những chuyện,” bà nói, “không phải thiếu lời để nói, mà thiếu lúc người ta chịu nghe.”\n[8] Lá cuối cùng trong hộp không có ngày. Giấy chỉ viết một nửa. Hưng kể đã có con trai và muốn một lần đưa cháu về ăn Tết. Câu cuối dừng ở giữa dòng: “Nếu bố vẫn giận, con sẽ…” Phần còn lại để trắng. Phương lật mặt sau, không có gì. Cô bỗng thấy khoảng trắng ấy khó chịu hơn cả những câu trách móc. Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.\n[9] Tối hôm đó, Phương gọi cho bố hỏi số của chú Hưng. Cô không kể ngay về hộp thư. Khi chú bắt máy, cô chỉ hỏi: “Ngày trước chú có từng về đầu ngõ rồi quay đi không?” Đầu dây bên kia im lặng một lúc. Chú nói có, rồi cười rất khẽ: “Bà kể à?” Phương nói cô tìm thấy mấy lá thư. Chú lại im lặng, lần này lâu hơn, rồi bảo: “Mấy lá đó không kể hết đâu.”\n[10] Phương không thất vọng vì câu trả lời ấy. Cô đặt những lá thư theo thứ tự cũ, tháo các mảnh giấy mình đã kẹp để đánh dấu “bằng chứng”, rồi ghi bên ngoài hộp một dòng: “Thư của chú Hưng - cần hỏi thêm người liên quan.” Sáng hôm sau, cô mang hộp xuống cho bà. Bà không cất lại lên gác mà để nó trong ngăn tủ phòng khách. Phương hiểu rằng có lẽ điều quan trọng nhất những lá thư làm được không phải là kết thúc một câu chuyện, mà là buộc một câu chuyện tưởng đã xong phải mở ra lần nữa.",
+    "prompt": "Sự thay đổi quan trọng nhất trong cách Phương đọc các lá thư là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Từ nghi ngờ các lá thư sang coi chúng là bằng chứng đầy đủ và tuyệt đối."
+      },
+      {
+        "id": "B",
+        "text": "Từ dùng thư để củng cố một kết luận sang coi thư là nguồn thông tin cần được đặt cạnh lời kể của những người liên quan."
+      },
+      {
+        "id": "C",
+        "text": "Từ quan tâm tới nội dung thư sang chỉ quan tâm tới hình thức bảo quản."
+      },
+      {
+        "id": "D",
+        "text": "Từ muốn tìm hiểu chuyện cũ sang quyết định không đọc bất cứ tài liệu nào nữa."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Ban đầu ở đoạn [4], Phương gạch dưới các dòng để chứng minh cho kết luận mới về chú Hưng.\nSau khi nghe bà kể ở đoạn [5]–[6], cô nhận ra thư chỉ phản ánh góc nhìn một phía.\nĐến đoạn [10], cô tháo giấy đánh dấu và ghi cần hỏi thêm người liên quan. Chọn B.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100021,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "group_id": "DL_01",
+    "group_title": "BỨC THƯ TRONG HỘP THIẾC",
+    "group_content": "[1] Cuối tháng sáu, Phương về nhà bà nội để giúp dọn căn gác trước mùa mưa. Căn gác thấp, nóng và có mùi giấy cũ. Bà bảo cứ bỏ những hộp carton đã mục, nhưng giữ lại sách có tên ông nội. Khi kéo một chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu. Trên nắp không có tên, chỉ có ba vạch bút mực xanh đã nhòe.\n[2] Trong hộp là mười hai lá thư, tất cả đều do một người ký tên “Hưng” viết cho ông nội. Phương biết chú Hưng là em trai út của bố. Trong trí nhớ của cô, chú sống ở miền Nam, vài năm mới về quê một lần và hầu như không nhắc chuyện cũ. Người lớn trong nhà cũng ít nói về quãng thời gian chú rời quê. Phương từng nghe một câu ngắn gọn từ họ hàng: “Nó bỏ đi vì cãi nhau với ông.” Câu ấy lâu dần trở thành toàn bộ câu chuyện trong đầu cô.\n[3] Lá thư đầu tiên đề tháng 8 năm 2004. Hưng viết rằng đã tìm được việc ở một xưởng in, lương chưa cao nhưng đủ thuê phòng. Chú hỏi sức khỏe của bà, hỏi cây khế sau bếp còn ra quả không, rồi cuối thư viết: “Con biết bố chưa muốn nghe, nhưng con vẫn muốn nói rằng con không bỏ nhà để quên nhà.” Lá thứ hai được viết ba tháng sau. Chú kể đã gửi tiền về nhờ một người quen nhưng không biết ông có nhận hay không.\n[4] Phương đọc nhanh hơn. Cô bắt đầu gạch dưới những câu có vẻ chứng minh rằng chú Hưng đã cố liên lạc. Ở lá thứ tư, Hưng viết: “Nếu bố không muốn trả lời thì con hiểu.” Ở lá thứ sáu: “Con đã viết địa chỉ mới ở ngoài phong bì.” Đến lá thứ tám, chú kể đã đứng ở đầu ngõ một buổi chiều nhưng không bước vào. Phương thấy bực thay cho chú. Cô nghĩ câu chuyện “bỏ nhà” rõ ràng đã được kể quá đơn giản.\n[5] Bà nội lên gác mang nước. Thấy những lá thư trên sàn, bà ngồi xuống rất lâu rồi mới nói: “Con đọc thì đọc, nhưng đừng dùng thư để xử án.” Phương ngạc nhiên. Bà giải thích rằng những lá trong hộp đều là thư Hưng viết nhưng không gửi, hoặc viết xong rồi mang về sau này. Một số lá khác thực sự đã gửi thì không nằm ở đây. Ông nội từng nhận hai lá rồi trả lại nguyên phong bì. Cũng có lần ông nhờ người gọi Hưng về khi bà ốm, nhưng Hưng không về kịp.\n[6] Phương nhìn lại những dòng mình vừa gạch dưới. Cô nhận ra mình đã đọc thư để tìm bằng chứng cho một kết luận mới, giống như trước đây cô từng tin vào một kết luận cũ chỉ vì nghe người khác kể. Những lá thư cho cô biết Hưng đã nghĩ gì khi viết; chúng không tự động cho biết ông nội đã đọc gì, hiểu gì hay vì sao hai người đều im lặng. Khoảng trống giữa hai phía vẫn còn nguyên.\n[7] Bà kể thêm rằng ông nội rất nóng tính nhưng không phải lúc nào cũng cứng rắn như con cháu nhớ. Những năm cuối đời, ông từng hỏi bà xem Hưng có còn làm ở xưởng in không. Ông không gọi điện. Hưng cũng không gọi. Hai người giữ những câu hỏi của mình ở hai nơi khác nhau. “Có những chuyện,” bà nói, “không phải thiếu lời để nói, mà thiếu lúc người ta chịu nghe.”\n[8] Lá cuối cùng trong hộp không có ngày. Giấy chỉ viết một nửa. Hưng kể đã có con trai và muốn một lần đưa cháu về ăn Tết. Câu cuối dừng ở giữa dòng: “Nếu bố vẫn giận, con sẽ…” Phần còn lại để trắng. Phương lật mặt sau, không có gì. Cô bỗng thấy khoảng trắng ấy khó chịu hơn cả những câu trách móc. Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.\n[9] Tối hôm đó, Phương gọi cho bố hỏi số của chú Hưng. Cô không kể ngay về hộp thư. Khi chú bắt máy, cô chỉ hỏi: “Ngày trước chú có từng về đầu ngõ rồi quay đi không?” Đầu dây bên kia im lặng một lúc. Chú nói có, rồi cười rất khẽ: “Bà kể à?” Phương nói cô tìm thấy mấy lá thư. Chú lại im lặng, lần này lâu hơn, rồi bảo: “Mấy lá đó không kể hết đâu.”\n[10] Phương không thất vọng vì câu trả lời ấy. Cô đặt những lá thư theo thứ tự cũ, tháo các mảnh giấy mình đã kẹp để đánh dấu “bằng chứng”, rồi ghi bên ngoài hộp một dòng: “Thư của chú Hưng - cần hỏi thêm người liên quan.” Sáng hôm sau, cô mang hộp xuống cho bà. Bà không cất lại lên gác mà để nó trong ngăn tủ phòng khách. Phương hiểu rằng có lẽ điều quan trọng nhất những lá thư làm được không phải là kết thúc một câu chuyện, mà là buộc một câu chuyện tưởng đã xong phải mở ra lần nữa.",
+    "prompt": "Xác định Đúng hoặc Sai cho từng nhận định sau về văn bản:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Chú Hưng là em trai út của bố Phương.",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Cả mười hai lá thư trong hộp đều đã được gửi tới ông nội.",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ông nội từng nhận hai lá thư rồi trả lại nguyên phong bì.",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Cuối truyện, Phương ghi chú rằng cần hỏi thêm người liên quan.",
+        "correct": true
+      }
+    ],
+    "correctAnswer": {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": true
+    },
+    "explanation": "Đoạn [2] nêu rõ chú Hưng là em trai út của bố Phương (a đúng).\nĐoạn [5] cho biết những lá trong hộp đều viết nhưng không gửi hoặc mang về sau (b sai), còn ông nội từng nhận 2 lá khác rồi trả lại (c đúng).\nĐoạn [10] ghi Phương viết lên hộp cần hỏi thêm người liên quan (d đúng).",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100022,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "group_id": "DL_01",
+    "group_title": "BỨC THƯ TRONG HỘP THIẾC",
+    "group_content": "[1] Cuối tháng sáu, Phương về nhà bà nội để giúp dọn căn gác trước mùa mưa. Căn gác thấp, nóng và có mùi giấy cũ. Bà bảo cứ bỏ những hộp carton đã mục, nhưng giữ lại sách có tên ông nội. Khi kéo một chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu. Trên nắp không có tên, chỉ có ba vạch bút mực xanh đã nhòe.\n[2] Trong hộp là mười hai lá thư, tất cả đều do một người ký tên “Hưng” viết cho ông nội. Phương biết chú Hưng là em trai út của bố. Trong trí nhớ của cô, chú sống ở miền Nam, vài năm mới về quê một lần và hầu như không nhắc chuyện cũ. Người lớn trong nhà cũng ít nói về quãng thời gian chú rời quê. Phương từng nghe một câu ngắn gọn từ họ hàng: “Nó bỏ đi vì cãi nhau với ông.” Câu ấy lâu dần trở thành toàn bộ câu chuyện trong đầu cô.\n[3] Lá thư đầu tiên đề tháng 8 năm 2004. Hưng viết rằng đã tìm được việc ở một xưởng in, lương chưa cao nhưng đủ thuê phòng. Chú hỏi sức khỏe của bà, hỏi cây khế sau bếp còn ra quả không, rồi cuối thư viết: “Con biết bố chưa muốn nghe, nhưng con vẫn muốn nói rằng con không bỏ nhà để quên nhà.” Lá thứ hai được viết ba tháng sau. Chú kể đã gửi tiền về nhờ một người quen nhưng không biết ông có nhận hay không.\n[4] Phương đọc nhanh hơn. Cô bắt đầu gạch dưới những câu có vẻ chứng minh rằng chú Hưng đã cố liên lạc. Ở lá thứ tư, Hưng viết: “Nếu bố không muốn trả lời thì con hiểu.” Ở lá thứ sáu: “Con đã viết địa chỉ mới ở ngoài phong bì.” Đến lá thứ tám, chú kể đã đứng ở đầu ngõ một buổi chiều nhưng không bước vào. Phương thấy bực thay cho chú. Cô nghĩ câu chuyện “bỏ nhà” rõ ràng đã được kể quá đơn giản.\n[5] Bà nội lên gác mang nước. Thấy những lá thư trên sàn, bà ngồi xuống rất lâu rồi mới nói: “Con đọc thì đọc, nhưng đừng dùng thư để xử án.” Phương ngạc nhiên. Bà giải thích rằng những lá trong hộp đều là thư Hưng viết nhưng không gửi, hoặc viết xong rồi mang về sau này. Một số lá khác thực sự đã gửi thì không nằm ở đây. Ông nội từng nhận hai lá rồi trả lại nguyên phong bì. Cũng có lần ông nhờ người gọi Hưng về khi bà ốm, nhưng Hưng không về kịp.\n[6] Phương nhìn lại những dòng mình vừa gạch dưới. Cô nhận ra mình đã đọc thư để tìm bằng chứng cho một kết luận mới, giống như trước đây cô từng tin vào một kết luận cũ chỉ vì nghe người khác kể. Những lá thư cho cô biết Hưng đã nghĩ gì khi viết; chúng không tự động cho biết ông nội đã đọc gì, hiểu gì hay vì sao hai người đều im lặng. Khoảng trống giữa hai phía vẫn còn nguyên.\n[7] Bà kể thêm rằng ông nội rất nóng tính nhưng không phải lúc nào cũng cứng rắn như con cháu nhớ. Những năm cuối đời, ông từng hỏi bà xem Hưng có còn làm ở xưởng in không. Ông không gọi điện. Hưng cũng không gọi. Hai người giữ những câu hỏi của mình ở hai nơi khác nhau. “Có những chuyện,” bà nói, “không phải thiếu lời để nói, mà thiếu lúc người ta chịu nghe.”\n[8] Lá cuối cùng trong hộp không có ngày. Giấy chỉ viết một nửa. Hưng kể đã có con trai và muốn một lần đưa cháu về ăn Tết. Câu cuối dừng ở giữa dòng: “Nếu bố vẫn giận, con sẽ…” Phần còn lại để trắng. Phương lật mặt sau, không có gì. Cô bỗng thấy khoảng trắng ấy khó chịu hơn cả những câu trách móc. Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.\n[9] Tối hôm đó, Phương gọi cho bố hỏi số của chú Hưng. Cô không kể ngay về hộp thư. Khi chú bắt máy, cô chỉ hỏi: “Ngày trước chú có từng về đầu ngõ rồi quay đi không?” Đầu dây bên kia im lặng một lúc. Chú nói có, rồi cười rất khẽ: “Bà kể à?” Phương nói cô tìm thấy mấy lá thư. Chú lại im lặng, lần này lâu hơn, rồi bảo: “Mấy lá đó không kể hết đâu.”\n[10] Phương không thất vọng vì câu trả lời ấy. Cô đặt những lá thư theo thứ tự cũ, tháo các mảnh giấy mình đã kẹp để đánh dấu “bằng chứng”, rồi ghi bên ngoài hộp một dòng: “Thư của chú Hưng - cần hỏi thêm người liên quan.” Sáng hôm sau, cô mang hộp xuống cho bà. Bà không cất lại lên gác mà để nó trong ngăn tủ phòng khách. Phương hiểu rằng có lẽ điều quan trọng nhất những lá thư làm được không phải là kết thúc một câu chuyện, mà là buộc một câu chuyện tưởng đã xong phải mở ra lần nữa.",
+    "prompt": "Trả lời bằng từ/cụm từ không quá 2 tiếng. Vật chứa mười hai lá thư mà Phương tìm thấy trên gác là gì?",
+    "correctAnswer": "hộp thiếc",
+    "acceptedAnswers": [
+      "hộp thiếc",
+      "Hộp thiếc"
+    ],
+    "explanation": "Ở đoạn [1], khi kéo chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu.\nĐoạn [2] khẳng định bên trong hộp đó là mười hai lá thư chú Hưng viết.\nTừ khóa trả lời không quá 2 tiếng là: hộp thiếc.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100023,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "group_id": "DL_01",
+    "group_title": "BỨC THƯ TRONG HỘP THIẾC",
+    "group_content": "[1] Cuối tháng sáu, Phương về nhà bà nội để giúp dọn căn gác trước mùa mưa. Căn gác thấp, nóng và có mùi giấy cũ. Bà bảo cứ bỏ những hộp carton đã mục, nhưng giữ lại sách có tên ông nội. Khi kéo một chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu. Trên nắp không có tên, chỉ có ba vạch bút mực xanh đã nhòe.\n[2] Trong hộp là mười hai lá thư, tất cả đều do một người ký tên “Hưng” viết cho ông nội. Phương biết chú Hưng là em trai út của bố. Trong trí nhớ của cô, chú sống ở miền Nam, vài năm mới về quê một lần và hầu như không nhắc chuyện cũ. Người lớn trong nhà cũng ít nói về quãng thời gian chú rời quê. Phương từng nghe một câu ngắn gọn từ họ hàng: “Nó bỏ đi vì cãi nhau với ông.” Câu ấy lâu dần trở thành toàn bộ câu chuyện trong đầu cô.\n[3] Lá thư đầu tiên đề tháng 8 năm 2004. Hưng viết rằng đã tìm được việc ở một xưởng in, lương chưa cao nhưng đủ thuê phòng. Chú hỏi sức khỏe của bà, hỏi cây khế sau bếp còn ra quả không, rồi cuối thư viết: “Con biết bố chưa muốn nghe, nhưng con vẫn muốn nói rằng con không bỏ nhà để quên nhà.” Lá thứ hai được viết ba tháng sau. Chú kể đã gửi tiền về nhờ một người quen nhưng không biết ông có nhận hay không.\n[4] Phương đọc nhanh hơn. Cô bắt đầu gạch dưới những câu có vẻ chứng minh rằng chú Hưng đã cố liên lạc. Ở lá thứ tư, Hưng viết: “Nếu bố không muốn trả lời thì con hiểu.” Ở lá thứ sáu: “Con đã viết địa chỉ mới ở ngoài phong bì.” Đến lá thứ tám, chú kể đã đứng ở đầu ngõ một buổi chiều nhưng không bước vào. Phương thấy bực thay cho chú. Cô nghĩ câu chuyện “bỏ nhà” rõ ràng đã được kể quá đơn giản.\n[5] Bà nội lên gác mang nước. Thấy những lá thư trên sàn, bà ngồi xuống rất lâu rồi mới nói: “Con đọc thì đọc, nhưng đừng dùng thư để xử án.” Phương ngạc nhiên. Bà giải thích rằng những lá trong hộp đều là thư Hưng viết nhưng không gửi, hoặc viết xong rồi mang về sau này. Một số lá khác thực sự đã gửi thì không nằm ở đây. Ông nội từng nhận hai lá rồi trả lại nguyên phong bì. Cũng có lần ông nhờ người gọi Hưng về khi bà ốm, nhưng Hưng không về kịp.\n[6] Phương nhìn lại những dòng mình vừa gạch dưới. Cô nhận ra mình đã đọc thư để tìm bằng chứng cho một kết luận mới, giống như trước đây cô từng tin vào một kết luận cũ chỉ vì nghe người khác kể. Những lá thư cho cô biết Hưng đã nghĩ gì khi viết; chúng không tự động cho biết ông nội đã đọc gì, hiểu gì hay vì sao hai người đều im lặng. Khoảng trống giữa hai phía vẫn còn nguyên.\n[7] Bà kể thêm rằng ông nội rất nóng tính nhưng không phải lúc nào cũng cứng rắn như con cháu nhớ. Những năm cuối đời, ông từng hỏi bà xem Hưng có còn làm ở xưởng in không. Ông không gọi điện. Hưng cũng không gọi. Hai người giữ những câu hỏi của mình ở hai nơi khác nhau. “Có những chuyện,” bà nói, “không phải thiếu lời để nói, mà thiếu lúc người ta chịu nghe.”\n[8] Lá cuối cùng trong hộp không có ngày. Giấy chỉ viết một nửa. Hưng kể đã có con trai và muốn một lần đưa cháu về ăn Tết. Câu cuối dừng ở giữa dòng: “Nếu bố vẫn giận, con sẽ…” Phần còn lại để trắng. Phương lật mặt sau, không có gì. Cô bỗng thấy khoảng trắng ấy khó chịu hơn cả những câu trách móc. Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.\n[9] Tối hôm đó, Phương gọi cho bố hỏi số của chú Hưng. Cô không kể ngay về hộp thư. Khi chú bắt máy, cô chỉ hỏi: “Ngày trước chú có từng về đầu ngõ rồi quay đi không?” Đầu dây bên kia im lặng một lúc. Chú nói có, rồi cười rất khẽ: “Bà kể à?” Phương nói cô tìm thấy mấy lá thư. Chú lại im lặng, lần này lâu hơn, rồi bảo: “Mấy lá đó không kể hết đâu.”\n[10] Phương không thất vọng vì câu trả lời ấy. Cô đặt những lá thư theo thứ tự cũ, tháo các mảnh giấy mình đã kẹp để đánh dấu “bằng chứng”, rồi ghi bên ngoài hộp một dòng: “Thư của chú Hưng - cần hỏi thêm người liên quan.” Sáng hôm sau, cô mang hộp xuống cho bà. Bà không cất lại lên gác mà để nó trong ngăn tủ phòng khách. Phương hiểu rằng có lẽ điều quan trọng nhất những lá thư làm được không phải là kết thúc một câu chuyện, mà là buộc một câu chuyện tưởng đã xong phải mở ra lần nữa.",
+    "prompt": "Chọn các chi tiết trực tiếp cho thấy Phương đã thay đổi cách kiểm chứng thông tin, chứ không chỉ thay từ một kết luận cũ sang một kết luận mới.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cô gạch dưới những câu có vẻ chứng minh chú Hưng đã cố liên lạc."
+      },
+      {
+        "id": "B",
+        "text": "Cô thấy bực thay cho chú Hưng khi đọc các lá thư."
+      },
+      {
+        "id": "C",
+        "text": "Cô nghĩ câu chuyện “bỏ nhà” đã được kể quá đơn giản."
+      },
+      {
+        "id": "D",
+        "text": "Cô nhận ra thư chỉ cho biết Hưng đã nghĩ gì khi viết, không tự động cho biết ông nội đã đọc hay hiểu gì."
+      },
+      {
+        "id": "E",
+        "text": "Cô tháo các mảnh giấy đánh dấu “bằng chứng” và ghi rằng cần hỏi thêm người liên quan."
+      }
+    ],
+    "correctAnswer": [
+      "D",
+      "E"
+    ],
+    "explanation": "Các chi tiết A, B, C chỉ thể hiện phản ứng ban đầu khi Phương nghiêng về một kết luận mới.\nỞ đoạn [6] (chi tiết D) và đoạn [10] (chi tiết E), Phương nhận ra giới hạn của tư liệu và chủ động tháo đánh dấu để kiểm chứng đa chiều.\nChọn D, E.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100024,
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Ham_y",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "DL_01",
+    "group_title": "BỨC THƯ TRONG HỘP THIẾC",
+    "group_content": "[1] Cuối tháng sáu, Phương về nhà bà nội để giúp dọn căn gác trước mùa mưa. Căn gác thấp, nóng và có mùi giấy cũ. Bà bảo cứ bỏ những hộp carton đã mục, nhưng giữ lại sách có tên ông nội. Khi kéo một chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu. Trên nắp không có tên, chỉ có ba vạch bút mực xanh đã nhòe.\n[2] Trong hộp là mười hai lá thư, tất cả đều do một người ký tên “Hưng” viết cho ông nội. Phương biết chú Hưng là em trai út của bố. Trong trí nhớ của cô, chú sống ở miền Nam, vài năm mới về quê một lần và hầu như không nhắc chuyện cũ. Người lớn trong nhà cũng ít nói về quãng thời gian chú rời quê. Phương từng nghe một câu ngắn gọn từ họ hàng: “Nó bỏ đi vì cãi nhau với ông.” Câu ấy lâu dần trở thành toàn bộ câu chuyện trong đầu cô.\n[3] Lá thư đầu tiên đề tháng 8 năm 2004. Hưng viết rằng đã tìm được việc ở một xưởng in, lương chưa cao nhưng đủ thuê phòng. Chú hỏi sức khỏe của bà, hỏi cây khế sau bếp còn ra quả không, rồi cuối thư viết: “Con biết bố chưa muốn nghe, nhưng con vẫn muốn nói rằng con không bỏ nhà để quên nhà.” Lá thứ hai được viết ba tháng sau. Chú kể đã gửi tiền về nhờ một người quen nhưng không biết ông có nhận hay không.\n[4] Phương đọc nhanh hơn. Cô bắt đầu gạch dưới những câu có vẻ chứng minh rằng chú Hưng đã cố liên lạc. Ở lá thứ tư, Hưng viết: “Nếu bố không muốn trả lời thì con hiểu.” Ở lá thứ sáu: “Con đã viết địa chỉ mới ở ngoài phong bì.” Đến lá thứ tám, chú kể đã đứng ở đầu ngõ một buổi chiều nhưng không bước vào. Phương thấy bực thay cho chú. Cô nghĩ câu chuyện “bỏ nhà” rõ ràng đã được kể quá đơn giản.\n[5] Bà nội lên gác mang nước. Thấy những lá thư trên sàn, bà ngồi xuống rất lâu rồi mới nói: “Con đọc thì đọc, nhưng đừng dùng thư để xử án.” Phương ngạc nhiên. Bà giải thích rằng những lá trong hộp đều là thư Hưng viết nhưng không gửi, hoặc viết xong rồi mang về sau này. Một số lá khác thực sự đã gửi thì không nằm ở đây. Ông nội từng nhận hai lá rồi trả lại nguyên phong bì. Cũng có lần ông nhờ người gọi Hưng về khi bà ốm, nhưng Hưng không về kịp.\n[6] Phương nhìn lại những dòng mình vừa gạch dưới. Cô nhận ra mình đã đọc thư để tìm bằng chứng cho một kết luận mới, giống như trước đây cô từng tin vào một kết luận cũ chỉ vì nghe người khác kể. Những lá thư cho cô biết Hưng đã nghĩ gì khi viết; chúng không tự động cho biết ông nội đã đọc gì, hiểu gì hay vì sao hai người đều im lặng. Khoảng trống giữa hai phía vẫn còn nguyên.\n[7] Bà kể thêm rằng ông nội rất nóng tính nhưng không phải lúc nào cũng cứng rắn như con cháu nhớ. Những năm cuối đời, ông từng hỏi bà xem Hưng có còn làm ở xưởng in không. Ông không gọi điện. Hưng cũng không gọi. Hai người giữ những câu hỏi của mình ở hai nơi khác nhau. “Có những chuyện,” bà nói, “không phải thiếu lời để nói, mà thiếu lúc người ta chịu nghe.”\n[8] Lá cuối cùng trong hộp không có ngày. Giấy chỉ viết một nửa. Hưng kể đã có con trai và muốn một lần đưa cháu về ăn Tết. Câu cuối dừng ở giữa dòng: “Nếu bố vẫn giận, con sẽ…” Phần còn lại để trắng. Phương lật mặt sau, không có gì. Cô bỗng thấy khoảng trắng ấy khó chịu hơn cả những câu trách móc. Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.\n[9] Tối hôm đó, Phương gọi cho bố hỏi số của chú Hưng. Cô không kể ngay về hộp thư. Khi chú bắt máy, cô chỉ hỏi: “Ngày trước chú có từng về đầu ngõ rồi quay đi không?” Đầu dây bên kia im lặng một lúc. Chú nói có, rồi cười rất khẽ: “Bà kể à?” Phương nói cô tìm thấy mấy lá thư. Chú lại im lặng, lần này lâu hơn, rồi bảo: “Mấy lá đó không kể hết đâu.”\n[10] Phương không thất vọng vì câu trả lời ấy. Cô đặt những lá thư theo thứ tự cũ, tháo các mảnh giấy mình đã kẹp để đánh dấu “bằng chứng”, rồi ghi bên ngoài hộp một dòng: “Thư của chú Hưng - cần hỏi thêm người liên quan.” Sáng hôm sau, cô mang hộp xuống cho bà. Bà không cất lại lên gác mà để nó trong ngăn tủ phòng khách. Phương hiểu rằng có lẽ điều quan trọng nhất những lá thư làm được không phải là kết thúc một câu chuyện, mà là buộc một câu chuyện tưởng đã xong phải mở ra lần nữa.",
+    "prompt": "Câu của bà “đừng dùng thư để xử án” ở đoạn [5] chủ yếu cảnh báo điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không nên đọc thư riêng của người khác trong bất kỳ hoàn cảnh nào."
+      },
+      {
+        "id": "B",
+        "text": "Không nên tin chữ viết tay vì có thể khó đọc."
+      },
+      {
+        "id": "C",
+        "text": "Không nên dùng một nguồn tư liệu chưa đầy đủ để kết luận dứt khoát ai đúng ai sai."
+      },
+      {
+        "id": "D",
+        "text": "Tốt nhất nên quên hoàn toàn chuyện cũ của gia đình."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Khi thấy Phương dùng thư để kết tội ông nội và bênh chú Hưng, bà nội nhắc nhở ở đoạn [5].\nBà giải thích thêm những lá thư chưa gửi và hoàn cảnh của ông nội để tránh phán xét một chiều.\nÝ nghĩa lời cảnh báo là không dùng nguồn tư liệu phiến diện để kết luận ai đúng ai sai. Chọn C.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100025,
+    "section": "DOC_HIEU",
+    "topic": "Cau_truc_Doan",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "group_id": "DL_01",
+    "group_title": "BỨC THƯ TRONG HỘP THIẾC",
+    "group_content": "[1] Cuối tháng sáu, Phương về nhà bà nội để giúp dọn căn gác trước mùa mưa. Căn gác thấp, nóng và có mùi giấy cũ. Bà bảo cứ bỏ những hộp carton đã mục, nhưng giữ lại sách có tên ông nội. Khi kéo một chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu. Trên nắp không có tên, chỉ có ba vạch bút mực xanh đã nhòe.\n[2] Trong hộp là mười hai lá thư, tất cả đều do một người ký tên “Hưng” viết cho ông nội. Phương biết chú Hưng là em trai út của bố. Trong trí nhớ của cô, chú sống ở miền Nam, vài năm mới về quê một lần và hầu như không nhắc chuyện cũ. Người lớn trong nhà cũng ít nói về quãng thời gian chú rời quê. Phương từng nghe một câu ngắn gọn từ họ hàng: “Nó bỏ đi vì cãi nhau với ông.” Câu ấy lâu dần trở thành toàn bộ câu chuyện trong đầu cô.\n[3] Lá thư đầu tiên đề tháng 8 năm 2004. Hưng viết rằng đã tìm được việc ở một xưởng in, lương chưa cao nhưng đủ thuê phòng. Chú hỏi sức khỏe của bà, hỏi cây khế sau bếp còn ra quả không, rồi cuối thư viết: “Con biết bố chưa muốn nghe, nhưng con vẫn muốn nói rằng con không bỏ nhà để quên nhà.” Lá thứ hai được viết ba tháng sau. Chú kể đã gửi tiền về nhờ một người quen nhưng không biết ông có nhận hay không.\n[4] Phương đọc nhanh hơn. Cô bắt đầu gạch dưới những câu có vẻ chứng minh rằng chú Hưng đã cố liên lạc. Ở lá thứ tư, Hưng viết: “Nếu bố không muốn trả lời thì con hiểu.” Ở lá thứ sáu: “Con đã viết địa chỉ mới ở ngoài phong bì.” Đến lá thứ tám, chú kể đã đứng ở đầu ngõ một buổi chiều nhưng không bước vào. Phương thấy bực thay cho chú. Cô nghĩ câu chuyện “bỏ nhà” rõ ràng đã được kể quá đơn giản.\n[5] Bà nội lên gác mang nước. Thấy những lá thư trên sàn, bà ngồi xuống rất lâu rồi mới nói: “Con đọc thì đọc, nhưng đừng dùng thư để xử án.” Phương ngạc nhiên. Bà giải thích rằng những lá trong hộp đều là thư Hưng viết nhưng không gửi, hoặc viết xong rồi mang về sau này. Một số lá khác thực sự đã gửi thì không nằm ở đây. Ông nội từng nhận hai lá rồi trả lại nguyên phong bì. Cũng có lần ông nhờ người gọi Hưng về khi bà ốm, nhưng Hưng không về kịp.\n[6] Phương nhìn lại những dòng mình vừa gạch dưới. Cô nhận ra mình đã đọc thư để tìm bằng chứng cho một kết luận mới, giống như trước đây cô từng tin vào một kết luận cũ chỉ vì nghe người khác kể. Những lá thư cho cô biết Hưng đã nghĩ gì khi viết; chúng không tự động cho biết ông nội đã đọc gì, hiểu gì hay vì sao hai người đều im lặng. Khoảng trống giữa hai phía vẫn còn nguyên.\n[7] Bà kể thêm rằng ông nội rất nóng tính nhưng không phải lúc nào cũng cứng rắn như con cháu nhớ. Những năm cuối đời, ông từng hỏi bà xem Hưng có còn làm ở xưởng in không. Ông không gọi điện. Hưng cũng không gọi. Hai người giữ những câu hỏi của mình ở hai nơi khác nhau. “Có những chuyện,” bà nói, “không phải thiếu lời để nói, mà thiếu lúc người ta chịu nghe.”\n[8] Lá cuối cùng trong hộp không có ngày. Giấy chỉ viết một nửa. Hưng kể đã có con trai và muốn một lần đưa cháu về ăn Tết. Câu cuối dừng ở giữa dòng: “Nếu bố vẫn giận, con sẽ…” Phần còn lại để trắng. Phương lật mặt sau, không có gì. Cô bỗng thấy khoảng trắng ấy khó chịu hơn cả những câu trách móc. Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.\n[9] Tối hôm đó, Phương gọi cho bố hỏi số của chú Hưng. Cô không kể ngay về hộp thư. Khi chú bắt máy, cô chỉ hỏi: “Ngày trước chú có từng về đầu ngõ rồi quay đi không?” Đầu dây bên kia im lặng một lúc. Chú nói có, rồi cười rất khẽ: “Bà kể à?” Phương nói cô tìm thấy mấy lá thư. Chú lại im lặng, lần này lâu hơn, rồi bảo: “Mấy lá đó không kể hết đâu.”\n[10] Phương không thất vọng vì câu trả lời ấy. Cô đặt những lá thư theo thứ tự cũ, tháo các mảnh giấy mình đã kẹp để đánh dấu “bằng chứng”, rồi ghi bên ngoài hộp một dòng: “Thư của chú Hưng - cần hỏi thêm người liên quan.” Sáng hôm sau, cô mang hộp xuống cho bà. Bà không cất lại lên gác mà để nó trong ngăn tủ phòng khách. Phương hiểu rằng có lẽ điều quan trọng nhất những lá thư làm được không phải là kết thúc một câu chuyện, mà là buộc một câu chuyện tưởng đã xong phải mở ra lần nữa.",
+    "prompt": "Kéo và thả các thẻ thích hợp để hoàn thành quá trình thay đổi cách đọc của Phương: Tin vào lời kể [[blank_1]] -> tìm trong thư các [[blank_2]] cho kết luận mới -> nhận ra còn nhiều [[blank_3]] -> quyết định [[blank_4]] thêm người liên quan.",
+    "wordBank": [
+      "đơn giản",
+      "bằng chứng",
+      "khoảng trống",
+      "hỏi",
+      "trang trí",
+      "xé",
+      "giấu"
+    ],
+    "blanks": [
+      {
+        "id": "blank_1",
+        "correctWord": "đơn giản"
+      },
+      {
+        "id": "blank_2",
+        "correctWord": "bằng chứng"
+      },
+      {
+        "id": "blank_3",
+        "correctWord": "khoảng trống"
+      },
+      {
+        "id": "blank_4",
+        "correctWord": "hỏi"
+      }
+    ],
+    "correctAnswer": {
+      "blank_1": "đơn giản",
+      "blank_2": "bằng chứng",
+      "blank_3": "khoảng trống",
+      "blank_4": "hỏi"
+    },
+    "explanation": "Theo mạch đoạn [2]–[10], Phương ban đầu tin vào lời kể đơn giản từ họ hàng.\nSau đó cô tìm “bằng chứng” trong thư (đoạn [4]), nhận ra “khoảng trống” giữa hai phía (đoạn [6]).\nCuối cùng cô quyết định “hỏi” thêm người liên quan (đoạn [10]).",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100026,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "group_id": "DL_01",
+    "group_title": "BỨC THƯ TRONG HỘP THIẾC",
+    "group_content": "[1] Cuối tháng sáu, Phương về nhà bà nội để giúp dọn căn gác trước mùa mưa. Căn gác thấp, nóng và có mùi giấy cũ. Bà bảo cứ bỏ những hộp carton đã mục, nhưng giữ lại sách có tên ông nội. Khi kéo một chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu. Trên nắp không có tên, chỉ có ba vạch bút mực xanh đã nhòe.\n[2] Trong hộp là mười hai lá thư, tất cả đều do một người ký tên “Hưng” viết cho ông nội. Phương biết chú Hưng là em trai út của bố. Trong trí nhớ của cô, chú sống ở miền Nam, vài năm mới về quê một lần và hầu như không nhắc chuyện cũ. Người lớn trong nhà cũng ít nói về quãng thời gian chú rời quê. Phương từng nghe một câu ngắn gọn từ họ hàng: “Nó bỏ đi vì cãi nhau với ông.” Câu ấy lâu dần trở thành toàn bộ câu chuyện trong đầu cô.\n[3] Lá thư đầu tiên đề tháng 8 năm 2004. Hưng viết rằng đã tìm được việc ở một xưởng in, lương chưa cao nhưng đủ thuê phòng. Chú hỏi sức khỏe của bà, hỏi cây khế sau bếp còn ra quả không, rồi cuối thư viết: “Con biết bố chưa muốn nghe, nhưng con vẫn muốn nói rằng con không bỏ nhà để quên nhà.” Lá thứ hai được viết ba tháng sau. Chú kể đã gửi tiền về nhờ một người quen nhưng không biết ông có nhận hay không.\n[4] Phương đọc nhanh hơn. Cô bắt đầu gạch dưới những câu có vẻ chứng minh rằng chú Hưng đã cố liên lạc. Ở lá thứ tư, Hưng viết: “Nếu bố không muốn trả lời thì con hiểu.” Ở lá thứ sáu: “Con đã viết địa chỉ mới ở ngoài phong bì.” Đến lá thứ tám, chú kể đã đứng ở đầu ngõ một buổi chiều nhưng không bước vào. Phương thấy bực thay cho chú. Cô nghĩ câu chuyện “bỏ nhà” rõ ràng đã được kể quá đơn giản.\n[5] Bà nội lên gác mang nước. Thấy những lá thư trên sàn, bà ngồi xuống rất lâu rồi mới nói: “Con đọc thì đọc, nhưng đừng dùng thư để xử án.” Phương ngạc nhiên. Bà giải thích rằng những lá trong hộp đều là thư Hưng viết nhưng không gửi, hoặc viết xong rồi mang về sau này. Một số lá khác thực sự đã gửi thì không nằm ở đây. Ông nội từng nhận hai lá rồi trả lại nguyên phong bì. Cũng có lần ông nhờ người gọi Hưng về khi bà ốm, nhưng Hưng không về kịp.\n[6] Phương nhìn lại những dòng mình vừa gạch dưới. Cô nhận ra mình đã đọc thư để tìm bằng chứng cho một kết luận mới, giống như trước đây cô từng tin vào một kết luận cũ chỉ vì nghe người khác kể. Những lá thư cho cô biết Hưng đã nghĩ gì khi viết; chúng không tự động cho biết ông nội đã đọc gì, hiểu gì hay vì sao hai người đều im lặng. Khoảng trống giữa hai phía vẫn còn nguyên.\n[7] Bà kể thêm rằng ông nội rất nóng tính nhưng không phải lúc nào cũng cứng rắn như con cháu nhớ. Những năm cuối đời, ông từng hỏi bà xem Hưng có còn làm ở xưởng in không. Ông không gọi điện. Hưng cũng không gọi. Hai người giữ những câu hỏi của mình ở hai nơi khác nhau. “Có những chuyện,” bà nói, “không phải thiếu lời để nói, mà thiếu lúc người ta chịu nghe.”\n[8] Lá cuối cùng trong hộp không có ngày. Giấy chỉ viết một nửa. Hưng kể đã có con trai và muốn một lần đưa cháu về ăn Tết. Câu cuối dừng ở giữa dòng: “Nếu bố vẫn giận, con sẽ…” Phần còn lại để trắng. Phương lật mặt sau, không có gì. Cô bỗng thấy khoảng trắng ấy khó chịu hơn cả những câu trách móc. Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.\n[9] Tối hôm đó, Phương gọi cho bố hỏi số của chú Hưng. Cô không kể ngay về hộp thư. Khi chú bắt máy, cô chỉ hỏi: “Ngày trước chú có từng về đầu ngõ rồi quay đi không?” Đầu dây bên kia im lặng một lúc. Chú nói có, rồi cười rất khẽ: “Bà kể à?” Phương nói cô tìm thấy mấy lá thư. Chú lại im lặng, lần này lâu hơn, rồi bảo: “Mấy lá đó không kể hết đâu.”\n[10] Phương không thất vọng vì câu trả lời ấy. Cô đặt những lá thư theo thứ tự cũ, tháo các mảnh giấy mình đã kẹp để đánh dấu “bằng chứng”, rồi ghi bên ngoài hộp một dòng: “Thư của chú Hưng - cần hỏi thêm người liên quan.” Sáng hôm sau, cô mang hộp xuống cho bà. Bà không cất lại lên gác mà để nó trong ngăn tủ phòng khách. Phương hiểu rằng có lẽ điều quan trọng nhất những lá thư làm được không phải là kết thúc một câu chuyện, mà là buộc một câu chuyện tưởng đã xong phải mở ra lần nữa.",
+    "prompt": "Trả lời bằng từ/cụm từ không quá 2 tiếng. Người viết các lá thư trong hộp được Phương gọi là gì?",
+    "correctAnswer": "chú Hưng",
+    "acceptedAnswers": [
+      "chú Hưng",
+      "Chú Hưng"
+    ],
+    "explanation": "Đoạn [2] ghi: “Trong hộp là mười hai lá thư, tất cả đều do một người ký tên ‘Hưng’ viết cho ông nội. Phương biết chú Hưng là em trai út của bố.”\nTrong toàn bài, Phương gọi người viết thư là chú Hưng.\nCụm từ cần điền không quá 2 tiếng là: chú Hưng.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100027,
+    "section": "DOC_HIEU",
+    "topic": "Cau_truc_Doan",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "DL_01",
+    "group_title": "BỨC THƯ TRONG HỘP THIẾC",
+    "group_content": "[1] Cuối tháng sáu, Phương về nhà bà nội để giúp dọn căn gác trước mùa mưa. Căn gác thấp, nóng và có mùi giấy cũ. Bà bảo cứ bỏ những hộp carton đã mục, nhưng giữ lại sách có tên ông nội. Khi kéo một chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu. Trên nắp không có tên, chỉ có ba vạch bút mực xanh đã nhòe.\n[2] Trong hộp là mười hai lá thư, tất cả đều do một người ký tên “Hưng” viết cho ông nội. Phương biết chú Hưng là em trai út của bố. Trong trí nhớ của cô, chú sống ở miền Nam, vài năm mới về quê một lần và hầu như không nhắc chuyện cũ. Người lớn trong nhà cũng ít nói về quãng thời gian chú rời quê. Phương từng nghe một câu ngắn gọn từ họ hàng: “Nó bỏ đi vì cãi nhau với ông.” Câu ấy lâu dần trở thành toàn bộ câu chuyện trong đầu cô.\n[3] Lá thư đầu tiên đề tháng 8 năm 2004. Hưng viết rằng đã tìm được việc ở một xưởng in, lương chưa cao nhưng đủ thuê phòng. Chú hỏi sức khỏe của bà, hỏi cây khế sau bếp còn ra quả không, rồi cuối thư viết: “Con biết bố chưa muốn nghe, nhưng con vẫn muốn nói rằng con không bỏ nhà để quên nhà.” Lá thứ hai được viết ba tháng sau. Chú kể đã gửi tiền về nhờ một người quen nhưng không biết ông có nhận hay không.\n[4] Phương đọc nhanh hơn. Cô bắt đầu gạch dưới những câu có vẻ chứng minh rằng chú Hưng đã cố liên lạc. Ở lá thứ tư, Hưng viết: “Nếu bố không muốn trả lời thì con hiểu.” Ở lá thứ sáu: “Con đã viết địa chỉ mới ở ngoài phong bì.” Đến lá thứ tám, chú kể đã đứng ở đầu ngõ một buổi chiều nhưng không bước vào. Phương thấy bực thay cho chú. Cô nghĩ câu chuyện “bỏ nhà” rõ ràng đã được kể quá đơn giản.\n[5] Bà nội lên gác mang nước. Thấy những lá thư trên sàn, bà ngồi xuống rất lâu rồi mới nói: “Con đọc thì đọc, nhưng đừng dùng thư để xử án.” Phương ngạc nhiên. Bà giải thích rằng những lá trong hộp đều là thư Hưng viết nhưng không gửi, hoặc viết xong rồi mang về sau này. Một số lá khác thực sự đã gửi thì không nằm ở đây. Ông nội từng nhận hai lá rồi trả lại nguyên phong bì. Cũng có lần ông nhờ người gọi Hưng về khi bà ốm, nhưng Hưng không về kịp.\n[6] Phương nhìn lại những dòng mình vừa gạch dưới. Cô nhận ra mình đã đọc thư để tìm bằng chứng cho một kết luận mới, giống như trước đây cô từng tin vào một kết luận cũ chỉ vì nghe người khác kể. Những lá thư cho cô biết Hưng đã nghĩ gì khi viết; chúng không tự động cho biết ông nội đã đọc gì, hiểu gì hay vì sao hai người đều im lặng. Khoảng trống giữa hai phía vẫn còn nguyên.\n[7] Bà kể thêm rằng ông nội rất nóng tính nhưng không phải lúc nào cũng cứng rắn như con cháu nhớ. Những năm cuối đời, ông từng hỏi bà xem Hưng có còn làm ở xưởng in không. Ông không gọi điện. Hưng cũng không gọi. Hai người giữ những câu hỏi của mình ở hai nơi khác nhau. “Có những chuyện,” bà nói, “không phải thiếu lời để nói, mà thiếu lúc người ta chịu nghe.”\n[8] Lá cuối cùng trong hộp không có ngày. Giấy chỉ viết một nửa. Hưng kể đã có con trai và muốn một lần đưa cháu về ăn Tết. Câu cuối dừng ở giữa dòng: “Nếu bố vẫn giận, con sẽ…” Phần còn lại để trắng. Phương lật mặt sau, không có gì. Cô bỗng thấy khoảng trắng ấy khó chịu hơn cả những câu trách móc. Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.\n[9] Tối hôm đó, Phương gọi cho bố hỏi số của chú Hưng. Cô không kể ngay về hộp thư. Khi chú bắt máy, cô chỉ hỏi: “Ngày trước chú có từng về đầu ngõ rồi quay đi không?” Đầu dây bên kia im lặng một lúc. Chú nói có, rồi cười rất khẽ: “Bà kể à?” Phương nói cô tìm thấy mấy lá thư. Chú lại im lặng, lần này lâu hơn, rồi bảo: “Mấy lá đó không kể hết đâu.”\n[10] Phương không thất vọng vì câu trả lời ấy. Cô đặt những lá thư theo thứ tự cũ, tháo các mảnh giấy mình đã kẹp để đánh dấu “bằng chứng”, rồi ghi bên ngoài hộp một dòng: “Thư của chú Hưng - cần hỏi thêm người liên quan.” Sáng hôm sau, cô mang hộp xuống cho bà. Bà không cất lại lên gác mà để nó trong ngăn tủ phòng khách. Phương hiểu rằng có lẽ điều quan trọng nhất những lá thư làm được không phải là kết thúc một câu chuyện, mà là buộc một câu chuyện tưởng đã xong phải mở ra lần nữa.",
+    "prompt": "Chi tiết lá thư cuối dừng ở giữa câu có tác dụng trực tiếp nhất là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chứng minh Hưng quên hoàn toàn nội dung mình định viết."
+      },
+      {
+        "id": "B",
+        "text": "Làm nổi bật một khoảng thông tin mà người đọc không thể tự suy đoán thành sự thật."
+      },
+      {
+        "id": "C",
+        "text": "Cho thấy lá thư đã bị ai đó xé mất phần cuối."
+      },
+      {
+        "id": "D",
+        "text": "Chứng minh ông nội đã đọc và phản đối nội dung lá thư."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đoạn [8] mô tả phần còn lại của lá thư để trắng khiến Phương thấy khó chịu.\nVăn bản nêu rõ: “Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.”\nChi tiết này nhấn mạnh khoảng trống thông tin không thể tự suy diễn. Chọn B.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100028,
+    "section": "DOC_HIEU",
+    "topic": "Y_chinh_Tieu_de",
+    "difficulty": "M3",
+    "question_type": "Chon_nhieu_dap_an",
+    "group_id": "DL_01",
+    "group_title": "BỨC THƯ TRONG HỘP THIẾC",
+    "group_content": "[1] Cuối tháng sáu, Phương về nhà bà nội để giúp dọn căn gác trước mùa mưa. Căn gác thấp, nóng và có mùi giấy cũ. Bà bảo cứ bỏ những hộp carton đã mục, nhưng giữ lại sách có tên ông nội. Khi kéo một chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu. Trên nắp không có tên, chỉ có ba vạch bút mực xanh đã nhòe.\n[2] Trong hộp là mười hai lá thư, tất cả đều do một người ký tên “Hưng” viết cho ông nội. Phương biết chú Hưng là em trai út của bố. Trong trí nhớ của cô, chú sống ở miền Nam, vài năm mới về quê một lần và hầu như không nhắc chuyện cũ. Người lớn trong nhà cũng ít nói về quãng thời gian chú rời quê. Phương từng nghe một câu ngắn gọn từ họ hàng: “Nó bỏ đi vì cãi nhau với ông.” Câu ấy lâu dần trở thành toàn bộ câu chuyện trong đầu cô.\n[3] Lá thư đầu tiên đề tháng 8 năm 2004. Hưng viết rằng đã tìm được việc ở một xưởng in, lương chưa cao nhưng đủ thuê phòng. Chú hỏi sức khỏe của bà, hỏi cây khế sau bếp còn ra quả không, rồi cuối thư viết: “Con biết bố chưa muốn nghe, nhưng con vẫn muốn nói rằng con không bỏ nhà để quên nhà.” Lá thứ hai được viết ba tháng sau. Chú kể đã gửi tiền về nhờ một người quen nhưng không biết ông có nhận hay không.\n[4] Phương đọc nhanh hơn. Cô bắt đầu gạch dưới những câu có vẻ chứng minh rằng chú Hưng đã cố liên lạc. Ở lá thứ tư, Hưng viết: “Nếu bố không muốn trả lời thì con hiểu.” Ở lá thứ sáu: “Con đã viết địa chỉ mới ở ngoài phong bì.” Đến lá thứ tám, chú kể đã đứng ở đầu ngõ một buổi chiều nhưng không bước vào. Phương thấy bực thay cho chú. Cô nghĩ câu chuyện “bỏ nhà” rõ ràng đã được kể quá đơn giản.\n[5] Bà nội lên gác mang nước. Thấy những lá thư trên sàn, bà ngồi xuống rất lâu rồi mới nói: “Con đọc thì đọc, nhưng đừng dùng thư để xử án.” Phương ngạc nhiên. Bà giải thích rằng những lá trong hộp đều là thư Hưng viết nhưng không gửi, hoặc viết xong rồi mang về sau này. Một số lá khác thực sự đã gửi thì không nằm ở đây. Ông nội từng nhận hai lá rồi trả lại nguyên phong bì. Cũng có lần ông nhờ người gọi Hưng về khi bà ốm, nhưng Hưng không về kịp.\n[6] Phương nhìn lại những dòng mình vừa gạch dưới. Cô nhận ra mình đã đọc thư để tìm bằng chứng cho một kết luận mới, giống như trước đây cô từng tin vào một kết luận cũ chỉ vì nghe người khác kể. Những lá thư cho cô biết Hưng đã nghĩ gì khi viết; chúng không tự động cho biết ông nội đã đọc gì, hiểu gì hay vì sao hai người đều im lặng. Khoảng trống giữa hai phía vẫn còn nguyên.\n[7] Bà kể thêm rằng ông nội rất nóng tính nhưng không phải lúc nào cũng cứng rắn như con cháu nhớ. Những năm cuối đời, ông từng hỏi bà xem Hưng có còn làm ở xưởng in không. Ông không gọi điện. Hưng cũng không gọi. Hai người giữ những câu hỏi của mình ở hai nơi khác nhau. “Có những chuyện,” bà nói, “không phải thiếu lời để nói, mà thiếu lúc người ta chịu nghe.”\n[8] Lá cuối cùng trong hộp không có ngày. Giấy chỉ viết một nửa. Hưng kể đã có con trai và muốn một lần đưa cháu về ăn Tết. Câu cuối dừng ở giữa dòng: “Nếu bố vẫn giận, con sẽ…” Phần còn lại để trắng. Phương lật mặt sau, không có gì. Cô bỗng thấy khoảng trắng ấy khó chịu hơn cả những câu trách móc. Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.\n[9] Tối hôm đó, Phương gọi cho bố hỏi số của chú Hưng. Cô không kể ngay về hộp thư. Khi chú bắt máy, cô chỉ hỏi: “Ngày trước chú có từng về đầu ngõ rồi quay đi không?” Đầu dây bên kia im lặng một lúc. Chú nói có, rồi cười rất khẽ: “Bà kể à?” Phương nói cô tìm thấy mấy lá thư. Chú lại im lặng, lần này lâu hơn, rồi bảo: “Mấy lá đó không kể hết đâu.”\n[10] Phương không thất vọng vì câu trả lời ấy. Cô đặt những lá thư theo thứ tự cũ, tháo các mảnh giấy mình đã kẹp để đánh dấu “bằng chứng”, rồi ghi bên ngoài hộp một dòng: “Thư của chú Hưng - cần hỏi thêm người liên quan.” Sáng hôm sau, cô mang hộp xuống cho bà. Bà không cất lại lên gác mà để nó trong ngăn tủ phòng khách. Phương hiểu rằng có lẽ điều quan trọng nhất những lá thư làm được không phải là kết thúc một câu chuyện, mà là buộc một câu chuyện tưởng đã xong phải mở ra lần nữa.",
+    "prompt": "Chọn các nhận định phù hợp với thông điệp của truyện.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một nguồn tư liệu có thể có giá trị nhưng vẫn không đủ để kể trọn một xung đột."
+      },
+      {
+        "id": "B",
+        "text": "Đổi sang một kết luận mới chưa chắc là tiến bộ nếu người đọc vẫn chỉ tìm điều củng cố kết luận ấy."
+      },
+      {
+        "id": "C",
+        "text": "Im lặng luôn đồng nghĩa với chấp nhận hoặc đồng ý."
+      },
+      {
+        "id": "D",
+        "text": "Tư liệu đôi khi có giá trị nhất khi nó mở thêm câu hỏi và đối thoại."
+      },
+      {
+        "id": "E",
+        "text": "Tài liệu viết không đáng tin nên tốt nhất không dùng để tìm hiểu quá khứ."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Truyện nhấn mạnh thư giúp mở lại câu chuyện nhưng không đủ thay thế cho đối thoại (A, D).\nĐoạn [6] cũng chỉ ra việc tìm bằng chứng cho kết luận mới vẫn mắc bẫy thiên kiến giống tin kết luận cũ (B).\nCác ý C, E trái ngược với nội dung văn bản. Chọn A, B, D.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100029,
+    "section": "DOC_HIEU",
+    "topic": "Danh_gia_Lap_luan",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "DL_01",
+    "group_title": "BỨC THƯ TRONG HỘP THIẾC",
+    "group_content": "[1] Cuối tháng sáu, Phương về nhà bà nội để giúp dọn căn gác trước mùa mưa. Căn gác thấp, nóng và có mùi giấy cũ. Bà bảo cứ bỏ những hộp carton đã mục, nhưng giữ lại sách có tên ông nội. Khi kéo một chiếc vali khỏi góc tường, Phương thấy phía sau nó là một hộp thiếc nhỏ, nắp đã xỉn màu. Trên nắp không có tên, chỉ có ba vạch bút mực xanh đã nhòe.\n[2] Trong hộp là mười hai lá thư, tất cả đều do một người ký tên “Hưng” viết cho ông nội. Phương biết chú Hưng là em trai út của bố. Trong trí nhớ của cô, chú sống ở miền Nam, vài năm mới về quê một lần và hầu như không nhắc chuyện cũ. Người lớn trong nhà cũng ít nói về quãng thời gian chú rời quê. Phương từng nghe một câu ngắn gọn từ họ hàng: “Nó bỏ đi vì cãi nhau với ông.” Câu ấy lâu dần trở thành toàn bộ câu chuyện trong đầu cô.\n[3] Lá thư đầu tiên đề tháng 8 năm 2004. Hưng viết rằng đã tìm được việc ở một xưởng in, lương chưa cao nhưng đủ thuê phòng. Chú hỏi sức khỏe của bà, hỏi cây khế sau bếp còn ra quả không, rồi cuối thư viết: “Con biết bố chưa muốn nghe, nhưng con vẫn muốn nói rằng con không bỏ nhà để quên nhà.” Lá thứ hai được viết ba tháng sau. Chú kể đã gửi tiền về nhờ một người quen nhưng không biết ông có nhận hay không.\n[4] Phương đọc nhanh hơn. Cô bắt đầu gạch dưới những câu có vẻ chứng minh rằng chú Hưng đã cố liên lạc. Ở lá thứ tư, Hưng viết: “Nếu bố không muốn trả lời thì con hiểu.” Ở lá thứ sáu: “Con đã viết địa chỉ mới ở ngoài phong bì.” Đến lá thứ tám, chú kể đã đứng ở đầu ngõ một buổi chiều nhưng không bước vào. Phương thấy bực thay cho chú. Cô nghĩ câu chuyện “bỏ nhà” rõ ràng đã được kể quá đơn giản.\n[5] Bà nội lên gác mang nước. Thấy những lá thư trên sàn, bà ngồi xuống rất lâu rồi mới nói: “Con đọc thì đọc, nhưng đừng dùng thư để xử án.” Phương ngạc nhiên. Bà giải thích rằng những lá trong hộp đều là thư Hưng viết nhưng không gửi, hoặc viết xong rồi mang về sau này. Một số lá khác thực sự đã gửi thì không nằm ở đây. Ông nội từng nhận hai lá rồi trả lại nguyên phong bì. Cũng có lần ông nhờ người gọi Hưng về khi bà ốm, nhưng Hưng không về kịp.\n[6] Phương nhìn lại những dòng mình vừa gạch dưới. Cô nhận ra mình đã đọc thư để tìm bằng chứng cho một kết luận mới, giống như trước đây cô từng tin vào một kết luận cũ chỉ vì nghe người khác kể. Những lá thư cho cô biết Hưng đã nghĩ gì khi viết; chúng không tự động cho biết ông nội đã đọc gì, hiểu gì hay vì sao hai người đều im lặng. Khoảng trống giữa hai phía vẫn còn nguyên.\n[7] Bà kể thêm rằng ông nội rất nóng tính nhưng không phải lúc nào cũng cứng rắn như con cháu nhớ. Những năm cuối đời, ông từng hỏi bà xem Hưng có còn làm ở xưởng in không. Ông không gọi điện. Hưng cũng không gọi. Hai người giữ những câu hỏi của mình ở hai nơi khác nhau. “Có những chuyện,” bà nói, “không phải thiếu lời để nói, mà thiếu lúc người ta chịu nghe.”\n[8] Lá cuối cùng trong hộp không có ngày. Giấy chỉ viết một nửa. Hưng kể đã có con trai và muốn một lần đưa cháu về ăn Tết. Câu cuối dừng ở giữa dòng: “Nếu bố vẫn giận, con sẽ…” Phần còn lại để trắng. Phương lật mặt sau, không có gì. Cô bỗng thấy khoảng trắng ấy khó chịu hơn cả những câu trách móc. Nó không cho cô biết Hưng đã định viết gì, cũng không cho biết vì sao chú dừng lại.\n[9] Tối hôm đó, Phương gọi cho bố hỏi số của chú Hưng. Cô không kể ngay về hộp thư. Khi chú bắt máy, cô chỉ hỏi: “Ngày trước chú có từng về đầu ngõ rồi quay đi không?” Đầu dây bên kia im lặng một lúc. Chú nói có, rồi cười rất khẽ: “Bà kể à?” Phương nói cô tìm thấy mấy lá thư. Chú lại im lặng, lần này lâu hơn, rồi bảo: “Mấy lá đó không kể hết đâu.”\n[10] Phương không thất vọng vì câu trả lời ấy. Cô đặt những lá thư theo thứ tự cũ, tháo các mảnh giấy mình đã kẹp để đánh dấu “bằng chứng”, rồi ghi bên ngoài hộp một dòng: “Thư của chú Hưng - cần hỏi thêm người liên quan.” Sáng hôm sau, cô mang hộp xuống cho bà. Bà không cất lại lên gác mà để nó trong ngăn tủ phòng khách. Phương hiểu rằng có lẽ điều quan trọng nhất những lá thư làm được không phải là kết thúc một câu chuyện, mà là buộc một câu chuyện tưởng đã xong phải mở ra lần nữa.",
+    "prompt": "Sau cuộc gọi ở đoạn [9], giả sử chú Hưng khẳng định: “Ngày ấy ông nội hoàn toàn có lỗi”, nhưng không đưa thêm tư liệu nào. Cách xử lý nào phù hợp nhất với sự thay đổi trong cách đọc của Phương?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chấp nhận ngay vì chú Hưng là người trực tiếp tham gia câu chuyện."
+      },
+      {
+        "id": "B",
+        "text": "Bác bỏ ngay vì lời kể của chú Hưng khác với câu chuyện Phương từng nghe từ họ hàng."
+      },
+      {
+        "id": "C",
+        "text": "Xem lời của chú Hưng là một nguồn thông tin mới, rồi đối chiếu với các tư liệu và lời kể khác trước khi kết luận."
+      },
+      {
+        "id": "D",
+        "text": "Dừng tìm hiểu vì sự tồn tại của các lời kể khác nhau chứng tỏ không thể biết thêm điều gì."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Sau khi nhận thức được giới hạn của một nguồn đơn lẻ ở đoạn [6] và [10], Phương chọn cách đặt các thông tin cạnh nhau.\nLời khẳng định từ một phía của chú Hưng cần được xem là một nguồn tham khảo mới để đối chiếu với lời kể khác.\nDo đó phương án phù hợp nhất là C.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100030,
+    "section": "DOC_HIEU",
+    "topic": "Y_chinh_Tieu_de",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "DL_02",
+    "group_title": "ÁNH SÁNG BAN ĐÊM KHÔNG CHỈ LÀ CHUYỆN SÁNG HAY TỐI",
+    "group_content": "[1] Ánh sáng nhân tạo ban đêm giúp con người đi lại, làm việc và tăng cảm giác an toàn. Tuy nhiên, khi ánh sáng xuất hiện ở nơi không cần thiết, vào thời điểm không phù hợp hoặc với đặc tính không phù hợp, nó có thể làm thay đổi môi trường sống của nhiều loài. Vì vậy, nghiên cứu về ánh sáng ban đêm không chỉ hỏi “có đèn hay không”, mà còn xem xét ánh sáng mạnh đến đâu, có thành phần bước sóng nào, chiếu theo hướng nào và kéo dài bao lâu.\n[2] Một cách đo quen thuộc là độ rọi, thường tính bằng lux, biểu thị lượng ánh sáng nhìn thấy tới một bề mặt. Nhưng hai khu vực có cùng độ rọi chưa chắc tạo ra tác động sinh học giống nhau. Nguyên nhân là mắt và cơ quan cảm nhận ánh sáng của các loài không nhạy như nhau với mọi bước sóng. Vì vậy ngoài cường độ, quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.\n[3] Ánh sáng giàu thành phần bước sóng ngắn, thường được con người cảm nhận là trắng lạnh hoặc hơi xanh, có thể tác động mạnh tới một số cơ chế sinh học liên quan tới chu kỳ ngày - đêm. Tuy nhiên không thể kết luận đơn giản rằng cứ đổi sang ánh sáng “ấm” là mọi vấn đề được giải quyết. Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn. Do đó cần xem nhiều đặc tính cùng lúc thay vì chỉ đổi màu đèn.\n[4] Côn trùng là một nhóm thường được nghiên cứu. Nhiều loài có xu hướng bay về nguồn sáng và có thể dành thời gian vòng quanh đèn thay vì kiếm ăn, giao phối hoặc di chuyển theo hướng bình thường. Điều này không chỉ ảnh hưởng tới bản thân côn trùng. Nếu côn trùng tập trung bất thường ở một vị trí, nguồn thức ăn của các loài khác cũng có thể thay đổi theo, làm tác động lan sang quan hệ sinh thái rộng hơn.\n[5] Với chim, tác động phụ thuộc loài và bối cảnh. Một số loài di cư ban đêm có thể bị thu hút hoặc mất định hướng gần các nguồn sáng mạnh, đặc biệt trong điều kiện thời tiết làm giảm khả năng quan sát các tín hiệu tự nhiên. Ở đô thị, ánh sáng cũng có thể làm thay đổi thời điểm bắt đầu hót hoặc hoạt động của một số loài. Điều quan trọng là không biến những ví dụ này thành quy tắc tuyệt đối cho mọi loài chim.\n[6] Thực vật cũng phản ứng với chu kỳ sáng - tối. Ở một số loài, thời lượng đêm là tín hiệu liên quan tới ra hoa, rụng lá hoặc bước vào trạng thái nghỉ. Một cây gần nguồn sáng ban đêm có thể nhận được tín hiệu khác cây cùng loài ở khu vực tối hơn. Tuy vậy mức phản ứng còn phụ thuộc cường độ, quang phổ, mùa và đặc điểm từng loài. Vì thế một quan sát ở một hàng cây chưa đủ để kết luận cho toàn bộ hệ thực vật đô thị.\n[7] Hướng chiếu là một yếu tố thường bị bỏ qua. Hai đèn có cùng công suất nhưng một đèn được che chắn tốt, chỉ chiếu xuống mặt đường, có thể làm ánh sáng phát tán ra bầu trời và khu vực xung quanh ít hơn đèn không che. Điều này gợi ý rằng giảm tác động không nhất thiết đồng nghĩa với tắt toàn bộ đèn. Thiết kế chóa, chiều cao cột, góc chiếu và vị trí lắp đặt đều có thể thay đổi phần ánh sáng đi tới nơi không cần thiết.\n[8] Thời gian hoạt động cũng có thể được quản lý. Ở nơi ít người qua lại sau một giờ nhất định, giảm độ sáng hoặc tắt bớt đèn có thể hạn chế thời lượng phơi sáng của môi trường. Cảm biến chuyển động là một lựa chọn khác: đèn chỉ tăng sáng khi có người hoặc phương tiện rồi giảm trở lại. Nhưng giải pháp này cần được kiểm tra để tránh bật tắt quá thường xuyên hoặc tạo vùng tối - sáng đột ngột gây khó chịu và mất an toàn.\n[9] Đánh giá hiệu quả cần dữ liệu trước và sau khi thay đổi. Chỉ ghi nhận rằng một tuyến phố đã thay đèn là chưa đủ. Có thể đo độ rọi tại nhiều vị trí, ghi thời gian đèn hoạt động, kiểm tra quang phổ và theo dõi một số chỉ báo sinh học phù hợp. Nếu chỉ số môi trường cải thiện nhưng tai nạn hoặc cảm giác bất an tăng, phương án cũng cần được xem xét lại. Mục tiêu là giảm ánh sáng không cần thiết mà vẫn đáp ứng chức năng con người.\n[10] Vì vậy, quản lý ánh sáng ban đêm hiệu quả không phải là cuộc lựa chọn đơn giản giữa “sáng” và “tối”. Nó là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng. Một biện pháp tốt ở công viên có thể không phù hợp với nút giao thông; một cấu hình hợp lý vào đầu buổi tối có thể không cần duy trì tới gần sáng. Khi các quyết định dựa trên bối cảnh và được theo dõi bằng dữ liệu, ánh sáng có thể phục vụ con người mà giảm bớt những tác động không chủ ý lên môi trường.",
+    "prompt": "Luận điểm trung tâm của bài đọc là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Muốn bảo vệ sinh thái đô thị thì phải tắt toàn bộ đèn vào ban đêm."
+      },
+      {
+        "id": "B",
+        "text": "Chỉ cần đổi mọi đèn sang màu ấm là có thể loại bỏ tác động sinh học."
+      },
+      {
+        "id": "C",
+        "text": "Quản lý ánh sáng ban đêm cần xét đồng thời nhiều đặc tính của ánh sáng và bối cảnh sử dụng."
+      },
+      {
+        "id": "D",
+        "text": "Độ rọi tính bằng lux đủ để dự đoán mọi tác động của ánh sáng lên sinh vật."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Đoạn [1] và [10] khẳng định quản lý ánh sáng ban đêm là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian và bối cảnh.\nBài viết bác bỏ cách nhìn đơn giản như tắt hết đèn (A), chỉ đổi màu ấm (B) hay chỉ dùng lux (D).\nChọn C.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100031,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "group_id": "DL_02",
+    "group_title": "ÁNH SÁNG BAN ĐÊM KHÔNG CHỈ LÀ CHUYỆN SÁNG HAY TỐI",
+    "group_content": "[1] Ánh sáng nhân tạo ban đêm giúp con người đi lại, làm việc và tăng cảm giác an toàn. Tuy nhiên, khi ánh sáng xuất hiện ở nơi không cần thiết, vào thời điểm không phù hợp hoặc với đặc tính không phù hợp, nó có thể làm thay đổi môi trường sống của nhiều loài. Vì vậy, nghiên cứu về ánh sáng ban đêm không chỉ hỏi “có đèn hay không”, mà còn xem xét ánh sáng mạnh đến đâu, có thành phần bước sóng nào, chiếu theo hướng nào và kéo dài bao lâu.\n[2] Một cách đo quen thuộc là độ rọi, thường tính bằng lux, biểu thị lượng ánh sáng nhìn thấy tới một bề mặt. Nhưng hai khu vực có cùng độ rọi chưa chắc tạo ra tác động sinh học giống nhau. Nguyên nhân là mắt và cơ quan cảm nhận ánh sáng của các loài không nhạy như nhau với mọi bước sóng. Vì vậy ngoài cường độ, quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.\n[3] Ánh sáng giàu thành phần bước sóng ngắn, thường được con người cảm nhận là trắng lạnh hoặc hơi xanh, có thể tác động mạnh tới một số cơ chế sinh học liên quan tới chu kỳ ngày - đêm. Tuy nhiên không thể kết luận đơn giản rằng cứ đổi sang ánh sáng “ấm” là mọi vấn đề được giải quyết. Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn. Do đó cần xem nhiều đặc tính cùng lúc thay vì chỉ đổi màu đèn.\n[4] Côn trùng là một nhóm thường được nghiên cứu. Nhiều loài có xu hướng bay về nguồn sáng và có thể dành thời gian vòng quanh đèn thay vì kiếm ăn, giao phối hoặc di chuyển theo hướng bình thường. Điều này không chỉ ảnh hưởng tới bản thân côn trùng. Nếu côn trùng tập trung bất thường ở một vị trí, nguồn thức ăn của các loài khác cũng có thể thay đổi theo, làm tác động lan sang quan hệ sinh thái rộng hơn.\n[5] Với chim, tác động phụ thuộc loài và bối cảnh. Một số loài di cư ban đêm có thể bị thu hút hoặc mất định hướng gần các nguồn sáng mạnh, đặc biệt trong điều kiện thời tiết làm giảm khả năng quan sát các tín hiệu tự nhiên. Ở đô thị, ánh sáng cũng có thể làm thay đổi thời điểm bắt đầu hót hoặc hoạt động của một số loài. Điều quan trọng là không biến những ví dụ này thành quy tắc tuyệt đối cho mọi loài chim.\n[6] Thực vật cũng phản ứng với chu kỳ sáng - tối. Ở một số loài, thời lượng đêm là tín hiệu liên quan tới ra hoa, rụng lá hoặc bước vào trạng thái nghỉ. Một cây gần nguồn sáng ban đêm có thể nhận được tín hiệu khác cây cùng loài ở khu vực tối hơn. Tuy vậy mức phản ứng còn phụ thuộc cường độ, quang phổ, mùa và đặc điểm từng loài. Vì thế một quan sát ở một hàng cây chưa đủ để kết luận cho toàn bộ hệ thực vật đô thị.\n[7] Hướng chiếu là một yếu tố thường bị bỏ qua. Hai đèn có cùng công suất nhưng một đèn được che chắn tốt, chỉ chiếu xuống mặt đường, có thể làm ánh sáng phát tán ra bầu trời và khu vực xung quanh ít hơn đèn không che. Điều này gợi ý rằng giảm tác động không nhất thiết đồng nghĩa với tắt toàn bộ đèn. Thiết kế chóa, chiều cao cột, góc chiếu và vị trí lắp đặt đều có thể thay đổi phần ánh sáng đi tới nơi không cần thiết.\n[8] Thời gian hoạt động cũng có thể được quản lý. Ở nơi ít người qua lại sau một giờ nhất định, giảm độ sáng hoặc tắt bớt đèn có thể hạn chế thời lượng phơi sáng của môi trường. Cảm biến chuyển động là một lựa chọn khác: đèn chỉ tăng sáng khi có người hoặc phương tiện rồi giảm trở lại. Nhưng giải pháp này cần được kiểm tra để tránh bật tắt quá thường xuyên hoặc tạo vùng tối - sáng đột ngột gây khó chịu và mất an toàn.\n[9] Đánh giá hiệu quả cần dữ liệu trước và sau khi thay đổi. Chỉ ghi nhận rằng một tuyến phố đã thay đèn là chưa đủ. Có thể đo độ rọi tại nhiều vị trí, ghi thời gian đèn hoạt động, kiểm tra quang phổ và theo dõi một số chỉ báo sinh học phù hợp. Nếu chỉ số môi trường cải thiện nhưng tai nạn hoặc cảm giác bất an tăng, phương án cũng cần được xem xét lại. Mục tiêu là giảm ánh sáng không cần thiết mà vẫn đáp ứng chức năng con người.\n[10] Vì vậy, quản lý ánh sáng ban đêm hiệu quả không phải là cuộc lựa chọn đơn giản giữa “sáng” và “tối”. Nó là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng. Một biện pháp tốt ở công viên có thể không phù hợp với nút giao thông; một cấu hình hợp lý vào đầu buổi tối có thể không cần duy trì tới gần sáng. Khi các quyết định dựa trên bối cảnh và được theo dõi bằng dữ liệu, ánh sáng có thể phục vụ con người mà giảm bớt những tác động không chủ ý lên môi trường.",
+    "prompt": "Xác định Đúng hoặc Sai cho từng nhận định sau dựa trên bài đọc:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Độ rọi có thể được biểu thị bằng đơn vị lux.",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Hai nơi có cùng độ rọi chắc chắn gây tác động sinh học giống nhau.",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Che chắn hướng chiếu có thể giảm phần ánh sáng đi tới nơi không cần thiết.",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Cảm biến chuyển động luôn là giải pháp tốt nhất và không cần kiểm tra thực tế.",
+        "correct": false
+      }
+    ],
+    "correctAnswer": {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    },
+    "explanation": "Đoạn [2] nêu độ rọi tính bằng lux (a đúng) nhưng cùng độ rọi chưa chắc tác động giống nhau do khác quang phổ (b sai).\nĐoạn [7] cho biết che chắn giúp giảm ánh sáng phát tán không cần thiết (c đúng).\nĐoạn [8] lưu ý cảm biến cần được kiểm tra để tránh bật tắt quá thường xuyên (d sai).",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100032,
+    "section": "DOC_HIEU",
+    "topic": "Tu_vung_Ngu_canh",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "group_id": "DL_02",
+    "group_title": "ÁNH SÁNG BAN ĐÊM KHÔNG CHỈ LÀ CHUYỆN SÁNG HAY TỐI",
+    "group_content": "[1] Ánh sáng nhân tạo ban đêm giúp con người đi lại, làm việc và tăng cảm giác an toàn. Tuy nhiên, khi ánh sáng xuất hiện ở nơi không cần thiết, vào thời điểm không phù hợp hoặc với đặc tính không phù hợp, nó có thể làm thay đổi môi trường sống của nhiều loài. Vì vậy, nghiên cứu về ánh sáng ban đêm không chỉ hỏi “có đèn hay không”, mà còn xem xét ánh sáng mạnh đến đâu, có thành phần bước sóng nào, chiếu theo hướng nào và kéo dài bao lâu.\n[2] Một cách đo quen thuộc là độ rọi, thường tính bằng lux, biểu thị lượng ánh sáng nhìn thấy tới một bề mặt. Nhưng hai khu vực có cùng độ rọi chưa chắc tạo ra tác động sinh học giống nhau. Nguyên nhân là mắt và cơ quan cảm nhận ánh sáng của các loài không nhạy như nhau với mọi bước sóng. Vì vậy ngoài cường độ, quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.\n[3] Ánh sáng giàu thành phần bước sóng ngắn, thường được con người cảm nhận là trắng lạnh hoặc hơi xanh, có thể tác động mạnh tới một số cơ chế sinh học liên quan tới chu kỳ ngày - đêm. Tuy nhiên không thể kết luận đơn giản rằng cứ đổi sang ánh sáng “ấm” là mọi vấn đề được giải quyết. Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn. Do đó cần xem nhiều đặc tính cùng lúc thay vì chỉ đổi màu đèn.\n[4] Côn trùng là một nhóm thường được nghiên cứu. Nhiều loài có xu hướng bay về nguồn sáng và có thể dành thời gian vòng quanh đèn thay vì kiếm ăn, giao phối hoặc di chuyển theo hướng bình thường. Điều này không chỉ ảnh hưởng tới bản thân côn trùng. Nếu côn trùng tập trung bất thường ở một vị trí, nguồn thức ăn của các loài khác cũng có thể thay đổi theo, làm tác động lan sang quan hệ sinh thái rộng hơn.\n[5] Với chim, tác động phụ thuộc loài và bối cảnh. Một số loài di cư ban đêm có thể bị thu hút hoặc mất định hướng gần các nguồn sáng mạnh, đặc biệt trong điều kiện thời tiết làm giảm khả năng quan sát các tín hiệu tự nhiên. Ở đô thị, ánh sáng cũng có thể làm thay đổi thời điểm bắt đầu hót hoặc hoạt động của một số loài. Điều quan trọng là không biến những ví dụ này thành quy tắc tuyệt đối cho mọi loài chim.\n[6] Thực vật cũng phản ứng với chu kỳ sáng - tối. Ở một số loài, thời lượng đêm là tín hiệu liên quan tới ra hoa, rụng lá hoặc bước vào trạng thái nghỉ. Một cây gần nguồn sáng ban đêm có thể nhận được tín hiệu khác cây cùng loài ở khu vực tối hơn. Tuy vậy mức phản ứng còn phụ thuộc cường độ, quang phổ, mùa và đặc điểm từng loài. Vì thế một quan sát ở một hàng cây chưa đủ để kết luận cho toàn bộ hệ thực vật đô thị.\n[7] Hướng chiếu là một yếu tố thường bị bỏ qua. Hai đèn có cùng công suất nhưng một đèn được che chắn tốt, chỉ chiếu xuống mặt đường, có thể làm ánh sáng phát tán ra bầu trời và khu vực xung quanh ít hơn đèn không che. Điều này gợi ý rằng giảm tác động không nhất thiết đồng nghĩa với tắt toàn bộ đèn. Thiết kế chóa, chiều cao cột, góc chiếu và vị trí lắp đặt đều có thể thay đổi phần ánh sáng đi tới nơi không cần thiết.\n[8] Thời gian hoạt động cũng có thể được quản lý. Ở nơi ít người qua lại sau một giờ nhất định, giảm độ sáng hoặc tắt bớt đèn có thể hạn chế thời lượng phơi sáng của môi trường. Cảm biến chuyển động là một lựa chọn khác: đèn chỉ tăng sáng khi có người hoặc phương tiện rồi giảm trở lại. Nhưng giải pháp này cần được kiểm tra để tránh bật tắt quá thường xuyên hoặc tạo vùng tối - sáng đột ngột gây khó chịu và mất an toàn.\n[9] Đánh giá hiệu quả cần dữ liệu trước và sau khi thay đổi. Chỉ ghi nhận rằng một tuyến phố đã thay đèn là chưa đủ. Có thể đo độ rọi tại nhiều vị trí, ghi thời gian đèn hoạt động, kiểm tra quang phổ và theo dõi một số chỉ báo sinh học phù hợp. Nếu chỉ số môi trường cải thiện nhưng tai nạn hoặc cảm giác bất an tăng, phương án cũng cần được xem xét lại. Mục tiêu là giảm ánh sáng không cần thiết mà vẫn đáp ứng chức năng con người.\n[10] Vì vậy, quản lý ánh sáng ban đêm hiệu quả không phải là cuộc lựa chọn đơn giản giữa “sáng” và “tối”. Nó là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng. Một biện pháp tốt ở công viên có thể không phù hợp với nút giao thông; một cấu hình hợp lý vào đầu buổi tối có thể không cần duy trì tới gần sáng. Khi các quyết định dựa trên bối cảnh và được theo dõi bằng dữ liệu, ánh sáng có thể phục vụ con người mà giảm bớt những tác động không chủ ý lên môi trường.",
+    "prompt": "Trả lời bằng từ/cụm từ không quá 2 tiếng. Hai đèn có cùng độ rọi nhưng phân bố năng lượng theo bước sóng khác nhau đang khác nhau ở đặc tính nào?",
+    "correctAnswer": "quang phổ",
+    "acceptedAnswers": [
+      "quang phổ",
+      "Quang phổ"
+    ],
+    "explanation": "Đoạn [2] định nghĩa rõ: “quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.”\nKhi hai đèn cùng độ rọi nhưng khác phân bố năng lượng theo bước sóng, chúng khác nhau về quang phổ.\nĐặc tính cần nêu (không quá 2 tiếng) là: quang phổ.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100033,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "group_id": "DL_02",
+    "group_title": "ÁNH SÁNG BAN ĐÊM KHÔNG CHỈ LÀ CHUYỆN SÁNG HAY TỐI",
+    "group_content": "[1] Ánh sáng nhân tạo ban đêm giúp con người đi lại, làm việc và tăng cảm giác an toàn. Tuy nhiên, khi ánh sáng xuất hiện ở nơi không cần thiết, vào thời điểm không phù hợp hoặc với đặc tính không phù hợp, nó có thể làm thay đổi môi trường sống của nhiều loài. Vì vậy, nghiên cứu về ánh sáng ban đêm không chỉ hỏi “có đèn hay không”, mà còn xem xét ánh sáng mạnh đến đâu, có thành phần bước sóng nào, chiếu theo hướng nào và kéo dài bao lâu.\n[2] Một cách đo quen thuộc là độ rọi, thường tính bằng lux, biểu thị lượng ánh sáng nhìn thấy tới một bề mặt. Nhưng hai khu vực có cùng độ rọi chưa chắc tạo ra tác động sinh học giống nhau. Nguyên nhân là mắt và cơ quan cảm nhận ánh sáng của các loài không nhạy như nhau với mọi bước sóng. Vì vậy ngoài cường độ, quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.\n[3] Ánh sáng giàu thành phần bước sóng ngắn, thường được con người cảm nhận là trắng lạnh hoặc hơi xanh, có thể tác động mạnh tới một số cơ chế sinh học liên quan tới chu kỳ ngày - đêm. Tuy nhiên không thể kết luận đơn giản rằng cứ đổi sang ánh sáng “ấm” là mọi vấn đề được giải quyết. Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn. Do đó cần xem nhiều đặc tính cùng lúc thay vì chỉ đổi màu đèn.\n[4] Côn trùng là một nhóm thường được nghiên cứu. Nhiều loài có xu hướng bay về nguồn sáng và có thể dành thời gian vòng quanh đèn thay vì kiếm ăn, giao phối hoặc di chuyển theo hướng bình thường. Điều này không chỉ ảnh hưởng tới bản thân côn trùng. Nếu côn trùng tập trung bất thường ở một vị trí, nguồn thức ăn của các loài khác cũng có thể thay đổi theo, làm tác động lan sang quan hệ sinh thái rộng hơn.\n[5] Với chim, tác động phụ thuộc loài và bối cảnh. Một số loài di cư ban đêm có thể bị thu hút hoặc mất định hướng gần các nguồn sáng mạnh, đặc biệt trong điều kiện thời tiết làm giảm khả năng quan sát các tín hiệu tự nhiên. Ở đô thị, ánh sáng cũng có thể làm thay đổi thời điểm bắt đầu hót hoặc hoạt động của một số loài. Điều quan trọng là không biến những ví dụ này thành quy tắc tuyệt đối cho mọi loài chim.\n[6] Thực vật cũng phản ứng với chu kỳ sáng - tối. Ở một số loài, thời lượng đêm là tín hiệu liên quan tới ra hoa, rụng lá hoặc bước vào trạng thái nghỉ. Một cây gần nguồn sáng ban đêm có thể nhận được tín hiệu khác cây cùng loài ở khu vực tối hơn. Tuy vậy mức phản ứng còn phụ thuộc cường độ, quang phổ, mùa và đặc điểm từng loài. Vì thế một quan sát ở một hàng cây chưa đủ để kết luận cho toàn bộ hệ thực vật đô thị.\n[7] Hướng chiếu là một yếu tố thường bị bỏ qua. Hai đèn có cùng công suất nhưng một đèn được che chắn tốt, chỉ chiếu xuống mặt đường, có thể làm ánh sáng phát tán ra bầu trời và khu vực xung quanh ít hơn đèn không che. Điều này gợi ý rằng giảm tác động không nhất thiết đồng nghĩa với tắt toàn bộ đèn. Thiết kế chóa, chiều cao cột, góc chiếu và vị trí lắp đặt đều có thể thay đổi phần ánh sáng đi tới nơi không cần thiết.\n[8] Thời gian hoạt động cũng có thể được quản lý. Ở nơi ít người qua lại sau một giờ nhất định, giảm độ sáng hoặc tắt bớt đèn có thể hạn chế thời lượng phơi sáng của môi trường. Cảm biến chuyển động là một lựa chọn khác: đèn chỉ tăng sáng khi có người hoặc phương tiện rồi giảm trở lại. Nhưng giải pháp này cần được kiểm tra để tránh bật tắt quá thường xuyên hoặc tạo vùng tối - sáng đột ngột gây khó chịu và mất an toàn.\n[9] Đánh giá hiệu quả cần dữ liệu trước và sau khi thay đổi. Chỉ ghi nhận rằng một tuyến phố đã thay đèn là chưa đủ. Có thể đo độ rọi tại nhiều vị trí, ghi thời gian đèn hoạt động, kiểm tra quang phổ và theo dõi một số chỉ báo sinh học phù hợp. Nếu chỉ số môi trường cải thiện nhưng tai nạn hoặc cảm giác bất an tăng, phương án cũng cần được xem xét lại. Mục tiêu là giảm ánh sáng không cần thiết mà vẫn đáp ứng chức năng con người.\n[10] Vì vậy, quản lý ánh sáng ban đêm hiệu quả không phải là cuộc lựa chọn đơn giản giữa “sáng” và “tối”. Nó là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng. Một biện pháp tốt ở công viên có thể không phù hợp với nút giao thông; một cấu hình hợp lý vào đầu buổi tối có thể không cần duy trì tới gần sáng. Khi các quyết định dựa trên bối cảnh và được theo dõi bằng dữ liệu, ánh sáng có thể phục vụ con người mà giảm bớt những tác động không chủ ý lên môi trường.",
+    "prompt": "Chọn các yếu tố mà bài đọc trực tiếp xem là biến cần cân nhắc khi quản lý ánh sáng ban đêm.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cường độ."
+      },
+      {
+        "id": "B",
+        "text": "Quang phổ."
+      },
+      {
+        "id": "C",
+        "text": "Hướng chiếu."
+      },
+      {
+        "id": "D",
+        "text": "Thời gian hoạt động."
+      },
+      {
+        "id": "E",
+        "text": "Màu sơn của cột đèn."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Đoạn [10] liệt kê trực tiếp các biến cần tối ưu gồm: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng.\nMàu sơn của cột đèn (E) không được đề cập trong bài.\nChọn A, B, C, D.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100034,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "DL_02",
+    "group_title": "ÁNH SÁNG BAN ĐÊM KHÔNG CHỈ LÀ CHUYỆN SÁNG HAY TỐI",
+    "group_content": "[1] Ánh sáng nhân tạo ban đêm giúp con người đi lại, làm việc và tăng cảm giác an toàn. Tuy nhiên, khi ánh sáng xuất hiện ở nơi không cần thiết, vào thời điểm không phù hợp hoặc với đặc tính không phù hợp, nó có thể làm thay đổi môi trường sống của nhiều loài. Vì vậy, nghiên cứu về ánh sáng ban đêm không chỉ hỏi “có đèn hay không”, mà còn xem xét ánh sáng mạnh đến đâu, có thành phần bước sóng nào, chiếu theo hướng nào và kéo dài bao lâu.\n[2] Một cách đo quen thuộc là độ rọi, thường tính bằng lux, biểu thị lượng ánh sáng nhìn thấy tới một bề mặt. Nhưng hai khu vực có cùng độ rọi chưa chắc tạo ra tác động sinh học giống nhau. Nguyên nhân là mắt và cơ quan cảm nhận ánh sáng của các loài không nhạy như nhau với mọi bước sóng. Vì vậy ngoài cường độ, quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.\n[3] Ánh sáng giàu thành phần bước sóng ngắn, thường được con người cảm nhận là trắng lạnh hoặc hơi xanh, có thể tác động mạnh tới một số cơ chế sinh học liên quan tới chu kỳ ngày - đêm. Tuy nhiên không thể kết luận đơn giản rằng cứ đổi sang ánh sáng “ấm” là mọi vấn đề được giải quyết. Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn. Do đó cần xem nhiều đặc tính cùng lúc thay vì chỉ đổi màu đèn.\n[4] Côn trùng là một nhóm thường được nghiên cứu. Nhiều loài có xu hướng bay về nguồn sáng và có thể dành thời gian vòng quanh đèn thay vì kiếm ăn, giao phối hoặc di chuyển theo hướng bình thường. Điều này không chỉ ảnh hưởng tới bản thân côn trùng. Nếu côn trùng tập trung bất thường ở một vị trí, nguồn thức ăn của các loài khác cũng có thể thay đổi theo, làm tác động lan sang quan hệ sinh thái rộng hơn.\n[5] Với chim, tác động phụ thuộc loài và bối cảnh. Một số loài di cư ban đêm có thể bị thu hút hoặc mất định hướng gần các nguồn sáng mạnh, đặc biệt trong điều kiện thời tiết làm giảm khả năng quan sát các tín hiệu tự nhiên. Ở đô thị, ánh sáng cũng có thể làm thay đổi thời điểm bắt đầu hót hoặc hoạt động của một số loài. Điều quan trọng là không biến những ví dụ này thành quy tắc tuyệt đối cho mọi loài chim.\n[6] Thực vật cũng phản ứng với chu kỳ sáng - tối. Ở một số loài, thời lượng đêm là tín hiệu liên quan tới ra hoa, rụng lá hoặc bước vào trạng thái nghỉ. Một cây gần nguồn sáng ban đêm có thể nhận được tín hiệu khác cây cùng loài ở khu vực tối hơn. Tuy vậy mức phản ứng còn phụ thuộc cường độ, quang phổ, mùa và đặc điểm từng loài. Vì thế một quan sát ở một hàng cây chưa đủ để kết luận cho toàn bộ hệ thực vật đô thị.\n[7] Hướng chiếu là một yếu tố thường bị bỏ qua. Hai đèn có cùng công suất nhưng một đèn được che chắn tốt, chỉ chiếu xuống mặt đường, có thể làm ánh sáng phát tán ra bầu trời và khu vực xung quanh ít hơn đèn không che. Điều này gợi ý rằng giảm tác động không nhất thiết đồng nghĩa với tắt toàn bộ đèn. Thiết kế chóa, chiều cao cột, góc chiếu và vị trí lắp đặt đều có thể thay đổi phần ánh sáng đi tới nơi không cần thiết.\n[8] Thời gian hoạt động cũng có thể được quản lý. Ở nơi ít người qua lại sau một giờ nhất định, giảm độ sáng hoặc tắt bớt đèn có thể hạn chế thời lượng phơi sáng của môi trường. Cảm biến chuyển động là một lựa chọn khác: đèn chỉ tăng sáng khi có người hoặc phương tiện rồi giảm trở lại. Nhưng giải pháp này cần được kiểm tra để tránh bật tắt quá thường xuyên hoặc tạo vùng tối - sáng đột ngột gây khó chịu và mất an toàn.\n[9] Đánh giá hiệu quả cần dữ liệu trước và sau khi thay đổi. Chỉ ghi nhận rằng một tuyến phố đã thay đèn là chưa đủ. Có thể đo độ rọi tại nhiều vị trí, ghi thời gian đèn hoạt động, kiểm tra quang phổ và theo dõi một số chỉ báo sinh học phù hợp. Nếu chỉ số môi trường cải thiện nhưng tai nạn hoặc cảm giác bất an tăng, phương án cũng cần được xem xét lại. Mục tiêu là giảm ánh sáng không cần thiết mà vẫn đáp ứng chức năng con người.\n[10] Vì vậy, quản lý ánh sáng ban đêm hiệu quả không phải là cuộc lựa chọn đơn giản giữa “sáng” và “tối”. Nó là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng. Một biện pháp tốt ở công viên có thể không phù hợp với nút giao thông; một cấu hình hợp lý vào đầu buổi tối có thể không cần duy trì tới gần sáng. Khi các quyết định dựa trên bối cảnh và được theo dõi bằng dữ liệu, ánh sáng có thể phục vụ con người mà giảm bớt những tác động không chủ ý lên môi trường.",
+    "prompt": "Vì sao bài đọc cho rằng đổi sang đèn màu ấm chưa đủ để kết luận tác động sinh học sẽ giảm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì quang phổ hoàn toàn không ảnh hưởng tới sinh vật."
+      },
+      {
+        "id": "B",
+        "text": "Vì tác động còn phụ thuộc cường độ, mật độ bố trí và thời gian hoạt động của đèn."
+      },
+      {
+        "id": "C",
+        "text": "Vì đèn màu ấm luôn phát nhiều bước sóng ngắn hơn đèn trắng lạnh."
+      },
+      {
+        "id": "D",
+        "text": "Vì chỉ thời gian hoạt động mới quyết định tác động sinh học."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Đoạn [3] nêu: “Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn.”\nVì vậy không thể chỉ đổi màu đèn mà bỏ qua cường độ, mật độ và thời gian chiếu sáng.\nChọn B.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100035,
+    "section": "DOC_HIEU",
+    "topic": "Cau_truc_Doan",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "group_id": "DL_02",
+    "group_title": "ÁNH SÁNG BAN ĐÊM KHÔNG CHỈ LÀ CHUYỆN SÁNG HAY TỐI",
+    "group_content": "[1] Ánh sáng nhân tạo ban đêm giúp con người đi lại, làm việc và tăng cảm giác an toàn. Tuy nhiên, khi ánh sáng xuất hiện ở nơi không cần thiết, vào thời điểm không phù hợp hoặc với đặc tính không phù hợp, nó có thể làm thay đổi môi trường sống của nhiều loài. Vì vậy, nghiên cứu về ánh sáng ban đêm không chỉ hỏi “có đèn hay không”, mà còn xem xét ánh sáng mạnh đến đâu, có thành phần bước sóng nào, chiếu theo hướng nào và kéo dài bao lâu.\n[2] Một cách đo quen thuộc là độ rọi, thường tính bằng lux, biểu thị lượng ánh sáng nhìn thấy tới một bề mặt. Nhưng hai khu vực có cùng độ rọi chưa chắc tạo ra tác động sinh học giống nhau. Nguyên nhân là mắt và cơ quan cảm nhận ánh sáng của các loài không nhạy như nhau với mọi bước sóng. Vì vậy ngoài cường độ, quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.\n[3] Ánh sáng giàu thành phần bước sóng ngắn, thường được con người cảm nhận là trắng lạnh hoặc hơi xanh, có thể tác động mạnh tới một số cơ chế sinh học liên quan tới chu kỳ ngày - đêm. Tuy nhiên không thể kết luận đơn giản rằng cứ đổi sang ánh sáng “ấm” là mọi vấn đề được giải quyết. Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn. Do đó cần xem nhiều đặc tính cùng lúc thay vì chỉ đổi màu đèn.\n[4] Côn trùng là một nhóm thường được nghiên cứu. Nhiều loài có xu hướng bay về nguồn sáng và có thể dành thời gian vòng quanh đèn thay vì kiếm ăn, giao phối hoặc di chuyển theo hướng bình thường. Điều này không chỉ ảnh hưởng tới bản thân côn trùng. Nếu côn trùng tập trung bất thường ở một vị trí, nguồn thức ăn của các loài khác cũng có thể thay đổi theo, làm tác động lan sang quan hệ sinh thái rộng hơn.\n[5] Với chim, tác động phụ thuộc loài và bối cảnh. Một số loài di cư ban đêm có thể bị thu hút hoặc mất định hướng gần các nguồn sáng mạnh, đặc biệt trong điều kiện thời tiết làm giảm khả năng quan sát các tín hiệu tự nhiên. Ở đô thị, ánh sáng cũng có thể làm thay đổi thời điểm bắt đầu hót hoặc hoạt động của một số loài. Điều quan trọng là không biến những ví dụ này thành quy tắc tuyệt đối cho mọi loài chim.\n[6] Thực vật cũng phản ứng với chu kỳ sáng - tối. Ở một số loài, thời lượng đêm là tín hiệu liên quan tới ra hoa, rụng lá hoặc bước vào trạng thái nghỉ. Một cây gần nguồn sáng ban đêm có thể nhận được tín hiệu khác cây cùng loài ở khu vực tối hơn. Tuy vậy mức phản ứng còn phụ thuộc cường độ, quang phổ, mùa và đặc điểm từng loài. Vì thế một quan sát ở một hàng cây chưa đủ để kết luận cho toàn bộ hệ thực vật đô thị.\n[7] Hướng chiếu là một yếu tố thường bị bỏ qua. Hai đèn có cùng công suất nhưng một đèn được che chắn tốt, chỉ chiếu xuống mặt đường, có thể làm ánh sáng phát tán ra bầu trời và khu vực xung quanh ít hơn đèn không che. Điều này gợi ý rằng giảm tác động không nhất thiết đồng nghĩa với tắt toàn bộ đèn. Thiết kế chóa, chiều cao cột, góc chiếu và vị trí lắp đặt đều có thể thay đổi phần ánh sáng đi tới nơi không cần thiết.\n[8] Thời gian hoạt động cũng có thể được quản lý. Ở nơi ít người qua lại sau một giờ nhất định, giảm độ sáng hoặc tắt bớt đèn có thể hạn chế thời lượng phơi sáng của môi trường. Cảm biến chuyển động là một lựa chọn khác: đèn chỉ tăng sáng khi có người hoặc phương tiện rồi giảm trở lại. Nhưng giải pháp này cần được kiểm tra để tránh bật tắt quá thường xuyên hoặc tạo vùng tối - sáng đột ngột gây khó chịu và mất an toàn.\n[9] Đánh giá hiệu quả cần dữ liệu trước và sau khi thay đổi. Chỉ ghi nhận rằng một tuyến phố đã thay đèn là chưa đủ. Có thể đo độ rọi tại nhiều vị trí, ghi thời gian đèn hoạt động, kiểm tra quang phổ và theo dõi một số chỉ báo sinh học phù hợp. Nếu chỉ số môi trường cải thiện nhưng tai nạn hoặc cảm giác bất an tăng, phương án cũng cần được xem xét lại. Mục tiêu là giảm ánh sáng không cần thiết mà vẫn đáp ứng chức năng con người.\n[10] Vì vậy, quản lý ánh sáng ban đêm hiệu quả không phải là cuộc lựa chọn đơn giản giữa “sáng” và “tối”. Nó là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng. Một biện pháp tốt ở công viên có thể không phù hợp với nút giao thông; một cấu hình hợp lý vào đầu buổi tối có thể không cần duy trì tới gần sáng. Khi các quyết định dựa trên bối cảnh và được theo dõi bằng dữ liệu, ánh sáng có thể phục vụ con người mà giảm bớt những tác động không chủ ý lên môi trường.",
+    "prompt": "Kéo và thả các thẻ thích hợp để ghép biến quản lý với ví dụ tương ứng: [[blank_1]] -> giảm độ sáng; [[blank_2]] -> đổi thành phần bước sóng; [[blank_3]] -> dùng chóa chỉ chiếu xuống; [[blank_4]] -> tắt sớm hơn.",
+    "wordBank": [
+      "cường độ",
+      "quang phổ",
+      "hướng chiếu",
+      "thời gian",
+      "màu cột",
+      "chiều rộng đường"
+    ],
+    "blanks": [
+      {
+        "id": "blank_1",
+        "correctWord": "cường độ"
+      },
+      {
+        "id": "blank_2",
+        "correctWord": "quang phổ"
+      },
+      {
+        "id": "blank_3",
+        "correctWord": "hướng chiếu"
+      },
+      {
+        "id": "blank_4",
+        "correctWord": "thời gian"
+      }
+    ],
+    "correctAnswer": {
+      "blank_1": "cường độ",
+      "blank_2": "quang phổ",
+      "blank_3": "hướng chiếu",
+      "blank_4": "thời gian"
+    },
+    "explanation": "Giảm độ sáng gắn với cường độ (đoạn [2], [8]); đổi bước sóng gắn với quang phổ (đoạn [2]);\ndùng chóa chỉ chiếu xuống gắn với hướng chiếu (đoạn [7]); tắt sớm hơn gắn với thời gian (đoạn [8]).",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100036,
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Ham_y",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "group_id": "DL_02",
+    "group_title": "ÁNH SÁNG BAN ĐÊM KHÔNG CHỈ LÀ CHUYỆN SÁNG HAY TỐI",
+    "group_content": "[1] Ánh sáng nhân tạo ban đêm giúp con người đi lại, làm việc và tăng cảm giác an toàn. Tuy nhiên, khi ánh sáng xuất hiện ở nơi không cần thiết, vào thời điểm không phù hợp hoặc với đặc tính không phù hợp, nó có thể làm thay đổi môi trường sống của nhiều loài. Vì vậy, nghiên cứu về ánh sáng ban đêm không chỉ hỏi “có đèn hay không”, mà còn xem xét ánh sáng mạnh đến đâu, có thành phần bước sóng nào, chiếu theo hướng nào và kéo dài bao lâu.\n[2] Một cách đo quen thuộc là độ rọi, thường tính bằng lux, biểu thị lượng ánh sáng nhìn thấy tới một bề mặt. Nhưng hai khu vực có cùng độ rọi chưa chắc tạo ra tác động sinh học giống nhau. Nguyên nhân là mắt và cơ quan cảm nhận ánh sáng của các loài không nhạy như nhau với mọi bước sóng. Vì vậy ngoài cường độ, quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.\n[3] Ánh sáng giàu thành phần bước sóng ngắn, thường được con người cảm nhận là trắng lạnh hoặc hơi xanh, có thể tác động mạnh tới một số cơ chế sinh học liên quan tới chu kỳ ngày - đêm. Tuy nhiên không thể kết luận đơn giản rằng cứ đổi sang ánh sáng “ấm” là mọi vấn đề được giải quyết. Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn. Do đó cần xem nhiều đặc tính cùng lúc thay vì chỉ đổi màu đèn.\n[4] Côn trùng là một nhóm thường được nghiên cứu. Nhiều loài có xu hướng bay về nguồn sáng và có thể dành thời gian vòng quanh đèn thay vì kiếm ăn, giao phối hoặc di chuyển theo hướng bình thường. Điều này không chỉ ảnh hưởng tới bản thân côn trùng. Nếu côn trùng tập trung bất thường ở một vị trí, nguồn thức ăn của các loài khác cũng có thể thay đổi theo, làm tác động lan sang quan hệ sinh thái rộng hơn.\n[5] Với chim, tác động phụ thuộc loài và bối cảnh. Một số loài di cư ban đêm có thể bị thu hút hoặc mất định hướng gần các nguồn sáng mạnh, đặc biệt trong điều kiện thời tiết làm giảm khả năng quan sát các tín hiệu tự nhiên. Ở đô thị, ánh sáng cũng có thể làm thay đổi thời điểm bắt đầu hót hoặc hoạt động của một số loài. Điều quan trọng là không biến những ví dụ này thành quy tắc tuyệt đối cho mọi loài chim.\n[6] Thực vật cũng phản ứng với chu kỳ sáng - tối. Ở một số loài, thời lượng đêm là tín hiệu liên quan tới ra hoa, rụng lá hoặc bước vào trạng thái nghỉ. Một cây gần nguồn sáng ban đêm có thể nhận được tín hiệu khác cây cùng loài ở khu vực tối hơn. Tuy vậy mức phản ứng còn phụ thuộc cường độ, quang phổ, mùa và đặc điểm từng loài. Vì thế một quan sát ở một hàng cây chưa đủ để kết luận cho toàn bộ hệ thực vật đô thị.\n[7] Hướng chiếu là một yếu tố thường bị bỏ qua. Hai đèn có cùng công suất nhưng một đèn được che chắn tốt, chỉ chiếu xuống mặt đường, có thể làm ánh sáng phát tán ra bầu trời và khu vực xung quanh ít hơn đèn không che. Điều này gợi ý rằng giảm tác động không nhất thiết đồng nghĩa với tắt toàn bộ đèn. Thiết kế chóa, chiều cao cột, góc chiếu và vị trí lắp đặt đều có thể thay đổi phần ánh sáng đi tới nơi không cần thiết.\n[8] Thời gian hoạt động cũng có thể được quản lý. Ở nơi ít người qua lại sau một giờ nhất định, giảm độ sáng hoặc tắt bớt đèn có thể hạn chế thời lượng phơi sáng của môi trường. Cảm biến chuyển động là một lựa chọn khác: đèn chỉ tăng sáng khi có người hoặc phương tiện rồi giảm trở lại. Nhưng giải pháp này cần được kiểm tra để tránh bật tắt quá thường xuyên hoặc tạo vùng tối - sáng đột ngột gây khó chịu và mất an toàn.\n[9] Đánh giá hiệu quả cần dữ liệu trước và sau khi thay đổi. Chỉ ghi nhận rằng một tuyến phố đã thay đèn là chưa đủ. Có thể đo độ rọi tại nhiều vị trí, ghi thời gian đèn hoạt động, kiểm tra quang phổ và theo dõi một số chỉ báo sinh học phù hợp. Nếu chỉ số môi trường cải thiện nhưng tai nạn hoặc cảm giác bất an tăng, phương án cũng cần được xem xét lại. Mục tiêu là giảm ánh sáng không cần thiết mà vẫn đáp ứng chức năng con người.\n[10] Vì vậy, quản lý ánh sáng ban đêm hiệu quả không phải là cuộc lựa chọn đơn giản giữa “sáng” và “tối”. Nó là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng. Một biện pháp tốt ở công viên có thể không phù hợp với nút giao thông; một cấu hình hợp lý vào đầu buổi tối có thể không cần duy trì tới gần sáng. Khi các quyết định dựa trên bối cảnh và được theo dõi bằng dữ liệu, ánh sáng có thể phục vụ con người mà giảm bớt những tác động không chủ ý lên môi trường.",
+    "prompt": "Điền từ/cụm từ thích hợp không quá 2 tiếng vào chỗ trống: Nếu một dự án chỉ đổi đèn sang màu ấm nhưng lại tăng độ sáng tổng thể, biến ________ vẫn có thể làm mức tác động tăng.",
+    "correctAnswer": "cường độ",
+    "acceptedAnswers": [
+      "cường độ",
+      "Cường độ"
+    ],
+    "explanation": "Đoạn [3] nêu nếu đèn ấm sáng hơn nhiều thì tổng tác động vẫn có thể lớn.\nMức độ sáng mạnh hay yếu tương ứng với biến “cường độ” được nêu ở đoạn [2] và [10].\nTừ khóa cần điền (không quá 2 tiếng) là: cường độ.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100037,
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Ham_y",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "group_id": "DL_02",
+    "group_title": "ÁNH SÁNG BAN ĐÊM KHÔNG CHỈ LÀ CHUYỆN SÁNG HAY TỐI",
+    "group_content": "[1] Ánh sáng nhân tạo ban đêm giúp con người đi lại, làm việc và tăng cảm giác an toàn. Tuy nhiên, khi ánh sáng xuất hiện ở nơi không cần thiết, vào thời điểm không phù hợp hoặc với đặc tính không phù hợp, nó có thể làm thay đổi môi trường sống của nhiều loài. Vì vậy, nghiên cứu về ánh sáng ban đêm không chỉ hỏi “có đèn hay không”, mà còn xem xét ánh sáng mạnh đến đâu, có thành phần bước sóng nào, chiếu theo hướng nào và kéo dài bao lâu.\n[2] Một cách đo quen thuộc là độ rọi, thường tính bằng lux, biểu thị lượng ánh sáng nhìn thấy tới một bề mặt. Nhưng hai khu vực có cùng độ rọi chưa chắc tạo ra tác động sinh học giống nhau. Nguyên nhân là mắt và cơ quan cảm nhận ánh sáng của các loài không nhạy như nhau với mọi bước sóng. Vì vậy ngoài cường độ, quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.\n[3] Ánh sáng giàu thành phần bước sóng ngắn, thường được con người cảm nhận là trắng lạnh hoặc hơi xanh, có thể tác động mạnh tới một số cơ chế sinh học liên quan tới chu kỳ ngày - đêm. Tuy nhiên không thể kết luận đơn giản rằng cứ đổi sang ánh sáng “ấm” là mọi vấn đề được giải quyết. Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn. Do đó cần xem nhiều đặc tính cùng lúc thay vì chỉ đổi màu đèn.\n[4] Côn trùng là một nhóm thường được nghiên cứu. Nhiều loài có xu hướng bay về nguồn sáng và có thể dành thời gian vòng quanh đèn thay vì kiếm ăn, giao phối hoặc di chuyển theo hướng bình thường. Điều này không chỉ ảnh hưởng tới bản thân côn trùng. Nếu côn trùng tập trung bất thường ở một vị trí, nguồn thức ăn của các loài khác cũng có thể thay đổi theo, làm tác động lan sang quan hệ sinh thái rộng hơn.\n[5] Với chim, tác động phụ thuộc loài và bối cảnh. Một số loài di cư ban đêm có thể bị thu hút hoặc mất định hướng gần các nguồn sáng mạnh, đặc biệt trong điều kiện thời tiết làm giảm khả năng quan sát các tín hiệu tự nhiên. Ở đô thị, ánh sáng cũng có thể làm thay đổi thời điểm bắt đầu hót hoặc hoạt động của một số loài. Điều quan trọng là không biến những ví dụ này thành quy tắc tuyệt đối cho mọi loài chim.\n[6] Thực vật cũng phản ứng với chu kỳ sáng - tối. Ở một số loài, thời lượng đêm là tín hiệu liên quan tới ra hoa, rụng lá hoặc bước vào trạng thái nghỉ. Một cây gần nguồn sáng ban đêm có thể nhận được tín hiệu khác cây cùng loài ở khu vực tối hơn. Tuy vậy mức phản ứng còn phụ thuộc cường độ, quang phổ, mùa và đặc điểm từng loài. Vì thế một quan sát ở một hàng cây chưa đủ để kết luận cho toàn bộ hệ thực vật đô thị.\n[7] Hướng chiếu là một yếu tố thường bị bỏ qua. Hai đèn có cùng công suất nhưng một đèn được che chắn tốt, chỉ chiếu xuống mặt đường, có thể làm ánh sáng phát tán ra bầu trời và khu vực xung quanh ít hơn đèn không che. Điều này gợi ý rằng giảm tác động không nhất thiết đồng nghĩa với tắt toàn bộ đèn. Thiết kế chóa, chiều cao cột, góc chiếu và vị trí lắp đặt đều có thể thay đổi phần ánh sáng đi tới nơi không cần thiết.\n[8] Thời gian hoạt động cũng có thể được quản lý. Ở nơi ít người qua lại sau một giờ nhất định, giảm độ sáng hoặc tắt bớt đèn có thể hạn chế thời lượng phơi sáng của môi trường. Cảm biến chuyển động là một lựa chọn khác: đèn chỉ tăng sáng khi có người hoặc phương tiện rồi giảm trở lại. Nhưng giải pháp này cần được kiểm tra để tránh bật tắt quá thường xuyên hoặc tạo vùng tối - sáng đột ngột gây khó chịu và mất an toàn.\n[9] Đánh giá hiệu quả cần dữ liệu trước và sau khi thay đổi. Chỉ ghi nhận rằng một tuyến phố đã thay đèn là chưa đủ. Có thể đo độ rọi tại nhiều vị trí, ghi thời gian đèn hoạt động, kiểm tra quang phổ và theo dõi một số chỉ báo sinh học phù hợp. Nếu chỉ số môi trường cải thiện nhưng tai nạn hoặc cảm giác bất an tăng, phương án cũng cần được xem xét lại. Mục tiêu là giảm ánh sáng không cần thiết mà vẫn đáp ứng chức năng con người.\n[10] Vì vậy, quản lý ánh sáng ban đêm hiệu quả không phải là cuộc lựa chọn đơn giản giữa “sáng” và “tối”. Nó là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng. Một biện pháp tốt ở công viên có thể không phù hợp với nút giao thông; một cấu hình hợp lý vào đầu buổi tối có thể không cần duy trì tới gần sáng. Khi các quyết định dựa trên bối cảnh và được theo dõi bằng dữ liệu, ánh sáng có thể phục vụ con người mà giảm bớt những tác động không chủ ý lên môi trường.",
+    "prompt": "Xác định Đúng hoặc Sai cho từng suy luận sau dựa trên toàn bài:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Một tuyến phố giảm độ rọi nhưng đồng thời đổi sang quang phổ có khả năng gây tác động mạnh hơn thì chưa thể chỉ từ việc giảm lux mà kết luận tác động sinh học chắc chắn giảm.",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Nếu một đèn được che chắn tốt thì dù tăng mạnh độ sáng và kéo dài thời gian hoạt động, tổng tác động sinh học vẫn chắc chắn giảm.",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Nếu sau cải tạo các chỉ báo sinh học tốt hơn nhưng tai nạn hoặc cảm giác bất an tăng, phương án vẫn chưa thể coi là tối ưu theo tiêu chí của bài.",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Một cấu hình đã cho kết quả tốt ở công viên có thể áp dụng nguyên trạng cho nút giao thông miễn là dùng cùng loại bóng đèn.",
+        "correct": false
+      }
+    ],
+    "correctAnswer": {
+      "a": true,
+      "b": false,
+      "c": true,
+      "d": false
+    },
+    "explanation": "Đoạn [2] chỉ ra cùng/giảm lux vẫn có thể khác tác động nếu quang phổ thay đổi (a đúng); đoạn [3], [10] bác bỏ việc chỉ tối ưu 1 biến mà bỏ qua độ sáng và thời gian (b sai).\nĐoạn [9] khẳng định nếu tai nạn/bất an tăng thì phải xem xét lại phương án (c đúng).\nĐoạn [10] nêu rõ cấu hình tốt ở công viên có thể không phù hợp với nút giao thông (d sai).",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100038,
+    "section": "DOC_HIEU",
+    "topic": "Danh_gia_Lap_luan",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "group_id": "DL_02",
+    "group_title": "ÁNH SÁNG BAN ĐÊM KHÔNG CHỈ LÀ CHUYỆN SÁNG HAY TỐI",
+    "group_content": "[1] Ánh sáng nhân tạo ban đêm giúp con người đi lại, làm việc và tăng cảm giác an toàn. Tuy nhiên, khi ánh sáng xuất hiện ở nơi không cần thiết, vào thời điểm không phù hợp hoặc với đặc tính không phù hợp, nó có thể làm thay đổi môi trường sống của nhiều loài. Vì vậy, nghiên cứu về ánh sáng ban đêm không chỉ hỏi “có đèn hay không”, mà còn xem xét ánh sáng mạnh đến đâu, có thành phần bước sóng nào, chiếu theo hướng nào và kéo dài bao lâu.\n[2] Một cách đo quen thuộc là độ rọi, thường tính bằng lux, biểu thị lượng ánh sáng nhìn thấy tới một bề mặt. Nhưng hai khu vực có cùng độ rọi chưa chắc tạo ra tác động sinh học giống nhau. Nguyên nhân là mắt và cơ quan cảm nhận ánh sáng của các loài không nhạy như nhau với mọi bước sóng. Vì vậy ngoài cường độ, quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.\n[3] Ánh sáng giàu thành phần bước sóng ngắn, thường được con người cảm nhận là trắng lạnh hoặc hơi xanh, có thể tác động mạnh tới một số cơ chế sinh học liên quan tới chu kỳ ngày - đêm. Tuy nhiên không thể kết luận đơn giản rằng cứ đổi sang ánh sáng “ấm” là mọi vấn đề được giải quyết. Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn. Do đó cần xem nhiều đặc tính cùng lúc thay vì chỉ đổi màu đèn.\n[4] Côn trùng là một nhóm thường được nghiên cứu. Nhiều loài có xu hướng bay về nguồn sáng và có thể dành thời gian vòng quanh đèn thay vì kiếm ăn, giao phối hoặc di chuyển theo hướng bình thường. Điều này không chỉ ảnh hưởng tới bản thân côn trùng. Nếu côn trùng tập trung bất thường ở một vị trí, nguồn thức ăn của các loài khác cũng có thể thay đổi theo, làm tác động lan sang quan hệ sinh thái rộng hơn.\n[5] Với chim, tác động phụ thuộc loài và bối cảnh. Một số loài di cư ban đêm có thể bị thu hút hoặc mất định hướng gần các nguồn sáng mạnh, đặc biệt trong điều kiện thời tiết làm giảm khả năng quan sát các tín hiệu tự nhiên. Ở đô thị, ánh sáng cũng có thể làm thay đổi thời điểm bắt đầu hót hoặc hoạt động của một số loài. Điều quan trọng là không biến những ví dụ này thành quy tắc tuyệt đối cho mọi loài chim.\n[6] Thực vật cũng phản ứng với chu kỳ sáng - tối. Ở một số loài, thời lượng đêm là tín hiệu liên quan tới ra hoa, rụng lá hoặc bước vào trạng thái nghỉ. Một cây gần nguồn sáng ban đêm có thể nhận được tín hiệu khác cây cùng loài ở khu vực tối hơn. Tuy vậy mức phản ứng còn phụ thuộc cường độ, quang phổ, mùa và đặc điểm từng loài. Vì thế một quan sát ở một hàng cây chưa đủ để kết luận cho toàn bộ hệ thực vật đô thị.\n[7] Hướng chiếu là một yếu tố thường bị bỏ qua. Hai đèn có cùng công suất nhưng một đèn được che chắn tốt, chỉ chiếu xuống mặt đường, có thể làm ánh sáng phát tán ra bầu trời và khu vực xung quanh ít hơn đèn không che. Điều này gợi ý rằng giảm tác động không nhất thiết đồng nghĩa với tắt toàn bộ đèn. Thiết kế chóa, chiều cao cột, góc chiếu và vị trí lắp đặt đều có thể thay đổi phần ánh sáng đi tới nơi không cần thiết.\n[8] Thời gian hoạt động cũng có thể được quản lý. Ở nơi ít người qua lại sau một giờ nhất định, giảm độ sáng hoặc tắt bớt đèn có thể hạn chế thời lượng phơi sáng của môi trường. Cảm biến chuyển động là một lựa chọn khác: đèn chỉ tăng sáng khi có người hoặc phương tiện rồi giảm trở lại. Nhưng giải pháp này cần được kiểm tra để tránh bật tắt quá thường xuyên hoặc tạo vùng tối - sáng đột ngột gây khó chịu và mất an toàn.\n[9] Đánh giá hiệu quả cần dữ liệu trước và sau khi thay đổi. Chỉ ghi nhận rằng một tuyến phố đã thay đèn là chưa đủ. Có thể đo độ rọi tại nhiều vị trí, ghi thời gian đèn hoạt động, kiểm tra quang phổ và theo dõi một số chỉ báo sinh học phù hợp. Nếu chỉ số môi trường cải thiện nhưng tai nạn hoặc cảm giác bất an tăng, phương án cũng cần được xem xét lại. Mục tiêu là giảm ánh sáng không cần thiết mà vẫn đáp ứng chức năng con người.\n[10] Vì vậy, quản lý ánh sáng ban đêm hiệu quả không phải là cuộc lựa chọn đơn giản giữa “sáng” và “tối”. Nó là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng. Một biện pháp tốt ở công viên có thể không phù hợp với nút giao thông; một cấu hình hợp lý vào đầu buổi tối có thể không cần duy trì tới gần sáng. Khi các quyết định dựa trên bối cảnh và được theo dõi bằng dữ liệu, ánh sáng có thể phục vụ con người mà giảm bớt những tác động không chủ ý lên môi trường.",
+    "prompt": "Một công viên dự kiến thay đèn hiện tại bằng đèn có ánh sáng ấm hơn, nhưng đồng thời tăng độ rọi và giữ đèn sáng suốt đêm. Chọn các nhận định phù hợp nhất với lập luận của bài đọc.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chưa thể kết luận tác động sinh học sẽ giảm chỉ vì quang phổ chuyển theo hướng “ấm” hơn."
+      },
+      {
+        "id": "B",
+        "text": "Việc tăng cường độ và kéo dài thời gian hoạt động có thể làm giảm hoặc triệt tiêu lợi ích của thay đổi quang phổ."
+      },
+      {
+        "id": "C",
+        "text": "Vì đây là công viên nên có thể bỏ qua nhu cầu sử dụng của con người khi đánh giá phương án."
+      },
+      {
+        "id": "D",
+        "text": "Nên thu thập dữ liệu trước và sau thay đổi, gồm cả chỉ báo môi trường và các chỉ báo liên quan tới chức năng sử dụng."
+      },
+      {
+        "id": "E",
+        "text": "Nếu số côn trùng quanh một cột đèn giảm sau một đêm thì có thể kết luận toàn bộ hệ sinh thái công viên đã được cải thiện."
+      }
+    ],
+    "correctAnswer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Đoạn [3] nhấn mạnh đổi đèn ấm nhưng tăng sáng và bật suốt đêm vẫn có thể gây tác động lớn (A, B).\nĐoạn [9] yêu cầu đo dữ liệu trước–sau gồm cả chỉ báo sinh học lẫn an toàn/chức năng con người (D).\nÝ C và E trái với lập luận thận trọng của đoạn [6] và [9]. Chọn A, B, D.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100039,
+    "section": "DOC_HIEU",
+    "topic": "Danh_gia_Lap_luan",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "DL_02",
+    "group_title": "ÁNH SÁNG BAN ĐÊM KHÔNG CHỈ LÀ CHUYỆN SÁNG HAY TỐI",
+    "group_content": "[1] Ánh sáng nhân tạo ban đêm giúp con người đi lại, làm việc và tăng cảm giác an toàn. Tuy nhiên, khi ánh sáng xuất hiện ở nơi không cần thiết, vào thời điểm không phù hợp hoặc với đặc tính không phù hợp, nó có thể làm thay đổi môi trường sống của nhiều loài. Vì vậy, nghiên cứu về ánh sáng ban đêm không chỉ hỏi “có đèn hay không”, mà còn xem xét ánh sáng mạnh đến đâu, có thành phần bước sóng nào, chiếu theo hướng nào và kéo dài bao lâu.\n[2] Một cách đo quen thuộc là độ rọi, thường tính bằng lux, biểu thị lượng ánh sáng nhìn thấy tới một bề mặt. Nhưng hai khu vực có cùng độ rọi chưa chắc tạo ra tác động sinh học giống nhau. Nguyên nhân là mắt và cơ quan cảm nhận ánh sáng của các loài không nhạy như nhau với mọi bước sóng. Vì vậy ngoài cường độ, quang phổ - tức phân bố năng lượng theo các bước sóng - cũng là một đặc tính quan trọng.\n[3] Ánh sáng giàu thành phần bước sóng ngắn, thường được con người cảm nhận là trắng lạnh hoặc hơi xanh, có thể tác động mạnh tới một số cơ chế sinh học liên quan tới chu kỳ ngày - đêm. Tuy nhiên không thể kết luận đơn giản rằng cứ đổi sang ánh sáng “ấm” là mọi vấn đề được giải quyết. Nếu đèn ấm được lắp dày hơn, sáng hơn nhiều hoặc bật suốt đêm, tổng tác động vẫn có thể lớn. Do đó cần xem nhiều đặc tính cùng lúc thay vì chỉ đổi màu đèn.\n[4] Côn trùng là một nhóm thường được nghiên cứu. Nhiều loài có xu hướng bay về nguồn sáng và có thể dành thời gian vòng quanh đèn thay vì kiếm ăn, giao phối hoặc di chuyển theo hướng bình thường. Điều này không chỉ ảnh hưởng tới bản thân côn trùng. Nếu côn trùng tập trung bất thường ở một vị trí, nguồn thức ăn của các loài khác cũng có thể thay đổi theo, làm tác động lan sang quan hệ sinh thái rộng hơn.\n[5] Với chim, tác động phụ thuộc loài và bối cảnh. Một số loài di cư ban đêm có thể bị thu hút hoặc mất định hướng gần các nguồn sáng mạnh, đặc biệt trong điều kiện thời tiết làm giảm khả năng quan sát các tín hiệu tự nhiên. Ở đô thị, ánh sáng cũng có thể làm thay đổi thời điểm bắt đầu hót hoặc hoạt động của một số loài. Điều quan trọng là không biến những ví dụ này thành quy tắc tuyệt đối cho mọi loài chim.\n[6] Thực vật cũng phản ứng với chu kỳ sáng - tối. Ở một số loài, thời lượng đêm là tín hiệu liên quan tới ra hoa, rụng lá hoặc bước vào trạng thái nghỉ. Một cây gần nguồn sáng ban đêm có thể nhận được tín hiệu khác cây cùng loài ở khu vực tối hơn. Tuy vậy mức phản ứng còn phụ thuộc cường độ, quang phổ, mùa và đặc điểm từng loài. Vì thế một quan sát ở một hàng cây chưa đủ để kết luận cho toàn bộ hệ thực vật đô thị.\n[7] Hướng chiếu là một yếu tố thường bị bỏ qua. Hai đèn có cùng công suất nhưng một đèn được che chắn tốt, chỉ chiếu xuống mặt đường, có thể làm ánh sáng phát tán ra bầu trời và khu vực xung quanh ít hơn đèn không che. Điều này gợi ý rằng giảm tác động không nhất thiết đồng nghĩa với tắt toàn bộ đèn. Thiết kế chóa, chiều cao cột, góc chiếu và vị trí lắp đặt đều có thể thay đổi phần ánh sáng đi tới nơi không cần thiết.\n[8] Thời gian hoạt động cũng có thể được quản lý. Ở nơi ít người qua lại sau một giờ nhất định, giảm độ sáng hoặc tắt bớt đèn có thể hạn chế thời lượng phơi sáng của môi trường. Cảm biến chuyển động là một lựa chọn khác: đèn chỉ tăng sáng khi có người hoặc phương tiện rồi giảm trở lại. Nhưng giải pháp này cần được kiểm tra để tránh bật tắt quá thường xuyên hoặc tạo vùng tối - sáng đột ngột gây khó chịu và mất an toàn.\n[9] Đánh giá hiệu quả cần dữ liệu trước và sau khi thay đổi. Chỉ ghi nhận rằng một tuyến phố đã thay đèn là chưa đủ. Có thể đo độ rọi tại nhiều vị trí, ghi thời gian đèn hoạt động, kiểm tra quang phổ và theo dõi một số chỉ báo sinh học phù hợp. Nếu chỉ số môi trường cải thiện nhưng tai nạn hoặc cảm giác bất an tăng, phương án cũng cần được xem xét lại. Mục tiêu là giảm ánh sáng không cần thiết mà vẫn đáp ứng chức năng con người.\n[10] Vì vậy, quản lý ánh sáng ban đêm hiệu quả không phải là cuộc lựa chọn đơn giản giữa “sáng” và “tối”. Nó là bài toán tối ưu nhiều biến: cường độ, quang phổ, hướng chiếu, thời gian, vị trí và nhu cầu sử dụng. Một biện pháp tốt ở công viên có thể không phù hợp với nút giao thông; một cấu hình hợp lý vào đầu buổi tối có thể không cần duy trì tới gần sáng. Khi các quyết định dựa trên bối cảnh và được theo dõi bằng dữ liệu, ánh sáng có thể phục vụ con người mà giảm bớt những tác động không chủ ý lên môi trường.",
+    "prompt": "Sau cải tạo, một khu vực dùng đèn ấm hơn, giảm 20% độ rọi và che chắn tốt hơn, nhưng thời gian bật đèn kéo dài thêm 4 giờ mỗi đêm. Kết luận nào chặt chẽ nhất theo toàn bài?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tác động sinh học chắc chắn giảm vì ba thay đổi đầu đều theo hướng hạn chế ánh sáng."
+      },
+      {
+        "id": "B",
+        "text": "Tác động sinh học chắc chắn tăng vì thời gian chiếu sáng dài hơn."
+      },
+      {
+        "id": "C",
+        "text": "Chưa thể khẳng định tổng tác động tăng hay giảm; cần xét mức thay đổi của các biến và dữ liệu sau khi triển khai."
+      },
+      {
+        "id": "D",
+        "text": "Chỉ cần so sánh độ rọi trước và sau là đủ để xác định phương án nào tốt hơn."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Bài đọc xem quản lý ánh sáng là bài toán nhiều biến (cường độ, quang phổ, hướng chiếu, thời gian) tương tác với nhau.\nKhi có biến giảm nhưng thời gian bật đèn lại tăng thêm 4 giờ, cần dữ liệu thực nghiệm trước–sau để đánh giá.\nDo đó kết luận chặt chẽ nhất là C.",
+    "sourceExam": "Đề Đọc hiểu - Thi thử TSA lần 4.pdf"
+  },
+  {
+    "id": 100040,
+    "section": "KHOA_HOC",
+    "topic": "Tranh_luan_Quan_diem",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "TN_01",
+    "group_title": "Giả thuyết về hiện tượng sét",
+    "group_content": "Hiện tượng sét xảy ra do đám mây có các điện tích dương ở đỉnh và các điện tích âm ở đáy. Người ta đề xuất hai giả thuyết mà các đám mây dông bị nhiễm điện và tạo ra sét.\nThuyết trọng lực: Trong một đám mây dông trưởng thành (một đám mây bắt đầu có mưa), hầu hết các giọt mưa, tuyết, hoặc các tinh thể băng (được gọi chung là giáng thủy), ban đầu đều trung hòa (không có điện tích). Khi các hạt lớn hơn ở các vùng trên của một đám mây như vậy rơi xuống do trọng lực, chúng đi qua và cọ xát vào các hạt nhỏ hơn. Sự ma sát giữa chúng tạo ra tĩnh điện và đặt một điện tích âm lên các hạt lớn hơn, sau đó chúng lắng xuống đáy mây. Các hạt nhỏ hơn, trở nên tích điện dương thông qua quá trình này, bốc lên đỉnh mây. Sự phân tách các điện tích dương và âm trong đám mây này là cần thiết để hình thành sét.\nThuyết đối lưu: Sự lưu thông của gió trong các đám mây dông được cho là nguyên nhân gây ra sự phân tách điện tích. Gần mặt đất, một số phân tử không khí bị tích điện dương. Khi các luồng không khí đi lên, chúng cũng mang theo các điện tích dương này lên cao vào trong mây. Ban đầu, toàn bộ đám mây có điện tích dương. Các hạt tích điện âm trong khí quyển bị hút về phía các cạnh của đám mây tích điện dương và tạo thành một lớp điện tích âm bao quanh các cạnh mây. Các luồng không khí đi xuống mạnh hình thành khi mưa bắt đầu rơi và cơn dông đạt đến trạng thái trưởng thành. Những luồng đi xuống này tước đi lớp điện tích âm từ rìa mây và mang nó xuống phía đáy. Hiệu ứng tổng hợp của sự lưu thông đối lưu là các hạt tích điện dương từ khí quyển lên đỉnh mây và lắng đọng các hạt tích điện âm từ các cạnh của mây xuống đáy mây. Quá trình này tiếp tục trong suốt phần còn lại của vòng đời của đám mây.",
+    "prompt": "Điểm cốt lõi nhất để phân biệt hai lí thuyết về sự hình thành sét là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chiều cao của các đám mây dông."
+      },
+      {
+        "id": "B",
+        "text": "Vị trí ban đầu của điện tích trong mây."
+      },
+      {
+        "id": "C",
+        "text": "Khi nào giáng thủy hình thành."
+      },
+      {
+        "id": "D",
+        "text": "Lượng mưa được tạo ra."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Thuyết trọng lực cho rằng các hạt giáng thủy ban đầu trung hòa rồi mới nhiễm điện do ma sát trong mây.\nThuyết đối lưu cho rằng các phân tử mang điện tích dương được luồng khí mang từ mặt đất lên rồi hút điện tích âm xung quanh.\nVậy điểm khác biệt cốt lõi là nguồn gốc/vị trí ban đầu của điện tích. Chọn B.",
+    "sourceExam": "ÔN TẬP KHOA HỌC TSA (LAB).pdf"
+  },
+  {
+    "id": 100041,
+    "section": "KHOA_HOC",
+    "topic": "Tranh_luan_Quan_diem",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "TN_01",
+    "group_title": "Giả thuyết về hiện tượng sét",
+    "group_content": "Hiện tượng sét xảy ra do đám mây có các điện tích dương ở đỉnh và các điện tích âm ở đáy. Người ta đề xuất hai giả thuyết mà các đám mây dông bị nhiễm điện và tạo ra sét.\nThuyết trọng lực: Trong một đám mây dông trưởng thành (một đám mây bắt đầu có mưa), hầu hết các giọt mưa, tuyết, hoặc các tinh thể băng (được gọi chung là giáng thủy), ban đầu đều trung hòa (không có điện tích). Khi các hạt lớn hơn ở các vùng trên của một đám mây như vậy rơi xuống do trọng lực, chúng đi qua và cọ xát vào các hạt nhỏ hơn. Sự ma sát giữa chúng tạo ra tĩnh điện và đặt một điện tích âm lên các hạt lớn hơn, sau đó chúng lắng xuống đáy mây. Các hạt nhỏ hơn, trở nên tích điện dương thông qua quá trình này, bốc lên đỉnh mây. Sự phân tách các điện tích dương và âm trong đám mây này là cần thiết để hình thành sét.\nThuyết đối lưu: Sự lưu thông của gió trong các đám mây dông được cho là nguyên nhân gây ra sự phân tách điện tích. Gần mặt đất, một số phân tử không khí bị tích điện dương. Khi các luồng không khí đi lên, chúng cũng mang theo các điện tích dương này lên cao vào trong mây. Ban đầu, toàn bộ đám mây có điện tích dương. Các hạt tích điện âm trong khí quyển bị hút về phía các cạnh của đám mây tích điện dương và tạo thành một lớp điện tích âm bao quanh các cạnh mây. Các luồng không khí đi xuống mạnh hình thành khi mưa bắt đầu rơi và cơn dông đạt đến trạng thái trưởng thành. Những luồng đi xuống này tước đi lớp điện tích âm từ rìa mây và mang nó xuống phía đáy. Hiệu ứng tổng hợp của sự lưu thông đối lưu là các hạt tích điện dương từ khí quyển lên đỉnh mây và lắng đọng các hạt tích điện âm từ các cạnh của mây xuống đáy mây. Quá trình này tiếp tục trong suốt phần còn lại của vòng đời của đám mây.",
+    "prompt": "Sét thường xảy ra khi các dòng điện chạy từ các vùng có điện tích âm đến các vùng có điện tích dương. Dựa trên Thuyết đối lưu, đường đi của sét nào sau đây là không thể xảy ra?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trong một đám mây từ đáy đến đỉnh."
+      },
+      {
+        "id": "B",
+        "text": "Từ không gian vũ trụ đến đỉnh của một đám mây."
+      },
+      {
+        "id": "C",
+        "text": "Từ đáy mây đến một vùng tích điện dương của mặt đất."
+      },
+      {
+        "id": "D",
+        "text": "Từ đỉnh của một đám mây đến đỉnh của một đám mây khác."
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Theo Thuyết đối lưu, đỉnh của mọi đám mây dông đều tích điện dương, còn đáy mây tích điện âm.\nVì sét truyền từ vùng điện tích âm đến vùng điện tích dương, không thể có tia sét truyền giữa hai đỉnh mây cùng tích điện dương.\nChọn D.",
+    "sourceExam": "ÔN TẬP KHOA HỌC TSA (LAB).pdf"
+  },
+  {
+    "id": 100042,
+    "section": "KHOA_HOC",
+    "topic": "Tranh_luan_Quan_diem",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "group_id": "TN_01",
+    "group_title": "Giả thuyết về hiện tượng sét",
+    "group_content": "Hiện tượng sét xảy ra do đám mây có các điện tích dương ở đỉnh và các điện tích âm ở đáy. Người ta đề xuất hai giả thuyết mà các đám mây dông bị nhiễm điện và tạo ra sét.\nThuyết trọng lực: Trong một đám mây dông trưởng thành (một đám mây bắt đầu có mưa), hầu hết các giọt mưa, tuyết, hoặc các tinh thể băng (được gọi chung là giáng thủy), ban đầu đều trung hòa (không có điện tích). Khi các hạt lớn hơn ở các vùng trên của một đám mây như vậy rơi xuống do trọng lực, chúng đi qua và cọ xát vào các hạt nhỏ hơn. Sự ma sát giữa chúng tạo ra tĩnh điện và đặt một điện tích âm lên các hạt lớn hơn, sau đó chúng lắng xuống đáy mây. Các hạt nhỏ hơn, trở nên tích điện dương thông qua quá trình này, bốc lên đỉnh mây. Sự phân tách các điện tích dương và âm trong đám mây này là cần thiết để hình thành sét.\nThuyết đối lưu: Sự lưu thông của gió trong các đám mây dông được cho là nguyên nhân gây ra sự phân tách điện tích. Gần mặt đất, một số phân tử không khí bị tích điện dương. Khi các luồng không khí đi lên, chúng cũng mang theo các điện tích dương này lên cao vào trong mây. Ban đầu, toàn bộ đám mây có điện tích dương. Các hạt tích điện âm trong khí quyển bị hút về phía các cạnh của đám mây tích điện dương và tạo thành một lớp điện tích âm bao quanh các cạnh mây. Các luồng không khí đi xuống mạnh hình thành khi mưa bắt đầu rơi và cơn dông đạt đến trạng thái trưởng thành. Những luồng đi xuống này tước đi lớp điện tích âm từ rìa mây và mang nó xuống phía đáy. Hiệu ứng tổng hợp của sự lưu thông đối lưu là các hạt tích điện dương từ khí quyển lên đỉnh mây và lắng đọng các hạt tích điện âm từ các cạnh của mây xuống đáy mây. Quá trình này tiếp tục trong suốt phần còn lại của vòng đời của đám mây.",
+    "prompt": "Cho biết các phát biểu sau Đúng hay Sai dựa trên hai giả thuyết về hiện tượng sét:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nếu trong một đám mây chỉ chứa các hạt trung hòa thì theo cả hai lí thuyết đều không có sét xảy ra.",
+        "correct": false
+      },
+      {
+        "id": "b",
+        "text": "Theo Thuyết trọng lực, nồng độ điện tích âm ở đáy mây là lớn nhất khi các hạt mưa bên trong đám mây có kích thước lớn.",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Các vùng biển ven bờ dễ xảy ra dông bão; theo thuyết đối lưu, hiện tượng này rất có thể do tần suất các luồng không khí đi lên cao hơn.",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Nếu một đám mây chỉ bao gồm các tinh thể băng, theo Thuyết trọng lực thì các tinh thể băng lớn hơn sẽ rơi nhanh hơn và trở nên tích điện dương.",
+        "correct": false
+      }
+    ],
+    "correctAnswer": {
+      "a": false,
+      "b": true,
+      "c": true,
+      "d": false
+    },
+    "explanation": "Theo Thuyết trọng lực, các hạt giáng thủy ban đầu trung hòa nhưng vẫn ma sát tạo điện tích nên vẫn có thể có sét (a sai).\nHạt lớn rơi xuống đáy mây mang điện tích âm nên kích thước lớn làm tăng mật độ điện tích âm ở đáy (b đúng, d sai).\nThuyết đối lưu giải thích dông sét gắn với luồng khí đi lên (c đúng).",
+    "sourceExam": "ÔN TẬP KHOA HỌC TSA (LAB).pdf"
+  },
+  {
+    "id": 100043,
+    "section": "KHOA_HOC",
+    "topic": "Tranh_luan_Quan_diem",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "TN_01",
+    "group_title": "Giả thuyết về hiện tượng sét",
+    "group_content": "Hiện tượng sét xảy ra do đám mây có các điện tích dương ở đỉnh và các điện tích âm ở đáy. Người ta đề xuất hai giả thuyết mà các đám mây dông bị nhiễm điện và tạo ra sét.\nThuyết trọng lực: Trong một đám mây dông trưởng thành (một đám mây bắt đầu có mưa), hầu hết các giọt mưa, tuyết, hoặc các tinh thể băng (được gọi chung là giáng thủy), ban đầu đều trung hòa (không có điện tích). Khi các hạt lớn hơn ở các vùng trên của một đám mây như vậy rơi xuống do trọng lực, chúng đi qua và cọ xát vào các hạt nhỏ hơn. Sự ma sát giữa chúng tạo ra tĩnh điện và đặt một điện tích âm lên các hạt lớn hơn, sau đó chúng lắng xuống đáy mây. Các hạt nhỏ hơn, trở nên tích điện dương thông qua quá trình này, bốc lên đỉnh mây. Sự phân tách các điện tích dương và âm trong đám mây này là cần thiết để hình thành sét.\nThuyết đối lưu: Sự lưu thông của gió trong các đám mây dông được cho là nguyên nhân gây ra sự phân tách điện tích. Gần mặt đất, một số phân tử không khí bị tích điện dương. Khi các luồng không khí đi lên, chúng cũng mang theo các điện tích dương này lên cao vào trong mây. Ban đầu, toàn bộ đám mây có điện tích dương. Các hạt tích điện âm trong khí quyển bị hút về phía các cạnh của đám mây tích điện dương và tạo thành một lớp điện tích âm bao quanh các cạnh mây. Các luồng không khí đi xuống mạnh hình thành khi mưa bắt đầu rơi và cơn dông đạt đến trạng thái trưởng thành. Những luồng đi xuống này tước đi lớp điện tích âm từ rìa mây và mang nó xuống phía đáy. Hiệu ứng tổng hợp của sự lưu thông đối lưu là các hạt tích điện dương từ khí quyển lên đỉnh mây và lắng đọng các hạt tích điện âm từ các cạnh của mây xuống đáy mây. Quá trình này tiếp tục trong suốt phần còn lại của vòng đời của đám mây.",
+    "prompt": "Một máy bay nghiên cứu bay qua trung tâm của một đám mây dông trưởng thành ở một độ cao không đổi và phát hiện ra rằng hầu hết các hạt trong vùng đó đều mang điện tích âm. Cả hai lý thuyết sẽ đồng ý rằng:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không có sự lưu thông nào có mặt để mang các hạt tích điện dương lên từ mặt đất."
+      },
+      {
+        "id": "B",
+        "text": "Hầu hết các hạt tích điện dương đều lơ lửng trên vùng này."
+      },
+      {
+        "id": "C",
+        "text": "Các luồng không khí đi lên mạnh đang xảy ra chỉ ở các khoảng trên vùng này."
+      },
+      {
+        "id": "D",
+        "text": "Toàn bộ đám mây mang điện tích âm."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Cả Thuyết trọng lực và Thuyết đối lưu đều thống nhất rằng đỉnh mây tích điện dương và đáy mây tích điện âm.\nNếu vùng máy bay đi qua chứa hầu hết hạt mang điện tích âm (vùng đáy/dưới), thì các hạt mang điện tích dương nằm ở phía trên vùng đó.\nChọn B.",
+    "sourceExam": "ÔN TẬP KHOA HỌC TSA (LAB).pdf"
+  },
+  {
+    "id": 100044,
+    "section": "KHOA_HOC",
+    "topic": "Tranh_luan_Quan_diem",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "TN_01",
+    "group_title": "Giả thuyết về hiện tượng sét",
+    "group_content": "Hiện tượng sét xảy ra do đám mây có các điện tích dương ở đỉnh và các điện tích âm ở đáy. Người ta đề xuất hai giả thuyết mà các đám mây dông bị nhiễm điện và tạo ra sét.\nThuyết trọng lực: Trong một đám mây dông trưởng thành (một đám mây bắt đầu có mưa), hầu hết các giọt mưa, tuyết, hoặc các tinh thể băng (được gọi chung là giáng thủy), ban đầu đều trung hòa (không có điện tích). Khi các hạt lớn hơn ở các vùng trên của một đám mây như vậy rơi xuống do trọng lực, chúng đi qua và cọ xát vào các hạt nhỏ hơn. Sự ma sát giữa chúng tạo ra tĩnh điện và đặt một điện tích âm lên các hạt lớn hơn, sau đó chúng lắng xuống đáy mây. Các hạt nhỏ hơn, trở nên tích điện dương thông qua quá trình này, bốc lên đỉnh mây. Sự phân tách các điện tích dương và âm trong đám mây này là cần thiết để hình thành sét.\nThuyết đối lưu: Sự lưu thông của gió trong các đám mây dông được cho là nguyên nhân gây ra sự phân tách điện tích. Gần mặt đất, một số phân tử không khí bị tích điện dương. Khi các luồng không khí đi lên, chúng cũng mang theo các điện tích dương này lên cao vào trong mây. Ban đầu, toàn bộ đám mây có điện tích dương. Các hạt tích điện âm trong khí quyển bị hút về phía các cạnh của đám mây tích điện dương và tạo thành một lớp điện tích âm bao quanh các cạnh mây. Các luồng không khí đi xuống mạnh hình thành khi mưa bắt đầu rơi và cơn dông đạt đến trạng thái trưởng thành. Những luồng đi xuống này tước đi lớp điện tích âm từ rìa mây và mang nó xuống phía đáy. Hiệu ứng tổng hợp của sự lưu thông đối lưu là các hạt tích điện dương từ khí quyển lên đỉnh mây và lắng đọng các hạt tích điện âm từ các cạnh của mây xuống đáy mây. Quá trình này tiếp tục trong suốt phần còn lại của vòng đời của đám mây.",
+    "prompt": "Nhận định nào sau đây nếu được phát hiện sẽ trở thành bằng chứng mạnh nhất chống lại Thuyết trọng lực?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Các dòng đối lưu không khí mạnh được phát hiện có vai trò chính trong việc phân tách điện tích bên trong đám mây."
+      },
+      {
+        "id": "B",
+        "text": "Sét có thể quan sát thấy ở các đám mây chưa đến giai đoạn trưởng thành, tức là chưa có các hạt mưa hoặc băng đủ lớn."
+      },
+      {
+        "id": "C",
+        "text": "Phần đáy của đám mây dông, nơi mưa rơi xuống có mật độ điện tích âm rất cao."
+      },
+      {
+        "id": "D",
+        "text": "Trong một đám mây có các giáng thủy kích thước đồng đều nhau thì xác suất phóng điện giảm đi rất nhiều."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Thuyết trọng lực đòi hỏi đám mây trưởng thành với các hạt giáng thủy kích thước lớn rơi qua các hạt nhỏ để cọ xát tạo điện tích.\nNếu sét vẫn xảy ra ở đám mây chưa trưởng thành (chưa có hạt mưa/băng lớn), giả thuyết trọng lực bị bác bỏ trực tiếp.\nChọn B.",
+    "sourceExam": "ÔN TẬP KHOA HỌC TSA (LAB).pdf"
+  },
+  {
+    "id": 100045,
+    "section": "KHOA_HOC",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "group_id": "TN_02",
+    "group_title": "Moment lưỡng cực của phân tử",
+    "group_content": "Trong phân tử, các hạt nhân nguyên tử mang điện tích dương, các electron mang điện tích âm. Giữa các hạt mang điện tích dương và âm này có thể tìm thấy một điểm gọi là trọng tâm điện tích dương và âm. Nếu hai trọng tâm này trùng lên nhau, nghĩa là mây electron được phân bố hoàn toàn đối xứng, phân tử được gọi là không phân cực. Trong trường hợp ngược lại, phân tử sẽ có cực và người ta biểu diễn độ có cực bằng một đại lượng là momen lưỡng cực, kí hiệu là $\\mu$, bằng tích của điện tích $q$ và khoảng cách $l$.\nMomen lưỡng cực là một đại lượng véc-tơ hướng từ cực dương đến cực âm. Nó liên quan chặt chẽ đến cấu dạng hình học của các nguyên tử trong phân tử. Khi tính toán momen lưỡng cực của phân tử nhiều nguyên tử, ta thừa nhận mỗi liên kết đều có một momen xác định gọi là momen liên kết, và sử dụng phép cộng véc-tơ các momen liên kết trên để ra được momen lưỡng cực của phân tử.",
+    "prompt": "Xét phân tử dichlorobenzene (hai nhóm thế $\\text{Cl}$ như nhau). Cho momen lưỡng cực mỗi liên kết $\\text{C}-\\text{Cl}$ là $\\mu$. Kéo thả giá trị momen lưỡng cực tương ứng của các đồng phân: Ortho - [[blank_1]], Meta - [[blank_2]], Para - [[blank_3]].",
+    "wordBank": [
+      "μ",
+      "2μ",
+      "√3μ",
+      "√2μ",
+      "0"
+    ],
+    "blanks": [
+      {
+        "id": "blank_1",
+        "correctWord": "√3μ"
+      },
+      {
+        "id": "blank_2",
+        "correctWord": "μ"
+      },
+      {
+        "id": "blank_3",
+        "correctWord": "0"
+      }
+    ],
+    "correctAnswer": {
+      "blank_1": "√3μ",
+      "blank_2": "μ",
+      "blank_3": "0"
+    },
+    "explanation": "Hai liên kết $\\text{C}-\\text{Cl}$ ở vị trí Ortho hợp góc $60^\\circ$, tổng hợp cho $\\sqrt{\\mu^2+\\mu^2+2\\mu^2\\cos 60^\\circ} = \\sqrt{3}\\mu$.\nỞ vị trí Meta hợp góc $120^\\circ$, tổng hợp cho $\\sqrt{\\mu^2+\\mu^2+2\\mu^2\\cos 120^\\circ} = \\mu$.\nỞ vị trí Para hợp góc $180^\\circ$ nên hai véc-tơ triệt tiêu nhau bằng $0$.",
+    "sourceExam": "ÔN TẬP KHOA HỌC TSA (LAB).pdf"
+  },
+  {
+    "id": 100046,
+    "section": "KHOA_HOC",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "group_id": "TN_02",
+    "group_title": "Moment lưỡng cực của phân tử",
+    "group_content": "Trong phân tử, các hạt nhân nguyên tử mang điện tích dương, các electron mang điện tích âm. Giữa các hạt mang điện tích dương và âm này có thể tìm thấy một điểm gọi là trọng tâm điện tích dương và âm. Nếu hai trọng tâm này trùng lên nhau, nghĩa là mây electron được phân bố hoàn toàn đối xứng, phân tử được gọi là không phân cực. Trong trường hợp ngược lại, phân tử sẽ có cực và người ta biểu diễn độ có cực bằng một đại lượng là momen lưỡng cực, kí hiệu là $\\mu$, bằng tích của điện tích $q$ và khoảng cách $l$.\nMomen lưỡng cực là một đại lượng véc-tơ hướng từ cực dương đến cực âm. Nó liên quan chặt chẽ đến cấu dạng hình học của các nguyên tử trong phân tử. Khi tính toán momen lưỡng cực của phân tử nhiều nguyên tử, ta thừa nhận mỗi liên kết đều có một momen xác định gọi là momen liên kết, và sử dụng phép cộng véc-tơ các momen liên kết trên để ra được momen lưỡng cực của phân tử.",
+    "prompt": "Kéo thả cụm từ thích hợp để hoàn thành đoạn giải thích: Phân tử $\\text{CO}_2$ tuy có hai liên kết $\\text{C}=\\text{O}$ phân cực nhưng toàn bộ phân tử lại [[blank_1]]. Cấu trúc thẳng hàng khiến hai momen liên kết có cùng độ lớn nhưng [[blank_2]], làm momen lưỡng cực tổng bằng [[blank_3]].",
+    "wordBank": [
+      "không phân cực",
+      "phân cực mạnh",
+      "ngược chiều",
+      "cùng chiều",
+      "0"
+    ],
+    "blanks": [
+      {
+        "id": "blank_1",
+        "correctWord": "không phân cực"
+      },
+      {
+        "id": "blank_2",
+        "correctWord": "ngược chiều"
+      },
+      {
+        "id": "blank_3",
+        "correctWord": "0"
+      }
+    ],
+    "correctAnswer": {
+      "blank_1": "không phân cực",
+      "blank_2": "ngược chiều",
+      "blank_3": "0"
+    },
+    "explanation": "Phân tử $\\text{CO}_2$ có cấu trúc thẳng ($\\text{O}=\\text{C}=\\text{O}$), nên hai véc-tơ momen liên kết $\\text{C}=\\text{O}$ có độ lớn bằng nhau nhưng ngược chiều.\nKhi cộng véc-tơ, chúng triệt tiêu hoàn toàn khiến momen lưỡng cực bằng $0$.\nDo đó toàn bộ phân tử $\\text{CO}_2$ là phân tử không phân cực.",
+    "sourceExam": "ÔN TẬP KHOA HỌC TSA (LAB).pdf"
+  },
+  {
+    "id": 100047,
+    "section": "KHOA_HOC",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "group_id": "TN_02",
+    "group_title": "Moment lưỡng cực của phân tử",
+    "group_content": "Trong phân tử, các hạt nhân nguyên tử mang điện tích dương, các electron mang điện tích âm. Giữa các hạt mang điện tích dương và âm này có thể tìm thấy một điểm gọi là trọng tâm điện tích dương và âm. Nếu hai trọng tâm này trùng lên nhau, nghĩa là mây electron được phân bố hoàn toàn đối xứng, phân tử được gọi là không phân cực. Trong trường hợp ngược lại, phân tử sẽ có cực và người ta biểu diễn độ có cực bằng một đại lượng là momen lưỡng cực, kí hiệu là $\\mu$, bằng tích của điện tích $q$ và khoảng cách $l$.\nMomen lưỡng cực là một đại lượng véc-tơ hướng từ cực dương đến cực âm. Nó liên quan chặt chẽ đến cấu dạng hình học của các nguyên tử trong phân tử. Khi tính toán momen lưỡng cực của phân tử nhiều nguyên tử, ta thừa nhận mỗi liên kết đều có một momen xác định gọi là momen liên kết, và sử dụng phép cộng véc-tơ các momen liên kết trên để ra được momen lưỡng cực của phân tử.",
+    "prompt": "Công thức chung để tính momen lưỡng cực của các phân tử dạng $\\text{H}_2\\text{X}$ gồm hai liên kết $\\text{H}-\\text{X}$ có momen $\\mu_{\\text{H}-\\text{X}}$ hợp với nhau một góc $\\beta$ là:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\mu_{\\text{H}-\\text{X}}\\cos\\beta$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{2}\\mu_{\\text{H}-\\text{X}}\\cos\\beta$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\mu_{\\text{H}-\\text{X}}\\cos\\frac{\\beta}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{2}\\mu_{\\text{H}-\\text{X}}\\cos\\frac{\\beta}{2}$"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Áp dụng quy tắc hình bình hành cho hai véc-tơ cùng độ lớn $\\mu = \\mu_{\\text{H}-\\text{X}}$ hợp nhau góc $\\beta$:\n$|\\vec{\\mu}_{\\text{tổng}}| = \\sqrt{\\mu^2 + \\mu^2 + 2\\mu^2\\cos\\beta} = \\mu\\sqrt{2(1+\\cos\\beta)} = 2\\mu\\cos\\frac{\\beta}{2}$.\nChọn C.",
+    "sourceExam": "ÔN TẬP KHOA HỌC TSA (LAB).pdf"
+  },
+  {
+    "id": 100048,
+    "section": "KHOA_HOC",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "group_id": "TN_02",
+    "group_title": "Moment lưỡng cực của phân tử",
+    "group_content": "Trong phân tử, các hạt nhân nguyên tử mang điện tích dương, các electron mang điện tích âm. Giữa các hạt mang điện tích dương và âm này có thể tìm thấy một điểm gọi là trọng tâm điện tích dương và âm. Nếu hai trọng tâm này trùng lên nhau, nghĩa là mây electron được phân bố hoàn toàn đối xứng, phân tử được gọi là không phân cực. Trong trường hợp ngược lại, phân tử sẽ có cực và người ta biểu diễn độ có cực bằng một đại lượng là momen lưỡng cực, kí hiệu là $\\mu$, bằng tích của điện tích $q$ và khoảng cách $l$.\nMomen lưỡng cực là một đại lượng véc-tơ hướng từ cực dương đến cực âm. Nó liên quan chặt chẽ đến cấu dạng hình học của các nguyên tử trong phân tử. Khi tính toán momen lưỡng cực của phân tử nhiều nguyên tử, ta thừa nhận mỗi liên kết đều có một momen xác định gọi là momen liên kết, và sử dụng phép cộng véc-tơ các momen liên kết trên để ra được momen lưỡng cực của phân tử.",
+    "prompt": "Giá trị momen lưỡng cực thực nghiệm của phân tử dimethyl ether ($\\text{CH}_3-\\text{O}-\\text{CH}_3$) là $1{,}84\\text{ D}$ (góc $105^\\circ$), còn của nước ($\\text{H}-\\text{O}-\\text{H}$) là $1{,}29\\text{ D}$ (góc $110^\\circ$). Nếu momen lưỡng cực thực nghiệm của methanol ($\\text{CH}_3\\text{OH}$) là $1{,}69\\text{ D}$, góc $\\text{C}-\\text{O}-\\text{H}$ của phân tử này bằng bao nhiêu độ (làm tròn đến hàng đơn vị)?",
+    "correctAnswer": "102",
+    "acceptedAnswers": [
+      "102"
+    ],
+    "explanation": "Từ công thức tổng hợp, ta có $\\mu_{\\text{O}-\\text{C}} = \\frac{1{,}84}{2\\cos 52{,}5^\\circ} \\approx 1{,}511\\text{ D}$ và $\\mu_{\\text{O}-\\text{H}} = \\frac{1{,}29}{2\\cos 55^\\circ} \\approx 1{,}125\\text{ D}$.\nÁp dụng định lý cosin cho methanol: $1{,}69^2 = 1{,}511^2 + 1{,}125^2 + 2(1{,}511)(1{,}125)\\cos\\alpha \\Rightarrow \\cos\\alpha \\approx -0{,}204$.\nSuy ra góc $\\alpha \\approx 101{,}8^\\circ \\approx 102^\\circ$.",
+    "sourceExam": "ÔN TẬP KHOA HỌC TSA (LAB).pdf"
+  },
+  {
+    "id": 100049,
+    "section": "KHOA_HOC",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "group_id": "TN_02",
+    "group_title": "Moment lưỡng cực của phân tử",
+    "group_content": "Trong phân tử, các hạt nhân nguyên tử mang điện tích dương, các electron mang điện tích âm. Giữa các hạt mang điện tích dương và âm này có thể tìm thấy một điểm gọi là trọng tâm điện tích dương và âm. Nếu hai trọng tâm này trùng lên nhau, nghĩa là mây electron được phân bố hoàn toàn đối xứng, phân tử được gọi là không phân cực. Trong trường hợp ngược lại, phân tử sẽ có cực và người ta biểu diễn độ có cực bằng một đại lượng là momen lưỡng cực, kí hiệu là $\\mu$, bằng tích của điện tích $q$ và khoảng cách $l$.\nMomen lưỡng cực là một đại lượng véc-tơ hướng từ cực dương đến cực âm. Nó liên quan chặt chẽ đến cấu dạng hình học của các nguyên tử trong phân tử. Khi tính toán momen lưỡng cực của phân tử nhiều nguyên tử, ta thừa nhận mỗi liên kết đều có một momen xác định gọi là momen liên kết, và sử dụng phép cộng véc-tơ các momen liên kết trên để ra được momen lưỡng cực của phân tử.",
+    "prompt": "Để biểu diễn sự phân bố bất đối xứng của electron, Pauling định nghĩa phần trăm độ ion của liên kết bằng tỉ lệ phần trăm giữa momen lưỡng cực thực nghiệm và lý thuyết ($q \\cdot l$ với $q = 1e$). Biết momen liên kết $\\text{O}-\\text{H}$ thực nghiệm tính từ nước là $1{,}125\\text{ D}$, độ dài liên kết $\\text{O}-\\text{H}$ là $0{,}96\\text{ \\AA}$, lấy $1\\text{ D} = 3{,}33\\cdot 10^{-30}\\text{ C}\\cdot\\text{m}$ và $1e = 1{,}6\\cdot 10^{-19}\\text{ C}$. Phần trăm độ ion của liên kết $\\text{O}-\\text{H}$ bằng bao nhiêu (làm tròn đến hàng phần mười)?",
+    "correctAnswer": "24,4",
+    "acceptedAnswers": [
+      "24,4",
+      "24.4"
+    ],
+    "explanation": "Momen lưỡng cực lý thuyết là $\\mu_{\\text{lt}} = 1{,}6\\cdot 10^{-19} \\cdot 0{,}96\\cdot 10^{-10} = 1{,}536\\cdot 10^{-29}\\text{ C}\\cdot\\text{m} \\approx 4{,}613\\text{ D}$.\nPhần trăm độ ion của liên kết $\\text{O}-\\text{H}$ là $\\frac{1{,}125}{4{,}613} \\cdot 100\\% \\approx 24{,}4\\%$.",
+    "sourceExam": "ÔN TẬP KHOA HỌC TSA (LAB).pdf"
+  }
+]

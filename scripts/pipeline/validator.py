@@ -17,7 +17,7 @@ FORBIDDEN_TAG_RE = re.compile(
     r"\[M[123]\]|\[Mức\s*[123]\]|\(HSA\s*&\s*TSA\s*VN\)|"
     r"[\[(]\s*[DB]edu\s*[-–—]\s*TSA\s*\d*\s*[\])]|"
     r"\b(?:Hệ\s+Thống\s+)?LABSTUDY(?:\.vn)?\b|\bssstudy\.vn\b|\bClassin\b|"
-    r"THẤT\s+BẠI\s+trong\s+chuẩn\s+bị|KHÓA\s*H\s*ỌC\s*:?|KHÓA\s+LUYỆN\s+THI|"
+    r"THẤT\s+BẠI\s+trong\s+chuẩn\s+bị|KHÓA\s*H\s*ỌC\s*:|KHÓA\s+LUYỆN\s+THI|"
     r"ÔN\s+THI\s+ĐÁNH\s+GIÁ\s+TƯ\s+DUY|ĐH\s*BK\s*HN",
     re.IGNORECASE,
 )
@@ -38,7 +38,7 @@ NON_MATH_SCIENCE_RE = re.compile(
     re.IGNORECASE,
 )
 MATH_SIGNAL_RE = re.compile(
-    r"(?:\$|hàm\s+số|phương\s+trình|bất\s+phương\s+trình|tích\s+phân|nguyên\s+hàm|đạo\s+hàm|giới\s+hạn|\blim\b|xác\s+suất|tổ\s+hợp|tam\s+giác|\bhình\b|vectơ|tọa\s+độ|mặt\s+phẳng|đường\s+thẳng|số\s+nguyên|nghiệm|diện\s+tích|thể\s+tích|cấp\s+số|\blog\b|\bsin\b|\bcos\b|tập\s+hợp|chia\s+hết|số\s+phức|\d+\s*[+\-*/^=]\s*\d+)",
+    r"(?:\$|hàm\s+số|phương\s+trình|bất\s+phương\s+trình|tích\s+phân|nguyên\s+hàm|đạo\s+hàm|giới\s+hạn|\blim\b|xác\s+suất|tổ\s+hợp|tam\s+giác|\bhình\b|vectơ|tọa\s+độ|mặt\s+phẳng|đường\s+thẳng|số\s+nguyên|nghiệm|diện\s+tích|thể\s+tích|cấp\s+số|\blog\b|\bsin\b|\bcos\b|tập\s+hợp|chia\s+hết|số\s+phức|bao\s+nhiêu\s+cách|cách\s+xếp|cách\s+chọn|số\s+cách|mỗi\s+cặp|bao\s+nhiêu\s+người|\d+\s*[+\-*/^=]\s*\d+)",
     re.IGNORECASE,
 )
 DOTS_ONLY_RE = re.compile(r"^\s*[.\-_…\s]+\s*$")
