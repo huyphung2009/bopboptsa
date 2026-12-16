@@ -27,6 +27,7 @@ import {
 } from '../lib/supportService';
 import type { Exam } from '../types/exam';
 import { resolveExamSections } from '../utils/examSections';
+import { isMarqueeSupporter } from '../utils/marquee';
 import {
   getExamTypeMeta,
   getSubFiltersForExamType,
@@ -106,6 +107,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   const [compareModalOpen, setCompareModalOpen] = useState(false);
   const [supportModalOpen, setSupportModalOpen] = useState(false);
   const [supporters, setSupporters] = useState<SupporterRecord[]>([]);
+  const marqueeSupporters = supporters.filter(isMarqueeSupporter);
 
   useEffect(() => {
     let cancelled = false;
@@ -228,7 +230,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           scrolled ? 'is-scrolled' : ''
         }`}
       >
-        <div className="pointer-events-auto mx-auto flex h-[54px] sm:h-[58px] max-w-[1220px] items-center justify-between gap-3 rounded-full site-nav-pill pl-4 sm:pl-6 pr-2 sm:pr-2.5">
+        <div className="pointer-events-auto mx-auto flex h-[54px] sm:h-[58px] max-w-[1500px] items-center justify-between gap-3 rounded-full site-nav-pill pl-4 sm:pl-6 pr-2 sm:pr-2.5">
           {/* Left: Brand + Desktop Navigation */}
           <div className="flex items-center gap-5 lg:gap-7 min-w-0">
             <a
@@ -242,7 +244,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <ParabolLogo size={26} />
             </a>
 
-            <nav className="hidden xl:flex items-center gap-0.5" aria-label="Điều hướng chính">
+            <nav className="hidden min-[1400px]:flex items-center gap-0.5 shrink-0 whitespace-nowrap" aria-label="Điều hướng chính">
               <button
                 type="button"
                 onClick={() => scrollToSection('exam-library')}
@@ -339,9 +341,9 @@ export const HomePage: React.FC<HomePageProps> = ({
                       {(userDisplayName[0] || 'U').toUpperCase()}
                     </div>
                   )}
-                  <div className="hidden md:flex flex-col min-w-[115px] max-w-[170px] gap-0.5">
-                    <div className="flex items-center gap-1.5">
-                      <span className="text-xs font-semibold text-[#2a161b] truncate">
+                  <div className="hidden md:flex flex-col w-[130px] gap-0.5 min-w-0">
+                    <div className="flex items-center gap-1.5 min-w-0">
+                      <span className="text-xs font-semibold text-[#2a161b] truncate min-w-0">
                         {userDisplayName}
                       </span>
                       <RankBadge xp={profile?.xp ?? 0} compact />
@@ -388,7 +390,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <button
               type="button"
               onClick={() => setDrawerOpen(true)}
-              className="lg:hidden grid h-9 w-9 place-items-center rounded-full bg-[#fff5f6] border border-[var(--line)] text-[#2a161b] hover:border-crimson/50 transition cursor-pointer"
+              className="min-[1400px]:hidden grid h-9 w-9 place-items-center rounded-full bg-[#fff5f6] border border-[var(--line)] text-[#2a161b] hover:border-crimson/50 transition cursor-pointer"
               aria-label="Mở menu"
             >
               <Menu className="w-4 h-4" />
@@ -547,7 +549,7 @@ export const HomePage: React.FC<HomePageProps> = ({
          ============================================================ */}
       <main className="flex-1">
         {/* Top Supporters Marquee Ticker (directly below Hero) */}
-        {supporters.length > 0 && (
+        {marqueeSupporters.length > 0 && (
           <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6 mb-8">
             <button
               type="button"
@@ -556,7 +558,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               title="Bấm để xem Bảng Vàng Tiếp Sức & ủng hộ Parabol"
             >
               <div className="animate-parabol-marquee gap-8 text-xs text-[#5e4249]">
-                {[...supporters, ...supporters].map((sup, idx) => (
+                {[...marqueeSupporters, ...marqueeSupporters].map((sup, idx) => (
                   <span
                     key={`${sup.id}-top-${idx}`}
                     className="inline-flex items-center gap-1.5 whitespace-nowrap"
@@ -1147,7 +1149,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             </div>
           </div>
 
-          {supporters.length > 0 && (
+          {marqueeSupporters.length > 0 && (
             <div className="mb-4 overflow-hidden rounded-2xl border border-[var(--line)] bg-[#fff9fa] py-2 px-3">
               <button
                 type="button"
@@ -1156,7 +1158,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 title="Xem Bảng Vàng Tiếp Sức Parabol"
               >
                 <div className="animate-parabol-marquee gap-8 text-xs text-[#5e4249]">
-                  {[...supporters, ...supporters].map((sup, idx) => (
+                  {[...marqueeSupporters, ...marqueeSupporters].map((sup, idx) => (
                     <span
                       key={`${sup.id}-footer-${idx}`}
                       className="inline-flex items-center gap-1.5 whitespace-nowrap"

@@ -786,17 +786,20 @@ export function lookupQuestionsByIds(
 
 /** Format answer concisely for table/export display */
 export function formatBankAnswer(q: TsaBankQuestion): string {
-  if (q.correctAnswer === MISSING_ANSWER_PLACEHOLDER) return MISSING_ANSWER_PLACEHOLDER;
-  if (typeof q.correctAnswer === 'string') return q.correctAnswer || MISSING_ANSWER_PLACEHOLDER;
-  if (Array.isArray(q.correctAnswer)) return q.correctAnswer.join(', ') || MISSING_ANSWER_PLACEHOLDER;
+  const formatValue = (value: string) =>
+    !value.trim() || value === MISSING_ANSWER_PLACEHOLDER || value === 'CHUA_CO_DAP_AN'
+      ? 'Chưa có đáp án'
+      : value;
+  if (typeof q.correctAnswer === 'string') return formatValue(q.correctAnswer);
+  if (Array.isArray(q.correctAnswer)) return q.correctAnswer.map(formatValue).join(', ') || 'Chưa có đáp án';
   if (q.correctAnswer && typeof q.correctAnswer === 'object') {
     const entries = Object.entries(q.correctAnswer);
-    if (entries.length === 0) return MISSING_ANSWER_PLACEHOLDER;
+    if (entries.length === 0) return 'Chưa có đáp án';
     return entries
-      .map(([k, v]) => `${k}: ${typeof v === 'boolean' ? (v ? 'Đúng' : 'Sai') : v}`)
+      .map(([k, v]) => `${k.replace(/^blank_(\d+)$/i, 'Ô trống $1')}: ${typeof v === 'boolean' ? (v ? 'Đúng' : 'Sai') : formatValue(v)}`)
       .join('; ');
   }
-  return MISSING_ANSWER_PLACEHOLDER;
+  return 'Chưa có đáp án';
 }
 
 /** Export exact requested pipe-delimited Markdown table + summary count */

@@ -29,7 +29,8 @@ def clean_markdown(text, pdf=None):
                 pdf_edges.update(set(lines[:2] + lines[-2:]))
             repeated.update(s for s, n in pdf_edges.items() if len(doc) > 1 and n >= max(2, len(doc) * .6) and len(s) < 140 and not re.search(r'[$|=]|^(?:Câu|[A-D][.)])', s, re.I))
     noise = re.compile(r'^(?:#{1,6}\s*)?(?:trang\s+\d+(?:\s*/\s*\d+)?|page\s+\d+(?:\s+of\s+\d+)?|chúc\s+(?:các\s+)?(?:em|bạn).*|(?:nguồn|sưu tầm|biên soạn bởi)\s*[:：].*|(?:tham gia|đăng ký|liên hệ)\s+(?:nhóm|khóa|khoá|học|zalo).*|(?:https?://)?(?:www\.)?(?:facebook\.com|zalo\.me)/.*)$', re.I)
-    return '\n'.join(line for line in text.splitlines() if line.strip() not in repeated and not noise.match(line.strip()))
+    branding = re.compile(r'^(?:LABSTUDY\s*|Luyện\s+Thi\s+Đánh\s+Giá\s+Tư\s+Duy\s+TSA\b[^\n]*)$', re.I)
+    return '\n'.join(line for line in text.splitlines() if line.strip() not in repeated and not noise.match(line.strip()) and not branding.match(line.strip()))
 
 def local_extract(pdf, out):
     """Extract embedded text and images locally; never render whole pages."""
@@ -146,6 +147,7 @@ Root {exam_id,title,total_duration_minutes,sections:[{section_id,section_name,du
 question_type: single_choice|multiple_choice|true_false|drag_and_drop|short_answer. Include only applicable fields. Group shared reading/science text in passages. Keep LaTeX and tables. Image url: EXACT relative Markdown image path; associate image with question OR passage. source_number: printed question number, including section prefix when numbers restart. Extract ONLY explicit final answer key into official_answer, with verbatim key entry in official_evidence; null if absent/ambiguous. For true_false official_answer is {subitem_id:boolean}; others: option string, array, blank map or short-answer string. Never guess keys. Remove obvious non-question advertising. DOCUMENT:\n'''
     if context:
         prompt += "CONTEXT ONLY (do not extract its questions):\n" + context + "\nTARGET DOCUMENT:\n"
+    prompt += '''PyMuPDF text may have broken math symbols and line breaks: reconstruct braces, absolute value bars and other symbols as valid LaTeX only when supported by context; do not guess ambiguous notation. Strip LABSTUDY watermarks and Luyện Thi Đánh Giá Tư Duy TSA headers and footers. Separate solutions from question stems; do not treat worked solutions as an official answer key. Missing answers remain null for the solving stage.\n'''
     exam = chat_json(cfg, prompt + md)
     # Final question IDs belong to the runner, not to the language model.
     if isinstance(exam.get('exam'), dict) and 'sections' not in exam:
@@ -219,7 +221,7 @@ def structure(md, cfg):
                 if attempt + 1 == len(active or ['']):
                     raise
                 print(f'Part {index + 1} schema/evidence check failed ({exc}); retrying alternate cluster', flush=True)
-    with ThreadPoolExecutor(max_workers=3) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         exams = list(pool.map(extract_part, enumerate(parts)))
     merged = {'exam_id': '', 'title': exams[0]['title'], 'total_duration_minutes': sum(exam['total_duration_minutes'] for exam in exams), 'sections': []}
     sections = {}
@@ -248,7 +250,9 @@ def structure(md, cfg):
 
 
 def run(cfg):
-    require(cfg, 'INPUT_PDF_DIR', 'LEGACY_JSON_DIR', 'OUTPUT_JSON_DIR', 'DEEPSEEK_BASE_URL', 'DEEPSEEK_API_KEY')
+    require(cfg, 'INPUT_PDF_DIR', 'LEGACY_JSON_DIR', 'OUTPUT_JSON_DIR')
+    if not configured_clusters():
+        require(cfg, 'DEEPSEEK_BASE_URL', 'DEEPSEEK_API_KEY')
     source = Path(cfg['INPUT_PDF_DIR'])
     if not source.is_dir():
         raise ValueError('INPUT_PDF_DIR không tồn tại')
@@ -257,7 +261,7 @@ def run(cfg):
     manifest_path = work / 'manifest.json'
     manifest = read(manifest_path) if manifest_path.exists() else {}
     # Parallel runner assigns final IDs under its shared lock after extraction.
-    highest = 0 if os.getenv('PIPELINE_DEFER_IDS') == '1' else scan_ids(json_files(cfg['LEGACY_JSON_DIR'], cfg['OUTPUT_JSON_DIR']))[0]
+    highest = 0 if os.getenv('PIPELINE_DEFER_IDS') == '1' else max(99999, scan_ids(json_files(cfg['LEGACY_JSON_DIR'], cfg['OUTPUT_JSON_DIR']))[0])
     reservations = list((work / 'step1').glob('*.json'))
     for reserved in reservations:
         highest = max(highest, *(int(q['question_id']) for q in questions(read(reserved))), 0)

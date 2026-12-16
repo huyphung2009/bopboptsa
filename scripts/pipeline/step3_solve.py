@@ -33,7 +33,7 @@ def solve_group(group, passage, cfg):
     prompt = '''Solve each question independently step by step before deciding final answer. Use the shared passage where applicable. Return {answers:[{question_id,reasoning,correct_answer,explanation}]}. reasoning and explanation are Vietnamese, show the derivation and final answer. For true_false correct_answer is {subitem_id:boolean}; multiple_choice array; drag_and_drop blank map; short_answer string. If official_answer exists, independently compute first, report your computed correct_answer even if different, then explanation must honestly discuss and prove the official key when possible; if key appears wrong explicitly explain disagreement, never invent proof. Keep LaTeX. INPUT: '''
     for attempt in range(4):
         try:
-            response = chat_json(cfg, prompt + json.dumps({'passage': passage, 'questions': payload}, ensure_ascii=False), retries=0)
+            response = chat_json(cfg, prompt + json.dumps({'passage': passage, 'questions': payload}, ensure_ascii=False), retries=4)
             answers = response['answers']
             by_id = {a['question_id']: a for a in answers}
             if len(answers) != len(group) or set(by_id) != {q['question_id'] for q in group}:
@@ -60,13 +60,16 @@ def solve_group(group, passage, cfg):
                     q['accepted_answers'] = [q['correct_answer']]
                 result.append(q)
             return result
-        except Exception:
+        except RuntimeError:
+            raise
+        except (ValueError, KeyError, TypeError):
             if attempt == 3:
                 raise RuntimeError('Group failed JSON/answer validation after 3 retries') from None
             time.sleep(min(2 ** attempt, 8))
 
 def run(cfg):
-    require(cfg, 'DEEPSEEK_BASE_URL', 'DEEPSEEK_API_KEY')
+    if not configured_clusters():
+        require(cfg, 'DEEPSEEK_BASE_URL', 'DEEPSEEK_API_KEY')
     for source in stage_files(cfg, 'step2'):
         dest = Path(cfg['OUTPUT_JSON_DIR']) / '.work' / 'step3' / source.name
         exam = read(dest) if dest.exists() else read(source)
@@ -80,7 +83,7 @@ def run(cfg):
                 passage = next((p for p in sec.get('passages', []) if p['passage_id'] == key), None)
                 groups.append((group, passage))
         completed = 0
-        with ThreadPoolExecutor(max_workers=5) as pool:
+        with ThreadPoolExecutor(max_workers=2) as pool:
             jobs = {pool.submit(solve_group, group, passage, cfg): group for group, passage in groups}
             for future in as_completed(jobs):
                 group = jobs[future]

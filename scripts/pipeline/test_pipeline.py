@@ -67,6 +67,23 @@ class PipelineTests(unittest.TestCase):
         self.assertNotIn('Chúc', result)
         self.assertIn('$x=2$', result)
 
+    def test_cleanup_labstudy_headers_without_dropping_questions(self):
+        text = 'LABSTUDY\nLuyện Thi Đánh Giá Tư Duy TSA 2025\nCâu 1. LABSTUDY là gì?\nA. $|x|$'
+        result = extract.clean_markdown(text)
+        self.assertNotIn('LABSTUDY\n', result)
+        self.assertNotIn('Luyện Thi Đánh Giá Tư Duy TSA 2025', result)
+        self.assertIn('Câu 1. LABSTUDY là gì?', result)
+        self.assertIn('$|x|$', result)
+
+    def test_extraction_prompt_guides_fitz_reconstruction(self):
+        q = question('1')
+        with patch.object(extract, 'chat_json', return_value=exam(q)) as api:
+            extract.structure('Câu 1. x', {})
+        prompt = api.call_args.args[1].lower()
+        self.assertIn('pymupdf', prompt)
+        self.assertIn('solution', prompt)
+        self.assertIn('latex', prompt)
+
     def test_key_table_transposed_and_ambiguous(self):
         keys, _ = extract.key_table('ĐÁP ÁN\n| Câu | 1 | 2 |\n|---|---|---|\n| Đáp án | A | B |')
         self.assertEqual(keys, {'1': 'A', '2': 'B'})

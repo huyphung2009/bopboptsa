@@ -10,7 +10,7 @@ export const RankBadge: React.FC<RankBadgeProps> = ({ xp, compact = false }) => 
   const rank = getRankByXp(xp);
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 font-semibold tracking-tight ${
+      className={`inline-flex items-center gap-1.5 shrink-0 whitespace-nowrap rounded-full border px-2.5 py-0.5 font-semibold tracking-tight ${
         compact ? 'text-[10px]' : 'text-[11px]'
       } ${rank.badgeClass}`}
     >

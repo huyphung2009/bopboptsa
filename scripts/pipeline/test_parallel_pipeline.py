@@ -15,6 +15,10 @@ import run_all
 
 
 class ParallelPipelineTests(unittest.TestCase):
+    def test_empty_bank_ids_start_at_100000(self):
+        with tempfile.TemporaryDirectory() as d, patch.object(run_all, 'ID_STATE', Path(d) / 'ids.json'):
+            self.assertEqual(run_all.IdAllocator(0).reserve(1), 100000)
+
     def test_concurrent_id_ranges_survive_restart(self):
         with tempfile.TemporaryDirectory() as d, patch.object(run_all, 'ID_STATE', Path(d) / 'ids.json'):
             allocator = run_all.IdAllocator(107486)
@@ -42,13 +46,51 @@ class ParallelPipelineTests(unittest.TestCase):
         with patch.object(requests, 'post', return_value=response), self.assertRaisesRegex(RuntimeError, 'incomplete'):
             common.cluster_request(cluster, 'ping')
 
+    def test_retry_transient_statuses_with_backoff(self):
+        import requests
+        cluster = {'id': '1', 'base_url': 'https://example.test/v1', 'api_key': 'key', 'model': 'model', 'protocol': 'openai-responses'}
+        failures = [Mock(ok=False, status_code=status) for status in (429, 502, 503, 504)]
+        success = Mock(ok=True)
+        success.json.return_value = {'status': 'completed', 'output': [{'content': [{'type': 'output_text', 'text': '{"ok":true}'}]}]}
+        with patch.object(requests, 'post', side_effect=failures + [success]), patch.object(common.time, 'sleep') as sleep, patch.object(common, 'pace_request'):
+            self.assertEqual(common.cluster_request(cluster, 'test'), {'ok': True})
+        self.assertEqual([call.args[0] for call in sleep.call_args_list], [5, 15, 30, 60])
+
+    def test_openai_chat_completions_protocol(self):
+        import requests
+        cluster = {'id': '1', 'base_url': 'https://example.test/v1', 'api_key': 'key', 'model': 'model', 'protocol': 'openai'}
+        response = Mock(ok=True)
+        response.json.return_value = {'choices': [{'finish_reason': 'stop', 'message': {'content': '{"ok":true}'}}]}
+        with patch.object(requests, 'post', return_value=response) as post, patch.object(common, 'pace_request'):
+            self.assertEqual(common.cluster_request(cluster, 'test'), {'ok': True})
+        self.assertEqual(post.call_args.args[0], 'https://example.test/v1/chat/completions')
+        self.assertEqual(post.call_args.kwargs['json']['messages'][-1]['content'], 'test')
+
+    def test_timeout_retries_and_paces_each_attempt(self):
+        import requests
+        cluster = {'id': '1', 'base_url': 'https://example.test/v1', 'api_key': 'key', 'model': 'model', 'protocol': 'openai-responses'}
+        response = Mock(ok=True)
+        response.json.return_value = {'output': [{'content': [{'type': 'output_text', 'text': '{"ok":true}'}]}]}
+        with patch.object(requests, 'post', side_effect=[requests.Timeout(), response]), patch.object(common.time, 'sleep') as sleep, patch.object(common, 'pace_request') as pace:
+            self.assertEqual(common.cluster_request(cluster, 'test'), {'ok': True})
+        self.assertEqual(pace.call_count, 2)
+        sleep.assert_called_once_with(5)
+
+    def test_permanent_http_error_does_not_retry(self):
+        import requests
+        cluster = {'id': '1', 'base_url': 'https://example.test/v1', 'api_key': 'key', 'model': 'model', 'protocol': 'openai-responses'}
+        with patch.object(requests, 'post', return_value=Mock(ok=False, status_code=401)) as post, patch.object(common, 'pace_request'):
+            with self.assertRaisesRegex(RuntimeError, 'HTTP 401'):
+                common.cluster_request(cluster, 'test')
+        self.assertEqual(post.call_count, 1)
+
     def test_provider_preference_and_failover(self):
         clusters = [{'id': '1'}, {'id': '2'}]
         with patch.object(common, 'configured_clusters', return_value=clusters), patch.dict(os.environ, {'PIPELINE_ACTIVE_CLUSTERS': '1,2', 'PIPELINE_PREFERRED_CLUSTER': '2'}), patch.object(common, 'cluster_request', side_effect=[RuntimeError('HTTP 503'), {'ok': True}]) as request:
             self.assertEqual(common.clustered_json('test', retries=0), {'ok': True})
             self.assertEqual([c.args[0]['id'] for c in request.call_args_list], ['2', '1'])
 
-    def test_five_workers_git_every_ten_and_restart(self):
+    def test_one_worker_git_every_ten_and_restart(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d); inbox = root / 'in'; inbox.mkdir()
             for number in range(11):
@@ -68,7 +110,7 @@ class ParallelPipelineTests(unittest.TestCase):
             env = {'INPUT_PDF_DIR': str(inbox), 'OUTPUT_JSON_DIR': str(root / 'bank'), 'PUBLIC_IMG_DIR': str(root / 'public'), 'LEGACY_JSON_DIR': ''}
             with patch.dict(os.environ, env), patch.object(run_all, 'STATE', root / 'state.json'), patch.object(run_all, 'ID_STATE', root / 'ids.json'), patch.object(run_all, 'healthy_clusters', return_value=['1', '2']), patch.object(common, 'scan_ids', return_value=(107486, {}, [])), patch.object(run_all, 'process_pdf', side_effect=process), patch.object(run_all, 'publish_batch', side_effect=publish) as git, redirect_stdout(io.StringIO()):
                 self.assertEqual(run_all.main(), 0)
-                self.assertEqual(maximum, 5)
+                self.assertEqual(maximum, 1)
                 self.assertEqual(providers.count('1'), 6)
                 self.assertEqual(providers.count('2'), 5)
                 self.assertEqual(git.call_count, 2)

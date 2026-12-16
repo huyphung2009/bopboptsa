@@ -19,7 +19,8 @@ export function isIrtScoreReleased(exam: Exam, isSuperAdmin = false, now = Date.
   const mode = getIrtReleaseMode(exam);
   if (mode === 'immediate') return true;
   if (mode === 'hidden') return false;
-  const releaseAt = exam.irt_release_at ? new Date(exam.irt_release_at).getTime() : NaN;
+  const releaseDate = exam.irt_release_at ?? (!exam.irt_release_mode ? exam.access_expires_at : null);
+  const releaseAt = releaseDate ? new Date(releaseDate).getTime() : NaN;
   return Number.isFinite(releaseAt) && releaseAt <= now;
 }
 

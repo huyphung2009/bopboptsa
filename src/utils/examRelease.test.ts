@@ -34,6 +34,11 @@ test('legacy scheduled access expiry maps to scheduled release', () => {
   assert.equal(getIrtReleaseMode(exam({ access_code: 'ABC', access_expires_at: '2099-01-01T00:00:00Z' })), 'scheduled');
 });
 
+test('legacy scheduled release uses access expiry when no explicit release time exists', () => {
+  const value = exam({ access_code: 'ABC', access_expires_at: '2099-01-01T00:00:00Z' });
+  assert.equal(isIrtScoreReleased(value, false, Date.parse('2099-01-02T00:00:00Z')), true);
+});
+
 test('legacy sentinel release date stays hidden', () => {
   assert.equal(getIrtReleaseMode(exam({ access_code: 'ABC', access_expires_at: '2000-01-01T00:00:00.000Z' })), 'hidden');
 });

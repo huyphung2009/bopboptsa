@@ -65,7 +65,7 @@ def publish_batch():
 class IdAllocator:
     def __init__(self, highest):
         self.lock = threading.Lock()
-        self.highest = max(highest, int(read_json(ID_STATE, {}).get('highest', 0)))
+        self.highest = max(99999, highest, int(read_json(ID_STATE, {}).get('highest', 0)))
 
     def reserve(self, count):
         with self.lock:
@@ -216,11 +216,11 @@ def main():
                 pending.append((pdf, signature))
         except Exception as exc:
             record_error(pdf, 'discover', exc)
-    print(f'Pending PDFs: {len(pending)}; parallel PDF workers: 5; clusters: {active}', flush=True)
+    print(f'Pending PDFs: {len(pending)}; parallel PDF workers: 1; clusters: {active}', flush=True)
     successes = failures = 0
     # Git autostash may temporarily replace tracked scripts while other workers run.
     # Workers import an immutable copy, with all settings inherited via their env.
-    with tempfile.TemporaryDirectory(prefix='tsa-pipeline-code-') as code_dir, ThreadPoolExecutor(max_workers=5, thread_name_prefix='PDF') as pool:
+    with tempfile.TemporaryDirectory(prefix='tsa-pipeline-code-') as code_dir, ThreadPoolExecutor(max_workers=1, thread_name_prefix='PDF') as pool:
         for script in HERE.glob('*.py'):
             shutil.copy2(script, Path(code_dir) / script.name)
         jobs = {pool.submit(process_pdf, pdf, output, images, allocator, active[i % len(active)], code_dir=code_dir): (pdf, signature) for i, (pdf, signature) in enumerate(pending)}

@@ -188,6 +188,9 @@ export const TargetGoalWidget: React.FC<TargetGoalWidgetProps> = ({
 
         {/* Middle: Score Progress Bar */}
         <div className="flex-1 max-w-md space-y-2">
+          {recentAvg.count === 0 && attempts.some((attempt) => !canSeeIrt(examLookup[attempt.exam_id])) ? (
+            <p className="text-xs text-[#876870]">Điểm IRT đang được ẩn</p>
+          ) : <>
           <div className="flex items-center justify-between gap-2 text-xs">
             <span className="text-[#5e4249] dark:text-[#ebc9cf] font-medium">
               Điểm TB ({recentAvg.count}/5 bài gần nhất):{' '}
@@ -225,6 +228,7 @@ export const TargetGoalWidget: React.FC<TargetGoalWidgetProps> = ({
             )}
             <span>{motivation}</span>
           </div>
+          </>}
         </div>
 
         {/* Right: Countdown + Edit button */}

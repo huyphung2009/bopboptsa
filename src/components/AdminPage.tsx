@@ -1188,7 +1188,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
             <button type="button" role="switch" aria-checked={irtHidden} disabled={irtSaving} onClick={async () => {
               setIrtSaving(true); setIrtUpdateError(null);
               try { await onUpdateIrtHidden(!irtHidden); } catch (error) { setIrtUpdateError(error instanceof Error ? error.message : 'Không thể lưu cấu hình IRT'); } finally { setIrtSaving(false); }
-            }} className={`rounded-full px-4 py-2 text-sm font-semibold ${irtHidden ? 'bg-crimson text-white' : 'bg-gray-100 text-gray-700'}`}>{irtSaving ? 'Đang lưu...' : irtHidden ? 'Bật ẩn' : 'Tắt ẩn'}</button>
+            }} className={`rounded-full px-4 py-2 text-sm font-semibold ${irtHidden ? 'bg-crimson text-white' : 'bg-gray-100 text-gray-700'}`}>{irtSaving ? 'Đang lưu...' : irtHidden ? 'Đang ẨN điểm IRT với học sinh' : 'Đang HIỆN điểm IRT'}</button>
           </section>
         )}
         {/* TAB 1: REPO MANAGER */}
