@@ -3,6 +3,7 @@ import { TSA_SAMPLE_EXAM_2026 } from '../data/tsaSampleExam2026';
 import type { AttemptRecord, Exam, ExamSection, Passage, Question } from '../types/exam';
 import { normalizeImportedExamJson } from '../utils/examJsonNormalizer';
 import { normalizeExamType } from '../utils/examTypes';
+import { loadBundledBankExams } from './bankJsonLoader';
 import { supabase } from './supabase';
 
 const HIDDEN_EXAM_IDS_KEY = 'parabol_hidden_exam_ids_v1';
@@ -163,12 +164,13 @@ export async function fetchExams(): Promise<{
 }> {
   const hiddenIds = getHiddenExamIds();
   const localExams = await fetchLocalManifestExams();
+  const bankExams = loadBundledBankExams();
 
   const mergeWithLocal = (remote: Exam[]) => {
     const seenIds = new Set<string>();
     const seenTitles = new Set<string>();
     const combined: Exam[] = [];
-    for (const ex of [...remote, ...localExams]) {
+    for (const ex of [...remote, ...localExams, ...bankExams]) {
       if (hiddenIds.has(ex.id)) continue;
       const normTitle = ex.title.trim().toLowerCase();
       if (seenIds.has(ex.id) || seenTitles.has(normTitle)) continue;
