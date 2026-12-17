@@ -58,6 +58,12 @@ LEAKED_PASSAGE_IN_EXPL_RE = re.compile(
 RAW_LATEX_OUTSIDE_DOLLAR_RE = re.compile(
     r"\\(?:Rightarrow|rightarrow|Leftarrow|frac|sqrt|cdot|times|le|ge|ne|infty)\b"
 )
+TOAN_FIG_KW_RE = re.compile(
+    r"(?:hình\s+vẽ|hình\s+bên|hình\s+dưới|hình\s+sau|như\s+hình|hình\s+\d+|"
+    r"đồ\s+thị|bảng\s+biến\s+thiên|bảng\s+số\s+liệu|bảng\s+thống\s+kê|"
+    r"biểu\s+đồ|sơ\s+đồ|mô\s+hình|mặt\s+cắt)",
+    re.IGNORECASE,
+)
 
 
 def _iter_strings(value: Any):
@@ -171,6 +177,9 @@ def validate_question(q: dict[str, Any]) -> list[str]:
     if q.get("image_url"):
         imgs.append(q["image_url"])
     imgs.extend(q.get("images") or [])
+
+    if section == "TOAN" and imgs and not TOAN_FIG_KW_RE.search(stem):
+        errors.append("unneeded_toan_image_without_keyword")
 
     expl = (q.get("explanation") or q.get("solution") or "").strip()
     m_ref = MISSING_REF_RE.search(f"{stem} {expl}")

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 260" width="460" height="260" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="460" height="260" rx="16" fill="#ffffff"/>
+
+  <line x1="35" y1="130" x2="430" y2="130" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="115" y1="230" x2="115" y2="24" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <!-- Mapping: x in [-1, 6] -> 115 + 42*x; y in [-1, 1] -> 130 - 52*y -->
+  <polyline points="73,78 199,78 367,182" fill="none" stroke="#2563eb" stroke-width="2.4"/>
+  <line x1="73" y1="78" x2="73" y2="130" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="199" y1="78" x2="199" y2="130" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="367" y1="130" x2="367" y2="182" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <line x1="115" y1="182" x2="367" y2="182" stroke="#64748b" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <circle cx="73" cy="78" r="4" fill="#dc2626"/>
+  <circle cx="199" cy="78" r="4" fill="#dc2626"/>
+  <circle cx="367" cy="182" r="4" fill="#dc2626"/>
+  <text x="64" y="64" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">A</text>
+  <text x="199" y="64" text-anchor="middle" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">B</text>
+  <text x="372" y="202" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">C</text>
+  <text x="73" y="150" text-anchor="middle" font-size="15" fill="#0f172a">−1</text>
+  <text x="122" y="148" font-size="15" font-style="italic" font-weight="600" fill="#0f172a">O</text>
+  <text x="199" y="150" text-anchor="middle" font-size="15" fill="#0f172a">2</text>
+  <text x="283" y="150" text-anchor="middle" font-size="15" fill="#0f172a">4</text>
+  <text x="367" y="120" text-anchor="middle" font-size="15" fill="#0f172a">6</text>
+  <text x="102" y="74" font-size="15" fill="#0f172a">1</text>
+  <text x="90" y="188" font-size="15" fill="#0f172a">−1</text>
+  <text x="424" y="150" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">x</text>
+  <text x="125" y="36" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">y</text>
+
+</svg>

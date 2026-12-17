@@ -486,7 +486,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                           <td className="p-2 font-bold">{q.difficulty}</td>
                           <td className="p-2">{q.question_type}</td>
                           <td className="p-2 font-mono">{q.group_id || '—'}</td>
-                          <td className="p-2 max-w-xs truncate">{stripQuestionDisplayTags(q.prompt)}</td>
+                          <td className="p-2 max-w-xs truncate">{stripQuestionDisplayTags(q.prompt).replace(/\[\[blank_(\d+)\]\]/gi, '[ Ô trống $1 ]')}</td>
                           <td className="p-2 font-semibold">{formatBankAnswer(q)}</td>
                         </tr>
                       ))}
@@ -647,7 +647,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                           </span>
                         )}
                       </div>
-                      <MathText text={stripQuestionDisplayTags(q.prompt)} />
+                      <MathText text={stripQuestionDisplayTags(q.prompt).replace(/\[\[blank_(\d+)\]\]/gi, '[ Ô trống $1 ]')} />
                       {q.images && q.images.length > 0 && (
                         <div className="flex flex-wrap gap-3">
                           {q.images.map((src, i) => (
