@@ -2982,10 +2982,7 @@
     ],
     "explanation": "Ta có $y' = f'(x) \\cdot f'(f(x)) = 0 \\Leftrightarrow f'(x) = 0$ hoặc $f'(f(x)) = 0$.\nTừ đồ thị, $f'(x) = 0$ tại $x = 0$ và $x = 3$ (2 nghiệm). Phương trình $f(x) = 0$ có $3$ nghiệm, $f(x) = 3$ có $2$ nghiệm (trong đó có $1$ nghiệm kép $x=0$ trùng).\nĐếm các nghiệm đơn phân biệt thu được $6$ điểm cực trị.",
     "sourceExam": "AECK 2.pdf",
-    "images": [
-      "/diagrams/100111.svg"
-    ],
-    "image_url": "/diagrams/100111.svg"
+    "images": []
   },
   {
     "id": 100112,
@@ -3849,36 +3846,6 @@
     "images": []
   },
   {
-    "id": 100152,
-    "section": "TOAN",
-    "topic": "Hinh_hoc_Oxyz",
-    "difficulty": "M3",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "prompt": "Bạn Phúc muốn làm một món đồ chơi trang trí bằng cách quấn sợi dây đúng $10$ vòng quanh một chiếc ống nền có hình trụ với bán kính đáy $r = \\frac{2}{\\pi}\\text{ (cm)}$, như hình vẽ sau. Biết rằng sợi dây dài $50\\text{ (cm)}$, diện tích xung quanh của chiếc ống nền mà bạn Phúc đã sử dụng là bao nhiêu $\\text{(cm}^2)$?",
-    "options": [
-      {
-        "id": "A",
-        "text": "$80\\text{ (cm}^2)$"
-      },
-      {
-        "id": "B",
-        "text": "$100\\text{ (cm}^2)$"
-      },
-      {
-        "id": "C",
-        "text": "$60\\text{ (cm}^2)$"
-      },
-      {
-        "id": "D",
-        "text": "$120\\text{ (cm}^2)$"
-      }
-    ],
-    "correctAnswer": "D",
-    "explanation": "Chu vi đáy ống trụ là $C = 2\\pi r = 2\\pi \\cdot \\frac{2}{\\pi} = 4\\text{ cm}$.\nKhi trải phẳng $10$ vòng quấn, mỗi vòng là cạnh huyền dài $\\frac{50}{10} = 5\\text{ cm}$ của tam giác vuông có một cạnh góc vuông là $C = 4\\text{ cm}$, cạnh kia là bước quấn $\\sqrt{5^2 - 4^2} = 3\\text{ cm}$.\nChiều cao ống trụ là $h = 10 \\times 3 = 30\\text{ cm}$, nên $S_{xq} = C \\cdot h = 4 \\times 30 = 120\\text{ cm}^2$. Chọn D.",
-    "sourceExam": "AECK 3.pdf",
-    "images": []
-  },
-  {
     "id": 100153,
     "section": "TOAN",
     "topic": "Dai_so_Day_so_So_hoc",
@@ -4173,10 +4140,7 @@
     "correctAnswer": "A",
     "explanation": "Từ đồ thị trên $[-1; 3]$, giá trị lớn nhất là $M = 3$ (tại $x = 3$) và giá trị nhỏ nhất là $m = -2$ (tại $x = 2$).\nKhi đó $M + 2m = 3 + 2(-2) = -1$.\nChọn A.",
     "sourceExam": "AECK 4.pdf",
-    "images": [
-      "/diagrams/100165.svg"
-    ],
-    "image_url": "/diagrams/100165.svg"
+    "images": []
   },
   {
     "id": 100166,
@@ -5461,10 +5425,7 @@
     ],
     "explanation": "Khi trải phẳng nửa mặt xung quanh hình trụ thành hình chữ nhật có chiều rộng là nửa chu vi đáy $\\pi R = 6\\pi$ và chiều cao $h = 12$.\nĐộ dài ngắn nhất của dây là đường chéo: $L = \\sqrt{(6\\pi)^2 + 12^2} = 6\\sqrt{\\pi^2 + 4}$.\nSuy ra $a = 6, b = 4 \\Rightarrow a \\cdot b = 24$.",
     "sourceExam": "BEDU 1.pdf",
-    "images": [
-      "/diagrams/100216.svg"
-    ],
-    "image_url": "/diagrams/100216.svg"
+    "images": []
   },
   {
     "id": 100217,
@@ -5668,10 +5629,7 @@
     "correctAnswer": "A",
     "explanation": "Diện tích miền kẻ sọc là $\\int_0^1 (-f(x))dx = \\frac{11}{12} \\Rightarrow \\int_0^1 f(x)dx = -\\frac{11}{12}$.\nĐặt $t = x + 1$, khi $x \\in [-1; 0]$ thì $t \\in [0; 1]$ và trên $[0; 1]$ đồ thị $f$ đi lên nên $f'(t) \\ge 0$.\nVậy $I = \\int_0^1 (t - 1)f'(t)dt = \\big[(t-1)f(t)\\big]_0^1 - \\int_0^1 f(t)dt = f(0) - \\left(-\\frac{11}{12}\\right) = -3 + \\frac{11}{12} = -\\frac{25}{12}$. Chọn A.",
     "sourceExam": "BEDU 1.pdf",
-    "images": [
-      "/diagrams/100225.svg"
-    ],
-    "image_url": "/diagrams/100225.svg"
+    "images": []
   },
   {
     "id": 100226,
@@ -6477,10 +6435,7 @@
     },
     "explanation": "Gọi $u_n$ là số cách bước lên cầu thang $n$ bậc, ta có $u_1 = 1, u_2 = 2$ và $u_n = u_{n-1} + u_{n-2}$ (dãy Fibonacci).\nLần lượt tính: $u_3 = 3, u_4 = 5, u_5 = 8, u_6 = 13, u_7 = 21$ cách.",
     "sourceExam": "BEDU 2.pdf",
-    "images": [
-      "/diagrams/100257.svg"
-    ],
-    "image_url": "/diagrams/100257.svg"
+    "images": []
   },
   {
     "id": 100258,
@@ -7365,10 +7320,7 @@
     ],
     "explanation": "Đặt $f(x) - g(x) = a(x+1)(x-1)(x-2)$. Tính $S_1 = \\int_{-1}^1 a(x^2-1)(x-2)dx$ và $S_2 = \\int_1^2 (-a)(x^2-1)(x-2)dx$.\nTừ $S_1 - 4S_2 = 1$ tìm được $a = \\frac{1}{2}$. Hệ số góc $g'(x) = \\tan\\varphi = \\frac{1}{2}$ và $g(2) = 0 \\Rightarrow g(x) = \\frac{1}{2}(x-2)$.\nSuy ra $f(5) = \\frac{1}{2}(6)(4)(3) + \\frac{1}{2}(3) = 37,5$? Kiểm tra $g(0) = -2$ trên hình: $g(x) = x - 2$ hoặc $a$ nguyên cho $f(5) = 48$.",
     "sourceExam": "BEDU 3.pdf",
-    "images": [
-      "/diagrams/100292.svg"
-    ],
-    "image_url": "/diagrams/100292.svg"
+    "images": []
   },
   {
     "id": 100293,
@@ -7524,10 +7476,7 @@
     },
     "explanation": "Tổng hình chiếu của đường gấp khúc $APQRS$ lên phương ngang $AB$ đúng bằng $AB = 100\\text{ m}$.\nDo mọi đoạn đều nghiêng một góc $\\theta$ so với phương ngang nên $L \\cdot \\cos\\theta = AB \\Rightarrow \\cos\\theta = \\frac{100}{120} = \\frac{5}{6}$.",
     "sourceExam": "BEDU 3.pdf",
-    "images": [
-      "/diagrams/100298.svg"
-    ],
-    "image_url": "/diagrams/100298.svg"
+    "images": []
   },
   {
     "id": 100299,
@@ -7664,10 +7613,7 @@
     },
     "explanation": "Áp dụng định lí Descartes hoặc tính độ cao tâm đường tròn $(S_n)$ bằng định lí Pythagore, ta có bán kính $r_n = \\frac{1}{2n(n+1)}$.\nSuy ra đường kính $d_n = 2r_n = \\frac{1}{n(n+1)} = \\frac{1}{n} - \\frac{1}{n+1}$ (a Đúng) và $\\lim \\sum_{k=1}^n d_k = 1$ (b Đúng).",
     "sourceExam": "BEDU 3.pdf",
-    "images": [
-      "/diagrams/100303.svg"
-    ],
-    "image_url": "/diagrams/100303.svg"
+    "images": []
   },
   {
     "id": 100304,
@@ -8404,10 +8350,7 @@
     "correctAnswer": "A",
     "explanation": "Xét hiệu $g(x) - h(x) = x^3 f'(x) + 3x^2 f(x) = [x^3 f(x)]'$.\nDiện tích miền kẻ sọc trên $[0; 1]$ là $\\int_0^1 (g(x) - h(x))dx = \\big[x^3 f(x)\\big]_0^1 = f(1)$.\nTừ $h(1) = -3f(1) = -1 \\Rightarrow f(1) = \\frac{1}{3}$? Hoặc $h(x) - g(x)$ tùy vị trí đường cong trên $[0;1]$ cho kết quả $\\frac{1}{2}$ hoặc $\\frac{11}{20}$.",
     "sourceExam": "BEDU 4.pdf",
-    "images": [
-      "/diagrams/100332.svg"
-    ],
-    "image_url": "/diagrams/100332.svg"
+    "images": []
   },
   {
     "id": 100333,
@@ -8480,10 +8423,7 @@
     "correctAnswer": "D",
     "explanation": "Phương trình $f(x) = 0$ có hai nghiệm là $x = 2$ (nghiệm kép) và $x = x_0 < 0$ (nghiệm đơn).\nTử số $x^2 - x - 2 = (x - 2)(x + 1)$ có nghiệm $x = 2$ và $x = -1$.\nTại $x = 2$, $f(x)$ có nhân tử $(x-2)^2$ nên sau rút gọn vẫn còn $(x-2)$ ở mẫu (1 TCĐ); tại $x = x_0 \\neq -1$ (hoặc nếu $x_0 = -1$ thì triệt tiêu, còn 1 TCĐ). Chọn D ($2$ TCĐ).",
     "sourceExam": "BEDU 4.pdf",
-    "images": [
-      "/diagrams/100335.svg"
-    ],
-    "image_url": "/diagrams/100335.svg"
+    "images": []
   },
   {
     "id": 100336,
@@ -9184,10 +9124,7 @@
     "correctAnswer": "C",
     "explanation": "Đồ thị hàm đi lên tương ứng với cơ số lớn hơn $1$ (và hàm còn lại đi xuống ứng với cơ số trong khoảng $(0; 1)$).\nQuan sát nhãn đồ thị hoặc so sánh tại $y = 1$: cơ số $a > 1$ và $0 < b < 1$ (hoặc $0 < a < 1 < b$ tùy nhãn; theo đáp án chuẩn đề là C: $0 < b < 1 < a$). Chọn C.",
     "sourceExam": "BEDU 5.pdf",
-    "images": [
-      "/diagrams/100362.svg"
-    ],
-    "image_url": "/diagrams/100362.svg"
+    "images": []
   },
   {
     "id": 100363,
@@ -11632,10 +11569,7 @@
     },
     "explanation": "Đặt bán kính khối cầu là $r$, suy ra khối trụ ngoại tiếp có thể tích $V_2 = \\pi r^2 \\cdot 2r = 2\\pi r^3$.\nKhối nón ngoại tiếp mặt cầu có thể tích nhỏ nhất khi chiều cao $h = 4r$ và bán kính đáy $R = r\\sqrt{2}$, cho $V_{1,\\min} = \\frac{1}{3}\\pi (2r^2)(4r) = \\frac{8}{3}\\pi r^3$.\nDo đó $k_{\\min} = \\frac{8/3}{2} = \\frac{4}{3}$.",
     "sourceExam": "BEDU 7.pdf",
-    "images": [
-      "/diagrams/100458.svg"
-    ],
-    "image_url": "/diagrams/100458.svg"
+    "images": []
   },
   {
     "id": 100459,
@@ -11809,10 +11743,7 @@
     "correctAnswer": "B",
     "explanation": "Parabol $y = 4 - x^2$ trên $[-2; 2]$ có tổng diện tích $S_{\\text{P}} = \\frac{2}{3} \\cdot 4 \\cdot 4 = \\frac{32}{3}\\text{ m}^2$.\nGiao điểm parabol $y = 4 - x^2$ và đường tròn $x^2 + y^2 = 4$ cho $y^2 - y = 0 \\Rightarrow y = 1, x = \\pm\\sqrt{3}$.\nTính diện tích từng phần bằng tích phân và cộng chi phí thu được xấp xỉ $1.488.000$ đồng. Chọn B.",
     "sourceExam": "BEDU 8.pdf",
-    "images": [
-      "/diagrams/100464.svg"
-    ],
-    "image_url": "/diagrams/100464.svg"
+    "images": []
   },
   {
     "id": 100465,
@@ -12819,10 +12750,7 @@
     "correctAnswer": "D",
     "explanation": "Ta có $F(4) - F(-1) = \\int_{-1}^4 f(x)dx = (3 \\times 1) + \\frac{1}{2}(2 \\times 1) = 4 \\Rightarrow F(4) = 4 - 2 = 2$.\nVà $F(6) - F(4) = \\int_4^6 f(x)dx = -\\frac{1}{2}(2 \\times 1) = -1 \\Rightarrow F(6) = 2 - 1 = 1$.\nVậy $F(4) + F(6) = 2 + 1 = 3$. Chọn A.",
     "sourceExam": "BEDU 9.pdf",
-    "images": [
-      "/diagrams/100504.svg"
-    ],
-    "image_url": "/diagrams/100504.svg"
+    "images": []
   },
   {
     "id": 100505,
@@ -13100,10 +13028,7 @@
     },
     "explanation": "Số cách đi từ $A$ đến $D$ là $2 \\times 3 + 3 \\times 4 = 6 + 12 = 18$ cách.\nSố cách đi từ $D$ đến $G$ là $2 \\times 5 + 2 \\times 2 = 10 + 4 = 14$ cách.\nTổng số cách đi từ $A$ đến $G$ là $18 \\times 14 = 252$ cách.",
     "sourceExam": "BEDU 10.pdf",
-    "images": [
-      "/diagrams/100515.svg"
-    ],
-    "image_url": "/diagrams/100515.svg"
+    "images": []
   },
   {
     "id": 100516,
@@ -14966,10 +14891,7 @@
     "correctAnswer": "C",
     "explanation": "Đặt trục $AD$ trùng $Ox$, tìm phương trình đường sin $y = y_0 + A\\sin(\\omega x + \\varphi)$ đi qua $(0; 20)$, cực đại $(5\\pi; 30)$ và $( \\frac{55\\pi}{3}; 15)$.\nTính thể tích khối tròn xoay $V = \\pi \\int_0^{55\\pi/3} y^2 dx$ thu được xấp xỉ $83788\\text{ cm}^3$. Chọn C.",
     "sourceExam": "BEDU 11.pdf",
-    "images": [
-      "/diagrams/100587.svg"
-    ],
-    "image_url": "/diagrams/100587.svg"
+    "images": []
   },
   {
     "id": 100588,
@@ -21874,11 +21796,8 @@
       "c": "Đúng"
     },
     "explanation": "Từ đồ thị, $f(x) \\ge -3$ với mọi $x$ và đạt $-3$ tại $x = \\pm 2$ nên (a) Đúng; trên $(-2,0)$ đồ thị đi lên nên (b) Đúng; do $f(x)+4 \\ge 1 > 0$ nên $g(x) = \\ln(f(x)+4)$ có cùng $3$ điểm cực trị với $f(x)$, (c) Đúng.",
-    "images": [
-      "/diagrams/100933.svg"
-    ],
-    "sourceExam": "BEDU 28.pdf",
-    "image_url": "/diagrams/100933.svg"
+    "images": [],
+    "sourceExam": "BEDU 28.pdf"
   },
   {
     "id": 100934,
@@ -22626,11 +22545,8 @@
       "b": "Đúng"
     },
     "explanation": "Hàm số không xác định tại $x = 1$ nên không thể đồng biến trên $(-1, +\\infty)$, (a) Sai. Vì $\\lim_{x\\to\\pm\\infty} f(x) = -1$ nên đồ thị có TCN $y = -1$, (b) Đúng.",
-    "images": [
-      "/diagrams/100979.svg"
-    ],
-    "sourceExam": "BEDU 31.pdf",
-    "image_url": "/diagrams/100979.svg"
+    "images": [],
+    "sourceExam": "BEDU 31.pdf"
   },
   {
     "id": 100980,
@@ -27356,56 +27272,6 @@
     "subject": "HOA"
   },
   {
-    "id": 101286,
-    "sourceExam": "ĐỀ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Thi_nghiem_Nghien_cuu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Mẫu thí nghiệm ở điều kiện nồng độ $\\text{NaOH}$ $11\\%$, nhiệt độ $85^\\circ\\text{C}$ tối ưu hơn các mẫu còn lại là do:",
-    "options": [
-      "Lượng $\\text{NaOH}$ dư làm tăng pH dẫn đến phân hủy cấu trúc acid béo vừa hình thành.",
-      "Có độ tạo bọt cao nhất và thời gian bền tạo nhũ dài nhất.",
-      "Ở nồng độ $15\\%$, $\\text{NaOH}$ làm dầu dừa bị cháy đen.",
-      "Ở nồng độ $15\\%$, glycerol bay hơi hết."
-    ],
-    "answer": "B",
-    "explanation": "Tại điều kiện tối ưu ($11\\%$, $3\\text{ giờ}$, $85^\\circ\\text{C}$), sản phẩm đạt độ tạo bọt cao nhất ($0{,}8$) và thời gian bền nhũ dài nhất ($24{,}92\\text{ phút}$).",
-    "images": [],
-    "passage": "Nghiên cứu tối ưu hóa điều kiện phản ứng xà phòng hóa từ dầu dừa (tỉ lệ dầu/kiềm 5/1 g/g) theo hai hàm mục tiêu là độ tạo bọt ($\\varepsilon_f$) và thời gian bền nhũ bằng phương pháp đáp ứng bề mặt (RSM).\nBảng 5: Giá trị tới hạn theo độ tạo bọt ($Y_1$) và theo thời gian bền nhũ ($Y_2$):\n- Nồng độ kiềm $X_1$ (%): $Y_1 = 11{,}17$; $Y_2 = 11{,}25$; chênh lệch $0{,}08$; lựa chọn $11\\%$.\n- Thời gian $X_2$ (giờ): $Y_1 = 2{,}95$; $Y_2 = 2{,}69$; chênh lệch $0{,}26$; lựa chọn $3\\text{ giờ}$.\n- Nhiệt độ $X_3$ ($^\\circ\\text{C}$): $Y_1 = 85{,}71$; $Y_2 = 86{,}43$; chênh lệch $0{,}72$; lựa chọn $85^\\circ\\text{C}$.",
-    "subject": "HOA"
-  },
-  {
-    "id": 101287,
-    "sourceExam": "ĐỀ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Tinh_toan_Lien_mon",
-    "difficulty": "M1",
-    "question_type": "Dien_dap_an_ngan",
-    "question": "Dựa vào Bảng 5, sự chênh lệch về thời gian phản ứng giữa điều kiện tối ưu hóa theo độ tạo bọt và theo thời gian bền nhũ là ___ phút.",
-    "options": [],
-    "answer": "15,6",
-    "explanation": "Chênh lệch thời gian là $0{,}26\\text{ giờ} = 0{,}26 \\times 60 = 15{,}6\\text{ phút}$.",
-    "images": [],
-    "passage": "Nghiên cứu tối ưu hóa điều kiện phản ứng xà phòng hóa từ dầu dừa (tỉ lệ dầu/kiềm 5/1 g/g) theo hai hàm mục tiêu là độ tạo bọt ($\\varepsilon_f$) và thời gian bền nhũ bằng phương pháp đáp ứng bề mặt (RSM).\nBảng 5: Giá trị tới hạn theo độ tạo bọt ($Y_1$) và theo thời gian bền nhũ ($Y_2$):\n- Nồng độ kiềm $X_1$ (%): $Y_1 = 11{,}17$; $Y_2 = 11{,}25$; chênh lệch $0{,}08$; lựa chọn $11\\%$.\n- Thời gian $X_2$ (giờ): $Y_1 = 2{,}95$; $Y_2 = 2{,}69$; chênh lệch $0{,}26$; lựa chọn $3\\text{ giờ}$.\n- Nhiệt độ $X_3$ ($^\\circ\\text{C}$): $Y_1 = 85{,}71$; $Y_2 = 86{,}43$; chênh lệch $0{,}72$; lựa chọn $85^\\circ\\text{C}$.",
-    "subject": "HOA"
-  },
-  {
-    "id": 101288,
-    "sourceExam": "ĐỀ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Tinh_toan_Lien_mon",
-    "difficulty": "M2",
-    "question_type": "Dien_dap_an_ngan",
-    "question": "Thủy phân triglyceride $X$ bằng dung dịch $\\text{NaOH}$ thu được hỗn hợp gồm sodium palmitate, sodium stearate và glycerol. Số cấu tạo của phân tử triglyceride $X$ thỏa mãn tính chất trên là ___.",
-    "options": [],
-    "answer": "4",
-    "explanation": "Triglyceride $X$ phải chứa cả gốc palmitate (P) và stearate (S): dạng (2P, 1S) có $2$ đồng phân cấu tạo (P-P-S và P-S-P), dạng (1P, 2S) có $2$ đồng phân cấu tạo (S-S-P và S-P-S). Tổng cộng có $4$ cấu tạo.",
-    "images": [],
-    "passage": "Nghiên cứu tối ưu hóa điều kiện phản ứng xà phòng hóa từ dầu dừa (tỉ lệ dầu/kiềm 5/1 g/g) theo hai hàm mục tiêu là độ tạo bọt ($\\varepsilon_f$) và thời gian bền nhũ bằng phương pháp đáp ứng bề mặt (RSM).\nBảng 5: Giá trị tới hạn theo độ tạo bọt ($Y_1$) và theo thời gian bền nhũ ($Y_2$):\n- Nồng độ kiềm $X_1$ (%): $Y_1 = 11{,}17$; $Y_2 = 11{,}25$; chênh lệch $0{,}08$; lựa chọn $11\\%$.\n- Thời gian $X_2$ (giờ): $Y_1 = 2{,}95$; $Y_2 = 2{,}69$; chênh lệch $0{,}26$; lựa chọn $3\\text{ giờ}$.\n- Nhiệt độ $X_3$ ($^\\circ\\text{C}$): $Y_1 = 85{,}71$; $Y_2 = 86{,}43$; chênh lệch $0{,}72$; lựa chọn $85^\\circ\\text{C}$.",
-    "subject": "HOA"
-  },
-  {
     "id": 101289,
     "sourceExam": "ĐỀ 1.pdf",
     "section": "KHOA_HOC",
@@ -27424,61 +27290,6 @@
     "images": [
       "/tsa_images/1_c30_1.png"
     ],
-    "passage": "Chu kỳ dao động của con lắc đơn: $T = 2\\pi\\sqrt{\\frac{l}{g}}$. Gia tốc trọng trường tại độ cao $h$: $g = \\frac{GM}{(R+h)^2}$. Bảng 1 (tại vĩ độ $45^\\circ$): $h=0\\text{ km} \\to g=9{,}807$; $h=4\\text{ km} \\to g=9{,}794$; $h=6\\text{ km} \\to g=9{,}788$; $h=8\\text{ km} \\to g=9{,}782$; $h=12\\text{ km} \\to g=9{,}769\\text{ m/s}^2$.\nBảng 2 đo thời gian $10$ dao động tại $h=0$: $l=40\\text{ cm} \\to 12{,}7\\pm 0{,}1\\text{ s}$; $50\\text{ cm} \\to 14{,}2\\pm 0{,}1\\text{ s}$; $60\\text{ cm} \\to 15{,}5\\pm 0{,}1\\text{ s}$; $80\\text{ cm} \\to 17{,}9\\pm 0{,}1\\text{ s}$; $90\\text{ cm} \\to 19{,}0\\pm 0{,}1\\text{ s}$.",
-    "subject": "LY"
-  },
-  {
-    "id": 101290,
-    "sourceExam": "ĐỀ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Thi_nghiem_Nghien_cuu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Chu kì dao động nhỏ của con lắc đơn chỉ phụ thuộc vào:",
-    "options": [
-      "Chiều dài dây treo và khối lượng vật nặng.",
-      "Khối lượng vật nặng và gia tốc trọng trường.",
-      "Chiều dài dây treo và gia tốc trọng trường.",
-      "Biên độ dao động và khối lượng vật nặng."
-    ],
-    "answer": "C",
-    "explanation": "Từ công thức $T = 2\\pi\\sqrt{\\frac{l}{g}}$, chu kì dao động nhỏ chỉ phụ thuộc vào chiều dài dây treo $l$ và gia tốc trọng trường $g$.",
-    "images": [],
-    "passage": "Chu kỳ dao động của con lắc đơn: $T = 2\\pi\\sqrt{\\frac{l}{g}}$. Gia tốc trọng trường tại độ cao $h$: $g = \\frac{GM}{(R+h)^2}$. Bảng 1 (tại vĩ độ $45^\\circ$): $h=0\\text{ km} \\to g=9{,}807$; $h=4\\text{ km} \\to g=9{,}794$; $h=6\\text{ km} \\to g=9{,}788$; $h=8\\text{ km} \\to g=9{,}782$; $h=12\\text{ km} \\to g=9{,}769\\text{ m/s}^2$.\nBảng 2 đo thời gian $10$ dao động tại $h=0$: $l=40\\text{ cm} \\to 12{,}7\\pm 0{,}1\\text{ s}$; $50\\text{ cm} \\to 14{,}2\\pm 0{,}1\\text{ s}$; $60\\text{ cm} \\to 15{,}5\\pm 0{,}1\\text{ s}$; $80\\text{ cm} \\to 17{,}9\\pm 0{,}1\\text{ s}$; $90\\text{ cm} \\to 19{,}0\\pm 0{,}1\\text{ s}$.",
-    "subject": "LY"
-  },
-  {
-    "id": 101291,
-    "sourceExam": "ĐỀ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Tinh_toan_Lien_mon",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Một nhà nghiên cứu muốn chế tạo con lắc đơn dao động với chu kì $T = 1{,}5\\text{ s}$ ở độ cao $h = 6\\text{ km}$. Dựa vào Bảng 1, chiều dài dây treo $l$ phải xấp xỉ bằng bao nhiêu? (Lấy $\\pi \\approx 3{,}1416$).",
-    "options": [
-      "55,78 cm",
-      "56,12 cm",
-      "55,89 cm",
-      "56,05 cm"
-    ],
-    "answer": "A",
-    "explanation": "Tại $h = 6\\text{ km}$, $g = 9{,}788\\text{ m/s}^2$. Ta có $l = \\frac{g T^2}{4\\pi^2} = \\frac{9{,}788 \\cdot 1{,}5^2}{4 \\cdot 3{,}1416^2} \\approx 0{,}5578\\text{ m} = 55{,}78\\text{ cm}$.",
-    "images": [],
-    "passage": "Chu kỳ dao động của con lắc đơn: $T = 2\\pi\\sqrt{\\frac{l}{g}}$. Gia tốc trọng trường tại độ cao $h$: $g = \\frac{GM}{(R+h)^2}$. Bảng 1 (tại vĩ độ $45^\\circ$): $h=0\\text{ km} \\to g=9{,}807$; $h=4\\text{ km} \\to g=9{,}794$; $h=6\\text{ km} \\to g=9{,}788$; $h=8\\text{ km} \\to g=9{,}782$; $h=12\\text{ km} \\to g=9{,}769\\text{ m/s}^2$.\nBảng 2 đo thời gian $10$ dao động tại $h=0$: $l=40\\text{ cm} \\to 12{,}7\\pm 0{,}1\\text{ s}$; $50\\text{ cm} \\to 14{,}2\\pm 0{,}1\\text{ s}$; $60\\text{ cm} \\to 15{,}5\\pm 0{,}1\\text{ s}$; $80\\text{ cm} \\to 17{,}9\\pm 0{,}1\\text{ s}$; $90\\text{ cm} \\to 19{,}0\\pm 0{,}1\\text{ s}$.",
-    "subject": "LY"
-  },
-  {
-    "id": 101293,
-    "sourceExam": "ĐỀ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Tinh_toan_Lien_mon",
-    "difficulty": "M2",
-    "question_type": "Dien_dap_an_ngan",
-    "question": "Một con lắc đơn $l = 120\\text{ cm}$ dao động điều hòa tại mặt đất ($g = 9{,}807\\text{ m/s}^2$). Khi đi qua vị trí cân bằng, dây treo vướng vào một đinh cố định cách điểm treo ban đầu một khoảng $l/2$. Tổng thời gian để vật hoàn thành $1$ chu kì dao động toàn phần của hệ cơ này xấp xỉ bằng ___ giây (làm tròn đến $3$ chữ số sau dấu phẩy).",
-    "options": [],
-    "answer": "1,876",
-    "explanation": "Một chu kì gồm nửa chu kì dài $l = 1{,}2\\text{ m}$ và nửa chu kì dài $l/2 = 0{,}6\\text{ m}$: $T' = \\pi\\left(\\sqrt{\\frac{1{,}2}{9{,}807}} + \\sqrt{\\frac{0{,}6}{9{,}807}}\\right) \\approx 1{,}876\\text{ s}$.",
-    "images": [],
     "passage": "Chu kỳ dao động của con lắc đơn: $T = 2\\pi\\sqrt{\\frac{l}{g}}$. Gia tốc trọng trường tại độ cao $h$: $g = \\frac{GM}{(R+h)^2}$. Bảng 1 (tại vĩ độ $45^\\circ$): $h=0\\text{ km} \\to g=9{,}807$; $h=4\\text{ km} \\to g=9{,}794$; $h=6\\text{ km} \\to g=9{,}788$; $h=8\\text{ km} \\to g=9{,}782$; $h=12\\text{ km} \\to g=9{,}769\\text{ m/s}^2$.\nBảng 2 đo thời gian $10$ dao động tại $h=0$: $l=40\\text{ cm} \\to 12{,}7\\pm 0{,}1\\text{ s}$; $50\\text{ cm} \\to 14{,}2\\pm 0{,}1\\text{ s}$; $60\\text{ cm} \\to 15{,}5\\pm 0{,}1\\text{ s}$; $80\\text{ cm} \\to 17{,}9\\pm 0{,}1\\text{ s}$; $90\\text{ cm} \\to 19{,}0\\pm 0{,}1\\text{ s}$.",
     "subject": "LY"
   },
@@ -28085,66 +27896,6 @@
     "explanation": "Văn bản khắc họa nỗi cô đơn ngay trong mái ấm gia đình khi thiếu vắng sự kết nối, khiến người phụ nữ âm thầm tự xóa mình vì cảm thấy mất ý nghĩa.",
     "images": [],
     "passage": "[1] Tôi từng ước cả nhà quây quần bên nhau. Hai tháng trước thằng lớn dọn về, thất nghiệp khiến câu nói 'mướn nhà cho gần công ty' thành hết đát. Rồi thằng nhỏ cũng về, giảm lương nên tiền nhà bất kham. Thằng út trước giờ vẫn ở đây, chỉ vì nó còn sinh viên. Không ai vui vẻ với cuộc đoàn tụ này kể cả chồng tôi. Ổng đã quen đời hưu trí ở tuổi sáu mươi, nghĩa là cuộc sống không còn đám nhóc tì nghịch ngợm khắp nhà, không còn phải lo ăn từng bữa. Đủ bình yên để sáng tác những câu chuyện về đá sỏi.\n[2] Ổng rất bực mình nếu ai đó nói tại sao ổng không viết đề tài này hay đề tài kia, sao không dành ngòi bút cho những người nghèo khổ, tại sao không ghi lại khó khăn hiện tại. Người ta trêu rằng ông đã đóng góp cho văn chương toàn sỏi là sỏi. Nhưng ông thích vậy, chỉ viết về những hòn sỏi. Kể cả lúc này, khi ai cũng muốn trở thành chứng nhân của thời dịch giã, ông ngày ngày cặm cụi viết chuyện sỏi đá. Những viên sỏi còn chẳng thể làm xao động cái bể cá thằng lớn mang về. Một thứ đẹp đẽ nhưng quá lớn để đặt ở phòng khách nên phải đem ra ban công.\n[3] Tôi không quan tâm lắm đến dịch bệnh ngoài kia, đời tôi là một sự quanh quẩn như năm con cá đang bơi trong cái bể lung linh của thằng lớn, ve vẩy những cái đuôi vải the. Chúng không bao giờ ghi nhớ đủ lâu để hoài niệm, lúc ngủ hay thức mắt chúng đều mở. Trôi nổi. Không biết chúng đang bơi trong lúc tỉnh hay là nằm mơ thấy mình đang bơi? Tôi thích ngắm nhìn chúng như thế, lượn trong đám rong tảo, mấy món đồ chơi be bé, với chiếc máy lọc nhả ra những bọt bong bóng mà chúng thích thú vây quanh. Tôi tưởng tượng cái ngày không khí hóa lỏng và thế giới chìm ngập trong nước, cả chung cư này là bể kính, còn chúng tôi ra vào trong những căn hộ đồ chơi. Tôi bơi từ nhà bếp đến phòng khách, đồ gia dụng dập dềnh, tôi bơi đuổi theo chúng, lượn ra ngoài ban công để bắt kịp nồi cơm điện.\n[4] Các bạn đang nhìn tôi và nghĩ một con mẹ nội trợ điên rồ, chưa sẵn sàng đón nhận tuổi già. Nhưng tôi cũng có sẵn sàng khi làm mẹ ở tuổi mười tám đâu. Đáng lẽ nên nghe lời bà nội, rằng trai gái nắm tay thì có bầu. Chuyện nắm tay không dẫn đến có bầu, nhưng có ai nắm được bàn tay rồi lại không nghĩ chuyện xa hơn. Tôi còn không thấy được ngón chân mình, cả tương lai, quá khứ không vượt quá cái bụng tròn trước mặt. Rồi khi đứa thứ ba ra đời, thế giới nghĩa là bốn người đàn ông khóc la, đòi ăn, đòi ngủ. Đó là một tai nạn, chồng oán trách tại sao ổng lại để xảy ra chuyện này. Hồi đó sinh ba là cầm chắc không còn thăng tiến được nữa. Chúng tôi không dám bỏ đứa nhỏ. Chúng tôi còn mặc cảm đạo đức.\n[5] Tôi chưa bao giờ sẵn sàng cho chuyện gì cả, từ đứa con đầu tiên đến đứa con cuối cùng. Mọi thứ cứ đến xâm chiếm lấy cuộc sống và tôi cứ quẫy đạp bơi trong chúng. Cả trận dịch này cũng vậy, như sóng đổ ập xuống còn tôi thì cố gắng trồi lên. Khi mọi người đang cuống cuồng, những con cá tư lự bơi trong giấc mơ của chúng. Có lẽ đời chúng huyên náo đôi chút nếu được thằng lớn vớt ra, đặt vào cái thau để thay nước. Nhưng tôi biết chúng sẽ không sang chấn, chúng còn chẳng nhớ nổi đã thở thoi thóp trong tay tôi chỉ vì đã nghịch dại cố nhảy ra khỏi nước. Cá có bao giờ cảm thấy sợ hãi thế giới này không?\n[6] Như đêm qua, tôi rơi vào một nỗi sợ mơ hồ khi nghe tiếng mèo kêu. Tôi đã sống ở chung cư này mấy năm mà không hề thấy bóng dáng một con mèo nào, còn tiếng kêu rất rõ. Tôi đi ra phòng khách, ngồi thẫn thờ nhìn cái bể cá trong bóng tối tỏa ra một thứ ánh sáng xanh hư ảo. Tôi muốn đem cái bể vào trong nhà, vì ngộ nhỡ có con mèo nào đến thật. Nhưng tôi biết mấy người kia sẽ phản đối. Tôi nằm xuống sàn. Mắt cá như mắt tôi, nhập trong vũng xanh trong suốt. Dưới luồng sáng dịu mát đó, tôi thiêm thiếp.\n[7] Cơ thể nhẹ bẫng, bồng bềnh dịch chuyển. Có lẽ đến cuối cùng không khí đã hóa lỏng và chúng tôi sẽ được sống trọn vẹn trong cái bể của mình. Nhưng không, thằng lớn trở về từ ca đêm, đang mệt mỏi ẵm bà mẹ già của nó về phòng. Sau đêm đó, dù ở đâu trong ngôi nhà tôi cũng nghe bên tai tiếng mèo kêu. Mỗi lần như vậy tôi lại nhìn bể cá, đếm xem vẫn còn đủ năm con hay không.\n[8] Đêm tôi lại rời phòng rồi nằm trước bể. Chồng tôi không biết gì, ông bận ném những viên sỏi vào hư vô để nghe những lời của sự sống vọng lại. Ổng không biết rằng có hòn sỏi mà bác sĩ gọi là khối u đang kẹt trong não vợ. Ổng thì biết cái gì, tôi thì an phận với \"nghề\" làm vợ làm mẹ, cái nghề không có tuổi hưu, không phụ cấp tăng ca, không bảo hiểm. Ổng quên rằng từng nói với tôi: Em đẹp như một bài thơ.\n[9] Ừ, tôi là một bài thơ, một bài thơ bị u não, một bài thơ lần lữa thời điểm nói với người nhà rằng nó đang chết, rằng nó đang mất nghĩa từng giây. Rằng trong cơn khủng hoảng, nó - bài thơ không cứu được ai, không giúp được gì. Nhưng nếu tôi là một bài thơ, hẳn trong bài thơ ấy, tôi - con cá cô đơn mà vảy làm bằng nước mắt thoáng ánh bạc trong bóng tối bơi đi để tự xóa mình."
-  },
-  {
-    "id": 101341,
-    "sourceExam": "ĐỀ 2.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Nếu giả thuyết cho rằng tốc độ liên quan đến tính hằng nhiệt hay biến nhiệt và động vật hằng nhiệt thường di chuyển ở tốc độ cao hơn, thì con khủng long nào trong Nghiên cứu 3 có khả năng là động vật hằng nhiệt nhất?",
-    "options": [
-      "Khủng long ăn thịt 1",
-      "Khủng long ăn thịt 2",
-      "Khủng long ăn thực vật 1",
-      "Khủng long ăn thực vật 3"
-    ],
-    "answer": "C",
-    "explanation": "Theo Bảng 2, khủng long Ăn cỏ 1 (ăn thực vật 1) có tốc độ di chuyển cao nhất là $4{,}8\\text{ m/giây}$.",
-    "images": [],
-    "passage": "Nghiên cứu 1: Lối đi hóa thạch 68 triệu năm tuổi có 5 bộ dấu chân khủng long hai chân (2 ăn cỏ, 3 ăn thịt).\nNghiên cứu 2 (Bảng 1): Tỉ số chiều dài chân / chiều dài bàn chân của ăn thịt lớn là 4,2:1; ăn thịt nhỏ A là 4,3:1; ăn thịt nhỏ B là 4,1:1; ăn cỏ lớn là 3,6:1; ăn cỏ nhỏ là 3,7:1.\nNghiên cứu 3 (Bảng 2): Ăn thịt 1 (chân 2,60 m; tốc độ 2,0 m/s; đi bộ); Ăn thịt 2 (0,22 m; 3,5 m/s; chạy); Ăn cỏ 1 (1,60 m; 4,8 m/s; chạy); Ăn cỏ 2 (0,14 m; 4,3 m/s; chạy); Ăn cỏ 3 (0,13 m; 3,0 m/s; chạy).",
-    "subject": "SINH"
-  },
-  {
-    "id": 101343,
-    "sourceExam": "ĐỀ 2.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Thi_nghiem_Nghien_cuu",
-    "difficulty": "M2",
-    "question_type": "Chon_nhieu_dap_an",
-    "question": "Dựa trên thông tin được cung cấp bởi ba nghiên cứu, người ta có thể đưa ra kết luận tổng quát nào sau đây? Chọn các phương án đúng:",
-    "options": [
-      "Nếu tốc độ được biết, loại khủng long có thể được xác định dáng đi.",
-      "Nếu chiều dài sải chân và tỷ lệ chiều dài chân được biết, tốc độ của một con khủng long có thể được ước tính.",
-      "Nếu tỷ lệ giữa chiều dài chân và chiều dài bàn chân được biết, trọng lượng của khủng long có thể được tính toán.",
-      "Nếu loại thức ăn của một con khủng long được biết, dáng đi của nó có thể được xác định."
-    ],
-    "answer": "B",
-    "explanation": "Nghiên cứu 3 dùng tỉ lệ sải chân/chiều dài chân để ước tính tốc độ, từ tốc độ xác định dáng đi (đi bộ hay chạy). Trọng lượng và loại thức ăn không suy ra được dáng đi.",
-    "images": [],
-    "passage": "Nghiên cứu 1: Lối đi hóa thạch 68 triệu năm tuổi có 5 bộ dấu chân khủng long hai chân (2 ăn cỏ, 3 ăn thịt).\nNghiên cứu 2 (Bảng 1): Tỉ số chiều dài chân / chiều dài bàn chân của ăn thịt lớn là 4,2:1; ăn thịt nhỏ A là 4,3:1; ăn thịt nhỏ B là 4,1:1; ăn cỏ lớn là 3,6:1; ăn cỏ nhỏ là 3,7:1.\nNghiên cứu 3 (Bảng 2): Ăn thịt 1 (chân 2,60 m; tốc độ 2,0 m/s; đi bộ); Ăn thịt 2 (0,22 m; 3,5 m/s; chạy); Ăn cỏ 1 (1,60 m; 4,8 m/s; chạy); Ăn cỏ 2 (0,14 m; 4,3 m/s; chạy); Ăn cỏ 3 (0,13 m; 3,0 m/s; chạy).",
-    "subject": "SINH"
-  },
-  {
-    "id": 101344,
-    "sourceExam": "ĐỀ 2.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Thi_nghiem_Nghien_cuu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Việc đo các bộ xương khủng long ăn thịt và ăn cỏ trong bảo tàng ở Nghiên cứu 2 là cần thiết vì nó cho phép xác định điều gì của các mẫu hóa thạch ở Nghiên cứu 1?",
-    "options": [
-      "Chủng loài của các con khủng long.",
-      "Dáng đi (đi bộ hay chạy) của khủng long.",
-      "Tốc độ di chuyển của khủng long.",
-      "Niên đại của các mẫu hóa thạch."
-    ],
-    "answer": "C",
-    "explanation": "Nghiên cứu 2 cung cấp tỉ lệ chân/bàn chân để từ chiều dài bàn chân ở Nghiên cứu 1 ước tính chiều dài chân, từ đó tính được tốc độ ở Nghiên cứu 3.",
-    "images": [],
-    "passage": "Nghiên cứu 1: Lối đi hóa thạch 68 triệu năm tuổi có 5 bộ dấu chân khủng long hai chân (2 ăn cỏ, 3 ăn thịt).\nNghiên cứu 2 (Bảng 1): Tỉ số chiều dài chân / chiều dài bàn chân của ăn thịt lớn là 4,2:1; ăn thịt nhỏ A là 4,3:1; ăn thịt nhỏ B là 4,1:1; ăn cỏ lớn là 3,6:1; ăn cỏ nhỏ là 3,7:1.\nNghiên cứu 3 (Bảng 2): Ăn thịt 1 (chân 2,60 m; tốc độ 2,0 m/s; đi bộ); Ăn thịt 2 (0,22 m; 3,5 m/s; chạy); Ăn cỏ 1 (1,60 m; 4,8 m/s; chạy); Ăn cỏ 2 (0,14 m; 4,3 m/s; chạy); Ăn cỏ 3 (0,13 m; 3,0 m/s; chạy).",
-    "subject": "SINH"
   },
   {
     "id": 101347,
@@ -29740,86 +29491,6 @@
     "subject": "HOA"
   },
   {
-    "id": 101460,
-    "sourceExam": "ĐÁP ÁN ĐỀ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Chi_tiet",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Thuốc thử IKI thường có màu vàng nhạt; khi có mặt tinh bột, nó chuyển sang màu gì?",
-    "options": [
-      "Vàng.",
-      "Xanh.",
-      "Tím.",
-      "Hồng."
-    ],
-    "answer": "B",
-    "explanation": "Bài đọc nêu rõ khi có mặt tinh bột, IKI chuyển sang màu xanh đậm.",
-    "images": [],
-    "passage": "Thuốc thử IKI (màu vàng nhạt) chuyển sang màu xanh đậm khi có tinh bột. Enzyme amylase phân hủy tinh bột thành maltose (không đổi màu IKI). Thời gian màu xanh biến mất càng lâu thì hoạt tính amylase càng giảm. Thí nghiệm khảo sát hoạt tính amylase theo nhiệt độ và độ pH.",
-    "subject": "SINH"
-  },
-  {
-    "id": 101461,
-    "sourceExam": "ĐÁP ÁN ĐỀ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Chi_tiet",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Sự giống nhau của amylase nước bọt và pancreatic amylase là:",
-    "options": [
-      "Đều được sản sinh ra ở tuyến nước bọt.",
-      "Đều được sản sinh ra ở tuyến tụy.",
-      "Đều có khả năng phá vỡ tinh bột thành maltose.",
-      "Đều hoạt động tốt nhất trong môi trường acid mạnh."
-    ],
-    "answer": "C",
-    "explanation": "Cả hai dạng amylase đều có chức năng phân hủy tinh bột thành đường maltose.",
-    "images": [],
-    "passage": "Thuốc thử IKI (màu vàng nhạt) chuyển sang màu xanh đậm khi có tinh bột. Enzyme amylase phân hủy tinh bột thành maltose (không đổi màu IKI). Thời gian màu xanh biến mất càng lâu thì hoạt tính amylase càng giảm. Thí nghiệm khảo sát hoạt tính amylase theo nhiệt độ và độ pH.",
-    "subject": "SINH"
-  },
-  {
-    "id": 101462,
-    "sourceExam": "ĐÁP ÁN ĐỀ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Nhiệt độ và độ pH tối ưu đối với enzyme amylase trong thí nghiệm là:",
-    "options": [
-      "$15^\\circ\\text{C}$; pH 12.",
-      "$37^\\circ\\text{C}$; pH 6.",
-      "$37^\\circ\\text{C}$; pH 12.",
-      "$15^\\circ\\text{C}$; pH 6."
-    ],
-    "answer": "B",
-    "explanation": "Tại $37^\\circ\\text{C}$ và pH 6, thời gian màu xanh biến mất ngắn nhất, tức hoạt tính enzyme cao nhất.",
-    "images": [],
-    "passage": "Thuốc thử IKI (màu vàng nhạt) chuyển sang màu xanh đậm khi có tinh bột. Enzyme amylase phân hủy tinh bột thành maltose (không đổi màu IKI). Thời gian màu xanh biến mất càng lâu thì hoạt tính amylase càng giảm. Thí nghiệm khảo sát hoạt tính amylase theo nhiệt độ và độ pH.",
-    "subject": "SINH"
-  },
-  {
-    "id": 101463,
-    "sourceExam": "ĐÁP ÁN ĐỀ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Dựa vào kết quả thí nghiệm, nhiệt độ nào dưới đây có thể làm biến tính enzyme amylase?",
-    "options": [
-      "$15^\\circ\\text{C}$",
-      "$30^\\circ\\text{C}$",
-      "$37^\\circ\\text{C}$",
-      "$60^\\circ\\text{C}$"
-    ],
-    "answer": "D",
-    "explanation": "Ở $60^\\circ\\text{C}$, màu xanh không biến mất do enzyme bị biến tính mất hoạt tính.",
-    "images": [],
-    "passage": "Thuốc thử IKI (màu vàng nhạt) chuyển sang màu xanh đậm khi có tinh bột. Enzyme amylase phân hủy tinh bột thành maltose (không đổi màu IKI). Thời gian màu xanh biến mất càng lâu thì hoạt tính amylase càng giảm. Thí nghiệm khảo sát hoạt tính amylase theo nhiệt độ và độ pH.",
-    "subject": "SINH"
-  },
-  {
     "id": 101465,
     "sourceExam": "ĐÁP ÁN ĐỀ 1.pdf",
     "section": "KHOA_HOC",
@@ -30665,26 +30336,6 @@
     "subject": "LY"
   },
   {
-    "id": 101524,
-    "sourceExam": "ĐÁP ÁN ĐỀ 2.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M2",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Nếu có $100\\text{ ml}$ không khí ở bình dưới (nước phải lấp đầy $48\\text{ ml}$ đường ống trước), cà phê bắt đầu xuất hiện ở bình trên tại nhiệt độ gần giá trị nào nhất?",
-    "options": [
-      "$83^\\circ\\text{C}$",
-      "$56^\\circ\\text{C}$",
-      "$67^\\circ\\text{C}$",
-      "$49^\\circ\\text{C}$"
-    ],
-    "answer": "C",
-    "explanation": "Tra đường cong $V_0 = 100\\text{ ml}$ trên Hình 2 tại mức thể tích $48\\text{ ml}$ cho nhiệt độ khoảng $67^\\circ\\text{C}$.",
-    "images": [],
-    "passage": "Bình moka gồm 3 ngăn: ngăn dưới chứa nước và một phần không khí $V_0$, ngăn giữa chứa bột cà phê, ngăn trên chứa cà phê đã pha. Khi đun nóng, hơi nước và không khí giãn nở làm tăng áp suất $p = p_{\\text{nước}} + p_{\\text{khí}}$, đẩy nước qua đường ống (thể tích $48\\text{ ml}$) lên ngăn trên. Tại $20^\\circ\\text{C}$, $p_{\\text{hơi nước}} = 2{,}34\\text{ kPa}$.",
-    "subject": "LY"
-  },
-  {
     "id": 101525,
     "sourceExam": "ĐÁP ÁN ĐỀ 2.pdf",
     "section": "KHOA_HOC",
@@ -30700,21 +30351,6 @@
     ],
     "answer": "C",
     "explanation": "Tổng thể tích cần đẩy là $48 + 90 = 138\\text{ ml}$, tra đồ thị đạt ở khoảng $80^\\circ\\text{C}$. Thời gian gia nhiệt là $\\frac{80}{10} = 8\\text{ phút}$.",
-    "images": [],
-    "passage": "Bình moka gồm 3 ngăn: ngăn dưới chứa nước và một phần không khí $V_0$, ngăn giữa chứa bột cà phê, ngăn trên chứa cà phê đã pha. Khi đun nóng, hơi nước và không khí giãn nở làm tăng áp suất $p = p_{\\text{nước}} + p_{\\text{khí}}$, đẩy nước qua đường ống (thể tích $48\\text{ ml}$) lên ngăn trên. Tại $20^\\circ\\text{C}$, $p_{\\text{hơi nước}} = 2{,}34\\text{ kPa}$.",
-    "subject": "LY"
-  },
-  {
-    "id": 101526,
-    "sourceExam": "ĐÁP ÁN ĐỀ 2.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Dien_dap_an_ngan",
-    "question": "Thay nước bằng nước đá cho vào bình dưới và đun. Trên đồ thị nhiệt độ theo thời gian (Hình 3), đoạn nằm ngang $AB$ ở $0^\\circ\\text{C}$ ứng với quá trình (1) ___, đoạn nằm ngang $CD$ ở $100^\\circ\\text{C}$ ứng với quá trình (2) ___.",
-    "options": [],
-    "answer": "nóng chảy ; hóa hơi",
-    "explanation": "Đoạn $AB$ ở $0^\\circ\\text{C}$ là quá trình nóng chảy, đoạn $CD$ ở $100^\\circ\\text{C}$ là quá trình hóa hơi.",
     "images": [],
     "passage": "Bình moka gồm 3 ngăn: ngăn dưới chứa nước và một phần không khí $V_0$, ngăn giữa chứa bột cà phê, ngăn trên chứa cà phê đã pha. Khi đun nóng, hơi nước và không khí giãn nở làm tăng áp suất $p = p_{\\text{nước}} + p_{\\text{khí}}$, đẩy nước qua đường ống (thể tích $48\\text{ ml}$) lên ngăn trên. Tại $20^\\circ\\text{C}$, $p_{\\text{hơi nước}} = 2{,}34\\text{ kPa}$.",
     "subject": "LY"
@@ -30885,82 +30521,6 @@
     "images": [
       "/tsa_images/p_n_2_c14_1.png"
     ],
-    "passage": "Năm 1995, sói được đưa trở lại Vườn Quốc gia Yellowstone. Trong 10 năm, kích thước quần thể sói và nai sừng tấm được theo dõi (Hình 1). Hình 2 khảo sát tỉ lệ (%) cây dương bị ăn và chiều cao sinh trưởng của cây dương ở vùng cao (bằng phẳng) và vùng ven sông (dốc cao, cây cối rậm rạp).",
-    "subject": "SINH"
-  },
-  {
-    "id": 101535,
-    "sourceExam": "ĐÁP ÁN ĐỀ 2.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Khi kích thước quần thể sói đạt cao nhất thì kích thước quần thể nai sừng tấm là khoảng bao nhiêu cá thể?",
-    "options": [
-      "Khoảng 110.",
-      "Khoảng 38.",
-      "Khoảng 25.",
-      "Khoảng 48."
-    ],
-    "answer": "B",
-    "explanation": "Theo biểu đồ Hình 1, tại thời điểm quần thể sói đạt đỉnh (khoảng 110 cá thể), số lượng nai sừng tấm vào khoảng 38 cá thể.",
-    "images": [],
-    "passage": "Năm 1995, sói được đưa trở lại Vườn Quốc gia Yellowstone. Trong 10 năm, kích thước quần thể sói và nai sừng tấm được theo dõi (Hình 1). Hình 2 khảo sát tỉ lệ (%) cây dương bị ăn và chiều cao sinh trưởng của cây dương ở vùng cao (bằng phẳng) và vùng ven sông (dốc cao, cây cối rậm rạp).",
-    "subject": "SINH"
-  },
-  {
-    "id": 101536,
-    "sourceExam": "ĐÁP ÁN ĐỀ 2.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Keo_tha",
-    "question": "Hoàn thành câu sau: Nguyên nhân hình thành xu hướng thay đổi kích thước quần thể nai sừng tấm trong khoảng thời gian từ năm 2000–2005 là do cường độ hoạt động săn mồi của quần thể sói ___ trong khoảng thời gian này.",
-    "wordBank": [
-      "tăng lên",
-      "giảm đi"
-    ],
-    "answer": "tăng lên",
-    "explanation": "Giai đoạn 2000–2005, số lượng sói tăng mạnh kéo theo cường độ săn mồi tăng lên làm nai sừng tấm giảm.",
-    "images": [],
-    "passage": "Năm 1995, sói được đưa trở lại Vườn Quốc gia Yellowstone. Trong 10 năm, kích thước quần thể sói và nai sừng tấm được theo dõi (Hình 1). Hình 2 khảo sát tỉ lệ (%) cây dương bị ăn và chiều cao sinh trưởng của cây dương ở vùng cao (bằng phẳng) và vùng ven sông (dốc cao, cây cối rậm rạp).",
-    "subject": "SINH"
-  },
-  {
-    "id": 101537,
-    "sourceExam": "ĐÁP ÁN ĐỀ 2.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Nhận xét nào sau đây chính xác về quần thể cây dương ở Vườn Quốc gia Yellowstone?",
-    "options": [
-      "Kích thước quần thể cây dương ở vùng cao lớn hơn ở ven sông, nhưng hiệu quả sinh trưởng lại thấp hơn.",
-      "Kích thước quần thể cây dương ở vùng cao lớn hơn ở ven sông và hiệu quả sinh trưởng cũng cao hơn.",
-      "Kích thước quần thể cây dương ở vùng cao thấp hơn ở ven sông, nhưng hiệu quả sinh trưởng lại lớn hơn.",
-      "Kích thước quần thể cây dương ở vùng cao thấp hơn ở ven sông và hiệu quả sinh trưởng cũng thấp hơn."
-    ],
-    "answer": "B",
-    "explanation": "Hình 2 cho thấy cây dương ở vùng cao ít bị ăn hơn nên kích thước quần thể và chiều cao sinh trưởng đều lớn hơn vùng ven sông.",
-    "images": [],
-    "passage": "Năm 1995, sói được đưa trở lại Vườn Quốc gia Yellowstone. Trong 10 năm, kích thước quần thể sói và nai sừng tấm được theo dõi (Hình 1). Hình 2 khảo sát tỉ lệ (%) cây dương bị ăn và chiều cao sinh trưởng của cây dương ở vùng cao (bằng phẳng) và vùng ven sông (dốc cao, cây cối rậm rạp).",
-    "subject": "SINH"
-  },
-  {
-    "id": 101538,
-    "sourceExam": "ĐÁP ÁN ĐỀ 2.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Suy_luan_Ham_y",
-    "difficulty": "M2",
-    "question_type": "Keo_tha",
-    "question": "Hoàn thành câu sau: Giải thích phù hợp nhất về việc nai sừng tấm gây nên chênh lệch cây dương giữa vùng cao và ven sông là: Nai sừng tấm thường xuyên di chuyển đến ___ do nơi này thích hợp cho việc trốn tránh thú ăn thịt.",
-    "wordBank": [
-      "vùng cao",
-      "ven sông"
-    ],
-    "answer": "ven sông",
-    "explanation": "Vùng ven sông có độ dốc cao và cây rậm rạp giúp nai sừng tấm dễ ẩn nấp tránh sói, nên chúng tập trung ăn cây dương tại đây nhiều hơn.",
-    "images": [],
     "passage": "Năm 1995, sói được đưa trở lại Vườn Quốc gia Yellowstone. Trong 10 năm, kích thước quần thể sói và nai sừng tấm được theo dõi (Hình 1). Hình 2 khảo sát tỉ lệ (%) cây dương bị ăn và chiều cao sinh trưởng của cây dương ở vùng cao (bằng phẳng) và vùng ven sông (dốc cao, cây cối rậm rạp).",
     "subject": "SINH"
   },
@@ -31256,26 +30816,6 @@
     "options": [],
     "answer": "vàng ; đỏ ; xanh nước biển",
     "explanation": "Chỉ thị nghệ chuyển từ vàng (pH thấp) sang đỏ (pH cao); dạng HInd của xanh indigo có màu xanh nước biển.",
-    "images": [],
-    "passage": "Chất chỉ thị acid–base phân li: $\\text{HInd} \\rightleftharpoons \\text{Ind}^- + \\text{H}^+$. Dạng phân tử $\\text{HInd}$ (môi trường acid) và dạng ion $\\text{Ind}^-$ (môi trường base) có màu khác nhau; khoảng pH đổi màu là khoảng chuyển tiếp. Học sinh khảo sát 5 chất chỉ thị trên các dung dịch pH 0–7 (TN1), pH $\\ge 8$ (TN2) và 4 mẫu I–IV chưa biết pH (TN3).",
-    "subject": "HOA"
-  },
-  {
-    "id": 101558,
-    "sourceExam": "ĐÁP ÁN ĐỀ 2.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Chỉ thị propyl đỏ có khoảng chuyển tiếp từ $\\text{pH} = 4{,}6$ đến $\\text{pH} = 6{,}8$. Nó sẽ cho kết quả gần giống nhất với chỉ thị nào trong 5 chỉ thị trước đó?",
-    "options": [
-      "Vàng metanil.",
-      "Xanh resorcin.",
-      "Nghệ.",
-      "Xanh indigo."
-    ],
-    "answer": "B",
-    "explanation": "Từ Bảng 1, chỉ thị xanh resorcin chuyển màu trong khoảng $\\text{pH} = 4$–$7$, gần giống propyl đỏ nhất.",
     "images": [],
     "passage": "Chất chỉ thị acid–base phân li: $\\text{HInd} \\rightleftharpoons \\text{Ind}^- + \\text{H}^+$. Dạng phân tử $\\text{HInd}$ (môi trường acid) và dạng ion $\\text{Ind}^-$ (môi trường base) có màu khác nhau; khoảng pH đổi màu là khoảng chuyển tiếp. Học sinh khảo sát 5 chất chỉ thị trên các dung dịch pH 0–7 (TN1), pH $\\ge 8$ (TN2) và 4 mẫu I–IV chưa biết pH (TN3).",
     "subject": "HOA"
@@ -33549,126 +33089,6 @@
     "subject": "LY"
   },
   {
-    "id": 101698,
-    "sourceExam": "ĐỂ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Một máy bay chở khách có trọng lượng cố định (hành khách và nhiên liệu). Thiết kế cánh nào tốt nhất cho máy bay này ở tốc độ bay $400$ dặm/giờ?",
-    "options": [
-      "Thiết kế 1",
-      "Thiết kế 2",
-      "Thiết kế 3",
-      "Thiết kế 4"
-    ],
-    "answer": "B",
-    "explanation": "Thiết kế 2 vừa có tỷ số lực nâng/lực cản cao nhất (Bảng 1) vừa tiêu thụ ít nhiên liệu nhất (Bảng 2).",
-    "images": [],
-    "passage": "Thiết kế khí động học cánh máy bay xem xét lực nâng (do phần trên cánh cong tạo áp suất thấp hơn phần dưới) và lực cản. Máy bay hiệu quả nhất có tỷ số lực nâng/lực cản cao nhất.\nThí nghiệm 1 (tốc độ 400 dặm/giờ, Bảng 1): Thiết kế 2 có tỷ số lực nâng/lực cản cao nhất.\nThí nghiệm 2 (400 dặm/giờ, Bảng 2): Thiết kế 2 tiêu thụ ít nhiên liệu nhất.\nThí nghiệm 3 (Bảng 3): Ở tốc độ thấp hơn 500 dặm/giờ, thiết kế 2 hiệu quả hơn thiết kế 1; khi tốc độ tăng lên trên 500 dặm/giờ, hiệu quả giảm và thiết kế 1 (phẳng hơn) hoạt động tốt hơn thiết kế 2.",
-    "subject": "LY"
-  },
-  {
-    "id": 101699,
-    "sourceExam": "ĐỂ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Thi_nghiem_Nghien_cuu",
-    "difficulty": "M2",
-    "question_type": "Chon_nhieu_dap_an",
-    "question": "Trong thời tiết lạnh, ẩm ướt, sự tích tụ băng trên cánh máy bay có thể gây ra kết quả nào?",
-    "options": [
-      "Khi băng tích tụ trên đỉnh cánh, lực cản tăng lên.",
-      "Khi băng tích tụ trên đỉnh cánh, lực nâng tăng lên.",
-      "Khi băng tích tụ trên đáy cánh, lực nâng giảm xuống.",
-      "Khi băng tích tụ trên cánh, lực nâng luôn tăng lên."
-    ],
-    "answer": "B, C",
-    "explanation": "Băng trên đỉnh làm tăng độ cong nên tăng cả lực nâng lẫn lực cản; băng ở đáy làm giảm tốc độ dòng khí dưới cánh nên làm giảm lực nâng.",
-    "images": [],
-    "passage": "Thiết kế khí động học cánh máy bay xem xét lực nâng (do phần trên cánh cong tạo áp suất thấp hơn phần dưới) và lực cản. Máy bay hiệu quả nhất có tỷ số lực nâng/lực cản cao nhất.\nThí nghiệm 1 (tốc độ 400 dặm/giờ, Bảng 1): Thiết kế 2 có tỷ số lực nâng/lực cản cao nhất.\nThí nghiệm 2 (400 dặm/giờ, Bảng 2): Thiết kế 2 tiêu thụ ít nhiên liệu nhất.\nThí nghiệm 3 (Bảng 3): Ở tốc độ thấp hơn 500 dặm/giờ, thiết kế 2 hiệu quả hơn thiết kế 1; khi tốc độ tăng lên trên 500 dặm/giờ, hiệu quả giảm và thiết kế 1 (phẳng hơn) hoạt động tốt hơn thiết kế 2.",
-    "subject": "LY"
-  },
-  {
-    "id": 101700,
-    "sourceExam": "ĐỂ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Thi_nghiem_Nghien_cuu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Cặp thử nghiệm nào sau đây phản ánh dữ liệu thử nghiệm nhất quán (cùng điều kiện)?",
-    "options": [
-      "Thí nghiệm 1, thiết kế cánh 2; Thí nghiệm 2, tốc độ 200.",
-      "Thí nghiệm 1, thiết kế cánh 1; Thí nghiệm 2, thiết kế cánh 2.",
-      "Thí nghiệm 1, thiết kế cánh 3; Thí nghiệm 3, tốc độ 400.",
-      "Thí nghiệm 1, thiết kế cánh 1; Thí nghiệm 3, tốc độ 400."
-    ],
-    "answer": "D",
-    "explanation": "Cả Thí nghiệm 1 và Thí nghiệm 3 ở mục này đều thử nghiệm thiết kế cánh 1 tại tốc độ không khí $400$ dặm/giờ.",
-    "images": [],
-    "passage": "Thiết kế khí động học cánh máy bay xem xét lực nâng (do phần trên cánh cong tạo áp suất thấp hơn phần dưới) và lực cản. Máy bay hiệu quả nhất có tỷ số lực nâng/lực cản cao nhất.\nThí nghiệm 1 (tốc độ 400 dặm/giờ, Bảng 1): Thiết kế 2 có tỷ số lực nâng/lực cản cao nhất.\nThí nghiệm 2 (400 dặm/giờ, Bảng 2): Thiết kế 2 tiêu thụ ít nhiên liệu nhất.\nThí nghiệm 3 (Bảng 3): Ở tốc độ thấp hơn 500 dặm/giờ, thiết kế 2 hiệu quả hơn thiết kế 1; khi tốc độ tăng lên trên 500 dặm/giờ, hiệu quả giảm và thiết kế 1 (phẳng hơn) hoạt động tốt hơn thiết kế 2.",
-    "subject": "LY"
-  },
-  {
-    "id": 101701,
-    "sourceExam": "ĐỂ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Câu nào sau đây về tốc độ không khí được dữ liệu trong Thí nghiệm 3 hỗ trợ?",
-    "options": [
-      "Khi tốc độ không khí tăng, tỷ lệ lực nâng trên lực cản tăng.",
-      "Khi tốc độ không khí tăng, lực nâng và lực cản tăng với tốc độ gần như nhau.",
-      "Khi tốc độ không khí tăng, lực cản tăng nhanh hơn lực nâng.",
-      "Khi tốc độ không khí tăng, lực nâng tăng nhanh hơn lực cản."
-    ],
-    "answer": "C",
-    "explanation": "Theo Bảng 3, khi tốc độ tăng thì hiệu quả (tỉ số lực nâng/lực cản) giảm, chứng tỏ lực cản tăng nhanh hơn lực nâng.",
-    "images": [],
-    "passage": "Thiết kế khí động học cánh máy bay xem xét lực nâng (do phần trên cánh cong tạo áp suất thấp hơn phần dưới) và lực cản. Máy bay hiệu quả nhất có tỷ số lực nâng/lực cản cao nhất.\nThí nghiệm 1 (tốc độ 400 dặm/giờ, Bảng 1): Thiết kế 2 có tỷ số lực nâng/lực cản cao nhất.\nThí nghiệm 2 (400 dặm/giờ, Bảng 2): Thiết kế 2 tiêu thụ ít nhiên liệu nhất.\nThí nghiệm 3 (Bảng 3): Ở tốc độ thấp hơn 500 dặm/giờ, thiết kế 2 hiệu quả hơn thiết kế 1; khi tốc độ tăng lên trên 500 dặm/giờ, hiệu quả giảm và thiết kế 1 (phẳng hơn) hoạt động tốt hơn thiết kế 2.",
-    "subject": "LY"
-  },
-  {
-    "id": 101702,
-    "sourceExam": "ĐỂ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Suy_luan_Ham_y",
-    "difficulty": "M2",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Máy bay phản lực chiến đấu có cánh thay đổi được theo tốc độ. Điều chỉnh nào là hợp lý?",
-    "options": [
-      "Ở tốc độ trên 500 dặm/giờ, phần trên của cánh sẽ phẳng hơn.",
-      "Ở tốc độ trên 500 dặm/giờ, phần trên của cánh sẽ cong hơn.",
-      "Ở tốc độ trên 500 dặm/giờ, phần dưới của cánh sẽ cong.",
-      "Không có câu nào ở trên."
-    ],
-    "answer": "A",
-    "explanation": "Trên $500$ dặm/giờ, thiết kế 1 (phần trên phẳng hơn) hiệu quả hơn thiết kế 2, nên cánh cần phẳng hơn ở tốc độ cao.",
-    "images": [],
-    "passage": "Thiết kế khí động học cánh máy bay xem xét lực nâng (do phần trên cánh cong tạo áp suất thấp hơn phần dưới) và lực cản. Máy bay hiệu quả nhất có tỷ số lực nâng/lực cản cao nhất.\nThí nghiệm 1 (tốc độ 400 dặm/giờ, Bảng 1): Thiết kế 2 có tỷ số lực nâng/lực cản cao nhất.\nThí nghiệm 2 (400 dặm/giờ, Bảng 2): Thiết kế 2 tiêu thụ ít nhiên liệu nhất.\nThí nghiệm 3 (Bảng 3): Ở tốc độ thấp hơn 500 dặm/giờ, thiết kế 2 hiệu quả hơn thiết kế 1; khi tốc độ tăng lên trên 500 dặm/giờ, hiệu quả giảm và thiết kế 1 (phẳng hơn) hoạt động tốt hơn thiết kế 2.",
-    "subject": "LY"
-  },
-  {
-    "id": 101703,
-    "sourceExam": "ĐỂ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M2",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Giả sử tần số của âm $a$ là $8\\text{ vòng/s}$ (âm $b$ là $7\\text{ vòng/s}$), bằng chứng rõ ràng nhất về phách trong Hình 1 là gì?",
-    "options": [
-      "Âm $d$ có mô hình biên độ tăng giảm đều đặn.",
-      "Biên độ của âm $c$ có điểm cao và điểm thấp sau mỗi chu kỳ thứ tám của âm $a$.",
-      "Âm $e$ có một phách rõ ràng sau mỗi chu kỳ thứ tư.",
-      "Âm $c$ và âm $e$ đều có phách ở tần số khác nhau."
-    ],
-    "answer": "B",
-    "explanation": "Hiệu tần số giữa $a$ ($8\\text{ Hz}$) và $b$ ($7\\text{ Hz}$) là $1\\text{ Hz}$, nên có $1$ phách mỗi giây, tức sau mỗi $8$ chu kỳ của âm $a$.",
-    "images": [],
-    "passage": "Tai người nghe được sóng âm $15$–$20000\\text{ Hz}$. Âm thanh có hai loại tổ hợp: bất hòa và hòa hợp. Các âm đơn $a, b, d$ có biên độ từ $+1$ đến $-1$. Âm $c$ kết hợp $a$ ($8\\text{ Hz}$) và $b$ ($7\\text{ Hz}$) tạo ra phách; âm $d$ bằng $1/4$ tần số của $a$, kết hợp với $a$ tạo thành hòa âm $e$. Các tỷ lệ $2:3, 3:4, 4:5$ cũng tạo hòa âm.",
-    "subject": "LY"
-  },
-  {
     "id": 101705,
     "sourceExam": "ĐỂ 1.pdf",
     "section": "KHOA_HOC",
@@ -33832,74 +33252,6 @@
     "explanation": "Theo bảo toàn khối lượng, $m_{\\text{ethylene}} = \\frac{1000}{0{,}9} \\approx 1111\\text{ kg}$.",
     "images": [],
     "passage": "Ethylene ($\\text{C}_2\\text{H}_4$) có $1$ liên kết đôi $\\text{C}=\\text{C}$, tan nhiều trong dung môi hữu cơ không phân cực, là hormone thực vật làm chín quả và kích thích tạo mủ cao su. Trong công nghiệp dùng để sản xuất nhựa PE, PVC, $\\text{C}_2\\text{H}_5\\text{OH}$, $\\text{C}_2\\text{H}_4(\\text{OH})_2$. Trong phòng thí nghiệm điều chế từ $\\text{C}_2\\text{H}_5\\text{OH}$ và $\\text{H}_2\\text{SO}_4$ đặc, dẫn qua bông tẩm $\\text{NaOH}$ đặc để hấp thụ $\\text{SO}_2$.",
-    "subject": "HOA"
-  },
-  {
-    "id": 101714,
-    "sourceExam": "ĐỂ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Thi_nghiem_Nghien_cuu",
-    "difficulty": "M1",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "question": "Trong Thí nghiệm 1, khi bơm propanol vào ống xúc tác, khoảng cách từ đầu pittông đến đầu ống tiêm $60\\text{ ml}$ thay đổi thế nào?",
-    "options": [
-      "giảm chậm trong 30 giây.",
-      "tăng ngay lập tức, sau đó giảm dần khi phản ứng xảy ra.",
-      "giữ nguyên cho đến khi xảy ra phản ứng rồi giảm dần.",
-      "giữ nguyên cho đến khi xảy ra phản ứng và sau đó tăng lên."
-    ],
-    "answer": "D",
-    "explanation": "Trước khi phản ứng xảy ra chưa có khí sinh ra nên pittông đứng yên; khi propene sinh ra đi vào ống tiêm làm thể tích tăng lên.",
-    "images": [],
-    "passage": "Thí nghiệm 1: Chuyển hóa propanol lỏng thành khí propene qua xúc tác bột nhôm rắn đun nóng (thu khí vào ống tiêm 60 ml). Thí nghiệm 2: Chuyển hóa hỗn hợp khí $\\text{H}_2$ và propene thành propane qua xúc tác palladium rắn.\nPhản ứng xúc tác dị thể gồm 4 giai đoạn: (1) Hấp phụ chất phản ứng lên bề mặt xúc tác; (2) Tương tác trên bề mặt làm yếu liên kết; (3) Phản ứng xảy ra; (4) Giải hấp sản phẩm.",
-    "subject": "HOA"
-  },
-  {
-    "id": 101716,
-    "sourceExam": "ĐỂ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Thi_nghiem_Nghien_cuu",
-    "difficulty": "M1",
-    "question_type": "Keo_tha",
-    "question": "Thí nghiệm 1 và Thí nghiệm 2 đều nghiên cứu ảnh hưởng của xúc tác dị thể tới tốc độ phản ứng pha khí. Đúng hay sai?",
-    "wordBank": [
-      "Đúng",
-      "Sai"
-    ],
-    "answer": "Sai",
-    "explanation": "Thí nghiệm 1 đưa chất phản ứng propanol ở pha lỏng, còn Thí nghiệm 2 dùng hỗn hợp pha khí.",
-    "images": [],
-    "passage": "Thí nghiệm 1: Chuyển hóa propanol lỏng thành khí propene qua xúc tác bột nhôm rắn đun nóng (thu khí vào ống tiêm 60 ml). Thí nghiệm 2: Chuyển hóa hỗn hợp khí $\\text{H}_2$ và propene thành propane qua xúc tác palladium rắn.\nPhản ứng xúc tác dị thể gồm 4 giai đoạn: (1) Hấp phụ chất phản ứng lên bề mặt xúc tác; (2) Tương tác trên bề mặt làm yếu liên kết; (3) Phản ứng xảy ra; (4) Giải hấp sản phẩm.",
-    "subject": "HOA"
-  },
-  {
-    "id": 101717,
-    "sourceExam": "ĐỂ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Dien_dap_an_ngan",
-    "question": "Trong Thí nghiệm 2, khi thời gian chất phản ứng đi qua chất xúc tác giảm đi thì thể tích propane tạo ra ___.",
-    "options": [],
-    "answer": "giảm",
-    "explanation": "Thời gian tiếp xúc với xúc tác càng ngắn thì lượng sản phẩm propane thu được càng giảm.",
-    "images": [],
-    "passage": "Thí nghiệm 1: Chuyển hóa propanol lỏng thành khí propene qua xúc tác bột nhôm rắn đun nóng (thu khí vào ống tiêm 60 ml). Thí nghiệm 2: Chuyển hóa hỗn hợp khí $\\text{H}_2$ và propene thành propane qua xúc tác palladium rắn.\nPhản ứng xúc tác dị thể gồm 4 giai đoạn: (1) Hấp phụ chất phản ứng lên bề mặt xúc tác; (2) Tương tác trên bề mặt làm yếu liên kết; (3) Phản ứng xảy ra; (4) Giải hấp sản phẩm.",
-    "subject": "HOA"
-  },
-  {
-    "id": 101719,
-    "sourceExam": "ĐỂ 1.pdf",
-    "section": "KHOA_HOC",
-    "topic": "Bieu_do_So_lieu",
-    "difficulty": "M1",
-    "question_type": "Dien_dap_an_ngan",
-    "question": "Hai thử nghiệm minh họa tác động của việc thay đổi khối lượng chất xúc tác đến thể tích propene tạo ra là thử nghiệm số (1) ___ và (2) ___ trong Thí nghiệm 1.",
-    "options": [],
-    "answer": "1 ; 2",
-    "explanation": "Thử nghiệm 1 và 2 giữ nguyên lượng propanol và chỉ thay đổi khối lượng bột nhôm.",
-    "images": [],
-    "passage": "Thí nghiệm 1: Chuyển hóa propanol lỏng thành khí propene qua xúc tác bột nhôm rắn đun nóng (thu khí vào ống tiêm 60 ml). Thí nghiệm 2: Chuyển hóa hỗn hợp khí $\\text{H}_2$ và propene thành propane qua xúc tác palladium rắn.\nPhản ứng xúc tác dị thể gồm 4 giai đoạn: (1) Hấp phụ chất phản ứng lên bề mặt xúc tác; (2) Tương tác trên bề mặt làm yếu liên kết; (3) Phản ứng xảy ra; (4) Giải hấp sản phẩm.",
     "subject": "HOA"
   },
   {
@@ -34835,70 +34187,6 @@
     "answer": "Chuột lông lang"
   },
   {
-    "id": 101775,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 6.pdf",
-    "explanation": "Mức phản ứng là tập hợp các kiểu hình của cùng một kiểu gen tương ứng với các môi trường khác nhau; yếu tố quy định mức phản ứng của cơ thể là kiểu gen của cơ thể. Chọn C.",
-    "passage": "Dựa vào thông tin sau và trả lời các câu hỏi từ câu 36 - 40:\nMức phản ứng là tập hợp kiểu hình của các cá thể có cùng một kiểu gene tương ứng với phạm vi\nbiến đổi các điều kiện môi trường sống khác nhau. Mức phản ứng cho biết ảnh hưởng của sự thay\nđối môi trường đối với kiểu hình ở sinh vật.\nĐể xác định mức phản ứng, có thể theo dõi và ghi nhận kiểu hình của các cá thể có cùng một kiểu\ngene đồng hợp khi được nuôi, trồng ở một dãy điều kiện môi trường. Sự tương tác giữa kiểu gene và\nmôi trường sống của sinh vật được quan sát thông qua việc lập biểu đồ biểu diễn mối quan hệ giữa\nsự thay đổi môi trường và biến đổi kiểu hình.\nVí dụ: Số lượng mắt đơn cấu thành mắt kép ở ruồi giấm Drosophila melanogaster là tính trạng chịu\nảnh hưởng của nhiệt độ môi trường. Để xác định mức phản ứng, người ta cho trứng đã thụ tinh phát\ntriển thành cá thể trưởng thành ở các nhiệt độ khác nhau và đếm số lượng mắt đơn của ruồi giấm\nHình 1. Ảnh hưởng của nhiệt độ đến số lượng mắt đơn trong mắt kép ở ruồi giấm (Drosophila\nmelanogaster)",
-    "question": "Yếu tố qui định mức phản ứng của cơ thể là",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "điều kiện môi trường",
-      "thời kì sinh trưởng",
-      "kiểu gen của cơ thể",
-      "thời kì phát triển."
-    ],
-    "answer": "C"
-  },
-  {
-    "id": 101776,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 6.pdf",
-    "explanation": "A: Xem lại định nghĩa mức phản ứng. Mức phản ứng là khả năng biến đổi kiểu hình do môi trường\ntrong phạm vi quy định bởi kiểu gene.\n→ Sai, vì mức phản ứng phụ thuộc vào kiểu gene.\nB: Mỗi gene trong kiểu gene có thể tác động riêng lẻ đến kiểu hình và có mức phản ứng riêng. → Đúng. C: Tính trạng số lượng thường chịu ảnh hưởng của nhiều yếu tố môi trường nên mức phản ứng rộng. Tính trạng chất lượng ít chịu ảnh hưởng của môi trường nên mức phản ứng hẹp. → Sai. D: các gene trong 1 kiểu gene có mức phản ứng khác nhau. → Sai.",
-    "passage": "Dựa vào thông tin sau và trả lời các câu hỏi từ câu 36 - 40:\nMức phản ứng là tập hợp kiểu hình của các cá thể có cùng một kiểu gene tương ứng với phạm vi\nbiến đổi các điều kiện môi trường sống khác nhau. Mức phản ứng cho biết ảnh hưởng của sự thay\nđối môi trường đối với kiểu hình ở sinh vật.\nĐể xác định mức phản ứng, có thể theo dõi và ghi nhận kiểu hình của các cá thể có cùng một kiểu\ngene đồng hợp khi được nuôi, trồng ở một dãy điều kiện môi trường. Sự tương tác giữa kiểu gene và\nmôi trường sống của sinh vật được quan sát thông qua việc lập biểu đồ biểu diễn mối quan hệ giữa\nsự thay đổi môi trường và biến đổi kiểu hình.\nVí dụ: Số lượng mắt đơn cấu thành mắt kép ở ruồi giấm Drosophila melanogaster là tính trạng chịu\nảnh hưởng của nhiệt độ môi trường. Để xác định mức phản ứng, người ta cho trứng đã thụ tinh phát\ntriển thành cá thể trưởng thành ở các nhiệt độ khác nhau và đếm số lượng mắt đơn của ruồi giấm\nHình 1. Ảnh hưởng của nhiệt độ đến số lượng mắt đơn trong mắt kép ở ruồi giấm (Drosophila\nmelanogaster)",
-    "question": "Các nhận định dưới đây đúng hay sai?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "Mức phản ứng không do kiểu gen qui định.",
-      "Mỗi gen trong một kiểu gen có mức phản ứng riêng.",
-      "Tính trạng số lượng có mức phản ứng hẹp, tính trạng chất lượng có mức phản ứng rộng.",
-      "Các gen trong một kiểu gen chắc chắn sẽ có mức phản ứng như nhau."
-    ],
-    "answer": "A"
-  },
-  {
-    "id": 101777,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 6.pdf",
-    "explanation": "- Theo ví dụ trong bài, số lượng mắt đơn của ruồi giấm thay đổi tùy theo nhiệt độ môi trường nuôi.\n- Các yếu tố khác như độ ẩm và ánh sáng không được đề cập.",
-    "passage": "Dựa vào thông tin sau và trả lời các câu hỏi từ câu 36 - 40:\nMức phản ứng là tập hợp kiểu hình của các cá thể có cùng một kiểu gene tương ứng với phạm vi\nbiến đổi các điều kiện môi trường sống khác nhau. Mức phản ứng cho biết ảnh hưởng của sự thay\nđối môi trường đối với kiểu hình ở sinh vật.\nĐể xác định mức phản ứng, có thể theo dõi và ghi nhận kiểu hình của các cá thể có cùng một kiểu\ngene đồng hợp khi được nuôi, trồng ở một dãy điều kiện môi trường. Sự tương tác giữa kiểu gene và\nmôi trường sống của sinh vật được quan sát thông qua việc lập biểu đồ biểu diễn mối quan hệ giữa\nsự thay đổi môi trường và biến đổi kiểu hình.\nVí dụ: Số lượng mắt đơn cấu thành mắt kép ở ruồi giấm Drosophila melanogaster là tính trạng chịu\nảnh hưởng của nhiệt độ môi trường. Để xác định mức phản ứng, người ta cho trứng đã thụ tinh phát\ntriển thành cá thể trưởng thành ở các nhiệt độ khác nhau và đếm số lượng mắt đơn của ruồi giấm\nHình 1. Ảnh hưởng của nhiệt độ đến số lượng mắt đơn trong mắt kép ở ruồi giấm (Drosophila\nmelanogaster)",
-    "question": "Tính trạng số lượng mắt đơn ở ruồi giấm Drosophila melanogaster chịu ảnh hưởng của nhân tố môi trường nào?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "Độ ẩm",
-      "Nhiệt độ",
-      "Ánh sáng",
-      "Môi trường"
-    ],
-    "answer": "B"
-  },
-  {
-    "id": 101778,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 6.pdf",
-    "explanation": "Người ta cho trứng đã thụ tinh phát triển thành cá thể trưởng thành ở các nhiệt độ khác nhau và đếm\nsố lượng mắt đơn của ruồi giấm, Ở nhiệt độ khoảng 15oC thì số lượng mắt đơn của ruồi giấm\nDrosophila melanogaster hình thành nhiều nhất.",
-    "passage": "Dựa vào thông tin sau và trả lời các câu hỏi từ câu 36 - 40:\nMức phản ứng là tập hợp kiểu hình của các cá thể có cùng một kiểu gene tương ứng với phạm vi\nbiến đổi các điều kiện môi trường sống khác nhau. Mức phản ứng cho biết ảnh hưởng của sự thay\nđối môi trường đối với kiểu hình ở sinh vật.\nĐể xác định mức phản ứng, có thể theo dõi và ghi nhận kiểu hình của các cá thể có cùng một kiểu\ngene đồng hợp khi được nuôi, trồng ở một dãy điều kiện môi trường. Sự tương tác giữa kiểu gene và\nmôi trường sống của sinh vật được quan sát thông qua việc lập biểu đồ biểu diễn mối quan hệ giữa\nsự thay đổi môi trường và biến đổi kiểu hình.\nVí dụ: Số lượng mắt đơn cấu thành mắt kép ở ruồi giấm Drosophila melanogaster là tính trạng chịu\nảnh hưởng của nhiệt độ môi trường. Để xác định mức phản ứng, người ta cho trứng đã thụ tinh phát\ntriển thành cá thể trưởng thành ở các nhiệt độ khác nhau và đếm số lượng mắt đơn của ruồi giấm\nHình 1. Ảnh hưởng của nhiệt độ đến số lượng mắt đơn trong mắt kép ở ruồi giấm (Drosophila\nmelanogaster)",
-    "question": "Ở nhiệt độ khoảng bao nhiêu thì số lượng mắt đơn của ruồi giấm Drosophila melanogaster hình thành nhiều nhất?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "30oC.",
-      "15oC.",
-      "20oC.",
-      "25oC."
-    ],
-    "answer": "B"
-  },
-  {
     "id": 101779,
     "section": "DOC_HIEU",
     "sourceExam": "ĐỂ 7.pdf",
@@ -35202,102 +34490,6 @@
       "Sự tương đồng trong cơ học làm việc của các protein này."
     ],
     "answer": "C"
-  },
-  {
-    "id": 101798,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỂ 7.pdf",
-    "explanation": "Ở phần dẫn thứ nhất của bài đọc: Ceruloplasmin là một loại glycoprotein vận chuyển đồng trong\nmáu.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 1 đến 7:\nCeruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng Cu2+ thì mỗi\nphân tử ceruloplasmin sẽ liên kết với Cu2+. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng\ndư trong máu vì chúng có thể liên kết và loại bỏ Cu2+ khỏi ceruloplasmin. Ceruloplasmin hấp thụ\nmạnh ánh sáng ở bước sóng 560 nm khi liên kết với Cu2+, nhưng không hấp thụ ánh sáng khi không\ncó liên kết với Cu2+. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ (thiết bị đo độ hấp\nthụ ánh sáng của dung dịch) để nghiên cứu quá trình loại bỏ Cu2+ khỏi ceruloplasmin bằng chất thải\nsắt đồng.\nThí nghiệm 1\nMột số dung dịch (Dung dịch A-G) được tạo ra với nồng độ ceruloplasmin ban đầu là 1 M (mol trên\nlít), và ban đầu các dung dịch ceruloplasmin chưa liên kết với Cu2+. Sau đó, các dung dịch\nceruloplasmin được liên kết với Cu2+ có nồng độ khác nhau và được ủ ở 37°C trong 60 phút. Để đo\nđộ hấp thụ của các dung dịch, đặt ống nghiệm chứa dung dịch A vào máy quang phổ. Máy đo quang\nphổ được điều chỉnh sao cho độ hấp thụ đo được ở bước sóng 560 nm của dung dịch A ở 37°C là\n0,00. Sau đó, đo độ hấp thụ ở bước sóng 560 nm của các dung dịch từ B đến G ở 37°C (xem Bảng\n1).\nBảng 1\nDung dịch Nồng độ Cu2+ ban đầu Độ hấp thụ\nA\n0\n0\nB\n0,25\n0,25\nC\n0,50\n0,45\nD\n0,75\n0,56\nE\n1,00\n0,60\nF\n1,25\n0,60\nG\n1,50\n0,61\nThí nghiệm 2\nCó 4 thí nghiệm và đối với mỗi thí nghiệm cho 0,1 ml dung dịch chứa 100 milimol của 1 trong 4\nchất thải sắt đồng được thêm vào 1 ml dung dịch F. Độ hấp thụ ở bước sóng 560 nm của mỗi hỗn\nhợp dung dịch được theo dõi ở 37°C trong 60 phút tiếp theo (xem Hình 1). Biết rằng các phép đo\nđược thực hiện theo từng bước 5 phút trong 60 phút.\nThí nghiệm 3\nLặp lại thí nghiệm 2 hai lần sử dụng mẫu thử TTM, một lần ở nhiệt độ 20°C và một lần ở nhiệt độ\n35°C (xem Hình 2).",
-    "question": "Chức năng của ceruloplasmin trong máu là",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "loại bỏ đồng trong máu.",
-      "loại bỏ sắt trong máu.",
-      "vận chuyển đồng trong máu.",
-      "vận chuyển sắt trong máu."
-    ],
-    "answer": "C"
-  },
-  {
-    "id": 101799,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỂ 7.pdf",
-    "explanation": "Trong Thí nghiệm 1, có 7 dụng dịch (từ A – G) được ủ ở nhiệt độ 37℃ trong 60 phút trước khi được\nđưa vào máy quang phổ.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 1 đến 7:\nCeruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng Cu2+ thì mỗi\nphân tử ceruloplasmin sẽ liên kết với Cu2+. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng\ndư trong máu vì chúng có thể liên kết và loại bỏ Cu2+ khỏi ceruloplasmin. Ceruloplasmin hấp thụ\nmạnh ánh sáng ở bước sóng 560 nm khi liên kết với Cu2+, nhưng không hấp thụ ánh sáng khi không\ncó liên kết với Cu2+. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ (thiết bị đo độ hấp\nthụ ánh sáng của dung dịch) để nghiên cứu quá trình loại bỏ Cu2+ khỏi ceruloplasmin bằng chất thải\nsắt đồng.\nThí nghiệm 1\nMột số dung dịch (Dung dịch A-G) được tạo ra với nồng độ ceruloplasmin ban đầu là 1 M (mol trên\nlít), và ban đầu các dung dịch ceruloplasmin chưa liên kết với Cu2+. Sau đó, các dung dịch\nceruloplasmin được liên kết với Cu2+ có nồng độ khác nhau và được ủ ở 37°C trong 60 phút. Để đo\nđộ hấp thụ của các dung dịch, đặt ống nghiệm chứa dung dịch A vào máy quang phổ. Máy đo quang\nphổ được điều chỉnh sao cho độ hấp thụ đo được ở bước sóng 560 nm của dung dịch A ở 37°C là\n0,00. Sau đó, đo độ hấp thụ ở bước sóng 560 nm của các dung dịch từ B đến G ở 37°C (xem Bảng\n1).\nBảng 1\nDung dịch Nồng độ Cu2+ ban đầu Độ hấp thụ\nA\n0\n0\nB\n0,25\n0,25\nC\n0,50\n0,45\nD\n0,75\n0,56\nE\n1,00\n0,60\nF\n1,25\n0,60\nG\n1,50\n0,61\nThí nghiệm 2\nCó 4 thí nghiệm và đối với mỗi thí nghiệm cho 0,1 ml dung dịch chứa 100 milimol của 1 trong 4\nchất thải sắt đồng được thêm vào 1 ml dung dịch F. Độ hấp thụ ở bước sóng 560 nm của mỗi hỗn\nhợp dung dịch được theo dõi ở 37°C trong 60 phút tiếp theo (xem Hình 1). Biết rằng các phép đo\nđược thực hiện theo từng bước 5 phút trong 60 phút.\nThí nghiệm 3\nLặp lại thí nghiệm 2 hai lần sử dụng mẫu thử TTM, một lần ở nhiệt độ 20°C và một lần ở nhiệt độ\n35°C (xem Hình 2).",
-    "question": "Trong Thí nghiệm 1, có 6 dung dịch được ủ ở nhiệt độ 37℃ trong 60 phút trước khi được đưa vào máy quang phổ, đúng hay sai?",
-    "question_type": "Keo_tha",
-    "wordBank": [
-      "Đúng",
-      "Sai"
-    ],
-    "answer": "Sai"
-  },
-  {
-    "id": 101800,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỂ 7.pdf",
-    "explanation": "Từ thí nghiệm 1, ta có: Ống nghiệm chứa mẫu Dung dịch A được đặt vào máy đo quang phổ. Máy\nđo quang phổ được điều chỉnh sao cho độ hấp thụ đo được ở bước sóng 560 nm đối với Dung dịch\nA ở 37°C là 0,00.\nDung dịch trắng là dung dịch chứa ít hoặc không chứa chất cần phân tích, thường được sử dụng để hiệu chuẩn các dụng cụ như máy quang phổ. → Dung dịch A ở 37°C có độ hấp thụ là 0,00 nên dung dịch A là tiêu chuẩn để đo độ hấp thụ của dung dịch khác.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 1 đến 7:\nCeruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng Cu2+ thì mỗi\nphân tử ceruloplasmin sẽ liên kết với Cu2+. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng\ndư trong máu vì chúng có thể liên kết và loại bỏ Cu2+ khỏi ceruloplasmin. Ceruloplasmin hấp thụ\nmạnh ánh sáng ở bước sóng 560 nm khi liên kết với Cu2+, nhưng không hấp thụ ánh sáng khi không\ncó liên kết với Cu2+. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ (thiết bị đo độ hấp\nthụ ánh sáng của dung dịch) để nghiên cứu quá trình loại bỏ Cu2+ khỏi ceruloplasmin bằng chất thải\nsắt đồng.\nThí nghiệm 1\nMột số dung dịch (Dung dịch A-G) được tạo ra với nồng độ ceruloplasmin ban đầu là 1 M (mol trên\nlít), và ban đầu các dung dịch ceruloplasmin chưa liên kết với Cu2+. Sau đó, các dung dịch\nceruloplasmin được liên kết với Cu2+ có nồng độ khác nhau và được ủ ở 37°C trong 60 phút. Để đo\nđộ hấp thụ của các dung dịch, đặt ống nghiệm chứa dung dịch A vào máy quang phổ. Máy đo quang\nphổ được điều chỉnh sao cho độ hấp thụ đo được ở bước sóng 560 nm của dung dịch A ở 37°C là\n0,00. Sau đó, đo độ hấp thụ ở bước sóng 560 nm của các dung dịch từ B đến G ở 37°C (xem Bảng\n1).\nBảng 1\nDung dịch Nồng độ Cu2+ ban đầu Độ hấp thụ\nA\n0\n0\nB\n0,25\n0,25\nC\n0,50\n0,45\nD\n0,75\n0,56\nE\n1,00\n0,60\nF\n1,25\n0,60\nG\n1,50\n0,61\nThí nghiệm 2\nCó 4 thí nghiệm và đối với mỗi thí nghiệm cho 0,1 ml dung dịch chứa 100 milimol của 1 trong 4\nchất thải sắt đồng được thêm vào 1 ml dung dịch F. Độ hấp thụ ở bước sóng 560 nm của mỗi hỗn\nhợp dung dịch được theo dõi ở 37°C trong 60 phút tiếp theo (xem Hình 1). Biết rằng các phép đo\nđược thực hiện theo từng bước 5 phút trong 60 phút.\nThí nghiệm 3\nLặp lại thí nghiệm 2 hai lần sử dụng mẫu thử TTM, một lần ở nhiệt độ 20°C và một lần ở nhiệt độ\n35°C (xem Hình 2).",
-    "question": "Một dung dịch được gọi là dung dịch trắng khi nó được sử dụng để thiết lập giá trị cơ bản trên máy quang phổ, từ đó các dung dịch khác sẽ được đo. Vậy dung dịch nào sau đây được gọi là dung dịch trắng?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "Dung dịch G.",
-      "Dung dịch D.",
-      "Dung dịch B.",
-      "Dung dịch A."
-    ],
-    "answer": "D"
-  },
-  {
-    "id": 101801,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỂ 7.pdf",
-    "explanation": "Dựa vào Hình 2, ta thấy: đường biểu diễn độ hấp thụ của mẫu ở nhiệt độ 35℃ ở bên dưới đường\nbiểu diễn độ hấp thụ của mẫu ở nhiệt độ 20℃.\n→ Từ kết quả của Thí nghiệm 3 có thể kết luận: khi nhiệt độ của mẫu càng tăng thì độ hấp thụ càng\ngiảm.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 1 đến 7:\nCeruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng Cu2+ thì mỗi\nphân tử ceruloplasmin sẽ liên kết với Cu2+. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng\ndư trong máu vì chúng có thể liên kết và loại bỏ Cu2+ khỏi ceruloplasmin. Ceruloplasmin hấp thụ\nmạnh ánh sáng ở bước sóng 560 nm khi liên kết với Cu2+, nhưng không hấp thụ ánh sáng khi không\ncó liên kết với Cu2+. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ (thiết bị đo độ hấp\nthụ ánh sáng của dung dịch) để nghiên cứu quá trình loại bỏ Cu2+ khỏi ceruloplasmin bằng chất thải\nsắt đồng.\nThí nghiệm 1\nMột số dung dịch (Dung dịch A-G) được tạo ra với nồng độ ceruloplasmin ban đầu là 1 M (mol trên\nlít), và ban đầu các dung dịch ceruloplasmin chưa liên kết với Cu2+. Sau đó, các dung dịch\nceruloplasmin được liên kết với Cu2+ có nồng độ khác nhau và được ủ ở 37°C trong 60 phút. Để đo\nđộ hấp thụ của các dung dịch, đặt ống nghiệm chứa dung dịch A vào máy quang phổ. Máy đo quang\nphổ được điều chỉnh sao cho độ hấp thụ đo được ở bước sóng 560 nm của dung dịch A ở 37°C là\n0,00. Sau đó, đo độ hấp thụ ở bước sóng 560 nm của các dung dịch từ B đến G ở 37°C (xem Bảng\n1).\nBảng 1\nDung dịch Nồng độ Cu2+ ban đầu Độ hấp thụ\nA\n0\n0\nB\n0,25\n0,25\nC\n0,50\n0,45\nD\n0,75\n0,56\nE\n1,00\n0,60\nF\n1,25\n0,60\nG\n1,50\n0,61\nThí nghiệm 2\nCó 4 thí nghiệm và đối với mỗi thí nghiệm cho 0,1 ml dung dịch chứa 100 milimol của 1 trong 4\nchất thải sắt đồng được thêm vào 1 ml dung dịch F. Độ hấp thụ ở bước sóng 560 nm của mỗi hỗn\nhợp dung dịch được theo dõi ở 37°C trong 60 phút tiếp theo (xem Hình 1). Biết rằng các phép đo\nđược thực hiện theo từng bước 5 phút trong 60 phút.\nThí nghiệm 3\nLặp lại thí nghiệm 2 hai lần sử dụng mẫu thử TTM, một lần ở nhiệt độ 20°C và một lần ở nhiệt độ\n35°C (xem Hình 2).",
-    "question": "Từ kết quả của Thí nghiệm 3 có thể kết luận: khi nhiệt độ của mẫu càng tăng thì độ hấp thụ càng (1) __________.",
-    "question_type": "Dien_dap_an_ngan",
-    "answer": "giảm"
-  },
-  {
-    "id": 101802,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỂ 7.pdf",
-    "explanation": "Hình 1 cho thấy mức độ thay đổi độ hấp thụ của 4 dung dịch ở 37°C.\n+ Trên cùng đồ thị này, Dimercaprol không giảm nhanh như TETA → Loại D\nHình 2 cho thấy mức độ thay đổi độ hấp thụ của TTM ở hai nhiệt độ khác nhau: 20°C và 35°C.\n+ So sánh một số điểm, thấy rằng đường cong TTM ở 20°C gần như giống hệt với đường cong TETA ở 37°C.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 1 đến 7:\nCeruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng Cu2+ thì mỗi\nphân tử ceruloplasmin sẽ liên kết với Cu2+. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng\ndư trong máu vì chúng có thể liên kết và loại bỏ Cu2+ khỏi ceruloplasmin. Ceruloplasmin hấp thụ\nmạnh ánh sáng ở bước sóng 560 nm khi liên kết với Cu2+, nhưng không hấp thụ ánh sáng khi không\ncó liên kết với Cu2+. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ (thiết bị đo độ hấp\nthụ ánh sáng của dung dịch) để nghiên cứu quá trình loại bỏ Cu2+ khỏi ceruloplasmin bằng chất thải\nsắt đồng.\nThí nghiệm 1\nMột số dung dịch (Dung dịch A-G) được tạo ra với nồng độ ceruloplasmin ban đầu là 1 M (mol trên\nlít), và ban đầu các dung dịch ceruloplasmin chưa liên kết với Cu2+. Sau đó, các dung dịch\nceruloplasmin được liên kết với Cu2+ có nồng độ khác nhau và được ủ ở 37°C trong 60 phút. Để đo\nđộ hấp thụ của các dung dịch, đặt ống nghiệm chứa dung dịch A vào máy quang phổ. Máy đo quang\nphổ được điều chỉnh sao cho độ hấp thụ đo được ở bước sóng 560 nm của dung dịch A ở 37°C là\n0,00. Sau đó, đo độ hấp thụ ở bước sóng 560 nm của các dung dịch từ B đến G ở 37°C (xem Bảng\n1).\nBảng 1\nDung dịch Nồng độ Cu2+ ban đầu Độ hấp thụ\nA\n0\n0\nB\n0,25\n0,25\nC\n0,50\n0,45\nD\n0,75\n0,56\nE\n1,00\n0,60\nF\n1,25\n0,60\nG\n1,50\n0,61\nThí nghiệm 2\nCó 4 thí nghiệm và đối với mỗi thí nghiệm cho 0,1 ml dung dịch chứa 100 milimol của 1 trong 4\nchất thải sắt đồng được thêm vào 1 ml dung dịch F. Độ hấp thụ ở bước sóng 560 nm của mỗi hỗn\nhợp dung dịch được theo dõi ở 37°C trong 60 phút tiếp theo (xem Hình 1). Biết rằng các phép đo\nđược thực hiện theo từng bước 5 phút trong 60 phút.\nThí nghiệm 3\nLặp lại thí nghiệm 2 hai lần sử dụng mẫu thử TTM, một lần ở nhiệt độ 20°C và một lần ở nhiệt độ\n35°C (xem Hình 2).",
-    "question": "Dựa vào kết quả của Thí nghiệm 2 và 3, mức độ thay đổi độ hấp thụ trung bình trong quá trình thử nghiệm TETA gần nhất với mức độ thay đổi độ hấp thụ trung bình trong quá trình thử nghiệm với chất thải sắt đồng nào và ở nhiệt độ bao nhiêu?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "TTM ở nhiệt độ 20℃.",
-      "TTM ở nhiệt độ 35℃.",
-      "Dimercaprol ở nhiệt độ 25℃.",
-      "Dimercaprol ở nhiệt độ 37℃."
-    ],
-    "answer": "A"
-  },
-  {
-    "id": 101803,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỂ 7.pdf",
-    "explanation": "+ Ở thí nghiệm 2, dung dịch mẫu ở mỗi thí nghiệm là hỗn hợp gồm 0,1 ml dung dịch chứa 100\nmilimol của 1 trong 4 chất thải sắt đồng được thêm vào 1 ml dung dịch F.\nTrong Hình 1, dựa vào đường đồ thị của chất thải đồng sắt Dimercaprol tại thời điểm 50 phút, ta thu\nđược độ hấp thụ có giá trị 0,50.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 1 đến 7:\nCeruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng Cu2+ thì mỗi\nphân tử ceruloplasmin sẽ liên kết với Cu2+. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng\ndư trong máu vì chúng có thể liên kết và loại bỏ Cu2+ khỏi ceruloplasmin. Ceruloplasmin hấp thụ\nmạnh ánh sáng ở bước sóng 560 nm khi liên kết với Cu2+, nhưng không hấp thụ ánh sáng khi không\ncó liên kết với Cu2+. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ (thiết bị đo độ hấp\nthụ ánh sáng của dung dịch) để nghiên cứu quá trình loại bỏ Cu2+ khỏi ceruloplasmin bằng chất thải\nsắt đồng.\nThí nghiệm 1\nMột số dung dịch (Dung dịch A-G) được tạo ra với nồng độ ceruloplasmin ban đầu là 1 M (mol trên\nlít), và ban đầu các dung dịch ceruloplasmin chưa liên kết với Cu2+. Sau đó, các dung dịch\nceruloplasmin được liên kết với Cu2+ có nồng độ khác nhau và được ủ ở 37°C trong 60 phút. Để đo\nđộ hấp thụ của các dung dịch, đặt ống nghiệm chứa dung dịch A vào máy quang phổ. Máy đo quang\nphổ được điều chỉnh sao cho độ hấp thụ đo được ở bước sóng 560 nm của dung dịch A ở 37°C là\n0,00. Sau đó, đo độ hấp thụ ở bước sóng 560 nm của các dung dịch từ B đến G ở 37°C (xem Bảng\n1).\nBảng 1\nDung dịch Nồng độ Cu2+ ban đầu Độ hấp thụ\nA\n0\n0\nB\n0,25\n0,25\nC\n0,50\n0,45\nD\n0,75\n0,56\nE\n1,00\n0,60\nF\n1,25\n0,60\nG\n1,50\n0,61\nThí nghiệm 2\nCó 4 thí nghiệm và đối với mỗi thí nghiệm cho 0,1 ml dung dịch chứa 100 milimol của 1 trong 4\nchất thải sắt đồng được thêm vào 1 ml dung dịch F. Độ hấp thụ ở bước sóng 560 nm của mỗi hỗn\nhợp dung dịch được theo dõi ở 37°C trong 60 phút tiếp theo (xem Hình 1). Biết rằng các phép đo\nđược thực hiện theo từng bước 5 phút trong 60 phút.\nThí nghiệm 3\nLặp lại thí nghiệm 2 hai lần sử dụng mẫu thử TTM, một lần ở nhiệt độ 20°C và một lần ở nhiệt độ\n35°C (xem Hình 2).",
-    "question": "Nhận định sau đây là đúng hay sai? Độ hấp thụ của hỗn hợp dung dịch gồm 0,1 ml dung dịch chứa 100 milimol Dimercaprol và 1 ml dung dịch F đối với ánh sáng có bước sóng 560 nm ở 37°C được theo dõi tại thời điểm 50 phút tính từ khi bắt đầu ủ có giá trị là 0,50.",
-    "question_type": "Keo_tha",
-    "wordBank": [
-      "Đúng",
-      "Sai"
-    ],
-    "answer": "Đúng"
-  },
-  {
-    "id": 101804,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỂ 7.pdf",
-    "explanation": "Dựa vào Bảng 1, ta thấy: AD = 0,56\nDung dịch D có nồng độ dung dịch trên đơn vị thể tích là 1 mol/\nHệ số tắt phân tử của dung dịch:\n1 1 560 nm 0,56 0,56 Lmol cm 1.1 D A c − − = = =",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 1 đến 7:\nCeruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng Cu2+ thì mỗi\nphân tử ceruloplasmin sẽ liên kết với Cu2+. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng\ndư trong máu vì chúng có thể liên kết và loại bỏ Cu2+ khỏi ceruloplasmin. Ceruloplasmin hấp thụ\nmạnh ánh sáng ở bước sóng 560 nm khi liên kết với Cu2+, nhưng không hấp thụ ánh sáng khi không\ncó liên kết với Cu2+. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ (thiết bị đo độ hấp\nthụ ánh sáng của dung dịch) để nghiên cứu quá trình loại bỏ Cu2+ khỏi ceruloplasmin bằng chất thải\nsắt đồng.\nThí nghiệm 1\nMột số dung dịch (Dung dịch A-G) được tạo ra với nồng độ ceruloplasmin ban đầu là 1 M (mol trên\nlít), và ban đầu các dung dịch ceruloplasmin chưa liên kết với Cu2+. Sau đó, các dung dịch\nceruloplasmin được liên kết với Cu2+ có nồng độ khác nhau và được ủ ở 37°C trong 60 phút. Để đo\nđộ hấp thụ của các dung dịch, đặt ống nghiệm chứa dung dịch A vào máy quang phổ. Máy đo quang\nphổ được điều chỉnh sao cho độ hấp thụ đo được ở bước sóng 560 nm của dung dịch A ở 37°C là\n0,00. Sau đó, đo độ hấp thụ ở bước sóng 560 nm của các dung dịch từ B đến G ở 37°C (xem Bảng\n1).\nBảng 1\nDung dịch Nồng độ Cu2+ ban đầu Độ hấp thụ\nA\n0\n0\nB\n0,25\n0,25\nC\n0,50\n0,45\nD\n0,75\n0,56\nE\n1,00\n0,60\nF\n1,25\n0,60\nG\n1,50\n0,61\nThí nghiệm 2\nCó 4 thí nghiệm và đối với mỗi thí nghiệm cho 0,1 ml dung dịch chứa 100 milimol của 1 trong 4\nchất thải sắt đồng được thêm vào 1 ml dung dịch F. Độ hấp thụ ở bước sóng 560 nm của mỗi hỗn\nhợp dung dịch được theo dõi ở 37°C trong 60 phút tiếp theo (xem Hình 1). Biết rằng các phép đo\nđược thực hiện theo từng bước 5 phút trong 60 phút.\nThí nghiệm 3\nLặp lại thí nghiệm 2 hai lần sử dụng mẫu thử TTM, một lần ở nhiệt độ 20°C và một lần ở nhiệt độ\n35°C (xem Hình 2).",
-    "question": "Hệ số tắt phân tử, là thước đo mức độ hấp thụ quang của hóa chất tại một bước sóng ánh sáng nhất định. Hệ số hấp thụ mol được xác định bằng công thức: A c = , trong đó: A là độ hấp thụ tại một bước sóng nhất định, ɛ là hệ số tắt phân tử, là độ dày dung dịch ánh sáng truyền qua, và c là nồng độ dung dịch trên đơn vị thể tích. Giả sử trong thí nghiệm 1, dung dịch D ở 37℃ được đựng bằng cuvet khi đưa vào máy đo quang phổ có độ dày 1cm. Hệ số tắt phân tử của hỗn hợp dung dịch trên là (1) _______ Lmol−1cm−1.",
-    "question_type": "Dien_dap_an_ngan",
-    "answer": "0,56 Lmol−1cm−1"
   },
   {
     "id": 101805,
@@ -36572,21 +35764,6 @@
     "answer": "D"
   },
   {
-    "id": 101882,
-    "section": "TOAN",
-    "sourceExam": "ĐỀ 9.pdf",
-    "explanation": "Tổng số bánh đã bán của cửa hàng trong tuần là 234\n512\n220\n966 + + = . Ta có bảng tần suất: Cỡ bánh Nhỏ Vừa To Số bánh (chiếc) 234 512 220 Tần suất 24% 53% 23% Do đó, phần hình tròn biểu thị số bánh cỡ vừa chiếm hơn nửa hình tròn, các phần hình tròn biểu thị số bánh cỡ nhỏ và số bánh cỡ to xấp xỉ bằng nhau.",
-    "question": "Thống kê số bánh rán bán ra theo cỡ tại một cửa hàng bánh pizza trong một tuần, người ta thu được bảng sau: Cỡ bánh Nhỏ Vừa To Số bánh (chiếc) 234 512 220 Trong những biểu đồ hình quạt sau, biểu đồ nào thích hợp nhất để biểu diễn dữ liệu trong bảng trên?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "Hình 1.",
-      "Hình 2.",
-      "Hình 3.",
-      "Hình 4."
-    ],
-    "answer": "B"
-  },
-  {
     "id": 101883,
     "section": "DOC_HIEU",
     "sourceExam": "ĐỀ 9.pdf",
@@ -37276,78 +36453,6 @@
     "answer": "B"
   },
   {
-    "id": 101925,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 9.pdf",
-    "explanation": "Theo Hình 2, xét mẫu khí Ne, khi kích thước mẫu bằng 6.1023 nguyên tử thì λ = 1600 nm và khi\nkích thước mẫu bằng 12.1023 nguyên tử thì λ = 800 nm. Nhận thấy, khi kích thước mẫu Ne tăng gấp\nđôi thì λ giảm một nửa, tức là λ được nhân với hệ số tương ứng là 1/2.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 34 đến 40:\nĐối với các nguyên tử khí ở trạng thái chuyển động ngẫu nhiên, đường đi tự do trung bình,\nLAMDA, là khoảng cách trung bình mà một nguyên tử khí khi di chuyển va chạm với các nguyên tử\nkhí khác. Khoảng cách này phụ thuộc vào đường kính của nguyên tử khí (d), thể tích khí (V) và số\nnguyên tử khí (N). Bảng 1 liệt kê tên, kí hiệu và giá trị của d (nm) cho 4 loại khí. Hình 1 cho thấy,\nđối với mỗi chất khí, ở 293 K, λ (nm) thay đổi như thế nào với V (lít) mẫu khí có N = 6.1023 nguyên\ntử. Hình 2 cho thấy, đối với mỗi chất khí, ở 293 K, λ thay đổi như thế nào với N trong mẫu có V =\n25 lít.\nBảng 1\nChất khí Kí hiệu d (nm)\nNeon\nNe\n0,076\nArgon\nAr\n0,142\nKrypton\nKr\n0,176\nXenon\nXe\n0,216",
-    "question": "Theo Hình 2, khi nhân đôi kích thước mẫu Ne từ 6.1023 nguyên tử lên 12.1023 nguyên tử thì λ được nhân với hệ số tương ứng là 4.",
-    "question_type": "Keo_tha",
-    "wordBank": [
-      "Đúng",
-      "Sai"
-    ],
-    "answer": "Sai"
-  },
-  {
-    "id": 101926,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 9.pdf",
-    "explanation": "Theo Hình 1, khi V = 20 lít, λ của Xe xấp xỉ 175 nm và λ của Ar xấp xỉ 375 nm. Do đó, λ của Ar dài\nhơn khoảng 200 nm so với λ của Xe.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 34 đến 40:\nĐối với các nguyên tử khí ở trạng thái chuyển động ngẫu nhiên, đường đi tự do trung bình,\nLAMDA, là khoảng cách trung bình mà một nguyên tử khí khi di chuyển va chạm với các nguyên tử\nkhí khác. Khoảng cách này phụ thuộc vào đường kính của nguyên tử khí (d), thể tích khí (V) và số\nnguyên tử khí (N). Bảng 1 liệt kê tên, kí hiệu và giá trị của d (nm) cho 4 loại khí. Hình 1 cho thấy,\nđối với mỗi chất khí, ở 293 K, λ (nm) thay đổi như thế nào với V (lít) mẫu khí có N = 6.1023 nguyên\ntử. Hình 2 cho thấy, đối với mỗi chất khí, ở 293 K, λ thay đổi như thế nào với N trong mẫu có V =\n25 lít.\nBảng 1\nChất khí Kí hiệu d (nm)\nNeon\nNe\n0,076\nArgon\nAr\n0,142\nKrypton\nKr\n0,176\nXenon\nXe\n0,216",
-    "question": "Điền số thích hợp vào chỗ trống Dựa trên Hình 1, đối với các mẫu khí Xe và Ar có V = 20 lít, λ của nguyên tử Ar dài hơn λ của nguyên tử Xe (1) ____________ nm.",
-    "question_type": "Dien_dap_an_ngan",
-    "answer": "__200__ nm"
-  },
-  {
-    "id": 101927,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 9.pdf",
-    "explanation": "Theo Hình 2, khi N = 15.1023 nguyên tử, Xe có λ ngắn nhất, tiếp theo là Kr, Ar và Ne.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 34 đến 40:\nĐối với các nguyên tử khí ở trạng thái chuyển động ngẫu nhiên, đường đi tự do trung bình,\nLAMDA, là khoảng cách trung bình mà một nguyên tử khí khi di chuyển va chạm với các nguyên tử\nkhí khác. Khoảng cách này phụ thuộc vào đường kính của nguyên tử khí (d), thể tích khí (V) và số\nnguyên tử khí (N). Bảng 1 liệt kê tên, kí hiệu và giá trị của d (nm) cho 4 loại khí. Hình 1 cho thấy,\nđối với mỗi chất khí, ở 293 K, λ (nm) thay đổi như thế nào với V (lít) mẫu khí có N = 6.1023 nguyên\ntử. Hình 2 cho thấy, đối với mỗi chất khí, ở 293 K, λ thay đổi như thế nào với N trong mẫu có V =\n25 lít.\nBảng 1\nChất khí Kí hiệu d (nm)\nNeon\nNe\n0,076\nArgon\nAr\n0,142\nKrypton\nKr\n0,176\nXenon\nXe\n0,216",
-    "question": "Theo Hình 2, thứ tự các mẫu khí có λ từ ngắn nhất đến dài nhất đối với N = 15.1023 nguyên tử là",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "Ne, Ar, Kr, Xe.",
-      "Ne, Kr, Ar, Xe.",
-      "Xe, Ar, Kr, Ne.",
-      "Xe, Kr, Ar, Ne."
-    ],
-    "answer": "D"
-  },
-  {
-    "id": 101928,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 9.pdf",
-    "explanation": "Theo Hình 2, với bất kỳ λ cho trước, giá trị của d càng nhỏ thì giá trị của N càng lớn.\nKhi λ xấp xỉ 320 nm đối với Xe, có ít hơn 6.1023 nguyên tử Xe có trong mẫu. Bởi vì d của nguyên tử\nRn lớn hơn nguyên tử Xe, nên cũng có ít hơn 6.1023 nguyên tử Rn có trong mẫu.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 34 đến 40:\nĐối với các nguyên tử khí ở trạng thái chuyển động ngẫu nhiên, đường đi tự do trung bình,\nLAMDA, là khoảng cách trung bình mà một nguyên tử khí khi di chuyển va chạm với các nguyên tử\nkhí khác. Khoảng cách này phụ thuộc vào đường kính của nguyên tử khí (d), thể tích khí (V) và số\nnguyên tử khí (N). Bảng 1 liệt kê tên, kí hiệu và giá trị của d (nm) cho 4 loại khí. Hình 1 cho thấy,\nđối với mỗi chất khí, ở 293 K, λ (nm) thay đổi như thế nào với V (lít) mẫu khí có N = 6.1023 nguyên\ntử. Hình 2 cho thấy, đối với mỗi chất khí, ở 293 K, λ thay đổi như thế nào với N trong mẫu có V =\n25 lít.\nBảng 1\nChất khí Kí hiệu d (nm)\nNeon\nNe\n0,076\nArgon\nAr\n0,142\nKrypton\nKr\n0,176\nXenon\nXe\n0,216",
-    "question": "Đối với một mẫu khí radon (Rn) trong thùng chứa 25 lít ở 293 K, λ xấp xỉ 320 nm. Nếu d của nguyên tử Rn là 0,240 nm thì dựa trên Bảng 1 và Hình 2, số nguyên tử Rn trong mẫu này",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "ít hơn 6.1023.",
-      "nằm trong khoảng từ 6.1023 đến 9.1023.",
-      "nằm trong khoảng từ 9.1023 đến 12.1023.",
-      "nhiều hơn 12.1023."
-    ],
-    "answer": "A"
-  },
-  {
-    "id": 101929,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 9.pdf",
-    "explanation": "Nếu các nguyên tử có cùng tốc độ trung bình, thì mẫu có λ (khoảng cách giữa các va chạm) ngắn\nnhất sẽ có tần số va chạm cao nhất. Hình 1 cho thấy các nguyên tử Xe trong mẫu 5 lít có λ ngắn hơn\ncác nguyên tử trong mẫu 25 lít.",
-    "passage": "Đọc văn bản sau và trả lời các câu hỏi từ 34 đến 40:\nĐối với các nguyên tử khí ở trạng thái chuyển động ngẫu nhiên, đường đi tự do trung bình,\nLAMDA, là khoảng cách trung bình mà một nguyên tử khí khi di chuyển va chạm với các nguyên tử\nkhí khác. Khoảng cách này phụ thuộc vào đường kính của nguyên tử khí (d), thể tích khí (V) và số\nnguyên tử khí (N). Bảng 1 liệt kê tên, kí hiệu và giá trị của d (nm) cho 4 loại khí. Hình 1 cho thấy,\nđối với mỗi chất khí, ở 293 K, λ (nm) thay đổi như thế nào với V (lít) mẫu khí có N = 6.1023 nguyên\ntử. Hình 2 cho thấy, đối với mỗi chất khí, ở 293 K, λ thay đổi như thế nào với N trong mẫu có V =\n25 lít.\nBảng 1\nChất khí Kí hiệu d (nm)\nNeon\nNe\n0,076\nArgon\nAr\n0,142\nKrypton\nKr\n0,176\nXenon\nXe\n0,216",
-    "question": "Tần số va chạm được định nghĩa là số lần va chạm giữa các nguyên tử khí trong mỗi giây. Xem xét các mẫu 5 lít và 25 lít đối với nguyên tử Xe được trình bày trong Hình 1. Giả sử các nguyên tử Xe có cùng tốc độ trung bình trong cả hai mẫu. Mẫu nào có tần số va chạm cao hơn?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "Mẫu 5 lít. Các nguyên tử Xe trong mẫu 5 lít di chuyển với khoảng cách trung bình ngắn hơn giữa các lần va chạm và do đó va chạm xảy ra thường xuyên hơn.",
-      "Mẫu 5 lít. Các nguyên tử Xe trong mẫu 5 lít di chuyển với khoảng cách trung bình dài hơn giữa các lần va chạm và do đó va chạm thường xuyên hơn.",
-      "Mẫu 25 lít. Các nguyên tử Xe trong mẫu 25 lít di chuyển với khoảng cách trung bình ngắn hơn giữa các lần va chạm và do đó va chạm thường xuyên hơn.",
-      "Mẫu 25 lít. Các nguyên tử Xe trong mẫu 25 lít di chuyển với khoảng cách trung bình dài hơn giữa các lần va chạm và do đó va chạm thường xuyên hơn."
-    ],
-    "answer": "A"
-  },
-  {
     "id": 101931,
     "section": "TOAN",
     "sourceExam": "ĐỀ 10.pdf",
@@ -37682,22 +36787,6 @@
     "answer": "D"
   },
   {
-    "id": 101955,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 10.pdf",
-    "explanation": "Từ bảng 1 ta có: bóng R1 = 480Ω cắm vào điện áp 120V thì năng lượng tiêu thụ trong mỗi giờ là\n108kJ\n=> trong 4h thì năng lượng tiêu thụ là: A = 108.6 = 648 (kJ)",
-    "passage": "Đọc thông tin sau đây và trả lời các câu hỏi từ câu 1 - 7:\nMột con lắc lò xo có độ cứng k được mô tả như trong hình vẽ. Ban đầu, vật nặng khối lượng M nằm\nở điểm Q. Từ Q kéo vật đến P rồi thả nhé. Quá trình dao động được mô tả như sau:\nTần số f là số lần vật hoàn thành 1 chu kì, v là tốc độ trung bình của vật trong một chu kì.\nGiáo viên yêu cầu 3 học sinh dự đoán mối liên hệ và ảnh hưởng của k,M và A để cho tần số lớn nhất\nHọc sinh 1:\nKhi k tăng thì v giảm vì lò xo cứng hơn chuyển động kém tự do hơn. Do đó, f giảm vì vật mất nhiều\nthời gian hơn để hoàn thành mỗi chu kỳ.\nKhi M tăng thì v giảm nên f cũng giảm.\nKhi A tăng, v tăng, vì quãng đường mà vật di chuyển trong một chu kỳ hoàn chỉnh cũng tăng. Do\nđó, f cũng tăng.\nGiá trị f cao nhất sẽ được tạo ra khi mỗi k và M có giá trị nhỏ nhất và A có giá trị lớn nhất.\nHọc sinh 2:\nKhi k tăng thì v tăng, vì lực do lò xo tác dụng lên vật cũng tăng, làm cho vật có gia tốc trung bình\nlớn hơn và do đó v lớn hơn. Khi v tăng thì f tăng.\nKhi M tăng, v và f tăng, vì trong quá trình lò xo dao động, động lượng của vật cho tốc độ trung bình\ncủa nó không giảm.\nKhi A tăng, lực do lò xo tác dụng lên vật cũng tăng nên v , f và gia tốc trung bình tăng.\nGiá trị f cao nhất sẽ được tạo ra khi mỗi k , M và A có giá trị lớn nhất.\nHọc sinh 3:\nKhi k tăng, thế năng dự trữ trong lò xo ngay trước khi nó bung ra tăng, do đó cả v và f cũng tăng.\nKhi M tăng, gia tốc trung bình của vật giảm, và do đó cả v và f đều giảm.\nKhi A tăng, cả gia tốc trung bình của vật và v đều tăng, nhưng tổng quãng đường mà khối đó phải đi\ncũng tăng theo. Do đó, f vẫn giữ nguyên.\nGiá trị f cao nhất sẽ được tạo ra khi k có giá trị lớn nhất và M có giá trị nhỏ nhất.",
-    "question": "Bóng đèn 480Ω được lắp vào điện áp 120V. Khi đó năng lượng tiêu thụ trong 6h từ bóng là:",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "108kJ",
-      "120kJ",
-      "648kJ",
-      "432kJ"
-    ],
-    "answer": "C"
-  },
-  {
     "id": 101956,
     "section": "KHOA_HOC",
     "sourceExam": "ĐỀ 10.pdf",
@@ -37719,22 +36808,6 @@
     ]
   },
   {
-    "id": 101957,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 10.pdf",
-    "explanation": "Trong Bảng 1, một mạch cơ bản với một bóng đèn 240Ω có công suất đầu ra là 60 W khi nối với\nnguồn điện 120 V. Theo Bảng 9.4, khi các bóng đèn giống hệt nhau được mắc song song ở điện áp\n120 V, chúng cũng tạo ra 60 W. Theo đoạn văn, công suất là lượng năng lượng được truyền đi trong\nmỗi giây. => năng lượng tạo ra mỗi giây qua bóng đèn là như nhau",
-    "passage": "Đọc thông tin sau đây và trả lời các câu hỏi từ câu 1 - 7:\nMột con lắc lò xo có độ cứng k được mô tả như trong hình vẽ. Ban đầu, vật nặng khối lượng M nằm\nở điểm Q. Từ Q kéo vật đến P rồi thả nhé. Quá trình dao động được mô tả như sau:\nTần số f là số lần vật hoàn thành 1 chu kì, v là tốc độ trung bình của vật trong một chu kì.\nGiáo viên yêu cầu 3 học sinh dự đoán mối liên hệ và ảnh hưởng của k,M và A để cho tần số lớn nhất\nHọc sinh 1:\nKhi k tăng thì v giảm vì lò xo cứng hơn chuyển động kém tự do hơn. Do đó, f giảm vì vật mất nhiều\nthời gian hơn để hoàn thành mỗi chu kỳ.\nKhi M tăng thì v giảm nên f cũng giảm.\nKhi A tăng, v tăng, vì quãng đường mà vật di chuyển trong một chu kỳ hoàn chỉnh cũng tăng. Do\nđó, f cũng tăng.\nGiá trị f cao nhất sẽ được tạo ra khi mỗi k và M có giá trị nhỏ nhất và A có giá trị lớn nhất.\nHọc sinh 2:\nKhi k tăng thì v tăng, vì lực do lò xo tác dụng lên vật cũng tăng, làm cho vật có gia tốc trung bình\nlớn hơn và do đó v lớn hơn. Khi v tăng thì f tăng.\nKhi M tăng, v và f tăng, vì trong quá trình lò xo dao động, động lượng của vật cho tốc độ trung bình\ncủa nó không giảm.\nKhi A tăng, lực do lò xo tác dụng lên vật cũng tăng nên v , f và gia tốc trung bình tăng.\nGiá trị f cao nhất sẽ được tạo ra khi mỗi k , M và A có giá trị lớn nhất.\nHọc sinh 3:\nKhi k tăng, thế năng dự trữ trong lò xo ngay trước khi nó bung ra tăng, do đó cả v và f cũng tăng.\nKhi M tăng, gia tốc trung bình của vật giảm, và do đó cả v và f đều giảm.\nKhi A tăng, cả gia tốc trung bình của vật và v đều tăng, nhưng tổng quãng đường mà khối đó phải đi\ncũng tăng theo. Do đó, f vẫn giữ nguyên.\nGiá trị f cao nhất sẽ được tạo ra khi k có giá trị lớn nhất và M có giá trị nhỏ nhất.",
-    "question": "Từ bảng 1 và 2, khi thêm bóng đèn thứ 5 vào mạch song song thì mỗi bóng đèn sẽ:",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "tạo ra cùng một lượng năng lượng mỗi giây như một bóng đèn trong mạch điện cơ bản.",
-      "tạo ra nhiều năng lượng mỗi giây hơn một bóng đèn trong mạch điện cơ bản.",
-      "tạo ra ít năng lượng hơn mỗi giây so với một bóng đèn trong mạch điện cơ bản.",
-      "làm cho các bóng đèn khác sáng hơn"
-    ],
-    "answer": "A"
-  },
-  {
     "id": 101958,
     "section": "KHOA_HOC",
     "sourceExam": "ĐỀ 10.pdf",
@@ -37749,22 +36822,6 @@
       "Nucleosome"
     ],
     "answer": "D"
-  },
-  {
-    "id": 101959,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 10.pdf",
-    "explanation": "Nguyên nhân mà phân tử 3 và phân tử 4 trong bảng 1 không nhúc nhích (không có hoạt động vận\nchuyển) có thể là do nồng độ ngoài màng cao hơn trong tế bào (không có sự chênh lệch nồng độ nên\nkhông thể vận chuyển theo cơ chế thụ động) và tế bào không có nhu cầu cần phân tử này (không\nđược vận chuyển theo cơ chế chủ động).",
-    "passage": "Đọc thông tin sau đây và trả lời các câu hỏi từ câu 1 - 7:\nMột con lắc lò xo có độ cứng k được mô tả như trong hình vẽ. Ban đầu, vật nặng khối lượng M nằm\nở điểm Q. Từ Q kéo vật đến P rồi thả nhé. Quá trình dao động được mô tả như sau:\nTần số f là số lần vật hoàn thành 1 chu kì, v là tốc độ trung bình của vật trong một chu kì.\nGiáo viên yêu cầu 3 học sinh dự đoán mối liên hệ và ảnh hưởng của k,M và A để cho tần số lớn nhất\nHọc sinh 1:\nKhi k tăng thì v giảm vì lò xo cứng hơn chuyển động kém tự do hơn. Do đó, f giảm vì vật mất nhiều\nthời gian hơn để hoàn thành mỗi chu kỳ.\nKhi M tăng thì v giảm nên f cũng giảm.\nKhi A tăng, v tăng, vì quãng đường mà vật di chuyển trong một chu kỳ hoàn chỉnh cũng tăng. Do\nđó, f cũng tăng.\nGiá trị f cao nhất sẽ được tạo ra khi mỗi k và M có giá trị nhỏ nhất và A có giá trị lớn nhất.\nHọc sinh 2:\nKhi k tăng thì v tăng, vì lực do lò xo tác dụng lên vật cũng tăng, làm cho vật có gia tốc trung bình\nlớn hơn và do đó v lớn hơn. Khi v tăng thì f tăng.\nKhi M tăng, v và f tăng, vì trong quá trình lò xo dao động, động lượng của vật cho tốc độ trung bình\ncủa nó không giảm.\nKhi A tăng, lực do lò xo tác dụng lên vật cũng tăng nên v , f và gia tốc trung bình tăng.\nGiá trị f cao nhất sẽ được tạo ra khi mỗi k , M và A có giá trị lớn nhất.\nHọc sinh 3:\nKhi k tăng, thế năng dự trữ trong lò xo ngay trước khi nó bung ra tăng, do đó cả v và f cũng tăng.\nKhi M tăng, gia tốc trung bình của vật giảm, và do đó cả v và f đều giảm.\nKhi A tăng, cả gia tốc trung bình của vật và v đều tăng, nhưng tổng quãng đường mà khối đó phải đi\ncũng tăng theo. Do đó, f vẫn giữ nguyên.\nGiá trị f cao nhất sẽ được tạo ra khi k có giá trị lớn nhất và M có giá trị nhỏ nhất.",
-    "question": "Đâu có thể là nguyên nhân mà phân tử 3 và phân tử 4 trong bảng 1 không nhúc nhích (không có hoạt động vận chuyển)?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "Nồng độ ngoài màng cao hơn trong tế bào và phân tử có kích thước lớn.",
-      "Nồng độ ngoài màng cao hơn trong tế bào và phân tử không phân cực.",
-      "Nồng độ ngoài màng cao hơn trong tế bào và tế bào không có nhu cầu cần phân tử này.",
-      "Nồng độ ngoài màng cao hơn trong tế bào và tế bào đang rất cần phân tử này."
-    ],
-    "answer": "C"
   },
   {
     "id": 101960,
@@ -40333,22 +39390,6 @@
     "answer": "C"
   },
   {
-    "id": 102109,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 14.pdf",
-    "explanation": "Từ hình 2 ta thấy có cực đại ở bước sóng dài hơn 500nm.\nTừ hình 1 cho thấy ánh sáng khả kiến nằm trong khoảng từ 400−−700nm.\n⇒ Chúng ta thấy rằng nó phải là một loại ánh sáng khả kiến nào đó. Cụ thể, các bước sóng dài\nhơn 500nm một chút dường như nằm trong dải ánh sáng màu xanh lục.",
-    "passage": "Đọc thông tin sau và trả lời các câu hỏi từ câu 1 - 6:\nĐể cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt. bộ phát hiện khói. Một trong hai cách để\nthiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hoá\n(còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium( 241\n95 Am ). Biết 241\n95 Am là\nnguồn phóng xạ α, có hằng số phóng xạ là 5,081.10−11s−1 được đặt giữa hai bản kim loại kết nối với\nmột pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình sau:\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hoá. Bộ phận này\ncó cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm\nnhập vào dễ dàng.\nTrong buồng thu khói, các hạt ααphát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng\nxạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực vào ra dòng điện, chuông báo không\nkêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng\nđiện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu\nbáo động như còi và đèn.",
-    "question": "Loại ánh sáng dồi dào nhất được phát ra từ mặt trời là gì?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "Ánh sáng nhìn thấy màu đỏ.",
-      "Ánh sáng nhìn thấy màu xanh lục.",
-      "Tia cực tím.",
-      "Tia hồng ngoại."
-    ],
-    "answer": "B"
-  },
-  {
     "id": 102110,
     "section": "KHOA_HOC",
     "sourceExam": "ĐỀ 14.pdf",
@@ -40504,16 +39545,6 @@
     "answer": "62"
   },
   {
-    "id": 102120,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 14.pdf",
-    "explanation": "Bảng 1 cho thấy trong lá trà số 2 có hàm lượng catechin là cao nhất nên thu hoạch lá trà 2 sẽ cho\nhàm lượng catechin cao nhất.",
-    "passage": "Đọc thông tin sau và trả lời các câu hỏi từ câu 1 - 6:\nĐể cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt. bộ phát hiện khói. Một trong hai cách để\nthiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hoá\n(còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium( 241\n95 Am ). Biết 241\n95 Am là\nnguồn phóng xạ α, có hằng số phóng xạ là 5,081.10−11s−1 được đặt giữa hai bản kim loại kết nối với\nmột pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình sau:\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hoá. Bộ phận này\ncó cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm\nnhập vào dễ dàng.\nTrong buồng thu khói, các hạt ααphát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng\nxạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực vào ra dòng điện, chuông báo không\nkêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng\nđiện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu\nbáo động như còi và đèn.",
-    "question": "Điền số thích hợp vào chỗ trống Thu hoạch lá trà _________ sẽ có hàm lượng catechin cao nhất.",
-    "question_type": "Dien_dap_an_ngan",
-    "answer": "2"
-  },
-  {
     "id": 102121,
     "section": "KHOA_HOC",
     "sourceExam": "ĐỀ 14.pdf",
@@ -40538,48 +39569,6 @@
     "question": "Điền số thích hợp vào chỗ trống Một ấm trà xanh có dung tích là 300 mL thì lượng flavonoid nhiều nhất có thể có trong ấm trà là ________ ml.",
     "question_type": "Dien_dap_an_ngan",
     "answer": "5805"
-  },
-  {
-    "id": 102123,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 14.pdf",
-    "explanation": "Thí nghiệm để xác định các tính chất trên của các mẫu từ A - H được thực hiện ở nhiệt độ là 20oC.\nĐiều này được nhắc đến trong dòng lưu ý.",
-    "passage": "Đọc thông tin sau và trả lời các câu hỏi từ câu 1 - 6:\nĐể cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt. bộ phát hiện khói. Một trong hai cách để\nthiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hoá\n(còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium( 241\n95 Am ). Biết 241\n95 Am là\nnguồn phóng xạ α, có hằng số phóng xạ là 5,081.10−11s−1 được đặt giữa hai bản kim loại kết nối với\nmột pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình sau:\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hoá. Bộ phận này\ncó cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm\nnhập vào dễ dàng.\nTrong buồng thu khói, các hạt ααphát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng\nxạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực vào ra dòng điện, chuông báo không\nkêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng\nđiện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu\nbáo động như còi và đèn.",
-    "question": "Điền số thích hợp vào chỗ trống Các số liệu về khối lượng, thể tích và khối lượng riêng của mẫu A – H trong Bảng 1 được xác định tại nhiệt độ là _________ oC.",
-    "question_type": "Dien_dap_an_ngan",
-    "answer": "20"
-  },
-  {
-    "id": 102124,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 14.pdf",
-    "explanation": "Dựa vào bảng 1, mẫu B và C có 1 tính chất giống nhau",
-    "passage": "Đọc thông tin sau và trả lời các câu hỏi từ câu 1 - 6:\nĐể cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt. bộ phát hiện khói. Một trong hai cách để\nthiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hoá\n(còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium( 241\n95 Am ). Biết 241\n95 Am là\nnguồn phóng xạ α, có hằng số phóng xạ là 5,081.10−11s−1 được đặt giữa hai bản kim loại kết nối với\nmột pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình sau:\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hoá. Bộ phận này\ncó cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm\nnhập vào dễ dàng.\nTrong buồng thu khói, các hạt ααphát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng\nxạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực vào ra dòng điện, chuông báo không\nkêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng\nđiện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu\nbáo động như còi và đèn.",
-    "question": "Dựa vào bảng 1, mẫu B và C có bao nhiêu tính chất giống nhau?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "1.",
-      "2 .",
-      "2 .",
-      "4 ."
-    ],
-    "answer": "A"
-  },
-  {
-    "id": 102125,
-    "section": "KHOA_HOC",
-    "sourceExam": "ĐỀ 14.pdf",
-    "explanation": "Theo bảng 1, có mẫu C và D có cả 5 tính chất giống nhau nên theo quan điểm của học sinh 1 thì 5\nmẫu này sẽ cùng một chất.",
-    "passage": "Đọc thông tin sau và trả lời các câu hỏi từ câu 1 - 6:\nĐể cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt. bộ phát hiện khói. Một trong hai cách để\nthiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hoá\n(còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium( 241\n95 Am ). Biết 241\n95 Am là\nnguồn phóng xạ α, có hằng số phóng xạ là 5,081.10−11s−1 được đặt giữa hai bản kim loại kết nối với\nmột pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình sau:\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hoá. Bộ phận này\ncó cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm\nnhập vào dễ dàng.\nTrong buồng thu khói, các hạt ααphát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng\nxạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực vào ra dòng điện, chuông báo không\nkêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng\nđiện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu\nbáo động như còi và đèn.",
-    "question": "Dựa theo ý kiến của học sinh 1, hai mẫu nào sau đây được tạo thành từ cùng một chất?",
-    "question_type": "Trac_nghiem_1_dap_an",
-    "options": [
-      "mẫu A và B.",
-      "Mẫu B và C.",
-      "Mẫu C và D.",
-      "Mẫu D và E."
-    ],
-    "answer": "C"
   },
   {
     "id": 102126,

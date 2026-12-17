@@ -29,6 +29,7 @@ import type {
   UserAnswerValue,
   ViolationLogEntry,
 } from '../types/exam';
+import { isInternalPassageCode } from '../lib/tsaMathBank';
 import {
   isFullScreenMathOrStandalone,
   resolveExamSections,
@@ -891,7 +892,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                     <FileText className="w-3 h-3" aria-hidden="true" />
                     Ngữ liệu &amp; Hình ảnh
                   </div>
-                  {currentPassage?.title && (
+                  {currentPassage?.title && !isInternalPassageCode(currentPassage.title) && (
                     <h2 className="text-lg font-semibold text-[#2a161b] dark:text-white mb-4 pb-3 border-b border-[var(--line)]">
                       <MathText text={currentPassage.title} />
                     </h2>

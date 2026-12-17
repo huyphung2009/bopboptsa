@@ -290,6 +290,12 @@ const WATERMARK_RES: RegExp[] = [
   /[\[(]\s*[DB]edu\s*[-–—]\s*TSA\s*\d*\s*[\])]/gi,
 ];
 
+export function isInternalPassageCode(title?: string | null): boolean {
+  const t = (title ?? '').trim();
+  if (!t) return true;
+  return /^[A-Z0-9_-]{3,}$/.test(t);
+}
+
 export function stripQuestionDisplayTags(text: string): string {
   return text
     .replace(/^\s*\[ID:\s*\d+\]\s*/gi, '')
@@ -882,7 +888,7 @@ export function convertMatrixResultToExam(result: MatrixExamResult, title?: stri
           passageSeen.add(passageId);
           passages.push({
             id: passageId,
-            title: bq.group_title || bq.group_id,
+            title: isInternalPassageCode(bq.group_title) ? '' : (bq.group_title || ''),
             section: def.title,
             sectionId: def.id,
             content: bq.group_content,

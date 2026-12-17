@@ -135,6 +135,24 @@ def clean_question(q: dict) -> dict:
             "yếu tố quy định mức phản ứng của cơ thể là kiểu gen của cơ thể. Chọn C."
         )
 
+    if q.get("id") in {101460, 101461, 101462, 101463}:
+        q["images"] = ["/diagrams/101460.svg"]
+        q["image_url"] = "/diagrams/101460.svg"
+        q["passage"] = (
+            "Thuốc thử iot kali iodua (IKI) có thể được sử dụng để phát hiện sự có mặt của tinh bột trong dung dịch. "
+            "IKI thường có màu vàng nhạt; khi có mặt tinh bột, nó chuyển sang màu xanh đậm. Do đó, IKI có thể được sử dụng "
+            "để kiểm tra sự hiện diện và hoạt động của enzyme amylase, enzyme này phá vỡ tinh bột thành maltose "
+            "(maltose không ảnh hưởng đến màu của IKI). Sử dụng cùng một nồng độ enzyme, thời gian cho màu xanh lam biến mất "
+            "càng lâu thì hoạt tính amylase càng giảm.\n"
+            "Amylase thường có ở động vật có xương sống ở hai dạng hoạt động trong các bộ phận khác nhau của đường tiêu hóa. "
+            "Amylase nước bọt được tuyến nước bọt tiết ra và phân hủy tinh bột trong miệng, có độ pH hơi acid. "
+            "Pancreatic amylase được sản xuất bởi tuyến tụy và được giải phóng vào ruột non, nơi nó cũng tương tự phá vỡ các phân tử tinh bột còn lại thành maltose.\n"
+            "Đồ thị sau cho thấy kết quả của một thí nghiệm được thiết kế để kiểm tra hoạt động của một dạng amylase ở các độ pH và nhiệt độ khác nhau."
+        )
+
+    if isinstance(q.get("group_title"), str) and re.match(r"^[A-Z0-9_-]{3,}$", q["group_title"].strip()):
+        q["group_title"] = ""
+
     if q.get("id") == 100447:
         q["images"] = ["/diagrams/100447.svg"]
         q["image_url"] = "/diagrams/100447.svg"

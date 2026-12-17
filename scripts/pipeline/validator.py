@@ -48,7 +48,8 @@ MATH_OR_NUM_ANSWER_RE = re.compile(r"[0-9$\\+\-*/^=()\[\]π]|^(?:[ABCD]|Đúng|S
 OPT_PREFIX_RE = re.compile(r"^[A-D]\.\s*")
 EXTRA_WS_RE = re.compile(r"[ \t]{2,}")
 MISSING_REF_RE = re.compile(
-    r"(Bảng\s+[23]|Hình\s+[23]|thí\s+nghiệm\s+2|3\s+thí\s+nghiệm|đoạn\s*\[|bài\s+đọc)",
+    r"(Đồ\s+thị\s+sau|đồ\s+thị\s+bên|hình\s+vẽ\s+sau|bảng\s+sau|sơ\s+đồ\s+sau|Quan\s+sát\s+đồ\s+thị|"
+    r"Bảng\s+\d+|Hình\s+\d+|thí\s+nghiệm\s+2|3\s+thí\s+nghiệm|đoạn\s*\[|bài\s+đọc)",
     re.IGNORECASE,
 )
 LEAKED_PASSAGE_IN_EXPL_RE = re.compile(
@@ -182,15 +183,14 @@ def validate_question(q: dict[str, Any]) -> list[str]:
         errors.append("unneeded_toan_image_without_keyword")
 
     expl = (q.get("explanation") or q.get("solution") or "").strip()
-    m_ref = MISSING_REF_RE.search(f"{stem} {expl}")
-    if m_ref:
+    has_table = ("|" in passage and "---" in passage) or "<table" in passage.lower()
+    m_ref = MISSING_REF_RE.search(f"{passage} {stem} {expl}")
+    if m_ref and not imgs and not has_table:
         ref = m_ref.group(1).lower()
-        if not passage and not imgs:
-            errors.append("missing_referenced_context_or_figure")
-        elif ref.startswith(("đoạn", "bài đọc")) and not passage:
+        if ref.startswith(("đoạn", "bài đọc")) and not passage:
             errors.append("missing_referenced_passage")
-        elif ref.startswith(("bảng 2", "bảng 3", "thí nghiệm 2", "3 thí nghiệm")) and ref not in passage.lower() and not imgs:
-            errors.append("missing_referenced_table_or_experiment")
+        elif not ref.startswith(("đoạn", "bài đọc")):
+            errors.append("missing_referenced_chart_or_table")
 
     # Reject flat horizontal banner images (width/height > 3.2) if PIL is available
     if imgs:
