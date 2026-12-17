@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="440" height="290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <pattern id="hatch-blue" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#3b82f6" stroke-width="1.5" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="hatch-green" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#15803d" stroke-width="2" stroke-opacity="0.65"/>
+    </pattern>
+    <pattern id="hatch-orange" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#c2410c" stroke-width="1.8" stroke-opacity="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="440" height="290" rx="16" fill="#ffffff"/>
+
+  <!-- Edges: AB, AC, BC, CD, AD -->
+  <line x1="220" y1="54" x2="78" y2="145" stroke="#334155" stroke-width="2"/>
+  <line x1="220" y1="54" x2="210" y2="236" stroke="#334155" stroke-width="2"/>
+  <line x1="220" y1="54" x2="362" y2="135" stroke="#334155" stroke-width="2"/>
+  <line x1="78" y1="145" x2="210" y2="236" stroke="#334155" stroke-width="2"/>
+  <line x1="210" y1="236" x2="362" y2="135" stroke="#334155" stroke-width="2"/>
+  <!-- Nodes -->
+  <circle cx="220" cy="54" r="20" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+  <circle cx="78" cy="145" r="20" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="210" cy="236" r="20" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <circle cx="362" cy="135" r="20" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <!-- Labels -->
+  <text x="220" y="28" text-anchor="middle" font-size="18" font-style="italic" font-weight="700" fill="#0f172a">B</text>
+  <text x="45" y="151" text-anchor="middle" font-size="18" font-style="italic" font-weight="700" fill="#0f172a">C</text>
+  <text x="176" y="242" text-anchor="middle" font-size="18" font-style="italic" font-weight="700" fill="#0f172a">A</text>
+  <text x="396" y="141" text-anchor="middle" font-size="18" font-style="italic" font-weight="700" fill="#0f172a">D</text>
+
+</svg>

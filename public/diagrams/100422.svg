@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" width="440" height="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <pattern id="hatch-blue" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#3b82f6" stroke-width="1.5" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="hatch-green" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#15803d" stroke-width="2" stroke-opacity="0.65"/>
+    </pattern>
+    <pattern id="hatch-orange" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#c2410c" stroke-width="1.8" stroke-opacity="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="440" height="320" rx="16" fill="#ffffff"/>
+
+  <!-- Inclined base support plane -->
+  <line x1="125" y1="255" x2="345" y2="255" stroke="#334155" stroke-width="1.8"/>
+  <line x1="345" y1="255" x2="395" y2="195" stroke="#334155" stroke-width="1.8"/>
+  <line x1="395" y1="195" x2="335" y2="195" stroke="#334155" stroke-width="1.6"/>
+  <!-- Hidden edges -->
+  <line x1="125" y1="255" x2="178" y2="195" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <line x1="178" y1="195" x2="345" y2="195" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <line x1="178" y1="195" x2="122" y2="75" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <!-- Visible prism -->
+  <polygon points="125,255 295,222 242,102 72,135" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="72,135 242,102 295,42 122,75" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="295" y1="222" x2="348" y2="162" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="348" y1="162" x2="295" y2="42" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Labels -->
+  <text x="122" y="278" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">A</text>
+  <text x="176" y="216" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">B</text>
+  <text x="355" y="168" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">C</text>
+  <text x="302" y="242" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">D</text>
+  <text x="48" y="138" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">A'</text>
+  <text x="102" y="72" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">B'</text>
+  <text x="302" y="38" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">C'</text>
+  <text x="234" y="92" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">D'</text>
+
+</svg>

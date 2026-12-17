@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 340" width="380" height="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <pattern id="hatch-blue" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#3b82f6" stroke-width="1.5" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="hatch-green" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#15803d" stroke-width="2" stroke-opacity="0.65"/>
+    </pattern>
+    <pattern id="hatch-orange" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#c2410c" stroke-width="1.8" stroke-opacity="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="380" height="340" rx="16" fill="#ffffff"/>
+
+  <line x1="40" y1="130" x2="352" y2="130" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="95" y1="315" x2="95" y2="24" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <!-- Green region (0<=x<=1, between g(x) and Ox) -->
+  <path d="M 95 55 Q 112 108 145 130 L 95 130 Z" fill="#16a34a" fill-opacity="0.22" stroke="none"/>
+  <!-- Orange region (0<=x<=1, between f(x) and Ox) -->
+  <path d="M 95 290 Q 118 195 145 130 L 95 130 Z" fill="#ea580c" fill-opacity="0.22" stroke="none"/>
+  <!-- Quadratic g(x) -->
+  <path d="M 88 28 Q 115 118, 145 130 Q 178 140, 210 26" fill="none" stroke="#475569" stroke-width="1.9"/>
+  <!-- Cubic f(x) -->
+  <path d="M 95 290 C 118 195, 148 102, 182 102 C 208 102, 224 130, 248 130 C 272 130, 292 98, 308 58" fill="none" stroke="#334155" stroke-width="2"/>
+  <circle cx="95" cy="55" r="3.5" fill="#0f172a"/>
+  <circle cx="95" cy="130" r="3.5" fill="#0f172a"/>
+  <circle cx="95" cy="290" r="3.5" fill="#0f172a"/>
+  <circle cx="145" cy="130" r="3.5" fill="#0f172a"/>
+  <circle cx="248" cy="130" r="3.5" fill="#0f172a"/>
+  <text x="74" y="62" font-size="17" font-weight="600" fill="#0f172a">2</text>
+  <text x="60" y="294" font-size="17" font-weight="600" fill="#0f172a">−3</text>
+  <text x="102" y="150" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">O</text>
+  <text x="142" y="120" font-size="17" font-weight="600" fill="#0f172a">1</text>
+  <text x="248" y="152" text-anchor="middle" font-size="17" font-weight="600" fill="#0f172a">3</text>
+  <text x="342" y="120" font-size="18" font-style="italic" font-weight="600" fill="#0f172a">x</text>
+  <text x="106" y="38" font-size="18" font-style="italic" font-weight="600" fill="#0f172a">y</text>
+
+</svg>

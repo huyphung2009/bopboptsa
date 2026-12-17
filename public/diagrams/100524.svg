@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <pattern id="hatch-blue" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#3b82f6" stroke-width="1.5" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="hatch-green" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#15803d" stroke-width="2" stroke-opacity="0.65"/>
+    </pattern>
+    <pattern id="hatch-orange" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#c2410c" stroke-width="1.8" stroke-opacity="0.65"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="360" rx="16" fill="#ffffff"/>
+
+  <line x1="35" y1="175" x2="368" y2="175" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="205" y1="335" x2="205" y2="26" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M 62 325 C 88 70, 128 18, 205 175 C 265 298, 298 310, 336 142" fill="none" stroke="#3b82f6" stroke-width="2.4"/>
+  <circle cx="92" cy="175" r="4" fill="#dc2626"/>
+  <circle cx="205" cy="175" r="4" fill="#dc2626"/>
+  <circle cx="328" cy="175" r="4" fill="#dc2626"/>
+  <text x="74" y="165" font-size="18" font-style="italic" font-weight="600" fill="#0f172a">a</text>
+  <text x="212" y="166" font-size="18" font-style="italic" font-weight="600" fill="#0f172a">O</text>
+  <text x="310" y="165" font-size="18" font-style="italic" font-weight="600" fill="#0f172a">b</text>
+  <text x="366" y="195" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">x</text>
+  <text x="215" y="42" font-size="17" font-style="italic" font-weight="600" fill="#0f172a">y</text>
+
+</svg>

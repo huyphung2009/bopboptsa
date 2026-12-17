@@ -391,7 +391,111 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     };
 
     const cleanPrompt = stripQuestionDisplayTags(question.prompt);
+    const isTrueFalseBank =
+      wordBank.length === 2 &&
+      new Set(wordBank.map((w) => w.trim().toLowerCase())).has('đúng') &&
+      new Set(wordBank.map((w) => w.trim().toLowerCase())).has('sai');
+
     const hasTokenBlanks = /\[\[[a-zA-Z0-9_-]+\]\]/.test(cleanPrompt);
+    const hasUnderscores = /_{3,}/.test(cleanPrompt);
+
+    if (isTrueFalseBank) {
+      const tfParts = hasTokenBlanks
+        ? cleanPrompt.split(/(\[\[[a-zA-Z0-9_-]+\]\])/g)
+        : hasUnderscores
+          ? cleanPrompt.split(/(_{3,})/g)
+          : [cleanPrompt];
+      let tfIdx = 0;
+
+      const renderTfPair = (blankId: string, key: React.Key) => {
+        const blankDef = blanks.find((b) => b.id === blankId);
+        const chosen = userMap[blankId];
+        const isCorrect =
+          readOnly && blankDef && chosen?.trim().toLowerCase() === blankDef.correctWord.trim().toLowerCase();
+
+        return (
+          <span
+            key={key}
+            role="radiogroup"
+            aria-label={`Chọn Đúng hoặc Sai (${blankId})`}
+            className="inline-flex items-center gap-1.5 mx-1.5 align-middle"
+          >
+            {(['Đúng', 'Sai'] as const).map((optLabel) => {
+              const isSelected = chosen === optLabel;
+              const isExpected = blankDef?.correctWord.trim() === optLabel;
+              return (
+                <button
+                  key={optLabel}
+                  type="button"
+                  role="radio"
+                  aria-checked={isSelected}
+                  disabled={readOnly}
+                  onClick={() => setBlankWord(blankId, optLabel)}
+                  className={`px-3 py-1 rounded-full text-xs font-semibold border transition-colors focus-visible:ring-2 focus-visible:ring-crimson ${
+                    readOnly ? '' : 'cursor-pointer'
+                  } ${
+                    readOnly
+                      ? isExpected
+                        ? 'bg-emerald-600 text-white border-emerald-600'
+                        : isSelected
+                          ? 'bg-rose-600 text-white border-rose-600'
+                          : 'bg-white dark:bg-[#190c11] text-[#876870] border-[var(--line)] opacity-65'
+                      : isSelected
+                        ? optLabel === 'Đúng'
+                          ? 'bg-crimson text-white border-crimson shadow-xs'
+                          : 'bg-wine dark:bg-[#dc263e]/40 text-white border-wine dark:border-[#ef6c7e] shadow-xs'
+                        : 'bg-white dark:bg-[#190c11] text-[#5e4249] dark:text-[#ebc9cf] border-[var(--line)] hover:border-crimson/60'
+                  }`}
+                >
+                  {optLabel}
+                </button>
+              );
+            })}
+            {readOnly && !isCorrect && blankDef && (
+              <span className="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+                (Đáp án: {blankDef.correctWord})
+              </span>
+            )}
+          </span>
+        );
+      };
+
+      const hasInlineSlots = hasTokenBlanks || hasUnderscores;
+      const fallbackBlankId = blanks[0]?.id ?? 'blank_1';
+
+      return (
+        <div className="space-y-4">
+          <div className="rounded-2xl bg-[#fff6f7]/85 dark:bg-[#1d0f15]/80 border border-[var(--line)] p-4 sm:p-5 text-[15px] leading-8 text-[#2a161b] dark:text-[#fff2f4]">
+            {hasInlineSlots ? (
+              tfParts.map((part, idx) => {
+                let blankId: string | null = null;
+                if (hasTokenBlanks) {
+                  const match = part.match(/^\[\[([a-zA-Z0-9_-]+)\]\]$/);
+                  if (match) blankId = match[1];
+                } else if (/^_{3,}$/.test(part)) {
+                  blankId = blanks[tfIdx]?.id ?? `blank_${tfIdx + 1}`;
+                  tfIdx += 1;
+                }
+                if (!blankId) return <MathText key={idx} text={part} />;
+                return renderTfPair(blankId, idx);
+              })
+            ) : (
+              <MathText text={cleanPrompt} />
+            )}
+          </div>
+          {!hasInlineSlots && (
+            <div className="flex items-center gap-2">
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3]">
+                Chọn đáp án:
+              </span>
+              {renderTfPair(fallbackBlankId, 'fallback')}
+            </div>
+          )}
+          {!hideImages && <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />}
+        </div>
+      );
+    }
+
     const parts = hasTokenBlanks
       ? cleanPrompt.split(/(\[\[[a-zA-Z0-9_-]+\]\])/g)
       : cleanPrompt.split(/(_{3,})/g);
