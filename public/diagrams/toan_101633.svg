@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300">
+  <rect width="560" height="300" fill="#ffffff"/>
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#334155" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <!-- Coordinate scale: origin C at (350, 240), 1 cm = 25px -->
+  <!-- Semicircle DmE: center I(-4,0)=(250,240), R=8cm=200px => D(50,240) to E(450,240) -->
+  <!-- Semicircle InE: center C(0,0)=(350,240), r=4cm=100px => I(250,240) to E(450,240) -->
+  <!-- Rectangle ABCD: y=4cm=100px => top y=140. A(-12,4)=(50,140), B(0,4)=(350,140), C(350,240), D(50,240) -->
+  <!-- F is on DmE at x=0 => y=sqrt(64-16)=4*sqrt(3)~6.928cm => 173.2px above 240 => y=66.8 -->
+  <!-- Shaded region S1: x from -12 to -4-4sqrt(3)? Wait: x=-12 is D(50), curve DmE at y=140 is x=-4-4sqrt(3) ~ -10.928 => px 76.8 -->
+  <path d="M 50 140 L 76.8 140 A 200 200 0 0 0 50 240 Z" fill="#0f172a"/>
+  <!-- Hatched region S2: x from 0 (350) to 4 (450), between upper arc DmE (350,66.8)->(450,240) and lower arc InE (350,140)->(450,240) -->
+  <path d="M 350 66.8 A 200 200 0 0 1 450 240 A 100 100 0 0 0 350 140 Z" fill="url(#hatch)" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Base line DE -->
+  <line x1="40" y1="240" x2="465" y2="240" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Semicircle DmE -->
+  <path d="M 50 240 A 200 200 0 0 1 450 240" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Semicircle InE -->
+  <path d="M 250 240 A 100 100 0 0 1 450 240" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Rectangle ABCD -->
+  <polyline points="50,240 50,140 350,140" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="350" y1="66.8" x2="350" y2="240" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <!-- Labels -->
+  <g font-family="Georgia, serif" font-size="15" font-style="italic" fill="#0f172a">
+    <text x="45" y="260">D</text>
+    <text x="245" y="260">I</text>
+    <text x="345" y="260">C</text>
+    <text x="448" y="260">E</text>
+    <text x="40" y="132">A</text>
+    <text x="332" y="135">B</text>
+    <text x="352" y="58">F</text>
+    <text x="170" y="65">m</text>
+    <text x="405" y="165">n</text>
+  </g>
+  <!-- Dimension 4cm -->
+  <line x1="250" y1="272" x2="350" y2="272" stroke="#475569" stroke-width="1.2"/>
+  <line x1="250" y1="267" x2="250" y2="277" stroke="#475569" stroke-width="1.2"/>
+  <line x1="350" y1="267" x2="350" y2="277" stroke="#475569" stroke-width="1.2"/>
+  <text x="300" y="288" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#334155">4 cm</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240" width="540" height="240">
+  <rect width="540" height="240" fill="#ffffff"/>
+  <!-- Triangle ABC: A(160, 40), B(40, 190), C(280, 190) -->
+  <polygon points="160,40 40,190 280,190" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Inscribed rectangle MNPQ: M(100, 115), N(220, 115), P(220, 190), Q(100, 190) -->
+  <rect x="100" y="115" width="120" height="75" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.8"/>
+  <g font-family="Georgia, serif" font-size="16" font-style="italic" fill="#0f172a">
+    <text x="155" y="30">A</text>
+    <text x="25" y="205">B</text>
+    <text x="282" y="205">C</text>
+    <text x="80" y="118">M</text>
+    <text x="228" y="118">N</text>
+    <text x="95" y="210">Q</text>
+    <text x="215" y="210">P</text>
+  </g>
+  <!-- Arrow -->
+  <line x1="305" y1="135" x2="365" y2="135" stroke="#1e293b" stroke-width="3"/>
+  <polygon points="365,129 378,135 365,141" fill="#1e293b"/>
+  <!-- Open cylinder -->
+  <ellipse cx="445" cy="95" rx="40" ry="12" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="405" y1="95" x2="405" y2="175" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="485" y1="95" x2="485" y2="175" stroke="#1e293b" stroke-width="1.8"/>
+  <path d="M 405 175 A 40 12 0 0 0 485 175" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <path d="M 405 175 A 40 12 0 0 1 485 175" fill="none" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4,4"/>
+</svg>
