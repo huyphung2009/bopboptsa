@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 340" width="420" height="340">
+  <rect width="420" height="340" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Exhaust pipe top -->
+    <rect x="160" y="25" width="38" height="62" fill="#f8fafc"/>
+    <ellipse cx="179" cy="25" rx="19" ry="5" fill="#0f172a"/>
+    <!-- Hood -->
+    <polygon points="160,87 198,87 228,130 130,130" fill="#f8fafc"/>
+    <rect x="130" y="130" width="98" height="22" fill="#ffffff"/>
+    <!-- 3D side of hood -->
+    <polygon points="198,87 206,82 236,125 228,130" fill="#e2e8f0"/>
+    <polygon points="228,130 236,125 236,147 228,152" fill="#e2e8f0"/>
+    <!-- Frame legs -->
+    <rect x="130" y="152" width="10" height="128" fill="#ffffff"/>
+    <rect x="218" y="152" width="10" height="128" fill="#ffffff"/>
+    <rect x="228" y="147" width="8" height="125" fill="#e2e8f0"/>
+    <!-- Metal barrel (Thùng) -->
+    <polygon points="154,182 204,182 197,270 161,270" fill="#f1f5f9"/>
+    <ellipse cx="179" cy="182" rx="25" ry="6" fill="#0f172a"/>
+    <path d="M161,270 A18,5 0 0,0 197,270" fill="#f1f5f9"/>
+  </g>
+  <!-- Arrows and labels -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <line x1="275" y1="88" x2="205" y2="115" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="282" y="93" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Ống hút</text>
+
+  <line x1="258" y1="205" x2="195" y2="230" stroke="#0f172a" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="265" y="210" font-family="Arial, sans-serif" font-size="16" fill="#0f172a">Thùng</text>
+
+  <text x="210" y="315" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#0f172a">Hình 1: Mô hình đốt chất thải.</text>
+</svg>
