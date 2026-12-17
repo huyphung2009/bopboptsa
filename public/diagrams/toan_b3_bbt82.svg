@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200">
+  <rect width="640" height="200" fill="#ffffff"/>
+  <rect x="20" y="15" width="600" height="170" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Horizontal dividers -->
+  <line x1="20" y1="50" x2="620" y2="50" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="20" y1="85" x2="620" y2="85" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Vertical divider after x/y'/y column -->
+  <line x1="80" y1="15" x2="80" y2="185" stroke="#1e293b" stroke-width="1.4"/>
+  <!-- Double vertical line at x = 1 -->
+  <line x1="278" y1="50" x2="278" y2="185" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="284" y1="50" x2="284" y2="185" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Row labels -->
+  <g font-family="Georgia, serif" font-size="16" font-style="italic" fill="#0f172a" text-anchor="middle">
+    <text x="50" y="38">x</text>
+    <text x="50" y="73">y'</text>
+    <text x="50" y="138">y</text>
+  </g>
+  <!-- x values -->
+  <g font-family="Georgia, serif" font-size="15" fill="#0f172a" text-anchor="middle">
+    <text x="108" y="38">-∞</text>
+    <text x="281" y="38">1</text>
+    <text x="480" y="38">4</text>
+    <text x="595" y="38">+∞</text>
+  </g>
+  <!-- y' signs -->
+  <g font-family="Arial, sans-serif" font-size="16" fill="#0f172a" text-anchor="middle">
+    <text x="185" y="73">+</text>
+    <text x="380" y="73">-</text>
+    <text x="480" y="73">0</text>
+    <text x="540" y="73">+</text>
+  </g>
+  <!-- y values and arrows -->
+  <g font-family="Georgia, serif" font-size="15" fill="#0f172a" text-anchor="middle">
+    <text x="108" y="170">-1</text>
+    <text x="262" y="106">3</text>
+    <text x="300" y="106">3</text>
+    <text x="480" y="170">-1</text>
+    <text x="595" y="106">3</text>
+  </g>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <line x1="125" y1="162" x2="245" y2="108" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="316" y1="108" x2="462" y2="162" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr)"/>
+  <line x1="496" y1="162" x2="578" y2="108" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arr)"/>
+</svg>
