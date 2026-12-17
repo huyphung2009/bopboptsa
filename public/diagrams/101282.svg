@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 440" width="740" height="440" font-family="Arial, sans-serif">
+  <rect width="740" height="440" fill="#ffffff"/>
+  <!-- Fig 1: Apparatus -->
+  <text x="120" y="22" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e293b">Hình 1: Sơ đồ thiết bị</text>
+  <rect x="45" y="95" width="42" height="230" fill="#f1f5f9" stroke="#334155" stroke-width="1.8"/>
+  <text x="66" y="215" font-size="11" font-weight="bold" text-anchor="middle" transform="rotate(-90 66 215)" fill="#1e293b">Lò phản ứng</text>
+  <ellipse cx="45" cy="360" rx="22" ry="12" fill="#e2e8f0" stroke="#334155"/><text x="45" y="364" font-size="10.5" text-anchor="middle">H₂</text>
+  <ellipse cx="98" cy="360" rx="22" ry="12" fill="#e2e8f0" stroke="#334155"/><text x="98" y="364" font-size="10.5" text-anchor="middle">N₂</text>
+  <line x1="45" y1="348" x2="58" y2="325" stroke="#334155" stroke-width="1.5"/>
+  <line x1="98" y1="348" x2="74" y2="325" stroke="#334155" stroke-width="1.5"/>
+  <!-- Condenser -->
+  <rect x="175" y="205" width="42" height="115" fill="#bae6fd" fill-opacity="0.45" stroke="#334155" stroke-width="1.8"/>
+  <text x="196" y="260" font-size="10" font-weight="bold" text-anchor="middle" fill="#1e293b">Thiết bị</text>
+  <text x="196" y="274" font-size="10" font-weight="bold" text-anchor="middle" fill="#1e293b">ngưng tụ</text>
+  <line x1="196" y1="320" x2="196" y2="352" stroke="#334155" stroke-width="1.8"/>
+  <polygon points="196,358 192,350 200,350" fill="#334155"/>
+  <text x="196" y="372" font-size="11" font-weight="bold" text-anchor="middle" fill="#1e293b">NH₃</text>
+  <!-- Pipes A & B -->
+  <polyline points="66,95 66,68 188,68 188,205" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="125" y="83" font-size="11" font-weight="bold" fill="#2563eb">Ống A →</text>
+  <polyline points="204,205 204,48 56,48 56,95" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="125" y="42" font-size="11" font-weight="bold" fill="#dc2626">← Ống B</text>
+
+  <!-- Fig 2: Cycles vs Temp -->
+  <text x="485" y="22" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e293b">Hình 2: Số chu kì theo nhiệt độ (150 atm)</text>
+  <rect x="300" y="38" width="400" height="160" fill="none" stroke="#334155" stroke-width="1.4"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="300" y1="166" x2="700" y2="166"/><line x1="300" y1="134" x2="700" y2="134"/><line x1="300" y1="102" x2="700" y2="102"/><line x1="300" y1="70" x2="700" y2="70"/>
+    <line x1="400" y1="38" x2="400" y2="198"/><line x1="500" y1="38" x2="500" y2="198"/><line x1="600" y1="38" x2="600" y2="198"/>
+  </g>
+  <g font-size="9.5" text-anchor="end" fill="#334155">
+    <text x="295" y="201">0</text><text x="295" y="169">10</text><text x="295" y="137">20</text>
+    <text x="295" y="105">30</text><text x="295" y="73">40</text><text x="295" y="41">50</text>
+  </g>
+  <g font-size="9.5" text-anchor="middle" fill="#334155">
+    <text x="300" y="211">300</text><text x="400" y="211">350</text><text x="500" y="211">400</text>
+    <text x="600" y="211">450</text><text x="700" y="211">500 (°C)</text>
+  </g>
+  <!-- W (10 to 49) -->
+  <polyline fill="none" stroke="#0f172a" stroke-width="1.8" points="300,166 400,140 500,111 600,79 700,41"/>
+  <text x="704" y="45" font-size="10.5" font-weight="bold">W</text>
+  <!-- X (6 to 36) -->
+  <polyline fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2" points="300,179 400,163 500,140 600,115 700,83"/>
+  <text x="704" y="87" font-size="10.5" font-weight="bold" fill="#dc2626">X</text>
+  <!-- Y (4 to 23) -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5,3" points="300,185 400,179 500,166 600,147 700,124"/>
+  <text x="704" y="128" font-size="10.5" font-weight="bold" fill="#2563eb">Y</text>
+  <!-- Z (2 to 15) -->
+  <polyline fill="none" stroke="#15803d" stroke-width="1.8" stroke-dasharray="6,2,2,2" points="300,192 400,187 500,176 600,163 700,150"/>
+  <text x="704" y="154" font-size="10.5" font-weight="bold" fill="#15803d">Z</text>
+
+  <!-- Fig 3: NH3 mass vs Pressure -->
+  <text x="485" y="236" font-size="12" font-weight="bold" text-anchor="middle" fill="#1e293b">Hình 3: Lượng NH₃ chu kỳ đầu (xúc tác Z)</text>
+  <rect x="300" y="248" width="400" height="155" fill="none" stroke="#334155" stroke-width="1.4"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="300" y1="351" x2="700" y2="351"/><line x1="300" y1="300" x2="700" y2="300"/>
+    <line x1="400" y1="248" x2="400" y2="403"/><line x1="500" y1="248" x2="500" y2="403"/><line x1="600" y1="248" x2="600" y2="403"/>
+  </g>
+  <g font-size="9.5" text-anchor="end" fill="#334155">
+    <text x="295" y="406">100</text><text x="295" y="355">300</text><text x="295" y="304">500</text><text x="295" y="252">700 (kg)</text>
+  </g>
+  <g font-size="9.5" text-anchor="middle" fill="#334155">
+    <text x="300" y="418">100</text><text x="400" y="418">150</text><text x="500" y="418">200</text>
+    <text x="600" y="418">250</text><text x="700" y="418">300 (atm)</text>
+  </g>
+  <!-- 300C (490 to 650) -->
+  <polyline fill="none" stroke="#0f172a" stroke-width="1.8" points="300,302 400,287 500,276 600,271 700,261"/>
+  <text x="704" y="265" font-size="9.5" font-weight="bold">300°C</text>
+  <!-- 350C (330 to 510) -->
+  <polyline fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,2" points="300,343 400,323 500,313 600,302 700,297"/>
+  <text x="704" y="301" font-size="9.5" font-weight="bold" fill="#dc2626">350°C</text>
+  <!-- 400C (230 to 400) -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="5,3" points="300,369 400,359 500,341 600,336 700,325"/>
+  <text x="704" y="329" font-size="9.5" font-weight="bold" fill="#2563eb">400°C</text>
+  <!-- 450C (130 to 270) -->
+  <polyline fill="none" stroke="#15803d" stroke-width="1.8" stroke-dasharray="6,2,2,2" points="300,395 400,382 500,372 600,364 700,359"/>
+  <text x="704" y="363" font-size="9.5" font-weight="bold" fill="#15803d">450°C</text>
+</svg>
