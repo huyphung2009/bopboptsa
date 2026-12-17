@@ -31912,5 +31912,1449 @@
       "Khô khan, mang tính liệt kê công thức nấu ăn.",
       "Bi thương, hoài niệm về một thời đã mất hoàn toàn."
     ]
+  },
+  {
+    "id": 101835,
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Bạn Dương có hai chiếc hộp: hộp thứ nhất chứa $3$ viên bi đỏ và $4$ viên bi xanh, hộp thứ hai chứa $2$ viên bi đỏ và $5$ viên bi xanh. Dương chuyển ngẫu nhiên $1$ viên bi từ hộp thứ nhất sang hộp thứ hai, rồi lấy ngẫu nhiên $1$ viên bi từ hộp thứ hai. Xác suất để viên bi lấy từ hộp thứ hai có màu đỏ là:",
+    "answer": "A",
+    "explanation": "Theo công thức xác suất toàn phần: $P(B) = \\frac{4}{7}\\cdot\\frac{2}{8} + \\frac{3}{7}\\cdot\\frac{3}{8} = \\frac{8 + 9}{56} = \\frac{17}{56}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$\\frac{17}{56}$",
+      "$\\frac{17}{49}$",
+      "$\\frac{14}{49}$",
+      "$\\frac{14}{56}$"
+    ]
+  },
+  {
+    "id": 101836,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Một công ty sản xuất nồi cơm điện KA-18 với chi phí $20\\text{ USD}$/chiếc. Với đơn hàng $\\le 100$ chiếc, giá bán lẻ là $60\\text{ USD}$/chiếc; với đơn hàng từ trên $100$ đến dưới $200$ chiếc, cứ vượt ngưỡng $100$ thêm $m$ chiếc thì giá mỗi chiếc trong cả lô giảm $0{,}2m\\text{ USD}$. Kéo biểu thức thích hợp vào chỗ trống cho đơn hàng $x$ chiếc ($100 < x < 200$): Giá bán mỗi chiếc là (1)___; lợi nhuận của công ty là (2)___; công ty đạt lợi nhuận lớn nhất khi giá bán mỗi chiếc là (3)___.",
+    "answer": {
+      "1": "80 - 0,2x",
+      "2": "60x - 0,2x^2",
+      "3": "50 USD"
+    },
+    "explanation": "Giá bán mỗi chiếc: $60 - 0{,}2(x - 100) = 80 - 0{,}2x$. Lợi nhuận: $f(x) = x(80 - 0{,}2x) - 20x = 60x - 0{,}2x^2$.\nĐạo hàm $f'(x) = 60 - 0{,}4x = 0 \\Leftrightarrow x = 150$, khi đó giá bán mỗi chiếc là $80 - 0{,}2\\cdot 150 = 50\\text{ USD}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "wordBank": [
+      "60x - 0,2x^2",
+      "150 USD",
+      "50 USD",
+      "80 - 0,2x",
+      "80x - 0,2x^2"
+    ]
+  },
+  {
+    "id": 101837,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Trong không gian $Oxyz$, cho hai điểm $A(2; 2; 1)$ và $B(-1; 2; -2)$. Lấy $M$ thuộc đường thẳng $AB$ sao cho $M$ cách đều hai đường thẳng $OA$ và $OB$. Các phát biểu sau là đúng hay sai?",
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Tam giác $OAB$ vuông cân tại $O$ ($OA = OB = 3$). Trên đường thẳng $AB$, chỉ có trung điểm $M$ của $AB$ cách đều $OA$ và $OB$ ((a) Sai).\nKhi đó $M$ là tâm đường tròn ngoại tiếp $\\triangle OAB$ ((c) Đúng) và $OM = \\frac{AB}{2} = \\frac{3\\sqrt{2}}{2}$ ((b) Đúng).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Có hai điểm phân biệt $M$ thỏa mãn yêu cầu bài toán."
+      },
+      {
+        "id": "b",
+        "text": "Độ dài đoạn thẳng $OM$ bằng $\\frac{3\\sqrt{2}}{2}$."
+      },
+      {
+        "id": "c",
+        "text": "$M$ là tâm đường tròn ngoại tiếp của tam giác $OAB$."
+      }
+    ]
+  },
+  {
+    "id": 101838,
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Biết rằng $F(x) = \\ln|2x+1|$ là một nguyên hàm của $f(x) = \\frac{2}{2x+1}$. Cho $\\int_0^4 \\frac{dx}{2x+1} = \\ln S$, khi đó giá trị của $S$ là:",
+    "answer": "A",
+    "explanation": "Ta có $\\int_0^4 \\frac{dx}{2x+1} = \\frac{1}{2}\\ln|2x+1|\\Big|_0^4 = \\frac{1}{2}\\ln 9 = \\ln 3$.\nSuy ra $S = 3$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "3",
+      "9",
+      "81",
+      "8"
+    ]
+  },
+  {
+    "id": 101839,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ xác định trên đoạn $[-3; 2]$ và có đồ thị như hình vẽ sau. Gọi $M, m$ lần lượt là giá trị lớn nhất và nhỏ nhất của $f(x)$ trên $[-3; 2]$. Giá trị $M - 2m$ bằng:",
+    "answer": "D",
+    "explanation": "Quan sát đồ thị trên $[-3; 2]$, giá trị lớn nhất $M = 2$ (tại $x=0$) và nhỏ nhất $m = -2$ (tại $x=2$).\nVậy $M - 2m = 2 - 2(-2) = 6$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "5",
+      "4",
+      "7",
+      "6"
+    ],
+    "images": [
+      "/diagrams/toan_b4_graph122.svg"
+    ]
+  },
+  {
+    "id": 101840,
+    "section": "TOAN",
+    "topic": "To_hop_Dem",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Một công ty thời trang sản xuất $3$ dáng áo phông mới, mỗi dáng áo đều có $5$ màu (cam, đỏ, trắng, vàng, xanh) và $6$ cỡ (S, M, L, XL, XXL, XXXL). Có tất cả bao nhiêu loại áo phông khác nhau?",
+    "answer": "A",
+    "explanation": "Theo quy tắc nhân, số loại áo phông khác nhau là $3 \\times 5 \\times 6 = 90$ loại.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "90",
+      "14",
+      "72",
+      "30"
+    ]
+  },
+  {
+    "id": 101841,
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hai biến cố $A, B$ thỏa mãn $P(A) = 0{,}4$, $P(B) = 0{,}3$ và $P(A \\cup B) = 0{,}625$. Khi đó $P(A|B)$ bằng:",
+    "answer": "D",
+    "explanation": "Ta có $P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = 0{,}4 + 0{,}3 - 0{,}625 = 0{,}075$.\nSuy ra $P(A|B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0{,}075}{0{,}3} = 0{,}25$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "0,1875",
+      "0,075",
+      "0,4",
+      "0,25"
+    ]
+  },
+  {
+    "id": 101842,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + z^2 - 2x + 4y - 2mz + m^2 - m = 0$ ($m > 0$). Biết mặt cầu $(S)$ có diện tích bằng $100\\pi$, giá trị của $m$ bằng bao nhiêu?",
+    "answer": "20",
+    "explanation": "Đưa $(S)$ về dạng chuẩn: $(x-1)^2 + (y+2)^2 + (z-m)^2 = m + 5$.\nDiện tích $4\\pi R^2 = 100\\pi \\Rightarrow R^2 = 25 \\Rightarrow m + 5 = 25 \\Rightarrow m = 20$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101843,
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho $a < b$ và hàm số $f(x)$ liên tục trên đoạn $[a; b]$. Hãy xác định tính đúng sai của mỗi phát biểu sau:",
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Theo tính chất tích phân: $\\int_a^b k f(x)\\,dx = k\\int_a^b f(x)\\,dx$ với $k$ là hằng số ((a) Đúng).\nĐổi cận tích phân làm đổi dấu: $\\int_a^b f(x)\\,dx = -\\int_b^a f(x)\\,dx$ ((b) Sai).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$\\int_a^b k\\cdot f(x)\\,dx = k\\int_a^b f(x)\\,dx$ ($k$ là hằng số)."
+      },
+      {
+        "id": "b",
+        "text": "$\\int_a^b f(x)\\,dx = \\int_b^a f(x)\\,dx$"
+      }
+    ]
+  },
+  {
+    "id": 101844,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho hình chóp $S.ABC$. Gọi $M, N$ lần lượt là các điểm trên cạnh $SA, SB$ sao cho $SA = 2SM$, $2NS = 3NB$. Tính tỉ số thể tích $t = \\frac{V_{S.MNC}}{V_{S.ABC}}$ (viết dưới dạng số thập phân).",
+    "answer": "0,3",
+    "explanation": "Ta có $\\frac{SM}{SA} = \\frac{1}{2}$ và $\\frac{SN}{SB} = \\frac{3}{5}$.\nTheo công thức tỉ số thể tích: $\\frac{V_{S.MNC}}{V_{S.ABC}} = \\frac{SM}{SA}\\cdot\\frac{SN}{SB} = \\frac{1}{2}\\cdot\\frac{3}{5} = \\frac{3}{10} = 0{,}3$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101845,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Mỗi phát biểu sau về hai đường thẳng trong không gian là đúng hay sai?",
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Đúng",
+    "explanation": "Hai đường thẳng song song luôn đồng phẳng ((a) Đúng); hai đường thẳng chéo nhau không đồng phẳng và không có điểm chung ((b), (d) Đúng).\nHai đường thẳng không có điểm chung có thể song song chứ không nhất thiết chéo nhau ((c) Sai).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hai đường thẳng song song thì đồng phẳng."
+      },
+      {
+        "id": "b",
+        "text": "Hai đường thẳng chéo nhau thì không có điểm chung."
+      },
+      {
+        "id": "c",
+        "text": "Hai đường thẳng không có điểm chung thì chéo nhau."
+      },
+      {
+        "id": "d",
+        "text": "Hai đường thẳng chéo nhau thì không đồng phẳng."
+      }
+    ]
+  },
+  {
+    "id": 101846,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Trong các dãy số cho bởi công thức số hạng tổng quát dưới đây, dãy số nào là một cấp số cộng?",
+    "answer": "B",
+    "explanation": "Dãy $u_n = \\frac{3n-1}{2} = \\frac{3}{2}n - \\frac{1}{2}$ có $u_{n+1} - u_n = \\frac{3}{2}$ không đổi nên là cấp số cộng.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$u_n = \\sin(n)$",
+      "$u_n = \\frac{3n - 1}{2}$",
+      "$u_n = \\frac{1}{n}$",
+      "$u_n = n^2 + n + 1$"
+    ]
+  },
+  {
+    "id": 101847,
+    "section": "TOAN",
+    "topic": "So_hoc_Logic",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Bạn An phát biểu: \"Tích các số nguyên dương liên tiếp từ $1$ đến $80$ không chia hết cho $1000000$\". Phát biểu của An đúng hay sai?",
+    "answer": "Sai",
+    "explanation": "Số mũ của $5$ trong $80!$ là $\\lfloor\\frac{80}{5}\\rfloor + \\lfloor\\frac{80}{25}\\rfloor = 16 + 3 = 19$ (và số mũ của $2$ là $78$).\nDo đó $80!$ chia hết cho $10^{19}$, suy ra chia hết cho $10^6 = 1000000$. Phát biểu của An sai.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ]
+  },
+  {
+    "id": 101848,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x)$ có đạo hàm trên $\\mathbb{R}$ và $f(0) = 2$. Đạo hàm của hàm số $g(x) = f(x)\\sin x$ tại $x = 0$ bằng:",
+    "answer": "B",
+    "explanation": "Ta có $g'(x) = f'(x)\\sin x + f(x)\\cos x$.\nThay $x = 0$: $g'(0) = f'(0)\\cdot 0 + f(0)\\cdot 1 = f(0) = 2$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "1",
+      "2",
+      "0",
+      "3"
+    ]
+  },
+  {
+    "id": 101849,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Bạn Nam có một khối cầu có đường kính bằng $4\\text{ cm}$. Thể tích khối cầu đó xấp xỉ:",
+    "answer": "C",
+    "explanation": "Bán kính khối cầu là $R = \\frac{4}{2} = 2\\text{ cm}$.\nThể tích $V = \\frac{4}{3}\\pi R^3 = \\frac{32\\pi}{3} \\approx 33{,}5\\text{ cm}^3$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$8{,}4\\text{ cm}^3$",
+      "$18{,}8\\text{ cm}^3$",
+      "$33{,}5\\text{ cm}^3$",
+      "$8{,}0\\text{ cm}^3$"
+    ]
+  },
+  {
+    "id": 101850,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho hình nón tròn xoay có chiều cao $h = 4\\text{ m}$ và bán kính đáy $r = 3\\text{ m}$. Diện tích xung quanh của hình nón bằng bao nhiêu $\\text{m}^2$? (Lấy $\\pi \\approx 3{,}14$, làm tròn đến hàng phần mười)",
+    "answer": "47,1",
+    "explanation": "Độ dài đường sinh $l = \\sqrt{h^2 + r^2} = \\sqrt{4^2 + 3^2} = 5\\text{ m}$.\nDiện tích xung quanh $S_{xq} = \\pi r l \\approx 3{,}14 \\cdot 3 \\cdot 5 = 47{,}1\\text{ m}^2$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101851,
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho hình phẳng $(H)$ giới hạn bởi $y = \\sqrt{x}$, $y = 0$, $x = 2$ và $x = 6$. Thể tích khối tròn xoay khi quay $(H)$ quanh trục $Ox$ bằng bao nhiêu? (Lấy $\\pi \\approx 3{,}14$)",
+    "answer": "50,24",
+    "explanation": "Thể tích $V = \\pi \\int_2^6 (\\sqrt{x})^2\\,dx = \\pi \\left.\\frac{x^2}{2}\\right|_2^6 = 16\\pi \\approx 50{,}24$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101852,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho một hình nón có thiết diện qua trục là tam giác đều có diện tích bằng $2\\sqrt{3}$. Mỗi phát biểu sau là đúng hay sai?",
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Gọi bán kính đáy là $r$, tam giác đều cạnh $2r$ có diện tích $\\frac{(2r)^2\\sqrt{3}}{4} = r^2\\sqrt{3} = 2\\sqrt{3} \\Rightarrow r = \\sqrt{2}$ ((a) Đúng).\nChiều cao $h = r\\sqrt{3} = \\sqrt{6}$, nên thể tích $V = \\frac{1}{3}\\pi r^2 h = \\frac{2\\pi\\sqrt{6}}{3} \\neq \\frac{\\pi\\sqrt{6}}{3}$ ((b) Sai).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Bán kính đáy của hình nón đã cho bằng $\\sqrt{2}$."
+      },
+      {
+        "id": "b",
+        "text": "Thể tích khối nón được giới hạn bởi hình nón đã cho bằng $\\frac{\\pi\\sqrt{6}}{3}$."
+      }
+    ]
+  },
+  {
+    "id": 101853,
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo các số thích hợp vào chỗ trống: Phương trình $\\sin 2x = \\frac{1}{2}$ có một nghiệm là $x =$ (1)___; phương trình $\\sin x + 2\\cos x = 2$ có một nghiệm là $x =$ (2)___.",
+    "answer": {
+      "1": "\\frac{\\pi}{12}",
+      "2": "2\\pi"
+    },
+    "explanation": "Phương trình $\\sin 2x = \\frac{1}{2} \\Rightarrow 2x = \\frac{\\pi}{6} + k2\\pi \\Rightarrow x = \\frac{\\pi}{12}$ là một nghiệm.\nThay $x = 2\\pi$ vào $\\sin x + 2\\cos x = 0 + 2(1) = 2$ thỏa mãn.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "wordBank": [
+      "2\\pi",
+      "\\pi",
+      "\\frac{\\pi}{12}",
+      "\\frac{\\pi}{6}"
+    ]
+  },
+  {
+    "id": 101854,
+    "section": "TOAN",
+    "topic": "To_hop_Dem",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Xét khai triển của biểu thức $\\left(x - \\frac{1}{2}\\right)^9$. Chọn các số thích hợp điền vào chỗ trống: Số hạng không chứa $x$ trong khai triển là (1)___; hệ số của $x$ trong khai triển là (2)___; tổng các hệ số của khai triển là (3)___.",
+    "answer": {
+      "1": "-\\frac{1}{512}",
+      "2": "\\frac{9}{256}",
+      "3": "\\frac{1}{512}"
+    },
+    "explanation": "Số hạng không chứa $x$ ứng với $x^0$: $C_9^0(-\\frac{1}{2})^9 = -\\frac{1}{512}$. Hệ số của $x$: $C_9^1(-\\frac{1}{2})^8 = \\frac{9}{256}$.\nTổng các hệ số thu được khi thay $x = 1$: $(1 - \\frac{1}{2})^9 = \\frac{1}{512}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "wordBank": [
+      "\\frac{36}{256}",
+      "\\frac{1}{512}",
+      "-\\frac{9}{256}",
+      "-\\frac{1}{512}",
+      "\\frac{9}{256}"
+    ]
+  },
+  {
+    "id": 101855,
+    "section": "TOAN",
+    "topic": "To_hop_Dem",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Gia đình bạn Dương gồm $5$ người (ông, bà, bố, mẹ, Dương) ngồi vào một chiếc ghế dài $5$ chỗ. Kéo các số thích hợp vào chỗ trống: Số cách sắp xếp để Dương ngồi chính giữa là (1)___; số cách sắp xếp để ông nội và bố ngồi ở hai đầu ghế là (2)___; số cách sắp xếp để Dương ngồi cạnh bố là (3)___.",
+    "answer": {
+      "1": "24",
+      "2": "12",
+      "3": "48"
+    },
+    "explanation": "Dương ngồi chính giữa: $4! = 24$ cách. Ông nội và bố ngồi hai đầu ghế: $2!\\cdot 3! = 12$ cách.\nDương ngồi cạnh bố (coi như $1$ cặp): $2!\\cdot 4! = 48$ cách.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "wordBank": [
+      "12",
+      "24",
+      "64",
+      "36",
+      "48"
+    ]
+  },
+  {
+    "id": 101856,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho phương trình $\\log_2\\sqrt{|x|} - 4\\sqrt{\\log_4|x|} - 5 = 0$. Các khẳng định sau là đúng hay sai?",
+    "answer": "a: Sai; b: Sai; c: Đúng",
+    "explanation": "Điều kiện xác định $\\log_4|x| \\ge 0 \\Leftrightarrow |x| \\ge 1$ ((a) Sai). Đặt $t = \\sqrt{\\frac{1}{2}\\log_2|x|} \\ge 0$ được $t^2 - 4t - 5 = 0$ ((b) Sai).\nPhương trình cho $t = 5 \\Leftrightarrow \\log_2|x| = 50 \\Leftrightarrow x = \\pm 2^{50}$ có $2$ nghiệm phân biệt ((c) Đúng).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Điều kiện xác định của phương trình là $-1 \\le x \\le 1$."
+      },
+      {
+        "id": "b",
+        "text": "Đặt $\\sqrt{\\frac{1}{2}\\log_2|x|} = t$ ($t \\ge 0$) thì phương trình trở thành $2t^2 - t - 5 = 0$."
+      },
+      {
+        "id": "c",
+        "text": "Phương trình có $2$ nghiệm phân biệt."
+      }
+    ]
+  },
+  {
+    "id": 101857,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Phương trình $25^x + 15^x = 6\\cdot 9^x$ có một nghiệm duy nhất viết dưới dạng $\\frac{a}{\\log_b c - \\log_b d}$ với $a \\in \\mathbb{Z}^+$ và $b, c, d$ là các số nguyên tố. Mỗi phát biểu sau là đúng hay sai?",
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "Chia hai vế cho $9^x$ đặt $u = (\\frac{5}{3})^x > 0$ được $u^2 + u - 6 = 0 \\Rightarrow u = 2 \\Rightarrow x = \\log_{5/3} 2 = \\frac{1}{\\log_2 5 - \\log_2 3}$.\nDo đó $a=1$ (không nguyên tố, (a) Sai), $b=2$ (chẵn, (b) Đúng), $a^2+b+c+d = 1+2+5+3 = 11 \\neq 10$ ((c) Sai).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$a$ là số nguyên tố."
+      },
+      {
+        "id": "b",
+        "text": "$b$ là số chẵn."
+      },
+      {
+        "id": "c",
+        "text": "Tổng $S = a^2 + b + c + d = 10$."
+      }
+    ]
+  },
+  {
+    "id": 101858,
+    "section": "TOAN",
+    "topic": "To_hop_Dem",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Một sơ đồ các lối đi một chiều theo chiều mũi tên từ $A$ tới $H$ được minh họa bởi hình vẽ sau. Số cách đi từ $A$ tới $H$ là:",
+    "answer": "B",
+    "explanation": "Số cách đi từ $A$ đến $D$: $2\\cdot 1 + 1\\cdot 3 = 5$. Số cách đi từ $D$ đến $H$: $2\\cdot 1 + 1\\cdot 2 + 2\\cdot 2 = 8$.\nTổng số cách đi từ $A$ đến $H$ là $5 \\cdot 8 = 40$ cách.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "17",
+      "40",
+      "13",
+      "20"
+    ],
+    "images": [
+      "/diagrams/toan_b4_flow142.svg"
+    ]
+  },
+  {
+    "id": 101859,
+    "section": "TOAN",
+    "topic": "So_hoc_Logic",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Thuật toán $P$ nhận số nguyên dương $N$, lặp lại việc tính tổng các chữ số đến khi thu được số có $1$ chữ số gọi là $P(N)$. Với $N = 10^{10^{1954}}$, giá trị đầu ra $P(N)$ bằng bao nhiêu?",
+    "answer": "1",
+    "explanation": "Số $N = 10^{10^{1954}}$ gồm chữ số $1$ đứng đầu theo sau bởi toàn chữ số $0$.\nDo đó tổng các chữ số bằng $1$, suy ra $P(N) = 1$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101860,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Cho hình trụ tròn xoay có chiều cao $h = 7$, bán kính đáy $r = 4$. Mặt phẳng $(P)$ song song với trục hình trụ và cách trục một khoảng bằng $3$. Kéo biểu thức thích hợp vào chỗ trống: $(P)$ cắt hình tròn đáy theo dây cung giao tuyến có độ dài bằng (1)___; diện tích thiết diện của hình trụ với $(P)$ bằng (2)___.",
+    "answer": {
+      "1": "2\\sqrt{7}",
+      "2": "14\\sqrt{7}"
+    },
+    "explanation": "Độ dài dây cung giao tuyến ở đáy là $2\\sqrt{r^2 - d^2} = 2\\sqrt{4^2 - 3^2} = 2\\sqrt{7}$.\nThiết diện là hình chữ nhật có chiều cao $h = 7$, nên diện tích bằng $7 \\cdot 2\\sqrt{7} = 14\\sqrt{7}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "wordBank": [
+      "\\sqrt{14}",
+      "2\\sqrt{7}",
+      "\\sqrt{7}",
+      "14\\sqrt{7}",
+      "7\\sqrt{14}"
+    ]
+  },
+  {
+    "id": 101861,
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Một guồng nước hình tròn bán kính $2{,}5\\text{ m}$, trục cách mặt nước $2\\text{ m}$. Khi quay đều, khoảng cách $h\\text{ (m)}$ từ ống đựng nước đến mặt nước cho bởi $h = |y|$ với $y = 2{,}5\\sin\\left(2\\pi x - \\frac{\\pi}{2}\\right) + 2$ ($x$ tính bằng phút). Kéo các số thích hợp vào chỗ trống: Ban đầu tại $x = 0$, ống nước cách mặt nước (1)___ m; khoảng thời gian giữa hai lần liên tiếp ống nước ở vị trí cao nhất là (2)___ phút.",
+    "answer": {
+      "1": "0,5",
+      "2": "1"
+    },
+    "explanation": "Tại $x = 0$: $h = |2{,}5\\sin(-\\frac{\\pi}{2}) + 2| = |-2{,}5 + 2| = 0{,}5\\text{ m}$.\nChu kì quay của guồng nước là $T = \\frac{2\\pi}{2\\pi} = 1$ phút.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "wordBank": [
+      "1",
+      "1,5",
+      "0,5"
+    ]
+  },
+  {
+    "id": 101862,
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Bạn Sơn tìm nghiệm $x \\in [0; 2\\pi)$ của ba phương trình: (1) $\\cos x = 1$; (2) $\\sin x = \\frac{1}{2}$; (3) $\\sin x + \\cos x = \\frac{3}{2}$. Mỗi phát biểu sau là đúng hay sai?",
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "Trên $[0; 2\\pi)$, $\\cos x = 1$ có nghiệm duy nhất $x = 0$ ((a) Đúng); $\\sin x = \\frac{1}{2}$ có $2$ nghiệm $\\frac{\\pi}{6}, \\frac{5\\pi}{6}$ ((b) Đúng).\nPhương trình (3) vô nghiệm vì $\\frac{3}{2} > \\sqrt{2}$ ((c) Sai).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phương trình (1) có nghiệm duy nhất trên $[0; 2\\pi)$."
+      },
+      {
+        "id": "b",
+        "text": "Phương trình (2) có $2$ nghiệm phân biệt trên $[0; 2\\pi)$."
+      },
+      {
+        "id": "c",
+        "text": "Phương trình (3) có $3$ nghiệm phân biệt trên $[0; 2\\pi)$."
+      }
+    ]
+  },
+  {
+    "id": 101863,
+    "section": "TOAN",
+    "topic": "To_hop_Dem",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Đặt các dây lạt thẳng lên mặt chiếc bánh chưng hình vuông để chia mặt bánh thành nhiều phần nhất có thể. Nếu đặt $7$ dây lạt thẳng thì mặt bánh được chia thành tối đa bao nhiêu phần?",
+    "answer": "B",
+    "explanation": "Số phần tối đa được tạo bởi $n$ đường thẳng trên mặt phẳng là $S_n = \\frac{n(n+1)}{2} + 1$.\nVới $n = 7$, số phần tối đa là $\\frac{7\\cdot 8}{2} + 1 = 29$ phần.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "128",
+      "29",
+      "14",
+      "49"
+    ]
+  },
+  {
+    "id": 101864,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Xét hình đa diện đều $(H)$ có tất cả các mặt là ngũ giác đều (khối mười hai mặt đều). Mỗi phát biểu sau là đúng hay sai?",
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "Khối mười hai mặt đều loại $\\{5; 3\\}$ có $12$ mặt (chẵn, (b) Đúng), $20$ đỉnh và $30$ cạnh (chia hết cho $5$, (a) Đúng).\nSố cạnh bằng $30 < 3 \\cdot 12 = 36$ ((c) Sai).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Số cạnh của $(H)$ là một số chia hết cho $5$."
+      },
+      {
+        "id": "b",
+        "text": "Số mặt của $(H)$ là một số chẵn."
+      },
+      {
+        "id": "c",
+        "text": "Số cạnh của $(H)$ gấp ba lần số mặt của $(H)$."
+      }
+    ]
+  },
+  {
+    "id": 101865,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho dãy số $(u_n)$ xác định bởi $u_1 = 1$, $u_n = 3(u_{n-1} + 2)$ với mọi $n \\ge 2$. Đặt $v_n = u_n + 3$ với mọi $n \\in \\mathbb{N}^*$. Mỗi phát biểu sau là đúng hay sai?",
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Ta có $u_n + 3 = 3(u_{n-1} + 3) \\Rightarrow v_n = 3v_{n-1}$ với $v_1 = 4$, nên $(v_n)$ là cấp số nhân công bội $q = 3$ ((a) Đúng).\nSố hạng tổng quát $v_n = 4\\cdot 3^{n-1} \\neq 3^n$ ((b) Sai) và $u_n = 4\\cdot 3^{n-1} - 3$ ((c) Đúng).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$(v_n)$ là một cấp số nhân với công bội $q = 3$."
+      },
+      {
+        "id": "b",
+        "text": "Số hạng tổng quát của dãy $(v_n)$ là $v_n = 3^n$."
+      },
+      {
+        "id": "c",
+        "text": "Số hạng tổng quát của dãy $(u_n)$ là $u_n = 4\\cdot 3^{n-1} - 3$ với mọi $n \\in \\mathbb{N}^*$."
+      }
+    ]
+  },
+  {
+    "id": 101866,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho tứ diện $ABCD$. Lấy $M, N$ lần lượt là trọng tâm của các tam giác $ABC$ và $ABD$. Trong $3$ khẳng định: (1) $MN // (BCD)$; (2) $MN // (ACD)$; (3) $MN // (ABD)$, có bao nhiêu khẳng định đúng?",
+    "answer": "2",
+    "explanation": "Theo định lý Thales trong tam giác $ABE$ (với $E$ là trung điểm $AB$), $MN // CD$.\nVì $CD \\subset (BCD)$ và $CD \\subset (ACD)$ nên $MN // (BCD)$ và $MN // (ACD)$. Có $2$ khẳng định đúng.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101867,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho $a, b$ là các số nguyên thỏa mãn $2 \\le a \\le 2020$, $2 \\le b \\le 2020$ và $\\log_a b + 6\\log_b a = 5$. Số cặp $(a; b)$ thỏa mãn là bao nhiêu?",
+    "answer": "54",
+    "explanation": "Đặt $t = \\log_a b > 0 \\Rightarrow t + \\frac{6}{t} = 5 \\Leftrightarrow t = 2$ hoặc $t = 3$.\nVới $b = a^2$: $2 \\le a \\le \\lfloor\\sqrt{2020}\\rfloor = 44$ ($43$ cặp); với $b = a^3$: $2 \\le a \\le \\lfloor\\sqrt[3]{2020}\\rfloor = 12$ ($11$ cặp). Tổng $54$ cặp.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101868,
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x)$ có đạo hàm cấp hai trên $\\mathbb{R}$ thỏa mãn $(f'(x))^2 + f(x)f''(x) = 20x^4 + 12x^2 + 9\\;\\forall x \\in \\mathbb{R}$ và $f(0) = 0$. Mỗi phát biểu sau là đúng hay sai?",
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Lấy nguyên hàm hai vế được $f(x)f'(x) = 4x^5 + 4x^3 + 9x + C$, với $f(0)=0 \\Rightarrow C=0$ ((a) Đúng).\nLấy nguyên hàm tiếp được $\\frac{f^2(x)}{2} = \\frac{2}{3}x^6 + x^4 + \\frac{9}{2}x^2$, nên $f^2(x) = \\frac{4}{3}x^6 + 2x^4 + 9x^2$ ((b) Sai).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$f(x)\\cdot f'(x) = 4x^5 + 4x^3 + 9x$"
+      },
+      {
+        "id": "b",
+        "text": "$f^2(x) = \\frac{2}{3}x^6 + x^4 + \\frac{9}{2}x^2$"
+      }
+    ]
+  },
+  {
+    "id": 101869,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = f(x)$ xác định và liên tục trên $(-\\infty; 1)$ và $(1; +\\infty)$, có bảng biến thiên như hình vẽ. Xét tính đúng sai của các phát biểu về đồ thị hàm số $y = h(x) = \\frac{5}{f^2(x) - 4f(x) + 3}$:",
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "Mẫu $f^2(x) - 4f(x) + 3 = 0 \\Leftrightarrow f(x) = 1$ ($2$ nghiệm) hoặc $f(x) = 3$ ($1$ nghiệm), nên có $3$ tiệm cận đứng ((a) Sai).\nKhi $x \\to +\\infty$, $h(x) \\to -5$; khi $x \\to -\\infty$, $h(x) \\to \\infty$, nên có $1$ tiệm cận ngang ((b) Đúng) và tổng cộng $4$ tiệm cận ((c) Sai).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "images": [
+      "/diagrams/toan_b4_bbt153.svg"
+    ],
+    "statements": [
+      {
+        "id": "a",
+        "text": "Số tiệm cận đứng của đồ thị hàm số $y = h(x)$ là $2$."
+      },
+      {
+        "id": "b",
+        "text": "Số tiệm cận ngang của đồ thị hàm số $y = h(x)$ là $1$."
+      },
+      {
+        "id": "c",
+        "text": "Tổng số tiệm cận đứng và tiệm cận ngang của đồ thị hàm số $y = h(x)$ là $3$."
+      }
+    ]
+  },
+  {
+    "id": 101870,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho ba điểm $A(1;3;4), B(-1;1;2), C(3;2;-12)$ và điểm $M(a;b;0)$ thuộc $(Oxy)$ thỏa mãn $AM^2 + BM^2 + CM^2 = 174$. Tính $a + b$.",
+    "answer": "3",
+    "explanation": "Khai triển $AM^2 + BM^2 + CM^2 = 3a^2 + 3b^2 - 6a - 12b + 189 = 174 \\Leftrightarrow (a-1)^2 + (b-2)^2 = 0$.\nSuy ra $a = 1, b = 2$, nên $a + b = 3$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101871,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho dãy số $(u_n)$ xác định bởi $u_1 = 5$ và $u_{n+1} = 3u_n - 7$ với mọi $n \\ge 1$. Các phát biểu sau là đúng hay sai?",
+    "answer": "a: Sai; b: Sai; c: Sai; d: Đúng",
+    "explanation": "Dãy $(u_n)$ không phải cấp số cộng hay cấp số nhân ((a), (b) Sai). Viết $u_{n+1} - \\frac{7}{2} = 3(u_n - \\frac{7}{2})$ nên $\\alpha = -\\frac{7}{2} \\neq \\frac{7}{3}$ ((c) Sai).\nTừ $v_1 = \\frac{3}{2}$ suy ra $v_n = \\frac{3^n}{2}$ và $u_n = \\frac{3^n + 7}{2}$ ((d) Đúng).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy số $(u_n)$ là một cấp số cộng."
+      },
+      {
+        "id": "b",
+        "text": "Dãy số $(u_n)$ là một cấp số nhân."
+      },
+      {
+        "id": "c",
+        "text": "Đặt $v_n = u_n + \\alpha$, dãy $(v_n)$ là cấp số nhân khi và chỉ khi $\\alpha = \\frac{7}{3}$."
+      },
+      {
+        "id": "d",
+        "text": "Công thức số hạng tổng quát là $u_n = \\frac{3^n + 7}{2}$."
+      }
+    ]
+  },
+  {
+    "id": 101872,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Số các cặp số nguyên dương $(x; y)$ thỏa mãn $1 \\le x \\le 2023$ và $\\ln\\left(\\frac{4^y + 1}{x}\\right) = \\ln(x + 1) - y\\ln 4$ là bao nhiêu?",
+    "answer": "5",
+    "explanation": "Phương trình tương đương $\\frac{4^y + 1}{x} = \\frac{x + 1}{4^y} \\Leftrightarrow 4^{2y} + 4^y = x^2 + x$.\nDo hàm $f(t)=t^2+t$ đồng biến trên $(0; +\\infty)$ nên $x = 4^y \\le 2023 \\Rightarrow y \\in \\{1; 2; 3; 4; 5\\}$, có $5$ cặp.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101873,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho hình hộp $ABCD.A'B'C'D'$ có $AA' = a$. Gọi $M, N$ thuộc $BB', DD'$ sao cho $BM = DN = \\frac{a}{3}$. Mặt phẳng $(AMN)$ chia khối hộp thành hai phần, gọi $V_1$ là thể tích phần chứa $A'$ và $V_2$ là thể tích phần còn lại. Tỉ số $\\frac{V_1}{V_2}$ bằng bao nhiêu?",
+    "answer": "2",
+    "explanation": "Gọi $P = (AMN) \\cap CC'$, ta có $C'P = \\frac{a}{3}$ và $\\frac{V_1}{V_{\\text{hộp}}} = \\frac{1}{4}\\left(1 + \\frac{2}{3} + \\frac{2}{3} + \\frac{1}{3}\\right) = \\frac{2}{3}$.\nDo đó $V_2 = \\frac{1}{3}V_{\\text{hộp}}$ và $\\frac{V_1}{V_2} = 2$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101874,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp đều $S.ABCD$ có cạnh đáy bằng $2$, góc giữa mặt bên và mặt đáy bằng $60^\\circ$. Gọi $M, N, P$ lần lượt là trung điểm của $SA, SC$ và $BC$. Thể tích khối tứ diện $DMNP$ bằng:",
+    "answer": "B",
+    "explanation": "Chiều cao $SO = 1\\cdot\\tan 60^\\circ = \\sqrt{3}$. Gắn hệ trục tâm $O$: $D(1;-1;0), M(-\\frac{1}{2};-\\frac{1}{2};\\frac{\\sqrt{3}}{2}), N(\\frac{1}{2};\\frac{1}{2};\\frac{\\sqrt{3}}{2}), P(0;1;0)$.\nTính $V_{DMNP} = \\frac{1}{6}|[\\overrightarrow{DM}, \\overrightarrow{DN}]\\cdot\\overrightarrow{DP}| = \\frac{\\sqrt{3}}{4}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$\\frac{\\sqrt{110}}{8}$",
+      "$\\frac{\\sqrt{3}}{4}$",
+      "$\\frac{\\sqrt{110}}{24}$",
+      "$\\frac{\\sqrt{6}}{4}$"
+    ]
+  },
+  {
+    "id": 101875,
+    "section": "TOAN",
+    "topic": "Toan_thuc_te",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Kylian Mbappé đi bộ dọc theo đường ray tuyến Tramway T3 và nhận thấy cứ $12$ phút lại có một tàu vượt qua mình, cứ $4$ phút lại gặp một tàu đi ngược chiều. Giả sử các tàu chạy đều và xuất bến cách đều nhau theo cả hai chiều. Hỏi cứ bao nhiêu phút lại có một tàu xuất bến?",
+    "answer": "B",
+    "explanation": "Gọi $d$ là khoảng cách giữa hai tàu liên tiếp, $v_t$ và $v_m$ là vận tốc tàu và người: $v_t - v_m = \\frac{d}{12}$ và $v_t + v_m = \\frac{d}{4}$.\nCộng hai phương trình được $2v_t = \\frac{d}{3} \\Rightarrow T = \\frac{d}{v_t} = 6$ phút.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "8 phút",
+      "6 phút",
+      "3 phút",
+      "4 phút"
+    ]
+  },
+  {
+    "id": 101876,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_114",
+    "passage": "**THỬ NGHIỆM HOẠT TÍNH THUỐC KHÁNG SINH**\n\nMột nhà khoa học thử nghiệm khả năng tiêu diệt một chủng vi khuẩn kháng penicillin của $5$ loại thuốc mới ($R, S, T, U, V$).\n\n- **Thí nghiệm 1:** Số lượng vi khuẩn kháng penicillin bằng nhau được cho vào các bình chứa $10{,}0\\text{ mL}$ môi trường dinh dưỡng, ủ $1$ giờ ở $37^\\circ\\text{C}$ với các nồng độ khác nhau của $5$ loại thuốc (lô đối chứng không có thuốc đếm được $50$ khuẩn lạc sau $7$ ngày). Kết quả ở Bảng 1.\n\n**Bảng 1:** Số khuẩn lạc đếm được sau $7$ ngày theo nồng độ thuốc (mM)\n\n| Thuốc | 5 mM | 10 mM | 15 mM | 25 mM |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 41 | 26 | 9 | 0 |\n| *S* | 42 | 29 | 12 | 2 |\n| *T* | 45 | 35 | 20 | 5 |\n| *U* | 47 | 38 | 21 | 6 |\n| *V* | 50 | 40 | 22 | 7 |\n\n- **Thí nghiệm 2:** Thực hiện tương tự Thí nghiệm 1 nhưng tất cả các thuốc thử nghiệm ở cùng một nồng độ và thay đổi thời gian ủ (Bảng 2).\n\n**Bảng 2:** Số khuẩn lạc đếm được sau $7$ ngày theo thời gian ủ (giờ)\n\n| Thuốc | 1 giờ | 6 giờ | 12 giờ | 24 giờ |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 22 | 8 | 2 | 0 |\n| *S* | 39 | 12 | 4 | 1 |\n| *T* | 40 | 15 | 6 | 2 |\n| *U* | 41 | 18 | 7 | 3 |\n| *V* | 45 | 22 | 9 | 5 |",
+    "question": "Nhiệt độ ủ của Thí nghiệm 1 là bao nhiêu $^\\circ\\text{C}$?",
+    "answer": "37",
+    "explanation": "Bài đọc nêu rõ ở Thí nghiệm 1 các bình được ủ trong $1$ giờ ở $37^\\circ\\text{C}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101877,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_114",
+    "passage": "**THỬ NGHIỆM HOẠT TÍNH THUỐC KHÁNG SINH**\n\nMột nhà khoa học thử nghiệm khả năng tiêu diệt một chủng vi khuẩn kháng penicillin của $5$ loại thuốc mới ($R, S, T, U, V$).\n\n- **Thí nghiệm 1:** Số lượng vi khuẩn kháng penicillin bằng nhau được cho vào các bình chứa $10{,}0\\text{ mL}$ môi trường dinh dưỡng, ủ $1$ giờ ở $37^\\circ\\text{C}$ với các nồng độ khác nhau của $5$ loại thuốc (lô đối chứng không có thuốc đếm được $50$ khuẩn lạc sau $7$ ngày). Kết quả ở Bảng 1.\n\n**Bảng 1:** Số khuẩn lạc đếm được sau $7$ ngày theo nồng độ thuốc (mM)\n\n| Thuốc | 5 mM | 10 mM | 15 mM | 25 mM |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 41 | 26 | 9 | 0 |\n| *S* | 42 | 29 | 12 | 2 |\n| *T* | 45 | 35 | 20 | 5 |\n| *U* | 47 | 38 | 21 | 6 |\n| *V* | 50 | 40 | 22 | 7 |\n\n- **Thí nghiệm 2:** Thực hiện tương tự Thí nghiệm 1 nhưng tất cả các thuốc thử nghiệm ở cùng một nồng độ và thay đổi thời gian ủ (Bảng 2).\n\n**Bảng 2:** Số khuẩn lạc đếm được sau $7$ ngày theo thời gian ủ (giờ)\n\n| Thuốc | 1 giờ | 6 giờ | 12 giờ | 24 giờ |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 22 | 8 | 2 | 0 |\n| *S* | 39 | 12 | 4 | 1 |\n| *T* | 40 | 15 | 6 | 2 |\n| *U* | 41 | 18 | 7 | 3 |\n| *V* | 45 | 22 | 9 | 5 |",
+    "question": "Ở Thí nghiệm 1, số khuẩn lạc của lô đối chứng đếm được sau $7$ ngày là bao nhiêu?",
+    "answer": "50",
+    "explanation": "Lô đối chứng nuôi vi khuẩn không có thuốc đếm được $50$ khuẩn lạc sau $7$ ngày.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101878,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_114",
+    "passage": "**THỬ NGHIỆM HOẠT TÍNH THUỐC KHÁNG SINH**\n\nMột nhà khoa học thử nghiệm khả năng tiêu diệt một chủng vi khuẩn kháng penicillin của $5$ loại thuốc mới ($R, S, T, U, V$).\n\n- **Thí nghiệm 1:** Số lượng vi khuẩn kháng penicillin bằng nhau được cho vào các bình chứa $10{,}0\\text{ mL}$ môi trường dinh dưỡng, ủ $1$ giờ ở $37^\\circ\\text{C}$ với các nồng độ khác nhau của $5$ loại thuốc (lô đối chứng không có thuốc đếm được $50$ khuẩn lạc sau $7$ ngày). Kết quả ở Bảng 1.\n\n**Bảng 1:** Số khuẩn lạc đếm được sau $7$ ngày theo nồng độ thuốc (mM)\n\n| Thuốc | 5 mM | 10 mM | 15 mM | 25 mM |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 41 | 26 | 9 | 0 |\n| *S* | 42 | 29 | 12 | 2 |\n| *T* | 45 | 35 | 20 | 5 |\n| *U* | 47 | 38 | 21 | 6 |\n| *V* | 50 | 40 | 22 | 7 |\n\n- **Thí nghiệm 2:** Thực hiện tương tự Thí nghiệm 1 nhưng tất cả các thuốc thử nghiệm ở cùng một nồng độ và thay đổi thời gian ủ (Bảng 2).\n\n**Bảng 2:** Số khuẩn lạc đếm được sau $7$ ngày theo thời gian ủ (giờ)\n\n| Thuốc | 1 giờ | 6 giờ | 12 giờ | 24 giờ |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 22 | 8 | 2 | 0 |\n| *S* | 39 | 12 | 4 | 1 |\n| *T* | 40 | 15 | 6 | 2 |\n| *U* | 41 | 18 | 7 | 3 |\n| *V* | 45 | 22 | 9 | 5 |",
+    "question": "Nhận định: \"Ở Thí nghiệm 1, nồng độ thuốc $25\\text{ mM}$ có hiệu quả diệt khuẩn tốt nhất ở tất cả các loại thuốc\" là đúng hay sai?",
+    "answer": "Đúng",
+    "explanation": "Trong Bảng 1, ở cả $5$ loại thuốc $R, S, T, U, V$, số khuẩn lạc sống sót tại $25\\text{ mM}$ đều thấp nhất.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ]
+  },
+  {
+    "id": 101879,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_114",
+    "passage": "**THỬ NGHIỆM HOẠT TÍNH THUỐC KHÁNG SINH**\n\nMột nhà khoa học thử nghiệm khả năng tiêu diệt một chủng vi khuẩn kháng penicillin của $5$ loại thuốc mới ($R, S, T, U, V$).\n\n- **Thí nghiệm 1:** Số lượng vi khuẩn kháng penicillin bằng nhau được cho vào các bình chứa $10{,}0\\text{ mL}$ môi trường dinh dưỡng, ủ $1$ giờ ở $37^\\circ\\text{C}$ với các nồng độ khác nhau của $5$ loại thuốc (lô đối chứng không có thuốc đếm được $50$ khuẩn lạc sau $7$ ngày). Kết quả ở Bảng 1.\n\n**Bảng 1:** Số khuẩn lạc đếm được sau $7$ ngày theo nồng độ thuốc (mM)\n\n| Thuốc | 5 mM | 10 mM | 15 mM | 25 mM |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 41 | 26 | 9 | 0 |\n| *S* | 42 | 29 | 12 | 2 |\n| *T* | 45 | 35 | 20 | 5 |\n| *U* | 47 | 38 | 21 | 6 |\n| *V* | 50 | 40 | 22 | 7 |\n\n- **Thí nghiệm 2:** Thực hiện tương tự Thí nghiệm 1 nhưng tất cả các thuốc thử nghiệm ở cùng một nồng độ và thay đổi thời gian ủ (Bảng 2).\n\n**Bảng 2:** Số khuẩn lạc đếm được sau $7$ ngày theo thời gian ủ (giờ)\n\n| Thuốc | 1 giờ | 6 giờ | 12 giờ | 24 giờ |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 22 | 8 | 2 | 0 |\n| *S* | 39 | 12 | 4 | 1 |\n| *T* | 40 | 15 | 6 | 2 |\n| *U* | 41 | 18 | 7 | 3 |\n| *V* | 45 | 22 | 9 | 5 |",
+    "question": "Nhận định: \"Ở cả hai thí nghiệm, thuốc $V$ là loại thuốc có khả năng diệt khuẩn kém nhất\" là đúng hay sai?",
+    "answer": "Đúng",
+    "explanation": "Ở mọi nồng độ (Bảng 1) và mọi thời gian ủ (Bảng 2), thuốc $V$ luôn cho số khuẩn lạc sống sót cao nhất.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ]
+  },
+  {
+    "id": 101880,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_114",
+    "passage": "**THỬ NGHIỆM HOẠT TÍNH THUỐC KHÁNG SINH**\n\nMột nhà khoa học thử nghiệm khả năng tiêu diệt một chủng vi khuẩn kháng penicillin của $5$ loại thuốc mới ($R, S, T, U, V$).\n\n- **Thí nghiệm 1:** Số lượng vi khuẩn kháng penicillin bằng nhau được cho vào các bình chứa $10{,}0\\text{ mL}$ môi trường dinh dưỡng, ủ $1$ giờ ở $37^\\circ\\text{C}$ với các nồng độ khác nhau của $5$ loại thuốc (lô đối chứng không có thuốc đếm được $50$ khuẩn lạc sau $7$ ngày). Kết quả ở Bảng 1.\n\n**Bảng 1:** Số khuẩn lạc đếm được sau $7$ ngày theo nồng độ thuốc (mM)\n\n| Thuốc | 5 mM | 10 mM | 15 mM | 25 mM |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 41 | 26 | 9 | 0 |\n| *S* | 42 | 29 | 12 | 2 |\n| *T* | 45 | 35 | 20 | 5 |\n| *U* | 47 | 38 | 21 | 6 |\n| *V* | 50 | 40 | 22 | 7 |\n\n- **Thí nghiệm 2:** Thực hiện tương tự Thí nghiệm 1 nhưng tất cả các thuốc thử nghiệm ở cùng một nồng độ và thay đổi thời gian ủ (Bảng 2).\n\n**Bảng 2:** Số khuẩn lạc đếm được sau $7$ ngày theo thời gian ủ (giờ)\n\n| Thuốc | 1 giờ | 6 giờ | 12 giờ | 24 giờ |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 22 | 8 | 2 | 0 |\n| *S* | 39 | 12 | 4 | 1 |\n| *T* | 40 | 15 | 6 | 2 |\n| *U* | 41 | 18 | 7 | 3 |\n| *V* | 45 | 22 | 9 | 5 |",
+    "question": "Nhận định: \"Số khuẩn lạc đếm được trên mỗi đĩa càng nhiều thì khả năng kháng thuốc của vi khuẩn đối với thuốc đó càng lớn\" là đúng hay sai?",
+    "answer": "Đúng",
+    "explanation": "Số khuẩn lạc sống sót nhiều chứng tỏ thuốc ít tiêu diệt được vi khuẩn, tức khả năng kháng thuốc của vi khuẩn với thuốc đó lớn.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ]
+  },
+  {
+    "id": 101881,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_114",
+    "passage": "**THỬ NGHIỆM HOẠT TÍNH THUỐC KHÁNG SINH**\n\nMột nhà khoa học thử nghiệm khả năng tiêu diệt một chủng vi khuẩn kháng penicillin của $5$ loại thuốc mới ($R, S, T, U, V$).\n\n- **Thí nghiệm 1:** Số lượng vi khuẩn kháng penicillin bằng nhau được cho vào các bình chứa $10{,}0\\text{ mL}$ môi trường dinh dưỡng, ủ $1$ giờ ở $37^\\circ\\text{C}$ với các nồng độ khác nhau của $5$ loại thuốc (lô đối chứng không có thuốc đếm được $50$ khuẩn lạc sau $7$ ngày). Kết quả ở Bảng 1.\n\n**Bảng 1:** Số khuẩn lạc đếm được sau $7$ ngày theo nồng độ thuốc (mM)\n\n| Thuốc | 5 mM | 10 mM | 15 mM | 25 mM |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 41 | 26 | 9 | 0 |\n| *S* | 42 | 29 | 12 | 2 |\n| *T* | 45 | 35 | 20 | 5 |\n| *U* | 47 | 38 | 21 | 6 |\n| *V* | 50 | 40 | 22 | 7 |\n\n- **Thí nghiệm 2:** Thực hiện tương tự Thí nghiệm 1 nhưng tất cả các thuốc thử nghiệm ở cùng một nồng độ và thay đổi thời gian ủ (Bảng 2).\n\n**Bảng 2:** Số khuẩn lạc đếm được sau $7$ ngày theo thời gian ủ (giờ)\n\n| Thuốc | 1 giờ | 6 giờ | 12 giờ | 24 giờ |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 22 | 8 | 2 | 0 |\n| *S* | 39 | 12 | 4 | 1 |\n| *T* | 40 | 15 | 6 | 2 |\n| *U* | 41 | 18 | 7 | 3 |\n| *V* | 45 | 22 | 9 | 5 |",
+    "question": "Quy trình thí nghiệm được sử dụng trong Thí nghiệm 2 khác với Thí nghiệm 1 ở điểm nào?",
+    "answer": "B",
+    "explanation": "Thí nghiệm 2 giữ nguyên nồng độ thuốc (biến kiểm soát) và thay đổi thời gian ủ ($1, 6, 12, 24$ giờ — biến độc lập).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Thời gian ủ không đổi, nồng độ thuốc thay đổi.",
+      "Thời gian ủ thay đổi, nồng độ thuốc không đổi.",
+      "Thời gian ủ và nồng độ thuốc đều không đổi.",
+      "Thời gian ủ và nồng độ thuốc đều thay đổi."
+    ]
+  },
+  {
+    "id": 101882,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_114",
+    "passage": "**THỬ NGHIỆM HOẠT TÍNH THUỐC KHÁNG SINH**\n\nMột nhà khoa học thử nghiệm khả năng tiêu diệt một chủng vi khuẩn kháng penicillin của $5$ loại thuốc mới ($R, S, T, U, V$).\n\n- **Thí nghiệm 1:** Số lượng vi khuẩn kháng penicillin bằng nhau được cho vào các bình chứa $10{,}0\\text{ mL}$ môi trường dinh dưỡng, ủ $1$ giờ ở $37^\\circ\\text{C}$ với các nồng độ khác nhau của $5$ loại thuốc (lô đối chứng không có thuốc đếm được $50$ khuẩn lạc sau $7$ ngày). Kết quả ở Bảng 1.\n\n**Bảng 1:** Số khuẩn lạc đếm được sau $7$ ngày theo nồng độ thuốc (mM)\n\n| Thuốc | 5 mM | 10 mM | 15 mM | 25 mM |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 41 | 26 | 9 | 0 |\n| *S* | 42 | 29 | 12 | 2 |\n| *T* | 45 | 35 | 20 | 5 |\n| *U* | 47 | 38 | 21 | 6 |\n| *V* | 50 | 40 | 22 | 7 |\n\n- **Thí nghiệm 2:** Thực hiện tương tự Thí nghiệm 1 nhưng tất cả các thuốc thử nghiệm ở cùng một nồng độ và thay đổi thời gian ủ (Bảng 2).\n\n**Bảng 2:** Số khuẩn lạc đếm được sau $7$ ngày theo thời gian ủ (giờ)\n\n| Thuốc | 1 giờ | 6 giờ | 12 giờ | 24 giờ |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 22 | 8 | 2 | 0 |\n| *S* | 39 | 12 | 4 | 1 |\n| *T* | 40 | 15 | 6 | 2 |\n| *U* | 41 | 18 | 7 | 3 |\n| *V* | 45 | 22 | 9 | 5 |",
+    "question": "Có bao nhiêu phát biểu sau đây phù hợp với kết quả thí nghiệm trên? (I) Nồng độ thuốc tăng làm tăng khả năng diệt khuẩn; (II) Tăng thời gian ủ làm giảm hiệu quả thuốc; (III) Ở $5\\text{ mM}$, thuốc $V$ không có tác dụng diệt khuẩn; (IV) Thuốc hiệu quả nhất là $R$.",
+    "answer": "C",
+    "explanation": "Phát biểu (I), (III) (vì tại $5\\text{ mM}$ thuốc $V$ cho $50$ khuẩn lạc bằng lô đối chứng) và (IV) đúng; (II) sai vì tăng thời gian ủ làm tăng hiệu quả diệt khuẩn. Có $3$ phát biểu đúng.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  {
+    "id": 101883,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_114",
+    "passage": "**THỬ NGHIỆM HOẠT TÍNH THUỐC KHÁNG SINH**\n\nMột nhà khoa học thử nghiệm khả năng tiêu diệt một chủng vi khuẩn kháng penicillin của $5$ loại thuốc mới ($R, S, T, U, V$).\n\n- **Thí nghiệm 1:** Số lượng vi khuẩn kháng penicillin bằng nhau được cho vào các bình chứa $10{,}0\\text{ mL}$ môi trường dinh dưỡng, ủ $1$ giờ ở $37^\\circ\\text{C}$ với các nồng độ khác nhau của $5$ loại thuốc (lô đối chứng không có thuốc đếm được $50$ khuẩn lạc sau $7$ ngày). Kết quả ở Bảng 1.\n\n**Bảng 1:** Số khuẩn lạc đếm được sau $7$ ngày theo nồng độ thuốc (mM)\n\n| Thuốc | 5 mM | 10 mM | 15 mM | 25 mM |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 41 | 26 | 9 | 0 |\n| *S* | 42 | 29 | 12 | 2 |\n| *T* | 45 | 35 | 20 | 5 |\n| *U* | 47 | 38 | 21 | 6 |\n| *V* | 50 | 40 | 22 | 7 |\n\n- **Thí nghiệm 2:** Thực hiện tương tự Thí nghiệm 1 nhưng tất cả các thuốc thử nghiệm ở cùng một nồng độ và thay đổi thời gian ủ (Bảng 2).\n\n**Bảng 2:** Số khuẩn lạc đếm được sau $7$ ngày theo thời gian ủ (giờ)\n\n| Thuốc | 1 giờ | 6 giờ | 12 giờ | 24 giờ |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 22 | 8 | 2 | 0 |\n| *S* | 39 | 12 | 4 | 1 |\n| *T* | 40 | 15 | 6 | 2 |\n| *U* | 41 | 18 | 7 | 3 |\n| *V* | 45 | 22 | 9 | 5 |",
+    "question": "Để xác định nồng độ thuốc hiệu quả nhất tác động lên vi khuẩn, cần bố trí thêm Thí nghiệm 3 như thế nào?",
+    "answer": "A",
+    "explanation": "Ở $25\\text{ mM}$ mới chỉ thuốc $R$ diệt hoàn toàn ($0$ khuẩn lạc), nên cần giữ quy trình Thí nghiệm 1 và mở rộng dải nồng độ lên $30\\text{ mM}, 35\\text{ mM}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Quy trình giống Thí nghiệm 1, thêm nồng độ $30\\text{ mM}$ và $35\\text{ mM}$.",
+      "Quy trình giống Thí nghiệm 1, giảm thời gian ủ của vi khuẩn.",
+      "Quy trình giống Thí nghiệm 2, thêm thời gian ủ $30$ giờ và $36$ giờ.",
+      "Quy trình giống Thí nghiệm 2, thử trên nhiều nồng độ khác nhau."
+    ]
+  },
+  {
+    "id": 101884,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "passage_id": "KH_114",
+    "passage": "**THỬ NGHIỆM HOẠT TÍNH THUỐC KHÁNG SINH**\n\nMột nhà khoa học thử nghiệm khả năng tiêu diệt một chủng vi khuẩn kháng penicillin của $5$ loại thuốc mới ($R, S, T, U, V$).\n\n- **Thí nghiệm 1:** Số lượng vi khuẩn kháng penicillin bằng nhau được cho vào các bình chứa $10{,}0\\text{ mL}$ môi trường dinh dưỡng, ủ $1$ giờ ở $37^\\circ\\text{C}$ với các nồng độ khác nhau của $5$ loại thuốc (lô đối chứng không có thuốc đếm được $50$ khuẩn lạc sau $7$ ngày). Kết quả ở Bảng 1.\n\n**Bảng 1:** Số khuẩn lạc đếm được sau $7$ ngày theo nồng độ thuốc (mM)\n\n| Thuốc | 5 mM | 10 mM | 15 mM | 25 mM |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 41 | 26 | 9 | 0 |\n| *S* | 42 | 29 | 12 | 2 |\n| *T* | 45 | 35 | 20 | 5 |\n| *U* | 47 | 38 | 21 | 6 |\n| *V* | 50 | 40 | 22 | 7 |\n\n- **Thí nghiệm 2:** Thực hiện tương tự Thí nghiệm 1 nhưng tất cả các thuốc thử nghiệm ở cùng một nồng độ và thay đổi thời gian ủ (Bảng 2).\n\n**Bảng 2:** Số khuẩn lạc đếm được sau $7$ ngày theo thời gian ủ (giờ)\n\n| Thuốc | 1 giờ | 6 giờ | 12 giờ | 24 giờ |\n| :---: | :---: | :---: | :---: | :---: |\n| *R* | 22 | 8 | 2 | 0 |\n| *S* | 39 | 12 | 4 | 1 |\n| *T* | 40 | 15 | 6 | 2 |\n| *U* | 41 | 18 | 7 | 3 |\n| *V* | 45 | 22 | 9 | 5 |",
+    "question": "Kéo thả các từ khóa phù hợp vào chỗ trống: Hiệu quả tiêu diệt vi khuẩn phụ thuộc vào (1)___ và thời gian ủ. Ở nồng độ (2)___, thuốc (3)___ có khả năng tiêu diệt hoàn toàn vi khuẩn. Trong Thí nghiệm 2, hiệu quả tăng theo (4)___ nhưng không phải tất cả đều diệt hoàn toàn sau $24$ giờ.",
+    "answer": {
+      "1": "nồng độ thuốc",
+      "2": "25 mM",
+      "3": "R",
+      "4": "thời gian ủ"
+    },
+    "explanation": "Thí nghiệm 1 khảo sát nồng độ thuốc (tại $25\\text{ mM}$, thuốc $R$ diệt sạch $0$ khuẩn lạc), còn Thí nghiệm 2 khảo sát thời gian ủ.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "wordBank": [
+      "nồng độ thuốc",
+      "25 mM",
+      "R",
+      "thời gian ủ",
+      "15 mM",
+      "S"
+    ]
+  },
+  {
+    "id": 101885,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_115",
+    "passage": "**DINH DƯỠNG KHOÁNG VÀ SỰ PHÁT TRIỂN CỦA TẢO**\n\nĐể đánh giá tác động của các yếu tố dinh dưỡng khoáng và nhiệt độ lên sự phát triển của tảo, các nhà khoa học bố trí $2$ thí nghiệm ở hồ nhân tạo Hồ Số Tám (được ngăn cách thành $2$ lưu vực A và B có diện tích tương đương bởi một vách ngăn không thấm nước).\n\n- **Thí nghiệm 1:** Lưu vực A được bổ sung phosphorus, carbon và nitrogen; lưu vực B chỉ bổ sung carbon và nitrogen. Đo diện tích tảo phát triển trên $1\\text{ m}^2$ mặt nước sau $2$ tháng ở các nhiệt độ khác nhau (Bảng 1).\n\n**Bảng 1:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 1\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Phosphorus, carbon, nitrogen | 0,18 | 0,48 | 0,56 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |\n\n- **Thí nghiệm 2:** Một năm sau, lặp lại Thí nghiệm 1 nhưng thay phosphorus ở lưu vực A bằng sodium bicarbonate ($\\text{NaHCO}_3$) (Bảng 2).\n\n**Bảng 2:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 2\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Sodium bicarbonate, carbon, nitrogen | 0,26 | 0,56 | 0,78 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |",
+    "question": "Hồ Số Tám được chia thành bao nhiêu phần bằng vách ngăn không thấm nước?",
+    "answer": "2",
+    "explanation": "Bài đọc nêu Hồ Số Tám được ngăn cách thành $2$ lưu vực A và B có diện tích tương đương.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_115_lake.svg"
+    ]
+  },
+  {
+    "id": 101886,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_115",
+    "passage": "**DINH DƯỠNG KHOÁNG VÀ SỰ PHÁT TRIỂN CỦA TẢO**\n\nĐể đánh giá tác động của các yếu tố dinh dưỡng khoáng và nhiệt độ lên sự phát triển của tảo, các nhà khoa học bố trí $2$ thí nghiệm ở hồ nhân tạo Hồ Số Tám (được ngăn cách thành $2$ lưu vực A và B có diện tích tương đương bởi một vách ngăn không thấm nước).\n\n- **Thí nghiệm 1:** Lưu vực A được bổ sung phosphorus, carbon và nitrogen; lưu vực B chỉ bổ sung carbon và nitrogen. Đo diện tích tảo phát triển trên $1\\text{ m}^2$ mặt nước sau $2$ tháng ở các nhiệt độ khác nhau (Bảng 1).\n\n**Bảng 1:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 1\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Phosphorus, carbon, nitrogen | 0,18 | 0,48 | 0,56 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |\n\n- **Thí nghiệm 2:** Một năm sau, lặp lại Thí nghiệm 1 nhưng thay phosphorus ở lưu vực A bằng sodium bicarbonate ($\\text{NaHCO}_3$) (Bảng 2).\n\n**Bảng 2:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 2\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Sodium bicarbonate, carbon, nitrogen | 0,26 | 0,56 | 0,78 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |",
+    "question": "Kết quả Thí nghiệm 1 tại lưu vực B ở nhiệt độ $35^\\circ\\text{C}$ cho diện tích tảo phát triển trên $1\\text{ m}^2$ mặt nước là bao nhiêu $\\text{m}^2$?",
+    "answer": "0,08",
+    "explanation": "Đọc Bảng 1 tại lưu vực B, cột $35^\\circ\\text{C}$ cho giá trị $0{,}08\\text{ m}^2$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_115_lake.svg"
+    ]
+  },
+  {
+    "id": 101887,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_115",
+    "passage": "**DINH DƯỠNG KHOÁNG VÀ SỰ PHÁT TRIỂN CỦA TẢO**\n\nĐể đánh giá tác động của các yếu tố dinh dưỡng khoáng và nhiệt độ lên sự phát triển của tảo, các nhà khoa học bố trí $2$ thí nghiệm ở hồ nhân tạo Hồ Số Tám (được ngăn cách thành $2$ lưu vực A và B có diện tích tương đương bởi một vách ngăn không thấm nước).\n\n- **Thí nghiệm 1:** Lưu vực A được bổ sung phosphorus, carbon và nitrogen; lưu vực B chỉ bổ sung carbon và nitrogen. Đo diện tích tảo phát triển trên $1\\text{ m}^2$ mặt nước sau $2$ tháng ở các nhiệt độ khác nhau (Bảng 1).\n\n**Bảng 1:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 1\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Phosphorus, carbon, nitrogen | 0,18 | 0,48 | 0,56 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |\n\n- **Thí nghiệm 2:** Một năm sau, lặp lại Thí nghiệm 1 nhưng thay phosphorus ở lưu vực A bằng sodium bicarbonate ($\\text{NaHCO}_3$) (Bảng 2).\n\n**Bảng 2:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 2\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Sodium bicarbonate, carbon, nitrogen | 0,26 | 0,56 | 0,78 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |",
+    "question": "Trong Thí nghiệm 2 ở lưu vực A khi bổ sung sodium bicarbonate, carbon và nitrogen ở nhiệt độ $25^\\circ\\text{C}$, diện tích tảo phát triển là bao nhiêu $\\text{m}^2$?",
+    "answer": "0,56",
+    "explanation": "Đọc Bảng 2 tại lưu vực A, cột $25^\\circ\\text{C}$ cho giá trị $0{,}56\\text{ m}^2$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_115_lake.svg"
+    ]
+  },
+  {
+    "id": 101888,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_115",
+    "passage": "**DINH DƯỠNG KHOÁNG VÀ SỰ PHÁT TRIỂN CỦA TẢO**\n\nĐể đánh giá tác động của các yếu tố dinh dưỡng khoáng và nhiệt độ lên sự phát triển của tảo, các nhà khoa học bố trí $2$ thí nghiệm ở hồ nhân tạo Hồ Số Tám (được ngăn cách thành $2$ lưu vực A và B có diện tích tương đương bởi một vách ngăn không thấm nước).\n\n- **Thí nghiệm 1:** Lưu vực A được bổ sung phosphorus, carbon và nitrogen; lưu vực B chỉ bổ sung carbon và nitrogen. Đo diện tích tảo phát triển trên $1\\text{ m}^2$ mặt nước sau $2$ tháng ở các nhiệt độ khác nhau (Bảng 1).\n\n**Bảng 1:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 1\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Phosphorus, carbon, nitrogen | 0,18 | 0,48 | 0,56 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |\n\n- **Thí nghiệm 2:** Một năm sau, lặp lại Thí nghiệm 1 nhưng thay phosphorus ở lưu vực A bằng sodium bicarbonate ($\\text{NaHCO}_3$) (Bảng 2).\n\n**Bảng 2:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 2\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Sodium bicarbonate, carbon, nitrogen | 0,26 | 0,56 | 0,78 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |",
+    "question": "Yếu tố được thay đổi (biến độc lập) trong cùng một lưu vực ở Thí nghiệm 1 là:",
+    "answer": "D",
+    "explanation": "Trong mỗi lưu vực ở Thí nghiệm 1, nhà nghiên cứu thay đổi nhiệt độ ($10, 25, 35^\\circ\\text{C}$) để đo diện tích tảo (biến phụ thuộc).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Diện tích mặt nước.",
+      "Tốc độ sinh trưởng của tảo.",
+      "Diện tích tảo phát triển.",
+      "Nhiệt độ."
+    ],
+    "images": [
+      "/diagrams/kh_115_lake.svg"
+    ]
+  },
+  {
+    "id": 101889,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_115",
+    "passage": "**DINH DƯỠNG KHOÁNG VÀ SỰ PHÁT TRIỂN CỦA TẢO**\n\nĐể đánh giá tác động của các yếu tố dinh dưỡng khoáng và nhiệt độ lên sự phát triển của tảo, các nhà khoa học bố trí $2$ thí nghiệm ở hồ nhân tạo Hồ Số Tám (được ngăn cách thành $2$ lưu vực A và B có diện tích tương đương bởi một vách ngăn không thấm nước).\n\n- **Thí nghiệm 1:** Lưu vực A được bổ sung phosphorus, carbon và nitrogen; lưu vực B chỉ bổ sung carbon và nitrogen. Đo diện tích tảo phát triển trên $1\\text{ m}^2$ mặt nước sau $2$ tháng ở các nhiệt độ khác nhau (Bảng 1).\n\n**Bảng 1:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 1\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Phosphorus, carbon, nitrogen | 0,18 | 0,48 | 0,56 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |\n\n- **Thí nghiệm 2:** Một năm sau, lặp lại Thí nghiệm 1 nhưng thay phosphorus ở lưu vực A bằng sodium bicarbonate ($\\text{NaHCO}_3$) (Bảng 2).\n\n**Bảng 2:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 2\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Sodium bicarbonate, carbon, nitrogen | 0,26 | 0,56 | 0,78 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |",
+    "question": "Tảo phát triển mạnh (nở hoa) ảnh hưởng xấu đến hệ sinh thái hồ. Phosphorus và sodium bicarbonate có trong chất tẩy rửa. Giải pháp nào sau đây phù hợp để giảm sự phát triển của tảo trong hồ?",
+    "answer": "B",
+    "explanation": "Cả phosphorus và sodium bicarbonate đều thúc đẩy tảo phát triển mạnh, nên cần giảm lượng nước thải chứa chất tẩy rửa đổ vào hồ.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Tăng nhiệt độ nước hồ.",
+      "Giảm lượng nước thải chứa chất tẩy rửa vào hồ.",
+      "Cân bằng lượng sodium bicarbonate và phosphorus trong chất tẩy rửa.",
+      "Chỉ sử dụng chất tẩy rửa chứa sodium bicarbonate."
+    ],
+    "images": [
+      "/diagrams/kh_115_lake.svg"
+    ]
+  },
+  {
+    "id": 101890,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "passage_id": "KH_115",
+    "passage": "**DINH DƯỠNG KHOÁNG VÀ SỰ PHÁT TRIỂN CỦA TẢO**\n\nĐể đánh giá tác động của các yếu tố dinh dưỡng khoáng và nhiệt độ lên sự phát triển của tảo, các nhà khoa học bố trí $2$ thí nghiệm ở hồ nhân tạo Hồ Số Tám (được ngăn cách thành $2$ lưu vực A và B có diện tích tương đương bởi một vách ngăn không thấm nước).\n\n- **Thí nghiệm 1:** Lưu vực A được bổ sung phosphorus, carbon và nitrogen; lưu vực B chỉ bổ sung carbon và nitrogen. Đo diện tích tảo phát triển trên $1\\text{ m}^2$ mặt nước sau $2$ tháng ở các nhiệt độ khác nhau (Bảng 1).\n\n**Bảng 1:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 1\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Phosphorus, carbon, nitrogen | 0,18 | 0,48 | 0,56 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |\n\n- **Thí nghiệm 2:** Một năm sau, lặp lại Thí nghiệm 1 nhưng thay phosphorus ở lưu vực A bằng sodium bicarbonate ($\\text{NaHCO}_3$) (Bảng 2).\n\n**Bảng 2:** Diện tích tảo phát triển ($\text{m}^2$) trên $1\\text{ m}^2$ mặt nước trong Thí nghiệm 2\n\n| Lưu vực | Chất khoáng bổ sung | $10^\\circ\\text{C}$ | $25^\\circ\\text{C}$ | $35^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: |\n| A | Sodium bicarbonate, carbon, nitrogen | 0,26 | 0,56 | 0,78 |\n| B | Carbon, nitrogen | 0,04 | 0,07 | 0,08 |",
+    "question": "Kéo thả các từ khóa phù hợp vào chỗ trống: Thí nghiệm 1 cho thấy (1)___ thúc đẩy mạnh sự phát triển của tảo khi có mặt carbon và (2)___. Thí nghiệm 2 cho thấy (3)___ hiệu quả hơn phosphorus trong điều kiện đó. Ngoài ra, (4)___ cũng là yếu tố quan trọng ảnh hưởng đến sự phát triển của tảo.",
+    "answer": {
+      "1": "phosphorus",
+      "2": "nitrogen",
+      "3": "sodium bicarbonate",
+      "4": "nhiệt độ"
+    },
+    "explanation": "So sánh lưu vực A và B cho thấy vai trò của phosphorus (TN1) và sodium bicarbonate (TN2) khi có carbon và nitrogen, cùng tác động rõ rệt của nhiệt độ.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_115_lake.svg"
+    ],
+    "wordBank": [
+      "phosphorus",
+      "carbon",
+      "ánh sáng",
+      "nitrogen",
+      "sodium bicarbonate",
+      "nhiệt độ",
+      "độ ẩm"
+    ]
+  },
+  {
+    "id": 101891,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_116",
+    "passage": "**NGHIÊN CỨU SINH SẢN Ở RUỒI GIẤM (*Drosophila pseudoobscura*)**\n\nCác nhà khoa học nghiên cứu hai chủng A, B và các dòng của loài ruồi giấm *Drosophila pseudoobscura* (bộ $8$ NST gồm $1$ NST X, $1$ NST Y, $2$ NST số 2, $2$ NST số 3 và $2$ NST số 4; NST Y không ảnh hưởng chiều dài tinh hoàn).\n\n- **Nghiên cứu 1:** Đánh giá tác động của nhiệt độ lên sản lượng trứng trung bình trên mỗi con cái ở $4$ dòng thuộc $2$ chủng (Bảng 1).\n\n**Bảng 1:** Sản lượng trứng trung bình của $4$ dòng ruồi giấm cái ở các nhiệt độ khác nhau\n\n| Chủng | Dòng | $9^\\circ\\text{C}$ | $14^\\circ\\text{C}$ | $19^\\circ\\text{C}$ | $25^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: | :---: |\n| A | LaGrande | 348 | 984 | 1144 | 395 |\n| A | Texas | 183 | 560 | 1130 | 332 |\n| B | Humboldt | 167 | 1258 | 1697 | 138 |\n| B | Seattle | 104 | 1093 | 1591 | 75 |\n\n- **Nghiên cứu 2:** Đánh giá nguồn gốc NST ảnh hưởng đến chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) ở $18$ nhóm ruồi giấm đực (Bảng 2).\n\n**Bảng 2:** Chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) theo tổ hợp nguồn gốc NST (A hoặc B)\n\n| Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) | Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | A | AA | AA | AA | 650 | 10 | B | BB | BB | BB | 480 |\n| 2 | A | AA | AA | AB | 550 | 11 | B | BB | BB | AB | 480 |\n| 3 | A | AA | AB | AA | 500 | 12 | B | BB | AB | BB | 530 |\n| 4 | A | AB | AA | AA | 640 | 13 | B | AB | BB | BB | 380 |\n| 5 | A | AA | AB | AB | 540 | 14 | B | BB | AB | AB | 530 |\n| 6 | A | AB | AA | AB | 640 | 15 | B | AB | BB | AB | 330 |\n| 7 | A | AB | AB | AA | 550 | 16 | B | AB | AB | BB | 390 |\n| 8 | A | AB | AB | AB | 380 | 17 | B | AB | AB | AB | 130 |\n| 9 | A | BB | BB | BB | 70 | 18 | B | AA | AA | AA | 23 |",
+    "question": "Theo Bảng 1, đối với dòng Seattle, khi nhiệt độ tăng từ $9^\\circ\\text{C}$ lên $25^\\circ\\text{C}$, sản lượng trứng trung bình biến đổi như thế nào?",
+    "answer": "C",
+    "explanation": "Dòng Seattle có sản lượng trứng lần lượt là $104$ ($9^\\circ\\text{C}$), $1093$ ($14^\\circ\\text{C}$), $1591$ ($19^\\circ\\text{C}$) rồi giảm xuống $75$ ($25^\\circ\\text{C}$).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Chỉ tăng lên.",
+      "Chỉ giảm xuống.",
+      "Tăng lên, sau đó giảm xuống.",
+      "Giảm xuống, sau đó tăng lên."
+    ]
+  },
+  {
+    "id": 101892,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_116",
+    "passage": "**NGHIÊN CỨU SINH SẢN Ở RUỒI GIẤM (*Drosophila pseudoobscura*)**\n\nCác nhà khoa học nghiên cứu hai chủng A, B và các dòng của loài ruồi giấm *Drosophila pseudoobscura* (bộ $8$ NST gồm $1$ NST X, $1$ NST Y, $2$ NST số 2, $2$ NST số 3 và $2$ NST số 4; NST Y không ảnh hưởng chiều dài tinh hoàn).\n\n- **Nghiên cứu 1:** Đánh giá tác động của nhiệt độ lên sản lượng trứng trung bình trên mỗi con cái ở $4$ dòng thuộc $2$ chủng (Bảng 1).\n\n**Bảng 1:** Sản lượng trứng trung bình của $4$ dòng ruồi giấm cái ở các nhiệt độ khác nhau\n\n| Chủng | Dòng | $9^\\circ\\text{C}$ | $14^\\circ\\text{C}$ | $19^\\circ\\text{C}$ | $25^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: | :---: |\n| A | LaGrande | 348 | 984 | 1144 | 395 |\n| A | Texas | 183 | 560 | 1130 | 332 |\n| B | Humboldt | 167 | 1258 | 1697 | 138 |\n| B | Seattle | 104 | 1093 | 1591 | 75 |\n\n- **Nghiên cứu 2:** Đánh giá nguồn gốc NST ảnh hưởng đến chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) ở $18$ nhóm ruồi giấm đực (Bảng 2).\n\n**Bảng 2:** Chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) theo tổ hợp nguồn gốc NST (A hoặc B)\n\n| Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) | Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | A | AA | AA | AA | 650 | 10 | B | BB | BB | BB | 480 |\n| 2 | A | AA | AA | AB | 550 | 11 | B | BB | BB | AB | 480 |\n| 3 | A | AA | AB | AA | 500 | 12 | B | BB | AB | BB | 530 |\n| 4 | A | AB | AA | AA | 640 | 13 | B | AB | BB | BB | 380 |\n| 5 | A | AA | AB | AB | 540 | 14 | B | BB | AB | AB | 530 |\n| 6 | A | AB | AA | AB | 640 | 15 | B | AB | BB | AB | 330 |\n| 7 | A | AB | AB | AA | 550 | 16 | B | AB | AB | BB | 390 |\n| 8 | A | AB | AB | AB | 380 | 17 | B | AB | AB | AB | 130 |\n| 9 | A | BB | BB | BB | 70 | 18 | B | AA | AA | AA | 23 |",
+    "question": "Theo Bảng 2, các cá thể trong nhóm nào sau đây có số lượng NST nguồn gốc chủng B nhiều nhất?",
+    "answer": "B",
+    "explanation": "Nhóm 10 có toàn bộ NST đều thuộc chủng B (X là B, cặp 2, 3, 4 đều BB — tổng $7$ NST thường/X thuộc B).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Nhóm 4.",
+      "Nhóm 10.",
+      "Nhóm 14.",
+      "Nhóm 17."
+    ]
+  },
+  {
+    "id": 101893,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_116",
+    "passage": "**NGHIÊN CỨU SINH SẢN Ở RUỒI GIẤM (*Drosophila pseudoobscura*)**\n\nCác nhà khoa học nghiên cứu hai chủng A, B và các dòng của loài ruồi giấm *Drosophila pseudoobscura* (bộ $8$ NST gồm $1$ NST X, $1$ NST Y, $2$ NST số 2, $2$ NST số 3 và $2$ NST số 4; NST Y không ảnh hưởng chiều dài tinh hoàn).\n\n- **Nghiên cứu 1:** Đánh giá tác động của nhiệt độ lên sản lượng trứng trung bình trên mỗi con cái ở $4$ dòng thuộc $2$ chủng (Bảng 1).\n\n**Bảng 1:** Sản lượng trứng trung bình của $4$ dòng ruồi giấm cái ở các nhiệt độ khác nhau\n\n| Chủng | Dòng | $9^\\circ\\text{C}$ | $14^\\circ\\text{C}$ | $19^\\circ\\text{C}$ | $25^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: | :---: |\n| A | LaGrande | 348 | 984 | 1144 | 395 |\n| A | Texas | 183 | 560 | 1130 | 332 |\n| B | Humboldt | 167 | 1258 | 1697 | 138 |\n| B | Seattle | 104 | 1093 | 1591 | 75 |\n\n- **Nghiên cứu 2:** Đánh giá nguồn gốc NST ảnh hưởng đến chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) ở $18$ nhóm ruồi giấm đực (Bảng 2).\n\n**Bảng 2:** Chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) theo tổ hợp nguồn gốc NST (A hoặc B)\n\n| Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) | Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | A | AA | AA | AA | 650 | 10 | B | BB | BB | BB | 480 |\n| 2 | A | AA | AA | AB | 550 | 11 | B | BB | BB | AB | 480 |\n| 3 | A | AA | AB | AA | 500 | 12 | B | BB | AB | BB | 530 |\n| 4 | A | AB | AA | AA | 640 | 13 | B | AB | BB | BB | 380 |\n| 5 | A | AA | AB | AB | 540 | 14 | B | BB | AB | AB | 530 |\n| 6 | A | AB | AA | AB | 640 | 15 | B | AB | BB | AB | 330 |\n| 7 | A | AB | AB | AA | 550 | 16 | B | AB | AB | BB | 390 |\n| 8 | A | AB | AB | AB | 380 | 17 | B | AB | AB | AB | 130 |\n| 9 | A | BB | BB | BB | 70 | 18 | B | AA | AA | AA | 23 |",
+    "question": "Một nhà khoa học muốn nuôi ruồi giấm cái để thu thập nhiều trứng nhất có thể. Dựa vào Bảng 1, nên chọn dòng nào ở nhiệt độ nào?",
+    "answer": "D",
+    "explanation": "Trong Bảng 1, giá trị cao nhất là $1697$ trứng/con cái ở dòng Humboldt (chủng B) tại $19^\\circ\\text{C}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Dòng LaGrande từ chủng A ở $9^\\circ\\text{C}$.",
+      "Dòng LaGrande từ chủng A ở $19^\\circ\\text{C}$.",
+      "Dòng Humboldt từ chủng B ở $9^\\circ\\text{C}$.",
+      "Dòng Humboldt từ chủng B ở $19^\\circ\\text{C}$."
+    ]
+  },
+  {
+    "id": 101894,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_116",
+    "passage": "**NGHIÊN CỨU SINH SẢN Ở RUỒI GIẤM (*Drosophila pseudoobscura*)**\n\nCác nhà khoa học nghiên cứu hai chủng A, B và các dòng của loài ruồi giấm *Drosophila pseudoobscura* (bộ $8$ NST gồm $1$ NST X, $1$ NST Y, $2$ NST số 2, $2$ NST số 3 và $2$ NST số 4; NST Y không ảnh hưởng chiều dài tinh hoàn).\n\n- **Nghiên cứu 1:** Đánh giá tác động của nhiệt độ lên sản lượng trứng trung bình trên mỗi con cái ở $4$ dòng thuộc $2$ chủng (Bảng 1).\n\n**Bảng 1:** Sản lượng trứng trung bình của $4$ dòng ruồi giấm cái ở các nhiệt độ khác nhau\n\n| Chủng | Dòng | $9^\\circ\\text{C}$ | $14^\\circ\\text{C}$ | $19^\\circ\\text{C}$ | $25^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: | :---: |\n| A | LaGrande | 348 | 984 | 1144 | 395 |\n| A | Texas | 183 | 560 | 1130 | 332 |\n| B | Humboldt | 167 | 1258 | 1697 | 138 |\n| B | Seattle | 104 | 1093 | 1591 | 75 |\n\n- **Nghiên cứu 2:** Đánh giá nguồn gốc NST ảnh hưởng đến chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) ở $18$ nhóm ruồi giấm đực (Bảng 2).\n\n**Bảng 2:** Chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) theo tổ hợp nguồn gốc NST (A hoặc B)\n\n| Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) | Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | A | AA | AA | AA | 650 | 10 | B | BB | BB | BB | 480 |\n| 2 | A | AA | AA | AB | 550 | 11 | B | BB | BB | AB | 480 |\n| 3 | A | AA | AB | AA | 500 | 12 | B | BB | AB | BB | 530 |\n| 4 | A | AB | AA | AA | 640 | 13 | B | AB | BB | BB | 380 |\n| 5 | A | AA | AB | AB | 540 | 14 | B | BB | AB | AB | 530 |\n| 6 | A | AB | AA | AB | 640 | 15 | B | AB | BB | AB | 330 |\n| 7 | A | AB | AB | AA | 550 | 16 | B | AB | AB | BB | 390 |\n| 8 | A | AB | AB | AB | 380 | 17 | B | AB | AB | AB | 130 |\n| 9 | A | BB | BB | BB | 70 | 18 | B | AA | AA | AA | 23 |",
+    "question": "Một ruồi giấm đực có bộ NST gồm: $1$ NST Y, $1$ NST X từ chủng B, hai NST số 2 từ chủng B, hai NST số 3 từ chủng B, một NST số 4 từ chủng A và một NST số 4 từ chủng B. Chiều dài tinh hoàn trung bình của cá thể này là:",
+    "answer": "C",
+    "explanation": "Tổ hợp NST (X=B, số 2=BB, số 3=BB, số 4=AB) tương ứng với Nhóm 11 trong Bảng 2, có chiều dài tinh hoàn trung bình là $480\\,\\mu\\text{m}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "$280\\,\\mu\\text{m}$",
+      "$380\\,\\mu\\text{m}$",
+      "$480\\,\\mu\\text{m}$",
+      "$580\\,\\mu\\text{m}$"
+    ]
+  },
+  {
+    "id": 101895,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_116",
+    "passage": "**NGHIÊN CỨU SINH SẢN Ở RUỒI GIẤM (*Drosophila pseudoobscura*)**\n\nCác nhà khoa học nghiên cứu hai chủng A, B và các dòng của loài ruồi giấm *Drosophila pseudoobscura* (bộ $8$ NST gồm $1$ NST X, $1$ NST Y, $2$ NST số 2, $2$ NST số 3 và $2$ NST số 4; NST Y không ảnh hưởng chiều dài tinh hoàn).\n\n- **Nghiên cứu 1:** Đánh giá tác động của nhiệt độ lên sản lượng trứng trung bình trên mỗi con cái ở $4$ dòng thuộc $2$ chủng (Bảng 1).\n\n**Bảng 1:** Sản lượng trứng trung bình của $4$ dòng ruồi giấm cái ở các nhiệt độ khác nhau\n\n| Chủng | Dòng | $9^\\circ\\text{C}$ | $14^\\circ\\text{C}$ | $19^\\circ\\text{C}$ | $25^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: | :---: |\n| A | LaGrande | 348 | 984 | 1144 | 395 |\n| A | Texas | 183 | 560 | 1130 | 332 |\n| B | Humboldt | 167 | 1258 | 1697 | 138 |\n| B | Seattle | 104 | 1093 | 1591 | 75 |\n\n- **Nghiên cứu 2:** Đánh giá nguồn gốc NST ảnh hưởng đến chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) ở $18$ nhóm ruồi giấm đực (Bảng 2).\n\n**Bảng 2:** Chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) theo tổ hợp nguồn gốc NST (A hoặc B)\n\n| Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) | Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | A | AA | AA | AA | 650 | 10 | B | BB | BB | BB | 480 |\n| 2 | A | AA | AA | AB | 550 | 11 | B | BB | BB | AB | 480 |\n| 3 | A | AA | AB | AA | 500 | 12 | B | BB | AB | BB | 530 |\n| 4 | A | AB | AA | AA | 640 | 13 | B | AB | BB | BB | 380 |\n| 5 | A | AA | AB | AB | 540 | 14 | B | BB | AB | AB | 530 |\n| 6 | A | AB | AA | AB | 640 | 15 | B | AB | BB | AB | 330 |\n| 7 | A | AB | AB | AA | 550 | 16 | B | AB | AB | BB | 390 |\n| 8 | A | AB | AB | AB | 380 | 17 | B | AB | AB | AB | 130 |\n| 9 | A | BB | BB | BB | 70 | 18 | B | AA | AA | AA | 23 |",
+    "question": "Bảng 2 không có dạng ruồi đực nào sau đây (chỉ xét các NST được liệt kê)?",
+    "answer": "A",
+    "explanation": "Trong Bảng 2, chưa có nhóm nào đồng thời có cặp số 2 là AA và cặp số 3 là BB.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Hai NST số 2 từ chủng A và hai NST số 3 từ chủng B.",
+      "Hai NST số 2 từ chủng A và hai NST số 3 từ chủng A.",
+      "Một NST X từ chủng A và hai NST số 3 từ chủng A.",
+      "Một NST X từ chủng A và hai NST số 3 từ chủng B."
+    ]
+  },
+  {
+    "id": 101896,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_116",
+    "passage": "**NGHIÊN CỨU SINH SẢN Ở RUỒI GIẤM (*Drosophila pseudoobscura*)**\n\nCác nhà khoa học nghiên cứu hai chủng A, B và các dòng của loài ruồi giấm *Drosophila pseudoobscura* (bộ $8$ NST gồm $1$ NST X, $1$ NST Y, $2$ NST số 2, $2$ NST số 3 và $2$ NST số 4; NST Y không ảnh hưởng chiều dài tinh hoàn).\n\n- **Nghiên cứu 1:** Đánh giá tác động của nhiệt độ lên sản lượng trứng trung bình trên mỗi con cái ở $4$ dòng thuộc $2$ chủng (Bảng 1).\n\n**Bảng 1:** Sản lượng trứng trung bình của $4$ dòng ruồi giấm cái ở các nhiệt độ khác nhau\n\n| Chủng | Dòng | $9^\\circ\\text{C}$ | $14^\\circ\\text{C}$ | $19^\\circ\\text{C}$ | $25^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: | :---: |\n| A | LaGrande | 348 | 984 | 1144 | 395 |\n| A | Texas | 183 | 560 | 1130 | 332 |\n| B | Humboldt | 167 | 1258 | 1697 | 138 |\n| B | Seattle | 104 | 1093 | 1591 | 75 |\n\n- **Nghiên cứu 2:** Đánh giá nguồn gốc NST ảnh hưởng đến chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) ở $18$ nhóm ruồi giấm đực (Bảng 2).\n\n**Bảng 2:** Chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) theo tổ hợp nguồn gốc NST (A hoặc B)\n\n| Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) | Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | A | AA | AA | AA | 650 | 10 | B | BB | BB | BB | 480 |\n| 2 | A | AA | AA | AB | 550 | 11 | B | BB | BB | AB | 480 |\n| 3 | A | AA | AB | AA | 500 | 12 | B | BB | AB | BB | 530 |\n| 4 | A | AB | AA | AA | 640 | 13 | B | AB | BB | BB | 380 |\n| 5 | A | AA | AB | AB | 540 | 14 | B | BB | AB | AB | 530 |\n| 6 | A | AB | AA | AB | 640 | 15 | B | AB | BB | AB | 330 |\n| 7 | A | AB | AB | AA | 550 | 16 | B | AB | AB | BB | 390 |\n| 8 | A | AB | AB | AB | 380 | 17 | B | AB | AB | AB | 130 |\n| 9 | A | BB | BB | BB | 70 | 18 | B | AA | AA | AA | 23 |",
+    "question": "Theo Bảng 2, nếu một ruồi đực có $1$ NST Y, $6$ NST từ chủng A và chỉ $1$ NST từ chủng B, chiều dài tinh hoàn ngắn nhất khi NST từ chủng B đó là loại nào?",
+    "answer": "A",
+    "explanation": "So sánh các nhóm có đúng $1$ NST B: X=B (Nhóm 18: $23\\,\\mu\\text{m}$), số 2=AB (Nhóm 4: $640$), số 3=AB (Nhóm 3: $500$), số 4=AB (Nhóm 2: $550$). Ngắn nhất khi NST X thuộc chủng B.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "NST X.",
+      "NST số 2.",
+      "NST số 3.",
+      "NST số 4."
+    ]
+  },
+  {
+    "id": 101897,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "passage_id": "KH_116",
+    "passage": "**NGHIÊN CỨU SINH SẢN Ở RUỒI GIẤM (*Drosophila pseudoobscura*)**\n\nCác nhà khoa học nghiên cứu hai chủng A, B và các dòng của loài ruồi giấm *Drosophila pseudoobscura* (bộ $8$ NST gồm $1$ NST X, $1$ NST Y, $2$ NST số 2, $2$ NST số 3 và $2$ NST số 4; NST Y không ảnh hưởng chiều dài tinh hoàn).\n\n- **Nghiên cứu 1:** Đánh giá tác động của nhiệt độ lên sản lượng trứng trung bình trên mỗi con cái ở $4$ dòng thuộc $2$ chủng (Bảng 1).\n\n**Bảng 1:** Sản lượng trứng trung bình của $4$ dòng ruồi giấm cái ở các nhiệt độ khác nhau\n\n| Chủng | Dòng | $9^\\circ\\text{C}$ | $14^\\circ\\text{C}$ | $19^\\circ\\text{C}$ | $25^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: | :---: |\n| A | LaGrande | 348 | 984 | 1144 | 395 |\n| A | Texas | 183 | 560 | 1130 | 332 |\n| B | Humboldt | 167 | 1258 | 1697 | 138 |\n| B | Seattle | 104 | 1093 | 1591 | 75 |\n\n- **Nghiên cứu 2:** Đánh giá nguồn gốc NST ảnh hưởng đến chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) ở $18$ nhóm ruồi giấm đực (Bảng 2).\n\n**Bảng 2:** Chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) theo tổ hợp nguồn gốc NST (A hoặc B)\n\n| Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) | Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | A | AA | AA | AA | 650 | 10 | B | BB | BB | BB | 480 |\n| 2 | A | AA | AA | AB | 550 | 11 | B | BB | BB | AB | 480 |\n| 3 | A | AA | AB | AA | 500 | 12 | B | BB | AB | BB | 530 |\n| 4 | A | AB | AA | AA | 640 | 13 | B | AB | BB | BB | 380 |\n| 5 | A | AA | AB | AB | 540 | 14 | B | BB | AB | AB | 530 |\n| 6 | A | AB | AA | AB | 640 | 15 | B | AB | BB | AB | 330 |\n| 7 | A | AB | AB | AA | 550 | 16 | B | AB | AB | BB | 390 |\n| 8 | A | AB | AB | AB | 380 | 17 | B | AB | AB | AB | 130 |\n| 9 | A | BB | BB | BB | 70 | 18 | B | AA | AA | AA | 23 |",
+    "question": "Khi nói về Nghiên cứu 1, các phát biểu sau đây là đúng hay sai?",
+    "answer": "a: Sai; b: Sai; c: Sai",
+    "explanation": "Ở $14^\\circ\\text{C}$ và $19^\\circ\\text{C}$, dòng Texas thấp hơn Seattle ((a) Sai). Ở $19^\\circ\\text{C}$, dòng Humboldt ($1697$) cao hơn LaGrande ($1144$) ((b) Sai).\nỞ $14^\\circ\\text{C}$, hai dòng chủng A là $984$ và $560$ đều dưới $1000$ trứng ((c) Sai).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dòng Seattle có sản lượng trứng thấp nhất ở tất cả các nhiệt độ."
+      },
+      {
+        "id": "b",
+        "text": "Ở $19^\\circ\\text{C}$, sản lượng trứng của dòng LaGrande đạt cao nhất."
+      },
+      {
+        "id": "c",
+        "text": "Ở $14^\\circ\\text{C}$, tất cả các dòng đều có sản lượng trên $1000$ trứng."
+      }
+    ]
+  },
+  {
+    "id": 101898,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "passage_id": "KH_116",
+    "passage": "**NGHIÊN CỨU SINH SẢN Ở RUỒI GIẤM (*Drosophila pseudoobscura*)**\n\nCác nhà khoa học nghiên cứu hai chủng A, B và các dòng của loài ruồi giấm *Drosophila pseudoobscura* (bộ $8$ NST gồm $1$ NST X, $1$ NST Y, $2$ NST số 2, $2$ NST số 3 và $2$ NST số 4; NST Y không ảnh hưởng chiều dài tinh hoàn).\n\n- **Nghiên cứu 1:** Đánh giá tác động của nhiệt độ lên sản lượng trứng trung bình trên mỗi con cái ở $4$ dòng thuộc $2$ chủng (Bảng 1).\n\n**Bảng 1:** Sản lượng trứng trung bình của $4$ dòng ruồi giấm cái ở các nhiệt độ khác nhau\n\n| Chủng | Dòng | $9^\\circ\\text{C}$ | $14^\\circ\\text{C}$ | $19^\\circ\\text{C}$ | $25^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: | :---: |\n| A | LaGrande | 348 | 984 | 1144 | 395 |\n| A | Texas | 183 | 560 | 1130 | 332 |\n| B | Humboldt | 167 | 1258 | 1697 | 138 |\n| B | Seattle | 104 | 1093 | 1591 | 75 |\n\n- **Nghiên cứu 2:** Đánh giá nguồn gốc NST ảnh hưởng đến chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) ở $18$ nhóm ruồi giấm đực (Bảng 2).\n\n**Bảng 2:** Chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) theo tổ hợp nguồn gốc NST (A hoặc B)\n\n| Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) | Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | A | AA | AA | AA | 650 | 10 | B | BB | BB | BB | 480 |\n| 2 | A | AA | AA | AB | 550 | 11 | B | BB | BB | AB | 480 |\n| 3 | A | AA | AB | AA | 500 | 12 | B | BB | AB | BB | 530 |\n| 4 | A | AB | AA | AA | 640 | 13 | B | AB | BB | BB | 380 |\n| 5 | A | AA | AB | AB | 540 | 14 | B | BB | AB | AB | 530 |\n| 6 | A | AB | AA | AB | 640 | 15 | B | AB | BB | AB | 330 |\n| 7 | A | AB | AB | AA | 550 | 16 | B | AB | AB | BB | 390 |\n| 8 | A | AB | AB | AB | 380 | 17 | B | AB | AB | AB | 130 |\n| 9 | A | BB | BB | BB | 70 | 18 | B | AA | AA | AA | 23 |",
+    "question": "Khi nói về Nghiên cứu 2, các phát biểu sau đây là đúng hay sai?",
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Đúng",
+    "explanation": "Chiều dài tinh hoàn đo bằng $\\mu\\text{m}$ ((a) Đúng). Nhóm 1 toàn NST chủng A và dài nhất $650\\,\\mu\\text{m}$ ((b) Đúng).\nGhi chú nêu NST Y không ảnh hưởng chiều dài tinh hoàn ((c) Sai); Nhóm 17 có cặp 2, 3, 4 đều dị hợp AB ((d) Đúng).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Chiều dài tinh hoàn được đo bằng đơn vị micromet ($\\mu\\text{m}$)."
+      },
+      {
+        "id": "b",
+        "text": "Nhóm 1 có tất cả các NST trong bảng đều thuộc chủng A và có chiều dài tinh hoàn lớn nhất."
+      },
+      {
+        "id": "c",
+        "text": "Nhiễm sắc thể Y ảnh hưởng trực tiếp đến chiều dài tinh hoàn trung bình."
+      },
+      {
+        "id": "d",
+        "text": "Nhóm 17 có tất cả các nhiễm sắc thể thường đều khác nguồn (AB)."
+      }
+    ]
+  },
+  {
+    "id": 101899,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_116",
+    "passage": "**NGHIÊN CỨU SINH SẢN Ở RUỒI GIẤM (*Drosophila pseudoobscura*)**\n\nCác nhà khoa học nghiên cứu hai chủng A, B và các dòng của loài ruồi giấm *Drosophila pseudoobscura* (bộ $8$ NST gồm $1$ NST X, $1$ NST Y, $2$ NST số 2, $2$ NST số 3 và $2$ NST số 4; NST Y không ảnh hưởng chiều dài tinh hoàn).\n\n- **Nghiên cứu 1:** Đánh giá tác động của nhiệt độ lên sản lượng trứng trung bình trên mỗi con cái ở $4$ dòng thuộc $2$ chủng (Bảng 1).\n\n**Bảng 1:** Sản lượng trứng trung bình của $4$ dòng ruồi giấm cái ở các nhiệt độ khác nhau\n\n| Chủng | Dòng | $9^\\circ\\text{C}$ | $14^\\circ\\text{C}$ | $19^\\circ\\text{C}$ | $25^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: | :---: |\n| A | LaGrande | 348 | 984 | 1144 | 395 |\n| A | Texas | 183 | 560 | 1130 | 332 |\n| B | Humboldt | 167 | 1258 | 1697 | 138 |\n| B | Seattle | 104 | 1093 | 1591 | 75 |\n\n- **Nghiên cứu 2:** Đánh giá nguồn gốc NST ảnh hưởng đến chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) ở $18$ nhóm ruồi giấm đực (Bảng 2).\n\n**Bảng 2:** Chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) theo tổ hợp nguồn gốc NST (A hoặc B)\n\n| Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) | Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | A | AA | AA | AA | 650 | 10 | B | BB | BB | BB | 480 |\n| 2 | A | AA | AA | AB | 550 | 11 | B | BB | BB | AB | 480 |\n| 3 | A | AA | AB | AA | 500 | 12 | B | BB | AB | BB | 530 |\n| 4 | A | AB | AA | AA | 640 | 13 | B | AB | BB | BB | 380 |\n| 5 | A | AA | AB | AB | 540 | 14 | B | BB | AB | AB | 530 |\n| 6 | A | AB | AA | AB | 640 | 15 | B | AB | BB | AB | 330 |\n| 7 | A | AB | AB | AA | 550 | 16 | B | AB | AB | BB | 390 |\n| 8 | A | AB | AB | AB | 380 | 17 | B | AB | AB | AB | 130 |\n| 9 | A | BB | BB | BB | 70 | 18 | B | AA | AA | AA | 23 |",
+    "question": "Trong Nghiên cứu 1, ở nhiệt độ $9^\\circ\\text{C}$, dòng ruồi nào có sản lượng trứng trung bình cao nhất?",
+    "answer": "LaGrande",
+    "explanation": "Tại $9^\\circ\\text{C}$, dòng LaGrande có sản lượng $348$ trứng, cao nhất trong $4$ dòng.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101900,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Kien_thuc_Khoa_hoc",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_116",
+    "passage": "**NGHIÊN CỨU SINH SẢN Ở RUỒI GIẤM (*Drosophila pseudoobscura*)**\n\nCác nhà khoa học nghiên cứu hai chủng A, B và các dòng của loài ruồi giấm *Drosophila pseudoobscura* (bộ $8$ NST gồm $1$ NST X, $1$ NST Y, $2$ NST số 2, $2$ NST số 3 và $2$ NST số 4; NST Y không ảnh hưởng chiều dài tinh hoàn).\n\n- **Nghiên cứu 1:** Đánh giá tác động của nhiệt độ lên sản lượng trứng trung bình trên mỗi con cái ở $4$ dòng thuộc $2$ chủng (Bảng 1).\n\n**Bảng 1:** Sản lượng trứng trung bình của $4$ dòng ruồi giấm cái ở các nhiệt độ khác nhau\n\n| Chủng | Dòng | $9^\\circ\\text{C}$ | $14^\\circ\\text{C}$ | $19^\\circ\\text{C}$ | $25^\\circ\\text{C}$ |\n| :---: | :--- | :---: | :---: | :---: | :---: |\n| A | LaGrande | 348 | 984 | 1144 | 395 |\n| A | Texas | 183 | 560 | 1130 | 332 |\n| B | Humboldt | 167 | 1258 | 1697 | 138 |\n| B | Seattle | 104 | 1093 | 1591 | 75 |\n\n- **Nghiên cứu 2:** Đánh giá nguồn gốc NST ảnh hưởng đến chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) ở $18$ nhóm ruồi giấm đực (Bảng 2).\n\n**Bảng 2:** Chiều dài trung bình tinh hoàn ($\\mu\\text{m}$) theo tổ hợp nguồn gốc NST (A hoặc B)\n\n| Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) | Nhóm | X | Số 2 | Số 3 | Số 4 | Chiều dài TB ($\\mu\\text{m}$) |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | A | AA | AA | AA | 650 | 10 | B | BB | BB | BB | 480 |\n| 2 | A | AA | AA | AB | 550 | 11 | B | BB | BB | AB | 480 |\n| 3 | A | AA | AB | AA | 500 | 12 | B | BB | AB | BB | 530 |\n| 4 | A | AB | AA | AA | 640 | 13 | B | AB | BB | BB | 380 |\n| 5 | A | AA | AB | AB | 540 | 14 | B | BB | AB | AB | 530 |\n| 6 | A | AB | AA | AB | 640 | 15 | B | AB | BB | AB | 330 |\n| 7 | A | AB | AB | AA | 550 | 16 | B | AB | AB | BB | 390 |\n| 8 | A | AB | AB | AB | 380 | 17 | B | AB | AB | AB | 130 |\n| 9 | A | BB | BB | BB | 70 | 18 | B | AA | AA | AA | 23 |",
+    "question": "Trong Nghiên cứu 2, ruồi giấm đực có tổng cộng bao nhiêu nhiễm sắc thể trong một tế bào?",
+    "answer": "8",
+    "explanation": "Ghi chú dưới Bảng 2 nêu rõ: ruồi giấm đực có $8$ NST ($1$ X, $1$ Y, $2$ số 2, $2$ số 3, $2$ số 4).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101901,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_117",
+    "passage": "**TẬP TÍNH ĐỘNG VẬT — TÍCH TRỮ HẠT Ở CHUỘT ĐỒNG CHÂU ÂU**\n\nChuột đồng châu Âu (*Cricetus cricetus*) có tập tính tìm và tích trữ hạt. Các nhà khoa học giả định rằng chuột có xu hướng tích trữ các hạt được ngâm trong nước ép trái cây ưa thích.\n\n- **Thí nghiệm 1:** Ngâm hạt bí ngô (*Cucurbita pepa*) trong $5$ loại nước ép (xoài, chanh, dừa, táo, cam) rồi phơi khô. Đặt $50$ hạt ($10$ hạt mỗi loại) vào lồng kính. Thả lần lượt từng con trong $25$ con chuột mới bắt từ Bỉ vào lồng trong $30$ phút, cứ chuột lấy $1$ hạt thì bổ sung ngay $1$ hạt cùng loại. Kết quả trung bình ở Hình 1.\n- **Thí nghiệm 2:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột khác bắt từ Bỉ nhưng đã được nuôi nhốt tại cơ sở nghiên cứu trong $2$ tháng (Hình 2).\n- **Thí nghiệm 3:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột vừa bắt từ Nga (Hình 3).",
+    "question": "Có tổng cộng bao nhiêu con chuột được bắt từ nước Bỉ tham gia vào các thí nghiệm trên?",
+    "answer": "50",
+    "explanation": "Thí nghiệm 1 dùng $25$ con chuột từ Bỉ và Thí nghiệm 2 dùng $25$ con chuột khác từ Bỉ, tổng cộng $50$ con.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_117_hamster.svg"
+    ]
+  },
+  {
+    "id": 101902,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_117",
+    "passage": "**TẬP TÍNH ĐỘNG VẬT — TÍCH TRỮ HẠT Ở CHUỘT ĐỒNG CHÂU ÂU**\n\nChuột đồng châu Âu (*Cricetus cricetus*) có tập tính tìm và tích trữ hạt. Các nhà khoa học giả định rằng chuột có xu hướng tích trữ các hạt được ngâm trong nước ép trái cây ưa thích.\n\n- **Thí nghiệm 1:** Ngâm hạt bí ngô (*Cucurbita pepa*) trong $5$ loại nước ép (xoài, chanh, dừa, táo, cam) rồi phơi khô. Đặt $50$ hạt ($10$ hạt mỗi loại) vào lồng kính. Thả lần lượt từng con trong $25$ con chuột mới bắt từ Bỉ vào lồng trong $30$ phút, cứ chuột lấy $1$ hạt thì bổ sung ngay $1$ hạt cùng loại. Kết quả trung bình ở Hình 1.\n- **Thí nghiệm 2:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột khác bắt từ Bỉ nhưng đã được nuôi nhốt tại cơ sở nghiên cứu trong $2$ tháng (Hình 2).\n- **Thí nghiệm 3:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột vừa bắt từ Nga (Hình 3).",
+    "question": "Thời gian thu thập dữ liệu đối với mỗi con chuột trong mỗi thí nghiệm là bao nhiêu phút?",
+    "answer": "30",
+    "explanation": "Bài đọc nêu rõ chuột được thả vào lồng kính và ghi nhận số hạt trong vòng $30$ phút.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_117_hamster.svg"
+    ]
+  },
+  {
+    "id": 101903,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_117",
+    "passage": "**TẬP TÍNH ĐỘNG VẬT — TÍCH TRỮ HẠT Ở CHUỘT ĐỒNG CHÂU ÂU**\n\nChuột đồng châu Âu (*Cricetus cricetus*) có tập tính tìm và tích trữ hạt. Các nhà khoa học giả định rằng chuột có xu hướng tích trữ các hạt được ngâm trong nước ép trái cây ưa thích.\n\n- **Thí nghiệm 1:** Ngâm hạt bí ngô (*Cucurbita pepa*) trong $5$ loại nước ép (xoài, chanh, dừa, táo, cam) rồi phơi khô. Đặt $50$ hạt ($10$ hạt mỗi loại) vào lồng kính. Thả lần lượt từng con trong $25$ con chuột mới bắt từ Bỉ vào lồng trong $30$ phút, cứ chuột lấy $1$ hạt thì bổ sung ngay $1$ hạt cùng loại. Kết quả trung bình ở Hình 1.\n- **Thí nghiệm 2:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột khác bắt từ Bỉ nhưng đã được nuôi nhốt tại cơ sở nghiên cứu trong $2$ tháng (Hình 2).\n- **Thí nghiệm 3:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột vừa bắt từ Nga (Hình 3).",
+    "question": "Nhận định: \"Ở cả $3$ thí nghiệm trên đều sử dụng các con chuột thuộc cùng một loài\" là đúng hay sai?",
+    "answer": "Đúng",
+    "explanation": "Cả ba thí nghiệm đều sử dụng chuột đồng châu Âu (*Cricetus cricetus*).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "images": [
+      "/diagrams/kh_117_hamster.svg"
+    ]
+  },
+  {
+    "id": 101904,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_117",
+    "passage": "**TẬP TÍNH ĐỘNG VẬT — TÍCH TRỮ HẠT Ở CHUỘT ĐỒNG CHÂU ÂU**\n\nChuột đồng châu Âu (*Cricetus cricetus*) có tập tính tìm và tích trữ hạt. Các nhà khoa học giả định rằng chuột có xu hướng tích trữ các hạt được ngâm trong nước ép trái cây ưa thích.\n\n- **Thí nghiệm 1:** Ngâm hạt bí ngô (*Cucurbita pepa*) trong $5$ loại nước ép (xoài, chanh, dừa, táo, cam) rồi phơi khô. Đặt $50$ hạt ($10$ hạt mỗi loại) vào lồng kính. Thả lần lượt từng con trong $25$ con chuột mới bắt từ Bỉ vào lồng trong $30$ phút, cứ chuột lấy $1$ hạt thì bổ sung ngay $1$ hạt cùng loại. Kết quả trung bình ở Hình 1.\n- **Thí nghiệm 2:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột khác bắt từ Bỉ nhưng đã được nuôi nhốt tại cơ sở nghiên cứu trong $2$ tháng (Hình 2).\n- **Thí nghiệm 3:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột vừa bắt từ Nga (Hình 3).",
+    "question": "Nhận định: \"Thí nghiệm được thực hiện trên $5$ loại hạt của $5$ loài cây khác nhau\" là đúng hay sai?",
+    "answer": "Sai",
+    "explanation": "Thí nghiệm chỉ dùng một loại hạt duy nhất là hạt bí ngô (*Cucurbita pepa*) ngâm trong $5$ loại nước ép trái cây khác nhau.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "images": [
+      "/diagrams/kh_117_hamster.svg"
+    ]
+  },
+  {
+    "id": 101905,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_117",
+    "passage": "**TẬP TÍNH ĐỘNG VẬT — TÍCH TRỮ HẠT Ở CHUỘT ĐỒNG CHÂU ÂU**\n\nChuột đồng châu Âu (*Cricetus cricetus*) có tập tính tìm và tích trữ hạt. Các nhà khoa học giả định rằng chuột có xu hướng tích trữ các hạt được ngâm trong nước ép trái cây ưa thích.\n\n- **Thí nghiệm 1:** Ngâm hạt bí ngô (*Cucurbita pepa*) trong $5$ loại nước ép (xoài, chanh, dừa, táo, cam) rồi phơi khô. Đặt $50$ hạt ($10$ hạt mỗi loại) vào lồng kính. Thả lần lượt từng con trong $25$ con chuột mới bắt từ Bỉ vào lồng trong $30$ phút, cứ chuột lấy $1$ hạt thì bổ sung ngay $1$ hạt cùng loại. Kết quả trung bình ở Hình 1.\n- **Thí nghiệm 2:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột khác bắt từ Bỉ nhưng đã được nuôi nhốt tại cơ sở nghiên cứu trong $2$ tháng (Hình 2).\n- **Thí nghiệm 3:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột vừa bắt từ Nga (Hình 3).",
+    "question": "Loại hạt ngâm trong nước ép nào được chuột thu thập ít nhất trong cả $3$ thí nghiệm?",
+    "answer": "Chanh",
+    "explanation": "Quan sát Hình 1, 2, 3, cột Chanh luôn thấp nhất ($1, 2, 1$ hạt).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_117_hamster.svg"
+    ]
+  },
+  {
+    "id": 101906,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_117",
+    "passage": "**TẬP TÍNH ĐỘNG VẬT — TÍCH TRỮ HẠT Ở CHUỘT ĐỒNG CHÂU ÂU**\n\nChuột đồng châu Âu (*Cricetus cricetus*) có tập tính tìm và tích trữ hạt. Các nhà khoa học giả định rằng chuột có xu hướng tích trữ các hạt được ngâm trong nước ép trái cây ưa thích.\n\n- **Thí nghiệm 1:** Ngâm hạt bí ngô (*Cucurbita pepa*) trong $5$ loại nước ép (xoài, chanh, dừa, táo, cam) rồi phơi khô. Đặt $50$ hạt ($10$ hạt mỗi loại) vào lồng kính. Thả lần lượt từng con trong $25$ con chuột mới bắt từ Bỉ vào lồng trong $30$ phút, cứ chuột lấy $1$ hạt thì bổ sung ngay $1$ hạt cùng loại. Kết quả trung bình ở Hình 1.\n- **Thí nghiệm 2:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột khác bắt từ Bỉ nhưng đã được nuôi nhốt tại cơ sở nghiên cứu trong $2$ tháng (Hình 2).\n- **Thí nghiệm 3:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột vừa bắt từ Nga (Hình 3).",
+    "question": "Số hạt ngâm nước dừa trung bình mà mỗi con chuột ở Thí nghiệm 2 thu thập là bao nhiêu hạt?",
+    "answer": "5",
+    "explanation": "Trên Hình 2 (Thí nghiệm 2), cột Dừa có giá trị bằng $5$ hạt.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_117_hamster.svg"
+    ]
+  },
+  {
+    "id": 101907,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_117",
+    "passage": "**TẬP TÍNH ĐỘNG VẬT — TÍCH TRỮ HẠT Ở CHUỘT ĐỒNG CHÂU ÂU**\n\nChuột đồng châu Âu (*Cricetus cricetus*) có tập tính tìm và tích trữ hạt. Các nhà khoa học giả định rằng chuột có xu hướng tích trữ các hạt được ngâm trong nước ép trái cây ưa thích.\n\n- **Thí nghiệm 1:** Ngâm hạt bí ngô (*Cucurbita pepa*) trong $5$ loại nước ép (xoài, chanh, dừa, táo, cam) rồi phơi khô. Đặt $50$ hạt ($10$ hạt mỗi loại) vào lồng kính. Thả lần lượt từng con trong $25$ con chuột mới bắt từ Bỉ vào lồng trong $30$ phút, cứ chuột lấy $1$ hạt thì bổ sung ngay $1$ hạt cùng loại. Kết quả trung bình ở Hình 1.\n- **Thí nghiệm 2:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột khác bắt từ Bỉ nhưng đã được nuôi nhốt tại cơ sở nghiên cứu trong $2$ tháng (Hình 2).\n- **Thí nghiệm 3:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột vừa bắt từ Nga (Hình 3).",
+    "question": "Trong Thí nghiệm 1, số lượng hạt ngâm trong mỗi loại nước ép được đưa vào lồng kính ban đầu là bao nhiêu?",
+    "answer": "B",
+    "explanation": "Thí nghiệm 1 đặt $50$ hạt tương ứng với $10$ hạt ngâm ở mỗi loại nước ép trong $5$ loại.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "images": [
+      "/diagrams/kh_117_hamster.svg"
+    ]
+  },
+  {
+    "id": 101908,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_117",
+    "passage": "**TẬP TÍNH ĐỘNG VẬT — TÍCH TRỮ HẠT Ở CHUỘT ĐỒNG CHÂU ÂU**\n\nChuột đồng châu Âu (*Cricetus cricetus*) có tập tính tìm và tích trữ hạt. Các nhà khoa học giả định rằng chuột có xu hướng tích trữ các hạt được ngâm trong nước ép trái cây ưa thích.\n\n- **Thí nghiệm 1:** Ngâm hạt bí ngô (*Cucurbita pepa*) trong $5$ loại nước ép (xoài, chanh, dừa, táo, cam) rồi phơi khô. Đặt $50$ hạt ($10$ hạt mỗi loại) vào lồng kính. Thả lần lượt từng con trong $25$ con chuột mới bắt từ Bỉ vào lồng trong $30$ phút, cứ chuột lấy $1$ hạt thì bổ sung ngay $1$ hạt cùng loại. Kết quả trung bình ở Hình 1.\n- **Thí nghiệm 2:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột khác bắt từ Bỉ nhưng đã được nuôi nhốt tại cơ sở nghiên cứu trong $2$ tháng (Hình 2).\n- **Thí nghiệm 3:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột vừa bắt từ Nga (Hình 3).",
+    "question": "Thí nghiệm 2 và Thí nghiệm 3 được thực hiện nhằm mục đích gì?",
+    "answer": "A",
+    "explanation": "Thí nghiệm 2 kiểm tra ảnh hưởng của việc nuôi nhốt $2$ tháng, còn Thí nghiệm 3 kiểm tra ảnh hưởng của xuất xứ địa lý (Nga so với Bỉ).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Xác định xem điều kiện môi trường và xuất xứ khác nhau tác động như thế nào đến sự lựa chọn của chuột.",
+      "Là các thí nghiệm lặp lại y hệt Thí nghiệm 1 để tăng độ tin cậy.",
+      "Xác định sự thay đổi mùi vị của nước ép theo thời gian.",
+      "Xác định chuột ở Nga có cùng loài với chuột ở Bỉ hay không."
+    ],
+    "images": [
+      "/diagrams/kh_117_hamster.svg"
+    ]
+  },
+  {
+    "id": 101909,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_117",
+    "passage": "**TẬP TÍNH ĐỘNG VẬT — TÍCH TRỮ HẠT Ở CHUỘT ĐỒNG CHÂU ÂU**\n\nChuột đồng châu Âu (*Cricetus cricetus*) có tập tính tìm và tích trữ hạt. Các nhà khoa học giả định rằng chuột có xu hướng tích trữ các hạt được ngâm trong nước ép trái cây ưa thích.\n\n- **Thí nghiệm 1:** Ngâm hạt bí ngô (*Cucurbita pepa*) trong $5$ loại nước ép (xoài, chanh, dừa, táo, cam) rồi phơi khô. Đặt $50$ hạt ($10$ hạt mỗi loại) vào lồng kính. Thả lần lượt từng con trong $25$ con chuột mới bắt từ Bỉ vào lồng trong $30$ phút, cứ chuột lấy $1$ hạt thì bổ sung ngay $1$ hạt cùng loại. Kết quả trung bình ở Hình 1.\n- **Thí nghiệm 2:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột khác bắt từ Bỉ nhưng đã được nuôi nhốt tại cơ sở nghiên cứu trong $2$ tháng (Hình 2).\n- **Thí nghiệm 3:** Bố trí tương tự Thí nghiệm 1 với $25$ con chuột vừa bắt từ Nga (Hình 3).",
+    "question": "Kết quả thí nghiệm có ủng hộ giả thiết ban đầu của các nhà khoa học không?",
+    "answer": "C",
+    "explanation": "Cả $3$ hình đều cho thấy chuột chọn hạt ngâm nước ép táo nhiều nhất ($9$ hạt) và nước ép chanh ít nhất ($1$–$2$ hạt), chứng tỏ mùi vị nước ép ảnh hưởng rõ rệt.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Không; trong mỗi thí nghiệm, chuột thu thập nhiều hạt ngâm nước ép táo hơn các loại khác.",
+      "Không; trong mỗi thí nghiệm, chuột thu thập số hạt bằng nhau ở mọi loại.",
+      "Có; trong mỗi thí nghiệm, trung bình chuột thu thập nhiều hạt ngâm nước ép táo hơn hẳn các loại nước ép khác trong $30$ phút.",
+      "Có; trong mỗi thí nghiệm, chuột thu thập số hạt bằng nhau ở mọi loại."
+    ],
+    "images": [
+      "/diagrams/kh_117_hamster.svg"
+    ]
   }
 ]

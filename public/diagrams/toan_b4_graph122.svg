@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280">
+  <rect width="440" height="280" fill="#ffffff"/>
+  <!-- Origin O at (220, 140), scale: 1 unit = 45px -->
+  <!-- Grid -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="40" y1="50" x2="400" y2="50"/><line x1="40" y1="95" x2="400" y2="95"/>
+    <line x1="40" y1="185" x2="400" y2="185"/><line x1="40" y1="230" x2="400" y2="230"/>
+    <line x1="85" y1="30" x2="85" y2="250"/><line x1="130" y1="30" x2="130" y2="250"/>
+    <line x1="175" y1="30" x2="175" y2="250"/><line x1="265" y1="30" x2="265" y2="250"/>
+    <line x1="310" y1="30" x2="310" y2="250"/>
+  </g>
+  <!-- Axes -->
+  <line x1="40" y1="140" x2="400" y2="140" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="220" y1="250" x2="220" y2="25" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="395" y="156" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">x</text>
+  <text x="228" y="32" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">y</text>
+  <text x="206" y="155" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#0f172a">O</text>
+  <!-- Dashed guides at (-1,1), (1,1), (2,-2) -->
+  <g stroke="#475569" stroke-width="1.2" stroke-dasharray="4,4">
+    <line x1="175" y1="95" x2="175" y2="140"/><line x1="175" y1="95" x2="265" y2="95"/>
+    <line x1="265" y1="95" x2="265" y2="140"/>
+    <line x1="310" y1="140" x2="310" y2="230"/><line x1="220" y1="230" x2="310" y2="230"/>
+  </g>
+  <!-- Curve: (-3,0)=(85,140) -> (-1,1)=(175,95) -> (0,2)=(220,50) -> (1,1)=(265,95) -> (2,-2)=(310,230) -->
+  <line x1="85" y1="140" x2="175" y2="95" stroke="#0f172a" stroke-width="2.2"/>
+  <path d="M 175 95 Q 220 20 265 95" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="265" y1="95" x2="310" y2="230" stroke="#0f172a" stroke-width="2.2"/>
+  <!-- Ticks -->
+  <g font-family="Arial, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">
+    <text x="85" y="155">-3</text><text x="130" y="155">-2</text><text x="175" y="155">-1</text>
+    <text x="265" y="155">1</text><text x="310" y="135">2</text>
+    <text x="210" y="52">2</text><text x="228" y="92">1</text>
+    <text x="208" y="189">-1</text><text x="208" y="234">-2</text>
+  </g>
+</svg>

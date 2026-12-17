@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="600" height="240">
+  <rect width="600" height="240" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Edges -->
+  <g fill="none" stroke="#1e293b" stroke-width="1.6" marker-end="url(#arrow)">
+    <!-- A -> B (2 edges) -->
+    <path d="M 62 110 Q 90 65 132 52"/>
+    <path d="M 68 118 Q 105 90 135 62"/>
+    <!-- A -> C (1 edge) -->
+    <line x1="65" y1="130" x2="134" y2="180"/>
+    <!-- B -> D (1 edge) -->
+    <line x1="162" y1="58" x2="225" y2="108"/>
+    <!-- C -> D (3 edges) -->
+    <path d="M 155 174 Q 180 130 222 118"/>
+    <line x1="165" y1="182" x2="226" y2="128"/>
+    <path d="M 164 190 Q 210 175 232 134"/>
+    <!-- D -> E (2 edges) -->
+    <path d="M 254 110 Q 290 65 362 52"/>
+    <path d="M 258 116 Q 315 88 364 60"/>
+    <!-- D -> G (1 edge) -->
+    <line x1="258" y1="120" x2="362" y2="120"/>
+    <!-- D -> F (2 edges) -->
+    <path d="M 258 124 Q 315 152 364 180"/>
+    <path d="M 254 130 Q 290 175 362 188"/>
+    <!-- E -> H (1 edge) -->
+    <line x1="396" y1="58" x2="520" y2="112"/>
+    <!-- G -> H (2 edges) -->
+    <path d="M 396 115 Q 460 100 518 116"/>
+    <path d="M 396 125 Q 460 140 518 124"/>
+    <!-- F -> H (2 edges) -->
+    <path d="M 396 180 Q 455 148 518 126"/>
+    <path d="M 396 188 Q 475 175 524 134"/>
+  </g>
+  <!-- Nodes -->
+  <g fill="#f8fafc" stroke="#0f172a" stroke-width="1.8">
+    <circle cx="50" cy="120" r="16"/>
+    <circle cx="150" cy="50" r="16"/>
+    <circle cx="150" cy="190" r="16"/>
+    <circle cx="242" cy="120" r="16"/>
+    <circle cx="380" cy="50" r="16"/>
+    <circle cx="380" cy="120" r="16"/>
+    <circle cx="380" cy="190" r="16"/>
+    <circle cx="536" cy="120" r="16"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle" dominant-baseline="central">
+    <text x="50" y="120">A</text><text x="150" y="50">B</text><text x="150" y="190">C</text>
+    <text x="242" y="120">D</text><text x="380" y="50">E</text><text x="380" y="120">G</text>
+    <text x="380" y="190">F</text><text x="536" y="120">H</text>
+  </g>
+</svg>
