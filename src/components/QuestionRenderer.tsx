@@ -621,34 +621,64 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
     );
   }
 
-  // 4. Điền số / Trả lời ngắn (nhúng ô input trực tiếp vào vị trí ___ nếu có)
+  // 4. Điền số / Trả lời ngắn (nhúng ô input trực tiếp vào TẤT CẢ vị trí ___ / ____ / .....)
   const textVal = typeof answer === 'string' ? answer : '';
   const cleanShortPrompt = stripQuestionDisplayTags(question.prompt);
-  const blankMatch = cleanShortPrompt.match(/_{3,}/);
+  const shortParts = cleanShortPrompt.split(/(_{3,}|\.{4,})/g);
+  const blankPositions = shortParts.filter((p) => /^(?:_{3,}|\.{4,})$/.test(p)).length;
 
-  if (blankMatch && blankMatch.index !== undefined) {
-    const before = cleanShortPrompt.slice(0, blankMatch.index);
-    const after = cleanShortPrompt.slice(blankMatch.index + blankMatch[0].length);
+  if (blankPositions > 0) {
+    const rawSlots =
+      blankPositions > 1
+        ? textVal.split(/\s*;\s*/)
+        : [textVal];
+    const slotValues = Array.from({ length: blankPositions }, (_, i) => rawSlots[i] ?? '');
+    let slotIdx = 0;
+
+    const handleSlotChange = (idx: number, val: string) => {
+      if (blankPositions === 1) {
+        onChange?.(val);
+        return;
+      }
+      const next = [...slotValues];
+      next[idx] = val.replace(/;/g, '');
+      const hasAny = next.some((s) => s.trim().length > 0);
+      onChange?.(hasAny ? next.join(' ; ') : '');
+    };
+
     return (
       <div className="space-y-4">
         <div className="rounded-2xl bg-white/85 dark:bg-[#1d0f15]/80 border border-[var(--line)] p-4 sm:p-5 text-[#2a161b] dark:text-[#fff2f4] leading-8 font-medium">
-          <MathText text={before} />
-          <input
-            type="text"
-            name={`sa-${question.id}`}
-            aria-label="Đáp án của bạn"
-            autoComplete="off"
-            disabled={readOnly}
-            value={textVal}
-            onChange={(e) => onChange?.(e.target.value)}
-            placeholder="Nhập đáp án…"
-            className={`inline-block mx-1.5 min-w-[140px] max-w-[240px] rounded-xl border px-3 py-1 text-sm font-mono font-semibold align-baseline focus:outline-none transition-colors ${
-              readOnly
-                ? 'bg-[#fff6f7] dark:bg-[#241219] border-[var(--line)] text-[#5e4249] dark:text-[#ebc9cf]'
-                : 'bg-[#fff9fa] dark:bg-[#190c11] border-crimson/55 text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:ring-2 focus:ring-crimson/20'
-            }`}
-          />
-          <MathText text={after} />
+          {shortParts.map((part, idx) => {
+            if (!/^(?:_{3,}|\.{4,})$/.test(part)) {
+              return <MathText key={idx} text={part} />;
+            }
+            const currentSlot = slotIdx;
+            slotIdx += 1;
+            const slotVal = slotValues[currentSlot] ?? '';
+            return (
+              <input
+                key={idx}
+                type="text"
+                name={`sa-${question.id}-${currentSlot}`}
+                aria-label={
+                  blankPositions > 1
+                    ? `Đáp án ô trống ${currentSlot + 1}`
+                    : 'Đáp án của bạn'
+                }
+                autoComplete="off"
+                disabled={readOnly}
+                value={slotVal}
+                onChange={(e) => handleSlotChange(currentSlot, e.target.value)}
+                placeholder={blankPositions > 1 ? `Ô ${currentSlot + 1}…` : 'Nhập đáp án…'}
+                className={`inline-block mx-1.5 min-w-[120px] max-w-[220px] rounded-xl border px-3 py-1 text-sm font-mono font-semibold align-baseline focus:outline-none transition-colors ${
+                  readOnly
+                    ? 'bg-[#fff6f7] dark:bg-[#241219] border-[var(--line)] text-[#5e4249] dark:text-[#ebc9cf]'
+                    : 'bg-[#fff9fa] dark:bg-[#190c11] border-crimson/55 text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:ring-2 focus:ring-crimson/20'
+                }`}
+              />
+            );
+          })}
         </div>
         {!hideImages && <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />}
         {readOnly && (

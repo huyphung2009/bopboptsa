@@ -51,6 +51,13 @@ MISSING_REF_RE = re.compile(
     r"(Bảng\s+[23]|Hình\s+[23]|thí\s+nghiệm\s+2|3\s+thí\s+nghiệm|đoạn\s*\[|bài\s+đọc)",
     re.IGNORECASE,
 )
+LEAKED_PASSAGE_IN_EXPL_RE = re.compile(
+    r"(?:Đọc\s+thông\s+tin\s+sau\s+đây|Dựa\s+vào\s+thông\s+tin\s+dưới\s+đây|trả\s+lời\s+các\s+câu\s+hỏi\s+từ\s+câu)",
+    re.IGNORECASE,
+)
+RAW_LATEX_OUTSIDE_DOLLAR_RE = re.compile(
+    r"\\(?:Rightarrow|rightarrow|Leftarrow|frac|sqrt|cdot|times|le|ge|ne|infty)\b"
+)
 
 
 def _iter_strings(value: Any):
@@ -196,6 +203,11 @@ def validate_question(q: dict[str, Any]) -> list[str]:
     if not expl:
         errors.append("missing_explanation")
     else:
+        if LEAKED_PASSAGE_IN_EXPL_RE.search(expl):
+            errors.append("leaked_passage_in_explanation")
+        outside_math = re.sub(r"\$[^$]*\$", " ", expl)
+        if RAW_LATEX_OUTSIDE_DOLLAR_RE.search(outside_math):
+            errors.append("raw_latex_outside_math_delimiters")
         lines = [ln.strip() for ln in expl.splitlines() if ln.strip()]
         if len(lines) > 6:
             errors.append("explanation_too_long")

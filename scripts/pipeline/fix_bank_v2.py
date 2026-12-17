@@ -16,6 +16,11 @@ from validator import validate_question  # noqa: E402
 
 OPT_PREFIX_RE = re.compile(r"^[A-D]\.\s*")
 BANNER_NAME_RE = re.compile(r"(?:ssstudy|labstudy|aeck|hsaedu|tailieuchuan|banner)", re.IGNORECASE)
+LEAKED_PASSAGE_RE = re.compile(
+    r"(?:Đọc\s+thông\s+tin\s+sau\s+đây|Dựa\s+vào\s+thông\s+tin\s+dưới\s+đây|trả\s+lời\s+các\s+câu\s+hỏi\s+từ\s+câu)",
+    re.IGNORECASE,
+)
+C20_PASSAGE_IMG_RE = re.compile(r"_c20_\d+\.png$", re.IGNORECASE)
 
 
 def norm_ws(s: str) -> str:
@@ -97,7 +102,25 @@ def clean_question(q: dict) -> dict:
         elif isinstance(val, dict):
             q[ans_key] = {k: (norm_ws(v) if isinstance(v, str) else v) for k, v in val.items()}
 
-    # 2. Remove banner / drag-drop button images
+    # 2. Clean leaked next-passage text from explanation & fix 102074
+    if isinstance(q.get("explanation"), str):
+        expl = q["explanation"]
+        m_leak = LEAKED_PASSAGE_RE.search(expl)
+        if m_leak:
+            expl = expl[: m_leak.start()].strip()
+        q["explanation"] = expl
+
+    if q.get("id") == 102074:
+        q["images"] = ["/tsa_images/13_c7_1.png"]
+        q["image"] = "/tsa_images/13_c7_1.png"
+        q["explanation"] = (
+            "Giấy bắt đầu trượt so với li khi lực tác dụng đạt ngưỡng ma sát trượt: "
+            "$F_{\\text{mst}} = \\mu mg = 0{,}3 \\cdot 0{,}05 \\cdot 10 = 0{,}15\\text{ N}$.\n"
+            "Với hệ số ma sát giữa giấy và bàn $\\mu' = 0{,}2$, lực kéo tối thiểu là "
+            "$F = (\\mu + \\mu')mg = (0{,}3 + 0{,}2) \\cdot 0{,}05 \\cdot 10 = 0{,}25\\text{ N}$. Chọn B."
+        )
+
+    # 3. Remove banner / drag-drop button images & leaked c20_* passage images
     is_dh_drag = (
         str(q.get("section", "")).upper() == "DOC_HIEU"
         and str(q.get("question_type", "")) == "Keo_tha"
@@ -113,6 +136,12 @@ def clean_question(q: dict) -> dict:
     for im in raw_imgs:
         if im not in kept_imgs and not is_junk_image(im, is_dh_drag):
             kept_imgs.append(im)
+
+    # If a KHOA_HOC question has both leaked c20_* passage images and its own question image(s), drop c20_*
+    if str(q.get("section", "")).upper() == "KHOA_HOC" and len(kept_imgs) >= 2:
+        non_c20 = [im for im in kept_imgs if not C20_PASSAGE_IMG_RE.search(im)]
+        if non_c20:
+            kept_imgs = non_c20
 
     if "image" in q:
         if kept_imgs:

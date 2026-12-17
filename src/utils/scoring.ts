@@ -39,6 +39,7 @@ function normalizeShortAnswer(val: string): string {
   return val
     .trim()
     .toLowerCase()
+    .replace(/\s*;\s*/g, ';')
     .replace(/\s+/g, ' ')
     .replace(/,/g, '.');
 }
