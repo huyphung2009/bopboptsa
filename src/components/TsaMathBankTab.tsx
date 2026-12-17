@@ -138,11 +138,11 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
         if (prev.length === 0) return incoming;
         const existingIds = new Set(prev.map((q) => q.id));
         const existingKeys = new Set(
-          prev.map((q) => `${q.sourceExam || ''}::${q.prompt.slice(0, 120)}`)
+          prev.map((q) => `${q.prompt}\u0000${q.group_id || ''}\u0000${JSON.stringify(q.correctAnswer)}`)
         );
         const additions: TsaBankQuestion[] = [];
         for (const q of incoming) {
-          const key = `${q.sourceExam || ''}::${q.prompt.slice(0, 120)}`;
+          const key = `${q.prompt}\u0000${q.group_id || ''}\u0000${JSON.stringify(q.correctAnswer)}`;
           if (!existingIds.has(q.id) && !existingKeys.has(key)) {
             existingIds.add(q.id);
             existingKeys.add(key);
@@ -162,7 +162,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
         const res = await fetch('/tsa-math-bank.json?t=' + Date.now(), { cache: 'no-store' });
         if (res.ok) {
           const data = await res.json();
-          if (Array.isArray(data)) prebuilt = importQuestionsToBank(data, [], 'Ngân hàng dựng sẵn').bank;
+          if (Array.isArray(data)) prebuilt = importQuestionsToBank(data, [], 'Ngân hàng dựng sẵn', { trustedPrebuilt: true }).bank;
         }
       } catch {
         // ignore
@@ -264,7 +264,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
         setBanner({ type: 'error', text: 'Chưa có file /tsa-math-bank.json, hãy nạp từ đề trên web hoặc dán câu hỏi.' });
         return;
       }
-      const data = importQuestionsToBank(await res.json(), [], 'Ngân hàng dựng sẵn').bank;
+      const data = importQuestionsToBank(await res.json(), [], 'Ngân hàng dựng sẵn', { trustedPrebuilt: true }).bank;
       setBank(data);
       const t = data.filter((q) => q.section === 'TOAN').length;
       const d = data.filter((q) => q.section === 'DOC_HIEU').length;

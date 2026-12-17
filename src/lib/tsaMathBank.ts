@@ -432,7 +432,7 @@ export function isValidBankQuestion(q: TsaBankQuestion): boolean {
     ) {
       return false;
     }
-    if (/^[ABCD]$/i.test(ans) && (!q.options || q.options.length < 4)) return false;
+    if (/^[ABCD]$/i.test(ans) && (!q.options || q.options.length < 2)) return false;
   }
 
   const isTf =
@@ -440,14 +440,15 @@ export function isValidBankQuestion(q: TsaBankQuestion): boolean {
     (typeof q.correctAnswer === 'string' && TF_ANSWER_PATTERN_RE.test(q.correctAnswer));
   if (isTf) {
     const stmtIds = new Set((q.statements || []).map((s) => s.id.trim().toLowerCase()));
-    if (!q.statements || q.statements.length < 4 || !['a', 'b', 'c', 'd'].every((id) => stmtIds.has(id))) {
+    if (!q.statements || q.statements.length < 2 || !['a', 'b'].every((id) => stmtIds.has(id))) {
       return false;
     }
     if (typeof q.correctAnswer === 'string' && q.correctAnswer.trim().length > 40) return false;
   }
 
+  const hasStemTable = /\|.*\|/.test(prompt) && /---/.test(prompt);
   const hasImages = (q.images && q.images.length > 0) || (q.group_images && q.group_images.length > 0);
-  if (!hasImages && MISSING_FIG_REF_RE.test(prompt)) return false;
+  if (!hasImages && !hasStemTable && MISSING_FIG_REF_RE.test(prompt)) return false;
 
   const allFields = [
     q.prompt,
@@ -480,14 +481,22 @@ export function isValidBankQuestion(q: TsaBankQuestion): boolean {
 export function importQuestionsToBank(
   input: unknown,
   existingBank: TsaBankQuestion[],
-  sourceLabel = 'Nhập thủ công'
+  sourceLabel = 'Nhập thủ công',
+  options?: { trustedPrebuilt?: boolean }
 ): { bank: TsaBankQuestion[]; added: TsaBankQuestion[] } {
+  const trustedPrebuilt = Boolean(options?.trustedPrebuilt);
   const usedIds = new Set<number>(existingBank.map((q) => q.id));
+  const usedFullKeys = new Set<string>(
+    existingBank.map((q) => `${q.prompt}\u0000${q.group_id || ''}\u0000${JSON.stringify(q.correctAnswer)}`)
+  );
   const added: TsaBankQuestion[] = [];
 
   const pushNormalized = (raw: Record<string, unknown>, passageMap?: Map<string, { code: string; passage: Passage }>) => {
     const prompt = String(raw.prompt ?? raw.question ?? raw.content ?? '').trim();
-    if (!prompt) return;
+    if (!prompt) {
+      if (trustedPrebuilt) console.warn('[tsaMathBank] Skipped question: empty prompt', { id: raw.id });
+      return;
+    }
 
     const section = normalizeSection(
       raw.section ? String(raw.section) : raw.subject ? String(raw.subject) : undefined,
@@ -587,16 +596,18 @@ export function importQuestionsToBank(
         ? stripWatermarks(String(raw.solution))
         : undefined;
 
-    const leakedMatch = LEAKED_SOL_RE.exec(cleanPrompt);
-    if (leakedMatch) {
-      if (/^đáp\s+án\s+đúng\s+là/i.test(leakedMatch[1])) return;
-      const before = cleanPrompt.slice(0, leakedMatch.index).trim();
-      const after = stripWatermarks(cleanPrompt.slice(leakedMatch.index + leakedMatch[0].length))
-        .replace(/^[:.\-\s]+/, '')
-        .trim();
-      if (before.length < 15 || after.length < 12) return;
-      cleanPrompt = before;
-      if (!explanation) explanation = after;
+    if (!trustedPrebuilt) {
+      const leakedMatch = LEAKED_SOL_RE.exec(cleanPrompt);
+      if (leakedMatch) {
+        if (/^đáp\s+án\s+đúng\s+là/i.test(leakedMatch[1])) return;
+        const before = cleanPrompt.slice(0, leakedMatch.index).trim();
+        const after = stripWatermarks(cleanPrompt.slice(leakedMatch.index + leakedMatch[0].length))
+          .replace(/^[:.\-\s]+/, '')
+          .trim();
+        if (before.length < 15 || after.length < 12) return;
+        cleanPrompt = before;
+        if (!explanation) explanation = after;
+      }
     }
 
     const item: TsaBankQuestion = {
@@ -641,6 +652,29 @@ export function importQuestionsToBank(
           ? String(raw.source_pdf)
           : sourceLabel,
     };
+    if (trustedPrebuilt) {
+      const rawId = Number(raw.id);
+      if (Number.isInteger(rawId) && rawId >= 100000 && rawId <= 999999 && usedIds.has(rawId)) {
+        console.warn('[tsaMathBank] Skipped prebuilt question: duplicate 6-digit id', { id: rawId });
+        return;
+      }
+      const fullKey = `${item.prompt}\u0000${item.group_id || ''}\u0000${JSON.stringify(item.correctAnswer)}`;
+      if (usedFullKeys.has(fullKey)) {
+        console.warn('[tsaMathBank] Skipped prebuilt question: exact duplicate (question + passage_id + answer)', {
+          id: raw.id,
+          group_id: item.group_id,
+        });
+        return;
+      }
+      usedFullKeys.add(fullKey);
+      item.id =
+        Number.isInteger(rawId) && rawId >= 100000 && rawId <= 999999
+          ? (usedIds.add(rawId), rawId)
+          : generateUnique6DigitId(usedIds);
+      added.push(item);
+      return;
+    }
+
     if (!isValidBankQuestion(item)) return;
 
     const rawId = Number(raw.id);
