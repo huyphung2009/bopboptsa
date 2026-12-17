@@ -92,15 +92,54 @@ def clean_question(q: dict) -> dict:
     for ans_key in ("answer", "correctAnswer"):
         val = q.get(ans_key)
         if isinstance(val, str):
-            q[ans_key] = norm_ws(val)
+            s = norm_ws(val)
+            s = re.sub(r"^a,\s*", "", s, flags=re.IGNORECASE)
+            s = re.sub(r"^Ô\s*trống\s*\d*\s*:\s*", "", s, flags=re.IGNORECASE).strip()
+            q[ans_key] = s
         elif isinstance(val, list):
-            q[ans_key] = [
-                [norm_ws(str(x)) if isinstance(x, str) else x for x in a] if isinstance(a, list)
-                else (norm_ws(str(a)) if isinstance(a, str) else a)
-                for a in val
-            ]
+            # Convert [[k, v], ...] pairs to string (single non-T/F) or dict (T/F or multi)
+            if val and all(isinstance(a, list) and len(a) == 2 for a in val):
+                if len(val) == 1 and str(val[0][1]).strip().lower() not in {"đúng", "sai"}:
+                    s = norm_ws(str(val[0][1]))
+                    s = re.sub(r"^a,\s*", "", s, flags=re.IGNORECASE)
+                    s = re.sub(r"^Ô\s*trống\s*\d*\s*:\s*", "", s, flags=re.IGNORECASE).strip()
+                    q[ans_key] = s
+                else:
+                    q[ans_key] = {
+                        norm_ws(str(k)): (v if isinstance(v, bool) else norm_ws(str(v)))
+                        for k, v in val
+                    }
+            else:
+                q[ans_key] = [
+                    norm_ws(str(a)) if isinstance(a, str) else a
+                    for a in val
+                ]
         elif isinstance(val, dict):
             q[ans_key] = {k: (norm_ws(v) if isinstance(v, str) else v) for k, v in val.items()}
+
+    if isinstance(q.get("acceptedAnswers"), list):
+        deduped_acc = []
+        seen_num = set()
+        for a in q["acceptedAnswers"]:
+            s = norm_ws(str(a))
+            key = s.replace(",", ".")
+            if s and key not in seen_num:
+                seen_num.add(key)
+                deduped_acc.append(s)
+        q["acceptedAnswers"] = deduped_acc
+
+    if q.get("id") == 101775:
+        q["answer"] = "C"
+        q["explanation"] = (
+            "Mức phản ứng là tập hợp các kiểu hình của cùng một kiểu gen tương ứng với các môi trường khác nhau; "
+            "yếu tố quy định mức phản ứng của cơ thể là kiểu gen của cơ thể. Chọn C."
+        )
+
+    if q.get("id") == 100447:
+        q["images"] = ["/diagrams/100447.svg"]
+        q["image_url"] = "/diagrams/100447.svg"
+        if "image" in q:
+            q["image"] = "/diagrams/100447.svg"
 
     # 2. Clean leaked next-passage text from explanation & fix 102074
     if isinstance(q.get("explanation"), str):
@@ -137,6 +176,11 @@ def clean_question(q: dict) -> dict:
         if im not in kept_imgs and not is_junk_image(im, is_dh_drag):
             kept_imgs.append(im)
 
+    # Replace contaminated 8_c35_1.png with clean SVG /diagrams/101877.svg
+    kept_imgs = ["/diagrams/101877.svg" if im == "/tsa_images/8_c35_1.png" else im for im in kept_imgs]
+    if q.get("id") == 101877:
+        kept_imgs = ["/diagrams/101877.svg"]
+
     # If a KHOA_HOC question has both leaked c20_* passage images and its own question image(s), drop c20_*
     if str(q.get("section", "")).upper() == "KHOA_HOC" and len(kept_imgs) >= 2:
         non_c20 = [im for im in kept_imgs if not C20_PASSAGE_IMG_RE.search(im)]
@@ -170,6 +214,13 @@ def main() -> int:
     for item in bank:
         cleaned = clean_question(item)
         errs = validate_question(cleaned)
+        # Filter short standalone KHOA_HOC trivia without passage or figures
+        sec = str(cleaned.get("section") or "").upper()
+        stem = (cleaned.get("question") or cleaned.get("prompt") or cleaned.get("content") or "").strip()
+        passage = (cleaned.get("passage") or cleaned.get("passage_text") or cleaned.get("group_content") or "").strip()
+        has_img = bool(cleaned.get("image") or cleaned.get("image_url") or cleaned.get("images"))
+        if sec == "KHOA_HOC" and len(stem) < 120 and not passage and not has_img:
+            errs.append("short_standalone_khoa_hoc")
         if errs:
             cleaned["_errors"] = errs
             rejected.append(cleaned)

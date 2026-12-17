@@ -466,13 +466,19 @@ export function importQuestionsToBank(
     }
 
     const answer = raw.correctAnswer ?? raw.correctOption ?? raw.correctAnswers ?? raw.answer;
+    const isPairArray =
+      Array.isArray(answer) &&
+      answer.length > 0 &&
+      answer.every((v) => Array.isArray(v) && v.length === 2);
     let correctAnswer: TsaBankQuestion['correctAnswer'] = typeof answer === 'string' || typeof answer === 'number' || typeof answer === 'boolean'
       ? String(answer)
-      : Array.isArray(answer)
-        ? answer.filter((v) => v != null).map(String)
-        : answer && typeof answer === 'object'
-          ? Object.fromEntries(Object.entries(answer).filter(([, v]) => typeof v === 'string' || typeof v === 'boolean'))
-          : '';
+      : isPairArray
+        ? Object.fromEntries((answer as [unknown, unknown][]).map(([k, v]) => [String(k), typeof v === 'boolean' ? v : String(v)]))
+        : Array.isArray(answer)
+          ? answer.filter((v) => v != null).map(String)
+          : answer && typeof answer === 'object'
+            ? Object.fromEntries(Object.entries(answer).filter(([, v]) => typeof v === 'string' || typeof v === 'boolean'))
+            : '';
     if (correctAnswer === '' || (Array.isArray(correctAnswer) && correctAnswer.length === 0)) {
       if (qType === 'Dung_Sai_4_y' && statements.length > 0) {
         const hasAll = statements.every((s) => typeof s.correct === 'boolean');
@@ -962,15 +968,35 @@ export function lookupQuestionsByIds(
 
 /** Format answer concisely for table/export display */
 export function formatBankAnswer(q: TsaBankQuestion): string {
-  const formatValue = (value: string) =>
-    !value.trim() || value === MISSING_ANSWER_PLACEHOLDER || value === 'CHUA_CO_DAP_AN'
+  const formatValue = (value: string) => {
+    const cleaned = value
+      .replace(/^a,\s*/i, '')
+      .replace(/^Ô\s*trống\s*\d*\s*:\s*/i, '')
+      .trim();
+    return !cleaned || cleaned === MISSING_ANSWER_PLACEHOLDER || cleaned === 'CHUA_CO_DAP_AN'
       ? 'Chưa có đáp án'
-      : value.replace(/\bblank_(\d+)\b/gi, 'Ô trống $1');
+      : cleaned;
+  };
   if (typeof q.correctAnswer === 'string') return formatValue(q.correctAnswer);
-  if (Array.isArray(q.correctAnswer)) return q.correctAnswer.map(formatValue).join(', ') || 'Chưa có đáp án';
+  if (Array.isArray(q.correctAnswer)) {
+    const deduped: string[] = [];
+    const seenNum = new Set<string>();
+    for (const item of q.correctAnswer) {
+      const formatted = formatValue(item);
+      const normKey = formatted.replace(/,/g, '.');
+      if (!seenNum.has(normKey)) {
+        seenNum.add(normKey);
+        deduped.push(formatted);
+      }
+    }
+    return deduped.join(', ') || 'Chưa có đáp án';
+  }
   if (q.correctAnswer && typeof q.correctAnswer === 'object') {
     const entries = Object.entries(q.correctAnswer);
     if (entries.length === 0) return 'Chưa có đáp án';
+    if (entries.length === 1 && typeof entries[0][1] === 'string' && !/^(Đúng|Sai)$/i.test(entries[0][1].trim())) {
+      return formatValue(entries[0][1]);
+    }
     return entries
       .map(([k, v]) => `${k.replace(/^blank_(\d+)$/i, 'Ô trống $1')}: ${typeof v === 'boolean' ? (v ? 'Đúng' : 'Sai') : formatValue(v)}`)
       .join('; ');

@@ -30,7 +30,13 @@ def analyze_image(path: pathlib.Path) -> dict | None:
             right_dark = sum(1 for y in range(h) for x in (w - 2, w - 1) if px[x, y] < dark) / (2 * h)
 
             max_edge = max(top_dark, bot_dark, left_dark, right_dark)
-            if max_edge > 0.04:
+
+            # Detect red answer-revealing highlight boxes from solution pages
+            rgb = img.convert("RGB").resize((64, 64))
+            rgb_px = list(rgb.getdata())
+            red_box_px = sum(1 for r, g, b in rgb_px if r > 195 and g < 60 and b < 60) / len(rgb_px)
+
+            if max_edge > 0.04 or red_box_px > 0.012:
                 return {
                     "w": w,
                     "h": h,
@@ -38,7 +44,8 @@ def analyze_image(path: pathlib.Path) -> dict | None:
                     "bot": round(bot_dark, 3),
                     "left": round(left_dark, 3),
                     "right": round(right_dark, 3),
-                    "score": round(max_edge, 3),
+                    "red_box": round(red_box_px, 3),
+                    "score": round(max(max_edge, red_box_px * 5), 3),
                 }
     except Exception:
         return None
