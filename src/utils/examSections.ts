@@ -132,7 +132,9 @@ export function isFullScreenMathOrStandalone(
   question: Question | undefined,
   hasPassage: boolean
 ): boolean {
-  if (!hasPassage) return true;
   const sec = (question?.section ?? '').toLowerCase();
-  return sec.includes('toán') || sec.includes('định lượng');
+  const isMath = sec.includes('toán') || sec.includes('định lượng');
+  if (isMath) return true;
+  const hasImages = (question?.images?.length ?? 0) > 0;
+  return !hasPassage && !hasImages;
 }

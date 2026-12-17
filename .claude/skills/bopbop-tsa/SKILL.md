@@ -22,6 +22,15 @@ description: Use when editing BopBop-TSA frontend, IRT visibility, Supabase migr
 - Never export `CHUA_CO_DAP_AN` as an answer or placeholder.
 - Every reading-comprehension question must contain its complete relevant `passage`; never export it without the passage.
 - Exclude questions containing the font-error character `∎`; report them for review rather than exporting corrupted text.
+- **Data hygiene v2 (enforced by `scripts/pipeline/validator.py` & `fix_bank_v2.py`)**:
+  - Forbid ad/promo banner images (`width/height > 3.2`, red-background center banners like `SSSTUDY`/`LABSTUDY`/`AECK`/`HSAEDU`/`Tailieuchuan`) and drag-and-drop button image cutouts; `Keo_tha` questions must use a text `wordBank` whose entries match `answer`/`correctAnswer`.
+  - Strip any `^[A-D]\.\s*` prefix from `options` so the UI never renders `A. A.`.
+  - Normalize whitespace (`re.sub(r'\s+', ' ', s).strip()`) across `question`, `options`, `answer`, `wordBank`, and `statements`.
+  - Reject questions referencing missing context/tables/experiments (`Bảng 2`, `Bảng 3`, `Hình 2`, `thí nghiệm 2`, `3 thí nghiệm`, `đoạn [`, `bài đọc`) when `passage` or `images` lacks them.
+- **TSA Exam Room UI Standards**:
+  - Auto-enable resizable Split-Screen (`~52%` left / `~48%` right, draggable `35%–65%` on desktop `>= 1024px`, stacked vertically `< 1024px`) for `KHOA_HOC` and `DOC_HIEU` whenever `passage` or `images` is present; move all passage text + figures/tables to the left pane (`Ngữ liệu & Hình ảnh` with lightbox zoom) without duplicating them on the right pane, and collapse the Question Palette into a toggleable Drawer. Keep `TOAN` in 1-column layout + right Question Palette.
+  - Standardize 4 TSA answer types: single/multi-choice (strip `A.`/`B.`/`C.`/`D.` prefixes), inline `___` short-answer input (trim, collapse spaces, case-insensitive), top `wordBank` tray drag-and-drop (`Keo_tha`), and 2-column Đúng/Sai radio table.
+  - Hide `[ID: xxxxxx]` and `[M1]/[M2]/[M3]` from student views (show small `ID:` only in QTV Test Mode toolbar).
 - The Antigravity interchange contract is documented in `.agent-sync/TASK_ANTI.md`; distinguish that contract from the frontend's actual internal model.
 
 ## Supabase

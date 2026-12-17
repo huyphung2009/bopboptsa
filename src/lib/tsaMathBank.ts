@@ -292,6 +292,7 @@ const WATERMARK_RES: RegExp[] = [
 
 export function stripQuestionDisplayTags(text: string): string {
   return text
+    .replace(/^\s*\[ID:\s*\d+\]\s*/gi, '')
     .replace(/\[M[123]\]\s*/gi, '')
     .replace(/\[Mức\s*[123]\]\s*/gi, '')
     .replace(/\(HSA\s*&\s*TSA\s*VN\)\s*/gi, '')
@@ -891,7 +892,7 @@ export function convertMatrixResultToExam(result: MatrixExamResult, title?: stri
         section: def.title,
         sectionId: def.id,
         passageId,
-        prompt: `[ID: ${bq.id}] ${stripQuestionDisplayTags(bq.prompt)}`,
+        prompt: stripQuestionDisplayTags(bq.prompt),
         images: bq.images,
         options: bq.options,
         correctOption:

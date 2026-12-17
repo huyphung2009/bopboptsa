@@ -10,6 +10,7 @@ Locks the required schema and quality contract:
 """
 from __future__ import annotations
 
+import pathlib
 import re
 from typing import Any
 
@@ -44,6 +45,12 @@ MATH_SIGNAL_RE = re.compile(
 DOTS_ONLY_RE = re.compile(r"^\s*[.\-_…\s]+\s*$")
 JUNK_ANSWER_RE = re.compile(r"Kéo\s+biểu\s+thức|\[Dedu|Chọn\s+đáp\s+án", re.IGNORECASE)
 MATH_OR_NUM_ANSWER_RE = re.compile(r"[0-9$\\+\-*/^=()\[\]π]|^(?:[ABCD]|Đúng|Sai)$", re.IGNORECASE)
+OPT_PREFIX_RE = re.compile(r"^[A-D]\.\s*")
+EXTRA_WS_RE = re.compile(r"[ \t]{2,}")
+MISSING_REF_RE = re.compile(
+    r"(Bảng\s+[23]|Hình\s+[23]|thí\s+nghiệm\s+2|3\s+thí\s+nghiệm|đoạn\s*\[|bài\s+đọc)",
+    re.IGNORECASE,
+)
 
 
 def _iter_strings(value: Any):
@@ -121,7 +128,71 @@ def validate_question(q: dict[str, Any]) -> list[str]:
         if len(stmts) < 4 or not {"a", "b", "c", "d"}.issubset(stmt_ids):
             errors.append("true_false_missing_4_statements")
 
+    if qtype == "Keo_tha":
+        wb = [str(w).strip() for w in (q.get("wordBank") or q.get("options") or []) if str(w).strip()]
+        if not wb:
+            errors.append("keo_tha_missing_word_bank")
+        else:
+            if isinstance(ans, dict):
+                ans_items = list(ans.values())
+            elif isinstance(ans, list):
+                ans_items = [a[1] if (isinstance(a, list) and len(a) == 2) else a for a in ans]
+            elif isinstance(ans, str):
+                ans_items = [ans]
+            else:
+                ans_items = []
+            if not ans_items or any(str(a).strip() not in wb for a in ans_items):
+                errors.append("keo_tha_answer_not_in_word_bank")
+
+    for opt in (q.get("options") or []):
+        if isinstance(opt, str):
+            if OPT_PREFIX_RE.match(opt.strip()):
+                errors.append("option_has_letter_prefix")
+                break
+            if EXTRA_WS_RE.search(opt):
+                errors.append("extra_whitespace")
+                break
+
+    if EXTRA_WS_RE.search(stem) or (isinstance(ans, str) and EXTRA_WS_RE.search(ans)):
+        if "extra_whitespace" not in errors:
+            errors.append("extra_whitespace")
+
+    passage = (q.get("passage") or q.get("passage_text") or q.get("group_content") or "").strip()
+    imgs = []
+    if q.get("image"):
+        imgs.append(q["image"])
+    if q.get("image_url"):
+        imgs.append(q["image_url"])
+    imgs.extend(q.get("images") or [])
+
     expl = (q.get("explanation") or q.get("solution") or "").strip()
+    m_ref = MISSING_REF_RE.search(f"{stem} {expl}")
+    if m_ref:
+        ref = m_ref.group(1).lower()
+        if not passage and not imgs:
+            errors.append("missing_referenced_context_or_figure")
+        elif ref.startswith(("đoạn", "bài đọc")) and not passage:
+            errors.append("missing_referenced_passage")
+        elif ref.startswith(("bảng 2", "bảng 3", "thí nghiệm 2", "3 thí nghiệm")) and ref not in passage.lower() and not imgs:
+            errors.append("missing_referenced_table_or_experiment")
+
+    # Reject flat horizontal banner images (width/height > 3.2) if PIL is available
+    if imgs:
+        try:
+            from PIL import Image
+            for im in imgs:
+                if not isinstance(im, str):
+                    continue
+                p_img = pathlib.Path("public") / im.lstrip("/")
+                if p_img.exists():
+                    with Image.open(p_img) as img_obj:
+                        w, h = img_obj.size
+                        if h > 0 and (w / h) > 3.2:
+                            errors.append("banner_image_aspect_ratio")
+                            break
+        except Exception:
+            pass
+
     if not expl:
         errors.append("missing_explanation")
     else:

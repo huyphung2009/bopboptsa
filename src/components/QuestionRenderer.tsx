@@ -10,8 +10,13 @@ interface QuestionRendererProps {
   answer: UserAnswerValue | undefined;
   onChange?: (value: UserAnswerValue) => void;
   readOnly?: boolean;
+  hideImages?: boolean;
   eliminatedOptions?: string[];
   onToggleEliminate?: (optionId: string) => void;
+}
+
+function stripOptionPrefix(text: string): string {
+  return text.replace(/^[A-D]\.\s*/, '').trim();
 }
 
 export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
@@ -19,6 +24,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
   answer,
   onChange,
   readOnly = false,
+  hideImages = false,
   eliminatedOptions = [],
   onToggleEliminate,
 }) => {
@@ -32,7 +38,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
         <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
           <MathText text={stripQuestionDisplayTags(question.prompt)} />
         </div>
-        <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
+        {!hideImages && <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />}
 
         <div className="space-y-2.5">
           {(question.options ?? []).map((opt) => {
@@ -82,7 +88,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                     {opt.id}
                   </span>
                   <span className="flex-1 text-sm sm:text-[15px] text-[#2a161b] dark:text-[#fff2f4] pt-0.5 leading-relaxed">
-                    <MathText text={opt.text} />
+                    <MathText text={stripOptionPrefix(opt.text)} />
                   </span>
                   {readOnly && isCorrect && (
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-1" />
@@ -144,7 +150,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
           <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
             <MathText text={stripQuestionDisplayTags(question.prompt)} />
           </div>
-          <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
+          {!hideImages && <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />}
         </div>
 
         <div className="space-y-2.5">
@@ -203,7 +209,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                     {opt.id}.
                   </span>
                   <span className="flex-1 text-sm sm:text-[15px] text-[#2a161b] dark:text-[#fff2f4] pt-0.5 leading-relaxed">
-                    <MathText text={opt.text} />
+                    <MathText text={stripOptionPrefix(opt.text)} />
                   </span>
                   {readOnly && isSelected && isCorrect && (
                     <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-1" />
@@ -261,7 +267,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
         <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
           <MathText text={stripQuestionDisplayTags(question.prompt)} />
         </div>
-        <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
+        {!hideImages && <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />}
 
         <div className="rounded-2xl border border-[var(--line)] overflow-hidden bg-white/90 dark:bg-[#1d0f15]/80">
           <div className="grid grid-cols-[1fr_72px_72px] bg-[#fff5f6] dark:bg-[#241219] px-4 py-2.5 text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3] border-b border-[var(--line)]">
@@ -298,12 +304,14 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                     )}
                   </div>
 
-                  <div className="flex justify-center">
+                  <div className="flex justify-center" role="radiogroup" aria-label={`Mệnh đề ${letter}`}>
                     <button
                       type="button"
+                      role="radio"
+                      aria-checked={chosen === true}
                       disabled={readOnly}
                       onClick={() => toggleStatement(stmt.id, true)}
-                      className={`w-14 py-1.5 rounded-full text-xs font-semibold border transition-all ${
+                      className={`w-14 py-1.5 rounded-full text-xs font-semibold border transition-colors focus-visible:ring-2 focus-visible:ring-crimson ${
                         readOnly ? '' : 'cursor-pointer'
                       } ${
                         chosen === true
@@ -318,9 +326,11 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                   <div className="flex justify-center">
                     <button
                       type="button"
+                      role="radio"
+                      aria-checked={chosen === false}
                       disabled={readOnly}
                       onClick={() => toggleStatement(stmt.id, false)}
-                      className={`w-14 py-1.5 rounded-full text-xs font-semibold border transition-all ${
+                      className={`w-14 py-1.5 rounded-full text-xs font-semibold border transition-colors focus-visible:ring-2 focus-visible:ring-crimson ${
                         readOnly ? '' : 'cursor-pointer'
                       } ${
                         chosen === false
@@ -380,75 +390,16 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
       onChange?.(next);
     };
 
-    const parts = stripQuestionDisplayTags(question.prompt).split(/(\[\[[a-zA-Z0-9_-]+\]\])/g);
+    const cleanPrompt = stripQuestionDisplayTags(question.prompt);
+    const hasTokenBlanks = /\[\[[a-zA-Z0-9_-]+\]\]/.test(cleanPrompt);
+    const parts = hasTokenBlanks
+      ? cleanPrompt.split(/(\[\[[a-zA-Z0-9_-]+\]\])/g)
+      : cleanPrompt.split(/(_{3,})/g);
+    let underscoreIdx = 0;
 
     return (
-      <div className="space-y-5">
-        <div className="rounded-2xl bg-[#fff6f7]/85 dark:bg-[#1d0f15]/80 border border-[var(--line)] p-4 sm:p-5 text-[15px] leading-8 text-[#2a161b] dark:text-[#fff2f4]">
-          {parts.map((part, idx) => {
-            const match = part.match(/^\[\[([a-zA-Z0-9_-]+)\]\]$/);
-            if (!match) {
-              return <MathText key={idx} text={part} />;
-            }
-            const blankId = match[1];
-            const blankDef = blanks.find((b) => b.id === blankId);
-            const filledWord = userMap[blankId];
-            const isCorrect =
-              readOnly && blankDef && filledWord?.trim() === blankDef.correctWord.trim();
-
-            return (
-              <span
-                key={idx}
-                onDragOver={(e) => {
-                  if (!readOnly) e.preventDefault();
-                }}
-                onDrop={(e) => {
-                  if (readOnly) return;
-                  e.preventDefault();
-                  const word = e.dataTransfer.getData('text/plain');
-                  if (word) setBlankWord(blankId, word);
-                }}
-                onClick={() => {
-                  if (readOnly) return;
-                  if (selectedBankWord) {
-                    setBlankWord(blankId, selectedBankWord);
-                  } else if (filledWord) {
-                    clearBlank(blankId);
-                  }
-                }}
-                title={
-                  readOnly
-                    ? undefined
-                    : filledWord
-                      ? 'Bấm để xóa từ đã chọn'
-                      : 'Kéo từ vào đây hoặc chọn từ bên dưới rồi bấm vào ô này'
-                }
-                className={`inline-flex items-center gap-1 mx-1 px-3 py-0.5 rounded-full border text-sm font-medium align-middle transition-all ${
-                  readOnly
-                    ? isCorrect
-                      ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300'
-                      : 'border-rose-400 bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300'
-                    : filledWord
-                      ? 'border-crimson bg-[#ffeff1] dark:bg-[#dc263e]/25 text-[#b91c30] dark:text-[#fbbac3] cursor-pointer'
-                      : selectedBankWord
-                        ? 'border-dashed border-crimson bg-[#ffeff1]/60 dark:bg-[#dc263e]/15 text-crimson cursor-pointer'
-                        : 'border-dashed border-[#ef6c7e] dark:border-[#ef6c7e]/45 bg-white dark:bg-[#190c11] text-[#876870] min-w-[96px] justify-center'
-                }`}
-              >
-                {filledWord ? <MathText text={filledWord} /> : 'Chỗ trống'}
-                {readOnly && !isCorrect && blankDef && (
-                  <span className="ml-1 text-xs text-emerald-700 dark:text-emerald-400 font-semibold">
-                    (<MathText text={blankDef.correctWord} />)
-                  </span>
-                )}
-              </span>
-            );
-          })}
-        </div>
-
-        <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
-
-        {!readOnly && (
+      <div className="space-y-4">
+        {!readOnly && wordBank.length > 0 && (
           <div className="rounded-2xl bg-white/90 dark:bg-[#1d0f15]/80 border border-[var(--line)] p-4">
             <p className="text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3] mb-2.5">
               Ngân hàng từ (kéo thả hoặc bấm chọn)
@@ -474,7 +425,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                         setSelectedBankWord((prev) => (prev === word ? null : word));
                       }}
                       disabled={isUsed}
-                      className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs sm:text-sm font-medium border transition-all ${
+                      className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-xs sm:text-sm font-medium border transition-colors focus-visible:ring-2 focus-visible:ring-crimson ${
                         isUsed
                           ? 'bg-[#fff5f6] dark:bg-[#190c11] text-[#876870]/60 border-[var(--line)] cursor-not-allowed line-through'
                           : isSelected
@@ -482,7 +433,7 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
                             : 'bg-[#fff6f7] dark:bg-[#2a141c] text-[#2a161b] dark:text-[#fff2f4] border-[var(--line)] hover:border-crimson/60 cursor-grab active:cursor-grabbing'
                       }`}
                     >
-                      <GripVertical className="w-3.5 h-3.5 opacity-45" />
+                      <GripVertical className="w-3.5 h-3.5 opacity-45" aria-hidden="true" />
                       <MathText text={word} />
                     </button>
                   );
@@ -491,18 +442,126 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
             </div>
           </div>
         )}
+
+        <div className="rounded-2xl bg-[#fff6f7]/85 dark:bg-[#1d0f15]/80 border border-[var(--line)] p-4 sm:p-5 text-[15px] leading-8 text-[#2a161b] dark:text-[#fff2f4]">
+          {parts.map((part, idx) => {
+            let blankId: string | null = null;
+            if (hasTokenBlanks) {
+              const match = part.match(/^\[\[([a-zA-Z0-9_-]+)\]\]$/);
+              if (match) blankId = match[1];
+            } else if (/^_{3,}$/.test(part)) {
+              blankId = blanks[underscoreIdx]?.id ?? `blank_${underscoreIdx + 1}`;
+              underscoreIdx += 1;
+            }
+            if (!blankId) {
+              return <MathText key={idx} text={part} />;
+            }
+            const resolvedBlankId = blankId;
+            const blankDef = blanks.find((b) => b.id === resolvedBlankId);
+            const filledWord = userMap[resolvedBlankId];
+            const isCorrect =
+              readOnly && blankDef && filledWord?.trim() === blankDef.correctWord.trim();
+
+            return (
+              <span
+                key={idx}
+                onDragOver={(e) => {
+                  if (!readOnly) e.preventDefault();
+                }}
+                onDrop={(e) => {
+                  if (readOnly) return;
+                  e.preventDefault();
+                  const word = e.dataTransfer.getData('text/plain');
+                  if (word) setBlankWord(resolvedBlankId, word);
+                }}
+                onClick={() => {
+                  if (readOnly) return;
+                  if (selectedBankWord) {
+                    setBlankWord(resolvedBlankId, selectedBankWord);
+                  } else if (filledWord) {
+                    clearBlank(resolvedBlankId);
+                  }
+                }}
+                title={
+                  readOnly
+                    ? undefined
+                    : filledWord
+                      ? 'Bấm để xóa từ đã chọn'
+                      : 'Kéo từ vào đây hoặc chọn từ phía trên rồi bấm vào ô này'
+                }
+                className={`inline-flex items-center gap-1 mx-1 px-3 py-0.5 rounded-full border text-sm font-medium align-middle transition-colors ${
+                  readOnly
+                    ? isCorrect
+                      ? 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300'
+                      : 'border-rose-400 bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300'
+                    : filledWord
+                      ? 'border-crimson bg-[#ffeff1] dark:bg-[#dc263e]/25 text-[#b91c30] dark:text-[#fbbac3] cursor-pointer'
+                      : selectedBankWord
+                        ? 'border-dashed border-crimson bg-[#ffeff1]/60 dark:bg-[#dc263e]/15 text-crimson cursor-pointer'
+                        : 'border-dashed border-[#ef6c7e] dark:border-[#ef6c7e]/45 bg-white dark:bg-[#190c11] text-[#876870] min-w-[96px] justify-center'
+                }`}
+              >
+                {filledWord ? <MathText text={filledWord} /> : 'Chỗ trống'}
+                {readOnly && !isCorrect && blankDef && (
+                  <span className="ml-1 text-xs text-emerald-700 dark:text-emerald-400 font-semibold">
+                    (<MathText text={blankDef.correctWord} />)
+                  </span>
+                )}
+              </span>
+            );
+          })}
+        </div>
+
+        {!hideImages && <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />}
       </div>
     );
   }
 
-  // 4. Điền số / Trả lời ngắn
+  // 4. Điền số / Trả lời ngắn (nhúng ô input trực tiếp vào vị trí ___ nếu có)
   const textVal = typeof answer === 'string' ? answer : '';
+  const cleanShortPrompt = stripQuestionDisplayTags(question.prompt);
+  const blankMatch = cleanShortPrompt.match(/_{3,}/);
+
+  if (blankMatch && blankMatch.index !== undefined) {
+    const before = cleanShortPrompt.slice(0, blankMatch.index);
+    const after = cleanShortPrompt.slice(blankMatch.index + blankMatch[0].length);
+    return (
+      <div className="space-y-4">
+        <div className="rounded-2xl bg-white/85 dark:bg-[#1d0f15]/80 border border-[var(--line)] p-4 sm:p-5 text-[#2a161b] dark:text-[#fff2f4] leading-8 font-medium">
+          <MathText text={before} />
+          <input
+            type="text"
+            name={`sa-${question.id}`}
+            aria-label="Đáp án của bạn"
+            autoComplete="off"
+            disabled={readOnly}
+            value={textVal}
+            onChange={(e) => onChange?.(e.target.value)}
+            placeholder="Nhập đáp án…"
+            className={`inline-block mx-1.5 min-w-[140px] max-w-[240px] rounded-xl border px-3 py-1 text-sm font-mono font-semibold align-baseline focus:outline-none transition-colors ${
+              readOnly
+                ? 'bg-[#fff6f7] dark:bg-[#241219] border-[var(--line)] text-[#5e4249] dark:text-[#ebc9cf]'
+                : 'bg-[#fff9fa] dark:bg-[#190c11] border-crimson/55 text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:ring-2 focus:ring-crimson/20'
+            }`}
+          />
+          <MathText text={after} />
+        </div>
+        {!hideImages && <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />}
+        {readOnly && (
+          <p className="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
+            Đáp án đúng: {(question.correctAnswers ?? []).join(' hoặc ')}
+          </p>
+        )}
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-5">
       <div className="text-[#2a161b] dark:text-[#fff2f4] leading-relaxed font-medium">
-        <MathText text={stripQuestionDisplayTags(question.prompt)} />
+        <MathText text={cleanShortPrompt} />
       </div>
-      <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />
+      {!hideImages && <ExamImageGallery images={question.images} altPrefix="Hình câu hỏi" />}
 
       <div>
         <label className="block text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3] mb-2">
@@ -510,11 +569,14 @@ export const QuestionRenderer: React.FC<QuestionRendererProps> = ({
         </label>
         <input
           type="text"
+          name={`sa-${question.id}`}
+          aria-label="Đáp án của bạn"
+          autoComplete="off"
           disabled={readOnly}
           value={textVal}
           onChange={(e) => onChange?.(e.target.value)}
-          placeholder={question.placeholder || 'Nhập đáp án (số hoặc cụm từ ngắn)...'}
-          className={`w-full max-w-md rounded-2xl border px-4 py-2.5 text-sm sm:text-base font-mono font-semibold focus:outline-none transition-all ${
+          placeholder={question.placeholder || 'Nhập đáp án (số hoặc cụm từ ngắn)…'}
+          className={`w-full max-w-md rounded-2xl border px-4 py-2.5 text-sm sm:text-base font-mono font-semibold focus:outline-none transition-colors ${
             readOnly
               ? 'bg-[#fff6f7] dark:bg-[#241219] border-[var(--line)] text-[#5e4249] dark:text-[#ebc9cf]'
               : 'bg-white dark:bg-[#190c11] border-[var(--line)] text-[#2a161b] dark:text-[#fff2f4] focus:border-crimson focus:ring-2 focus:ring-crimson/15'

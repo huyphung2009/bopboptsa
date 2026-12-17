@@ -10,6 +10,7 @@ import {
   FileText,
   Flag,
   HelpCircle,
+  LayoutGrid,
   LogOut,
   Maximize2,
   PenLine,
@@ -17,6 +18,7 @@ import {
   Send,
   ShieldAlert,
   ShieldCheck,
+  X,
   XCircle,
 } from 'lucide-react';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -219,9 +221,10 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
     accumulatedRef.current = accumulatedSeconds;
   }, [accumulatedSeconds]);
 
-  // Resizable split-screen state
-  const [leftWidthPct, setLeftWidthPct] = useState(48);
+  // Resizable split-screen state (52% left / 48% right default)
+  const [leftWidthPct, setLeftWidthPct] = useState(52);
   const [isDraggingDivider, setIsDraggingDivider] = useState(false);
+  const [showPaletteDrawer, setShowPaletteDrawer] = useState(false);
   const splitContainerRef = useRef<HTMLDivElement | null>(null);
 
   const currentQuestion = sectionQuestions[currentIndex];
@@ -237,6 +240,19 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
     currentQuestion,
     Boolean(currentPassage)
   );
+
+  const leftPaneImages = useMemo(() => {
+    const imgs: string[] = [];
+    for (const im of currentPassage?.images ?? []) {
+      if (im && !imgs.includes(im)) imgs.push(im);
+    }
+    if (showSplitScreen) {
+      for (const im of currentQuestion?.images ?? []) {
+        if (im && !imgs.includes(im)) imgs.push(im);
+      }
+    }
+    return imgs;
+  }, [currentPassage?.images, currentQuestion?.images, showSplitScreen]);
 
   const advanceToNextSection = useCallback(() => {
     const nextIdx = activeSectionIdx + 1;
@@ -418,7 +434,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
       const rect = container.getBoundingClientRect();
       if (rect.width <= 0) return;
       const rawPct = ((e.clientX - rect.left) / rect.width) * 100;
-      const clamped = Math.min(68, Math.max(30, rawPct));
+      const clamped = Math.min(65, Math.max(35, rawPct));
       setLeftWidthPct(clamped);
     };
 
@@ -784,6 +800,11 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
         <div className="shrink-0 bg-indigo-50/95 dark:bg-indigo-950/50 border-b border-indigo-200 dark:border-indigo-800/70 px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
           <div className="flex items-center gap-2 text-indigo-900 dark:text-indigo-200 font-medium">
             <span>🧪 Công cụ kiểm thử QTV:</span>
+            {currentQuestion && (
+              <span className="rounded-md bg-white/80 dark:bg-indigo-900/60 border border-indigo-200 dark:border-indigo-700 px-2 py-0.5 font-mono text-[11px]">
+                ID: {currentQuestion.id.replace(/^q-/, '')}
+              </span>
+            )}
             <label className="inline-flex items-center gap-1.5 rounded-full bg-white/90 dark:bg-indigo-900/50 border border-indigo-200 dark:border-indigo-700 px-2.5 py-1 cursor-pointer select-none">
               <input
                 type="checkbox"
@@ -856,52 +877,56 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
         {/* Smart Workspace */}
         <div
           ref={splitContainerRef}
-          className="flex-1 flex flex-col md:flex-row min-h-0 overflow-hidden"
+          className="flex-1 flex flex-col lg:flex-row min-h-0 overflow-hidden"
         >
-          {/* Left Pane: Passage */}
-          {showSplitScreen && currentPassage && (
+          {/* Left Pane: Ngữ liệu & Hình ảnh */}
+          {showSplitScreen && (currentPassage || leftPaneImages.length > 0) && (
             <>
               <section
                 style={{ '--left-w': `${leftWidthPct}%` } as React.CSSProperties}
-                className="w-full md:w-[var(--left-w)] h-1/2 md:h-full shrink-0 bg-white/90 dark:bg-[#1b0d13]/90 border-b md:border-b-0 border-[var(--line)] overflow-y-auto custom-scrollbar p-6 sm:p-8"
+                className="w-full lg:w-[var(--left-w)] h-[45%] lg:h-full shrink-0 bg-white/90 dark:bg-[#1b0d13]/90 border-b lg:border-b-0 border-[var(--line)] overflow-y-auto custom-scrollbar p-5 sm:p-7"
               >
                 <div className="max-w-2xl mx-auto">
                   <div className="inline-flex items-center gap-1.5 rounded-full border border-[#dc263e]/25 bg-[#ffeff1]/85 dark:bg-[#dc263e]/20 px-3 py-1 text-[11px] font-medium text-[#b91c30] dark:text-[#fbbac3] mb-3">
-                    <FileText className="w-3 h-3" />
-                    {currentPassage.section || currentQuestion.section}
+                    <FileText className="w-3 h-3" aria-hidden="true" />
+                    Ngữ liệu &amp; Hình ảnh
                   </div>
-                  <h2 className="text-lg font-semibold text-[#2a161b] dark:text-white mb-4 pb-3 border-b border-[var(--line)]">
-                    <MathText text={currentPassage.title} />
-                  </h2>
-                  <div className="text-[15px] leading-relaxed text-[#5e4249] dark:text-[#ebc9cf]">
-                    <HighlightablePassage
-                      passageId={currentPassage.id}
-                      content={currentPassage.content}
-                      highlights={highlightsByPassage[currentPassage.id] ?? []}
-                      onAddHighlight={(hl) =>
-                        setHighlightsByPassage((prev) => ({
-                          ...prev,
-                          [currentPassage.id]: [
-                            ...(prev[currentPassage.id] ?? []),
-                            hl,
-                          ],
-                        }))
-                      }
-                      onRemoveHighlightsByText={(selectedText) =>
-                        setHighlightsByPassage((prev) => ({
-                          ...prev,
-                          [currentPassage.id]: (prev[currentPassage.id] ?? []).filter(
-                            (item) =>
-                              !item.text.includes(selectedText) &&
-                              !selectedText.includes(item.text)
-                          ),
-                        }))
-                      }
-                    />
-                  </div>
+                  {currentPassage?.title && (
+                    <h2 className="text-lg font-semibold text-[#2a161b] dark:text-white mb-4 pb-3 border-b border-[var(--line)]">
+                      <MathText text={currentPassage.title} />
+                    </h2>
+                  )}
+                  {currentPassage?.content && (
+                    <div className="text-[15px] leading-relaxed text-[#5e4249] dark:text-[#ebc9cf]">
+                      <HighlightablePassage
+                        passageId={currentPassage.id}
+                        content={currentPassage.content}
+                        highlights={highlightsByPassage[currentPassage.id] ?? []}
+                        onAddHighlight={(hl) =>
+                          setHighlightsByPassage((prev) => ({
+                            ...prev,
+                            [currentPassage.id]: [
+                              ...(prev[currentPassage.id] ?? []),
+                              hl,
+                            ],
+                          }))
+                        }
+                        onRemoveHighlightsByText={(selectedText) =>
+                          setHighlightsByPassage((prev) => ({
+                            ...prev,
+                            [currentPassage.id]: (prev[currentPassage.id] ?? []).filter(
+                              (item) =>
+                                !item.text.includes(selectedText) &&
+                                !selectedText.includes(item.text)
+                            ),
+                          }))
+                        }
+                      />
+                    </div>
+                  )}
                   <ExamImageGallery
-                    images={currentPassage.images}
-                    altPrefix={`Hình ngữ liệu ${currentPassage.id}`}
+                    images={leftPaneImages}
+                    altPrefix="Hình ngữ liệu và thí nghiệm"
                   />
                 </div>
               </section>
@@ -911,7 +936,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                 aria-orientation="vertical"
                 onPointerDown={() => setIsDraggingDivider(true)}
                 title="Kéo để thay đổi kích thước khung ngữ liệu"
-                className="hidden md:flex w-1.5 shrink-0 cursor-col-resize items-center justify-center bg-[#f4d5da]/70 dark:bg-[#381823] hover:bg-crimson/40 transition-colors group"
+                className="hidden lg:flex w-1.5 shrink-0 cursor-col-resize items-center justify-center bg-[#f4d5da]/70 dark:bg-[#381823] hover:bg-crimson/40 transition-colors group"
               >
                 <div className="w-0.5 h-8 rounded-full bg-[#ef6c7e]/60 group-hover:bg-crimson" />
               </div>
@@ -947,24 +972,40 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                     </span>
                   </div>
 
-                  <button
-                    type="button"
-                    onClick={() => toggleFlag(currentQuestion.id)}
-                    className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium border transition-colors cursor-pointer ${
-                      flagged[currentQuestion.id]
-                        ? 'bg-amber-50 dark:bg-amber-950/50 border-amber-400 dark:border-amber-600 text-amber-800 dark:text-amber-300'
-                        : 'bg-white/90 dark:bg-[#241219] border-[var(--line)] text-[#5e4249] dark:text-[#ebc9cf] hover:border-amber-400'
-                    }`}
-                  >
-                    <Flag
-                      className={`w-3.5 h-3.5 ${
+                  <div className="flex items-center gap-2">
+                    {showSplitScreen && (
+                      <button
+                        type="button"
+                        onClick={() => setShowPaletteDrawer((v) => !v)}
+                        className="inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium border bg-white/90 dark:bg-[#241219] border-[var(--line)] text-[#5e4249] dark:text-[#ebc9cf] hover:border-crimson/50 transition-colors cursor-pointer"
+                        title="Mở bảng danh sách câu hỏi"
+                      >
+                        <LayoutGrid className="w-3.5 h-3.5 text-crimson" aria-hidden="true" />
+                        <span>
+                          Câu hỏi ({answeredInSection}/{sectionQuestions.length})
+                        </span>
+                      </button>
+                    )}
+
+                    <button
+                      type="button"
+                      onClick={() => toggleFlag(currentQuestion.id)}
+                      className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-medium border transition-colors cursor-pointer ${
                         flagged[currentQuestion.id]
-                          ? 'fill-amber-500 text-amber-500'
-                          : ''
+                          ? 'bg-amber-50 dark:bg-amber-950/50 border-amber-400 dark:border-amber-600 text-amber-800 dark:text-amber-300'
+                          : 'bg-white/90 dark:bg-[#241219] border-[var(--line)] text-[#5e4249] dark:text-[#ebc9cf] hover:border-amber-400'
                       }`}
-                    />
-                    {flagged[currentQuestion.id] ? 'Đã gắn cờ' : 'Gắn cờ'}
-                  </button>
+                    >
+                      <Flag
+                        className={`w-3.5 h-3.5 ${
+                          flagged[currentQuestion.id]
+                            ? 'fill-amber-500 text-amber-500'
+                            : ''
+                        }`}
+                      />
+                      {flagged[currentQuestion.id] ? 'Đã gắn cờ' : 'Gắn cờ'}
+                    </button>
+                  </div>
                 </div>
 
                 <div
@@ -994,6 +1035,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                     }
                     answer={answers[currentQuestion.id]}
                     readOnly={isPractice && Boolean(practiceChecked[currentQuestion.id])}
+                    hideImages={showSplitScreen}
                     onChange={(val) => handleAnswerChange(currentQuestion.id, val)}
                     eliminatedOptions={eliminatedByQuestion[currentQuestion.id] ?? []}
                     onToggleEliminate={(optId) =>
@@ -1154,16 +1196,42 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
           </section>
         </div>
 
-        {/* Question Navigator Sidebar */}
-        <aside className="shrink-0 lg:w-64 border-t lg:border-t-0 lg:border-l border-[var(--line)] bg-white/90 dark:bg-[#190c11]/90 backdrop-blur-md p-4 overflow-y-auto custom-scrollbar">
-          <div className="flex items-center justify-between mb-2.5">
-            <h3 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#876870] dark:text-[#b88c95]">
-              {activeSections.length <= 1 ? 'Danh sách câu hỏi' : 'Câu hỏi phần này'}
-            </h3>
-            <span className="text-xs font-mono font-semibold text-crimson dark:text-[#fbbac3]">
-              {answeredInSection}/{sectionQuestions.length}
-            </span>
-          </div>
+        {/* Question Navigator Sidebar (always visible on TOAN; collapsible Drawer on Split-Screen) */}
+        {(!showSplitScreen || showPaletteDrawer) && (
+          <>
+            {showSplitScreen && (
+              <div
+                onClick={() => setShowPaletteDrawer(false)}
+                className="fixed inset-0 z-40 bg-black/35 backdrop-blur-[1px]"
+              />
+            )}
+            <aside
+              className={
+                showSplitScreen
+                  ? 'fixed top-14 right-0 bottom-0 z-50 w-72 border-l border-[var(--line)] bg-white dark:bg-[#190c11] shadow-2xl p-4 overflow-y-auto custom-scrollbar'
+                  : 'shrink-0 lg:w-64 border-t lg:border-t-0 lg:border-l border-[var(--line)] bg-white/90 dark:bg-[#190c11]/90 backdrop-blur-md p-4 overflow-y-auto custom-scrollbar'
+              }
+            >
+              <div className="flex items-center justify-between mb-2.5">
+                <h3 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#876870] dark:text-[#b88c95]">
+                  {activeSections.length <= 1 ? 'Danh sách câu hỏi' : 'Câu hỏi phần này'}
+                </h3>
+                <div className="flex items-center gap-2">
+                  <span className="text-xs font-mono font-semibold text-crimson dark:text-[#fbbac3]">
+                    {answeredInSection}/{sectionQuestions.length}
+                  </span>
+                  {showSplitScreen && (
+                    <button
+                      type="button"
+                      onClick={() => setShowPaletteDrawer(false)}
+                      aria-label="Đóng bảng câu hỏi"
+                      className="rounded-lg p-1 text-[#876870] hover:bg-[#ffeff1] hover:text-crimson cursor-pointer"
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  )}
+                </div>
+              </div>
 
           {/* Quick Filter Tabs */}
           <div className="grid grid-cols-3 gap-1 rounded-xl bg-[#fff5f6] dark:bg-[#241219] p-1 mb-3 border border-[var(--line)]">
@@ -1292,6 +1360,8 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
             </div>
           </div>
         </aside>
+          </>
+        )}
       </div>
 
       {/* Calculator & Scratchpad */}
