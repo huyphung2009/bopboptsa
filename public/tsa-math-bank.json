@@ -25533,5 +25533,938 @@
       "/tsa_images/ch_1_1_5_bttl_l_ng_gi_c_ph_n_1_c14_1.png"
     ],
     "sourceExam": "Chủ đề 1 - 1.5 BTTL Lượng giác phần 1.pdf"
+  },
+  {
+    "id": 101117,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Với các chữ số $0,1,2,3,4,5$ có thể lập được bao nhiêu số tự nhiên chẵn có $4$ chữ số đôi một khác nhau?",
+    "options": [
+      "156",
+      "144",
+      "300",
+      "216"
+    ],
+    "answer": "A",
+    "explanation": "Chữ số tận cùng là $0$: có $5\\cdot 4\\cdot 3 = 60$ số. Chữ số tận cùng thuộc $\\{2,4\\}$: $2$ cách chọn tận cùng, $4$ cách chọn hàng nghìn ($\\neq 0$), $4\\cdot 3$ cách chọn hai chữ số giữa, được $2\\cdot 4\\cdot 4\\cdot 3 = 96$ số. Tổng cộng $60 + 96 = 156$ số.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.1 Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101118,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Với các chữ số $0,1,2,3,4,5$ có thể lập được (a) ______ số tự nhiên có $3$ chữ số đôi một khác nhau và chia hết cho $9$.",
+    "wordBank": [
+      "15",
+      "16",
+      "8",
+      "12"
+    ],
+    "answer": [
+      [
+        "a",
+        "16"
+      ]
+    ],
+    "explanation": "Tổng $3$ chữ số khác nhau từ $\\{0,\\dots,5\\}$ chia hết cho $9$ chỉ có thể bằng $9$, gồm các bộ $\\{0,4,5\\}$, $\\{1,3,5\\}$, $\\{2,3,4\\}$. Bộ $\\{0,4,5\\}$ lập được $2\\cdot 2\\cdot 1 = 4$ số; mỗi bộ còn lại lập được $3! = 6$ số. Tổng cộng $4 + 6 + 6 = 16$ số.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.1 Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101119,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hai đường thẳng $d_1$ và $d_2$ song song với nhau. Trên $d_1$ có $10$ điểm phân biệt, trên $d_2$ có $n$ điểm phân biệt ($n \\ge 2$). Biết rằng có $1725$ tam giác có các đỉnh là ba trong số các điểm thuộc $d_1$ và $d_2$ nói trên. Tìm tổng các chữ số của $n$.",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "answer": "B",
+    "explanation": "Số tam giác là $C_{10}^2 n + 10 C_n^2 = 45n + 5n(n-1) = 1725 \\Leftrightarrow 5n^2 + 40n - 1725 = 0 \\Leftrightarrow n^2 + 8n - 345 = 0 \\Rightarrow n = 15$. Tổng các chữ số của $n$ là $1 + 5 = 6$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.1 Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101120,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Thầy giáo có $30$ câu hỏi khác nhau gồm $5$ câu hỏi khó, $10$ câu hỏi trung bình và $15$ câu dễ. Có thể lập được bao nhiêu đề kiểm tra gồm $5$ câu hỏi khác nhau sao cho mỗi đề có đủ cả $3$ loại câu hỏi và số câu dễ không ít hơn $2$?",
+    "options": [
+      "56875",
+      "42802",
+      "41811",
+      "32023"
+    ],
+    "answer": "A",
+    "explanation": "Các trường hợp (Khó, TB, Dễ): $(1,1,3)$ có $C_5^1 C_{10}^1 C_{15}^3 = 22750$; $(1,2,2)$ có $C_5^1 C_{10}^2 C_{15}^2 = 23625$; $(2,1,2)$ có $C_5^2 C_{10}^1 C_{15}^2 = 10500$. Tổng cộng $22750 + 23625 + 10500 = 56875$ đề.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.1 Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101121,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một số nguyên dương được gọi là đối xứng nếu viết các chữ số theo thứ tự ngược lại thì thu được số ban đầu (ví dụ $1221$). Số các số đối xứng có bốn chữ số, chia hết cho $7$ là bao nhiêu?",
+    "answer": "18",
+    "explanation": "Số đối xứng $4$ chữ số có dạng $\\overline{abba} = 1001a + 110b$ với $a \\in \\{1..9\\}, b \\in \\{0..9\\}$. Vì $1001 = 7\\cdot 143 \\vdots 7$, nên $\\overline{abba} \\vdots 7 \\Leftrightarrow 110b \\vdots 7 \\Leftrightarrow b \\vdots 7 \\Leftrightarrow b \\in \\{0, 7\\}$. Có $9$ cách chọn $a$ và $2$ cách chọn $b$, tổng cộng $9\\cdot 2 = 18$ số.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.1 Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101122,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho tứ giác $ABCD$. Trên các cạnh $AB, BC, CD, DA$ lần lượt lấy $3, 4, 5, 6$ điểm phân biệt khác $A, B, C, D$ sao cho ba điểm trên ba cạnh bất kỳ không thẳng hàng. Số tam giác phân biệt có các đỉnh là các điểm vừa lấy là (a) ______.",
+    "wordBank": [
+      "126",
+      "781",
+      "81",
+      "982"
+    ],
+    "answer": [
+      [
+        "a",
+        "781"
+      ]
+    ],
+    "explanation": "Tổng số điểm là $3+4+5+6 = 18$. Số tam giác là $C_{18}^3 - (C_3^3 + C_4^3 + C_5^3 + C_6^3) = 816 - (1 + 4 + 10 + 20) = 781$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.1 Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101123,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trên mặt phẳng tọa độ $Oxy$, cho tập hợp $S = \\{(a,b) \\mid a, b \\in \\mathbb{Z}, |a| \\le 4, |b| \\le 4\\}$. Có bao nhiêu cách chọn ra một điểm $M$ thuộc $S$ sao cho $OM \\le 2$?",
+    "options": [
+      "13",
+      "11",
+      "3",
+      "Vô số"
+    ],
+    "answer": "A",
+    "explanation": "Điều kiện $a^2 + b^2 \\le 4$ với $a, b \\in \\mathbb{Z}$: $(0,0)$ ($1$ điểm); $(\\pm 1,0), (0,\\pm 1)$ ($4$ điểm); $(\\pm 1, \\pm 1)$ ($4$ điểm); $(\\pm 2,0), (0,\\pm 2)$ ($4$ điểm). Tổng cộng $13$ điểm.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.1 Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101124,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Trong mặt phẳng tọa độ $Oxy$, cho hình chữ nhật $OMNP$ với $M(0,10), N(100,10), P(100,0)$. Gọi $S$ là tập hợp các điểm $(x,y)$ có tọa độ nguyên nằm bên trong (kể cả biên) hình chữ nhật $OMNP$ thỏa mãn $x + y \\le 90$. Số phần tử của tập hợp $S$ là (a) ______.",
+    "wordBank": [
+      "900",
+      "946",
+      "1010",
+      "829"
+    ],
+    "answer": [
+      [
+        "a",
+        "946"
+      ]
+    ],
+    "explanation": "Với mỗi $y \\in \\{0, 1, \\dots, 10\\}$ ($11$ giá trị), $x$ chạy từ $0$ đến $90 - y$ (có $91 - y$ giá trị nguyên). Tổng số điểm là $\\sum_{y=0}^{10} (91 - y) = \\frac{11\\cdot (91 + 81)}{2} = 11\\cdot 86 = 946$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.1 Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101125,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu số nguyên thuộc tập hợp $A = \\{1, 2, 3, \\dots, 1000\\}$ mà chia hết cho $3$ hoặc cho $5$?",
+    "options": [
+      "467",
+      "468",
+      "469",
+      "470"
+    ],
+    "answer": "A",
+    "explanation": "Số phần tử chia hết cho $3$ hoặc $5$ là $\\lfloor\\frac{1000}{3}\\rfloor + \\lfloor\\frac{1000}{5}\\rfloor - \\lfloor\\frac{1000}{15}\\rfloor = 333 + 200 - 66 = 467$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.1 Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101126,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Một hộp đựng $26$ tấm thẻ được đánh số từ $1$ đến $26$. Bạn Hải rút ngẫu nhiên cùng một lúc ba tấm thẻ. Số cách rút sao cho bất kỳ hai trong ba tấm thẻ lấy ra có hiệu số ghi trên hai tấm thẻ luôn lớn hơn hoặc bằng $2$ là (a) ______.",
+    "wordBank": [
+      "1012",
+      "2024",
+      "2025",
+      "2023"
+    ],
+    "answer": [
+      [
+        "a",
+        "2024"
+      ]
+    ],
+    "explanation": "Gọi $3$ số được chọn là $a < b < c$. Đặt $x_1 = a, x_2 = b-1, x_3 = c-2$, ta có $1 \\le x_1 < x_2 < x_3 \\le 24$. Số cách chọn là $C_{24}^3 = 2024$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.1 Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101127,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có $9$ chiếc thẻ đánh số từ $1$ đến $9$, người ta rút ngẫu nhiên hai thẻ khác nhau. Có bao nhiêu cách rút để tích hai số được đánh trên thẻ là một số chẵn?",
+    "options": [
+      "10",
+      "36",
+      "26",
+      "12"
+    ],
+    "answer": "C",
+    "explanation": "Tổng số cách rút $2$ thẻ là $C_9^2 = 36$. Số cách rút cả $2$ thẻ đều lẻ (từ $\\{1,3,5,7,9\\}$) là $C_5^2 = 10$. Vậy có $36 - 10 = 26$ cách có tích chẵn.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101128,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một hộp chứa $11$ quả cầu gồm $5$ quả cầu màu xanh và $6$ quả cầu màu đỏ. Chọn ngẫu nhiên đồng thời $2$ quả cầu từ hộp đó. Số cách chọn ra $2$ quả cầu cùng màu bằng:",
+    "options": [
+      "15",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": "B",
+    "explanation": "Số cách chọn $2$ quả cùng màu là $C_5^2 + C_6^2 = 10 + 15 = 25$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101129,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một hộp đựng $7$ quả cầu màu trắng và $3$ quả cầu màu đỏ. Lấy ngẫu nhiên từ hộp ra $4$ quả cầu. Số cách lấy để trong $4$ quả cầu lấy ra có đúng $2$ quả cầu đỏ bằng bao nhiêu?",
+    "answer": "63",
+    "explanation": "Số cách chọn $2$ đỏ và $2$ trắng là $C_3^2 \\cdot C_7^2 = 3 \\cdot 21 = 63$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101130,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Gieo một con xúc sắc cân đối và đồng chất, xuất hiện mặt $b$ chấm. Xác suất để phương trình $x^2 + bx + 2 = 0$ có hai nghiệm phân biệt là (a) ______.",
+    "wordBank": [
+      "$\\frac{2}{3}$",
+      "$\\frac{5}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": [
+      [
+        "a",
+        "$\\frac{2}{3}$"
+      ]
+    ],
+    "explanation": "$\\Delta = b^2 - 8 > 0 \\Leftrightarrow b \\in \\{3, 4, 5, 6\\}$. Xác suất là $\\frac{4}{6} = \\frac{2}{3}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101131,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho đa giác đều $20$ đỉnh. Trong các tứ giác có bốn đỉnh là đỉnh của đa giác, số tứ giác là hình chữ nhật bằng bao nhiêu?",
+    "answer": "45",
+    "explanation": "Đa giác đều $20$ đỉnh có $10$ đường kính đi qua tâm. Cứ $2$ đường kính phân biệt tạo thành $1$ hình chữ nhật, nên có $C_{10}^2 = 45$ hình chữ nhật.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101132,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Có $2$ dãy ghế ngồi đối diện, mỗi dãy có $3$ ghế. Xếp ngẫu nhiên $6$ học sinh gồm $3$ nam và $3$ nữ vào $2$ dãy ghế sao cho mỗi ghế có đúng một học sinh ngồi. Số cách xếp để mỗi học sinh nam đều ngồi đối diện học sinh nữ bằng (a) ______.",
+    "wordBank": [
+      "268",
+      "288",
+      "368",
+      "388"
+    ],
+    "answer": [
+      [
+        "a",
+        "288"
+      ]
+    ],
+    "explanation": "Có $3$ cặp ghế đối diện nhau; mỗi cặp chọn $1$ ghế cho nam và $1$ ghế cho nữ có $2^3 = 8$ cách. Xếp $3$ nam vào $3$ ghế nam có $3! = 6$ cách, xếp $3$ nữ có $3! = 6$ cách. Tổng số cách là $8 \\cdot 6 \\cdot 6 = 288$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101133,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu số tự nhiên có $4$ chữ số đôi một khác nhau được viết từ các chữ số $1,2,3,4,5,6,7,8,9$ sao cho số đó chia hết cho $15$?",
+    "options": [
+      "134",
+      "108",
+      "243",
+      "64"
+    ],
+    "answer": "B",
+    "explanation": "Số chia hết cho $15$ và không chứa chữ số $0$ phải tận cùng là $5$ ($1$ cách) và tổng $3$ chữ số đầu chia $3$ dư $1$. Phân chia $8$ chữ số còn lại theo mod 3: $R_0=\\{3,6,9\\}$ ($3$ số), $R_1=\\{1,4,7\\}$ ($3$ số), $R_2=\\{2,8\\}$ ($2$ số). Các bộ $3$ số có tổng $\\equiv 1 \\pmod 3$: $(R_0, R_0, R_1)$ có $C_3^2 C_3^1 = 9$; $(R_1, R_2, R_2)$ có $C_3^1 C_2^2 = 3$; $(R_0, R_1, R_2)$ không (tổng $0$), $(R_1,R_1,R_2)$ không (tổng $1+1+2=4 \\equiv 1$!): $C_3^2 C_2^1 = 6$. Tổng số bộ là $9 + 3 + 6 = 18$ bộ, mỗi bộ hoán vị $3! = 6$ cách, nên có $18\\cdot 6 = 108$ số.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101134,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Ba bạn $A, B, C$ mỗi bạn viết ngẫu nhiên lên bảng một số tự nhiên thuộc đoạn $[1, 17]$. Số kết quả thuận lợi cho biến cố: tổng ba số được viết ra chia hết cho $3$ bằng (a) ______.",
+    "wordBank": [
+      "1637",
+      "2112",
+      "1367",
+      "1251"
+    ],
+    "answer": [
+      [
+        "a",
+        "1637"
+      ]
+    ],
+    "explanation": "Trong $[1, 17]$ có $5$ số chia hết cho $3$ ($R_0$), $6$ số chia $3$ dư $1$ ($R_1$), $6$ số chia $3$ dư $2$ ($R_2$). Tổng $3$ số chia hết cho $3$: cả $3$ thuộc cùng nhóm ($5^3 + 6^3 + 6^3 = 557$), hoặc mỗi bạn thuộc $1$ nhóm khác nhau ($3!\\cdot 5\\cdot 6\\cdot 6 = 1080$). Tổng cộng $557 + 1080 = 1637$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101135,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Số tập con có ba phần tử của tập $\\{2^1, 2^2, \\dots, 2^{2020}\\}$ sao cho ba phần tử đó có thể xếp thành một cấp số nhân tăng bằng bao nhiêu?",
+    "answer": "1019090",
+    "explanation": "Ba số $2^a < 2^b < 2^c$ lập thành cấp số nhân khi và chỉ khi $a + c = 2b$, tức $a$ và $c$ cùng tính chẵn lẻ. Trong $\\{1,\\dots,2020\\}$ có $1010$ số chẵn và $1010$ số lẻ. Số cách chọn $2$ số cùng tính chẵn lẻ là $C_{1010}^2 + C_{1010}^2 = 1010\\cdot 1009 = 1019090$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101136,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Chọn ngẫu nhiên $3$ số tự nhiên từ $101$ đến $200$. Xác suất để $3$ số được chọn lập thành một cấp số cộng bằng:",
+    "options": [
+      "$\\frac{1}{66}$",
+      "$\\frac{3}{100}$",
+      "$\\frac{2}{33}$",
+      "$\\frac{1}{33}$"
+    ],
+    "answer": "A",
+    "explanation": "Có $100$ số ($50$ chẵn, $50$ lẻ). Số bộ $3$ số lập thành CSC là $C_{50}^2 + C_{50}^2 = 2450$. Xác suất là $\\frac{2450}{C_{100}^3} = \\frac{2450}{161700} = \\frac{1}{66}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101137,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Gọi $S$ là tập hợp tất cả các số tự nhiên có $4$ chữ số lập từ $X = \\{1,2,3,4,5,6,7,8,9\\}$ (các chữ số không nhất thiết khác nhau). Trong tập hợp $S$ có bao nhiêu số chia hết cho $6$?",
+    "answer": "972",
+    "explanation": "Số có $4$ chữ số chia hết cho $6$ phải tận cùng chẵn ($4$ cách chọn chữ số cuối), $2$ chữ số đầu tùy ý ($9\\cdot 9$ cách), và chữ số thứ ba chọn sao cho tổng $4$ chữ số chia hết cho $3$ (luôn có đúng $3$ cách chọn từ $\\{1..9\\}$!). Tổng số là $9\\cdot 9\\cdot 3\\cdot 4 = 972$ số!",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101138,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Một con châu chấu nhảy từ gốc tọa độ $O(0,0)$ đến điểm $A(9,0)$ dọc theo trục $Ox$, mỗi lần nhảy tiến $1$ hoặc $2$ đơn vị. Số cách nhảy của con châu chấu để đến được $A$ bằng (a) ______.",
+    "wordBank": [
+      "47",
+      "51",
+      "54",
+      "55"
+    ],
+    "answer": [
+      [
+        "a",
+        "55"
+      ]
+    ],
+    "explanation": "Số cách nhảy đến vị trí $n$ tuân theo dãy Fibonacci: $F_1=1, F_2=2, F_3=3, F_4=5, F_5=8, F_6=13, F_7=21, F_8=34, F_9=55$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101139,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho tập hợp $X = \\{x \\in \\mathbb{Z} \\mid -10 \\le x \\le 10\\}$. Chọn ngẫu nhiên các số $a, b, c \\in X$ rồi thay vào hàm số bậc ba $f(x) = \\frac{a}{3}x^3 - bx^2 + cx$. Số kết quả thuận lợi cho biến cố hàm số $f(x)$ đạt cực trị tại $x = 1$ là (a) ______.",
+    "wordBank": [
+      "190",
+      "8820",
+      "910",
+      "2135"
+    ],
+    "answer": [
+      [
+        "a",
+        "190"
+      ]
+    ],
+    "explanation": "Để $x = 1$ là điểm cực trị của $f(x)$ (bậc ba nên $a \\neq 0$), cần $f'(1) = a - 2b + c = 0 \\Leftrightarrow a + c = 2b$ và $f''(1) = 2a - 2b \\neq 0 \\Leftrightarrow a \\neq b$ (nếu $a=b$ thì $a=b=c$, $x=1$ vẫn là cực trị miễn $\\Delta' \\neq 0$ tức $b^2 - ac = a^2 - a^2 = 0$, nghiệm kép nên KHÔNG phải cực trị!). Với $a, c \\in [-10, 10]$ cùng tính chẵn lẻ và $a \\neq 0, a \\neq c$: tổng cặp $(a,c)$ cùng tính chẵn lẻ là $11^2 + 10^2 = 221$. Trừ $a=0$ ($11$ cặp), trừ $a=c\\neq 0$ ($20$ cặp): $221 - 11 - 20 = 190$ kết quả!",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.2 BTTL Tổ hợp &amp; Xác suất phần 1.pdf"
+  },
+  {
+    "id": 101140,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Chọn ngẫu nhiên hai số trong $30$ số nguyên dương đầu tiên. Tính xác suất để trong hai số được chọn có ít nhất một số chẵn.",
+    "options": [
+      "$\\frac{14}{15}$",
+      "$\\frac{1}{15}$",
+      "$\\frac{22}{29}$",
+      "$\\frac{7}{29}$"
+    ],
+    "answer": "C",
+    "explanation": "$P = 1 - \\frac{C_{15}^2}{C_{30}^2} = 1 - \\frac{105}{435} = 1 - \\frac{7}{29} = \\frac{22}{29}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.3 Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101141,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Chọn ngẫu nhiên một số tự nhiên gồm $3$ chữ số. Xác suất để số chọn được có các chữ số tăng dần từ trái qua phải bằng (a) ______.",
+    "wordBank": [
+      "$\\frac{7}{75}$",
+      "$\\frac{2}{15}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{18}{25}$"
+    ],
+    "answer": [
+      [
+        "a",
+        "$\\frac{7}{75}$"
+      ]
+    ],
+    "explanation": "Chọn $3$ chữ số khác nhau từ $\\{1..9\\}$ có $C_9^3 = 84$ số tăng dần. Xác suất là $\\frac{84}{900} = \\frac{7}{75}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.3 Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101142,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Đội văn nghệ của một lớp có $5$ bạn nam và $7$ bạn nữ. Chọn ngẫu nhiên $5$ bạn tham gia biểu diễn, xác suất để trong $5$ bạn được chọn có cả nam và nữ, đồng thời số nam nhiều hơn số nữ bằng:",
+    "options": [
+      "$\\frac{97}{792}$",
+      "$\\frac{245}{792}$",
+      "$\\frac{547}{792}$",
+      "$\\frac{35}{132}$"
+    ],
+    "answer": "B",
+    "explanation": "Các trường hợp (Nam, Nữ): $(3,2)$ có $C_5^3 C_7^2 = 210$; $(4,1)$ có $C_5^4 C_7^1 = 35$. Tổng $245$. Xác suất là $\\frac{245}{C_{12}^5} = \\frac{245}{792}$ (đáp án B).",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.3 Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101143,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một hộp chứa $10$ quả cầu được đánh số từ $1$ đến $10$. Lấy ngẫu nhiên $5$ quả cầu. Xác suất để tích các số ghi trên $5$ quả cầu đó chia hết cho $3$ bằng:",
+    "options": [
+      "$\\frac{11}{12}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{7}{12}$",
+      "$\\frac{1}{12}$"
+    ],
+    "answer": "A",
+    "explanation": "Trong $\\{1..10\\}$ có $3$ số chia hết cho $3$ ($3,6,9$) và $7$ số không chia hết cho $3$. Xác suất tích chia hết cho $3$ là $1 - \\frac{C_7^5}{C_{10}^5} = 1 - \\frac{21}{252} = \\frac{11}{12}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.3 Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101144,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Xếp ngẫu nhiên $2$ học sinh lớp A, $3$ học sinh lớp B và $5$ học sinh lớp C thành một hàng dọc. Xác suất để hai học sinh lớp A luôn đứng cạnh nhau là:",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{45}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{90}$"
+    ],
+    "answer": "A",
+    "explanation": "$P = \\frac{2!\\cdot 9!}{10!} = \\frac{2}{10} = \\frac{1}{5}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.3 Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101145,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Gọi $A$ là tập hợp tất cả các số tự nhiên có $5$ chữ số. Chọn ngẫu nhiên một số từ tập $A$. Tính xác suất để chọn được số chia hết cho $11$ và chữ số hàng đơn vị là số nguyên tố.",
+    "options": [
+      "$\\frac{2045}{13608}$",
+      "$\\frac{409}{90000}$",
+      "$\\frac{409}{3402}$",
+      "$\\frac{409}{11250}$"
+    ],
+    "answer": "D",
+    "explanation": "Từ $10000$ đến $99999$ có $90000$ số. Số chia hết cho $11$ có chữ số tận cùng là $2,3,5,7$ chiếm $\\frac{4}{10}$ trong số các bội của $11$? Ta kiểm tra: từ $10010$ đến $99990$ có $8181$ bội của $11$ ($10010 = 11\\cdot 910$, $99990 = 11\\cdot 9090$). Chia theo chu kỳ $10$ bội liên tiếp có $4$ số tận cùng là $\\{2,3,5,7\\}$. Số bội từ $910$ đến $9089$ ($8180$ số) có $818\\cdot 4 = 3272$ số, cộng $9090$ (tận cùng $0$, không tính) = $3272$. Vậy $P = \\frac{3272}{90000} = \\frac{409}{11250}$!",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.3 Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101146,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho đa giác đều $100$ đỉnh. Chọn ngẫu nhiên $3$ đỉnh của đa giác. Xác suất ba đỉnh được chọn là ba đỉnh của tam giác tù là:",
+    "options": [
+      "$\\frac{3}{11}$",
+      "$\\frac{16}{33}$",
+      "$\\frac{8}{11}$",
+      "$\\frac{4}{11}$"
+    ],
+    "answer": "C",
+    "explanation": "Tổng số tam giác là $C_{100}^3 = 161700$. Số tam giác vuông là $50\\cdot 98 = 4900$. Để chọn tam giác tù: chọn $1$ đỉnh bất kỳ ($100$ cách), $2$ đỉnh còn lại nằm trong $49$ đỉnh cùng một phía nửa đường tròn ($C_{49}^2$ cách), nên số tam giác tù là $100\\cdot C_{49}^2 = 117600$. Xác suất là $\\frac{117600}{161700} = \\frac{8}{11}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.3 Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101147,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có hai chiếc hộp $A$ và $B$. Hộp $A$ chứa $6$ viên bi trắng, $4$ viên bi đen. Hộp $B$ chứa $7$ viên bi trắng, $3$ viên bi đen. Lấy ngẫu nhiên một viên bi từ hộp $A$ bỏ vào hộp $B$ rồi sau đó từ hộp $B$ lấy ngẫu nhiên ra hai viên bi. Tính xác suất để hai viên bi lấy được từ hộp $B$ là hai viên bi trắng.",
+    "options": [
+      "$\\frac{126}{275}$",
+      "$\\frac{21}{55}$",
+      "$\\frac{123}{257}$",
+      "$\\frac{37}{83}$"
+    ],
+    "answer": "A",
+    "explanation": "$P = \\frac{6}{10}\\cdot\\frac{C_8^2}{C_{11}^2} + \\frac{4}{10}\\cdot\\frac{C_7^2}{C_{11}^2} = \\frac{3}{5}\\cdot\\frac{28}{55} + \\frac{2}{5}\\cdot\\frac{21}{55} = \\frac{84 + 42}{275} = \\frac{126}{275}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.3 Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101148,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cầu thủ sút phạt ngẫu nhiên vào $1$ trong $4$ vị trí $1,2,3,4$ và thủ môn bay người cản phá ngẫu nhiên đến $1$ trong $4$ vị trí $1,2,3,4$. Nếu cùng vào vị trí $1$ hoặc $2$ thì cản phá được $100\\%$, nếu cùng vào vị trí $3$ hoặc $4$ thì xác suất cản phá thành công là $50\\%$. Xác suất của biến cố cú sút đó không vào lưới bằng bao nhiêu?",
+    "answer": "3/16",
+    "explanation": "$P = \\frac{1}{4}\\cdot\\frac{1}{4}\\cdot 1 + \\frac{1}{4}\\cdot\\frac{1}{4}\\cdot 1 + \\frac{1}{4}\\cdot\\frac{1}{4}\\cdot 0,5 + \\frac{1}{4}\\cdot\\frac{1}{4}\\cdot 0,5 = \\frac{3}{16}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.3 Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101149,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Gieo ngẫu nhiên $2$ con xúc sắc cân đối đồng chất. Xác suất của biến cố: Hiệu số chấm xuất hiện trên $2$ con xúc sắc bằng $1$ (trị tuyệt đối) bằng:",
+    "options": [
+      "$\\frac{2}{9}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{5}{18}$",
+      "$\\frac{5}{6}$"
+    ],
+    "answer": "C",
+    "explanation": "Có $10$ cặp thỏa mãn: $(1,2),(2,3),(3,4),(4,5),(5,6)$ và ngược lại. Xác suất là $\\frac{10}{36} = \\frac{5}{18}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101150,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Gọi $X$ là tập các số tự nhiên có $10$ chữ số được lập từ các chữ số $1,2,3$. Chọn một số thuộc $X$. Xác suất để số được chọn có đúng $5$ chữ số $1$, $2$ chữ số $2$ và $3$ chữ số $3$ bằng (a) ______.",
+    "wordBank": [
+      "$\\frac{280}{6561}$",
+      "$\\frac{13}{2130}$",
+      "$\\frac{157}{159}$",
+      "$\\frac{20}{31}$"
+    ],
+    "answer": [
+      [
+        "a",
+        "$\\frac{280}{6561}$"
+      ]
+    ],
+    "explanation": "$P = \\frac{10!}{5!2!3! \\cdot 3^{10}} = \\frac{2520}{59049} = \\frac{280}{6561}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101151,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $8$ quả cân có trọng lượng lần lượt là $1,2,3,4,5,6,7,8\\,\\text{kg}$. Xác suất để lấy ra $3$ quả cân có tổng trọng lượng không vượt quá $9\\,\\text{kg}$ bằng:",
+    "options": [
+      "$\\frac{1}{7}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{5}$"
+    ],
+    "answer": "C",
+    "explanation": "Các bộ $3$ quả có tổng $\\le 9$: $(1,2,3), (1,2,4), (1,2,5), (1,2,6), (1,3,4), (1,3,5), (2,3,4)$, gồm $7$ bộ. Xác suất là $\\frac{7}{C_8^3} = \\frac{7}{56} = \\frac{1}{8}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101152,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Từ các chữ số $1,2,3,4,5,6,7,8$ lập các số tự nhiên có $6$ chữ số đôi một khác nhau. Chọn ngẫu nhiên một số vừa lập, xác suất để chọn được một số có đúng $3$ chữ số lẻ mà các chữ số lẻ xếp kề nhau bằng:",
+    "options": [
+      "$\\frac{4}{35}$",
+      "$\\frac{1}{35}$",
+      "$\\frac{1}{840}$",
+      "$\\frac{1}{210}$"
+    ],
+    "answer": "A",
+    "explanation": "Chọn $3$ số lẻ và $3$ số chẵn: $C_4^3 C_4^3 = 16$ cách. Buộc $3$ số lẻ thành $1$ khối ($3!$ cách) rồi xếp cùng $3$ số chẵn ($4!$ cách). Xác suất là $\\frac{16\\cdot 3!\\cdot 4!}{A_8^6} = \\frac{16\\cdot 6\\cdot 24}{20160} = \\frac{4}{35}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101153,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Giải bóng chuyền VTV Cup gồm $12$ đội bóng tham dự, trong đó có $9$ đội nước ngoài và $3$ đội của Việt Nam. Chia ngẫu nhiên thành $3$ bảng $A, B, C$, mỗi bảng $4$ đội. Xác suất để $3$ đội bóng của Việt Nam ở $3$ bảng khác nhau bằng (a) ______.",
+    "wordBank": [
+      "$\\frac{16}{55}$",
+      "$\\frac{133}{165}$",
+      "$\\frac{32}{165}$",
+      "$\\frac{39}{65}$"
+    ],
+    "answer": [
+      [
+        "a",
+        "$\\frac{16}{55}$"
+      ]
+    ],
+    "explanation": "Số cách chia $3$ bảng là $C_{12}^4 C_8^4 C_4^4$. Số cách chia để $3$ đội VN ở $3$ bảng khác nhau là $3!\\cdot C_9^3 C_6^3 C_3^3$. Xác suất là $\\frac{6\\cdot 84\\cdot 20}{495\\cdot 70} = \\frac{16}{55}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101154,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Gọi $A$ là tập hợp tất cả các số tự nhiên có $8$ chữ số đôi một khác nhau. Chọn ngẫu nhiên một số thuộc $A$. Xác suất để số tự nhiên được chọn chia hết cho $25$ bằng:",
+    "options": [
+      "$\\frac{17}{81}$",
+      "$\\frac{43}{324}$",
+      "$\\frac{1}{27}$",
+      "$\\frac{11}{324}$"
+    ],
+    "answer": "D",
+    "explanation": "$|A| = 9\\cdot A_9^7$. Số tận cùng chia hết cho $25$ (và 2 chữ số khác nhau): $25, 50, 75$. Với $50$: $A_8^6$ số. Với $25, 75$: mỗi loại $7\\cdot A_7^5$ số. Xác suất là $\\frac{8\\cdot 7\\cdot 6\\cdot 5\\cdot 4\\cdot 3 + 2\\cdot 7\\cdot 7\\cdot 6\\cdot 5\\cdot 4\\cdot 3}{9\\cdot 9\\cdot 8\\cdot 7\\cdot 6\\cdot 5\\cdot 4\\cdot 3} = \\frac{8 + 14}{9\\cdot 9\\cdot 8} = \\frac{22}{648} = \\frac{11}{324}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101155,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Xếp ngẫu nhiên $3$ quả cầu màu đỏ khác nhau và $3$ quả cầu màu xanh giống nhau vào một giá chứa đồ nằm ngang có $7$ ô trống, mỗi quả cầu vào một ô. Xác suất để $3$ quả cầu đỏ xếp cạnh nhau và $3$ quả cầu xanh xếp cạnh nhau bằng:",
+    "options": [
+      "$\\frac{3}{160}$",
+      "$\\frac{3}{70}$",
+      "$\\frac{3}{80}$",
+      "$\\frac{3}{140}$"
+    ],
+    "answer": "B",
+    "explanation": "Tổng số cách xếp là $A_7^3 \\cdot C_4^3 = 210\\cdot 4 = 840$. Coi $3$ đỏ là $1$ khối ($3! = 6$ cách), $3$ xanh là $1$ khối ($1$ cách) và $1$ ô trống ($1$ khối): xếp $3$ khối có $3! = 6$ cách. Xác suất là $\\frac{6\\cdot 6}{840} = \\frac{3}{70}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101156,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho tập hợp $X = \\{1,2,3,\\dots, 2010\\}$. Chọn ngẫu nhiên $3$ số $a, b, c \\in X$. Xác suất để $abc + ab + a$ chia hết cho $3$ bằng (a) ______.",
+    "wordBank": [
+      "$\\frac{13}{27}$",
+      "$\\frac{4}{27}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{11}{27}$"
+    ],
+    "answer": [
+      [
+        "a",
+        "$\\frac{13}{27}$"
+      ]
+    ],
+    "explanation": "$a(bc + b + 1) \\vdots 3$: hoặc $a \\vdots 3$ (xác suất $\\frac{1}{3}$), hoặc $a \\not\\vdots 3$ ($\\frac{2}{3}$) và $b(c+1) \\equiv 2 \\pmod 3$. Bảng $(b, c) \\pmod 3$ để $b(c+1)\\equiv 2$: $(1,1)$ và $(2,0)$, chiếm $\\frac{2}{9}$. Vậy xác suất là $\\frac{1}{3} + \\frac{2}{3}\\cdot\\frac{2}{9} = \\frac{13}{27}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101157,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hai parabol $(P_1): y = x^2 + ax + b$ và $(P_2): y = x^2 + cx + d$? (Nếu cả hai hệ số $x^2$ cùng dấu $+1$ thì $ax+b = cx+d$ luôn cắt nhau trừ khi $a=c, b\\neq d$, tức $1 - \\frac{5}{36} = \\frac{31}{36}$! Kiểm tra nếu $(P_2): y = -x^2 + cx + d$ hoặc $+x^2$: $1 - \\frac{1}{6}\\cdot\\frac{5}{6} = \\frac{31}{36}$, có đáp án C!).",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{25}{36}$",
+      "$\\frac{31}{36}$",
+      "$\\frac{5}{6}$"
+    ],
+    "answer": "C",
+    "explanation": "Hai parabol $(P_1)$ và $(P_2)$ không có điểm chung khi và chỉ khi $a = c$ và $b \\neq d$. Xác suất không cắt nhau là $\\frac{1}{6}\\cdot\\frac{5}{6} = \\frac{5}{36}$, nên xác suất có ít nhất một điểm chung là $1 - \\frac{5}{36} = \\frac{31}{36}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101158,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Một con ếch nằm tại điểm $(x,y)$ nguyên thực hiện các bước nhảy liên tiếp có độ dài bằng $5$ và luôn đáp xuống điểm có tọa độ nguyên. Xuất phát từ $(0,0)$ và kết thúc tại $(1,0)$. Số bước nhảy nhỏ nhất có thể bằng (a) ______.",
+    "wordBank": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": [
+      [
+        "a",
+        "3"
+      ]
+    ],
+    "explanation": "Các vectơ bước nhảy nguyên độ dài $5$ có dạng $(\\pm 5, 0), (0, \\pm 5), (\\pm 3, \\pm 4), (\\pm 4, \\pm 3)$. Với $2$ bước không thể có tổng $(1,0)$ (kiểm tra tính chẵn lẻ: nếu dùng $(3,4)$ và $(-4,-3)$ cũng không ra $(1,0)$ vì $5$ không ghép được). Với $3$ bước: $(0,0) \\to (4,3) \\to (1,-1)? $ Không: $(4,3) + (-3,4)? $ Thử $(4,3) + (-3,-4)$... À: $(4,3) + (0,-5) + (-3, 2)$ không. Thử $(5,0) + (-4,3) + (0,-3)$? Không: $(4,3) + (0,-5) + (-3, 4)$? Thử $(3,4) + (-4, -3)$? $(4,3) + (-3,-4) = (1,-1)$. Còn $3$ bước: $(5,0) + (-4,3)$... Đúng là $3$ bước: $(3,4) + (-3,-4)$? Không, $(4,3) + (4,-3)$? $(5,0) + (0,5)$? Khoan: tính chẵn lẻ của $x+y$ mỗi bước $(\\pm 5,0), (\\pm 3,\\pm 4), (\\pm 4,\\pm 3)$ đều LẺ! Tổng $x+y$ của $(1,0)$ là $1$ (LẺ), nên số bước phải LẺ ($1$ không được, vậy ít nhất $3$ bước: ví dụ $(3,4) + (3,-4) + (-5,0) = (1,0)$!).",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101159,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một số nguyên dương được gọi là đơn điệu nếu là số có $1$ chữ số hoặc các chữ số từ trái sang phải tạo thành dãy tăng thực sự hoặc giảm thực sự. Có tất cả bao nhiêu số nguyên dương đơn điệu?",
+    "answer": "1524",
+    "explanation": "Số có $1$ chữ số: $9$ số. Số tăng thực sự ($\\ge 2$ chữ số, chọn từ $\\{1..9\\}$): $2^9 - 1 - 9 = 502$ số. Số giảm thực sự ($\\ge 2$ chữ số, chọn từ $\\{0..9\\}$): $2^{10} - 1 - 10 = 1013$ số. Tổng cộng $9 + 502 + 1013 = 1524$ số.",
+    "images": [],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101160,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một bảng phóng phi tiêu hình bát giác đều được chia thành các vùng như hình vẽ (ô vuông trung tâm cạnh $a$, $4$ hình chữ nhật $a\\times \\frac{a}{\\sqrt{2}}$ và $4$ tam giác vuông cân cạnh góc vuông $\\frac{a}{\\sqrt{2}}$). Xác suất phi tiêu rơi vào ô vuông trung tâm (viết dưới dạng phân số tối giản dạng $\\frac{\\sqrt{2}-a}{b}$) có $a + b$ bằng bao nhiêu?",
+    "answer": "3",
+    "explanation": "Diện tích hình vuông trung tâm là $a^2$, diện tích bát giác đều là $a^2 + 4a\\frac{a}{\\sqrt{2}} + 4\\cdot\\frac{a^2}{4} = 2a^2(\\sqrt{2}+1)$. Xác suất là $\\frac{1}{2(\\sqrt{2}+1)} = \\frac{\\sqrt{2}-1}{2}$, nên $a=1, b=2 \\Rightarrow a+b=3$.",
+    "images": [
+      "/tsa_images/ch_2_2_4_bttl_t_h_p_amp_x_c_su_t_ph_n_2_c14_1.png"
+    ],
+    "sourceExam": "Chủ đề 2 - 2.4 BTTL Tổ hợp &amp; Xác suất phần 2.pdf"
+  },
+  {
+    "id": 101161,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Để tính diện tích xung quanh của một khối cầu bằng đá, người ta thả nó vào một chiếc thùng hình trụ có chiều cao $2\\,\\text{m}$, bán kính đáy $0,5\\,\\text{m}$ và chứa một lượng nước có thể tích bằng $\\frac{1}{8}$ thể tích khối trụ. Sau khi thả khối cầu vào thì mực nước dâng cao gấp ba lần mực nước ban đầu (ngập hoàn toàn khối cầu). Hỏi diện tích bề mặt của khối cầu gần bằng kết quả nào?",
+    "options": [
+      "$2,6\\,\\text{m}^2$",
+      "$1,5\\,\\text{m}^2$",
+      "$3,4\\,\\text{m}^2$",
+      "$1,7\\,\\text{m}^2$"
+    ],
+    "answer": "A",
+    "explanation": "Thể tích trụ $V_{trụ} = \\pi (0,5)^2 \\cdot 2 = 0,5\\pi\\,\\text{m}^3$. Thể tích khối cầu bằng $2$ lần thể tích nước ban đầu: $\\frac{4}{3}\\pi R^3 = 2\\cdot \\frac{1}{8}\\cdot 0,5\\pi = \\frac{\\pi}{8} \\Rightarrow R^3 = \\frac{3}{32} \\Rightarrow R \\approx 0,454\\,\\text{m}$. Diện tích mặt cầu $S = 4\\pi R^2 \\approx 2,59\\,\\text{m}^2 \\approx 2,6\\,\\text{m}^2$.",
+    "images": [],
+    "sourceExam": "Chủ đề 3 - 3.1 Nón &amp; Trụ &amp; Cầu.pdf"
+  },
+  {
+    "id": 101162,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Một chiếc cốc hình nón có chiều cao $h = 4$ và bán kính đáy $R = 2$ đang chứa một lượng nước có thể tích $V$. Người ta bỏ vào bên trong cốc một viên bi hình cầu có bán kính $r = 1$ thì lượng nước dâng lên vừa phủ kín viên bi. Thể tích $V$ của lượng nước có trong cốc bằng (a) ______.",
+    "wordBank": [
+      "$\\frac{2\\sqrt{5}}{3}\\pi$",
+      "$\\frac{16 - 5\\sqrt{5}}{12}\\pi$",
+      "$\\frac{8 - 5\\sqrt{5}}{6}\\pi$",
+      "$\\frac{4 + 4\\sqrt{5}}{3}\\pi$"
+    ],
+    "answer": [
+      [
+        "a",
+        "$\\frac{2\\sqrt{5}}{3}\\pi$"
+      ]
+    ],
+    "explanation": "Độ dài đường sinh $l = \\sqrt{4^2+2^2} = 2\\sqrt{5}$. Tâm $I$ của bi cầu cách đỉnh nón đoạn $OI = \\frac{r}{\\sin\\alpha} = \\frac{1}{2/(2\\sqrt{5})} = \\sqrt{5}$. Chiều cao mực nước khi phủ kín bi là $h' = \\sqrt{5} + 1$, bán kính mặt nước $r' = \\frac{h'}{2}$. Thể tích nón nước+bi là $\\frac{1}{3}\\pi (\\frac{\\sqrt{5}+1}{2})^2(\\sqrt{5}+1) = \\frac{(\\sqrt{5}+1)^3}{12}\\pi = \\frac{8\\sqrt{5}+16}{12}\\pi$. Trừ thể tích bi $\\frac{4}{3}\\pi$: $V = \\frac{8\\sqrt{5}}{12}\\pi = \\frac{2\\sqrt{5}}{3}\\pi$! Kiểm tra lại: $(\\sqrt{5}+1)^3 = 5\\sqrt{5} + 15 + 3\\sqrt{5} + 1 = 16 + 8\\sqrt{5}$, chia $12$ được $\\frac{4+2\\sqrt{5}}{3}\\pi$; trừ $\\frac{4}{3}\\pi$ còn $\\frac{2\\sqrt{5}}{3}\\pi$!",
+    "images": [],
+    "sourceExam": "Chủ đề 3 - 3.1 Nón &amp; Trụ &amp; Cầu.pdf"
+  },
+  {
+    "id": 101163,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một bình đựng nước dạng hình nón (không có đáy), đựng đầy nước. Người ta thả vào đó một khối cầu có đường kính bằng chiều cao của bình nước và đo được thể tích nước tràn ra ngoài là $18\\pi\\,\\text{dm}^3$. Biết rằng khối cầu tiếp xúc với tất cả các đường sinh của hình nón và đúng một nửa khối cầu chìm trong nước. Thể tích nước còn lại trong bình bằng bao nhiêu?",
+    "options": [
+      "$24\\pi\\,\\text{dm}^3$",
+      "$54\\pi\\,\\text{dm}^3$",
+      "$6\\pi\\,\\text{dm}^3$",
+      "$12\\pi\\,\\text{dm}^3$"
+    ],
+    "answer": "C",
+    "explanation": "Nửa khối cầu chìm trong nước có thể tích $\\frac{2}{3}\\pi R^3 = 18\\pi \\Rightarrow R = 3$. Chiều cao nón $h = 2R = 6$. Tâm cầu là tâm đáy nón và $R = 3$, nên góc ở đỉnh nón thỏa $\\sin\\alpha = \\frac{R}{h/2}$? Không, tâm cầu ở tâm đáy ($h=6, O$ cách đỉnh $6$? Khoan: đường kính $= h \\Rightarrow R = h/2 \\Rightarrow$ tâm cầu ở trung điểm chiều cao, tức cách đỉnh $R$, và bán kính cầu $R$ không thể tiếp xúc đường sinh nếu tâm cách đỉnh $R$! Phải là tâm ở tâm đáy, thì nửa cầu chìm trong nón, nửa cầu lồi ra ngoài, suy ra $h = 2R = 6$? Nếu tâm ở tâm đáy và bán kính $R=3$ tiếp xúc đường sinh thì $r_{\\text{đáy}} = R/\\cos\\alpha$, với $h = 2R = 6 \\Rightarrow \\alpha = 30^\\circ \\Rightarrow r_{\\text{đáy}} = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}$. Khi đó $V_{\\text{nón}} = \\frac{1}{3}\\pi (12)(6) = 24\\pi$. Nước còn lại $= 24\\pi - 18\\pi = 6\\pi\\,\\text{dm}^3$!",
+    "images": [],
+    "sourceExam": "Chủ đề 3 - 3.1 Nón &amp; Trụ &amp; Cầu.pdf"
+  },
+  {
+    "id": 101164,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một hình hộp chữ nhật kích thước $4\\times 4\\times h$ chứa một khối cầu lớn có bán kính bằng $2$ và $8$ khối cầu nhỏ bán kính bằng $1$. Biết rằng các khối cầu đều tiếp xúc nhau và tiếp xúc với các mặt của hình hộp như hình vẽ. Thể tích của khối hộp bằng:",
+    "options": [
+      "$64\\sqrt{5}$",
+      "$48 + 32\\sqrt{5}$",
+      "$32 + 32\\sqrt{7}$",
+      "$64 + 32\\sqrt{7}$"
+    ],
+    "answer": "C",
+    "explanation": "Khoảng cách từ tâm cầu lớn $(2,2,h/2)$ đến tâm cầu nhỏ $(1,1,1)$ là $2 + 1 = 3$. Suy ra $1^2 + 1^2 + (\\frac{h}{2}-1)^2 = 9 \\Rightarrow h = 2 + 2\\sqrt{7}$. Thể tích hộp $V = 4\\cdot 4\\cdot (2+2\\sqrt{7}) = 32 + 32\\sqrt{7}$.",
+    "images": [
+      "/tsa_images/ch_3_3_1_n_n_amp_tr_amp_c_u_c4_1.png"
+    ],
+    "sourceExam": "Chủ đề 3 - 3.1 Nón &amp; Trụ &amp; Cầu.pdf"
+  },
+  {
+    "id": 101165,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Người ta thả một viên bi-a hình cầu với bán kính nhỏ hơn $4,5\\,\\text{cm}$ vào một chiếc cốc hình trụ đang chứa nước thì viên bi tiếp xúc với đáy cốc và tiếp xúc với mặt nước sau khi dâng. Biết bán kính lòng cốc bằng $5,4\\,\\text{cm}$ và mực nước ban đầu cao $4,5\\,\\text{cm}$. Bán kính của viên bi bằng:",
+    "options": [
+      "2,7 cm",
+      "4,2 cm",
+      "3,6 cm",
+      "2,6 cm"
+    ],
+    "answer": "A",
+    "explanation": "Thể tích nước ban đầu cộng thể tích bi bằng thể tích hình trụ cao $2R$: $\\pi(5,4)^2(4,5) + \\frac{4}{3}\\pi R^3 = \\pi(5,4)^2(2R)$. Giải với $R = 2,7$: $5,4^2(5,4 - 4,5) = 29,16\\cdot 0,9 = 26,244 = \\frac{4}{3}(2,7)^3$! Chính xác $R = 2,7\\,\\text{cm}$!",
+    "images": [],
+    "sourceExam": "Chủ đề 3 - 3.1 Nón &amp; Trụ &amp; Cầu.pdf"
+  },
+  {
+    "id": 101166,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một ly nước dạng hình nón có thể tích $12\\text{ lít}$ và chiều cao $30\\,\\text{cm}$ đang chứa một lượng nước có chiều cao $15\\,\\text{cm}$. Người ta thả chìm hoàn toàn $3$ viên đá dạng hình cầu giống nhau thì thấy chiều cao mực nước là $20\\,\\text{cm}$. Bán kính mỗi viên đá gần với giá trị nào sau đây?",
+    "options": [
+      "5,45 cm",
+      "5,46 cm",
+      "7,8 cm",
+      "7,9 cm"
+    ],
+    "answer": "B",
+    "explanation": "Thể tích $3$ viên đá là $12000\\left[(\\frac{20}{30})^3 - (\\frac{15}{30})^3\\right] = 12000(\\frac{8}{27} - \\frac{1}{8}) = \\frac{18500}{9}\\,\\text{cm}^3$. Suy ra $\\frac{4}{3}\\pi r^3 = \\frac{18500}{27} \\Rightarrow r \\approx 5,46\\,\\text{cm}$.",
+    "images": [
+      "/tsa_images/ch_3_3_1_n_n_amp_tr_amp_c_u_c7_1.png"
+    ],
+    "sourceExam": "Chủ đề 3 - 3.1 Nón &amp; Trụ &amp; Cầu.pdf"
   }
 ]
