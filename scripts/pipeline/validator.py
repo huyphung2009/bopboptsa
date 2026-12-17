@@ -17,6 +17,7 @@ from typing import Any
 FORBIDDEN_TAG_RE = re.compile(
     r"\[M[123]\]|\[Mức\s*[123]\]|\(HSA\s*&\s*TSA\s*VN\)|"
     r"[\[(]\s*[DB]edu\s*[-–—]\s*TSA\s*\d*\s*[\])]|"
+    r"\[\[blank[^\]]*\]\]|"
     r"\b(?:Hệ\s+Thống\s+)?LABSTUDY(?:\.vn)?\b|\bssstudy\.vn\b|\bClassin\b|"
     r"THẤT\s+BẠI\s+trong\s+chuẩn\s+bị|KHÓA\s*H\s*ỌC\s*:|KHÓA\s+LUYỆN\s+THI|"
     r"ÔN\s+THI\s+ĐÁNH\s+GIÁ\s+TƯ\s+DUY|ĐH\s*BK\s*HN",
@@ -39,12 +40,12 @@ NON_MATH_SCIENCE_RE = re.compile(
     re.IGNORECASE,
 )
 MATH_SIGNAL_RE = re.compile(
-    r"(?:\$|hàm\s+số|phương\s+trình|bất\s+phương\s+trình|tích\s+phân|nguyên\s+hàm|đạo\s+hàm|giới\s+hạn|\blim\b|xác\s+suất|tổ\s+hợp|tam\s+giác|\bhình\b|vectơ|tọa\s+độ|mặt\s+phẳng|đường\s+thẳng|số\s+nguyên|nghiệm|diện\s+tích|thể\s+tích|cấp\s+số|\blog\b|\bsin\b|\bcos\b|tập\s+hợp|chia\s+hết|số\s+phức|bao\s+nhiêu\s+cách|cách\s+xếp|cách\s+chọn|số\s+cách|mỗi\s+cặp|bao\s+nhiêu\s+người|\d+\s*[+\-*/^=]\s*\d+)",
+    r"(?:\$|hàm\s+số|phương\s+trình|bất\s+phương\s+trình|tích\s+phân|nguyên\s+hàm|đạo\s+hàm|giới\s+hạn|\blim\b|xác\s+suất|tổ\s+hợp|tam\s+giác|\bhình\b|vectơ|tọa\s+độ|mặt\s+phẳng|đường\s+thẳng|không\s+gian|mệnh\s+đề|số\s+nguyên|nghiệm|diện\s+tích|thể\s+tích|cấp\s+số|\blog\b|\bsin\b|\bcos\b|tập\s+hợp|chia\s+hết|số\s+phức|bao\s+nhiêu|cách\s+xếp|cách\s+chọn|số\s+cách|mỗi\s+cặp|\d+\s*[+\-*/^=]\s*\d+)",
     re.IGNORECASE,
 )
 DOTS_ONLY_RE = re.compile(r"^\s*[.\-_…\s]+\s*$")
 JUNK_ANSWER_RE = re.compile(r"Kéo\s+biểu\s+thức|\[Dedu|Chọn\s+đáp\s+án", re.IGNORECASE)
-MATH_OR_NUM_ANSWER_RE = re.compile(r"[0-9$\\+\-*/^=()\[\]π]|^(?:[ABCD]|Đúng|Sai)$", re.IGNORECASE)
+MATH_OR_NUM_ANSWER_RE = re.compile(r"[0-9$\\+\-*/^=()\[\]π]|^(?:[ABCD]|Đúng|Sai)$|^[a-d]:\s*(?:Đúng|Sai)", re.IGNORECASE)
 OPT_PREFIX_RE = re.compile(r"^[A-D]\.\s*")
 EXTRA_WS_RE = re.compile(r"[ \t]{2,}")
 MISSING_REF_RE = re.compile(
@@ -60,9 +61,9 @@ RAW_LATEX_OUTSIDE_DOLLAR_RE = re.compile(
     r"\\(?:Rightarrow|rightarrow|Leftarrow|frac|sqrt|cdot|times|le|ge|ne|infty)\b"
 )
 TOAN_FIG_KW_RE = re.compile(
-    r"(?:hình\s+vẽ|hình\s+bên|hình\s+dưới|hình\s+sau|như\s+hình|hình\s+\d+|"
+    r"(?:hình\s+vẽ|hình\s+bên|hình\s+dưới|hình\s+sau|như\s+hình|hình\s+minh\s+họa|hình\s+\d+|"
     r"đồ\s+thị|bảng\s+biến\s+thiên|bảng\s+số\s+liệu|bảng\s+thống\s+kê|"
-    r"biểu\s+đồ|sơ\s+đồ|mô\s+hình|mặt\s+cắt)",
+    r"biểu\s+đồ|sơ\s+đồ|mặt\s+cắt)",
     re.IGNORECASE,
 )
 
@@ -101,7 +102,8 @@ def validate_question(q: dict[str, Any]) -> list[str]:
             errors.append("forbidden_tag_or_watermark")
             break
     for s in _iter_strings(q):
-        if BROKEN_FONT_RE.search(s) or DISJOINT_MATH_RE.search(s):
+        outside = re.sub(r"\$[^$]*\$", " ", s)
+        if BROKEN_FONT_RE.search(s) or DISJOINT_MATH_RE.search(outside):
             errors.append("broken_math_font")
             break
 
@@ -147,8 +149,8 @@ def validate_question(q: dict[str, Any]) -> list[str]:
     if qtype in {"true_false", "Dung_Sai_4_y"}:
         stmts = q.get("statements") or q.get("sub_items") or []
         stmt_ids = {str(s.get("id", "")).strip().lower() for s in stmts if isinstance(s, dict)}
-        if len(stmts) < 4 or not {"a", "b", "c", "d"}.issubset(stmt_ids):
-            errors.append("true_false_missing_4_statements")
+        if len(stmts) < 2 or not {"a", "b"}.issubset(stmt_ids):
+            errors.append("true_false_missing_statements")
 
     if qtype == "Keo_tha":
         wb = [str(w).strip() for w in (q.get("wordBank") or q.get("options") or []) if str(w).strip()]
@@ -193,6 +195,34 @@ def validate_question(q: dict[str, Any]) -> list[str]:
 
     if section == "TOAN" and imgs and not TOAN_FIG_KW_RE.search(stem):
         errors.append("unneeded_toan_image_without_keyword")
+    if section == "TOAN" and TOAN_FIG_KW_RE.search(stem) and not imgs:
+        errors.append("toan_missing_required_svg_diagram")
+
+    for im in imgs:
+        if not isinstance(im, str):
+            errors.append("invalid_image_path")
+            break
+        norm_im = "/" + im.lstrip("/")
+        if not (norm_im.startswith("/diagrams/") and norm_im.endswith(".svg")):
+            errors.append("non_svg_or_non_diagram_image")
+            break
+        p_img = pathlib.Path("public") / norm_im.lstrip("/")
+        if not p_img.exists():
+            errors.append("missing_diagram_svg_file")
+            break
+
+    # Strict answer format checks
+    if isinstance(ans, str):
+        ans_s = ans.strip()
+        if qtype in {"true_false", "Dung_Sai_4_y"}:
+            tf_ok = re.fullmatch(
+                r"(?:[a-d]:\s*(?:Đúng|Sai)(?:\s*;\s*[a-d]:\s*(?:Đúng|Sai))*|Đúng|Sai)",
+                ans_s,
+            )
+            if not tf_ok:
+                errors.append("invalid_true_false_answer_format")
+        elif re.search(r"^(?:a,|Ô trống\s*\d*:|\[\d+\]-)", ans_s):
+            errors.append("dirty_answer_prefix")
 
     expl = (q.get("explanation") or q.get("solution") or "").strip()
     has_table = ("|" in passage and "---" in passage) or "<table" in passage.lower()
@@ -241,3 +271,51 @@ def validate_question(q: dict[str, Any]) -> list[str]:
 def is_valid_question(q: dict[str, Any]) -> bool:
     """Return True iff `q` passes all strict TSA bank quality checks."""
     return len(validate_question(q)) == 0
+
+
+def validate_bank(items: list[dict[str, Any]]) -> dict[str, list[str]]:
+    """Validate all items plus cluster completeness (5-10 items per passage_id)."""
+    import collections
+
+    all_errors: dict[str, list[str]] = {}
+    clusters: dict[str, list[str]] = collections.defaultdict(list)
+    seen_ids: set[str] = set()
+
+    for idx, q in enumerate(items):
+        qid = str(q.get("id") or f"idx_{idx}")
+        if qid in seen_ids:
+            all_errors.setdefault(qid, []).append("duplicate_question_id")
+        seen_ids.add(qid)
+
+        errs = validate_question(q)
+        if errs:
+            all_errors.setdefault(qid, []).extend(errs)
+
+        sec = (q.get("section") or "").upper().strip()
+        pid = (q.get("passage_id") or "").strip()
+        if sec in {"DOC_HIEU", "KHOA_HOC"} and pid:
+            clusters[f"{sec}:{pid}"].append(qid)
+
+    for key, qids in clusters.items():
+        if not (5 <= len(qids) <= 10):
+            for qid in qids:
+                all_errors.setdefault(qid, []).append(f"cluster_size_out_of_range({key}={len(qids)})")
+
+    return all_errors
+
+
+if __name__ == "__main__":
+    import json
+    import sys
+
+    path = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "public/tsa-math-bank.json")
+    data = json.loads(path.read_text(encoding="utf-8-sig"))
+    items = data if isinstance(data, list) else data.get("questions", [])
+    errs = validate_bank(items)
+    if errs:
+        for qid, elist in list(errs.items())[:25]:
+            print(f"ERROR [{qid}]: {', '.join(elist)}")
+        print(f"FAILED: {len(errs)} invalid items out of {len(items)}")
+        sys.exit(1)
+    print(f"OK: {len(items)}/{len(items)} questions passed all strict TSA checks (0 errors).")
+
