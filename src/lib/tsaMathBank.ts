@@ -296,6 +296,15 @@ export function isInternalPassageCode(title?: string | null): boolean {
   return /^[A-Z0-9_-]{3,}$/.test(t);
 }
 
+function stableGroupHash(text: string): string {
+  let h = 2166136261;
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return (h >>> 0).toString(36);
+}
+
 export function stripQuestionDisplayTags(text: string): string {
   return text
     .replace(/^\s*\[ID:\s*\d+\]\s*/gi, '')
@@ -469,6 +478,11 @@ export function importQuestionsToBank(
       group_title = pInfo.passage.title;
       group_content = pInfo.passage.content;
       group_images = pInfo.passage.images;
+    }
+
+    if (!group_id && (group_content?.trim() || (group_images && group_images.length > 0))) {
+      const basis = (group_content || '').trim().slice(0, 300) || (group_images ?? []).join('|');
+      group_id = `GRP_${section}_${stableGroupHash(basis)}`;
     }
 
     const answer = raw.correctAnswer ?? raw.correctOption ?? raw.correctAnswers ?? raw.answer;
@@ -882,8 +896,9 @@ export function convertMatrixResultToExam(result: MatrixExamResult, title?: stri
 
     for (const bq of qs) {
       let passageId: string | undefined;
-      if (bq.group_id && bq.group_content) {
-        passageId = `p-${bq.group_id}`;
+      if (bq.group_content || (bq.group_images && bq.group_images.length > 0)) {
+        const gid = bq.group_id || `single-${bq.id}`;
+        passageId = `p-${gid}`;
         if (!passageSeen.has(passageId)) {
           passageSeen.add(passageId);
           passages.push({
@@ -891,7 +906,7 @@ export function convertMatrixResultToExam(result: MatrixExamResult, title?: stri
             title: isInternalPassageCode(bq.group_title) ? '' : (bq.group_title || ''),
             section: def.title,
             sectionId: def.id,
-            content: bq.group_content,
+            content: bq.group_content || '',
             images: bq.group_images,
           });
         }
