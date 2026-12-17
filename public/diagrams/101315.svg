@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 150" width="660" height="150" font-family="Arial, sans-serif">
+  <rect width="660" height="150" fill="#ffffff"/>
+  <!-- (1) Hollow frame -->
+  <g stroke="#6d28d9" stroke-width="1.5" fill="#ede9fe" fill-opacity="0.6">
+    <polygon points="15,85 40,60 105,60 80,85"/>
+    <polygon points="35,80 48,67 86,67 73,80" fill="#ffffff"/>
+    <rect x="15" y="85" width="65" height="14"/>
+    <polygon points="80,85 105,60 105,74 80,99"/>
+  </g>
+  <text x="58" y="135" font-size="13" text-anchor="middle">(1)</text>
+  <!-- (2) Pyramid/polyhedron -->
+  <g stroke="#6d28d9" stroke-width="1.5" fill="#ede9fe" fill-opacity="0.6">
+    <polygon points="155,20 128,65 142,102 175,98 182,60"/>
+    <line x1="155" y1="20" x2="142" y2="102"/><line x1="155" y1="20" x2="175" y2="98"/>
+    <line x1="128" y1="65" x2="182" y2="60" stroke-dasharray="3,2"/>
+  </g>
+  <text x="155" y="135" font-size="13" text-anchor="middle">(2)</text>
+  <!-- (3) Two shapes sharing 1 vertex -->
+  <g stroke="#6d28d9" stroke-width="1.5" fill="#ede9fe" fill-opacity="0.6">
+    <polygon points="240,25 268,25 280,38 252,38"/>
+    <polygon points="240,25 252,38 255,58"/>
+    <polygon points="280,38 252,38 255,58"/>
+    <polygon points="228,68 265,68 278,58 241,58"/>
+    <rect x="228" y="68" width="37" height="36"/>
+    <polygon points="265,68 278,58 278,94 265,104"/>
+  </g>
+  <text x="255" y="135" font-size="13" text-anchor="middle">(3)</text>
+  <!-- (4) Two boxes sharing 1 edge -->
+  <g stroke="#6d28d9" stroke-width="1.5" fill="#ede9fe" fill-opacity="0.6">
+    <polygon points="325,35 360,35 372,22 337,22"/>
+    <rect x="325" y="35" width="35" height="25"/>
+    <polygon points="360,35 372,22 372,47 360,60"/>
+    <polygon points="325,68 360,68 372,60 337,60"/>
+    <rect x="325" y="68" width="35" height="35"/>
+    <polygon points="360,68 372,60 372,95 360,103"/>
+  </g>
+  <text x="348" y="135" font-size="13" text-anchor="middle">(4)</text>
+  <!-- (5) T-shaped solid -->
+  <g stroke="#6d28d9" stroke-width="1.5" fill="#ede9fe" fill-opacity="0.6">
+    <polygon points="415,38 465,38 465,55 448,55 448,100 432,100 432,55 415,55"/>
+    <polyline points="415,38 423,30 473,30 473,47 465,55"/>
+    <line x1="465" y1="38" x2="473" y2="30"/>
+    <polyline points="448,100 456,92 456,55"/>
+  </g>
+  <text x="442" y="135" font-size="13" text-anchor="middle">(5)</text>
+  <!-- (6) Folded planes -->
+  <g stroke="#6d28d9" stroke-width="1.5" fill="#ede9fe" fill-opacity="0.6">
+    <polygon points="520,30 555,22 555,95 520,105"/>
+    <polygon points="555,22 585,32 585,105 555,95"/>
+    <line x1="555" y1="22" x2="555" y2="95" stroke="#4c1d95" stroke-width="2"/>
+  </g>
+  <text x="552" y="135" font-size="13" text-anchor="middle">(6)</text>
+</svg>

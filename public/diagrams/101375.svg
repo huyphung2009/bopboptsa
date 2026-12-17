@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="600" height="350" font-family="Arial, sans-serif">
+  <rect width="600" height="350" fill="#ffffff"/>
+  <text x="300" y="22" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">Hình 1: Điểm nóng chảy và điểm sôi của các nguyên tố chu kì 3</text>
+  <rect x="85" y="40" width="465" height="230" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="85" y1="231.7" x2="550" y2="231.7"/><line x1="85" y1="193.3" x2="550" y2="193.3"/>
+    <line x1="85" y1="155" x2="550" y2="155"/><line x1="85" y1="116.7" x2="550" y2="116.7"/><line x1="85" y1="78.3" x2="550" y2="78.3"/>
+    <line x1="151" y1="40" x2="151" y2="270"/><line x1="217" y1="40" x2="217" y2="270"/><line x1="283" y1="40" x2="283" y2="270"/>
+    <line x1="349" y1="40" x2="349" y2="270"/><line x1="415" y1="40" x2="415" y2="270"/><line x1="481" y1="40" x2="481" y2="270"/>
+  </g>
+  <g font-size="10.5" text-anchor="end" fill="#334155">
+    <text x="78" y="274">0</text><text x="78" y="235">500</text><text x="78" y="197">1000</text>
+    <text x="78" y="159">1500</text><text x="78" y="120">2000</text><text x="78" y="82">2500</text><text x="78" y="44">3000</text>
+  </g>
+  <text x="26" y="155" font-size="11.5" font-weight="bold" text-anchor="middle" transform="rotate(-90 26 155)" fill="#1e293b">Nhiệt độ (K)</text>
+  <g font-size="11.5" font-weight="bold" text-anchor="middle" fill="#0f172a">
+    <text x="118" y="288">Na</text><text x="184" y="288">Mg</text><text x="250" y="288">Al</text>
+    <text x="316" y="288">Si</text><text x="382" y="288">P</text><text x="448" y="288">S</text><text x="514" y="288">Cl</text>
+  </g>
+  <!-- Boiling point (solid blue): Na 1156, Mg 1380, Al 2743, Si 2628, P 553, S 717, Cl 239 -->
+  <polyline fill="none" stroke="#2563eb" stroke-width="2.2" points="118,181 184,164 250,60 316,69 382,228 448,215 514,252"/>
+  <!-- Melting point (dashed amber): Na 371, Mg 923, Al 933, Si 1687, P 317, S 388, Cl 172 -->
+  <polyline fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5,3" points="118,242 184,199 250,198 316,141 382,246 448,240 514,257"/>
+  <!-- Legend -->
+  <rect x="330" y="302" width="220" height="36" fill="#f8fafc" stroke="#cbd5e1" rx="4"/>
+  <line x1="342" y1="314" x2="372" y2="314" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <text x="380" y="318" font-size="11" fill="#1e293b">Điểm nóng chảy</text>
+  <line x1="342" y1="330" x2="372" y2="330" stroke="#2563eb" stroke-width="2.2"/>
+  <text x="380" y="334" font-size="11" fill="#1e293b">Điểm sôi</text>
+</svg>
