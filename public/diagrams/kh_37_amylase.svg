@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240">
+  <rect width="640" height="240" fill="#ffffff"/>
+  <!-- Left plot: pH (0..14) vs time (0..35) -->
+  <g transform="translate(0, 0)">
+    <line x1="65" y1="190" x2="295" y2="190" stroke="#0f172a" stroke-width="1.4"/>
+    <line x1="65" y1="190" x2="65" y2="25" stroke="#0f172a" stroke-width="1.4"/>
+    <!-- Y ticks: 0..35 step 5 (165px / 35) -->
+    <g font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#475569">
+      <text x="58" y="194">0</text><text x="58" y="170">5</text><text x="58" y="147">10</text>
+      <text x="58" y="123">15</text><text x="58" y="100">20</text><text x="58" y="76">25</text>
+      <text x="58" y="53">30</text><text x="58" y="29">35</text>
+    </g>
+    <!-- X ticks: 0..14 step 2 (224px / 14 = 16px per unit) -->
+    <g font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#475569">
+      <text x="65" y="205">0</text><text x="97" y="205">2</text><text x="129" y="205">4</text>
+      <text x="161" y="205">6</text><text x="193" y="205">8</text><text x="225" y="205">10</text>
+      <text x="257" y="205">12</text><text x="289" y="205">14</text>
+    </g>
+    <text x="180" y="224" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#0f172a">pH</text>
+    <text x="18" y="108" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a" transform="rotate(-90, 18, 108)">Thời gian màu xanh biến mất (phút)</text>
+    <!-- Points: (3,10)->(113,142.8), (6,1)->(161,185.3), (9,5)->(209,166.4), (12,30)->(257,48.6) -->
+    <polyline points="113,142.8 161,185.3 209,166.4 257,48.6" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <circle cx="113" cy="142.8" r="3.5" fill="#1d4ed8"/>
+    <circle cx="161" cy="185.3" r="3.5" fill="#1d4ed8"/>
+    <circle cx="209" cy="166.4" r="3.5" fill="#1d4ed8"/>
+    <circle cx="257" cy="48.6" r="3.5" fill="#1d4ed8"/>
+  </g>
+  <!-- Right plot: Temp (0..70) vs time (0..12) -->
+  <g transform="translate(325, 0)">
+    <line x1="65" y1="190" x2="295" y2="190" stroke="#0f172a" stroke-width="1.4"/>
+    <line x1="65" y1="190" x2="65" y2="25" stroke="#0f172a" stroke-width="1.4"/>
+    <!-- Y ticks: 0..12 step 2 (165px / 12 = 13.75px per unit) -->
+    <g font-family="Arial, sans-serif" font-size="10" text-anchor="end" fill="#475569">
+      <text x="58" y="194">0</text><text x="58" y="166">2</text><text x="58" y="139">4</text>
+      <text x="58" y="111">6</text><text x="58" y="84">8</text><text x="58" y="56">10</text>
+      <text x="58" y="29">12</text>
+    </g>
+    <!-- X ticks: 0..70 step 10 (224px / 70 = 3.2px per deg) -->
+    <g font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#475569">
+      <text x="65" y="205">0</text><text x="97" y="205">10</text><text x="129" y="205">20</text>
+      <text x="161" y="205">30</text><text x="193" y="205">40</text><text x="225" y="205">50</text>
+      <text x="257" y="205">60</text><text x="289" y="205">70</text>
+    </g>
+    <text x="180" y="224" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#0f172a">Nhiệt độ (°C)</text>
+    <text x="18" y="108" font-family="Arial, sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#0f172a" transform="rotate(-90, 18, 108)">Thời gian màu xanh biến mất (phút)</text>
+    <!-- Points: (15,10)->(113,52.5), (30,5)->(161,121.25), (37,1)->(183.4,176.25), (60,0)->(257,190) -->
+    <polyline points="113,52.5 161,121.25 183.4,176.25 257,190" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+    <circle cx="113" cy="52.5" r="3.5" fill="#1d4ed8"/>
+    <circle cx="161" cy="121.25" r="3.5" fill="#1d4ed8"/>
+    <circle cx="183.4" cy="176.25" r="3.5" fill="#1d4ed8"/>
+    <circle cx="257" cy="190" r="3.5" fill="#1d4ed8"/>
+  </g>
+</svg>
