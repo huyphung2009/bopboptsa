@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.8" fill="none">
+    <!-- Top & bottom ellipses -->
+    <ellipse cx="160" cy="52" rx="68" ry="18"/>
+    <path d="M92,190 A68,18 0 0,0 228,190"/>
+    <path d="M92,190 A68,18 0 0,1 228,190" stroke-dasharray="5,4" stroke="#64748b"/>
+    <!-- Sides -->
+    <line x1="92" y1="52" x2="92" y2="190"/>
+    <line x1="228" y1="52" x2="228" y2="190"/>
+    <!-- Wrapped string from A(92,190) to B(228,52) -->
+    <path d="M92,190 C150,185 215,120 228,52" stroke="#0f172a" stroke-width="2.2"/>
+    <path d="M92,190 C105,130 165,62 228,52" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="92" cy="190" r="3"/>
+    <circle cx="228" cy="52" r="3"/>
+  </g>
+  <g font-family="Times New Roman, serif" font-size="16" font-style="italic" fill="#0f172a">
+    <text x="74" y="196">A</text>
+    <text x="234" y="56">B</text>
+  </g>
+</svg>

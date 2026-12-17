@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.8" fill="none">
+    <!-- Outer frustum -->
+    <ellipse cx="180" cy="48" rx="52" ry="13"/>
+    <path d="M80,170 A100,24 0 0,0 280,170"/>
+    <path d="M80,170 A100,24 0 0,1 280,170" stroke-dasharray="5,4"/>
+    <line x1="128" y1="48" x2="80" y2="170"/>
+    <line x1="232" y1="48" x2="280" y2="170"/>
+    <!-- Inner cylinder (dashed) -->
+    <line x1="128" y1="48" x2="128" y2="170" stroke-dasharray="5,4"/>
+    <line x1="232" y1="48" x2="232" y2="170" stroke-dasharray="5,4"/>
+    <line x1="180" y1="48" x2="180" y2="170" stroke-dasharray="4,4"/>
+    <line x1="180" y1="48" x2="232" y2="48" stroke-dasharray="4,4"/>
+    <line x1="180" y1="170" x2="280" y2="170" stroke-dasharray="4,4"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="180" cy="48" r="2.8"/>
+    <circle cx="232" cy="48" r="2.8"/>
+    <circle cx="180" cy="170" r="2.8"/>
+    <circle cx="232" cy="170" r="2.8"/>
+    <circle cx="280" cy="170" r="2.8"/>
+  </g>
+  <g font-family="Times New Roman, serif" font-size="16" font-style="italic" fill="#0f172a">
+    <text x="166" y="45">I</text>
+    <text x="236" y="45">A</text>
+    <text x="166" y="168">J</text>
+    <text x="228" y="188">B</text>
+    <text x="285" y="175">C</text>
+  </g>
+</svg>
