@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <rect width="320" height="320" fill="#ffffff"/>
+  <defs>
+    <pattern id="hatch5" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#b91c1c" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+  <!-- Outer square A1B1C1D1: (40,40) to (280,280), size 240x240, step 80 -->
+  <!-- Hatched region: triangle A1(40,40), D1(40,280), C1(280,280) minus central square A2B2C2D2 (120,120)-(200,200)?
+       Wait: look at h2_106.png: A1D1C1 triangle is hatched EXCEPT the central square A2B2C2D2! That's 4/9 of the square! -->
+  <polygon points="40,40 40,280 280,280" fill="url(#hatch5)" stroke="#1e293b" stroke-width="1.2"/>
+  <rect x="120" y="120" width="80" height="80" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- 3x3 grid on A1B1C1D1 -->
+  <rect x="40" y="40" width="240" height="240" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="120" y1="40" x2="120" y2="280" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="200" y1="40" x2="200" y2="280" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="40" y1="120" x2="280" y2="120" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="40" y1="200" x2="280" y2="200" stroke="#1e293b" stroke-width="1.4"/>
+  <!-- 3x3 grid inside A2B2C2D2 -->
+  <line x1="146.7" y1="120" x2="146.7" y2="200" stroke="#475569" stroke-width="1"/>
+  <line x1="173.3" y1="120" x2="173.3" y2="200" stroke="#475569" stroke-width="1"/>
+  <line x1="120" y1="146.7" x2="200" y2="146.7" stroke="#475569" stroke-width="1"/>
+  <line x1="120" y1="173.3" x2="200" y2="173.3" stroke="#475569" stroke-width="1"/>
+  <!-- Labels -->
+  <g font-family="Georgia, serif" font-size="14" font-style="italic" fill="#0f172a">
+    <text x="24" y="36">A₁</text><text x="284" y="36">B₁</text>
+    <text x="284" y="292">C₁</text><text x="24" y="292">D₁</text>
+    <text x="124" y="114">A₂</text><text x="204" y="114">B₂</text>
+    <text x="204" y="216">C₂</text><text x="124" y="216">D₂</text>
+  </g>
+</svg>
