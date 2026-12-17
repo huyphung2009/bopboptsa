@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240" font-family="Arial, sans-serif">
+  <rect width="360" height="240" fill="#ffffff"/>
+  <line x1="20" y1="120" x2="340" y2="120" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="346,120 338,116 338,124" fill="#334155"/><text x="342" y="110" font-size="12" font-style="italic">x</text>
+  <line x1="180" y1="225" x2="180" y2="15" stroke="#334155" stroke-width="1.5"/>
+  <polygon points="180,9 176,17 184,17" fill="#334155"/><text x="166" y="20" font-size="12" font-style="italic">y</text>
+  <!-- Asymptotes x=-3 (105), x=3 (255) and bounds x=-5 (55), x=5 (305) -->
+  <g stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3">
+    <line x1="55" y1="25" x2="55" y2="215"/><line x1="105" y1="25" x2="105" y2="215"/>
+    <line x1="255" y1="25" x2="255" y2="215"/><line x1="305" y1="25" x2="305" y2="215"/>
+  </g>
+  <!-- Left branch (-5,-3) crossing at -4 (80) -->
+  <path d="M 55 32 Q 70 110 80 120 Q 92 135 100 212" fill="none" stroke="#6d28d9" stroke-width="2.2"/>
+  <!-- Middle branch (-3,3) local max at (-1,2) ~ (155,75), local min at (1,-2) ~ (205,165) -->
+  <path d="M 110 212 Q 130 75 155 75 Q 170 75 180 120 Q 192 165 205 165 Q 230 165 250 28" fill="none" stroke="#6d28d9" stroke-width="2.2"/>
+  <!-- Right branch (3,5) crossing at 4 (280) -->
+  <path d="M 260 212 Q 268 135 280 120 Q 290 110 305 32" fill="none" stroke="#6d28d9" stroke-width="2.2"/>
+  <g font-size="11" fill="#0f172a">
+    <text x="45" y="135">−5</text><text x="72" y="135">−4</text><text x="166" y="135">O</text>
+    <text x="278" y="135">4</text><text x="303" y="135">5</text>
+    <text x="186" y="79">2</text><text x="158" y="168">−2</text>
+  </g>
+</svg>
