@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" width="520" height="340">
+  <rect width="520" height="340" fill="#ffffff"/>
+  <!-- Time axis at bottom: 60 Ma (x=40) to 0 (x=360) -->
+  <line x1="40" y1="300" x2="365" y2="300" stroke="#0f172a" stroke-width="1.4"/>
+  <g font-family="Arial, sans-serif" font-size="10" text-anchor="middle" fill="#334155">
+    <line x1="40" y1="300" x2="40" y2="305" stroke="#0f172a"/><text x="40" y="317">60</text>
+    <line x1="175" y1="300" x2="175" y2="305" stroke="#0f172a"/><text x="175" y="317">34</text>
+    <line x1="225" y1="300" x2="225" y2="305" stroke="#0f172a"/><text x="225" y="317">24</text>
+    <line x1="300" y1="300" x2="300" y2="305" stroke="#0f172a"/><text x="300" y="317">5,5</text>
+    <line x1="330" y1="300" x2="330" y2="305" stroke="#0f172a"/><text x="330" y="317">2</text>
+    <line x1="360" y1="300" x2="360" y2="305" stroke="#0f172a"/><text x="360" y="317">0</text>
+    <text x="190" y="332" font-size="10.5" fill="#475569">Triệu năm trước (Ma)</text>
+  </g>
+  <!-- Phylogenetic tree branches -->
+  <g fill="none" stroke="#1e293b" stroke-width="1.6">
+    <!-- Root at 60 Ma -->
+    <line x1="40" y1="130" x2="65" y2="130"/>
+    <!-- Split to Hyracoidea + Sirenia -->
+    <polyline points="65,130 65,42 360,42"/>
+    <polyline points="110,42 110,20 360,20"/>
+    <!-- Main Proboscidea trunk -->
+    <polyline points="65,130 65,145 140,145"/>
+    <!-- Moeritherium (extinct before 34) -->
+    <polyline points="100,145 100,72 155,72"/>
+    <!-- Barytherium (extinct) -->
+    <polyline points="135,145 135,100 175,100"/>
+    <!-- Split at 34 Ma -> Deinotherium (extinct ~2-5) and Mammut/Elephantida -->
+    <line x1="140" y1="145" x2="175" y2="145"/>
+    <polyline points="175,145 175,126 320,126"/>
+    <!-- Split at 24 Ma -> Mammut, Platybelodon, Stegodon, Mammuthus, Elephas, Loxodonta -->
+    <line x1="175" y1="145" x2="225" y2="145"/>
+    <polyline points="225,145 225,152 335,152"/>
+    <line x1="225" y1="145" x2="225" y2="195"/>
+    <!-- Platybelodon -->
+    <polyline points="225,178 305,178"/>
+    <!-- Stegodon -->
+    <polyline points="265,195 265,204 345,204"/>
+    <!-- At 5.5 Ma: split between (Mammuthus + Elephas) and (Loxodonta) -->
+    <line x1="225" y1="195" x2="300" y2="195"/>
+    <polyline points="300,195 300,235 330,235"/>
+    <polyline points="330,235 330,224 352,224"/>
+    <polyline points="330,235 330,250 360,250"/>
+    <!-- Loxodonta split at 2 Ma -->
+    <polyline points="300,195 300,278 330,278"/>
+    <polyline points="330,278 330,270 360,270"/>
+    <polyline points="330,278 330,288 360,288"/>
+  </g>
+  <!-- Labels -->
+  <g font-family="Arial, sans-serif" font-size="10.5" fill="#0f172a">
+    <text x="368" y="24">Hyracoidea (Đa man)</text>
+    <text x="368" y="46">Sirenia (Bò biển)</text>
+    <text x="160" y="75" font-style="italic">† Moeritherium</text>
+    <text x="180" y="103" font-style="italic">† Barytherium</text>
+    <text x="325" y="129" font-style="italic">† Deinotherium</text>
+    <text x="340" y="155" font-style="italic">† Mammut</text>
+    <text x="310" y="181" font-style="italic">† Platybelodon</text>
+    <text x="350" y="207" font-style="italic">† Stegodon</text>
+    <text x="356" y="227" font-style="italic">† Mammuthus</text>
+    <text x="368" y="253" font-style="italic">Elephas maximus (Châu Á)</text>
+    <text x="368" y="273" font-style="italic">Loxodonta africana (Châu Phi)</text>
+    <text x="368" y="291" font-style="italic">Loxodonta cyclotis (Châu Phi)</text>
+  </g>
+</svg>

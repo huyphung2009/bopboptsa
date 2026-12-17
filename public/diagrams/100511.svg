@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#ffffff"/>
+  <!-- Staircase 6 wide x 3 steps -->
+  <polygon points="30,165 210,165 280,105 280,25 100,25 30,85" fill="#dcfce7" fill-opacity="0.45" stroke="#15803d" stroke-width="1.5"/>
+  <!-- Step lines -->
+  <g stroke="#15803d" stroke-width="1.2">
+    <polyline points="30,138 210,138 210,165"/>
+    <polyline points="53,111 233,111 233,138"/>
+    <polyline points="76,84 256,84 256,111"/>
+    <polyline points="100,52 280,52"/>
+    <line x1="30" y1="138" x2="53" y2="111"/><line x1="53" y1="111" x2="76" y2="84"/><line x1="76" y1="84" x2="100" y2="52"/>
+    <line x1="210" y1="138" x2="233" y2="111"/><line x1="233" y1="111" x2="256" y2="84"/><line x1="256" y1="84" x2="280" y2="52"/>
+    <!-- Vertical grid lines across 6 columns -->
+    <line x1="60" y1="138" x2="60" y2="165"/><line x1="90" y1="138" x2="90" y2="165"/>
+    <line x1="120" y1="138" x2="120" y2="165"/><line x1="150" y1="138" x2="150" y2="165"/><line x1="180" y1="138" x2="180" y2="165"/>
+    <line x1="130" y1="25" x2="130" y2="52"/><line x1="160" y1="25" x2="160" y2="52"/>
+    <line x1="190" y1="25" x2="190" y2="52"/><line x1="220" y1="25" x2="220" y2="52"/><line x1="250" y1="25" x2="250" y2="52"/>
+  </g>
+  <!-- Ant path A -> B -> C -->
+  <path d="M 30 165 L 60 138 L 90 111 L 120 84 L 150 52 L 190 25 L 210 52 L 210 84 L 210 111 L 210 165" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="5,4"/>
+  <circle cx="30" cy="165" r="3" fill="#0f172a"/><text x="20" y="180" font-family="Times New Roman, serif" font-style="italic" font-size="13">A</text>
+  <circle cx="190" cy="25" r="3" fill="#0f172a"/><text x="186" y="18" font-family="Times New Roman, serif" font-style="italic" font-size="13">B</text>
+  <circle cx="210" cy="165" r="3" fill="#0f172a"/><text x="208" y="180" font-family="Times New Roman, serif" font-style="italic" font-size="13">C</text>
+</svg>

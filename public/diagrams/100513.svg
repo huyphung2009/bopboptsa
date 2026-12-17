@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" width="300" height="220">
+  <rect width="300" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="ax5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <!-- Axes: O at (70, 180), scale x: 25px/unit, y: 26px/unit -->
+  <line x1="25" y1="180" x2="275" y2="180" stroke="#0f172a" stroke-width="1.4" marker-end="url(#ax5)"/>
+  <line x1="70" y1="200" x2="70" y2="15" stroke="#0f172a" stroke-width="1.4" marker-end="url(#ax5)"/>
+  <text x="278" y="184" font-family="Times New Roman, serif" font-style="italic" font-size="13">x</text>
+  <text x="60" y="20" font-family="Times New Roman, serif" font-style="italic" font-size="13">y</text>
+  <!-- Dashed grid lines -->
+  <g stroke="#64748b" stroke-width="1" stroke-dasharray="4,3">
+    <line x1="70" y1="102" x2="195" y2="102"/>
+    <line x1="70" y1="76" x2="145" y2="76"/>
+    <line x1="70" y1="50" x2="220" y2="50"/>
+    <line x1="95" y1="102" x2="95" y2="180"/>
+    <line x1="145" y1="76" x2="145" y2="180"/>
+    <line x1="195" y1="102" x2="195" y2="180"/>
+    <line x1="220" y1="50" x2="220" y2="180"/>
+  </g>
+  <!-- Graph: (-1,0) -> (1, 2? wait: at x=0, y=1; at x=1, y=2 -> wait: line from (-1,0) at 45 deg passes (0,1) and (1,2)? No, on diagram y=3 at x=1, wait: angle theta=45 deg at (-1,0) means slope 1 -> f'(0)=1!) -->
+  <line x1="45" y1="180" x2="95" y2="130" stroke="#16a34a" stroke-width="2"/>
+  <path d="M 95 130 Q 115 76, 145 76 Q 175 76, 195 102 Q 210 85, 220 50" fill="none" stroke="#16a34a" stroke-width="2"/>
+  <g fill="#16a34a">
+    <circle cx="45" cy="180" r="3"/><circle cx="95" cy="130" r="3"/><circle cx="145" cy="76" r="3"/>
+    <circle cx="195" cy="102" r="3"/><circle cx="220" cy="50" r="3"/>
+  </g>
+  <path d="M 58 180 A 13 13 0 0 0 54 171" fill="none" stroke="#15803d" stroke-width="1.2"/>
+  <text x="35" y="166" font-family="Times New Roman, serif" font-style="italic" font-size="12">θ</text>
+  <g font-family="Times New Roman, serif" font-size="12" fill="#0f172a">
+    <text x="36" y="196">−1</text><text x="65" y="196" font-style="italic">O</text>
+    <text x="92" y="196">1</text><text x="142" y="196">3</text>
+    <text x="192" y="196">5</text><text x="217" y="196">6</text>
+    <text x="56" y="106">3</text><text x="56" y="80">4</text><text x="56" y="54">5</text>
+  </g>
+</svg>

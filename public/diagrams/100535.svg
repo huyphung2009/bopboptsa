@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" fill="#ffffff"/>
+  <circle cx="100" cy="100" r="80" fill="#f8fafc" stroke="#15803d" stroke-width="2"/>
+  <!-- Center pentagon -->
+  <polygon points="100,72 126,91 116,121 84,121 74,91" fill="#86efac" stroke="#15803d" stroke-width="1.5"/>
+  <!-- Surrounding hexagons & outer pentagons -->
+  <g stroke="#15803d" stroke-width="1.4" fill="none">
+    <line x1="100" y1="72" x2="100" y2="42"/>
+    <line x1="126" y1="91" x2="152" y2="82"/>
+    <line x1="116" y1="121" x2="132" y2="146"/>
+    <line x1="84" y1="121" x2="68" y2="146"/>
+    <line x1="74" y1="91" x2="48" y2="82"/>
+    <polygon points="100,42 132,32 152,55 152,82 126,91 100,72" fill="#ffffff" fill-opacity="0.3"/>
+    <polygon points="100,42 68,32 48,55 48,82 74,91 100,72" fill="#ffffff" fill-opacity="0.3"/>
+    <polygon points="152,82 174,100 165,134 132,146 116,121 126,91" fill="#ffffff" fill-opacity="0.3"/>
+    <polygon points="48,82 26,100 35,134 68,146 84,121 74,91" fill="#ffffff" fill-opacity="0.3"/>
+    <polygon points="84,121 116,121 132,146 115,172 85,172 68,146" fill="#ffffff" fill-opacity="0.3"/>
+  </g>
+  <!-- Edge pentagons shaded -->
+  <polygon points="132,32 162,48 152,55" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+  <polygon points="68,32 38,48 48,55" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+  <polygon points="165,134 148,162 132,146" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+  <polygon points="35,134 52,162 68,146" fill="#86efac" stroke="#15803d" stroke-width="1.2"/>
+</svg>
