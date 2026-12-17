@@ -29054,5 +29054,1429 @@
       "Khẳng định sự thất bại của My trong việc níu giữ sự sống cho cha.",
       "Cho thấy người cha vẫn còn nhiều oán trách đối với vợ cũ."
     ]
+  },
+  {
+    "id": 101682,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M3",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu cặp số thực $(x; y)$ thỏa mãn phương trình $6^x + 9y\\sqrt{\\log_2(2x^4 + 4x^2y - 16 + 2y^2) - \\log_2^2(x^2 + y)} = 3\\log_6(x^2 + 5x + y - 3) + 2x + 1$?",
+    "answer": "A",
+    "explanation": "Điều kiện căn thức không âm cho $\\log_2((x^2+y)^2 - 8) - \\log_2^2(x^2+y) \\le 0$, kết hợp AM-GM suy ra $x^2 + y = 4$.\nPhương trình trở thành $6^x + 3x = 6^{\\log_6(5x+1)} + 3\\log_6(5x+1) \\Leftrightarrow 6^x - 5x - 1 = 0$, có $2$ nghiệm $x = 0, x = 1$, ứng với $2$ cặp $(x; y)$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "8"
+    ]
+  },
+  {
+    "id": 101683,
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M3",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x)$ liên tục trên $(-1; +\\infty)$ thỏa mãn $x^2 - 4x + 2 + f(x^2 + 2x) = \\frac{x}{x+1}f(2x^2)$ với mọi $x > -1$. Tính tích phân $I = \\int_0^8 f(x)\\,dx$.",
+    "answer": "B",
+    "explanation": "Nhân hai vế với $(x+1)$ rồi lấy tích phân từ $0$ đến $2$, dùng đổi biến $u = x^2 + 2x$ và $v = 2x^2$ thu được $\\frac{1}{2}I - \\frac{1}{4}I = -\\int_0^2 (x+1)(x^2 - 4x + 2)\\,dx$.\nSuy ra $I = -4\\int_0^2 (x^3 - 3x^2 - 2x + 2)\\,dx = 16$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$I = \\frac{8}{3}$",
+      "$I = 16$",
+      "$I = 1$",
+      "$I = -8$"
+    ]
+  },
+  {
+    "id": 101684,
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Gọi $S$ là diện tích hình phẳng giới hạn bởi các đường $y = x^3 - 6x^2 + 12x - 8$, $y = x^3$, $y = a$ và $y = b$ với $a, b$ là các hằng số. Nếu $3b = 2 + 3a$ thì $S$ thuộc khoảng nào dưới đây?",
+    "answer": "B",
+    "explanation": "Ta có $y = (x-2)^3 \\Rightarrow x = 2 + \\sqrt[3]{y}$ và $y = x^3 \\Rightarrow x = \\sqrt[3]{y}$.\nVới $b - a = \\frac{2}{3}$, diện tích $S = \\int_a^b (2 + \\sqrt[3]{y} - \\sqrt[3]{y})\\,dy = 2(b - a) = \\frac{4}{3} \\in (1; 2]$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$(0; 1]$",
+      "$(1; 2]$",
+      "$(2; 3]$",
+      "$(3; 4]$"
+    ]
+  },
+  {
+    "id": 101685,
+    "section": "TOAN",
+    "topic": "So_hoc_Logic",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Tìm một số tự nhiên có hai chữ số sao cho tổng của $9$ lần chữ số hàng chục với $8$ lần chữ số hàng đơn vị bằng chính số đó.",
+    "answer": "71",
+    "explanation": "Gọi số cần tìm là $\\overline{ab}$ ($a \\in \\{1..9\\}, b \\in \\{0..9\\}$). Ta có $10a + b = 9a + 8b \\Leftrightarrow a = 7b$.\nVì $a, b$ là chữ số và $a \\ge 1$ nên $b = 1, a = 7$, số đó là $71$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101686,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số cộng $(u_n)$ có $u_1 = 1$ và tổng $100$ số hạng đầu tiên là $24850$. Tính $S = \\frac{1}{u_1 u_2} + \\frac{1}{u_2 u_3} + \\dots + \\frac{1}{u_{49} u_{50}}$.",
+    "answer": "D",
+    "explanation": "Từ $S_{100} = 50(2u_1 + 99d) = 24850 \\Rightarrow d = 5$.\nDo đó $5S = \\left(\\frac{1}{u_1} - \\frac{1}{u_2}\\right) + \\dots + \\left(\\frac{1}{u_{49}} - \\frac{1}{u_{50}}\\right) = 1 - \\frac{1}{246} = \\frac{245}{246} \\Rightarrow S = \\frac{49}{246}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$S = \\frac{9}{242}$",
+      "$S = \\frac{4}{23}$",
+      "$S = \\frac{33}{125}$",
+      "$S = \\frac{49}{246}$"
+    ]
+  },
+  {
+    "id": 101687,
+    "section": "TOAN",
+    "topic": "So_hoc_Logic",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho $a, b$ lần lượt là chữ số tận cùng của các số $64^8$ và $2008^{2009}$. Hỏi giữa $a$ và $b$ có bao nhiêu số tự nhiên (không tính $a$ và $b$)?",
+    "answer": "1",
+    "explanation": "Ta có $64^8 = 2^{48}$ chia $4$ dư $0$ nên tận cùng là $a = 6$; còn $2008^{2009} \\equiv 8^{2009} = 2^{6027} \\equiv 2^3 = 8 \\pmod{10}$ nên $b = 8$.\nGiữa $6$ và $8$ có duy nhất $1$ số tự nhiên là $7$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101688,
+    "section": "TOAN",
+    "topic": "So_hoc_Logic",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Nếu ngày $21/7/2024$ là thứ Năm thì ngày $27/9/2026$ là ngày thứ mấy?",
+    "answer": "A",
+    "explanation": "Từ $21/7/2024$ đến $21/7/2026$ có $365 + 365 = 730$ ngày; từ $21/7/2026$ đến $27/9/2026$ có thêm $10 + 31 + 27 = 68$ ngày.\nTổng cộng $798$ ngày, mà $798 \\vdots 7$ nên ngày $27/9/2026$ vẫn là thứ Năm.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "Thứ năm.",
+      "Thứ sáu.",
+      "Thứ bảy.",
+      "Chủ nhật."
+    ]
+  },
+  {
+    "id": 101689,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x) = \\ln\\left(1 - \\frac{1}{x^2}\\right)$. Biết $f'(2) + f'(3) + \\dots + f'(2020) = \\frac{a}{b}$ với $a, b$ là các số nguyên dương nguyên tố cùng nhau. Giá trị của $2a - b$ là:",
+    "answer": "C",
+    "explanation": "Ta có $f'(x) = \\frac{2}{x(x^2-1)} = -\\frac{2}{x} + \\frac{1}{x-1} + \\frac{1}{x+1}$.\nCộng từ $x=2$ đến $2020$ triệt tiêu các số hạng giữa, còn $1 - \\frac{1}{2} - \\frac{1}{2020} + \\frac{1}{2021} = \\frac{2041209}{4082420}$, nên $2a - b = -2$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "2",
+      "4",
+      "-2",
+      "-4"
+    ]
+  },
+  {
+    "id": 101690,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho dãy số $(u_n)$ biết $u_n = (-1)^n \\cdot 5^{2n+3}$. Mệnh đề nào sau đây đúng?",
+    "answer": "D",
+    "explanation": "Khi $n$ chẵn, $u_n = 5^{2n+3} \\to +\\infty$; khi $n$ lẻ, $u_n = -5^{2n+3} \\to -\\infty$.\nVì vậy dãy số $(u_n)$ không bị chặn trên và không bị chặn dưới.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "Dãy số $(u_n)$ bị chặn trên và không bị chặn dưới.",
+      "Dãy số $(u_n)$ bị chặn dưới và không bị chặn trên.",
+      "Dãy số $(u_n)$ bị chặn.",
+      "Dãy số $(u_n)$ không bị chặn."
+    ]
+  },
+  {
+    "id": 101691,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, đường thẳng $d: \\frac{x+2}{1} = \\frac{y-3}{2} = \\frac{z-11}{-1}$ và hai điểm $A(1;2;4)$, $B(0;0;m)$ cùng nằm trong một mặt phẳng khi $m$ bằng:",
+    "answer": "D",
+    "explanation": "Chọn $C(-2;3;11) \\in d$, ta có $\\overrightarrow{CA} = (3;-1;-7)$ và $\\vec{u}_d = (1;2;-1)$.\nPháp tuyến mặt phẳng $(A, d)$ là $[\\overrightarrow{CA}, \\vec{u}_d] = (15;-4;7)$, phương trình $15x - 4y + 7z - 35 = 0$. Thay $B(0;0;m)$ được $m = 5$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$\\frac{15}{4}$",
+      "$\\frac{15}{6}$",
+      "$4$",
+      "$5$"
+    ]
+  },
+  {
+    "id": 101692,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số nhân có số hạng đầu tiên là $1$ và công bội bằng $2$. Hỏi số hạng thứ $2020$ của cấp số đó là một số tự nhiên có bao nhiêu chữ số?",
+    "answer": "B",
+    "explanation": "Số hạng thứ $2020$ là $u_{2020} = 2^{2019}$.\nSố chữ số là $[\\log(2^{2019})] + 1 = [2019 \\log 2] + 1 = [607{,}78] + 1 = 608$ chữ số.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "866",
+      "608",
+      "668",
+      "680"
+    ]
+  },
+  {
+    "id": 101693,
+    "section": "TOAN",
+    "topic": "Giai_tich_Gioi_han",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Tính $a + b$ biết rằng $\\lim_{x \\to 8} \\frac{\\sqrt{x+1} - \\sqrt[3]{x+19}}{\\sqrt[4]{x+8} - 2} = \\frac{a}{b}$ ($a, b$ nguyên dương nguyên tố cùng nhau).",
+    "answer": "139",
+    "explanation": "Áp dụng quy tắc L'Hôpital tại $x = 8$: tử đạo hàm cho $\\frac{1}{6} - \\frac{1}{27} = \\frac{7}{54}$, mẫu đạo hàm cho $\\frac{1}{4 \\cdot 8} = \\frac{1}{32}$.\nGiới hạn bằng $\\frac{7}{54} \\cdot 32 = \\frac{112}{27}$, suy ra $a + b = 112 + 27 = 139$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101694,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Đường thẳng đi qua điểm cực đại, cực tiểu của đồ thị hàm số $y = x^3 - 3mx + 2$ cắt đường tròn tâm $I(1; 1)$, bán kính $1$ tại hai điểm phân biệt $A, B$ sao cho diện tích tam giác $IAB$ đạt giá trị lớn nhất khi $m$ bằng:",
+    "answer": "A",
+    "explanation": "Đường thẳng qua hai điểm cực trị là $d: 2mx + y - 2 = 0$. Diện tích $S_{IAB} = \\frac{1}{2} IA\\cdot IB\\sin\\widehat{AIB} \\le \\frac{1}{2}$, lớn nhất khi $d(I, d) = \\frac{\\sqrt{2}}{2}$.\nGiải $\\frac{|2m - 1|}{\\sqrt{4m^2 + 1}} = \\frac{\\sqrt{2}}{2} \\Leftrightarrow 4m^2 - 8m + 1 = 0 \\Leftrightarrow m = \\frac{2 \\pm \\sqrt{3}}{2}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$m = \\frac{2 \\pm \\sqrt{3}}{2}$",
+      "$m = \\frac{1 \\pm \\sqrt{3}}{2}$",
+      "$m = \\frac{2 \\pm \\sqrt{5}}{2}$",
+      "$m = \\frac{2 \\pm \\sqrt{3}}{3}$"
+    ]
+  },
+  {
+    "id": 101695,
+    "section": "TOAN",
+    "topic": "So_hoc_Logic",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Biết $m = \\overline{ab}$ là số nguyên dương nhỏ nhất để $m \\cdot 2! \\cdot 3! \\cdot 4! \\cdots 16!$ là số chính phương. Giá trị của $3a + 2b$ bằng bao nhiêu?",
+    "answer": "21",
+    "explanation": "Ghép cặp $(2k)! (2k+1)! = ((2k)!)^2 (2k+1)$: bỏ $16!$ còn $3 \\cdot 5 \\cdot 7 \\cdots 15$, nhân thêm $16!$ cho $m \\cdot 2^{15} \\cdot 3^2 \\cdot 5 \\cdot 7$ là số chính phương.\nĐể nhỏ nhất cần $m = 2 \\cdot 5 \\cdot 7 = 70$ ($a=7, b=0$), suy ra $3a + 2b = 21$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101696,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho các số dương $a_1, a_2, a_3, a_4, a_5$ lập thành cấp số cộng với công sai $d$ và $b_1, b_2, b_3, b_4, b_5 > 0$ lập thành cấp số nhân với công bội $q$. Biết $a_1 = b_1$ và $a_5 = b_5$. Mỗi khẳng định sau là đúng hay sai?",
+    "answer": "a: Đúng; b: Đúng; c: Đúng; d: Sai",
+    "explanation": "Đặt $a_1=b_1=x, a_5=b_5=y > 0$. Theo bất đẳng thức AM-GM có $a_2 = \\frac{3x+y}{4} \\ge \\sqrt[4]{x^3y} = b_2$, tương tự $a_3 \\ge b_3, a_4 \\ge b_4$ nên (a), (b), (c) Đúng.\nKhi $x = y$ thì $d = 0 < q = 1$, nên (d) Sai.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$a_2 \\ge b_2$"
+      },
+      {
+        "id": "b",
+        "text": "$a_3 \\ge b_3$"
+      },
+      {
+        "id": "c",
+        "text": "$a_4 \\ge b_4$"
+      },
+      {
+        "id": "d",
+        "text": "$d \\ge q$"
+      }
+    ]
+  },
+  {
+    "id": 101697,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy bằng $a$, tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $BC$. Biết góc giữa $MN$ và $(ABCD)$ bằng $60^\\circ$. Giá trị của $\\cos(MN; (SBD))$ bằng bao nhiêu?",
+    "answer": "C",
+    "explanation": "Gọi $P$ là trung điểm $OA$, ta có $PN = \\frac{a\\sqrt{10}}{4}$, $MP = PN\\tan 60^\\circ = \\frac{a\\sqrt{30}}{4}$, suy ra $SO = \\frac{a\\sqrt{30}}{2}$ và $MN = \\frac{a\\sqrt{10}}{2}$.\nChiếu $MN$ lên $(SBD)$ được góc $\\widehat{NIF}$ với $\\cos\\widehat{NIF} = \\frac{2\\sqrt{5}}{5}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$\\frac{\\sqrt{41}}{41}$",
+      "$\\frac{\\sqrt{5}}{5}$",
+      "$\\frac{2\\sqrt{5}}{5}$",
+      "$\\frac{2\\sqrt{41}}{41}$"
+    ]
+  },
+  {
+    "id": 101698,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ có đạo hàm $f'(x) = (x+1)(x-1)^{2022}(x-3)^{2023}$. Xét tính đúng sai của các mệnh đề sau:",
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "Nghiệm bội lẻ của $f'(x)$ là $x = -1$ (cực đại) và $x = 3$ (cực tiểu), còn $x = 1$ là nghiệm bội chẵn nên hàm số có $2$ điểm cực trị ((a) Sai, (b) Đúng).\nTrên $(1; 3)$, $f'(x) < 0$ nên hàm số nghịch biến, không thể đồng biến trên $(1; 2) \\cup (2; +\\infty)$ ((c) Sai).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hàm số đạt cực đại tại điểm $x = -2$."
+      },
+      {
+        "id": "b",
+        "text": "Hàm số có hai điểm cực trị."
+      },
+      {
+        "id": "c",
+        "text": "Hàm số đồng biến trên khoảng $(1; 2) \\cup (2; +\\infty)$."
+      }
+    ]
+  },
+  {
+    "id": 101699,
+    "section": "TOAN",
+    "topic": "Giai_tich_Gioi_han",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Giá trị của giới hạn $\\lim_{n \\to +\\infty} \\frac{2 + 2^2 + 2^3 + \\dots + 2^n}{2^n}$ bằng bao nhiêu?",
+    "answer": "2",
+    "explanation": "Tử số là tổng cấp số nhân: $2 + 2^2 + \\dots + 2^n = 2(2^n - 1) = 2^{n+1} - 2$.\nDo đó $\\lim_{n \\to +\\infty} \\frac{2^{n+1} - 2}{2^n} = \\lim_{n \\to +\\infty} \\left(2 - \\frac{2}{2^n}\\right) = 2$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101700,
+    "section": "TOAN",
+    "topic": "So_hoc_Logic",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Xét tính đúng sai của các mệnh đề số học sau:",
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Ta có $2023^3 \\equiv 1 \\pmod{18} \\Rightarrow 2023^{2024} - 2025 \\equiv 2023^2 - 9 \\equiv 13 - 9 = 4 \\pmod{18}$ ((a) Đúng).\n$13^{13} + 6^4 + 2019^{2023} \\equiv 3 + 6 + 9 = 18 \\equiv 8 \\pmod{10}$ ((b) Sai). $2^{2024} = (2^{20})^{101}\\cdot 16 \\equiv 76 \\cdot 16 \\equiv 16 \\pmod{100} \\Rightarrow 1 + 6 = 7$ ((c) Đúng).",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Số dư của phép chia $2023^{2024} - 2025$ cho $18$ là $4$."
+      },
+      {
+        "id": "b",
+        "text": "Số $13^{13} + 6^4 + 2019^{2023}$ có chữ số hàng đơn vị là $6$."
+      },
+      {
+        "id": "c",
+        "text": "Số $2^{2024}$ có dạng $\\overline{\\dots ab}$, khi đó giá trị biểu thức $S = a + b = 7$."
+      }
+    ]
+  },
+  {
+    "id": 101701,
+    "section": "TOAN",
+    "topic": "So_hoc_Logic",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Số chữ số của $2024!$ là bao nhiêu?",
+    "answer": "5815",
+    "explanation": "Số chữ số của $2024!$ bằng $\\left[\\sum_{k=1}^{2024} \\log_{10}(k)\\right] + 1 = [5814{,}2\\dots] + 1 = 5815$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101702,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho dãy số $1; 2; 4; 5; 7; 8; 10; \\dots$ gồm các số nguyên dương không chia hết cho $3$. Tìm số hạng thứ $2014$ của dãy.",
+    "answer": "3020",
+    "explanation": "Mỗi nhóm $2$ số liên tiếp ứng với $3$ đơn vị: với $n$ chẵn ta có $u_n = n + \\frac{n}{2} - 1$.\nVậy $u_{2014} = 2014 + 1007 - 1 = 3020$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101703,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Hàm số $y = (x+m)^3 + (x+n)^3 - x^3$ đồng biến trên $(-\\infty; +\\infty)$. Giá trị nhỏ nhất của biểu thức $P = m^2 + n^2 + m + n$ bằng bao nhiêu?",
+    "answer": "-1/4",
+    "explanation": "Ta có $y' = 3[(x+m)^2 + (x+n)^2 - x^2] = 3[x^2 + 2(m+n)x + m^2 + n^2] \\ge 0\\;\\forall x \\Leftrightarrow (m+n)^2 \\le m^2 + n^2$.\nĐặt $a = m + n$, suy ra $P \\ge a^2 + a = (a + \\frac{1}{2})^2 - \\frac{1}{4} \\ge -\\frac{1}{4}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101704,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Tìm số nguyên $x$ nhỏ nhất sao cho tồn tại ít nhất $4$ số nguyên dương $y$ thỏa mãn $3^{x+y} \\le 6^x - 2$.",
+    "answer": "7",
+    "explanation": "Bất phương trình tương đương $3^y \\le 2^x - \\frac{2}{3^x} \\Leftrightarrow y \\le \\log_3\\left(2^x - \\frac{2}{3^x}\\right)$.\nĐể có ít nhất $4$ số nguyên dương $y$ ($1,2,3,4$) cần $\\log_3(2^x - \\frac{2}{3^x}) \\ge 4 \\Leftrightarrow 2^x - \\frac{2}{3^x} \\ge 81 \\Rightarrow x > 6{,}34$, nên $x_{\\min} = 7$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101705,
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M3",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho tập hợp $A = \\{1; 2; 3; \\dots; 100\\}$. Gọi $S$ là tập hợp các tập con gồm $3$ phần tử của $A$ có tổng bằng $91$. Chọn ngẫu nhiên một phần tử của $S$, xác suất để $3$ phần tử đó lập thành một cấp số nhân là:",
+    "answer": "B",
+    "explanation": "Số tập con $3$ phần tử phân biệt thuộc $A$ có tổng $91$ là $n(\\Omega) = \\frac{C_{90}^2 - 3\\cdot 45}{6} = 645$.\nCó $4$ bộ lập thành cấp số nhân: $(1,9,81), (7,21,63), (13,26,52), (25,30,36)$, nên xác suất là $\\frac{4}{645}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$\\frac{3}{645}$",
+      "$\\frac{4}{645}$",
+      "$\\frac{2}{645}$",
+      "$\\frac{1}{645}$"
+    ]
+  },
+  {
+    "id": 101706,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M3",
+    "type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho bốn điểm $A(3;4;4), B(1;-1;0), C(2;0;2), D(x_D;y_D;z_D)$ sao cho $2\\overrightarrow{IB} + 3\\overrightarrow{IC} - 4\\overrightarrow{ID} = \\vec{0}$ với $I \\equiv A$. Điểm $M(a;b;c)$ di động trên $(Oxy)$. Khi $T = (\\overrightarrow{MA}\\cdot\\overrightarrow{MB})^2 + 2MB^2 + 3MC^2 - 4MD^2$ nhỏ nhất thì $a + b + c$ bằng bao nhiêu?",
+    "answer": "7",
+    "explanation": "Biến đổi $T = (\\overrightarrow{MA}\\cdot\\overrightarrow{MB})^2 + MA^2 + 2IB^2 + 3IC^2 - 4ID^2 \\ge MA^2 + \\text{const} \\ge A'A^2 + \\text{const}$.\nDấu bằng xảy ra khi $M \\equiv A'(3;4;0)$ (hình chiếu của $A$ lên $(Oxy)$, thỏa mãn $MA \\perp MB$), nên $a + b + c = 3 + 4 + 0 = 7$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101707,
+    "section": "TOAN",
+    "topic": "To_hop_Dem",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Số xâu chữ phân biệt được tạo ra bằng cách hoán vị tất cả các kí tự của xâu \"TSADGTDBKHN\" là bao nhiêu?",
+    "answer": "9979200",
+    "explanation": "Xâu \"TSADGTDBKHN\" có $11$ kí tự, trong đó chữ T lặp $2$ lần, chữ D lặp $2$ lần, các chữ còn lại xuất hiện $1$ lần.\nSố hoán vị là $\\frac{11!}{2!\\cdot 2!} = 9979200$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101708,
+    "section": "TOAN",
+    "topic": "To_hop_Dem",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Hình vẽ bên dưới có bao nhiêu hình chữ nhật?",
+    "answer": "910",
+    "explanation": "Lưới gồm $14$ đường thẳng đứng và $5$ đường thẳng ngang.\nMỗi hình chữ nhật được tạo bởi $2$ đường đứng và $2$ đường ngang, nên có $C_{14}^2 \\cdot C_5^2 = 91 \\cdot 10 = 910$ hình chữ nhật.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "images": [
+      "/diagrams/toan_b2_grid.svg"
+    ]
+  },
+  {
+    "id": 101709,
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho tam giác $ABC$ có độ dài ba cạnh là các số nguyên thỏa mãn $\\cos A = \\frac{11}{16}$, $\\cos B = \\frac{7}{8}$, $\\cos C = -\\frac{1}{4}$. Chu vi tam giác $ABC$ có giá trị nhỏ nhất bằng bao nhiêu?",
+    "answer": "9",
+    "explanation": "Từ $\\sin^2 X + \\cos^2 X = 1$ tính được $\\sin A = \\frac{3\\sqrt{15}}{16}$, $\\sin B = \\frac{\\sqrt{15}}{8}$, $\\sin C = \\frac{\\sqrt{15}}{4}$.\nTheo định lý sin: $\\frac{a}{3} = \\frac{b}{2} = \\frac{c}{4}$. Vì $a,b,c \\in \\mathbb{Z}^+$ nên nhỏ nhất là $a=3, b=2, c=4$, chu vi nhỏ nhất là $9$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101710,
+    "section": "TOAN",
+    "topic": "So_hoc_Logic",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Tìm số nguyên dương $m$ nhỏ nhất để giá trị của biểu thức $S = m \\cdot 2! \\cdot 3! \\cdots 18!$ là một số chính phương.",
+    "answer": "35",
+    "explanation": "Nhóm $(3!4!)(5!6!)\\dots(17!18!) = (3!5!\\dots 17!)^2 \\cdot 4\\cdot 6\\cdots 18$, suy ra $S = m \\cdot (\\dots)^2 \\cdot 2^9 \\cdot 9! = m \\cdot (\\dots)^2 \\cdot 2^{16} \\cdot 3^4 \\cdot 5 \\cdot 7$.\nĐể $S$ là số chính phương với $m$ nhỏ nhất thì $m = 5 \\cdot 7 = 35$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101711,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Người thợ cắt một miếng tôn hình tròn bán kính $60\\text{ cm}$ thành ba miếng hình quạt bằng nhau, rồi cuộn mỗi miếng thành một cái phễu hình nón (tham khảo hình vẽ). Lượng nước tối đa mỗi chiếc phễu có thể chứa bằng:",
+    "answer": "B",
+    "explanation": "Độ dài cung là $\\frac{1}{3} \\cdot 2\\pi R = 2\\pi r \\Rightarrow r = \\frac{R}{3} = 20\\text{ cm} = 2\\text{ dm}$, đường sinh $l = 6\\text{ dm}$.\nChiều cao $h = \\sqrt{6^2 - 2^2} = 4\\sqrt{2}\\text{ dm}$, thể tích $V = \\frac{1}{3}\\pi r^2 h = \\frac{16\\sqrt{2}\\pi}{3}$ lít.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$\\frac{160\\sqrt{2}\\pi}{3}$ lít",
+      "$\\frac{16\\sqrt{2}\\pi}{3}$ lít",
+      "$\\frac{16\\sqrt{2}\\pi}{9}$ lít",
+      "$\\frac{160\\sqrt{2}\\pi}{9}$ lít"
+    ],
+    "images": [
+      "/diagrams/toan_b2_cone.svg"
+    ]
+  },
+  {
+    "id": 101712,
+    "section": "TOAN",
+    "topic": "So_hoc_Logic",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Nếu $m$ là số nguyên dương, $a$ và $b$ chia cho $m$ có cùng số dư thì ta nói $a \\equiv b \\pmod{m}$. Khẳng định nào sau đây đúng?",
+    "answer": "D",
+    "explanation": "Ta có $3^2 = 9 \\equiv 1 \\pmod{4} \\Rightarrow 3^4 \\equiv 1 \\pmod{4}$.\nNhân thêm $3$ được $3^5 \\equiv 3 \\pmod{4}$.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "$3^5 \\equiv 1 \\pmod{4}$",
+      "$3^5 \\equiv 2 \\pmod{4}$",
+      "$3^5 \\equiv 0 \\pmod{4}$",
+      "$3^5 \\equiv 3 \\pmod{4}$"
+    ]
+  },
+  {
+    "id": 101713,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Số $20172018^{20162017}$ có bao nhiêu chữ số?",
+    "answer": "A",
+    "explanation": "Số chữ số bằng $[20162017 \\cdot \\log_{10}(20172018)] + 1$.\nTính giá trị: $20162017 \\cdot 7{,}30475\\dots \\approx 147278480{,}x$, cộng $1$ được $147278481$ chữ số.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf",
+    "options": [
+      "147278481",
+      "147278480",
+      "147347190",
+      "147347191"
+    ]
+  },
+  {
+    "id": 101714,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Ông A vay ngân hàng $8{,}5$ triệu đồng vào đầu năm $2013$ với lãi suất $8{,}8\\%$/năm theo hình thức lãi kép. Đến đầu năm $2024$ ông trả cả gốc lẫn lãi. Số tiền ông phải trả là bao nhiêu đồng? (Làm tròn đến hàng phần mười)",
+    "answer": "21494966,6",
+    "explanation": "Thời gian vay từ đầu năm $2013$ đến đầu năm $2024$ là $11$ năm.\nSố tiền phải trả là $8500000 \\cdot (1 + 0{,}088)^{11} \\approx 21494966{,}6$ đồng.",
+    "source": "200 CÂU HACK ĐIỂM HSAEDU.pdf"
+  },
+  {
+    "id": 101715,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_109",
+    "passage": "**HOẠT ĐỘNG BAY CỦA CHIM RUỒI**\n\nTất cả các loài chim ruồi đều có khả năng bay lơ lửng. Đặc điểm này có được nhờ vào cơ cấu cánh đặc biệt và sức mạnh của cơ bắp cánh, cho phép chúng giữ thăng bằng trong không khí và thực hiện các chuyển động phức tạp như bay lùi và \"đứng một chỗ\" trên không. Kỹ năng bay lơ lửng giúp chúng dễ dàng tiếp cận các loài hoa để hút mật và thụ phấn cho thực vật. Các phép đo đã được thực hiện để điều tra đặc điểm bay của bốn loài chim ruồi về khối lượng cơ thể, tần số tối đa các nhịp đập cánh và vận tốc đầu cánh (khi cánh đập ở tần số lớn nhất).\n\n**Bảng 1:** Khối lượng cơ thể, tần số đập cánh và vận tốc đầu cánh của một số loài chim ruồi\n\n| Thông số | *Lampornis clemenciae* | *Eugenes fulgens* | *Archilochus alexandri* | *Selasphorus rufus* |\n| :--- | :---: | :---: | :---: | :---: |\n| Khối lượng cơ thể (g) | 8,40 | 7,40 | 3,00 | 3,30 |\n| Tần số đập cánh tối đa trên giây | 30,70 | 31,90 | 59,70 | 62,20 |\n| Vận tốc đầu cánh (m/giây) | 16,80 | 16,50 | 15,80 | 16,90 |",
+    "question": "Loài chim ruồi nào có khối lượng cơ thể lớn nhất?",
+    "answer": "A",
+    "explanation": "Theo Bảng 1, *Lampornis clemenciae* có khối lượng cơ thể là $8{,}40\\text{ g}$, lớn nhất trong bốn loài.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "*Lampornis clemenciae*",
+      "*Eugenes fulgens*",
+      "*Archilochus alexandri*",
+      "*Selasphorus rufus*"
+    ]
+  },
+  {
+    "id": 101716,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_109",
+    "passage": "**HOẠT ĐỘNG BAY CỦA CHIM RUỒI**\n\nTất cả các loài chim ruồi đều có khả năng bay lơ lửng. Đặc điểm này có được nhờ vào cơ cấu cánh đặc biệt và sức mạnh của cơ bắp cánh, cho phép chúng giữ thăng bằng trong không khí và thực hiện các chuyển động phức tạp như bay lùi và \"đứng một chỗ\" trên không. Kỹ năng bay lơ lửng giúp chúng dễ dàng tiếp cận các loài hoa để hút mật và thụ phấn cho thực vật. Các phép đo đã được thực hiện để điều tra đặc điểm bay của bốn loài chim ruồi về khối lượng cơ thể, tần số tối đa các nhịp đập cánh và vận tốc đầu cánh (khi cánh đập ở tần số lớn nhất).\n\n**Bảng 1:** Khối lượng cơ thể, tần số đập cánh và vận tốc đầu cánh của một số loài chim ruồi\n\n| Thông số | *Lampornis clemenciae* | *Eugenes fulgens* | *Archilochus alexandri* | *Selasphorus rufus* |\n| :--- | :---: | :---: | :---: | :---: |\n| Khối lượng cơ thể (g) | 8,40 | 7,40 | 3,00 | 3,30 |\n| Tần số đập cánh tối đa trên giây | 30,70 | 31,90 | 59,70 | 62,20 |\n| Vận tốc đầu cánh (m/giây) | 16,80 | 16,50 | 15,80 | 16,90 |",
+    "question": "Vận tốc đầu cánh của loài chim ruồi nào là thấp nhất?",
+    "answer": "C",
+    "explanation": "Theo Bảng 1, *Archilochus alexandri* có vận tốc đầu cánh là $15{,}80\\text{ m/giây}$, thấp nhất trong bốn loài.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "*Lampornis clemenciae*",
+      "*Eugenes fulgens*",
+      "*Archilochus alexandri*",
+      "*Selasphorus rufus*"
+    ]
+  },
+  {
+    "id": 101717,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_109",
+    "passage": "**HOẠT ĐỘNG BAY CỦA CHIM RUỒI**\n\nTất cả các loài chim ruồi đều có khả năng bay lơ lửng. Đặc điểm này có được nhờ vào cơ cấu cánh đặc biệt và sức mạnh của cơ bắp cánh, cho phép chúng giữ thăng bằng trong không khí và thực hiện các chuyển động phức tạp như bay lùi và \"đứng một chỗ\" trên không. Kỹ năng bay lơ lửng giúp chúng dễ dàng tiếp cận các loài hoa để hút mật và thụ phấn cho thực vật. Các phép đo đã được thực hiện để điều tra đặc điểm bay của bốn loài chim ruồi về khối lượng cơ thể, tần số tối đa các nhịp đập cánh và vận tốc đầu cánh (khi cánh đập ở tần số lớn nhất).\n\n**Bảng 1:** Khối lượng cơ thể, tần số đập cánh và vận tốc đầu cánh của một số loài chim ruồi\n\n| Thông số | *Lampornis clemenciae* | *Eugenes fulgens* | *Archilochus alexandri* | *Selasphorus rufus* |\n| :--- | :---: | :---: | :---: | :---: |\n| Khối lượng cơ thể (g) | 8,40 | 7,40 | 3,00 | 3,30 |\n| Tần số đập cánh tối đa trên giây | 30,70 | 31,90 | 59,70 | 62,20 |\n| Vận tốc đầu cánh (m/giây) | 16,80 | 16,50 | 15,80 | 16,90 |",
+    "question": "Chim ruồi nào có tần số đập cánh tối đa thấp nhất?",
+    "answer": "A",
+    "explanation": "Theo Bảng 1, *Lampornis clemenciae* có tần số đập cánh tối đa là $30{,}70\\text{ lần/giây}$, thấp nhất trong bốn loài.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "*Lampornis clemenciae*",
+      "*Eugenes fulgens*",
+      "*Archilochus alexandri*",
+      "*Selasphorus rufus*"
+    ]
+  },
+  {
+    "id": 101718,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_109",
+    "passage": "**HOẠT ĐỘNG BAY CỦA CHIM RUỒI**\n\nTất cả các loài chim ruồi đều có khả năng bay lơ lửng. Đặc điểm này có được nhờ vào cơ cấu cánh đặc biệt và sức mạnh của cơ bắp cánh, cho phép chúng giữ thăng bằng trong không khí và thực hiện các chuyển động phức tạp như bay lùi và \"đứng một chỗ\" trên không. Kỹ năng bay lơ lửng giúp chúng dễ dàng tiếp cận các loài hoa để hút mật và thụ phấn cho thực vật. Các phép đo đã được thực hiện để điều tra đặc điểm bay của bốn loài chim ruồi về khối lượng cơ thể, tần số tối đa các nhịp đập cánh và vận tốc đầu cánh (khi cánh đập ở tần số lớn nhất).\n\n**Bảng 1:** Khối lượng cơ thể, tần số đập cánh và vận tốc đầu cánh của một số loài chim ruồi\n\n| Thông số | *Lampornis clemenciae* | *Eugenes fulgens* | *Archilochus alexandri* | *Selasphorus rufus* |\n| :--- | :---: | :---: | :---: | :---: |\n| Khối lượng cơ thể (g) | 8,40 | 7,40 | 3,00 | 3,30 |\n| Tần số đập cánh tối đa trên giây | 30,70 | 31,90 | 59,70 | 62,20 |\n| Vận tốc đầu cánh (m/giây) | 16,80 | 16,50 | 15,80 | 16,90 |",
+    "question": "Theo Bảng 1, vận tốc đầu cánh của loài *Archilochus alexandri* bằng bao nhiêu m/giây?",
+    "answer": "15,80",
+    "explanation": "Đọc trực tiếp từ Bảng 1 tại cột *Archilochus alexandri*, dòng vận tốc đầu cánh cho giá trị $15{,}80\\text{ m/giây}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101719,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_109",
+    "passage": "**HOẠT ĐỘNG BAY CỦA CHIM RUỒI**\n\nTất cả các loài chim ruồi đều có khả năng bay lơ lửng. Đặc điểm này có được nhờ vào cơ cấu cánh đặc biệt và sức mạnh của cơ bắp cánh, cho phép chúng giữ thăng bằng trong không khí và thực hiện các chuyển động phức tạp như bay lùi và \"đứng một chỗ\" trên không. Kỹ năng bay lơ lửng giúp chúng dễ dàng tiếp cận các loài hoa để hút mật và thụ phấn cho thực vật. Các phép đo đã được thực hiện để điều tra đặc điểm bay của bốn loài chim ruồi về khối lượng cơ thể, tần số tối đa các nhịp đập cánh và vận tốc đầu cánh (khi cánh đập ở tần số lớn nhất).\n\n**Bảng 1:** Khối lượng cơ thể, tần số đập cánh và vận tốc đầu cánh của một số loài chim ruồi\n\n| Thông số | *Lampornis clemenciae* | *Eugenes fulgens* | *Archilochus alexandri* | *Selasphorus rufus* |\n| :--- | :---: | :---: | :---: | :---: |\n| Khối lượng cơ thể (g) | 8,40 | 7,40 | 3,00 | 3,30 |\n| Tần số đập cánh tối đa trên giây | 30,70 | 31,90 | 59,70 | 62,20 |\n| Vận tốc đầu cánh (m/giây) | 16,80 | 16,50 | 15,80 | 16,90 |",
+    "question": "Theo Bảng 1, tần số đập cánh tối đa trên giây của loài *Eugenes fulgens* bằng bao nhiêu?",
+    "answer": "31,90",
+    "explanation": "Đọc trực tiếp từ Bảng 1 tại cột *Eugenes fulgens*, dòng tần số đập cánh tối đa cho giá trị $31{,}90$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101720,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Kien_thuc_Khoa_hoc",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_109",
+    "passage": "**HOẠT ĐỘNG BAY CỦA CHIM RUỒI**\n\nTất cả các loài chim ruồi đều có khả năng bay lơ lửng. Đặc điểm này có được nhờ vào cơ cấu cánh đặc biệt và sức mạnh của cơ bắp cánh, cho phép chúng giữ thăng bằng trong không khí và thực hiện các chuyển động phức tạp như bay lùi và \"đứng một chỗ\" trên không. Kỹ năng bay lơ lửng giúp chúng dễ dàng tiếp cận các loài hoa để hút mật và thụ phấn cho thực vật. Các phép đo đã được thực hiện để điều tra đặc điểm bay của bốn loài chim ruồi về khối lượng cơ thể, tần số tối đa các nhịp đập cánh và vận tốc đầu cánh (khi cánh đập ở tần số lớn nhất).\n\n**Bảng 1:** Khối lượng cơ thể, tần số đập cánh và vận tốc đầu cánh của một số loài chim ruồi\n\n| Thông số | *Lampornis clemenciae* | *Eugenes fulgens* | *Archilochus alexandri* | *Selasphorus rufus* |\n| :--- | :---: | :---: | :---: | :---: |\n| Khối lượng cơ thể (g) | 8,40 | 7,40 | 3,00 | 3,30 |\n| Tần số đập cánh tối đa trên giây | 30,70 | 31,90 | 59,70 | 62,20 |\n| Vận tốc đầu cánh (m/giây) | 16,80 | 16,50 | 15,80 | 16,90 |",
+    "question": "Nhận định: \"Tất cả các loài chim ruồi đều có khả năng bay lơ lửng và bay lùi\" là đúng hay sai?",
+    "answer": "Đúng",
+    "explanation": "Đoạn mở đầu nêu rõ tất cả các loài chim ruồi đều có khả năng bay lơ lửng và thực hiện các chuyển động phức tạp như bay lùi.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ]
+  },
+  {
+    "id": 101721,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_109",
+    "passage": "**HOẠT ĐỘNG BAY CỦA CHIM RUỒI**\n\nTất cả các loài chim ruồi đều có khả năng bay lơ lửng. Đặc điểm này có được nhờ vào cơ cấu cánh đặc biệt và sức mạnh của cơ bắp cánh, cho phép chúng giữ thăng bằng trong không khí và thực hiện các chuyển động phức tạp như bay lùi và \"đứng một chỗ\" trên không. Kỹ năng bay lơ lửng giúp chúng dễ dàng tiếp cận các loài hoa để hút mật và thụ phấn cho thực vật. Các phép đo đã được thực hiện để điều tra đặc điểm bay của bốn loài chim ruồi về khối lượng cơ thể, tần số tối đa các nhịp đập cánh và vận tốc đầu cánh (khi cánh đập ở tần số lớn nhất).\n\n**Bảng 1:** Khối lượng cơ thể, tần số đập cánh và vận tốc đầu cánh của một số loài chim ruồi\n\n| Thông số | *Lampornis clemenciae* | *Eugenes fulgens* | *Archilochus alexandri* | *Selasphorus rufus* |\n| :--- | :---: | :---: | :---: | :---: |\n| Khối lượng cơ thể (g) | 8,40 | 7,40 | 3,00 | 3,30 |\n| Tần số đập cánh tối đa trên giây | 30,70 | 31,90 | 59,70 | 62,20 |\n| Vận tốc đầu cánh (m/giây) | 16,80 | 16,50 | 15,80 | 16,90 |",
+    "question": "Nhận định: \"Chim ruồi có khối lượng cơ thể lớn hơn thường có tần số đập cánh tối đa thấp hơn\" là đúng hay sai?",
+    "answer": "Đúng",
+    "explanation": "Dữ liệu Bảng 1 cho thấy hai loài nặng hơn ($8{,}40\\text{ g}$ và $7{,}40\\text{ g}$) có tần số $30{,}70$–$31{,}90$, thấp hơn hẳn hai loài nhẹ ($3{,}00$–$3{,}30\\text{ g}$, tần số $59{,}70$–$62{,}20$).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ]
+  },
+  {
+    "id": 101722,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_109",
+    "passage": "**HOẠT ĐỘNG BAY CỦA CHIM RUỒI**\n\nTất cả các loài chim ruồi đều có khả năng bay lơ lửng. Đặc điểm này có được nhờ vào cơ cấu cánh đặc biệt và sức mạnh của cơ bắp cánh, cho phép chúng giữ thăng bằng trong không khí và thực hiện các chuyển động phức tạp như bay lùi và \"đứng một chỗ\" trên không. Kỹ năng bay lơ lửng giúp chúng dễ dàng tiếp cận các loài hoa để hút mật và thụ phấn cho thực vật. Các phép đo đã được thực hiện để điều tra đặc điểm bay của bốn loài chim ruồi về khối lượng cơ thể, tần số tối đa các nhịp đập cánh và vận tốc đầu cánh (khi cánh đập ở tần số lớn nhất).\n\n**Bảng 1:** Khối lượng cơ thể, tần số đập cánh và vận tốc đầu cánh của một số loài chim ruồi\n\n| Thông số | *Lampornis clemenciae* | *Eugenes fulgens* | *Archilochus alexandri* | *Selasphorus rufus* |\n| :--- | :---: | :---: | :---: | :---: |\n| Khối lượng cơ thể (g) | 8,40 | 7,40 | 3,00 | 3,30 |\n| Tần số đập cánh tối đa trên giây | 30,70 | 31,90 | 59,70 | 62,20 |\n| Vận tốc đầu cánh (m/giây) | 16,80 | 16,50 | 15,80 | 16,90 |",
+    "question": "Chim ruồi *Patagona gigas* có trọng lượng $18$–$24\\text{ g}$. Vì sao khi khối lượng vượt quá $20\\text{ g}$ thì khả năng bay lơ lửng bị suy giảm?",
+    "answer": "B",
+    "explanation": "Theo xu hướng tương quan nghịch giữa khối lượng và tần số đập cánh, khối lượng quá lớn khiến tần số đập cánh giảm, không tạo đủ lực nâng để đứng yên trên không.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Vì lượng năng lượng cần cung cấp cho cử động bay quá lớn.",
+      "Vì tốc độ đập cánh giảm, không đủ lực nâng để giữ chim đứng yên.",
+      "Vì tăng độ đập cánh dẫn đến chim không thể đứng yên.",
+      "Vì chiều dài cánh ngắn lại và tăng tốc độ đập cánh."
+    ]
+  },
+  {
+    "id": 101723,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "passage_id": "KH_109",
+    "passage": "**HOẠT ĐỘNG BAY CỦA CHIM RUỒI**\n\nTất cả các loài chim ruồi đều có khả năng bay lơ lửng. Đặc điểm này có được nhờ vào cơ cấu cánh đặc biệt và sức mạnh của cơ bắp cánh, cho phép chúng giữ thăng bằng trong không khí và thực hiện các chuyển động phức tạp như bay lùi và \"đứng một chỗ\" trên không. Kỹ năng bay lơ lửng giúp chúng dễ dàng tiếp cận các loài hoa để hút mật và thụ phấn cho thực vật. Các phép đo đã được thực hiện để điều tra đặc điểm bay của bốn loài chim ruồi về khối lượng cơ thể, tần số tối đa các nhịp đập cánh và vận tốc đầu cánh (khi cánh đập ở tần số lớn nhất).\n\n**Bảng 1:** Khối lượng cơ thể, tần số đập cánh và vận tốc đầu cánh của một số loài chim ruồi\n\n| Thông số | *Lampornis clemenciae* | *Eugenes fulgens* | *Archilochus alexandri* | *Selasphorus rufus* |\n| :--- | :---: | :---: | :---: | :---: |\n| Khối lượng cơ thể (g) | 8,40 | 7,40 | 3,00 | 3,30 |\n| Tần số đập cánh tối đa trên giây | 30,70 | 31,90 | 59,70 | 62,20 |\n| Vận tốc đầu cánh (m/giây) | 16,80 | 16,50 | 15,80 | 16,90 |",
+    "question": "Các nhận xét sau đây rút ra từ thông tin trên là đúng hay sai?",
+    "answer": "a: Đúng; b: Đúng; c: Đúng; d: Sai",
+    "explanation": "*Archilochus alexandri* có tần số $59{,}70 > 30{,}70$ nhưng vận tốc đầu cánh $15{,}80 < 16{,}80$ ((a) Đúng). Khối lượng và tần số đập cánh có tương quan nghịch ((b) Đúng).\nCả bốn loài đều có vận tốc đầu cánh $> 15\\text{ m/giây}$ ((c) Đúng); loài nặng nhất (*L. clemenciae*) có vận tốc $16{,}80 < 16{,}90$ của *S. rufus* ((d) Sai).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Loài *Archilochus alexandri* có tần số đập cánh tối đa cao hơn *Lampornis clemenciae* nhưng vận tốc đầu cánh thấp hơn."
+      },
+      {
+        "id": "b",
+        "text": "Nhìn chung, khối lượng cơ thể và tần số đập cánh tối đa trên giây có mối quan hệ tương quan nghịch."
+      },
+      {
+        "id": "c",
+        "text": "Tất cả các loài chim ruồi được liệt kê đều có vận tốc đầu cánh cao hơn 15 m/giây."
+      },
+      {
+        "id": "d",
+        "text": "Loài chim ruồi có khối lượng cơ thể lớn nhất cũng có vận tốc đầu cánh lớn nhất."
+      }
+    ]
+  },
+  {
+    "id": 101724,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "passage_id": "KH_109",
+    "passage": "**HOẠT ĐỘNG BAY CỦA CHIM RUỒI**\n\nTất cả các loài chim ruồi đều có khả năng bay lơ lửng. Đặc điểm này có được nhờ vào cơ cấu cánh đặc biệt và sức mạnh của cơ bắp cánh, cho phép chúng giữ thăng bằng trong không khí và thực hiện các chuyển động phức tạp như bay lùi và \"đứng một chỗ\" trên không. Kỹ năng bay lơ lửng giúp chúng dễ dàng tiếp cận các loài hoa để hút mật và thụ phấn cho thực vật. Các phép đo đã được thực hiện để điều tra đặc điểm bay của bốn loài chim ruồi về khối lượng cơ thể, tần số tối đa các nhịp đập cánh và vận tốc đầu cánh (khi cánh đập ở tần số lớn nhất).\n\n**Bảng 1:** Khối lượng cơ thể, tần số đập cánh và vận tốc đầu cánh của một số loài chim ruồi\n\n| Thông số | *Lampornis clemenciae* | *Eugenes fulgens* | *Archilochus alexandri* | *Selasphorus rufus* |\n| :--- | :---: | :---: | :---: | :---: |\n| Khối lượng cơ thể (g) | 8,40 | 7,40 | 3,00 | 3,30 |\n| Tần số đập cánh tối đa trên giây | 30,70 | 31,90 | 59,70 | 62,20 |\n| Vận tốc đầu cánh (m/giây) | 16,80 | 16,50 | 15,80 | 16,90 |",
+    "question": "Kéo thả các từ khóa sau vào chỗ trống: Các loài chim ruồi có khối lượng cơ thể nhỏ hơn có (1)___ cao hơn. Tuy nhiên, không có mối quan hệ trực tiếp giữa tần số đập cánh tối đa và (2)___.",
+    "answer": {
+      "1": "tần số đập cánh tối đa",
+      "2": "vận tốc đầu cánh"
+    },
+    "explanation": "Theo Bảng 1, loài nhẹ hơn ($3{,}00$–$3{,}30\\text{ g}$) có tần số đập cánh tối đa cao hơn ($59{,}7$–$62{,}2$), nhưng vận tốc đầu cánh không tỉ lệ thuận với tần số đập cánh.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "wordBank": [
+      "tần số đập cánh tối đa",
+      "vận tốc đầu cánh",
+      "khối lượng cơ thể"
+    ]
+  },
+  {
+    "id": 101725,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_110",
+    "passage": "**CHIM DI CƯ**\n\nChim di cư đường dài phải dừng lại kiếm ăn để có thể tiếp tục bay. Một nghiên cứu thực địa được thực hiện với bốn loài chim di cư khác nhau đều dừng lại ở Địa điểm 1 (có chất lượng thức ăn cao) và Địa điểm 2 (có chất lượng thức ăn thấp). Các nhà khoa học sử dụng hai kỹ thuật đánh giá chất lượng thức ăn: Cách 1 là cân để tính khối lượng trung bình của các con chim; Cách 2 là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu.\n\n**Bảng 1:** Số lượng chim bắt được (N) và khối lượng trung bình (g) ở hai địa điểm nghiên cứu\n\n| Loài chim | Địa điểm 1: N | Địa điểm 1: Khối lượng TB (g) | Địa điểm 2: N | Địa điểm 2: Khối lượng TB (g) |\n| :--- | :---: | :---: | :---: | :---: |\n| Chim chích hermit | 46 | 29,8 | 28 | 28,3 |\n| Chim sẻ cổ trắng | 47 | 27,9 | 48 | 27,2 |\n| Chim sẻ cổ đỏ | 8 | 78,3 | 10 | 77,6 |\n| Chim chích mộc lan | 30 | 8,4 | 10 | 8,2 |",
+    "question": "Nhận định: \"Loài chim được lấy mẫu nhiều nhất là chim chích hermit\" là đúng hay sai?",
+    "answer": "Sai",
+    "explanation": "Tổng mẫu chim sẻ cổ trắng là $47 + 48 = 95$ cá thể, nhiều hơn chim chích hermit ($46 + 28 = 74$ cá thể).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ]
+  },
+  {
+    "id": 101726,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_110",
+    "passage": "**CHIM DI CƯ**\n\nChim di cư đường dài phải dừng lại kiếm ăn để có thể tiếp tục bay. Một nghiên cứu thực địa được thực hiện với bốn loài chim di cư khác nhau đều dừng lại ở Địa điểm 1 (có chất lượng thức ăn cao) và Địa điểm 2 (có chất lượng thức ăn thấp). Các nhà khoa học sử dụng hai kỹ thuật đánh giá chất lượng thức ăn: Cách 1 là cân để tính khối lượng trung bình của các con chim; Cách 2 là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu.\n\n**Bảng 1:** Số lượng chim bắt được (N) và khối lượng trung bình (g) ở hai địa điểm nghiên cứu\n\n| Loài chim | Địa điểm 1: N | Địa điểm 1: Khối lượng TB (g) | Địa điểm 2: N | Địa điểm 2: Khối lượng TB (g) |\n| :--- | :---: | :---: | :---: | :---: |\n| Chim chích hermit | 46 | 29,8 | 28 | 28,3 |\n| Chim sẻ cổ trắng | 47 | 27,9 | 48 | 27,2 |\n| Chim sẻ cổ đỏ | 8 | 78,3 | 10 | 77,6 |\n| Chim chích mộc lan | 30 | 8,4 | 10 | 8,2 |",
+    "question": "Nhận định: \"Khối lượng trung bình của chim chích hermit tại Địa điểm 1 là $28{,}3\\text{ g}$\" là đúng hay sai?",
+    "answer": "Sai",
+    "explanation": "Theo Bảng 1, khối lượng trung bình của chim chích hermit tại Địa điểm 1 là $29{,}8\\text{ g}$ ($28{,}3\\text{ g}$ là ở Địa điểm 2).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ]
+  },
+  {
+    "id": 101727,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_110",
+    "passage": "**CHIM DI CƯ**\n\nChim di cư đường dài phải dừng lại kiếm ăn để có thể tiếp tục bay. Một nghiên cứu thực địa được thực hiện với bốn loài chim di cư khác nhau đều dừng lại ở Địa điểm 1 (có chất lượng thức ăn cao) và Địa điểm 2 (có chất lượng thức ăn thấp). Các nhà khoa học sử dụng hai kỹ thuật đánh giá chất lượng thức ăn: Cách 1 là cân để tính khối lượng trung bình của các con chim; Cách 2 là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu.\n\n**Bảng 1:** Số lượng chim bắt được (N) và khối lượng trung bình (g) ở hai địa điểm nghiên cứu\n\n| Loài chim | Địa điểm 1: N | Địa điểm 1: Khối lượng TB (g) | Địa điểm 2: N | Địa điểm 2: Khối lượng TB (g) |\n| :--- | :---: | :---: | :---: | :---: |\n| Chim chích hermit | 46 | 29,8 | 28 | 28,3 |\n| Chim sẻ cổ trắng | 47 | 27,9 | 48 | 27,2 |\n| Chim sẻ cổ đỏ | 8 | 78,3 | 10 | 77,6 |\n| Chim chích mộc lan | 30 | 8,4 | 10 | 8,2 |",
+    "question": "Ở địa điểm có chất lượng thức ăn thấp, khối lượng trung bình của chim sẻ cổ trắng là bao nhiêu gam?",
+    "answer": "27,2",
+    "explanation": "Địa điểm có chất lượng thức ăn thấp là Địa điểm 2; tại đây chim sẻ cổ trắng có khối lượng trung bình $27{,}2\\text{ g}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101728,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_110",
+    "passage": "**CHIM DI CƯ**\n\nChim di cư đường dài phải dừng lại kiếm ăn để có thể tiếp tục bay. Một nghiên cứu thực địa được thực hiện với bốn loài chim di cư khác nhau đều dừng lại ở Địa điểm 1 (có chất lượng thức ăn cao) và Địa điểm 2 (có chất lượng thức ăn thấp). Các nhà khoa học sử dụng hai kỹ thuật đánh giá chất lượng thức ăn: Cách 1 là cân để tính khối lượng trung bình của các con chim; Cách 2 là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu.\n\n**Bảng 1:** Số lượng chim bắt được (N) và khối lượng trung bình (g) ở hai địa điểm nghiên cứu\n\n| Loài chim | Địa điểm 1: N | Địa điểm 1: Khối lượng TB (g) | Địa điểm 2: N | Địa điểm 2: Khối lượng TB (g) |\n| :--- | :---: | :---: | :---: | :---: |\n| Chim chích hermit | 46 | 29,8 | 28 | 28,3 |\n| Chim sẻ cổ trắng | 47 | 27,9 | 48 | 27,2 |\n| Chim sẻ cổ đỏ | 8 | 78,3 | 10 | 77,6 |\n| Chim chích mộc lan | 30 | 8,4 | 10 | 8,2 |",
+    "question": "Tỉ lệ phần trăm chênh lệch khối lượng trung bình của chim chích hermit tại Địa điểm 1 so với Địa điểm 2 là bao nhiêu phần trăm? (Làm tròn đến chữ số thập phân thứ nhất)",
+    "answer": "5,3",
+    "explanation": "Độ chênh lệch tương đối so với Địa điểm 2 là $\\frac{29{,}8 - 28{,}3}{28{,}3} \\times 100\\% = \\frac{1{,}5}{28{,}3} \\times 100\\% \\approx 5{,}3\\%$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101729,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_110",
+    "passage": "**CHIM DI CƯ**\n\nChim di cư đường dài phải dừng lại kiếm ăn để có thể tiếp tục bay. Một nghiên cứu thực địa được thực hiện với bốn loài chim di cư khác nhau đều dừng lại ở Địa điểm 1 (có chất lượng thức ăn cao) và Địa điểm 2 (có chất lượng thức ăn thấp). Các nhà khoa học sử dụng hai kỹ thuật đánh giá chất lượng thức ăn: Cách 1 là cân để tính khối lượng trung bình của các con chim; Cách 2 là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu.\n\n**Bảng 1:** Số lượng chim bắt được (N) và khối lượng trung bình (g) ở hai địa điểm nghiên cứu\n\n| Loài chim | Địa điểm 1: N | Địa điểm 1: Khối lượng TB (g) | Địa điểm 2: N | Địa điểm 2: Khối lượng TB (g) |\n| :--- | :---: | :---: | :---: | :---: |\n| Chim chích hermit | 46 | 29,8 | 28 | 28,3 |\n| Chim sẻ cổ trắng | 47 | 27,9 | 48 | 27,2 |\n| Chim sẻ cổ đỏ | 8 | 78,3 | 10 | 77,6 |\n| Chim chích mộc lan | 30 | 8,4 | 10 | 8,2 |",
+    "question": "Loài chim nào có khối lượng trung bình cao nhất ở Địa điểm 1?",
+    "answer": "C",
+    "explanation": "Ở Địa điểm 1, chim sẻ cổ đỏ có khối lượng trung bình $78{,}3\\text{ g}$, cao nhất trong bốn loài.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Chim chích hermit",
+      "Chim sẻ cổ trắng",
+      "Chim sẻ cổ đỏ",
+      "Chim chích mộc lan"
+    ]
+  },
+  {
+    "id": 101730,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_110",
+    "passage": "**CHIM DI CƯ**\n\nChim di cư đường dài phải dừng lại kiếm ăn để có thể tiếp tục bay. Một nghiên cứu thực địa được thực hiện với bốn loài chim di cư khác nhau đều dừng lại ở Địa điểm 1 (có chất lượng thức ăn cao) và Địa điểm 2 (có chất lượng thức ăn thấp). Các nhà khoa học sử dụng hai kỹ thuật đánh giá chất lượng thức ăn: Cách 1 là cân để tính khối lượng trung bình của các con chim; Cách 2 là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu.\n\n**Bảng 1:** Số lượng chim bắt được (N) và khối lượng trung bình (g) ở hai địa điểm nghiên cứu\n\n| Loài chim | Địa điểm 1: N | Địa điểm 1: Khối lượng TB (g) | Địa điểm 2: N | Địa điểm 2: Khối lượng TB (g) |\n| :--- | :---: | :---: | :---: | :---: |\n| Chim chích hermit | 46 | 29,8 | 28 | 28,3 |\n| Chim sẻ cổ trắng | 47 | 27,9 | 48 | 27,2 |\n| Chim sẻ cổ đỏ | 8 | 78,3 | 10 | 77,6 |\n| Chim chích mộc lan | 30 | 8,4 | 10 | 8,2 |",
+    "question": "Nếu muốn ước lượng chất lượng thức ăn tốt hơn theo quy trình nghiên cứu, các nhà khoa học có thể sử dụng phương pháp nào sau đây?",
+    "answer": "D",
+    "explanation": "Bài đọc nêu Cách 2 đánh giá chất lượng thức ăn là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu chim.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đo chiều dài cánh của chim",
+      "Đo khoảng cách bay của chim",
+      "Đo lượng oxy trong máu của chim",
+      "Đo lượng dinh dưỡng trong máu của chim"
+    ]
+  },
+  {
+    "id": 101731,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_110",
+    "passage": "**CHIM DI CƯ**\n\nChim di cư đường dài phải dừng lại kiếm ăn để có thể tiếp tục bay. Một nghiên cứu thực địa được thực hiện với bốn loài chim di cư khác nhau đều dừng lại ở Địa điểm 1 (có chất lượng thức ăn cao) và Địa điểm 2 (có chất lượng thức ăn thấp). Các nhà khoa học sử dụng hai kỹ thuật đánh giá chất lượng thức ăn: Cách 1 là cân để tính khối lượng trung bình của các con chim; Cách 2 là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu.\n\n**Bảng 1:** Số lượng chim bắt được (N) và khối lượng trung bình (g) ở hai địa điểm nghiên cứu\n\n| Loài chim | Địa điểm 1: N | Địa điểm 1: Khối lượng TB (g) | Địa điểm 2: N | Địa điểm 2: Khối lượng TB (g) |\n| :--- | :---: | :---: | :---: | :---: |\n| Chim chích hermit | 46 | 29,8 | 28 | 28,3 |\n| Chim sẻ cổ trắng | 47 | 27,9 | 48 | 27,2 |\n| Chim sẻ cổ đỏ | 8 | 78,3 | 10 | 77,6 |\n| Chim chích mộc lan | 30 | 8,4 | 10 | 8,2 |",
+    "question": "Nếu xây dựng mô hình dự báo khối lượng trung bình của các loài chim tại các địa điểm dừng lại khác nhau, yếu tố nào sau đây quan trọng nhất?",
+    "answer": "C",
+    "explanation": "Cả bốn loài chim đều có khối lượng trung bình cao hơn ở Địa điểm 1 (thức ăn chất lượng cao) so với Địa điểm 2 (thức ăn chất lượng thấp).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Khoảng cách giữa các địa điểm",
+      "Mùa trong năm",
+      "Chất lượng thức ăn tại các địa điểm",
+      "Độ ẩm của không khí"
+    ]
+  },
+  {
+    "id": 101732,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_110",
+    "passage": "**CHIM DI CƯ**\n\nChim di cư đường dài phải dừng lại kiếm ăn để có thể tiếp tục bay. Một nghiên cứu thực địa được thực hiện với bốn loài chim di cư khác nhau đều dừng lại ở Địa điểm 1 (có chất lượng thức ăn cao) và Địa điểm 2 (có chất lượng thức ăn thấp). Các nhà khoa học sử dụng hai kỹ thuật đánh giá chất lượng thức ăn: Cách 1 là cân để tính khối lượng trung bình của các con chim; Cách 2 là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu.\n\n**Bảng 1:** Số lượng chim bắt được (N) và khối lượng trung bình (g) ở hai địa điểm nghiên cứu\n\n| Loài chim | Địa điểm 1: N | Địa điểm 1: Khối lượng TB (g) | Địa điểm 2: N | Địa điểm 2: Khối lượng TB (g) |\n| :--- | :---: | :---: | :---: | :---: |\n| Chim chích hermit | 46 | 29,8 | 28 | 28,3 |\n| Chim sẻ cổ trắng | 47 | 27,9 | 48 | 27,2 |\n| Chim sẻ cổ đỏ | 8 | 78,3 | 10 | 77,6 |\n| Chim chích mộc lan | 30 | 8,4 | 10 | 8,2 |",
+    "question": "Để hiểu sâu hơn về quá trình tích lũy năng lượng khi di cư của chim, các nhà khoa học nên bổ sung yếu tố nào vào nghiên cứu?",
+    "answer": "D",
+    "explanation": "Thời gian dừng lại kiếm ăn quyết định trực tiếp lượng thức ăn tiêu thụ và mức tăng khối lượng cơ thể tại mỗi điểm dừng.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Số lượng chim sinh sản ở mỗi loài",
+      "Tốc độ bay trung bình của mỗi loài",
+      "Độ cao bay trung bình của mỗi loài",
+      "Thời gian dừng lại ăn của mỗi loài chim tại các địa điểm"
+    ]
+  },
+  {
+    "id": 101733,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "passage_id": "KH_110",
+    "passage": "**CHIM DI CƯ**\n\nChim di cư đường dài phải dừng lại kiếm ăn để có thể tiếp tục bay. Một nghiên cứu thực địa được thực hiện với bốn loài chim di cư khác nhau đều dừng lại ở Địa điểm 1 (có chất lượng thức ăn cao) và Địa điểm 2 (có chất lượng thức ăn thấp). Các nhà khoa học sử dụng hai kỹ thuật đánh giá chất lượng thức ăn: Cách 1 là cân để tính khối lượng trung bình của các con chim; Cách 2 là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu.\n\n**Bảng 1:** Số lượng chim bắt được (N) và khối lượng trung bình (g) ở hai địa điểm nghiên cứu\n\n| Loài chim | Địa điểm 1: N | Địa điểm 1: Khối lượng TB (g) | Địa điểm 2: N | Địa điểm 2: Khối lượng TB (g) |\n| :--- | :---: | :---: | :---: | :---: |\n| Chim chích hermit | 46 | 29,8 | 28 | 28,3 |\n| Chim sẻ cổ trắng | 47 | 27,9 | 48 | 27,2 |\n| Chim sẻ cổ đỏ | 8 | 78,3 | 10 | 77,6 |\n| Chim chích mộc lan | 30 | 8,4 | 10 | 8,2 |",
+    "question": "Các nhận xét sau đây rút ra từ kết quả nghiên cứu là đúng hay sai?",
+    "answer": "a: Sai; b: Đúng; c: Đúng; d: Đúng",
+    "explanation": "Địa điểm 1 có chất lượng thức ăn cao ((a) Sai). Chim chích hermit và chim chích mộc lan đều nặng hơn ở Địa điểm 1 ((b) Đúng).\nCỡ mẫu chim sẻ cổ đỏ nhỏ hơn nhiều ($N=8$ so với $N=46$) nên sai số chuẩn lớn hơn ((c) Đúng); số lượng bắt được phản ánh mật độ hoặc nguồn thức ăn ((d) Đúng).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Địa điểm 1 là địa điểm có chất lượng thức ăn thấp."
+      },
+      {
+        "id": "b",
+        "text": "Chim chích hermit và chim chích mộc lan có thể tìm thấy nguồn thức ăn tốt hơn ở Địa điểm 1 so với Địa điểm 2."
+      },
+      {
+        "id": "c",
+        "text": "Ở Địa điểm 1, sai số về khối lượng trung bình của chim sẻ cổ đỏ có khả năng cao hơn chim chích hermit."
+      },
+      {
+        "id": "d",
+        "text": "Sự khác nhau về số lượng chim bắt được có thể phản ánh mật độ quần thể hoặc sự sẵn có của thức ăn."
+      }
+    ]
+  },
+  {
+    "id": 101734,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "passage_id": "KH_110",
+    "passage": "**CHIM DI CƯ**\n\nChim di cư đường dài phải dừng lại kiếm ăn để có thể tiếp tục bay. Một nghiên cứu thực địa được thực hiện với bốn loài chim di cư khác nhau đều dừng lại ở Địa điểm 1 (có chất lượng thức ăn cao) và Địa điểm 2 (có chất lượng thức ăn thấp). Các nhà khoa học sử dụng hai kỹ thuật đánh giá chất lượng thức ăn: Cách 1 là cân để tính khối lượng trung bình của các con chim; Cách 2 là lấy mẫu máu để xác định mức độ dinh dưỡng trong máu.\n\n**Bảng 1:** Số lượng chim bắt được (N) và khối lượng trung bình (g) ở hai địa điểm nghiên cứu\n\n| Loài chim | Địa điểm 1: N | Địa điểm 1: Khối lượng TB (g) | Địa điểm 2: N | Địa điểm 2: Khối lượng TB (g) |\n| :--- | :---: | :---: | :---: | :---: |\n| Chim chích hermit | 46 | 29,8 | 28 | 28,3 |\n| Chim sẻ cổ trắng | 47 | 27,9 | 48 | 27,2 |\n| Chim sẻ cổ đỏ | 8 | 78,3 | 10 | 77,6 |\n| Chim chích mộc lan | 30 | 8,4 | 10 | 8,2 |",
+    "question": "Kéo thả từ khóa phù hợp vào chỗ trống: Cả hai địa điểm nghiên cứu đều được đánh giá về (1)___ thông qua (2)___ của các loài chim. Tại địa điểm có chất lượng thức ăn cao, các loài chim có xu hướng có khối lượng trung bình (3)___ so với địa điểm có chất lượng thức ăn thấp.",
+    "answer": {
+      "1": "chất lượng thức ăn",
+      "2": "khối lượng cơ thể",
+      "3": "lớn hơn"
+    },
+    "explanation": "Thí nghiệm dùng cân khối lượng cơ thể để đánh giá chất lượng thức ăn; tại Địa điểm 1 (chất lượng cao), cả $4$ loài đều có khối lượng trung bình lớn hơn Địa điểm 2.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "wordBank": [
+      "chất lượng thức ăn",
+      "khối lượng cơ thể",
+      "lớn hơn",
+      "thấp hơn",
+      "Địa điểm 1"
+    ]
+  },
+  {
+    "id": 101735,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_111",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ ĐẾN VI KHUẨN**\n\nDựa vào khoảng nhiệt độ tồn tại, sinh trưởng và sinh sản, vi khuẩn được chia thành bốn nhóm: *psychrophiles* (ưa lạnh), *psychrotrophs* (ưa ấm), *mesophiles* (ưa nhiệt) và *thermophiles* (ưa siêu nhiệt). Điểm tăng trưởng tối thiểu là nhiệt độ thấp nhất vi khuẩn có thể sinh sản, tối ưu là nhiệt độ sinh sản hiệu quả nhất, và tối đa là nhiệt độ cao nhất có thể tồn tại (vượt quá sẽ không thể sinh sản).\n\n**Bảng 1:** Điểm tăng trưởng ($^\\circ\\text{C}$) ở các nhóm vi khuẩn\n\n| Nhóm | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Psychrophile* | Dưới 0 | 10–15 | Dưới 20 |\n| *Psychrotroph* | 0–5 | 15 | 30 |\n| *Mesophile* | 5–25 | 18–45 | 30–50 |\n| *Thermophile* | 25–45 | 50–60 | 60–90 |\n\n**Bảng 2:** Điểm tăng trưởng ($^\\circ\\text{C}$) của một số loài vi khuẩn\n\n| Loài vi khuẩn | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Anoxybacillus flavithermus* | 30 | 60 | 72 |\n| *Bacillus flavothermus* | 30 | 60 | 72 |\n| *Clostridium perfringens* | 15 | 45 | 50 |\n| *Escherichia coli* | 10 | 37 | 45 |\n| *Listeria monocytogenes* | 1 | 34 | 45 |\n| *Micrococcus cryophilus* | 0 | 15 | 30 |\n| *Staphylococcus aureus* | 10 | 37 | 45 |\n| *Streptococcus pyogenes* | 20 | 37 | 40 |\n| *Streptococcus pneumoniae* | 25 | 37 | 42 |",
+    "question": "Nhận định: \"*Psychrophiles* là vi khuẩn ưa lạnh\" là đúng hay sai?",
+    "answer": "Đúng",
+    "explanation": "Bài đọc định nghĩa rõ *psychrophiles* là nhóm vi khuẩn ưa lạnh.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ]
+  },
+  {
+    "id": 101736,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_111",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ ĐẾN VI KHUẨN**\n\nDựa vào khoảng nhiệt độ tồn tại, sinh trưởng và sinh sản, vi khuẩn được chia thành bốn nhóm: *psychrophiles* (ưa lạnh), *psychrotrophs* (ưa ấm), *mesophiles* (ưa nhiệt) và *thermophiles* (ưa siêu nhiệt). Điểm tăng trưởng tối thiểu là nhiệt độ thấp nhất vi khuẩn có thể sinh sản, tối ưu là nhiệt độ sinh sản hiệu quả nhất, và tối đa là nhiệt độ cao nhất có thể tồn tại (vượt quá sẽ không thể sinh sản).\n\n**Bảng 1:** Điểm tăng trưởng ($^\\circ\\text{C}$) ở các nhóm vi khuẩn\n\n| Nhóm | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Psychrophile* | Dưới 0 | 10–15 | Dưới 20 |\n| *Psychrotroph* | 0–5 | 15 | 30 |\n| *Mesophile* | 5–25 | 18–45 | 30–50 |\n| *Thermophile* | 25–45 | 50–60 | 60–90 |\n\n**Bảng 2:** Điểm tăng trưởng ($^\\circ\\text{C}$) của một số loài vi khuẩn\n\n| Loài vi khuẩn | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Anoxybacillus flavithermus* | 30 | 60 | 72 |\n| *Bacillus flavothermus* | 30 | 60 | 72 |\n| *Clostridium perfringens* | 15 | 45 | 50 |\n| *Escherichia coli* | 10 | 37 | 45 |\n| *Listeria monocytogenes* | 1 | 34 | 45 |\n| *Micrococcus cryophilus* | 0 | 15 | 30 |\n| *Staphylococcus aureus* | 10 | 37 | 45 |\n| *Streptococcus pyogenes* | 20 | 37 | 40 |\n| *Streptococcus pneumoniae* | 25 | 37 | 42 |",
+    "question": "Nhận định: \"*Streptococcus pyogenes* và *Staphylococcus aureus* có điểm tăng trưởng tối ưu giống nhau\" là đúng hay sai?",
+    "answer": "Đúng",
+    "explanation": "Theo Bảng 2, cả *Streptococcus pyogenes* và *Staphylococcus aureus* đều có điểm tăng trưởng tối ưu là $37^\\circ\\text{C}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ]
+  },
+  {
+    "id": 101737,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_111",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ ĐẾN VI KHUẨN**\n\nDựa vào khoảng nhiệt độ tồn tại, sinh trưởng và sinh sản, vi khuẩn được chia thành bốn nhóm: *psychrophiles* (ưa lạnh), *psychrotrophs* (ưa ấm), *mesophiles* (ưa nhiệt) và *thermophiles* (ưa siêu nhiệt). Điểm tăng trưởng tối thiểu là nhiệt độ thấp nhất vi khuẩn có thể sinh sản, tối ưu là nhiệt độ sinh sản hiệu quả nhất, và tối đa là nhiệt độ cao nhất có thể tồn tại (vượt quá sẽ không thể sinh sản).\n\n**Bảng 1:** Điểm tăng trưởng ($^\\circ\\text{C}$) ở các nhóm vi khuẩn\n\n| Nhóm | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Psychrophile* | Dưới 0 | 10–15 | Dưới 20 |\n| *Psychrotroph* | 0–5 | 15 | 30 |\n| *Mesophile* | 5–25 | 18–45 | 30–50 |\n| *Thermophile* | 25–45 | 50–60 | 60–90 |\n\n**Bảng 2:** Điểm tăng trưởng ($^\\circ\\text{C}$) của một số loài vi khuẩn\n\n| Loài vi khuẩn | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Anoxybacillus flavithermus* | 30 | 60 | 72 |\n| *Bacillus flavothermus* | 30 | 60 | 72 |\n| *Clostridium perfringens* | 15 | 45 | 50 |\n| *Escherichia coli* | 10 | 37 | 45 |\n| *Listeria monocytogenes* | 1 | 34 | 45 |\n| *Micrococcus cryophilus* | 0 | 15 | 30 |\n| *Staphylococcus aureus* | 10 | 37 | 45 |\n| *Streptococcus pyogenes* | 20 | 37 | 40 |\n| *Streptococcus pneumoniae* | 25 | 37 | 42 |",
+    "question": "Theo Bảng 2, *Micrococcus cryophilus* có điểm tăng trưởng tối ưu là bao nhiêu $^\\circ\\text{C}$?",
+    "answer": "15",
+    "explanation": "Đọc Bảng 2 tại dòng *Micrococcus cryophilus*, cột Tối ưu là $15^\\circ\\text{C}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101738,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_111",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ ĐẾN VI KHUẨN**\n\nDựa vào khoảng nhiệt độ tồn tại, sinh trưởng và sinh sản, vi khuẩn được chia thành bốn nhóm: *psychrophiles* (ưa lạnh), *psychrotrophs* (ưa ấm), *mesophiles* (ưa nhiệt) và *thermophiles* (ưa siêu nhiệt). Điểm tăng trưởng tối thiểu là nhiệt độ thấp nhất vi khuẩn có thể sinh sản, tối ưu là nhiệt độ sinh sản hiệu quả nhất, và tối đa là nhiệt độ cao nhất có thể tồn tại (vượt quá sẽ không thể sinh sản).\n\n**Bảng 1:** Điểm tăng trưởng ($^\\circ\\text{C}$) ở các nhóm vi khuẩn\n\n| Nhóm | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Psychrophile* | Dưới 0 | 10–15 | Dưới 20 |\n| *Psychrotroph* | 0–5 | 15 | 30 |\n| *Mesophile* | 5–25 | 18–45 | 30–50 |\n| *Thermophile* | 25–45 | 50–60 | 60–90 |\n\n**Bảng 2:** Điểm tăng trưởng ($^\\circ\\text{C}$) của một số loài vi khuẩn\n\n| Loài vi khuẩn | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Anoxybacillus flavithermus* | 30 | 60 | 72 |\n| *Bacillus flavothermus* | 30 | 60 | 72 |\n| *Clostridium perfringens* | 15 | 45 | 50 |\n| *Escherichia coli* | 10 | 37 | 45 |\n| *Listeria monocytogenes* | 1 | 34 | 45 |\n| *Micrococcus cryophilus* | 0 | 15 | 30 |\n| *Staphylococcus aureus* | 10 | 37 | 45 |\n| *Streptococcus pyogenes* | 20 | 37 | 40 |\n| *Streptococcus pneumoniae* | 25 | 37 | 42 |",
+    "question": "Cơ thể người có nhiệt độ khoảng $37^\\circ\\text{C}$. Trong Bảng 2, có bao nhiêu loài vi khuẩn sinh sản tối ưu ở nhiệt độ cơ thể người?",
+    "answer": "4",
+    "explanation": "Có $4$ loài trong Bảng 2 có điểm tăng trưởng tối ưu đúng bằng $37^\\circ\\text{C}$: *E. coli*, *S. aureus*, *S. pyogenes* và *S. pneumoniae*.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101739,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_111",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ ĐẾN VI KHUẨN**\n\nDựa vào khoảng nhiệt độ tồn tại, sinh trưởng và sinh sản, vi khuẩn được chia thành bốn nhóm: *psychrophiles* (ưa lạnh), *psychrotrophs* (ưa ấm), *mesophiles* (ưa nhiệt) và *thermophiles* (ưa siêu nhiệt). Điểm tăng trưởng tối thiểu là nhiệt độ thấp nhất vi khuẩn có thể sinh sản, tối ưu là nhiệt độ sinh sản hiệu quả nhất, và tối đa là nhiệt độ cao nhất có thể tồn tại (vượt quá sẽ không thể sinh sản).\n\n**Bảng 1:** Điểm tăng trưởng ($^\\circ\\text{C}$) ở các nhóm vi khuẩn\n\n| Nhóm | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Psychrophile* | Dưới 0 | 10–15 | Dưới 20 |\n| *Psychrotroph* | 0–5 | 15 | 30 |\n| *Mesophile* | 5–25 | 18–45 | 30–50 |\n| *Thermophile* | 25–45 | 50–60 | 60–90 |\n\n**Bảng 2:** Điểm tăng trưởng ($^\\circ\\text{C}$) của một số loài vi khuẩn\n\n| Loài vi khuẩn | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Anoxybacillus flavithermus* | 30 | 60 | 72 |\n| *Bacillus flavothermus* | 30 | 60 | 72 |\n| *Clostridium perfringens* | 15 | 45 | 50 |\n| *Escherichia coli* | 10 | 37 | 45 |\n| *Listeria monocytogenes* | 1 | 34 | 45 |\n| *Micrococcus cryophilus* | 0 | 15 | 30 |\n| *Staphylococcus aureus* | 10 | 37 | 45 |\n| *Streptococcus pyogenes* | 20 | 37 | 40 |\n| *Streptococcus pneumoniae* | 25 | 37 | 42 |",
+    "question": "Vi khuẩn nào sau đây thuộc nhóm *Psychrotroph*?",
+    "answer": "C",
+    "explanation": "*Micrococcus cryophilus* có các điểm $(0; 15; 30)^\\circ\\text{C}$, khớp hoàn toàn với nhóm *Psychrotroph* ở Bảng 1.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "*Bacillus flavothermus*",
+      "*Staphylococcus aureus*",
+      "*Micrococcus cryophilus*",
+      "*Streptococcus pneumoniae*"
+    ]
+  },
+  {
+    "id": 101740,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_111",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ ĐẾN VI KHUẨN**\n\nDựa vào khoảng nhiệt độ tồn tại, sinh trưởng và sinh sản, vi khuẩn được chia thành bốn nhóm: *psychrophiles* (ưa lạnh), *psychrotrophs* (ưa ấm), *mesophiles* (ưa nhiệt) và *thermophiles* (ưa siêu nhiệt). Điểm tăng trưởng tối thiểu là nhiệt độ thấp nhất vi khuẩn có thể sinh sản, tối ưu là nhiệt độ sinh sản hiệu quả nhất, và tối đa là nhiệt độ cao nhất có thể tồn tại (vượt quá sẽ không thể sinh sản).\n\n**Bảng 1:** Điểm tăng trưởng ($^\\circ\\text{C}$) ở các nhóm vi khuẩn\n\n| Nhóm | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Psychrophile* | Dưới 0 | 10–15 | Dưới 20 |\n| *Psychrotroph* | 0–5 | 15 | 30 |\n| *Mesophile* | 5–25 | 18–45 | 30–50 |\n| *Thermophile* | 25–45 | 50–60 | 60–90 |\n\n**Bảng 2:** Điểm tăng trưởng ($^\\circ\\text{C}$) của một số loài vi khuẩn\n\n| Loài vi khuẩn | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Anoxybacillus flavithermus* | 30 | 60 | 72 |\n| *Bacillus flavothermus* | 30 | 60 | 72 |\n| *Clostridium perfringens* | 15 | 45 | 50 |\n| *Escherichia coli* | 10 | 37 | 45 |\n| *Listeria monocytogenes* | 1 | 34 | 45 |\n| *Micrococcus cryophilus* | 0 | 15 | 30 |\n| *Staphylococcus aureus* | 10 | 37 | 45 |\n| *Streptococcus pyogenes* | 20 | 37 | 40 |\n| *Streptococcus pneumoniae* | 25 | 37 | 42 |",
+    "question": "Nếu nhiệt độ môi trường là $65^\\circ\\text{C}$, vi khuẩn nào sau đây có thể sinh sống?",
+    "answer": "A",
+    "explanation": "Chỉ *Anoxybacillus flavithermus* có nhiệt độ tối đa $72^\\circ\\text{C} > 65^\\circ\\text{C}$, các loài kia đều có mức tối đa $\\le 45^\\circ\\text{C}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "*Anoxybacillus flavithermus*",
+      "*Listeria monocytogenes*",
+      "*Streptococcus pyogenes*",
+      "*Micrococcus cryophilus*"
+    ]
+  },
+  {
+    "id": 101741,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_111",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ ĐẾN VI KHUẨN**\n\nDựa vào khoảng nhiệt độ tồn tại, sinh trưởng và sinh sản, vi khuẩn được chia thành bốn nhóm: *psychrophiles* (ưa lạnh), *psychrotrophs* (ưa ấm), *mesophiles* (ưa nhiệt) và *thermophiles* (ưa siêu nhiệt). Điểm tăng trưởng tối thiểu là nhiệt độ thấp nhất vi khuẩn có thể sinh sản, tối ưu là nhiệt độ sinh sản hiệu quả nhất, và tối đa là nhiệt độ cao nhất có thể tồn tại (vượt quá sẽ không thể sinh sản).\n\n**Bảng 1:** Điểm tăng trưởng ($^\\circ\\text{C}$) ở các nhóm vi khuẩn\n\n| Nhóm | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Psychrophile* | Dưới 0 | 10–15 | Dưới 20 |\n| *Psychrotroph* | 0–5 | 15 | 30 |\n| *Mesophile* | 5–25 | 18–45 | 30–50 |\n| *Thermophile* | 25–45 | 50–60 | 60–90 |\n\n**Bảng 2:** Điểm tăng trưởng ($^\\circ\\text{C}$) của một số loài vi khuẩn\n\n| Loài vi khuẩn | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Anoxybacillus flavithermus* | 30 | 60 | 72 |\n| *Bacillus flavothermus* | 30 | 60 | 72 |\n| *Clostridium perfringens* | 15 | 45 | 50 |\n| *Escherichia coli* | 10 | 37 | 45 |\n| *Listeria monocytogenes* | 1 | 34 | 45 |\n| *Micrococcus cryophilus* | 0 | 15 | 30 |\n| *Staphylococcus aureus* | 10 | 37 | 45 |\n| *Streptococcus pyogenes* | 20 | 37 | 40 |\n| *Streptococcus pneumoniae* | 25 | 37 | 42 |",
+    "question": "Vi khuẩn nào sau đây không thể sinh sống nếu nhiệt độ môi trường là $20^\\circ\\text{C}$?",
+    "answer": "A",
+    "explanation": "*Anoxybacillus flavithermus* có điểm tăng trưởng tối thiểu là $30^\\circ\\text{C} > 20^\\circ\\text{C}$ nên không thể sinh sản ở $20^\\circ\\text{C}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "*Anoxybacillus flavithermus*",
+      "*Listeria monocytogenes*",
+      "*Streptococcus pyogenes*",
+      "*Micrococcus cryophilus*"
+    ]
+  },
+  {
+    "id": 101742,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_111",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ ĐẾN VI KHUẨN**\n\nDựa vào khoảng nhiệt độ tồn tại, sinh trưởng và sinh sản, vi khuẩn được chia thành bốn nhóm: *psychrophiles* (ưa lạnh), *psychrotrophs* (ưa ấm), *mesophiles* (ưa nhiệt) và *thermophiles* (ưa siêu nhiệt). Điểm tăng trưởng tối thiểu là nhiệt độ thấp nhất vi khuẩn có thể sinh sản, tối ưu là nhiệt độ sinh sản hiệu quả nhất, và tối đa là nhiệt độ cao nhất có thể tồn tại (vượt quá sẽ không thể sinh sản).\n\n**Bảng 1:** Điểm tăng trưởng ($^\\circ\\text{C}$) ở các nhóm vi khuẩn\n\n| Nhóm | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Psychrophile* | Dưới 0 | 10–15 | Dưới 20 |\n| *Psychrotroph* | 0–5 | 15 | 30 |\n| *Mesophile* | 5–25 | 18–45 | 30–50 |\n| *Thermophile* | 25–45 | 50–60 | 60–90 |\n\n**Bảng 2:** Điểm tăng trưởng ($^\\circ\\text{C}$) của một số loài vi khuẩn\n\n| Loài vi khuẩn | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Anoxybacillus flavithermus* | 30 | 60 | 72 |\n| *Bacillus flavothermus* | 30 | 60 | 72 |\n| *Clostridium perfringens* | 15 | 45 | 50 |\n| *Escherichia coli* | 10 | 37 | 45 |\n| *Listeria monocytogenes* | 1 | 34 | 45 |\n| *Micrococcus cryophilus* | 0 | 15 | 30 |\n| *Staphylococcus aureus* | 10 | 37 | 45 |\n| *Streptococcus pyogenes* | 20 | 37 | 40 |\n| *Streptococcus pneumoniae* | 25 | 37 | 42 |",
+    "question": "Trong các loài dưới đây, loài vi khuẩn nào có khoảng nhiệt độ tăng trưởng (tối đa trừ tối thiểu) nhỏ nhất?",
+    "answer": "C",
+    "explanation": "Khoảng nhiệt độ của *S. pneumoniae* là $42 - 25 = 17^\\circ\\text{C}$, nhỏ nhất so với *S. pyogenes* ($20^\\circ\\text{C}$), *M. cryophilus* ($30^\\circ\\text{C}$) và *L. monocytogenes* ($44^\\circ\\text{C}$).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "*Listeria monocytogenes*",
+      "*Micrococcus cryophilus*",
+      "*Streptococcus pneumoniae*",
+      "*Streptococcus pyogenes*"
+    ]
+  },
+  {
+    "id": 101743,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_111",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ ĐẾN VI KHUẨN**\n\nDựa vào khoảng nhiệt độ tồn tại, sinh trưởng và sinh sản, vi khuẩn được chia thành bốn nhóm: *psychrophiles* (ưa lạnh), *psychrotrophs* (ưa ấm), *mesophiles* (ưa nhiệt) và *thermophiles* (ưa siêu nhiệt). Điểm tăng trưởng tối thiểu là nhiệt độ thấp nhất vi khuẩn có thể sinh sản, tối ưu là nhiệt độ sinh sản hiệu quả nhất, và tối đa là nhiệt độ cao nhất có thể tồn tại (vượt quá sẽ không thể sinh sản).\n\n**Bảng 1:** Điểm tăng trưởng ($^\\circ\\text{C}$) ở các nhóm vi khuẩn\n\n| Nhóm | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Psychrophile* | Dưới 0 | 10–15 | Dưới 20 |\n| *Psychrotroph* | 0–5 | 15 | 30 |\n| *Mesophile* | 5–25 | 18–45 | 30–50 |\n| *Thermophile* | 25–45 | 50–60 | 60–90 |\n\n**Bảng 2:** Điểm tăng trưởng ($^\\circ\\text{C}$) của một số loài vi khuẩn\n\n| Loài vi khuẩn | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Anoxybacillus flavithermus* | 30 | 60 | 72 |\n| *Bacillus flavothermus* | 30 | 60 | 72 |\n| *Clostridium perfringens* | 15 | 45 | 50 |\n| *Escherichia coli* | 10 | 37 | 45 |\n| *Listeria monocytogenes* | 1 | 34 | 45 |\n| *Micrococcus cryophilus* | 0 | 15 | 30 |\n| *Staphylococcus aureus* | 10 | 37 | 45 |\n| *Streptococcus pyogenes* | 20 | 37 | 40 |\n| *Streptococcus pneumoniae* | 25 | 37 | 42 |",
+    "question": "Nếu ngăn mát tủ lạnh ở mức $2^\\circ\\text{C}$ thì loại vi khuẩn nào sau đây có thể phát triển trên thực phẩm?",
+    "answer": "D",
+    "explanation": "*Listeria monocytogenes* có nhiệt độ tối thiểu là $1^\\circ\\text{C} < 2^\\circ\\text{C}$ nên vẫn phát triển được ở $2^\\circ\\text{C}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "*Anoxybacillus flavithermus*",
+      "*Clostridium perfringens*",
+      "*Escherichia coli*",
+      "*Listeria monocytogenes*"
+    ]
+  },
+  {
+    "id": 101744,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "passage_id": "KH_111",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ ĐẾN VI KHUẨN**\n\nDựa vào khoảng nhiệt độ tồn tại, sinh trưởng và sinh sản, vi khuẩn được chia thành bốn nhóm: *psychrophiles* (ưa lạnh), *psychrotrophs* (ưa ấm), *mesophiles* (ưa nhiệt) và *thermophiles* (ưa siêu nhiệt). Điểm tăng trưởng tối thiểu là nhiệt độ thấp nhất vi khuẩn có thể sinh sản, tối ưu là nhiệt độ sinh sản hiệu quả nhất, và tối đa là nhiệt độ cao nhất có thể tồn tại (vượt quá sẽ không thể sinh sản).\n\n**Bảng 1:** Điểm tăng trưởng ($^\\circ\\text{C}$) ở các nhóm vi khuẩn\n\n| Nhóm | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Psychrophile* | Dưới 0 | 10–15 | Dưới 20 |\n| *Psychrotroph* | 0–5 | 15 | 30 |\n| *Mesophile* | 5–25 | 18–45 | 30–50 |\n| *Thermophile* | 25–45 | 50–60 | 60–90 |\n\n**Bảng 2:** Điểm tăng trưởng ($^\\circ\\text{C}$) của một số loài vi khuẩn\n\n| Loài vi khuẩn | Tối thiểu | Tối ưu | Tối đa |\n| :--- | :---: | :---: | :---: |\n| *Anoxybacillus flavithermus* | 30 | 60 | 72 |\n| *Bacillus flavothermus* | 30 | 60 | 72 |\n| *Clostridium perfringens* | 15 | 45 | 50 |\n| *Escherichia coli* | 10 | 37 | 45 |\n| *Listeria monocytogenes* | 1 | 34 | 45 |\n| *Micrococcus cryophilus* | 0 | 15 | 30 |\n| *Staphylococcus aureus* | 10 | 37 | 45 |\n| *Streptococcus pyogenes* | 20 | 37 | 40 |\n| *Streptococcus pneumoniae* | 25 | 37 | 42 |",
+    "question": "Các nhận xét sau đây rút ra từ dữ liệu là đúng hay sai?",
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Sai",
+    "explanation": "*S. aureus* tối ưu ở $37^\\circ\\text{C}$ nên sống được trên người ((a) Đúng). *B. flavothermus* thuộc *Thermophile* ưa siêu nhiệt nên không phổ biến trong cơ thể người ((b) Đúng).\n*Psychrotroph* có tối thiểu $0$–$5^\\circ\\text{C}$ nên dưới $5^\\circ\\text{C}$ vẫn có thể phát triển ((c) Sai); nhiệt độ cao hơn $50^\\circ\\text{C}$ vẫn nằm trong vùng tối ưu $50$–$60^\\circ\\text{C}$ của *Thermophile* ((d) Sai).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "*Staphylococcus aureus* có thể phát triển trên người vì điểm tối ưu là $37^\\circ\\text{C}$."
+      },
+      {
+        "id": "b",
+        "text": "Vi khuẩn *Thermophile* như *Bacillus flavothermus* không phổ biến trong cơ thể người."
+      },
+      {
+        "id": "c",
+        "text": "Giữ nông sản ở $3^\\circ\\text{C}$ luôn ngăn chặn hoàn toàn mọi vi khuẩn *Psychrotroph*."
+      },
+      {
+        "id": "d",
+        "text": "Nhiệt độ bảo quản $55^\\circ\\text{C}$ giúp ngăn chặn sự phát triển của vi khuẩn *Thermophile*."
+      }
+    ]
+  },
+  {
+    "id": 101745,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Kien_thuc_Khoa_hoc",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "passage_id": "KH_112",
+    "passage": "**TAMOXIFEN – THỬ NGHIỆM THUỐC PHÒNG UNG THƯ VÚ**\n\nEstrogen là hormone sinh dục nữ liên kết với thụ thể estrogen (ER) bên trong tế bào, tạo phức hợp di chuyển vào nhân và kích thích phân bào; lượng estrogen cao làm tăng nguy cơ ung thư vú hoặc tử cung. Tamoxifen là chất ức chế estrogen: khi vào cơ thể được gan chuyển hóa thành endoxifen, gắn vào ER để chặn tương tác của estrogen (Hình 1).\n\nTrong thử nghiệm lâm sàng kéo dài $5$ năm trên $14.000$ phụ nữ khỏe mạnh chia ngẫu nhiên thành $2$ nhóm (mỗi nhóm $7.000$ người): Nhóm 1 uống tamoxifen hằng ngày; Nhóm 2 uống giả dược (đối chứng). Kết quả số ca ung thư vú trên $1000$ phụ nữ được ghi lại ở Hình 2.",
+    "question": "Dựa vào bài đọc và Hình 1, các phát biểu sau đây là đúng hay sai?",
+    "answer": "a: Sai; b: Đúng; c: Đúng; d: Đúng",
+    "explanation": "Estrogen liên kết với thụ thể ER bên trong tế bào chứ không phải ở bề mặt tế bào ((a) Sai).\nPhức hợp estrogen-ER tác động vào DNA/gene ((b) Đúng), kích thích phân bào tăng nguy cơ ung thư ((c) Đúng) và endoxifen có cấu trúc vòng tương tự estrogen để cạnh tranh gắn ER ((d) Đúng).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_112_tamoxifen.svg"
+    ],
+    "statements": [
+      {
+        "id": "a",
+        "text": "Estrogen liên kết với thụ thể của nó (ER) ở bề mặt tế bào."
+      },
+      {
+        "id": "b",
+        "text": "Estrogen tác động đến hoạt động gene của tế bào đích."
+      },
+      {
+        "id": "c",
+        "text": "Estrogen kích thích phân bào, ở mức cao có thể làm tăng nguy cơ ung thư vú hoặc tử cung."
+      },
+      {
+        "id": "d",
+        "text": "Endoxifen có cấu tạo phân tử tương tự như estrogen."
+      }
+    ]
+  },
+  {
+    "id": 101746,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Kien_thuc_Khoa_hoc",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_112",
+    "passage": "**TAMOXIFEN – THỬ NGHIỆM THUỐC PHÒNG UNG THƯ VÚ**\n\nEstrogen là hormone sinh dục nữ liên kết với thụ thể estrogen (ER) bên trong tế bào, tạo phức hợp di chuyển vào nhân và kích thích phân bào; lượng estrogen cao làm tăng nguy cơ ung thư vú hoặc tử cung. Tamoxifen là chất ức chế estrogen: khi vào cơ thể được gan chuyển hóa thành endoxifen, gắn vào ER để chặn tương tác của estrogen (Hình 1).\n\nTrong thử nghiệm lâm sàng kéo dài $5$ năm trên $14.000$ phụ nữ khỏe mạnh chia ngẫu nhiên thành $2$ nhóm (mỗi nhóm $7.000$ người): Nhóm 1 uống tamoxifen hằng ngày; Nhóm 2 uống giả dược (đối chứng). Kết quả số ca ung thư vú trên $1000$ phụ nữ được ghi lại ở Hình 2.",
+    "question": "Trong cơ thể, cơ quan nào có vai trò chuyển hóa tamoxifen thành endoxifen?",
+    "answer": "gan",
+    "explanation": "Bài đọc nêu rõ: khi tamoxifen hấp thụ vào cơ thể sẽ được gan chuyển hóa thành endoxifen.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_112_tamoxifen.svg"
+    ]
+  },
+  {
+    "id": 101747,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Kien_thuc_Khoa_hoc",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_112",
+    "passage": "**TAMOXIFEN – THỬ NGHIỆM THUỐC PHÒNG UNG THƯ VÚ**\n\nEstrogen là hormone sinh dục nữ liên kết với thụ thể estrogen (ER) bên trong tế bào, tạo phức hợp di chuyển vào nhân và kích thích phân bào; lượng estrogen cao làm tăng nguy cơ ung thư vú hoặc tử cung. Tamoxifen là chất ức chế estrogen: khi vào cơ thể được gan chuyển hóa thành endoxifen, gắn vào ER để chặn tương tác của estrogen (Hình 1).\n\nTrong thử nghiệm lâm sàng kéo dài $5$ năm trên $14.000$ phụ nữ khỏe mạnh chia ngẫu nhiên thành $2$ nhóm (mỗi nhóm $7.000$ người): Nhóm 1 uống tamoxifen hằng ngày; Nhóm 2 uống giả dược (đối chứng). Kết quả số ca ung thư vú trên $1000$ phụ nữ được ghi lại ở Hình 2.",
+    "question": "Phát biểu nào sau đây đúng khi nói về chức năng của endoxifen?",
+    "answer": "C",
+    "explanation": "Endoxifen gắn vào thụ thể estrogen (ER), cạnh tranh và ngăn chặn sự tương tác giữa estrogen và thụ thể.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Liên kết với estrogen.",
+      "Liên kết với DNA.",
+      "Liên kết với thụ thể của estrogen.",
+      "Liên kết với ARN polymerase."
+    ],
+    "images": [
+      "/diagrams/kh_112_tamoxifen.svg"
+    ]
+  },
+  {
+    "id": 101748,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_112",
+    "passage": "**TAMOXIFEN – THỬ NGHIỆM THUỐC PHÒNG UNG THƯ VÚ**\n\nEstrogen là hormone sinh dục nữ liên kết với thụ thể estrogen (ER) bên trong tế bào, tạo phức hợp di chuyển vào nhân và kích thích phân bào; lượng estrogen cao làm tăng nguy cơ ung thư vú hoặc tử cung. Tamoxifen là chất ức chế estrogen: khi vào cơ thể được gan chuyển hóa thành endoxifen, gắn vào ER để chặn tương tác của estrogen (Hình 1).\n\nTrong thử nghiệm lâm sàng kéo dài $5$ năm trên $14.000$ phụ nữ khỏe mạnh chia ngẫu nhiên thành $2$ nhóm (mỗi nhóm $7.000$ người): Nhóm 1 uống tamoxifen hằng ngày; Nhóm 2 uống giả dược (đối chứng). Kết quả số ca ung thư vú trên $1000$ phụ nữ được ghi lại ở Hình 2.",
+    "question": "Tổng số tình nguyện viên được tập hợp trong thử nghiệm thuốc tamoxifen là bao nhiêu người?",
+    "answer": "14000",
+    "explanation": "Thử nghiệm tập hợp $14.000$ phụ nữ khỏe mạnh chia thành hai nhóm ngẫu nhiên.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_112_tamoxifen.svg"
+    ]
+  },
+  {
+    "id": 101749,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_112",
+    "passage": "**TAMOXIFEN – THỬ NGHIỆM THUỐC PHÒNG UNG THƯ VÚ**\n\nEstrogen là hormone sinh dục nữ liên kết với thụ thể estrogen (ER) bên trong tế bào, tạo phức hợp di chuyển vào nhân và kích thích phân bào; lượng estrogen cao làm tăng nguy cơ ung thư vú hoặc tử cung. Tamoxifen là chất ức chế estrogen: khi vào cơ thể được gan chuyển hóa thành endoxifen, gắn vào ER để chặn tương tác của estrogen (Hình 1).\n\nTrong thử nghiệm lâm sàng kéo dài $5$ năm trên $14.000$ phụ nữ khỏe mạnh chia ngẫu nhiên thành $2$ nhóm (mỗi nhóm $7.000$ người): Nhóm 1 uống tamoxifen hằng ngày; Nhóm 2 uống giả dược (đối chứng). Kết quả số ca ung thư vú trên $1000$ phụ nữ được ghi lại ở Hình 2.",
+    "question": "Dựa vào Hình 2, nhận định: \"Trong suốt thời gian nghiên cứu, tỉ lệ người mắc ung thư vú ở nhóm dùng tamoxifen luôn thấp hơn nhóm dùng giả dược\" là đúng hay sai?",
+    "answer": "Đúng",
+    "explanation": "Trên Hình 2, đường nét đứt (Tamoxifen) luôn nằm dưới đường nét liền (Giả dược) từ năm thứ $1$ đến năm thứ $5$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "images": [
+      "/diagrams/kh_112_tamoxifen.svg"
+    ]
+  },
+  {
+    "id": 101750,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_112",
+    "passage": "**TAMOXIFEN – THỬ NGHIỆM THUỐC PHÒNG UNG THƯ VÚ**\n\nEstrogen là hormone sinh dục nữ liên kết với thụ thể estrogen (ER) bên trong tế bào, tạo phức hợp di chuyển vào nhân và kích thích phân bào; lượng estrogen cao làm tăng nguy cơ ung thư vú hoặc tử cung. Tamoxifen là chất ức chế estrogen: khi vào cơ thể được gan chuyển hóa thành endoxifen, gắn vào ER để chặn tương tác của estrogen (Hình 1).\n\nTrong thử nghiệm lâm sàng kéo dài $5$ năm trên $14.000$ phụ nữ khỏe mạnh chia ngẫu nhiên thành $2$ nhóm (mỗi nhóm $7.000$ người): Nhóm 1 uống tamoxifen hằng ngày; Nhóm 2 uống giả dược (đối chứng). Kết quả số ca ung thư vú trên $1000$ phụ nữ được ghi lại ở Hình 2.",
+    "question": "Khi kết thúc nghiên cứu (năm thứ $5$), số người thuộc nhóm đối chứng (giả dược) mắc ung thư vú là bao nhiêu người?",
+    "answer": "231",
+    "explanation": "Nhóm đối chứng có $7.000$ người; tại năm thứ $5$ trên Hình 2, tỉ lệ mắc là $33$ ca trên $1000$ người, suy ra $33 \\times 7 = 231$ người.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_112_tamoxifen.svg"
+    ]
+  },
+  {
+    "id": 101751,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_112",
+    "passage": "**TAMOXIFEN – THỬ NGHIỆM THUỐC PHÒNG UNG THƯ VÚ**\n\nEstrogen là hormone sinh dục nữ liên kết với thụ thể estrogen (ER) bên trong tế bào, tạo phức hợp di chuyển vào nhân và kích thích phân bào; lượng estrogen cao làm tăng nguy cơ ung thư vú hoặc tử cung. Tamoxifen là chất ức chế estrogen: khi vào cơ thể được gan chuyển hóa thành endoxifen, gắn vào ER để chặn tương tác của estrogen (Hình 1).\n\nTrong thử nghiệm lâm sàng kéo dài $5$ năm trên $14.000$ phụ nữ khỏe mạnh chia ngẫu nhiên thành $2$ nhóm (mỗi nhóm $7.000$ người): Nhóm 1 uống tamoxifen hằng ngày; Nhóm 2 uống giả dược (đối chứng). Kết quả số ca ung thư vú trên $1000$ phụ nữ được ghi lại ở Hình 2.",
+    "question": "Để tăng mức độ tin cậy của thử nghiệm thuốc, có bao nhiêu hoạt động sau đây là hợp lý? (I) Tăng người dùng thuốc thật và giảm người dùng giả dược; (II) Kéo dài thời gian nghiên cứu; (III) Thêm thông tin về độ tuổi; (IV) Thêm thông tin về tiền sử gia đình.",
+    "answer": "C",
+    "explanation": "Các hoạt động (II), (III), (IV) giúp kiểm soát biến nhiễu và đánh giá dài hạn; còn (I) làm mất cân bằng cỡ mẫu giữa lô thí nghiệm và lô đối chứng, không hợp lý. Vậy có $3$ hoạt động.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "images": [
+      "/diagrams/kh_112_tamoxifen.svg"
+    ]
+  },
+  {
+    "id": 101752,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "passage_id": "KH_112",
+    "passage": "**TAMOXIFEN – THỬ NGHIỆM THUỐC PHÒNG UNG THƯ VÚ**\n\nEstrogen là hormone sinh dục nữ liên kết với thụ thể estrogen (ER) bên trong tế bào, tạo phức hợp di chuyển vào nhân và kích thích phân bào; lượng estrogen cao làm tăng nguy cơ ung thư vú hoặc tử cung. Tamoxifen là chất ức chế estrogen: khi vào cơ thể được gan chuyển hóa thành endoxifen, gắn vào ER để chặn tương tác của estrogen (Hình 1).\n\nTrong thử nghiệm lâm sàng kéo dài $5$ năm trên $14.000$ phụ nữ khỏe mạnh chia ngẫu nhiên thành $2$ nhóm (mỗi nhóm $7.000$ người): Nhóm 1 uống tamoxifen hằng ngày; Nhóm 2 uống giả dược (đối chứng). Kết quả số ca ung thư vú trên $1000$ phụ nữ được ghi lại ở Hình 2.",
+    "question": "Kéo thả các từ khóa phù hợp vào chỗ trống: Kết quả nghiên cứu chứng minh tamoxifen (1)___ trong việc giảm nguy cơ mắc ung thư vú. Cơ chế của tamoxifen là (2)___ hoạt động của estrogen, từ đó ngăn ngừa sự (3)___ của các khối u nhạy cảm với estrogen.",
+    "answer": {
+      "1": "có hiệu quả",
+      "2": "ức chế",
+      "3": "phát triển"
+    },
+    "explanation": "Hình 2 cho thấy tamoxifen giảm đáng kể số ca ung thư vú so với giả dược nhờ cơ chế ức chế hoạt động estrogen và ngăn sự phát triển khối u.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "images": [
+      "/diagrams/kh_112_tamoxifen.svg"
+    ],
+    "wordBank": [
+      "có hiệu quả",
+      "ức chế",
+      "phát triển",
+      "kích thích",
+      "không có hiệu quả"
+    ]
+  },
+  {
+    "id": 101753,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_113",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ, ĐỘ MẶN ĐẾN CÁ BƠN (*Scophthalmus maximus*)**\n\nCá bơn vàng (*Scophthalmus maximus*) là loài cá biển có giá trị kinh tế cao. Một thí nghiệm được tiến hành trong cùng khoảng thời gian với số lượng cá như nhau để xác định ảnh hưởng của nhiệt độ và độ mặn nước biển đến trung bình tổng mức tiêu thụ thức ăn ($C_T$) và trung bình mức tăng khối lượng cơ thể của loài cá này.\n\n**Bảng 1:** Kết quả thí nghiệm về mức tiêu thụ thức ăn và tăng trưởng của cá bơn\n\n| Mẫu thí nghiệm | Nhiệt độ ($^\\circ\\text{C}$) | Độ mặn (‰) | Trung bình $C_T$ (g) | Trung bình tăng khối lượng (g) |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | 22 | 15 | 53,3 | 91,6 |\n| 2 | 22 | 25 | 52,1 | 87,1 |\n| 3 | 22 | 30 | 46,4 | 81,0 |\n| 4 | 22 | 35 | 42,6 | 74,5 |\n| 5 | 10 | 15 | 15,6 | 24,3 |\n| 6 | 14 | 15 | 27,9 | 50,7 |\n| 7 | 18 | 15 | 44,6 | 79,5 |\n| 8 | 22 | 15 | 53,6 | 92,6 |",
+    "question": "Theo bài đọc, loài *Scophthalmus maximus* còn được gọi là gì?",
+    "answer": "Cá bơn vàng",
+    "explanation": "Câu mở đầu bài đọc nêu rõ: \"Cá bơn vàng (*Scophthalmus maximus*) là một loài cá biển có giá trị kinh tế cao\".",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101754,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "passage_id": "KH_113",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ, ĐỘ MẶN ĐẾN CÁ BƠN (*Scophthalmus maximus*)**\n\nCá bơn vàng (*Scophthalmus maximus*) là loài cá biển có giá trị kinh tế cao. Một thí nghiệm được tiến hành trong cùng khoảng thời gian với số lượng cá như nhau để xác định ảnh hưởng của nhiệt độ và độ mặn nước biển đến trung bình tổng mức tiêu thụ thức ăn ($C_T$) và trung bình mức tăng khối lượng cơ thể của loài cá này.\n\n**Bảng 1:** Kết quả thí nghiệm về mức tiêu thụ thức ăn và tăng trưởng của cá bơn\n\n| Mẫu thí nghiệm | Nhiệt độ ($^\\circ\\text{C}$) | Độ mặn (‰) | Trung bình $C_T$ (g) | Trung bình tăng khối lượng (g) |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | 22 | 15 | 53,3 | 91,6 |\n| 2 | 22 | 25 | 52,1 | 87,1 |\n| 3 | 22 | 30 | 46,4 | 81,0 |\n| 4 | 22 | 35 | 42,6 | 74,5 |\n| 5 | 10 | 15 | 15,6 | 24,3 |\n| 6 | 14 | 15 | 27,9 | 50,7 |\n| 7 | 18 | 15 | 44,6 | 79,5 |\n| 8 | 22 | 15 | 53,6 | 92,6 |",
+    "question": "Dựa vào Bảng 1, các phát biểu sau đây đúng hay sai?",
+    "answer": "a: Đúng; b: Sai; c: Đúng; d: Đúng",
+    "explanation": "Ở cùng độ mặn $15$‰ (Mẫu 5–8), khi nhiệt độ tăng từ $10^\\circ\\text{C}$ lên $22^\\circ\\text{C}$ thì $C_T$ tăng từ $15{,}6$ lên $53{,}6\\text{ g}$ và khối lượng tăng từ $24{,}3$ lên $92{,}6\\text{ g}$ ((a), (c), (d) Đúng, (b) Sai).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong cùng một độ mặn, nhiệt độ tăng làm tăng mức tiêu thụ thức ăn."
+      },
+      {
+        "id": "b",
+        "text": "Nhiệt độ tăng không ảnh hưởng đến mức tăng khối lượng cơ thể."
+      },
+      {
+        "id": "c",
+        "text": "Nhiệt độ $22^\\circ\\text{C}$ cho mức tiêu thụ thức ăn cao nhất trong các mức được thử nghiệm."
+      },
+      {
+        "id": "d",
+        "text": "Nhiệt độ $10^\\circ\\text{C}$ cho mức tăng khối lượng cơ thể thấp nhất."
+      }
+    ]
+  },
+  {
+    "id": 101755,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_113",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ, ĐỘ MẶN ĐẾN CÁ BƠN (*Scophthalmus maximus*)**\n\nCá bơn vàng (*Scophthalmus maximus*) là loài cá biển có giá trị kinh tế cao. Một thí nghiệm được tiến hành trong cùng khoảng thời gian với số lượng cá như nhau để xác định ảnh hưởng của nhiệt độ và độ mặn nước biển đến trung bình tổng mức tiêu thụ thức ăn ($C_T$) và trung bình mức tăng khối lượng cơ thể của loài cá này.\n\n**Bảng 1:** Kết quả thí nghiệm về mức tiêu thụ thức ăn và tăng trưởng của cá bơn\n\n| Mẫu thí nghiệm | Nhiệt độ ($^\\circ\\text{C}$) | Độ mặn (‰) | Trung bình $C_T$ (g) | Trung bình tăng khối lượng (g) |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | 22 | 15 | 53,3 | 91,6 |\n| 2 | 22 | 25 | 52,1 | 87,1 |\n| 3 | 22 | 30 | 46,4 | 81,0 |\n| 4 | 22 | 35 | 42,6 | 74,5 |\n| 5 | 10 | 15 | 15,6 | 24,3 |\n| 6 | 14 | 15 | 27,9 | 50,7 |\n| 7 | 18 | 15 | 44,6 | 79,5 |\n| 8 | 22 | 15 | 53,6 | 92,6 |",
+    "question": "Dựa vào Bảng 1, hai mẫu thí nghiệm nào có giá trị trung bình $C_T < 50\\text{ g}$ và trung bình mức tăng khối lượng cơ thể $> 75\\text{ g}$?",
+    "answer": "D",
+    "explanation": "Mẫu 3 có $C_T = 46{,}4 < 50$ và tăng khối lượng $81{,}0 > 75$; Mẫu 7 có $C_T = 44{,}6 < 50$ và tăng khối lượng $79{,}5 > 75$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Mẫu 1 và mẫu 2.",
+      "Mẫu 1 và mẫu 8.",
+      "Mẫu 3 và mẫu 4.",
+      "Mẫu 3 và mẫu 7."
+    ]
+  },
+  {
+    "id": 101756,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_113",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ, ĐỘ MẶN ĐẾN CÁ BƠN (*Scophthalmus maximus*)**\n\nCá bơn vàng (*Scophthalmus maximus*) là loài cá biển có giá trị kinh tế cao. Một thí nghiệm được tiến hành trong cùng khoảng thời gian với số lượng cá như nhau để xác định ảnh hưởng của nhiệt độ và độ mặn nước biển đến trung bình tổng mức tiêu thụ thức ăn ($C_T$) và trung bình mức tăng khối lượng cơ thể của loài cá này.\n\n**Bảng 1:** Kết quả thí nghiệm về mức tiêu thụ thức ăn và tăng trưởng của cá bơn\n\n| Mẫu thí nghiệm | Nhiệt độ ($^\\circ\\text{C}$) | Độ mặn (‰) | Trung bình $C_T$ (g) | Trung bình tăng khối lượng (g) |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | 22 | 15 | 53,3 | 91,6 |\n| 2 | 22 | 25 | 52,1 | 87,1 |\n| 3 | 22 | 30 | 46,4 | 81,0 |\n| 4 | 22 | 35 | 42,6 | 74,5 |\n| 5 | 10 | 15 | 15,6 | 24,3 |\n| 6 | 14 | 15 | 27,9 | 50,7 |\n| 7 | 18 | 15 | 44,6 | 79,5 |\n| 8 | 22 | 15 | 53,6 | 92,6 |",
+    "question": "Xét $4$ mẫu thí nghiệm có giá trị trung bình $C_T < 45\\text{ g}$. Thứ tự các mẫu từ $C_T$ thấp nhất đến cao nhất là:",
+    "answer": "A",
+    "explanation": "Các mẫu có $C_T < 45\\text{ g}$ gồm: Mẫu 5 ($15{,}6$), Mẫu 6 ($27{,}9$), Mẫu 4 ($42{,}6$), Mẫu 7 ($44{,}6$).",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "options": [
+      "Mẫu thí nghiệm 5, 6, 4, 7.",
+      "Mẫu thí nghiệm 5, 6, 7, 8.",
+      "Mẫu thí nghiệm 7, 8, 5, 6.",
+      "Mẫu thí nghiệm 7, 4, 6, 5."
+    ]
+  },
+  {
+    "id": 101757,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_113",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ, ĐỘ MẶN ĐẾN CÁ BƠN (*Scophthalmus maximus*)**\n\nCá bơn vàng (*Scophthalmus maximus*) là loài cá biển có giá trị kinh tế cao. Một thí nghiệm được tiến hành trong cùng khoảng thời gian với số lượng cá như nhau để xác định ảnh hưởng của nhiệt độ và độ mặn nước biển đến trung bình tổng mức tiêu thụ thức ăn ($C_T$) và trung bình mức tăng khối lượng cơ thể của loài cá này.\n\n**Bảng 1:** Kết quả thí nghiệm về mức tiêu thụ thức ăn và tăng trưởng của cá bơn\n\n| Mẫu thí nghiệm | Nhiệt độ ($^\\circ\\text{C}$) | Độ mặn (‰) | Trung bình $C_T$ (g) | Trung bình tăng khối lượng (g) |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | 22 | 15 | 53,3 | 91,6 |\n| 2 | 22 | 25 | 52,1 | 87,1 |\n| 3 | 22 | 30 | 46,4 | 81,0 |\n| 4 | 22 | 35 | 42,6 | 74,5 |\n| 5 | 10 | 15 | 15,6 | 24,3 |\n| 6 | 14 | 15 | 27,9 | 50,7 |\n| 7 | 18 | 15 | 44,6 | 79,5 |\n| 8 | 22 | 15 | 53,6 | 92,6 |",
+    "question": "Dựa vào Bảng 1, trung bình mức tăng khối lượng cơ thể ở mẫu thí nghiệm 6 lớn gấp bao nhiêu lần so với mẫu thí nghiệm 5? (Làm tròn đến chữ số thập phân thứ hai)",
+    "answer": "2,09",
+    "explanation": "Tỉ số giữa mẫu 6 và mẫu 5 là $\\frac{50{,}7}{24{,}3} \\approx 2{,}09$ lần.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101758,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "passage_id": "KH_113",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ, ĐỘ MẶN ĐẾN CÁ BƠN (*Scophthalmus maximus*)**\n\nCá bơn vàng (*Scophthalmus maximus*) là loài cá biển có giá trị kinh tế cao. Một thí nghiệm được tiến hành trong cùng khoảng thời gian với số lượng cá như nhau để xác định ảnh hưởng của nhiệt độ và độ mặn nước biển đến trung bình tổng mức tiêu thụ thức ăn ($C_T$) và trung bình mức tăng khối lượng cơ thể của loài cá này.\n\n**Bảng 1:** Kết quả thí nghiệm về mức tiêu thụ thức ăn và tăng trưởng của cá bơn\n\n| Mẫu thí nghiệm | Nhiệt độ ($^\\circ\\text{C}$) | Độ mặn (‰) | Trung bình $C_T$ (g) | Trung bình tăng khối lượng (g) |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | 22 | 15 | 53,3 | 91,6 |\n| 2 | 22 | 25 | 52,1 | 87,1 |\n| 3 | 22 | 30 | 46,4 | 81,0 |\n| 4 | 22 | 35 | 42,6 | 74,5 |\n| 5 | 10 | 15 | 15,6 | 24,3 |\n| 6 | 14 | 15 | 27,9 | 50,7 |\n| 7 | 18 | 15 | 44,6 | 79,5 |\n| 8 | 22 | 15 | 53,6 | 92,6 |",
+    "question": "Trung bình $C_T$ đối với cá được giữ ở nhiệt độ $22^\\circ\\text{C}$ và độ mặn $25$‰ là bao nhiêu kg?",
+    "answer": "0,0521",
+    "explanation": "Tại Mẫu 2 ($22^\\circ\\text{C}$, $25$‰), trung bình $C_T = 52{,}1\\text{ g} = 0{,}0521\\text{ kg}$.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf"
+  },
+  {
+    "id": 101759,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "passage_id": "KH_113",
+    "passage": "**ẢNH HƯỞNG CỦA NHIỆT ĐỘ, ĐỘ MẶN ĐẾN CÁ BƠN (*Scophthalmus maximus*)**\n\nCá bơn vàng (*Scophthalmus maximus*) là loài cá biển có giá trị kinh tế cao. Một thí nghiệm được tiến hành trong cùng khoảng thời gian với số lượng cá như nhau để xác định ảnh hưởng của nhiệt độ và độ mặn nước biển đến trung bình tổng mức tiêu thụ thức ăn ($C_T$) và trung bình mức tăng khối lượng cơ thể của loài cá này.\n\n**Bảng 1:** Kết quả thí nghiệm về mức tiêu thụ thức ăn và tăng trưởng của cá bơn\n\n| Mẫu thí nghiệm | Nhiệt độ ($^\\circ\\text{C}$) | Độ mặn (‰) | Trung bình $C_T$ (g) | Trung bình tăng khối lượng (g) |\n| :---: | :---: | :---: | :---: | :---: |\n| 1 | 22 | 15 | 53,3 | 91,6 |\n| 2 | 22 | 25 | 52,1 | 87,1 |\n| 3 | 22 | 30 | 46,4 | 81,0 |\n| 4 | 22 | 35 | 42,6 | 74,5 |\n| 5 | 10 | 15 | 15,6 | 24,3 |\n| 6 | 14 | 15 | 27,9 | 50,7 |\n| 7 | 18 | 15 | 44,6 | 79,5 |\n| 8 | 22 | 15 | 53,6 | 92,6 |",
+    "question": "Kéo thả các từ khóa phù hợp vào chỗ trống: Nghiên cứu về ảnh hưởng của (1)___ đối với sự (2)___ thức ăn và (3)___ của loài *S. maximus* có ý nghĩa tối ưu hóa điều kiện (4)___. Hiểu rõ cơ chế này giúp cải thiện (5)___ phù hợp với môi trường.",
+    "answer": {
+      "1": "nhiệt độ",
+      "2": "tiêu thụ",
+      "3": "tăng trưởng",
+      "4": "nuôi trồng",
+      "5": "chọn giống"
+    },
+    "explanation": "Bài đọc nhấn mạnh mục tiêu nghiên cứu nhiệt độ và độ mặn lên sự tiêu thụ thức ăn, tăng trưởng để tối ưu hóa nuôi trồng và chọn giống cá thích nghi.",
+    "source": "Tsa-2k9-Tap-1-Red-Series.pdf",
+    "wordBank": [
+      "nhiệt độ",
+      "tiêu thụ",
+      "tăng trưởng",
+      "nuôi trồng",
+      "chọn giống",
+      "độ mặn",
+      "sinh lý"
+    ]
   }
 ]
