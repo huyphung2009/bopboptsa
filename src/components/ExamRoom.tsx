@@ -29,7 +29,7 @@ import type {
   UserAnswerValue,
   ViolationLogEntry,
 } from '../types/exam';
-import { isInternalPassageCode } from '../lib/tsaMathBank';
+import { formatPassageText, isInternalPassageCode } from '../lib/tsaMathBank';
 import {
   isFullScreenMathOrStandalone,
   resolveExamSections,
@@ -102,6 +102,91 @@ const QUESTION_TYPE_LABEL: Record<string, string> = {
   drag_drop: 'Kéo thả / Điền từ',
   short_answer: 'Điền số / Trả lời ngắn',
 };
+
+function isTrueFalseWordBank(wordBank?: string[]): boolean {
+  if (!wordBank || wordBank.length !== 2) return false;
+  const normalized = new Set(wordBank.map((w) => w.trim().toLowerCase()));
+  return normalized.has('đúng') && normalized.has('sai');
+}
+
+function getQuestionTypeBadgeLabel(q: Question): string {
+  if (q.type === 'true_false') {
+    return (q.statements?.length ?? 0) <= 1 ? 'Đúng / Sai' : 'Đúng / Sai nhiều ý';
+  }
+  if (q.type === 'drag_drop') {
+    if (isTrueFalseWordBank(q.wordBank)) {
+      return (q.blanks?.length ?? 0) <= 1 ? 'Đúng / Sai' : 'Đúng / Sai nhiều ý';
+    }
+    return (q.wordBank?.length ?? 0) > 0 ? 'Kéo thả' : 'Điền từ';
+  }
+  return QUESTION_TYPE_LABEL[q.type] ?? q.type;
+}
+
+function formatTestModeAnswer(q: Question): string {
+  const anyQ = q as unknown as { answer?: unknown; correctAnswer?: unknown };
+  const raw = anyQ.answer ?? anyQ.correctAnswer;
+  const rawFallback = (() => {
+    if (typeof raw === 'string' && raw.trim()) return raw.trim();
+    if (Array.isArray(raw) && raw.length > 0) {
+      return raw.map((item) => String(item).trim()).filter(Boolean).join(', ');
+    }
+    if (raw && typeof raw === 'object') {
+      const entries = Object.entries(raw as Record<string, unknown>)
+        .map(([k, v]) => `${k}: ${typeof v === 'boolean' ? (v ? 'Đúng' : 'Sai') : String(v)}`)
+        .filter(Boolean);
+      if (entries.length > 0) return entries.join(' · ');
+    }
+    return '';
+  })();
+
+  if (q.type === 'single_choice') {
+    return q.correctOption?.trim() || (q.correctAnswers ?? []).join(', ').trim() || rawFallback || '(Chưa đặt)';
+  }
+
+  if (q.type === 'multiple_choice_multi' || q.type === 'short_answer') {
+    const joined = (q.correctAnswers ?? []).map((s) => s.trim()).filter(Boolean).join(', ');
+    return joined || q.correctOption?.trim() || rawFallback || '(Chưa đặt)';
+  }
+
+  if (q.type === 'true_false') {
+    const stmts = q.statements ?? [];
+    if (stmts.length === 1) {
+      return stmts[0].correct ? 'Đúng' : 'Sai';
+    }
+    if (stmts.length > 1) {
+      return stmts
+        .map((s, idx) => `${String.fromCharCode(97 + idx)}) ${s.correct ? 'Đúng' : 'Sai'}`)
+        .join(' · ');
+    }
+    return (q.correctAnswers ?? []).join(', ').trim() || rawFallback || '(Chưa đặt)';
+  }
+
+  if (q.type === 'drag_drop') {
+    const blanks = q.blanks ?? [];
+    if (isTrueFalseWordBank(q.wordBank) && blanks.length === 1 && blanks[0].correctWord?.trim()) {
+      const w = blanks[0].correctWord.trim().toLowerCase();
+      return w === 'đúng' || w === 'true' ? 'Đúng' : w === 'sai' || w === 'false' ? 'Sai' : blanks[0].correctWord.trim();
+    }
+    if (blanks.length === 1 && blanks[0].correctWord?.trim()) {
+      return blanks[0].correctWord.trim();
+    }
+    if (blanks.length > 1) {
+      const filled = blanks
+        .map((b, idx) => `[${idx + 1}] ${b.correctWord?.trim() || '?'}`)
+        .join(' · ');
+      if (filled) return filled;
+    }
+    const fallbackArr = (q.correctAnswers ?? []).map((s) => s.trim()).filter(Boolean);
+    if (fallbackArr.length > 0) {
+      return fallbackArr.length === 1
+        ? fallbackArr[0]
+        : fallbackArr.map((val, idx) => `[${idx + 1}] ${val}`).join(' · ');
+    }
+    return rawFallback || '(Chưa đặt)';
+  }
+
+  return rawFallback || '(Chưa đặt)';
+}
 
 export const ExamRoom: React.FC<ExamRoomProps> = ({
   exam,
@@ -901,7 +986,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                     <div className="text-[15px] leading-relaxed text-[#5e4249] dark:text-[#ebc9cf]">
                       <HighlightablePassage
                         passageId={currentPassage.id}
-                        content={currentPassage.content}
+                        content={formatPassageText(currentPassage.content)}
                         highlights={highlightsByPassage[currentPassage.id] ?? []}
                         onAddHighlight={(hl) =>
                           setHighlightsByPassage((prev) => ({
@@ -969,7 +1054,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                       {currentQuestion.section}
                     </span>
                     <span className="text-xs text-[#876870] dark:text-[#c49ba3]">
-                      • {QUESTION_TYPE_LABEL[currentQuestion.type] ?? currentQuestion.type}
+                      • {getQuestionTypeBadgeLabel(currentQuestion)}
                     </span>
                   </div>
 
@@ -1057,18 +1142,7 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                     <div className="font-bold text-indigo-900 dark:text-indigo-200">
                       🧪 Đáp án đúng (Test Mode):{' '}
                       <span className="font-mono">
-                        {currentQuestion.type === 'single_choice'
-                          ? currentQuestion.correctOption || '(Chưa đặt)'
-                          : currentQuestion.type === 'multiple_choice_multi' ||
-                              currentQuestion.type === 'short_answer'
-                            ? (currentQuestion.correctAnswers ?? []).join(', ') || '(Chưa đặt)'
-                            : currentQuestion.type === 'true_false'
-                              ? (currentQuestion.statements ?? [])
-                                  .map((s, idx) => `${idx + 1}:${s.correct ? 'Đ' : 'S'}`)
-                                  .join(' · ')
-                              : (currentQuestion.blanks ?? [])
-                                  .map((b, idx) => `[${idx + 1}]=${b.correctWord}`)
-                                  .join(' · ')}
+                        {formatTestModeAnswer(currentQuestion)}
                       </span>
                     </div>
                     {currentQuestion.explanation && (

@@ -296,6 +296,53 @@ export function isInternalPassageCode(title?: string | null): boolean {
   return /^[A-Z0-9_-]{3,}$/.test(t);
 }
 
+/**
+ * Chuẩn hóa văn bản ngữ liệu PDF:
+ * - Gộp dấu đầu dòng đứng cô đơn (•\n..., -\n..., +\n...) liền vào dòng chữ ngay sau thành "• ...".
+ * - Nối dấu \n đơn nằm giữa câu thành dấu cách, chỉ giữ ngắt đoạn trước các mốc đầu đoạn
+ *   ([0], [1]..., Bước \d+, Thí nghiệm \d+, Học sinh \d+, Bảng \d+, Hình \d+, bullet, bảng Markdown)
+ *   hoặc sau dấu kết thúc câu (., ?, !, :) khi dòng sau viết hoa.
+ */
+export function formatPassageText(text: string): string {
+  if (!text) return '';
+  let normalized = text.replace(/\r\n?/g, '\n');
+
+  // Gộp dấu đầu dòng đứng cô đơn (•, -, +) vào dòng ngay sau nó thành "• ..."
+  normalized = normalized.replace(/(^|\n)[ \t]*[•\-+][ \t]*\n+[ \t]*/g, '$1• ');
+
+  const markerRe =
+    /^(?:\[\d+\]|Bước\s+\d+|Thí\s+nghiệm\s+\d+|Học\s+sinh\s+\d+|Bảng\s+\d+|Hình\s+\d+|[•\-+]\s+|\|.*\|)/i;
+  const sentenceEndRe = /[.?!:]\s*$/;
+  const startsUpperRe = /^[\p{Lu}"“'(\[]/u;
+
+  const blocks = normalized.split(/\n{2,}/);
+  const formattedBlocks = blocks.map((block) => {
+    const lines = block
+      .split('\n')
+      .map((l) => l.trim())
+      .filter(Boolean);
+    if (lines.length <= 1) return lines.join('');
+
+    const out: string[] = [lines[0]];
+    for (let i = 1; i < lines.length; i++) {
+      const prev = out[out.length - 1];
+      const curr = lines[i];
+      const isTableBreak = /^\|.*\|$/.test(curr) || /^\|.*\|$/.test(prev);
+      const isMarker = markerRe.test(curr);
+      const isSentenceBreak = sentenceEndRe.test(prev) && startsUpperRe.test(curr);
+
+      if (isTableBreak || isMarker || isSentenceBreak) {
+        out.push(curr);
+      } else {
+        out[out.length - 1] = `${prev} ${curr}`;
+      }
+    }
+    return out.join('\n');
+  });
+
+  return formattedBlocks.join('\n\n').trim();
+}
+
 function stableGroupHash(text: string): string {
   let h = 2166136261;
   for (let i = 0; i < text.length; i++) {
@@ -925,7 +972,7 @@ export function convertMatrixResultToExam(result: MatrixExamResult, title?: stri
             title: isInternalPassageCode(bq.group_title) ? '' : (bq.group_title || ''),
             section: def.title,
             sectionId: def.id,
-            content: bq.group_content || '',
+            content: formatPassageText(bq.group_content || ''),
             images: bq.group_images,
           });
         }

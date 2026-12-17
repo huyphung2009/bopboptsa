@@ -40,6 +40,46 @@ import {
 
 const BANK_STORAGE_KEY = 'parabol_tsa_math_bank_v1';
 
+async function clearAllBankCaches(): Promise<void> {
+  try {
+    localStorage.removeItem(BANK_STORAGE_KEY);
+    const keysToRemove: string[] = [];
+    for (let i = 0; i < localStorage.length; i += 1) {
+      const k = localStorage.key(i);
+      if (k && /tsa_math_bank|parabol_tsa_bank/i.test(k)) {
+        keysToRemove.push(k);
+      }
+    }
+    for (const k of keysToRemove) {
+      localStorage.removeItem(k);
+    }
+  } catch {
+    // ignore storage errors
+  }
+
+  try {
+    if (typeof indexedDB !== 'undefined' && typeof indexedDB.databases === 'function') {
+      const dbs = await indexedDB.databases();
+      await Promise.all(
+        dbs
+          .map((d) => d.name)
+          .filter((name): name is string => Boolean(name && /tsa|bank/i.test(name)))
+          .map(
+            (name) =>
+              new Promise<void>((resolve) => {
+                const req = indexedDB.deleteDatabase(name);
+                req.onsuccess = () => resolve();
+                req.onerror = () => resolve();
+                req.onblocked = () => resolve();
+              })
+          )
+      );
+    }
+  } catch {
+    // ignore IndexedDB errors
+  }
+}
+
 interface TsaMathBankTabProps {
   repoExams: Exam[];
   onExamPublished: () => Promise<void> | void;
@@ -119,7 +159,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
 
       let prebuilt: TsaBankQuestion[] = [];
       try {
-        const res = await fetch('/tsa-math-bank.json', { cache: 'no-store' });
+        const res = await fetch('/tsa-math-bank.json?t=' + Date.now(), { cache: 'no-store' });
         if (res.ok) {
           const data = await res.json();
           if (Array.isArray(data)) prebuilt = importQuestionsToBank(data, [], 'Ngân hàng dựng sẵn').bank;
@@ -127,7 +167,19 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
       } catch {
         // ignore
       }
-      if (!cancelled && prebuilt.length > 0) mergeIntoBank(prebuilt);
+      if (!cancelled && prebuilt.length > 0) {
+        setBank((prev) => {
+          const onlyAutoSeeded =
+            prev.length === 0 ||
+            prev.every(
+              (q) =>
+                q.sourceExam === 'Ngân hàng dựng sẵn' ||
+                q.sourceExam === 'Ngân hàng đã lưu'
+            );
+          return onlyAutoSeeded ? prebuilt : prev;
+        });
+        if (bundled.length > 0) mergeIntoBank(prebuilt);
+      }
 
       if (bundled.length > 0 || prebuilt.length > 0) return;
 
@@ -201,8 +253,13 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
 
   const handleSyncPrebuilt = async () => {
     setBanner(null);
+    setBank([]);
+    setLastImported([]);
+    setMixResult(null);
+    setLookupResult(null);
+    await clearAllBankCaches();
     try {
-      const res = await fetch('/tsa-math-bank.json', { cache: 'no-store' });
+      const res = await fetch('/tsa-math-bank.json?t=' + Date.now(), { cache: 'no-store' });
       if (!res.ok) {
         setBanner({ type: 'error', text: 'Chưa có file /tsa-math-bank.json, hãy nạp từ đề trên web hoặc dán câu hỏi.' });
         return;
@@ -214,7 +271,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
       const k = data.filter((q) => q.section === 'KHOA_HOC').length;
       setBanner({
         type: 'success',
-        text: `Tổng số câu đã nạp vào kho: ${data.length} câu (Toán: ${t}, Đọc hiểu: ${d}, Khoa học: ${k}).`,
+        text: `Đã xóa cache cũ & đồng bộ kho chuẩn: ${data.length} câu (Toán: ${t}, Đọc hiểu: ${d}, Khoa học: ${k}).`,
       });
     } catch {
       setBanner({ type: 'error', text: 'Lỗi khi tải kho chuẩn.' });

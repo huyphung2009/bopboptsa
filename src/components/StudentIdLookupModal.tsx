@@ -62,14 +62,14 @@ export const StudentIdLookupModal: React.FC<StudentIdLookupModalProps> = ({
         // ignore
       }
 
-      // 2. /tsa-math-bank.json
+      // 2. /tsa-math-bank.json (luôn ưu tiên ghi đè dữ liệu mới nhất)
       try {
-        const res = await fetch('/tsa-math-bank.json', { cache: 'no-store' });
+        const res = await fetch('/tsa-math-bank.json?t=' + Date.now(), { cache: 'no-store' });
         if (res.ok) {
           const data = await res.json();
           if (Array.isArray(data)) {
             for (const q of data as TsaBankQuestion[]) {
-              if (q?.id && !mergedMap.has(q.id)) mergedMap.set(q.id, q);
+              if (q?.id) mergedMap.set(q.id, q);
             }
           }
         }

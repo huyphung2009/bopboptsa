@@ -10,6 +10,7 @@ Locks the required schema and quality contract:
 """
 from __future__ import annotations
 
+import os
 import pathlib
 import re
 from typing import Any
@@ -62,7 +63,7 @@ RAW_LATEX_OUTSIDE_DOLLAR_RE = re.compile(
 )
 TOAN_FIG_KW_RE = re.compile(
     r"(?:hình\s+vẽ|hình\s+bên|hình\s+dưới|hình\s+sau|như\s+hình|hình\s+minh\s+họa|hình\s+\d+|"
-    r"đồ\s+thị|bảng\s+biến\s+thiên|bảng\s+số\s+liệu|bảng\s+thống\s+kê|"
+    r"đồ\s+thị\s+(?:như\s+hình|bên|dưới|sau|hình\s+vẽ)|bảng\s+biến\s+thiên|bảng\s+số\s+liệu|bảng\s+thống\s+kê|"
     r"biểu\s+đồ|sơ\s+đồ|mặt\s+cắt)",
     re.IGNORECASE,
 )
@@ -116,8 +117,9 @@ def validate_question(q: dict[str, Any]) -> list[str]:
         if not (q.get("passage_id") or "").strip():
             errors.append("missing_passage_id")
     elif section == "KHOA_HOC":
-        if len(passage_str) < 100 and not pre_imgs:
-            errors.append("khoa_hoc_missing_passage_and_image")
+        has_passage_table = ("|" in passage_str and "---" in passage_str) or "<table" in passage_str.lower()
+        if len(passage_str) < 350 and not pre_imgs and not has_passage_table:
+            errors.append("khoa_hoc_short_passage_without_image_or_table")
         if not (q.get("passage_id") or "").strip():
             errors.append("missing_passage_id")
     elif section == "TOAN":
@@ -126,7 +128,13 @@ def validate_question(q: dict[str, Any]) -> list[str]:
 
     ans = q.get("answer") if "answer" in q else q.get("correctAnswer")
     qtype = (q.get("type") or q.get("question_type") or "").strip()
-    if isinstance(ans, str):
+    if (
+        ans is None
+        or (isinstance(ans, str) and not ans.strip())
+        or (isinstance(ans, (list, dict)) and (len(ans) == 0 or (isinstance(ans, list) and not any(str(x).strip() for x in ans))))
+    ):
+        errors.append("missing_or_empty_answer")
+    elif isinstance(ans, str):
         ans_s = ans.strip()
         if (
             not ans_s
@@ -200,16 +208,16 @@ def validate_question(q: dict[str, Any]) -> list[str]:
         errors.append("toan_missing_required_svg_diagram")
 
     for im in imgs:
-        if not isinstance(im, str):
+        if not isinstance(im, str) or not im.strip():
             errors.append("invalid_image_path")
             break
-        norm_im = "/" + im.lstrip("/")
+        rel_path = im.lstrip("/")
+        if not os.path.exists("public/" + rel_path):
+            errors.append(f"missing_image_404:{im}")
+            break
+        norm_im = "/" + rel_path
         if not (norm_im.startswith("/diagrams/") and norm_im.endswith(".svg")):
             errors.append("non_svg_or_non_diagram_image")
-            break
-        p_img = pathlib.Path("public") / norm_im.lstrip("/")
-        if not p_img.exists():
-            errors.append("missing_diagram_svg_file")
             break
 
     # Strict answer format checks
@@ -228,7 +236,7 @@ def validate_question(q: dict[str, Any]) -> list[str]:
     expl = (q.get("explanation") or q.get("solution") or "").strip()
     has_table = ("|" in passage and "---" in passage) or "<table" in passage.lower()
     m_ref = MISSING_REF_RE.search(f"{passage} {stem} {expl}")
-    if m_ref and not imgs and not has_table:
+    if m_ref and not imgs and not has_table and not has_stem_table:
         ref = m_ref.group(1).lower()
         if ref.startswith(("đoạn", "bài đọc")) and not passage:
             errors.append("missing_referenced_passage")
