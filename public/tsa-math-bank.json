@@ -26991,5 +26991,388 @@
     "explanation": "Điều kiện $\\log_2 x > 0 \\Leftrightarrow x > 1$. Vì $\\log_4 x = \\frac{1}{2}\\log_2 x < \\log_2 x$, bất đẳng thức tam giác chỉ cần $\\log_4 x + 3 > \\log_2 x \\Leftrightarrow \\frac{1}{2}\\log_2 x < 3 \\Leftrightarrow \\log_2 x < 6 \\Leftrightarrow x < 64$. Vậy $x \\in \\{2, 3, \\dots, 63\\}$, có $62$ giá trị (đáp án D!).",
     "images": [],
     "sourceExam": "Chủ đề 5 - 5.2 Logarit phần 2.pdf"
+  },
+  {
+    "id": 101194,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho dãy số $(u_n)$ thỏa mãn $u_n = \\sqrt{2 + \\sqrt{2 + \\dots + \\sqrt{2}}}$ (chứa $n$ dấu căn). Giới hạn $\\lim u_n$ bằng bao nhiêu?",
+    "options": [
+      "1",
+      "2",
+      "$-\\infty$",
+      "$+\\infty$"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $u_1 = \\sqrt{2} < 2$ và $u_{n+1} = \\sqrt{2 + u_n}$. Dãy $(u_n)$ tăng và bị chặn trên bởi $2$, nên có giới hạn $L = \\sqrt{2 + L} \\Rightarrow L = 2$.",
+    "images": [],
+    "sourceExam": "Chủ đề 6 - 6.2 BTTL Giới hạn.pdf"
+  },
+  {
+    "id": 101195,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Giới hạn của dãy $u_n = \\left(1 - \\frac{1}{2^2}\\right)\\left(1 - \\frac{1}{3^2}\\right)\\left(1 - \\frac{1}{4^2}\\right)\\cdots\\left(1 - \\frac{1}{n^2}\\right)$ khi $n \\to +\\infty$ bằng bao nhiêu?",
+    "answer": "0,5",
+    "explanation": "Ta có $1 - \\frac{1}{k^2} = \\frac{(k-1)(k+1)}{k^2}$. Nhân lại và rút gọn theo kiểu tích phân: $u_n = \\frac{1}{2}\\cdot \\frac{n+1}{n} \\to \\frac{1}{2} = 0,5$.",
+    "images": [],
+    "sourceExam": "Chủ đề 6 - 6.2 BTTL Giới hạn.pdf"
+  },
+  {
+    "id": 101196,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Cho dãy số $(u_n)$ thỏa mãn $\\sum_{k=1}^n u_k = \\frac{3n^2 + 9n}{2},\\ \\forall n \\in \\mathbb{N}^*$. Xét tính đúng, sai: (a) Dãy số $(u_n)$ là cấp số cộng với công sai $d = 3$. (b) $\\lim\\left(\\sum_{k=1}^n \\frac{1}{u_k u_{k+1}}\\right) = \\frac{1}{6}$.",
+    "wordBank": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": [
+      [
+        "a",
+        "Đúng"
+      ],
+      [
+        "b",
+        "Sai"
+      ]
+    ],
+    "explanation": "Ta có $u_1 = 6$, $u_n = S_n - S_{n-1} = 3n + 3$, nên $(u_n)$ là CSC với $d = 3$ ((a) Đúng). Khi đó $\\sum_{k=1}^n \\frac{1}{(3k+3)(3k+6)} = \\frac{1}{3}\\left(\\frac{1}{6} - \\frac{1}{3n+6}\\right) \\to \\frac{1}{18} \\neq \\frac{1}{6}$ ((b) Sai).",
+    "images": [],
+    "sourceExam": "Chủ đề 6 - 6.2 BTTL Giới hạn.pdf"
+  },
+  {
+    "id": 101197,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Giới hạn $\\lim_{x\\to 1} \\frac{x^{50} - 1}{x^2 - 1}$ bằng bao nhiêu?",
+    "answer": "25",
+    "explanation": "$\\lim_{x\\to 1} \\frac{x^{50} - 1}{x^2 - 1} = \\lim_{x\\to 1} \\frac{(x-1)(x^{49}+\\dots+1)}{(x-1)(x+1)} = \\frac{50}{2} = 25$.",
+    "images": [],
+    "sourceExam": "Chủ đề 6 - 6.2 BTTL Giới hạn.pdf"
+  },
+  {
+    "id": 101198,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Giới hạn $\\lim_{x\\to 0} \\frac{\\sin(5x)\\sin(3x)\\sin(x)}{x^3}$? (Đề có $45$ ở mẫu hay $x^3$: nếu $\\lim_{x\\to 0}\\frac{\\sin(5x)\\sin(3x)\\sin(x)}{x^3} = 5\\cdot 3\\cdot 1 = 15$; nếu mẫu là $45x^3$ thì là $\\frac{15}{45} = \\frac{1}{3}$!).",
+    "answer": "1/3",
+    "explanation": "Áp dụng $\\lim_{u\\to 0}\\frac{\\sin u}{u} = 1$: $\\lim_{x\\to 0} \\frac{\\sin(5x)\\sin(3x)\\sin x}{45x^3} = \\frac{5\\cdot 3\\cdot 1}{45} = \\frac{1}{3}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 6 - 6.2 BTTL Giới hạn.pdf"
+  },
+  {
+    "id": 101199,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Xét tính đúng, sai của các mệnh đề. Cho dãy số $(u_n)$ thỏa mãn $u_n = \\frac{1}{1\\cdot 2} + \\frac{1}{2\\cdot 3} + \\dots + \\frac{1}{n(n+1)},\\ \\forall n \\in \\mathbb{N}^*$. (a) Dãy số $(u_n)$ là dãy số bị chặn. (b) Dãy số $(u_n)$ là dãy số tăng. (c) $\\lim u_n = \\frac{1}{2}$.",
+    "wordBank": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": [
+      [
+        "a",
+        "Đúng"
+      ],
+      [
+        "b",
+        "Đúng"
+      ],
+      [
+        "c",
+        "Sai"
+      ]
+    ],
+    "explanation": "Ta có $u_n = 1 - \\frac{1}{n+1} \\in [\\frac{1}{2}, 1)$ nên bị chặn và tăng ((a), (b) Đúng). Tuy nhiên $\\lim u_n = 1 \\neq \\frac{1}{2}$ ((c) Sai).",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.1 Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101200,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Xét tính đúng, sai của các mệnh đề. Cho dãy số $(u_n)$ thỏa mãn $u_n = \\frac{(-1)^n + n}{2n + 1},\\ \\forall n \\in \\mathbb{N}^*$. (a) Số hạng thứ năm là $u_5 = \\frac{4}{11}$. (b) Dãy số $(u_n)$ là dãy số tăng. (c) Dãy số $(u_n)$ là dãy số bị chặn.",
+    "wordBank": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": [
+      [
+        "a",
+        "Đúng"
+      ],
+      [
+        "b",
+        "Sai"
+      ],
+      [
+        "c",
+        "Đúng"
+      ]
+    ],
+    "explanation": "$u_5 = \\frac{-1 + 5}{11} = \\frac{4}{11}$ ((a) Đúng). Ta có $u_1 = 0, u_2 = \\frac{3}{5}, u_3 = \\frac{2}{7} < u_2$ nên không tăng ((b) Sai). Với mọi $n \\ge 1$, $0 \\le u_n \\le 1$ nên bị chặn ((c) Đúng).",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.1 Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101201,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Cho dãy số $(u_n)$ thỏa mãn $u_n = n^2 - 5n,\\ \\forall n \\in \\mathbb{N}^*$. Xét tính đúng, sai: (a) Dãy số $(u_n)$ là dãy số tăng. (b) Dãy số $(u_n)$ bị chặn dưới.",
+    "wordBank": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": [
+      [
+        "a",
+        "Sai"
+      ],
+      [
+        "b",
+        "Đúng"
+      ]
+    ],
+    "explanation": "Ta có $u_1 = -4, u_2 = -6 < u_1$ nên không phải dãy tăng ((a) Sai). Vì $u_n = (n - \\frac{5}{2})^2 - \\frac{25}{4} \\ge -\\frac{25}{4}$ nên bị chặn dưới ((b) Đúng).",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.2 BTTL Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101202,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho dãy số $(u_n)$ thỏa mãn $u_n = n^2 - a\\cdot n,\\ \\forall n \\in \\mathbb{N}^*$. Có tất cả bao nhiêu số nguyên $a > -5$ để dãy số $(u_n)$ là dãy số tăng?",
+    "answer": "7",
+    "explanation": "Dãy tăng khi $u_{n+1} - u_n > 0,\\ \\forall n \\ge 1 \\Leftrightarrow 2n + 1 - a > 0,\\ \\forall n \\ge 1 \\Leftrightarrow a < 3$. Với $a > -5$ và $a \\in \\mathbb{Z}$, $a \\in \\{-4,-3,-2,-1,0,1,2\\}$, có $7$ giá trị.",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.2 BTTL Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101203,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Cho dãy số $(u_n)$ thỏa mãn $u_n = \\frac{1}{1\\cdot 3} + \\frac{1}{3\\cdot 5} + \\dots + \\frac{1}{(2n-1)(2n+1)},\\ \\forall n \\in \\mathbb{N}^*$. Xét tính đúng, sai: (a) Dãy số $(u_n)$ là dãy số tăng. (b) Dãy số $(u_n)$ bị chặn. (c) $\\lim u_n = 1$.",
+    "wordBank": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": [
+      [
+        "a",
+        "Đúng"
+      ],
+      [
+        "b",
+        "Đúng"
+      ],
+      [
+        "c",
+        "Sai"
+      ]
+    ],
+    "explanation": "Ta có $u_n = \\frac{1}{2}\\left(1 - \\frac{1}{2n+1}\\right)$, là dãy tăng và bị chặn trên bởi $\\frac{1}{2}$ ((a), (b) Đúng). Giới hạn $\\lim u_n = \\frac{1}{2} \\neq 1$ ((c) Sai).",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.2 BTTL Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101204,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một gia đình thuê đội khoan giếng. Giá khoan mét đầu tiên là $80.000$ đồng và từ mét thứ hai trở đi, giá mỗi mét tăng thêm $5.000$ đồng so với mét trước đó. Để khoan giếng sâu $50\\,\\text{m}$ thì cần bao nhiêu nghìn đồng?",
+    "answer": "10125",
+    "explanation": "Tổng tiền là tổng $50$ số hạng của CSC có $u_1 = 80, d = 5$: $S_{50} = \\frac{50}{2}[2\\cdot 80 + 49\\cdot 5] = 25 \\cdot 405 = 10125$ nghìn đồng.",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.2 BTTL Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101205,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho cấp số cộng $(u_n)$ có công sai $d = 2$ và biểu thức $u_2^2 + u_3^2 + u_4^2$ đạt giá trị nhỏ nhất. Số $2018$ là số hạng thứ bao nhiêu của cấp số cộng đã cho?",
+    "answer": "1012",
+    "explanation": "Ta có $u_2 = u_3 - 2, u_4 = u_3 + 2 \\Rightarrow u_2^2 + u_3^2 + u_4^2 = 3u_3^2 + 8 \\ge 8$, đạt GTNN khi $u_3 = 0$. Khi đó $u_1 = -4$ và $u_n = -4 + 2(n-1) = 2018 \\Rightarrow n = 1012$.",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.2 BTTL Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101206,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hai cấp số cộng $(u_n): 4, 7, 10, \\dots$ và $(v_n): 1, 6, 11, \\dots$. Trong $2018$ số hạng đầu tiên của mỗi cấp số có tất cả bao nhiêu số hạng chung?",
+    "answer": "404",
+    "explanation": "Ta có $u_n = 3n + 1 \\le 3\\cdot 2018 + 1 = 6055$ và $v_m = 5m - 4 \\le 5\\cdot 2018 - 4 = 10086$. Số hạng chung thỏa $x \\equiv 1 \\pmod 3$ và $x \\equiv 1 \\pmod 5 \\Leftrightarrow x \\equiv 1 \\pmod{15}$ và $1 \\le x \\le 6055$. Số giá trị là $\\lfloor\\frac{6055 - 1}{15}\\rfloor + 1 = 403 + 1 = 404$.",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.2 BTTL Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101207,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số cộng $(u_n)$ có $u_1 = 1$ và tổng $100$ số hạng đầu tiên bằng $10000$. Giá trị của $S = \\frac{1}{u_1 u_2} + \\frac{1}{u_2 u_3} + \\dots + \\frac{1}{u_{99} u_{100}}$ là:",
+    "options": [
+      "$\\frac{100}{201}$",
+      "$\\frac{200}{201}$",
+      "$\\frac{198}{199}$",
+      "$\\frac{99}{199}$"
+    ],
+    "answer": "D",
+    "explanation": "Ta có $S_{100} = 50(2\\cdot 1 + 99d) = 10000 \\Rightarrow 2 + 99d = 200 \\Rightarrow d = 2$. Vậy $u_n = 2n - 1$ và $S = \\frac{1}{2}\\left(\\frac{1}{1} - \\frac{1}{199}\\right) = \\frac{99}{199}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.2 BTTL Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101208,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho tam giác đều $ABC$ có cạnh bằng $4$. Nối trung điểm các cạnh của tam giác $ABC$ tạo thành tam giác $A_1B_1C_1$, tương tự thu được các tam giác $A_2B_2C_2, \\dots, A_nB_nC_n, \\dots$. Gọi $P_0, P_1, P_2, \\dots, P_n, \\dots$ là chu vi các tam giác tương ứng. Giá trị của tổng vô hạn $P_0 + P_1 + P_2 + \\dots$ là:",
+    "options": [
+      "6",
+      "8",
+      "24",
+      "18"
+    ],
+    "answer": "C",
+    "explanation": "Ta có $P_0 = 12$ và $P_{n+1} = \\frac{1}{2}P_n$. Tổng cấp số nhân lùi vô hạn là $\\frac{12}{1 - \\frac{1}{2}} = 24$.",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.2 BTTL Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101209,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho cấp số nhân $(u_n)$ có $u_1 = 2$, công bội dương và biểu thức $u_4 + \\frac{1024}{u_7}$ đạt giá trị nhỏ nhất. Tổng $S = u_{11} + u_{12} + \\dots + u_{20}$? (Khoan: $u_4 + \\frac{1024}{u_7} = 2q^3 + \\frac{512}{q^6} = q^3 + q^3 + \\frac{512}{q^6} \\ge 3\\sqrt[3]{512} = 24$, đạt GTNN khi $q^9 = 512 \\Rightarrow q = 2$! Vậy $u_n = 2^n$, tổng $u_{11}+\\dots+u_{20} = 2^{11}(2^{10}-1) = 2048\\cdot 1023 = 2095104$).",
+    "answer": "2095104",
+    "explanation": "Ta có $u_4 + \\frac{1024}{u_7} = 2q^3 + \\frac{512}{q^6} = q^3 + q^3 + \\frac{512}{q^6} \\ge 24$, dấu bằng khi $q^9 = 512 \\Leftrightarrow q = 2$. Khi đó $u_n = 2^n$ và $S = \\sum_{k=11}^{20} 2^k = 2^{11}(2^{10}-1) = 2095104$.",
+    "images": [],
+    "sourceExam": "Chủ đề 7 - 7.2 BTTL Dãy số &amp; Cấp số.pdf"
+  },
+  {
+    "id": 101210,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một số tự nhiên có $4$ chữ số $\\overline{abcd}$ trong đó $a < b < c < d$ là các số tự nhiên liên tiếp. Nếu ta viết các chữ số theo thứ tự ngược lại thì tạo thành số mới lớn hơn số đã cho bao nhiêu đơn vị?",
+    "answer": "3087",
+    "explanation": "Đặt $b = a+1, c = a+2, d = a+3$. Hiệu $\\overline{dcba} - \\overline{abcd} = 1000(d-a) + 100(c-b) + 10(b-c) + (a-d) = 3000 + 100 - 10 - 3 = 3087$.",
+    "images": [],
+    "sourceExam": "Chủ đề 8 - 8.1 Số học.pdf"
+  },
+  {
+    "id": 101211,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tìm số tự nhiên có chữ số tận cùng bằng $5$ biết rằng nếu xóa chữ số tận cùng này ta thu được một số mới nhỏ hơn số ban đầu $2003$ đơn vị.",
+    "answer": "2225",
+    "explanation": "Gọi số mới là $x$, số ban đầu là $10x + 5$. Ta có $(10x + 5) - x = 2003 \\Leftrightarrow 9x = 1998 \\Leftrightarrow x = 222$. Vậy số ban đầu là $2225$.",
+    "images": [],
+    "sourceExam": "Chủ đề 8 - 8.1 Số học.pdf"
+  },
+  {
+    "id": 101212,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Hai số $2^{2003}$ và $5^{2003}$ viết liền nhau tạo thành số $N$. Số các chữ số của $N$ là bao nhiêu?",
+    "answer": "2004",
+    "explanation": "Gọi $a, b$ là số chữ số của $2^{2003}$ và $5^{2003}$. Ta có $10^{a-1} < 2^{2003} < 10^a$ và $10^{b-1} < 5^{2003} < 10^b$. Nhân hai bất đẳng thức: $10^{a+b-2} < 10^{2003} < 10^{a+b} \\Rightarrow a + b - 2 < 2003 < a + b \\Rightarrow a + b = 2004$.",
+    "images": [],
+    "sourceExam": "Chủ đề 8 - 8.1 Số học.pdf"
+  },
+  {
+    "id": 101213,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tìm chữ số tận cùng của $7^{89} - 4^{81}$.",
+    "answer": "3",
+    "explanation": "Ta có $7^{89} = (7^4)^{22}\\cdot 7 \\equiv 7 \\pmod{10}$ và $4^{81} \\equiv 4 \\pmod{10}$. Vậy chữ số tận cùng là $7 - 4 = 3$.",
+    "images": [],
+    "sourceExam": "Chủ đề 8 - 8.1 Số học.pdf"
+  },
+  {
+    "id": 101214,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tìm chữ số tận cùng của $2^{2014} \\cdot 9^{1955}$.",
+    "answer": "6",
+    "explanation": "$2^{2014} = (2^4)^{503}\\cdot 2^2 \\equiv 4 \\pmod{10}$ và $9^{1955} \\equiv 9 \\pmod{10}$. Tích $4\\cdot 9 = 36$ tận cùng bằng $6$.",
+    "images": [],
+    "sourceExam": "Chủ đề 8 - 8.1 Số học.pdf"
+  },
+  {
+    "id": 101215,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tìm hai chữ số tận cùng của $2^{100}$.",
+    "answer": "76",
+    "explanation": "Ta có $2^{20} \\equiv 76 \\pmod{100}$ và $76^k \\equiv 76 \\pmod{100}$. Do đó $2^{100} = (2^{20})^5 \\equiv 76 \\pmod{100}$.",
+    "images": [],
+    "sourceExam": "Chủ đề 8 - 8.1 Số học.pdf"
+  },
+  {
+    "id": 101216,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tìm hai chữ số tận cùng của $14^{101} \\cdot 16^{101}$.",
+    "answer": "24",
+    "explanation": "Ta có $14^{101}\\cdot 16^{101} = 224^{101} \\equiv 24^{101} \\pmod{100}$. Chu kỳ mod 100 của $24^k$: $24^1=24, 24^2 \\equiv 76, 24^3 \\equiv 24$, nên $24^{\\text{lẻ}} \\equiv 24 \\pmod{100}$. Vậy hai chữ số tận cùng là $24$.",
+    "images": [],
+    "sourceExam": "Chủ đề 8 - 8.1 Số học.pdf"
+  },
+  {
+    "id": 101217,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tìm ba chữ số tận cùng của $1\\cdot 2\\cdot 3\\cdot \\dots \\cdot 11$.",
+    "answer": "800",
+    "explanation": "Ta có $11! = 39916800$, nên ba chữ số tận cùng là $800$.",
+    "images": [],
+    "sourceExam": "Chủ đề 8 - 8.1 Số học.pdf"
   }
 ]
