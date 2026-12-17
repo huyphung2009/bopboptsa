@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 230" width="280" height="230">
+  <rect width="280" height="230" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.6" fill="none">
+    <!-- Top triangle A'B'C' -->
+    <polygon points="70,45 120,75 210,35"/>
+    <!-- Bottom triangle ABC -->
+    <line x1="70" y1="165" x2="120" y2="195"/>
+    <line x1="120" y1="195" x2="210" y2="155"/>
+    <line x1="70" y1="165" x2="210" y2="155" stroke-dasharray="4,4"/>
+    <!-- Vertical edges -->
+    <line x1="70" y1="45" x2="70" y2="165"/>
+    <line x1="120" y1="75" x2="120" y2="195"/>
+    <line x1="210" y1="35" x2="210" y2="155"/>
+    <!-- Section A'MN -->
+    <line x1="70" y1="45" x2="165" y2="175" stroke="#dc2626" stroke-dasharray="4,3"/>
+    <line x1="165" y1="175" x2="210" y2="95" stroke="#dc2626"/>
+    <line x1="70" y1="45" x2="210" y2="95" stroke="#dc2626" stroke-dasharray="4,3"/>
+  </g>
+  <g fill="#dc2626">
+    <circle cx="165" cy="175" r="3"/>
+    <circle cx="210" cy="95" r="3"/>
+  </g>
+  <g font-family="Times New Roman, serif" font-size="15" font-style="italic" fill="#0f172a">
+    <text x="54" y="42">A'</text>
+    <text x="116" y="92">B'</text>
+    <text x="215" y="36">C'</text>
+    <text x="54" y="172">A</text>
+    <text x="116" y="212">B</text>
+    <text x="216" y="160">C</text>
+    <text x="168" y="190">M</text>
+    <text x="217" y="98">N</text>
+  </g>
+</svg>
