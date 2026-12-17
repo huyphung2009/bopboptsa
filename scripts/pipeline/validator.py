@@ -105,15 +105,19 @@ def validate_question(q: dict[str, Any]) -> list[str]:
             errors.append("broken_math_font")
             break
 
-    section = (q.get("subject") or q.get("section") or "").upper().strip()
+    section = (q.get("section") or q.get("subject") or "").upper().strip()
     passage_str = (q.get("passage") or q.get("passage_text") or q.get("group_content") or "").strip()
     pre_imgs = ([q["image"]] if q.get("image") else []) + ([q["image_url"]] if q.get("image_url") else []) + (q.get("images") or [])
     if section == "DOC_HIEU":
         if len(passage_str) < 150:
             errors.append("doc_hieu_missing_or_short_passage")
+        if not (q.get("passage_id") or "").strip():
+            errors.append("missing_passage_id")
     elif section == "KHOA_HOC":
         if len(passage_str) < 100 and not pre_imgs:
             errors.append("khoa_hoc_missing_passage_and_image")
+        if not (q.get("passage_id") or "").strip():
+            errors.append("missing_passage_id")
     elif section == "TOAN":
         if NON_MATH_READING_RE.search(stem) or NON_MATH_SCIENCE_RE.search(stem) or not MATH_SIGNAL_RE.search(stem):
             errors.append("non_math_in_toan")
@@ -182,6 +186,10 @@ def validate_question(q: dict[str, Any]) -> list[str]:
     if q.get("image_url"):
         imgs.append(q["image_url"])
     imgs.extend(q.get("images") or [])
+
+    imgs_list = [im for im in (q.get("images") or []) if isinstance(im, str)]
+    if len(imgs_list) != len(set(imgs_list)):
+        errors.append("duplicate_image_in_question")
 
     if section == "TOAN" and imgs and not TOAN_FIG_KW_RE.search(stem):
         errors.append("unneeded_toan_image_without_keyword")

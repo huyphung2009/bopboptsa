@@ -467,7 +467,7 @@ export function importQuestionsToBank(
     );
     const topic = classifyTopic(section, prompt, raw.topic ? String(raw.topic) : undefined);
 
-    let group_id = raw.group_id ? String(raw.group_id) : undefined;
+    let group_id = raw.passage_id ? String(raw.passage_id) : raw.group_id ? String(raw.group_id) : undefined;
     let group_title = raw.group_title ? String(raw.group_title) : undefined;
     let group_content = typeof raw.group_content === 'string' ? raw.group_content : typeof raw.passage === 'string' ? raw.passage : undefined;
     let group_images = Array.isArray(raw.group_images) ? (raw.group_images as string[]) : undefined;
@@ -810,35 +810,54 @@ export function generateMatrixExam(
   const pickClusteredSection = (section: 'DOC_HIEU' | 'KHOA_HOC', targetCount: number) => {
     const pool = bank.filter((q) => q.section === section && !usedIds.has(q.id));
     const clusters = new Map<string, TsaBankQuestion[]>();
-    const singles: TsaBankQuestion[] = [];
 
     for (const q of pool) {
-      if (q.group_id) {
-        const list = clusters.get(q.group_id) || [];
-        list.push(q);
-        clusters.set(q.group_id, list);
-      } else {
-        singles.push(q);
-      }
+      const gid = q.group_id || `single-${q.id}`;
+      const list = clusters.get(gid) || [];
+      list.push(q);
+      clusters.set(gid, list);
     }
 
+    // Keep original question order within each cluster
+    const allClusters = Array.from(clusters.values()).map((grp) =>
+      [...grp].sort((a, b) => a.id - b.id)
+    );
+
+    const minPreferred = section === 'DOC_HIEU' ? 6 : 4;
+    const maxPreferred = section === 'DOC_HIEU' ? 10 : 7;
+
+    const preferred = shuffleArray(
+      allClusters.filter((g) => g.length >= minPreferred && g.length <= maxPreferred)
+    );
+    const medium = shuffleArray(
+      allClusters.filter((g) => g.length >= 3 && (g.length < minPreferred || g.length > maxPreferred))
+    );
+    const stubs = shuffleArray(allClusters.filter((g) => g.length < 3));
+
     let count = 0;
-    for (const [, groupQs] of shuffleArray(Array.from(clusters.entries()))) {
-      if (count >= targetCount) break;
-      if (count + groupQs.length <= targetCount + 2) {
-        for (const q of groupQs) {
-          if (count >= targetCount) break;
-          usedIds.add(q.id);
-          selected.push(q);
-          count++;
-        }
+    const takeCluster = (groupQs: TsaBankQuestion[], allowExceed: boolean) => {
+      if (count >= targetCount) return;
+      if (!allowExceed && count + groupQs.length > targetCount + 2) return;
+      for (const q of groupQs) {
+        if (count >= targetCount) break;
+        usedIds.add(q.id);
+        selected.push(q);
+        count++;
+      }
+    };
+
+    for (const grp of preferred) takeCluster(grp, false);
+    if (count < targetCount) {
+      for (const grp of medium) takeCluster(grp, false);
+    }
+    if (count < targetCount) {
+      for (const grp of [...preferred, ...medium]) {
+        if (grp.some((q) => usedIds.has(q.id))) continue;
+        takeCluster(grp, true);
       }
     }
-    for (const q of shuffleArray(singles)) {
-      if (count >= targetCount) break;
-      usedIds.add(q.id);
-      selected.push(q);
-      count++;
+    if (count < targetCount) {
+      for (const grp of stubs) takeCluster(grp, true);
     }
     if (count < targetCount) {
       notes.push(`Kho ${section} hiện có ${count}/${targetCount} câu.`);
