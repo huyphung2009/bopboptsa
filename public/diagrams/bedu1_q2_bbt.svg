@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" width="480" height="200">
+  <rect width="480" height="200" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <rect x="20" y="15" width="440" height="170"/>
+    <line x1="20" y1="50" x2="460" y2="50"/>
+    <line x1="20" y1="85" x2="460" y2="85"/>
+    <line x1="75" y1="15" x2="75" y2="185"/>
+    <!-- Vertical asymptote double line at x=0 -->
+    <line x1="265" y1="50" x2="265" y2="185"/>
+    <line x1="270" y1="50" x2="270" y2="185"/>
+  </g>
+  <g font-family="Times New Roman, serif" font-size="16" fill="#0f172a" text-anchor="middle">
+    <!-- Row headers -->
+    <text x="47" y="38" font-style="italic">x</text>
+    <text x="47" y="73" font-style="italic">y'</text>
+    <text x="47" y="138" font-style="italic">y</text>
+    <!-- x values -->
+    <text x="102" y="38">−∞</text>
+    <text x="182" y="38">−1</text>
+    <text x="267" y="38">0</text>
+    <text x="352" y="38">1</text>
+    <text x="435" y="38">+∞</text>
+    <!-- y' signs -->
+    <text x="142" y="73">+</text>
+    <text x="182" y="73">0</text>
+    <text x="225" y="73">−</text>
+    <text x="310" y="73">−</text>
+    <text x="352" y="73">0</text>
+    <text x="395" y="73">+</text>
+    <!-- y values -->
+    <text x="102" y="175">−∞</text>
+    <text x="245" y="175">−∞</text>
+    <text x="292" y="105">+∞</text>
+    <text x="435" y="105">+∞</text>
+  </g>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <g stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr)">
+    <line x1="115" y1="162" x2="172" y2="108"/>
+    <line x1="192" y1="108" x2="238" y2="158"/>
+    <line x1="296" y1="112" x2="342" y2="162"/>
+    <line x1="362" y1="162" x2="422" y2="112"/>
+  </g>
+</svg>
