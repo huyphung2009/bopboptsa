@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 370" width="600" height="370" font-family="Arial, sans-serif">
+  <rect width="600" height="370" fill="#ffffff"/>
+  <text x="300" y="22" font-size="13" font-weight="bold" text-anchor="middle" fill="#1e293b">Hình 1: Tỉ lệ E. coli bị tiêu diệt theo thời gian ủ với từng loại kháng sinh</text>
+  <rect x="85" y="42" width="470" height="245" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="85" y1="238" x2="555" y2="238"/><line x1="85" y1="189" x2="555" y2="189"/>
+    <line x1="85" y1="140" x2="555" y2="140"/><line x1="85" y1="91" x2="555" y2="91"/>
+    <line x1="163" y1="42" x2="163" y2="287"/><line x1="242" y1="42" x2="242" y2="287"/>
+    <line x1="320" y1="42" x2="320" y2="287"/><line x1="398" y1="42" x2="398" y2="287"/>
+    <line x1="477" y1="42" x2="477" y2="287"/>
+  </g>
+  <g font-size="11" text-anchor="end" fill="#334155">
+    <text x="77" y="291">0</text><text x="77" y="242">20</text><text x="77" y="193">40</text>
+    <text x="77" y="144">60</text><text x="77" y="95">80</text><text x="77" y="46">100</text>
+  </g>
+  <text x="26" y="165" font-size="12" font-weight="bold" text-anchor="middle" transform="rotate(-90 26 165)" fill="#1e293b">Tỉ lệ vi khuẩn bị tiêu diệt (%)</text>
+  <g font-size="11" text-anchor="middle" fill="#334155">
+    <text x="85" y="305">0</text><text x="163" y="305">2</text><text x="242" y="305">4</text>
+    <text x="320" y="305">6</text><text x="398" y="305">8</text><text x="477" y="305">10</text><text x="555" y="305">12</text>
+    <text x="320" y="325" font-size="12" font-weight="bold">Thời gian (giờ)</text>
+  </g>
+  <!-- Ampicillin (peaks ~82% at 6h) -->
+  <polyline fill="none" stroke="#1d4ed8" stroke-width="2.2" points="85,287 124,250 163,189 242,108 320,86 398,108 477,157 555,215"/>
+  <!-- Erythromycin (peaks ~87% at 4h) -->
+  <polyline fill="none" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3" points="85,287 124,225 163,140 242,74 320,84 398,128 477,180 555,235"/>
+  <!-- Penicillin (peaks ~78% at 6h) -->
+  <polyline fill="none" stroke="#15803d" stroke-width="2.2" stroke-dasharray="2,2" points="85,287 124,262 163,210 242,132 320,96 398,118 477,165 555,220"/>
+  <!-- Streptomycin (peaks ~95% at 6h) -->
+  <polyline fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="8,2,2,2" points="85,287 124,230 163,145 242,70 320,54 398,74 477,118 555,175"/>
+  <!-- Legend -->
+  <rect x="85" y="335" width="470" height="28" fill="#f8fafc" stroke="#cbd5e1" rx="4"/>
+  <line x1="98" y1="349" x2="120" y2="349" stroke="#1d4ed8" stroke-width="2.2"/><text x="125" y="353" font-size="11" fill="#1e293b">Ampicillin</text>
+  <line x1="200" y1="349" x2="222" y2="349" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3"/><text x="227" y="353" font-size="11" fill="#1e293b">Erythromycin</text>
+  <line x1="322" y1="349" x2="344" y2="349" stroke="#15803d" stroke-width="2.2" stroke-dasharray="2,2"/><text x="349" y="353" font-size="11" fill="#1e293b">Penicillin</text>
+  <line x1="425" y1="349" x2="447" y2="349" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="8,2,2,2"/><text x="452" y="353" font-size="11" fill="#1e293b">Streptomycin</text>
+</svg>
