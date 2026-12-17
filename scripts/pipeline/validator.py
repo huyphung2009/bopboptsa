@@ -36,7 +36,7 @@ NON_MATH_READING_RE = re.compile(
     re.IGNORECASE,
 )
 NON_MATH_SCIENCE_RE = re.compile(
-    r"(?:dung\s+dịch|bão\s+hòa|chất\s+tan|hòa\s+tan|\bNaCl\b|muối\s+ăn|phản\s+ứng|nguyên\s+tử|phân\s+tử|tế\s+bào|điện\s+trở|enzim|quang\s+hợp|khí\s+hậu|sinh\s+vật|\bđất\b|\bGPT-4\b)",
+    r"(?:dung\s+dịch|bão\s+hòa|chất\s+tan|hòa\s+tan|\bNaCl\b|muối\s+ăn|phản\s+ứng|nguyên\s+tử|phân\s+tử|tế\s+bào|điện\s+trở|enzim|quang\s+hợp|khí\s+hậu|sinh\s+vật|\bGPT-4\b)",
     re.IGNORECASE,
 )
 MATH_SIGNAL_RE = re.compile(
@@ -193,9 +193,10 @@ def validate_question(q: dict[str, Any]) -> list[str]:
     if len(imgs_list) != len(set(imgs_list)):
         errors.append("duplicate_image_in_question")
 
+    has_stem_table = ("|" in stem and "---" in stem)
     if section == "TOAN" and imgs and not TOAN_FIG_KW_RE.search(stem):
         errors.append("unneeded_toan_image_without_keyword")
-    if section == "TOAN" and TOAN_FIG_KW_RE.search(stem) and not imgs:
+    if section == "TOAN" and TOAN_FIG_KW_RE.search(stem) and not imgs and not has_stem_table:
         errors.append("toan_missing_required_svg_diagram")
 
     for im in imgs:

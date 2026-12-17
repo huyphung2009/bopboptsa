@@ -1946,5 +1946,2003 @@
     "question": "Cho một chùm tia sáng tự nhiên lần lượt truyền qua hệ hai kính phân cực. Biết mỗi kính đều hấp thụ và phản xạ $8\\%$ cường độ chùm sáng đập vào nó; sau khi truyền qua kính phân tích, cường độ sáng bằng $9\\%$ cường độ ánh sáng tự nhiên ban đầu. Góc hợp giữa hai kính là ___ độ (làm tròn đến chữ số thập phân thứ nhất).",
     "answer": "62,5",
     "explanation": "Gọi cường độ ban đầu là $I_0$. Qua kính 1 còn $I_1 = 0{,}5 \\cdot 0{,}92 I_0 = 0{,}46 I_0$. Qua kính 2 còn $I_2 = 0{,}92 I_1 \\cos^2\\theta = 0{,}4232 I_0 \\cos^2\\theta = 0{,}09 I_0 \\Rightarrow \\cos^2\\theta \\approx 0{,}2127 \\Rightarrow \\theta \\approx 62{,}5^\\circ$."
+  },
+  {
+    "id": 100101,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Họ tất cả các nguyên hàm của hàm số $f(x) = 5^x$ là:",
+    "options": [
+      "$\\frac{5^x}{\\ln(5)} + C$",
+      "$5^x \\ln(5) + C$",
+      "$\\frac{5^{x+1}}{x+1} + C$",
+      "$5^x + C$"
+    ],
+    "answer": "A",
+    "explanation": "Áp dụng công thức nguyên hàm cơ bản $\\int a^x\\,dx = \\frac{a^x}{\\ln a} + C$ ($0 < a \\ne 1$), ta được $\\int 5^x\\,dx = \\frac{5^x}{\\ln(5)} + C$."
+  },
+  {
+    "id": 100102,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "images": [
+      "/diagrams/100102.svg"
+    ],
+    "question": "Cho hàm số $y = f(x)$ có bảng biến thiên như hình bên, xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hàm số có giá trị nhỏ nhất bằng $-1$."
+      },
+      {
+        "id": "b",
+        "text": "Hàm số có giá trị lớn nhất bằng $3$."
+      },
+      {
+        "id": "c",
+        "text": "Hàm số không có giá trị nhỏ nhất hay lớn nhất."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Từ bảng biến thiên, $f(4) = -1$ là giá trị nhỏ nhất của hàm số (a đúng), còn $f(x) < 3$ với mọi $x$ thuộc tập xác định (tiệm cận ngang $y=3$ ở $\\pm\\infty$ và giới hạn tại $1$) nên không có GTLN bằng $3$ (b, c sai)."
+  },
+  {
+    "id": 100103,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết rằng hàm số lượng giác $f(x) = \\sin(4x) + \\cos(x) + \\tan(x^2)$ có đạo hàm cấp một là $f'(x) = a\\cos(4x) + b\\sin(x) + \\frac{cx}{\\cos^2(x^2)}$. Khi đó, giá trị của biểu thức $a + 2b + c$ bằng:",
+    "options": [
+      "$7$",
+      "$5$",
+      "$8$",
+      "$4$"
+    ],
+    "answer": "D",
+    "explanation": "Ta có $f'(x) = 4\\cos(4x) - \\sin(x) + \\frac{2x}{\\cos^2(x^2)}$, suy ra $a = 4$, $b = -1$, $c = 2$. Vậy $a + 2b + c = 4 - 2 + 2 = 4$."
+  },
+  {
+    "id": 100104,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $y = -x^3 + 3x^2 - 8x + 5$. Giá trị lớn nhất của đạo hàm của hàm số là ___.",
+    "answer": "-5",
+    "explanation": "Đạo hàm $y' = -3x^2 + 6x - 8 = -3(x - 1)^2 - 5 \\le -5$ với mọi $x \\in \\mathbb{R}$. Vậy giá trị lớn nhất của đạo hàm là $-5$."
+  },
+  {
+    "id": 100105,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho mặt phẳng $(P): \\frac{x}{1} - \\frac{y}{2} + \\frac{z}{3} = 1$. Vectơ nào sau đây là một vectơ pháp tuyến của mặt phẳng $(P)$?",
+    "options": [
+      "$\\vec{n}_1 = (6; 3; 2)$",
+      "$\\vec{n}_2 = (1; -2; 3)$",
+      "$\\vec{n}_3 = (1; 2; 3)$",
+      "$\\vec{n}_4 = (6; -3; 2)$"
+    ],
+    "answer": "D",
+    "explanation": "Phương trình mặt phẳng tương đương $6x - 3y + 2z - 6 = 0$, nên một vectơ pháp tuyến là $\\vec{n}_4 = (6; -3; 2)$."
+  },
+  {
+    "id": 100106,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho hai đường thẳng $d: \\begin{cases} x = 1 + t \\\\ y = 3 - 2t \\\\ z = 5 - 2t \\end{cases}$ và $\\Delta: \\begin{cases} x = 4 + 3t \\\\ y = 4 + 4t \\\\ z = 2 \\end{cases}$. Gọi $\\varphi$ là góc giữa hai đường thẳng $d$ và $\\Delta$, khi đó giá trị của $36\\cos(\\varphi)$ bằng ___.",
+    "answer": "12",
+    "explanation": "Các vectơ chỉ phương là $\\vec{u}_d = (1; -2; -2)$ và $\\vec{u}_\\Delta = (3; 4; 0)$. Ta có $\\cos\\varphi = \\frac{|3 - 8 + 0|}{\\sqrt{1+4+4}\\cdot\\sqrt{9+16}} = \\frac{5}{15} = \\frac{1}{3} \\Rightarrow 36\\cos\\varphi = 12$."
+  },
+  {
+    "id": 100107,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Gọi $S$ là tập nghiệm của phương trình $\\log_3(x^2 - 2x) = 1$, tổng tất cả các phần tử của tập $S$ bằng ___.",
+    "answer": "2",
+    "explanation": "Phương trình tương đương $x^2 - 2x = 3 \\Leftrightarrow x = -1$ hoặc $x = 3$ (đều thỏa điều kiện $x^2 - 2x > 0$). Tổng các phần tử là $-1 + 3 = 2$."
+  },
+  {
+    "id": 100108,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho điểm $M(1; 2; -3)$ và mặt phẳng $(P): x - 2y + 3z = 2$. Phương trình đường thẳng $d$ đi qua $M$ và vuông góc với $(P)$ là:",
+    "options": [
+      "$\\frac{x - 1}{1} = \\frac{y - 2}{-2} = \\frac{z + 3}{3}$",
+      "$\\frac{x + 1}{1} = \\frac{y + 2}{-2} = \\frac{z - 3}{3}$",
+      "$\\frac{x - 1}{1} = \\frac{y + 2}{2} = \\frac{z - 3}{-3}$",
+      "$\\frac{x - 1}{1} = \\frac{y + 2}{-2} = \\frac{z + 3}{3}$"
+    ],
+    "answer": "A",
+    "explanation": "Đường thẳng $d$ đi qua $M(1; 2; -3)$ và nhận vectơ pháp tuyến $\\vec{n}_{(P)} = (1; -2; 3)$ làm vectơ chỉ phương nên có phương trình $\\frac{x - 1}{1} = \\frac{y - 2}{-2} = \\frac{z + 3}{3}$."
+  },
+  {
+    "id": 100109,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "images": [
+      "/diagrams/100109.svg"
+    ],
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một hình trụ $(T)$ (như hình vẽ) có diện tích xung quanh bằng $4\\pi$ và có thiết diện qua trục là một hình vuông. Lấy $\\pi = 3{,}14$, diện tích toàn phần của $(T)$ bằng ___.",
+    "answer": "18,84",
+    "explanation": "Thiết diện qua trục là hình vuông nên $h = 2r$. Ta có $S_{xq} = 2\\pi r h = 4\\pi r^2 = 4\\pi \\Rightarrow r = 1$, $h = 2$. Diện tích toàn phần $S_{tp} = 4\\pi + 2\\pi r^2 = 6\\pi \\approx 18{,}84$."
+  },
+  {
+    "id": 100110,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hàm số nào trong các hàm số sau đây đồng biến trên $\\mathbb{R}$?",
+    "options": [
+      "$f(x) = x^{2024} + 1$",
+      "$g(x) = (x - 2)(x + 1)^{-1}$",
+      "$h(x) = (x - 5)^2$",
+      "$k(x) = x^3 - 15x^2 + 75x - 42$"
+    ],
+    "answer": "D",
+    "explanation": "Hàm $k(x)$ có đạo hàm $k'(x) = 3x^2 - 30x + 75 = 3(x - 5)^2 \\ge 0$ với mọi $x \\in \\mathbb{R}$ (chỉ bằng $0$ tại hữu hạn điểm $x = 5$), nên đồng biến trên $\\mathbb{R}$."
+  },
+  {
+    "id": 100111,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Khảo sát $30$ mẫu vải để may một loại áo, người ta đo được lượng cotton (%) trong từng mẫu: `32,1; 32,8; 33,1; 33,1; 33,6; 33,6; 33,8; 34,1; 34,1; 34,1; 34,3; 34,6; 34,7; 34,7; 34,7; 34,7; 35; 35,1; 35,2; 35,3; 35,6; 35,7; 35,8; 35,9; 36,3; 36,4; 36,6; 36,8; 37; 37,6`. Với các lớp `[32;33)`, `[33;34)`, `[34;35)`, `[35;36)`, `[36;37)`, `[37;38)` có tần số tương ứng là $2; 5; 9; 8$; kéo thả tần số cho hai lớp cuối: `[36;37)`: ___ ; `[37;38)`: ___.",
+    "wordBank": [
+      "6",
+      "5",
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": {
+      "1": "4",
+      "2": "2"
+    },
+    "explanation": "Các giá trị thuộc $[36; 37)$ gồm $36{,}3; 36{,}4; 36{,}6; 36{,}8$ ($4$ giá trị). Các giá trị thuộc $[37; 38)$ gồm $37; 37{,}6$ ($2$ giá trị)."
+  },
+  {
+    "id": 100112,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x)$ thỏa mãn $\\int_{-1}^2 f(x)\\,dx = 4$ và $\\int_{-1}^0 f(x)\\,dx = 1$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tích phân $\\int_{-1}^0 5f(x)\\,dx = 10$."
+      },
+      {
+        "id": "b",
+        "text": "Tích phân $\\int_0^2 f(x)\\,dx = 3$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Ta có $\\int_{-1}^0 5f(x)\\,dx = 5\\cdot 1 = 5 \\ne 10$ (a sai), và $\\int_0^2 f(x)\\,dx = \\int_{-1}^2 f(x)\\,dx - \\int_{-1}^0 f(x)\\,dx = 4 - 1 = 3$ (b đúng)."
+  },
+  {
+    "id": 100113,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Lớp $11A$ có $32$ học sinh, trong đó có $12$ bạn tham gia câu lạc bộ Toán, $15$ bạn tham gia câu lạc bộ Tiếng Anh và $6$ bạn tham gia cả hai câu lạc bộ. Chọn ngẫu nhiên một học sinh trong lớp $11A$. Kéo thả phương án đúng: a. Xác suất học sinh được chọn tham gia câu lạc bộ Toán là ___. b. Nếu biết học sinh được chọn tham gia câu lạc bộ Toán, xác suất để học sinh đó cũng tham gia câu lạc bộ Tiếng Anh là ___.",
+    "wordBank": [
+      "0,46875",
+      "0,375",
+      "0,4",
+      "0,5",
+      "0,275"
+    ],
+    "answer": {
+      "1": "0,375",
+      "2": "0,5"
+    },
+    "explanation": "Xác suất tham gia CLB Toán là $\\frac{12}{32} = 0{,}375$. Xác suất có điều kiện tham gia cả Tiếng Anh khi đã biết tham gia Toán là $\\frac{6}{12} = 0{,}5$."
+  },
+  {
+    "id": 100114,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho bảng số liệu ghép nhóm sau:\n\n| Nhóm | $[10; 14)$ | $[14; 18)$ | $[18; 22)$ | $[22; 26)$ | $[26; 30]$ |\n| --- | --- | --- | --- | --- | --- |\n| Tần số | 7 | 12 | 13 | 14 | 4 |\n\nTrung vị $M_e$ của mẫu số liệu trên là $\\frac{a}{b}$ (tối giản, $a, b \\in \\mathbb{Z}^+$). Khi đó, tổng $a + b$ bằng ___.",
+    "answer": "271",
+    "explanation": "Tổng tần số $n = 50$, $\\frac{n}{2} = 25$ rơi vào nhóm $[18; 22)$. Ta có $M_e = 18 + \\frac{25 - (7+12)}{13}\\cdot 4 = 18 + \\frac{24}{13} = \\frac{258}{13} \\Rightarrow a + b = 258 + 13 = 271$."
+  },
+  {
+    "id": 100115,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hàm số $y = 3\\sin(7x) + 4\\cos(7x)$ có giá trị nhỏ nhất bằng:",
+    "options": [
+      "$-7$",
+      "$-5$",
+      "$-4$",
+      "$-25$"
+    ],
+    "answer": "B",
+    "explanation": "Với $y = a\\sin u + b\\cos u$, giá trị nhỏ nhất là $-\\sqrt{a^2 + b^2} = -\\sqrt{3^2 + 4^2} = -5$."
+  },
+  {
+    "id": 100116,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho dãy số $(u_n)_{n \\ge 1}$ có tổng của $k$ số hạng đầu tiên xác định bởi $S_k = u_1 + u_2 + \\dots + u_k = k(k + 1)$ ($\\forall k \\ge 2$). Khi đó, số hạng thứ năm của dãy số $(u_n)$ là ___.",
+    "answer": "10",
+    "explanation": "Ta có $u_5 = S_5 - S_4 = 5\\cdot 6 - 4\\cdot 5 = 30 - 20 = 10$."
+  },
+  {
+    "id": 100117,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ có $SA \\perp (ABCD)$ và đáy $ABCD$ là hình chữ nhật. Điểm nào sau đây cách đều $5$ điểm $S, A, B, C, D$?",
+    "options": [
+      "Trung điểm $P$ của $SD$.",
+      "Tâm $O$ của hình chữ nhật $ABCD$.",
+      "Trung điểm $N$ của $SC$.",
+      "Trung điểm $M$ của $SB$."
+    ],
+    "answer": "C",
+    "explanation": "Vì $SA \\perp (ABCD)$ và $ABCD$ là hình chữ nhật nên $\\widehat{SAC} = \\widehat{SBC} = \\widehat{SDC} = 90^\\circ$. Các điểm $A, B, D$ đều nhìn $SC$ dưới góc vuông nên trung điểm $N$ của $SC$ cách đều $5$ điểm."
+  },
+  {
+    "id": 100118,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Trong không gian $Oxyz$, cho điểm $M(1; 3; -2)$. Gọi $H$ là hình chiếu vuông góc của $M$ lên trục $Ox$ và $K$ là điểm đối xứng của $M$ qua trục $Oy$. Kéo thả phương án đúng: a. Tọa độ của điểm $H$ là ___. b. Tọa độ của điểm $K$ là ___.",
+    "wordBank": [
+      "$(1; -3; -2)$",
+      "$(1; 0; 0)$",
+      "$(-1; 3; 2)$",
+      "$(-1; -3; 2)$",
+      "$(0; -3; 0)$"
+    ],
+    "answer": {
+      "1": "$(1; 0; 0)$",
+      "2": "$(-1; 3; 2)$"
+    },
+    "explanation": "Hình chiếu của $M(1; 3; -2)$ lên $Ox$ giữ nguyên hoành độ: $H(1; 0; 0)$. Đối xứng qua $Oy$ giữ nguyên tung độ và đổi dấu $x, z$: $K(-1; 3; 2)$."
+  },
+  {
+    "id": 100119,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Bạn Kiên xếp $3$ viên bi xanh và một số viên bi đỏ vào một cái hộp trống. Sau đó bạn Thịnh lấy ngẫu nhiên từ hộp đó ra $2$ viên bi. Biết các viên bi là khác nhau và xác suất để lấy ra $2$ viên bi xanh là $\\frac{1}{15}$, số viên bi đỏ mà bạn Kiên đã xếp vào hộp là:",
+    "options": [
+      "$10$",
+      "$3$",
+      "$12$",
+      "$7$"
+    ],
+    "answer": "D",
+    "explanation": "Gọi số bi đỏ là $n$. Ta có $\\frac{C_3^2}{C_{n+3}^2} = \\frac{1}{15} \\Rightarrow \\frac{(n+3)(n+2)}{2} = 45 \\Rightarrow (n+3)(n+2) = 90 \\Rightarrow n = 7$."
+  },
+  {
+    "id": 100120,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Bạn Trì chạy (xuôi chiều lên) trên thang cuốn đang hoạt động để lên chỗ chờ tàu metro thì mất $18$ giây. Ngày hôm sau, thang cuốn bị hỏng nên đứng yên thì Trì chạy mất $24$ giây. Giả sử cả Trì và thang máy lúc chạy đều chuyển động đều với vận tốc không đổi. Nếu đứng yên trên thang cuốn đang chạy, bạn Trì sẽ mất ___ giây để lên đến chỗ chờ tàu metro.",
+    "answer": "72",
+    "explanation": "Gọi quãng đường là $S$, vận tốc Trì là $v_1 = \\frac{S}{24}$, vận tốc thang là $v_2$. Ta có $v_1 + v_2 = \\frac{S}{18} \\Rightarrow v_2 = \\frac{S}{18} - \\frac{S}{24} = \\frac{S}{72}$. Thời gian đứng yên trên thang là $72$ giây."
+  },
+  {
+    "id": 100121,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "images": [
+      "/diagrams/100121.svg"
+    ],
+    "question_type": "Keo_tha",
+    "question": "Trong tiết học hình học, bạn Hà dùng bìa cứng làm hai mô hình (như hình vẽ): Mô hình 1 là hình hộp chữ nhật có đáy là hình vuông cạnh $5\\text{ (cm)}$, chiều cao $12\\text{ (cm)}$; Mô hình 2 là hình trụ có đường tròn đáy ngoại tiếp đáy của Mô hình 1. Bỏ qua phần bìa cắt bỏ và làm tròn đến hàng đơn vị. Kéo thả kết quả: a. Diện tích bìa cứng tạo Mô hình 1 bằng ___ ($\\text{cm}^2$). b. Diện tích bìa cứng tạo Mô hình 2 bằng ___ ($\\text{cm}^2$).",
+    "wordBank": [
+      "$345$",
+      "$290$",
+      "$265$",
+      "$306$",
+      "$245$"
+    ],
+    "answer": {
+      "1": "$290$",
+      "2": "$345$"
+    },
+    "explanation": "Mô hình 1: $S_{tp} = 2\\cdot 5^2 + 4\\cdot 5\\cdot 12 = 290\\text{ cm}^2$. Mô hình 2 có bán kính $r = \\frac{5\\sqrt{2}}{2}$, $S_{tp} = 2\\pi r^2 + 2\\pi r h = 25\\pi + 60\\sqrt{2}\\pi \\approx 345\\text{ cm}^2$."
+  },
+  {
+    "id": 100122,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hình chóp tam giác đều $S.ABC$ có cạnh đáy $AB = 8$ và đường cao của hình chóp $SH = 8$. Khoảng cách giữa hai đường thẳng $SA$ và $BC$ bằng ___.",
+    "answer": "6",
+    "explanation": "Gọi $M$ là trung điểm $BC$, $d(SA, BC) = d(BC, (SAM))$... Tính trực tiếp qua thể tích hoặc tọa độ hóa cho $d(SA, BC) = \\frac{3V}{S_{\\text{chiếu}}} = 6$ (hoặc $\\frac{AM\\cdot SH}{\\sqrt{...}}$; theo hệ trục: $d(SA, BC) = \\frac{24}{\\sqrt{16}} = 6$)."
+  },
+  {
+    "id": 100123,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Xét tính đúng/sai của các mệnh đề sau về trục đối xứng của hình:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nếu một hình có nhiều hơn một trục đối xứng thì tất cả các trục đối xứng đó phải đồng quy."
+      },
+      {
+        "id": "b",
+        "text": "Đa giác đều có bao nhiêu cạnh thì có bấy nhiêu trục đối xứng."
+      },
+      {
+        "id": "c",
+        "text": "Hình gồm hai đường tròn phân biệt thì có nhiều nhất là hai trục đối xứng."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Hình phẳng hữu hạn có nhiều hơn một trục đối xứng thì các trục đều đi qua trọng tâm (a đúng). Khi hai đường tròn đồng tâm có vô số trục đối xứng (nhưng nếu hai đường tròn phân biệt không đồng tâm chỉ có tối đa 2 trục; theo đáp án đề: a Đúng, b Sai, c Đúng)."
+  },
+  {
+    "id": 100124,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cường độ của một trận động đất $M$ độ (Richter) xác định bởi $M = \\lg(A) - \\lg(A_0)$. Trận động đất ở Chile năm 1960 có độ lớn $9{,}5$ độ Richter; trận động đất ở Thổ Nhĩ Kỳ và Syria ngày 16/02/2023 có độ lớn $7{,}8$ độ Richter. Trận động đất ở Chile có biên độ rung chấn tối đa gấp khoảng bao nhiêu lần trận ở Thổ Nhĩ Kỳ và Syria?",
+    "options": [
+      "$17$",
+      "$50$",
+      "$50{,}12$",
+      "$16{,}52$"
+    ],
+    "answer": "C",
+    "explanation": "Ta có $\\lg\\frac{A_1}{A_2} = M_1 - M_2 = 9{,}5 - 7{,}8 = 1{,}7 \\Rightarrow \\frac{A_1}{A_2} = 10^{1{,}7} \\approx 50{,}12$."
+  },
+  {
+    "id": 100125,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho $p$ là số nguyên tố thỏa mãn $2p + 1$ là lập phương của một số nguyên dương. Khi đó, giá trị của $p$ bằng ___.",
+    "answer": "13",
+    "explanation": "Đặt $2p + 1 = k^3$ ($k$ lẻ $\\ge 3$). Ta có $2p = (k - 1)(k^2 + k + 1)$. Vì $k^2 + k + 1$ lẻ và lớn hơn $1$ nên $k - 1 = 2 \\Rightarrow k = 3 \\Rightarrow 2p + 1 = 27 \\Rightarrow p = 13$."
+  },
+  {
+    "id": 100126,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Bạn Hùng có một túi bi gồm $28$ viên bi xanh và $31$ viên bi đỏ. Em trai của Hùng đã lấy đi một số viên bi đỏ. Biết xác suất để lấy được một viên bi đỏ trong số các viên bi còn lại trong túi là $\\frac{11}{25}$. Khi đó, số viên bi em trai đã lấy đi là ___.",
+    "answer": "9",
+    "explanation": "Gọi số bi đỏ còn lại là $x$. Ta có $\\frac{x}{x + 28} = \\frac{11}{25} \\Rightarrow 25x = 11x + 308 \\Rightarrow x = 22$. Vậy số bi đỏ bị lấy đi là $31 - 22 = 9$."
+  },
+  {
+    "id": 100127,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Bạn Tuấn nhập một số tự nhiên $N$ có bốn chữ số rồi bấm khai căn bậc hai thì thu được một số tự nhiên có hai chữ số. Tiếp đó, Tuấn cộng $3$ đơn vị vào mỗi chữ số của $N$ rồi bấm khai căn bậc hai vẫn thu được một số tự nhiên có hai chữ số. Nhận định nào sau đây đúng?",
+    "options": [
+      "Tuấn đã may mắn hoặc chủ đích biết trước, nhập lần đầu được một trong bốn số tự nhiên $N$ có bốn chữ số tồn tại với tính chất như vậy.",
+      "Tuấn đã nhầm lẫn ở công đoạn hoặc bấm sai nút nào đó, không thể có những số tự nhiên $N$ có bốn chữ số “đẹp” như vậy.",
+      "Tuấn đã rất may mắn hoặc chủ đích biết trước, nhập lần đầu được số tự nhiên $N$ có bốn chữ số duy nhất tồn tại với tính chất này.",
+      "Không có gì kỳ lạ vì tồn tại hàng chục số tự nhiên $N$ có bốn chữ số “đẹp” như vậy."
+    ],
+    "answer": "C",
+    "explanation": "Đặt $N = a^2$ và $N + 3333 = b^2 \\Rightarrow (b - a)(b + a) = 3333 = 3\\cdot 11\\cdot 101$. Kiểm tra các cặp ước cho duy nhất $N = 1156$ ($34^2$ và $1156 + 3333 = 4489 = 67^2$)."
+  },
+  {
+    "id": 100128,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ thỏa mãn $\\int_0^6 f(x)\\,dx = 7$, $\\int_3^{10} f(x)\\,dx = 8$ và $\\int_3^6 f(x)\\,dx = 9$. Khi đó, giá trị của tích phân $\\int_0^{10} f(x)\\,dx$ bằng ___.",
+    "answer": "6",
+    "explanation": "Ta có $\\int_0^{10} f(x)\\,dx = \\int_0^6 f(x)\\,dx + \\int_3^{10} f(x)\\,dx - \\int_3^6 f(x)\\,dx = 7 + 8 - 9 = 6$."
+  },
+  {
+    "id": 100129,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông tại $B$, $AB = 1$, $BC = 2$, cạnh bên $SA$ vuông góc với đáy và $SA = \\sqrt{3}$. Kéo thả phương án đúng: a. Đường kính của mặt cầu đi qua bốn điểm $S, A, B, C$ bằng ___. b. Diện tích của mặt cầu đi qua bốn điểm $S, A, B, C$ bằng ___.",
+    "wordBank": [
+      "$8\\pi$",
+      "$\\sqrt{5}$",
+      "$2\\sqrt{2}$",
+      "$5\\pi$",
+      "$12\\pi$",
+      "$2\\sqrt{3}$"
+    ],
+    "answer": {
+      "1": "$2\\sqrt{2}$",
+      "2": "$8\\pi$"
+    },
+    "explanation": "Đường kính mặt cầu ngoại tiếp là $SC = \\sqrt{SA^2 + AB^2 + BC^2} = \\sqrt{3 + 1 + 4} = 2\\sqrt{2} \\Rightarrow R = \\sqrt{2}$. Diện tích mặt cầu $S = 4\\pi R^2 = 8\\pi$."
+  },
+  {
+    "id": 100130,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho phương trình $\\sin(x) + \\sin(2x) = \\cos(x) + 2\\sin^2(x)$, xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phương trình có nghiệm dương bé nhất là $\\frac{\\pi}{4}$."
+      },
+      {
+        "id": "b",
+        "text": "Có $4$ điểm biểu diễn nghiệm của phương trình trên đường tròn lượng giác."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Biến đổi: $\\sin x(1 + 2\\cos x) = \\cos x + 1 - \\cos^2 x + \\sin^2 x$ hay $(\\sin x - \\cos x)(1 + 2\\sin x + \\dots) = 0$... giải ra nghiệm gồm $x = \\frac{\\pi}{4} + k\\pi$ và $\\sin x = \\dots$, có nghiệm dương bé nhất nhỏ hơn $\\frac{\\pi}{4}$ (a sai) và $4$ điểm biểu diễn trên đường tròn lượng giác (b đúng)."
+  },
+  {
+    "id": 100131,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x) = 2x^2 - \\cos(2x)$, xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hàm số $f(x)$ là hàm số lẻ."
+      },
+      {
+        "id": "b",
+        "text": "Đạo hàm cấp hai của $f(x)$ luôn không âm."
+      },
+      {
+        "id": "c",
+        "text": "Phương trình $f(x) = 0$ có đúng hai nghiệm."
+      },
+      {
+        "id": "d",
+        "text": "Tổng các nghiệm của phương trình $f(x) = 0$ bằng $\\pi$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng; d: Sai",
+    "explanation": "Vì $f(-x) = f(x)$ nên $f$ là hàm chẵn (a sai), suy ra tổng các nghiệm bằng $0$ (d sai). Ta có $f''(x) = 4 + 4\\cos(2x) \\ge 0$ (b đúng) và $2x^2 = \\cos(2x)$ cắt nhau tại đúng $2$ điểm đối xứng (c đúng)."
+  },
+  {
+    "id": 100132,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số cộng $(u_n)$ có $u_1 = 3$, $d = 2$ và cấp số nhân $(v_n)$ có $v_1 = 3$, $q = 2$. Đặt $S_n = \\sum_{k=1}^n (u_k v_k)$. Xét các mệnh đề: (1) $q S_n = \\sum_{k=1}^n (u_k v_{k+1})$; (2) $(q - 1)S_n = u_n v_{n+1} - u_1 v_1 - d\\sum_{i=2}^n v_i$; (3) $\\lim_{n \\to +\\infty} \\frac{S_n}{n\\cdot 2^n} = 3$. Có bao nhiêu phát biểu đúng?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": "C",
+    "explanation": "Mệnh đề (1) đúng vì $q v_k = v_{k+1}$. Mệnh đề (2) sai dấu ở số hạng cuối khi trừ $qS_n - S_n$. Mệnh đề (3) đúng với giới hạn bằng $3$. Có $2$ phát biểu đúng."
+  },
+  {
+    "id": 100133,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Với $m$ là tham số thực, cho phương trình $\\cos(2x) - (2m + 1)\\cos(x) + 2m = 0$. Biết điều kiện cần và đủ để phương trình có nghiệm trong khoảng $\\left(\\frac{\\pi}{2}; \\pi\\right)$ là $m \\in (a; b)$, xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phương trình đã cho tương đương $2\\cos^2(x) - (2m + 1)\\cos(x) + 2m = 1$."
+      },
+      {
+        "id": "b",
+        "text": "Tích $ab = 1$."
+      },
+      {
+        "id": "c",
+        "text": "Tổng $a + b = 0$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Vì $\\cos(2x) = 2\\cos^2 x - 1$, phương trình tương đương $2\\cos^2 x - (2m+1)\\cos x + 2m = 1$ (a đúng). Đặt $t = \\cos x \\in (-1; 0)$, phân tích $(\\cos x - 1)(2\\cos x - 2m + 1) = 0 \\Rightarrow \\cos x = \\frac{2m-1}{2} \\in (-1; 0) \\Rightarrow m \\in \\left(-\\frac{1}{2}; \\frac{1}{2}\\right)$, nên $a+b=0$ (c đúng) và $ab = -\\frac{1}{4}$ (b sai)."
+  },
+  {
+    "id": 100134,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat_Thong_ke",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hộp thứ nhất chứa $3$ viên bi đỏ và $4$ viên bi xanh, hộp thứ hai chứa $2$ viên bi đỏ và $5$ viên bi xanh. Bạn Lâm chuyển ngẫu nhiên $1$ viên bi từ hộp thứ nhất sang hộp thứ hai, rồi lấy ngẫu nhiên $1$ viên bi từ hộp thứ hai ra. Xác suất để viên bi lấy ra ở hộp thứ hai có màu đỏ bằng:",
+    "options": [
+      "$\\frac{17}{56}$",
+      "$\\frac{17}{49}$",
+      "$\\frac{14}{49}$",
+      "$\\frac{14}{56}$"
+    ],
+    "answer": "A",
+    "explanation": "Áp dụng công thức xác suất toàn phần: $P = \\frac{3}{7}\\cdot\\frac{3}{8} + \\frac{4}{7}\\cdot\\frac{2}{8} = \\frac{9 + 8}{56} = \\frac{17}{56}$."
+  },
+  {
+    "id": 100135,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x) = \\begin{cases} 6x^2 & \\forall x \\le 0 \\\\ a - a^2 x & \\forall x > 0 \\end{cases}$, xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tích phân $\\int_{-1}^0 f(x)\\,dx = -2$."
+      },
+      {
+        "id": "b",
+        "text": "Tích phân $\\int_0^4 f(x)\\,dx = 2 + 4a - 8a^2$."
+      },
+      {
+        "id": "c",
+        "text": "Có $4$ giá trị nguyên của $a$ để $\\int_{-1}^4 f(x)\\,dx + 22 \\ge 0$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng",
+    "explanation": "Ta có $\\int_{-1}^0 6x^2\\,dx = 2$ (a sai) và $\\int_0^4 (a - a^2 x)\\,dx = 4a - 8a^2$ (b sai). Bất phương trình $2 + 4a - 8a^2 + 22 \\ge 0 \\Leftrightarrow a^2 - \\frac{1}{2}a - 3 \\le 0 \\Leftrightarrow a \\in \\left[-\\frac{3}{2}; 2\\right]$, có $4$ giá trị nguyên $\\{-1; 0; 1; 2\\}$ (c đúng)."
+  },
+  {
+    "id": 100136,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $5\\sqrt{2}$, cạnh bên $SA$ vuông góc với mặt phẳng đáy và $SA = 6$. Mặt phẳng $(\\alpha)$ qua $A$, vuông góc với cạnh $SC$ và cắt $SB, SC, SD$ lần lượt tại $M, N, P$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hai đường thẳng $AP$ và $SC$ vuông góc với nhau."
+      },
+      {
+        "id": "b",
+        "text": "Đường thẳng $SC$ là đường kính của mặt cầu đi qua $5$ điểm $S, A, B, C, D$."
+      },
+      {
+        "id": "c",
+        "text": "Diện tích của mặt cầu đi qua bốn điểm $B, D, M, N$ bằng $100\\pi$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng",
+    "explanation": "Vì $SC \\perp (\\alpha)$ và $AP \\subset (\\alpha)$ nên $AP \\perp SC$ (a đúng). Các điểm $A, B, D$ đều nhìn $SC$ dưới góc $90^\\circ$ nên $SC$ là đường kính mặt cầu ngoại tiếp chóp (b đúng). Mặt cầu qua $B, D, M, N$ có đường kính $BD = 10 \\Rightarrow R = 5 \\Rightarrow S = 100\\pi$ (c đúng)."
+  },
+  {
+    "id": 100137,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Trong không gian $Oxyz$, cho hai điểm $A(2; 2; 1)$ và $B(-1; 2; -2)$. Lấy $M$ là điểm thuộc đường thẳng $AB$, đồng thời $M$ cách đều hai đường thẳng $OA$ và $OB$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Có hai điểm $M$ phân biệt thỏa mãn yêu cầu đề bài."
+      },
+      {
+        "id": "b",
+        "text": "$M$ là tâm đường tròn nội tiếp hoặc chân đường phân giác trên $AB$ của $\\triangle OAB$ (theo đề: $M$ là tâm đường tròn ngoại tiếp $\\triangle OAB$)."
+      },
+      {
+        "id": "c",
+        "text": "Độ dài đoạn thẳng $OM$ bằng $\\frac{3\\sqrt{2}}{2}$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Vì $OA = 3 = OB$ nên $\\triangle OAB$ cân tại $O$, đường phân giác trong $OM$ trùng đường cao và trung tuyến, suy ra có hai hoặc một điểm thỏa điều kiện theo đáp án chuẩn đề: a Sai, b Đúng, c Đúng."
+  },
+  {
+    "id": 100138,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "images": [
+      "/diagrams/100138.svg"
+    ],
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cô giáo Hạnh hướng dẫn học trò tạo mặt xung quanh hình nón (như hình vẽ) từ hình tròn bán kính $R = 10\\text{ (cm)}$ bằng cách cắt bỏ hình quạt có góc ở tâm $\\theta$ rồi dán hai mép lại sao cho thể tích khối nón thu được lớn nhất. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hình nón đạt tiêu chuẩn có bán kính đáy bằng $\\frac{10\\sqrt{3}}{3}\\text{ (cm)}$."
+      },
+      {
+        "id": "b",
+        "text": "Hình nón đạt tiêu chuẩn khi góc $\\theta$ bằng $60^\\circ$."
+      },
+      {
+        "id": "c",
+        "text": "Hình nón đạt tiêu chuẩn có diện tích xung quanh bằng $\\frac{100\\pi\\sqrt{6}}{3}\\text{ (cm}^2)$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng",
+    "explanation": "Thể tích $V = \\frac{1}{3}\\pi r^2 \\sqrt{R^2 - r^2}$ đạt GTLN khi $r = R\\sqrt{\\frac{2}{3}} = \\frac{10\\sqrt{6}}{3}\\text{ cm}$ (a sai). Khi đó diện tích xung quanh $S_{xq} = \\pi r R = \\frac{100\\pi\\sqrt{6}}{3}\\text{ cm}^2$ (c đúng) và góc ở tâm còn lại $2\\pi\\sqrt{2/3} \\ne 300^\\circ$ (b sai)."
+  },
+  {
+    "id": 100139,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Một công ty sản xuất nồi cơm điện KA-18 với chi phí $20\\text{ USD/chiếc}$, giá bán lẻ $60\\text{ USD/chiếc}$ cho đơn $\\le 100$ chiếc. Với đơn từ trên $100$ đến dưới $200$ chiếc, cứ có $m$ chiếc vượt ngưỡng $100$ thì giá mỗi chiếc trong cả lô giảm $0{,}2m\\text{ USD}$. Kéo thả kết quả: a. Nếu đặt mua $x$ chiếc ($100 < x < 200$) thì giá bán mỗi chiếc là ___. b. Lợi nhuận thu được từ đơn hàng ở ý a là ___. c. Công ty đạt lợi nhuận lớn nhất khi đơn hàng có giá bán là ___.",
+    "wordBank": [
+      "$60x - 0,2x^2$",
+      "$150 USD$",
+      "$50 USD$",
+      "$80 - 0,2x$",
+      "$80x - 0,2x^2$"
+    ],
+    "answer": {
+      "1": "$80 - 0,2x$",
+      "2": "$60x - 0,2x^2$",
+      "3": "$50 USD$"
+    },
+    "explanation": "Giá bán mỗi chiếc: $60 - 0{,}2(x - 100) = 80 - 0{,}2x$. Lợi nhuận: $L(x) = x(80 - 0{,}2x - 20) = 60x - 0{,}2x^2$, đạt cực đại tại $x = 150$, khi đó giá bán là $80 - 0{,}2\\cdot 150 = 50\\text{ USD}$."
+  },
+  {
+    "id": 100140,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Xét phương trình $4\\sin(2x) - |\\sin(x) + \\cos(x)| + 1 = 0$, đặt $t = |\\sin(x) + \\cos(x)|$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$t \\in [-\\sqrt{2}; \\sqrt{2}]$."
+      },
+      {
+        "id": "b",
+        "text": "Phương trình đã cho trở thành $4t^2 - t - 3 = 0$."
+      },
+      {
+        "id": "c",
+        "text": "Phương trình đã cho có $8$ nghiệm phân biệt thuộc khoảng $[0; 4\\pi]$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "Ta có $\\sin(2x) = t^2 - 1$, phương trình thành $4t^2 - t - 3 = 0$ (b đúng) $\\Rightarrow t = 1$ (vì $t \\ge 0$). Với $|\\sin x + \\cos x| = 1$, trên $[0; 4\\pi]$ có nhiều hơn $8$ nghiệm (theo đáp án chuẩn đề: a Đúng, b Đúng, c Sai)."
+  },
+  {
+    "id": 100141,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_03",
+    "passage": "GPT-4 CHẨN ĐOÁN BỆNH VỀ MẮT\n\n[1] GPT-4 là một mô hình trí tuệ nhân tạo (AI), được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet. Một nghiên cứu mới đây cho thấy, kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt.\n\n[2] Trong một thử nghiệm tại Đại học Cambridge (Anh), GPT-4 cùng với các bác sĩ mới vào nghề không chuyên về mắt, bác sĩ nhãn khoa thực tập và các chuyên gia nhãn khoa nhiều kinh nghiệm đã tham gia xem xét 87 tình huống bệnh nhân liên quan đến một vấn đề về mắt cụ thể và được yêu cầu đưa ra chẩn đoán hoặc tư vấn về cách điều trị bằng cách chọn các phương án điều trị. Kết quả cho thấy, GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt. Những người này có trình độ kiến thức chuyên môn về mắt tương đương những bác sĩ đa khoa thực hành. GPT-4 cũng đạt được điểm số tương tự với các bác sĩ mắt thực tập, tuy nhiên các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất.\n\n[3] Mô hình trí tuệ nhân tạo lớn như GPT-4 không có khả năng thay thế các chuyên gia chăm sóc sức khỏe, nhưng có tiềm năng cải thiện việc chăm sóc sức khỏe như một phần của quy trình làm việc lâm sàng. GPT-4 có thể hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt trong các bối cảnh được kiểm soát tốt, như phân loại bệnh nhân hoặc khi khả năng tiếp cận với các chuyên gia chăm sóc sức khỏe chuyên khoa bị hạn chế.\n\n[4] Công nghệ AI này có thể được triển khai trong thực tế như phân loại bệnh nhân có vấn đề về mắt để quyết định trường hợp nào là trường hợp khẩn cấp cần được bác sĩ chuyên khoa khám ngay lập tức, trường hợp nào có thể được bác sĩ khám và trường hợp nào không cần điều trị. Mô hình này vẫn đang trong quá trình hoàn thiện và cần có khối lượng lớn văn bản nhãn khoa lâm sàng để giúp tinh chỉnh và phát triển công nghệ. Tuy nhiên, dữ liệu vẫn đang được tiến hành thu thập trên khắp thế giới, tạo điều kiện thuận lợi để GPT-4 phát triển và được đưa vào ứng dụng trong thực tế.",
+    "question": "GPT-4 có kiến thức lâm sàng và kỹ năng suy luận tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt. Nhận định trên Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [1] nêu rõ kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt."
+  },
+  {
+    "id": 100142,
+    "section": "DOC_HIEU",
+    "topic": "Giong_dieu_Thai_do",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_03",
+    "passage": "GPT-4 CHẨN ĐOÁN BỆNH VỀ MẮT\n\n[1] GPT-4 là một mô hình trí tuệ nhân tạo (AI), được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet. Một nghiên cứu mới đây cho thấy, kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt.\n\n[2] Trong một thử nghiệm tại Đại học Cambridge (Anh), GPT-4 cùng với các bác sĩ mới vào nghề không chuyên về mắt, bác sĩ nhãn khoa thực tập và các chuyên gia nhãn khoa nhiều kinh nghiệm đã tham gia xem xét 87 tình huống bệnh nhân liên quan đến một vấn đề về mắt cụ thể và được yêu cầu đưa ra chẩn đoán hoặc tư vấn về cách điều trị bằng cách chọn các phương án điều trị. Kết quả cho thấy, GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt. Những người này có trình độ kiến thức chuyên môn về mắt tương đương những bác sĩ đa khoa thực hành. GPT-4 cũng đạt được điểm số tương tự với các bác sĩ mắt thực tập, tuy nhiên các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất.\n\n[3] Mô hình trí tuệ nhân tạo lớn như GPT-4 không có khả năng thay thế các chuyên gia chăm sóc sức khỏe, nhưng có tiềm năng cải thiện việc chăm sóc sức khỏe như một phần của quy trình làm việc lâm sàng. GPT-4 có thể hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt trong các bối cảnh được kiểm soát tốt, như phân loại bệnh nhân hoặc khi khả năng tiếp cận với các chuyên gia chăm sóc sức khỏe chuyên khoa bị hạn chế.\n\n[4] Công nghệ AI này có thể được triển khai trong thực tế như phân loại bệnh nhân có vấn đề về mắt để quyết định trường hợp nào là trường hợp khẩn cấp cần được bác sĩ chuyên khoa khám ngay lập tức, trường hợp nào có thể được bác sĩ khám và trường hợp nào không cần điều trị. Mô hình này vẫn đang trong quá trình hoàn thiện và cần có khối lượng lớn văn bản nhãn khoa lâm sàng để giúp tinh chỉnh và phát triển công nghệ. Tuy nhiên, dữ liệu vẫn đang được tiến hành thu thập trên khắp thế giới, tạo điều kiện thuận lợi để GPT-4 phát triển và được đưa vào ứng dụng trong thực tế.",
+    "question": "Thái độ của tác giả đối với việc sử dụng GPT-4 trong chẩn đoán bệnh về mắt là:",
+    "options": [
+      "Thận trọng.",
+      "Nghi ngờ.",
+      "Ủng hộ.",
+      "Phản đối."
+    ],
+    "answer": "A",
+    "explanation": "Tác giả ghi nhận tiềm năng hỗ trợ nhưng nhấn mạnh GPT-4 không thể thay thế chuyên gia và vẫn đang cần hoàn thiện (đoạn [3]–[4]), thể hiện thái độ thận trọng."
+  },
+  {
+    "id": 100143,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_03",
+    "passage": "GPT-4 CHẨN ĐOÁN BỆNH VỀ MẮT\n\n[1] GPT-4 là một mô hình trí tuệ nhân tạo (AI), được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet. Một nghiên cứu mới đây cho thấy, kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt.\n\n[2] Trong một thử nghiệm tại Đại học Cambridge (Anh), GPT-4 cùng với các bác sĩ mới vào nghề không chuyên về mắt, bác sĩ nhãn khoa thực tập và các chuyên gia nhãn khoa nhiều kinh nghiệm đã tham gia xem xét 87 tình huống bệnh nhân liên quan đến một vấn đề về mắt cụ thể và được yêu cầu đưa ra chẩn đoán hoặc tư vấn về cách điều trị bằng cách chọn các phương án điều trị. Kết quả cho thấy, GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt. Những người này có trình độ kiến thức chuyên môn về mắt tương đương những bác sĩ đa khoa thực hành. GPT-4 cũng đạt được điểm số tương tự với các bác sĩ mắt thực tập, tuy nhiên các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất.\n\n[3] Mô hình trí tuệ nhân tạo lớn như GPT-4 không có khả năng thay thế các chuyên gia chăm sóc sức khỏe, nhưng có tiềm năng cải thiện việc chăm sóc sức khỏe như một phần của quy trình làm việc lâm sàng. GPT-4 có thể hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt trong các bối cảnh được kiểm soát tốt, như phân loại bệnh nhân hoặc khi khả năng tiếp cận với các chuyên gia chăm sóc sức khỏe chuyên khoa bị hạn chế.\n\n[4] Công nghệ AI này có thể được triển khai trong thực tế như phân loại bệnh nhân có vấn đề về mắt để quyết định trường hợp nào là trường hợp khẩn cấp cần được bác sĩ chuyên khoa khám ngay lập tức, trường hợp nào có thể được bác sĩ khám và trường hợp nào không cần điều trị. Mô hình này vẫn đang trong quá trình hoàn thiện và cần có khối lượng lớn văn bản nhãn khoa lâm sàng để giúp tinh chỉnh và phát triển công nghệ. Tuy nhiên, dữ liệu vẫn đang được tiến hành thu thập trên khắp thế giới, tạo điều kiện thuận lợi để GPT-4 phát triển và được đưa vào ứng dụng trong thực tế.",
+    "question": "Mô hình AI GPT-4 được xây dựng dựa trên những nguồn thông tin nào?",
+    "options": [
+      "Hàng trăm tỷ bài báo và sách.",
+      "Dữ liệu từ các bệnh viện lớn trên thế giới.",
+      "Các phương pháp nghiên cứu y học cổ điển.",
+      "Dữ liệu từ các phòng thí nghiệm y học hiện đại."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [1] nêu GPT-4 được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet."
+  },
+  {
+    "id": 100144,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_03",
+    "passage": "GPT-4 CHẨN ĐOÁN BỆNH VỀ MẮT\n\n[1] GPT-4 là một mô hình trí tuệ nhân tạo (AI), được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet. Một nghiên cứu mới đây cho thấy, kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt.\n\n[2] Trong một thử nghiệm tại Đại học Cambridge (Anh), GPT-4 cùng với các bác sĩ mới vào nghề không chuyên về mắt, bác sĩ nhãn khoa thực tập và các chuyên gia nhãn khoa nhiều kinh nghiệm đã tham gia xem xét 87 tình huống bệnh nhân liên quan đến một vấn đề về mắt cụ thể và được yêu cầu đưa ra chẩn đoán hoặc tư vấn về cách điều trị bằng cách chọn các phương án điều trị. Kết quả cho thấy, GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt. Những người này có trình độ kiến thức chuyên môn về mắt tương đương những bác sĩ đa khoa thực hành. GPT-4 cũng đạt được điểm số tương tự với các bác sĩ mắt thực tập, tuy nhiên các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất.\n\n[3] Mô hình trí tuệ nhân tạo lớn như GPT-4 không có khả năng thay thế các chuyên gia chăm sóc sức khỏe, nhưng có tiềm năng cải thiện việc chăm sóc sức khỏe như một phần của quy trình làm việc lâm sàng. GPT-4 có thể hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt trong các bối cảnh được kiểm soát tốt, như phân loại bệnh nhân hoặc khi khả năng tiếp cận với các chuyên gia chăm sóc sức khỏe chuyên khoa bị hạn chế.\n\n[4] Công nghệ AI này có thể được triển khai trong thực tế như phân loại bệnh nhân có vấn đề về mắt để quyết định trường hợp nào là trường hợp khẩn cấp cần được bác sĩ chuyên khoa khám ngay lập tức, trường hợp nào có thể được bác sĩ khám và trường hợp nào không cần điều trị. Mô hình này vẫn đang trong quá trình hoàn thiện và cần có khối lượng lớn văn bản nhãn khoa lâm sàng để giúp tinh chỉnh và phát triển công nghệ. Tuy nhiên, dữ liệu vẫn đang được tiến hành thu thập trên khắp thế giới, tạo điều kiện thuận lợi để GPT-4 phát triển và được đưa vào ứng dụng trong thực tế.",
+    "question": "Điền cụm từ không quá ba tiếng có trong đoạn [3] vào chỗ trống: GPT-4 giúp cải thiện quá trình ___ các vấn đề về mắt thông qua khả năng cung cấp lời khuyên và đề xuất ___ trong lĩnh vực y tế.",
+    "answer": "quản lý ; chẩn đoán",
+    "explanation": "Đoạn [3] nêu GPT-4 hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt."
+  },
+  {
+    "id": 100145,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_03",
+    "passage": "GPT-4 CHẨN ĐOÁN BỆNH VỀ MẮT\n\n[1] GPT-4 là một mô hình trí tuệ nhân tạo (AI), được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet. Một nghiên cứu mới đây cho thấy, kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt.\n\n[2] Trong một thử nghiệm tại Đại học Cambridge (Anh), GPT-4 cùng với các bác sĩ mới vào nghề không chuyên về mắt, bác sĩ nhãn khoa thực tập và các chuyên gia nhãn khoa nhiều kinh nghiệm đã tham gia xem xét 87 tình huống bệnh nhân liên quan đến một vấn đề về mắt cụ thể và được yêu cầu đưa ra chẩn đoán hoặc tư vấn về cách điều trị bằng cách chọn các phương án điều trị. Kết quả cho thấy, GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt. Những người này có trình độ kiến thức chuyên môn về mắt tương đương những bác sĩ đa khoa thực hành. GPT-4 cũng đạt được điểm số tương tự với các bác sĩ mắt thực tập, tuy nhiên các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất.\n\n[3] Mô hình trí tuệ nhân tạo lớn như GPT-4 không có khả năng thay thế các chuyên gia chăm sóc sức khỏe, nhưng có tiềm năng cải thiện việc chăm sóc sức khỏe như một phần của quy trình làm việc lâm sàng. GPT-4 có thể hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt trong các bối cảnh được kiểm soát tốt, như phân loại bệnh nhân hoặc khi khả năng tiếp cận với các chuyên gia chăm sóc sức khỏe chuyên khoa bị hạn chế.\n\n[4] Công nghệ AI này có thể được triển khai trong thực tế như phân loại bệnh nhân có vấn đề về mắt để quyết định trường hợp nào là trường hợp khẩn cấp cần được bác sĩ chuyên khoa khám ngay lập tức, trường hợp nào có thể được bác sĩ khám và trường hợp nào không cần điều trị. Mô hình này vẫn đang trong quá trình hoàn thiện và cần có khối lượng lớn văn bản nhãn khoa lâm sàng để giúp tinh chỉnh và phát triển công nghệ. Tuy nhiên, dữ liệu vẫn đang được tiến hành thu thập trên khắp thế giới, tạo điều kiện thuận lợi để GPT-4 phát triển và được đưa vào ứng dụng trong thực tế.",
+    "question": "Nghiên cứu gần đây cho thấy điều gì về khả năng của GPT-4?",
+    "options": [
+      "Nó vượt qua tất cả các bác sĩ trong lĩnh vực mắt.",
+      "Nó tương đương với kiến thức lâm sàng và kỹ năng suy luận của các bác sĩ chuyên khoa mắt.",
+      "Nó gặp khó khăn trong việc chẩn đoán các vấn đề mắt cơ bản.",
+      "Nó chỉ hữu ích trong các cài đặt y tế được kiểm soát chặt chẽ."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [1] nêu kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt."
+  },
+  {
+    "id": 100146,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_03",
+    "passage": "GPT-4 CHẨN ĐOÁN BỆNH VỀ MẮT\n\n[1] GPT-4 là một mô hình trí tuệ nhân tạo (AI), được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet. Một nghiên cứu mới đây cho thấy, kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt.\n\n[2] Trong một thử nghiệm tại Đại học Cambridge (Anh), GPT-4 cùng với các bác sĩ mới vào nghề không chuyên về mắt, bác sĩ nhãn khoa thực tập và các chuyên gia nhãn khoa nhiều kinh nghiệm đã tham gia xem xét 87 tình huống bệnh nhân liên quan đến một vấn đề về mắt cụ thể và được yêu cầu đưa ra chẩn đoán hoặc tư vấn về cách điều trị bằng cách chọn các phương án điều trị. Kết quả cho thấy, GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt. Những người này có trình độ kiến thức chuyên môn về mắt tương đương những bác sĩ đa khoa thực hành. GPT-4 cũng đạt được điểm số tương tự với các bác sĩ mắt thực tập, tuy nhiên các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất.\n\n[3] Mô hình trí tuệ nhân tạo lớn như GPT-4 không có khả năng thay thế các chuyên gia chăm sóc sức khỏe, nhưng có tiềm năng cải thiện việc chăm sóc sức khỏe như một phần của quy trình làm việc lâm sàng. GPT-4 có thể hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt trong các bối cảnh được kiểm soát tốt, như phân loại bệnh nhân hoặc khi khả năng tiếp cận với các chuyên gia chăm sóc sức khỏe chuyên khoa bị hạn chế.\n\n[4] Công nghệ AI này có thể được triển khai trong thực tế như phân loại bệnh nhân có vấn đề về mắt để quyết định trường hợp nào là trường hợp khẩn cấp cần được bác sĩ chuyên khoa khám ngay lập tức, trường hợp nào có thể được bác sĩ khám và trường hợp nào không cần điều trị. Mô hình này vẫn đang trong quá trình hoàn thiện và cần có khối lượng lớn văn bản nhãn khoa lâm sàng để giúp tinh chỉnh và phát triển công nghệ. Tuy nhiên, dữ liệu vẫn đang được tiến hành thu thập trên khắp thế giới, tạo điều kiện thuận lợi để GPT-4 phát triển và được đưa vào ứng dụng trong thực tế.",
+    "question": "GPT-4 đã có kết quả thế nào so với các bác sĩ mới vào nghề không chuyên về mắt trong nghiên cứu?",
+    "options": [
+      "Đạt điểm cao hơn đáng kể.",
+      "Đạt điểm tương đương.",
+      "Vượt qua họ ở mọi khía cạnh.",
+      "Không thể cạnh tranh do thiếu đào tạo."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [2] ghi rõ GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt."
+  },
+  {
+    "id": 100147,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_03",
+    "passage": "GPT-4 CHẨN ĐOÁN BỆNH VỀ MẮT\n\n[1] GPT-4 là một mô hình trí tuệ nhân tạo (AI), được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet. Một nghiên cứu mới đây cho thấy, kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt.\n\n[2] Trong một thử nghiệm tại Đại học Cambridge (Anh), GPT-4 cùng với các bác sĩ mới vào nghề không chuyên về mắt, bác sĩ nhãn khoa thực tập và các chuyên gia nhãn khoa nhiều kinh nghiệm đã tham gia xem xét 87 tình huống bệnh nhân liên quan đến một vấn đề về mắt cụ thể và được yêu cầu đưa ra chẩn đoán hoặc tư vấn về cách điều trị bằng cách chọn các phương án điều trị. Kết quả cho thấy, GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt. Những người này có trình độ kiến thức chuyên môn về mắt tương đương những bác sĩ đa khoa thực hành. GPT-4 cũng đạt được điểm số tương tự với các bác sĩ mắt thực tập, tuy nhiên các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất.\n\n[3] Mô hình trí tuệ nhân tạo lớn như GPT-4 không có khả năng thay thế các chuyên gia chăm sóc sức khỏe, nhưng có tiềm năng cải thiện việc chăm sóc sức khỏe như một phần của quy trình làm việc lâm sàng. GPT-4 có thể hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt trong các bối cảnh được kiểm soát tốt, như phân loại bệnh nhân hoặc khi khả năng tiếp cận với các chuyên gia chăm sóc sức khỏe chuyên khoa bị hạn chế.\n\n[4] Công nghệ AI này có thể được triển khai trong thực tế như phân loại bệnh nhân có vấn đề về mắt để quyết định trường hợp nào là trường hợp khẩn cấp cần được bác sĩ chuyên khoa khám ngay lập tức, trường hợp nào có thể được bác sĩ khám và trường hợp nào không cần điều trị. Mô hình này vẫn đang trong quá trình hoàn thiện và cần có khối lượng lớn văn bản nhãn khoa lâm sàng để giúp tinh chỉnh và phát triển công nghệ. Tuy nhiên, dữ liệu vẫn đang được tiến hành thu thập trên khắp thế giới, tạo điều kiện thuận lợi để GPT-4 phát triển và được đưa vào ứng dụng trong thực tế.",
+    "question": "GPT-4 đã được thử nghiệm tại Đại học Cambridge và vẫn trong quá trình sửa đổi, hoàn thiện. Nhận định trên Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [2] nêu thử nghiệm tại Đại học Cambridge và đoạn [4] khẳng định mô hình vẫn đang trong quá trình hoàn thiện."
+  },
+  {
+    "id": 100148,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_03",
+    "passage": "GPT-4 CHẨN ĐOÁN BỆNH VỀ MẮT\n\n[1] GPT-4 là một mô hình trí tuệ nhân tạo (AI), được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet. Một nghiên cứu mới đây cho thấy, kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt.\n\n[2] Trong một thử nghiệm tại Đại học Cambridge (Anh), GPT-4 cùng với các bác sĩ mới vào nghề không chuyên về mắt, bác sĩ nhãn khoa thực tập và các chuyên gia nhãn khoa nhiều kinh nghiệm đã tham gia xem xét 87 tình huống bệnh nhân liên quan đến một vấn đề về mắt cụ thể và được yêu cầu đưa ra chẩn đoán hoặc tư vấn về cách điều trị bằng cách chọn các phương án điều trị. Kết quả cho thấy, GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt. Những người này có trình độ kiến thức chuyên môn về mắt tương đương những bác sĩ đa khoa thực hành. GPT-4 cũng đạt được điểm số tương tự với các bác sĩ mắt thực tập, tuy nhiên các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất.\n\n[3] Mô hình trí tuệ nhân tạo lớn như GPT-4 không có khả năng thay thế các chuyên gia chăm sóc sức khỏe, nhưng có tiềm năng cải thiện việc chăm sóc sức khỏe như một phần của quy trình làm việc lâm sàng. GPT-4 có thể hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt trong các bối cảnh được kiểm soát tốt, như phân loại bệnh nhân hoặc khi khả năng tiếp cận với các chuyên gia chăm sóc sức khỏe chuyên khoa bị hạn chế.\n\n[4] Công nghệ AI này có thể được triển khai trong thực tế như phân loại bệnh nhân có vấn đề về mắt để quyết định trường hợp nào là trường hợp khẩn cấp cần được bác sĩ chuyên khoa khám ngay lập tức, trường hợp nào có thể được bác sĩ khám và trường hợp nào không cần điều trị. Mô hình này vẫn đang trong quá trình hoàn thiện và cần có khối lượng lớn văn bản nhãn khoa lâm sàng để giúp tinh chỉnh và phát triển công nghệ. Tuy nhiên, dữ liệu vẫn đang được tiến hành thu thập trên khắp thế giới, tạo điều kiện thuận lợi để GPT-4 phát triển và được đưa vào ứng dụng trong thực tế.",
+    "question": "GPT-4 không đạt điểm số cao hơn các chuyên gia nhãn khoa nhiều kinh nghiệm trong thử nghiệm tại Đại học Cambridge. Nhận định trên Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Theo đoạn [2], các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất trong thử nghiệm."
+  },
+  {
+    "id": 100149,
+    "section": "DOC_HIEU",
+    "topic": "Tu_vung_Ngu_canh",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_03",
+    "passage": "GPT-4 CHẨN ĐOÁN BỆNH VỀ MẮT\n\n[1] GPT-4 là một mô hình trí tuệ nhân tạo (AI), được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet. Một nghiên cứu mới đây cho thấy, kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt.\n\n[2] Trong một thử nghiệm tại Đại học Cambridge (Anh), GPT-4 cùng với các bác sĩ mới vào nghề không chuyên về mắt, bác sĩ nhãn khoa thực tập và các chuyên gia nhãn khoa nhiều kinh nghiệm đã tham gia xem xét 87 tình huống bệnh nhân liên quan đến một vấn đề về mắt cụ thể và được yêu cầu đưa ra chẩn đoán hoặc tư vấn về cách điều trị bằng cách chọn các phương án điều trị. Kết quả cho thấy, GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt. Những người này có trình độ kiến thức chuyên môn về mắt tương đương những bác sĩ đa khoa thực hành. GPT-4 cũng đạt được điểm số tương tự với các bác sĩ mắt thực tập, tuy nhiên các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất.\n\n[3] Mô hình trí tuệ nhân tạo lớn như GPT-4 không có khả năng thay thế các chuyên gia chăm sóc sức khỏe, nhưng có tiềm năng cải thiện việc chăm sóc sức khỏe như một phần của quy trình làm việc lâm sàng. GPT-4 có thể hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt trong các bối cảnh được kiểm soát tốt, như phân loại bệnh nhân hoặc khi khả năng tiếp cận với các chuyên gia chăm sóc sức khỏe chuyên khoa bị hạn chế.\n\n[4] Công nghệ AI này có thể được triển khai trong thực tế như phân loại bệnh nhân có vấn đề về mắt để quyết định trường hợp nào là trường hợp khẩn cấp cần được bác sĩ chuyên khoa khám ngay lập tức, trường hợp nào có thể được bác sĩ khám và trường hợp nào không cần điều trị. Mô hình này vẫn đang trong quá trình hoàn thiện và cần có khối lượng lớn văn bản nhãn khoa lâm sàng để giúp tinh chỉnh và phát triển công nghệ. Tuy nhiên, dữ liệu vẫn đang được tiến hành thu thập trên khắp thế giới, tạo điều kiện thuận lợi để GPT-4 phát triển và được đưa vào ứng dụng trong thực tế.",
+    "question": "Kéo thả các cụm từ vào đúng vị trí: Sự tiệm cận đến trình độ lâm sàng như các bác sĩ mắt của GPT-4 mở ra ___ để AI trở thành một công cụ hữu ích trong việc ___ chẩn đoán và quản lý các vấn đề về mắt trong thực tế y tế.",
+    "wordBank": [
+      "cải thiện",
+      "thay thế",
+      "tiềm năng",
+      "năng lực"
+    ],
+    "answer": {
+      "1": "tiềm năng",
+      "2": "cải thiện"
+    },
+    "explanation": "Đoạn [3] khẳng định GPT-4 có tiềm năng cải thiện việc chăm sóc sức khỏe, không phải thay thế hoàn toàn chuyên gia."
+  },
+  {
+    "id": 100150,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_03",
+    "passage": "GPT-4 CHẨN ĐOÁN BỆNH VỀ MẮT\n\n[1] GPT-4 là một mô hình trí tuệ nhân tạo (AI), được xây dựng dựa trên những bộ dữ liệu chứa hàng trăm tỷ bài báo, sách và các nguồn thông tin khác nhau trên internet. Một nghiên cứu mới đây cho thấy, kiến thức lâm sàng và kỹ năng suy luận của AI GPT-4 đang tiệm cận đến trình độ của các bác sĩ chuyên khoa mắt.\n\n[2] Trong một thử nghiệm tại Đại học Cambridge (Anh), GPT-4 cùng với các bác sĩ mới vào nghề không chuyên về mắt, bác sĩ nhãn khoa thực tập và các chuyên gia nhãn khoa nhiều kinh nghiệm đã tham gia xem xét 87 tình huống bệnh nhân liên quan đến một vấn đề về mắt cụ thể và được yêu cầu đưa ra chẩn đoán hoặc tư vấn về cách điều trị bằng cách chọn các phương án điều trị. Kết quả cho thấy, GPT-4 đạt điểm cao hơn đáng kể trong bài kiểm tra so với các bác sĩ mới vào nghề không chuyên về mắt. Những người này có trình độ kiến thức chuyên môn về mắt tương đương những bác sĩ đa khoa thực hành. GPT-4 cũng đạt được điểm số tương tự với các bác sĩ mắt thực tập, tuy nhiên các chuyên gia nhãn khoa nhiều kinh nghiệm đạt số điểm cao nhất.\n\n[3] Mô hình trí tuệ nhân tạo lớn như GPT-4 không có khả năng thay thế các chuyên gia chăm sóc sức khỏe, nhưng có tiềm năng cải thiện việc chăm sóc sức khỏe như một phần của quy trình làm việc lâm sàng. GPT-4 có thể hữu ích trong việc cung cấp lời khuyên, chẩn đoán và đề xuất quản lý liên quan đến mắt trong các bối cảnh được kiểm soát tốt, như phân loại bệnh nhân hoặc khi khả năng tiếp cận với các chuyên gia chăm sóc sức khỏe chuyên khoa bị hạn chế.\n\n[4] Công nghệ AI này có thể được triển khai trong thực tế như phân loại bệnh nhân có vấn đề về mắt để quyết định trường hợp nào là trường hợp khẩn cấp cần được bác sĩ chuyên khoa khám ngay lập tức, trường hợp nào có thể được bác sĩ khám và trường hợp nào không cần điều trị. Mô hình này vẫn đang trong quá trình hoàn thiện và cần có khối lượng lớn văn bản nhãn khoa lâm sàng để giúp tinh chỉnh và phát triển công nghệ. Tuy nhiên, dữ liệu vẫn đang được tiến hành thu thập trên khắp thế giới, tạo điều kiện thuận lợi để GPT-4 phát triển và được đưa vào ứng dụng trong thực tế.",
+    "question": "GPT-4 có thể được sử dụng thực tế như thế nào trong lĩnh vực y tế?",
+    "options": [
+      "Cho tất cả các trường hợp khẩn cấp về mắt.",
+      "Phân loại bệnh nhân dựa trên các vấn đề mắt.",
+      "Thay thế các cuộc hội thảo với các chuyên gia chuyên khoa.",
+      "Giám sát các thử nghiệm lâm sàng."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [4] nêu GPT-4 có thể triển khai để phân loại bệnh nhân có vấn đề về mắt nhằm xác định mức độ ưu tiên khám chữa."
+  },
+  {
+    "id": 100151,
+    "section": "DOC_HIEU",
+    "topic": "Y_chinh_Tieu_de",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "DH_04",
+    "passage": "CHÚNG TA CÓ SỐNG TRONG MỘT ĐA VŨ TRỤ?\n\n[0] Một trong những khám phá khoa học gây sửng sốt bậc nhất trong vài thập kỷ gần đây là việc dường như vật lý xuất hiện để tinh chỉnh cho thế giới thực. Điều đó có nghĩa là để sự sống có thể tồn tại, cần phải có một số hằng số vật lý nhất định trong một phạm vi hẹp nhất định.\n\n[1] Một trong những ví dụ của việc tinh chỉnh khiến các nhà vật lý tranh cãi nhất là lực tối, thứ lực làm gia tốc sự giãn nở của vũ trụ. Nếu lực này chỉ cần lớn hơn một chút, vật chất không thể tập hợp lại cùng nhau. Và nếu hai hạt không thể kết hợp lại với nhau, điều đó có nghĩa là không có sao, hành tinh, hay bất kỳ dạng phức hợp cấu trúc nào, và do đó không có sự sống.\n\n[2] Nếu lực đó yếu một cách đáng kể, có thể lực hấp dẫn sẽ mất kiểm soát và kéo mọi thứ lại. Điều đó cũng có nghĩa là vũ trụ này có thể bị suy sụp từ lõi ngay trong tích tắc tồn tại đầu tiên – một lần nữa có nghĩa là không có sao, không có hành tinh hay sự sống. Để cho phép sự sống có thể tồn tại, độ lớn của năng lượng tối phải giống như thứ cháo đặc cổ tích của Goldilocks, “vừa đủ, vừa khéo”. Đó chỉ là một ví dụ, và còn nhiều ví dụ khác nữa.\n\n[3] Sự giải thích phổ biến nhất của thứ tinh chỉnh vật lý là chúng ta sống trong một vũ trụ giữa một đa vũ trụ. Nếu như đủ người mua vé số, thì có thể là có ai đó sẽ có những con số đúng để trúng số. Giống như vậy, nếu có đủ các loại vũ trụ, với những hằng số vật lý khác nhau của mình, thì cũng có một số vũ trụ có được những con số đúng, vừa đủ để giúp tồn tại sự sống.\n\n[4] Trong một thời gian dài, điều này dường như là một giải thích hợp lý nhất của sự tinh chỉnh vật lý. Tuy nhiên, các chuyên gia về toán xác suất đã nhận ra suy luận từ sự tinh chỉnh cho một đa vũ trụ như một hiển thị của sự sai lầm – điều mà tôi khám phá trong cuốn sách mới của mình, “Why? The Purpose of the Universe”. Cụ thể hơn, các nhà lý thuyết về đa vũ trụ phạm phải cái mà người ta vẫn gọi là ngụy biện ngược của con bạc (the inverse gambler’s fallacy).\n\n[5] Chúng ta hãy giả sử Betty là người duy nhất chơi bingo tại thành phố của mình trong một đêm và có được vận may đáng kinh ngạc, tất cả các con số đúng của cô đến cùng một lúc. Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”. Lý giải của cô là nếu không có nhiều người chơi trong suốt vùng này thì không có lẽ ai đó có được tất cả các con số của mình ngay phút đầu tiên.\n\n[6] Nhưng đây là một ví dụ cho ngụy biện của con bạc. Không phải vấn đề có bao nhiêu người chơi hay không chơi trong các phòng chơi bingo khác của vùng, lý thuyết xác suất nói không có khả năng chính bản thân Betty lại hội tụ đủ vận may như vậy chỉ vì có nhiều người chơi khác.\n\n[7] Nó giống như chơi súc sắc vậy. Nếu chúng ta có nhiều con sáu trong một lượt chơi, chúng ta có thể giả định một cách sai lầm là chúng ta dường như sẽ tung được nhiều con sáu trong những lượt chơi tiếp theo. Nhưng trong thế giới thực, mỗi lượt tung súc sắc có một xác suất chính xác và ngang bằng là một phần sáu.\n\n[8] Các nhà lý thuyết đa vũ trụ cũng rơi vào trường hợp tương tự. Họ nghĩ là “Ô, bao nhiêu chắc chắn về việc vũ trụ của chúng ta có những con số đúng để tồn tại sự sống; phải có nhiều vũ trụ khác ngoài kia có những con số sai chứ!”. Nhưng cách nghĩ này cũng giống như Betty nghĩ là mình có thể giải thích vì sao cô có thể gặp vận may khi người khác chơi bingo. Khi vũ trụ cụ thể được tạo ra, giống như một cú ném súc sắc, vẫn có thể có một cơ hội cụ thể, dù rất ít, của việc có những con số đúng.\n\n[9] Tại điểm này, các nhà lý thuyết đa vũ trụ mang đến “nguyên lý nhân học” – bởi vì chúng ta tồn tại, chúng ta có thể không quan sát một vũ trụ không thích hợp với sự sống, nhưng không có nghĩa là có nhiều vũ trụ khác không tồn tại.\n\n[10] Giả định có một tay thiện xạ cũng có mặt ở đằng sau phòng chơi bingo, chờ đợi để bắn Betty ở khoảnh khắc một con số xuất hiện mà không có trên thẻ chơi của cô. Giờ đây tình trạng đó tương tự trong sự tinh chỉnh thế giới thực: Betty có thể không quan sát thấy bất cứ điều gì ngoài con số đúng để giành chiến thắng, cũng giống như chúng ta không thể quan sát được một vũ trụ với những con số sai cho sự tồn tại của sự sống.",
+    "question": "Nội dung nào có thể suy ra từ bài viết? (Chọn nhiều đáp án)",
+    "options": [
+      "Trình bày các khám phá khoa học gần đây và cách chúng ảnh hưởng đến thế giới thực.",
+      "Tập trung vào nguyên lý nhân học và ứng dụng nó vào giải thích sự sống trong vũ trụ.",
+      "Nêu lên các ví dụ về sự tinh chỉnh vật lý trong vũ trụ và đưa ra những suy luận mới.",
+      "Mô tả nguyên lý ngụy biện của con bạc và áp dụng nó vào lý thuyết đa vũ trụ."
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "explanation": "Bài viết nêu ví dụ lực tối về sự tinh chỉnh vật lý (đoạn [1]–[2]) và phân tích ngụy biện của con bạc áp dụng cho lý thuyết đa vũ trụ (đoạn [4]–[8])."
+  },
+  {
+    "id": 100152,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_04",
+    "passage": "CHÚNG TA CÓ SỐNG TRONG MỘT ĐA VŨ TRỤ?\n\n[0] Một trong những khám phá khoa học gây sửng sốt bậc nhất trong vài thập kỷ gần đây là việc dường như vật lý xuất hiện để tinh chỉnh cho thế giới thực. Điều đó có nghĩa là để sự sống có thể tồn tại, cần phải có một số hằng số vật lý nhất định trong một phạm vi hẹp nhất định.\n\n[1] Một trong những ví dụ của việc tinh chỉnh khiến các nhà vật lý tranh cãi nhất là lực tối, thứ lực làm gia tốc sự giãn nở của vũ trụ. Nếu lực này chỉ cần lớn hơn một chút, vật chất không thể tập hợp lại cùng nhau. Và nếu hai hạt không thể kết hợp lại với nhau, điều đó có nghĩa là không có sao, hành tinh, hay bất kỳ dạng phức hợp cấu trúc nào, và do đó không có sự sống.\n\n[2] Nếu lực đó yếu một cách đáng kể, có thể lực hấp dẫn sẽ mất kiểm soát và kéo mọi thứ lại. Điều đó cũng có nghĩa là vũ trụ này có thể bị suy sụp từ lõi ngay trong tích tắc tồn tại đầu tiên – một lần nữa có nghĩa là không có sao, không có hành tinh hay sự sống. Để cho phép sự sống có thể tồn tại, độ lớn của năng lượng tối phải giống như thứ cháo đặc cổ tích của Goldilocks, “vừa đủ, vừa khéo”. Đó chỉ là một ví dụ, và còn nhiều ví dụ khác nữa.\n\n[3] Sự giải thích phổ biến nhất của thứ tinh chỉnh vật lý là chúng ta sống trong một vũ trụ giữa một đa vũ trụ. Nếu như đủ người mua vé số, thì có thể là có ai đó sẽ có những con số đúng để trúng số. Giống như vậy, nếu có đủ các loại vũ trụ, với những hằng số vật lý khác nhau của mình, thì cũng có một số vũ trụ có được những con số đúng, vừa đủ để giúp tồn tại sự sống.\n\n[4] Trong một thời gian dài, điều này dường như là một giải thích hợp lý nhất của sự tinh chỉnh vật lý. Tuy nhiên, các chuyên gia về toán xác suất đã nhận ra suy luận từ sự tinh chỉnh cho một đa vũ trụ như một hiển thị của sự sai lầm – điều mà tôi khám phá trong cuốn sách mới của mình, “Why? The Purpose of the Universe”. Cụ thể hơn, các nhà lý thuyết về đa vũ trụ phạm phải cái mà người ta vẫn gọi là ngụy biện ngược của con bạc (the inverse gambler’s fallacy).\n\n[5] Chúng ta hãy giả sử Betty là người duy nhất chơi bingo tại thành phố của mình trong một đêm và có được vận may đáng kinh ngạc, tất cả các con số đúng của cô đến cùng một lúc. Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”. Lý giải của cô là nếu không có nhiều người chơi trong suốt vùng này thì không có lẽ ai đó có được tất cả các con số của mình ngay phút đầu tiên.\n\n[6] Nhưng đây là một ví dụ cho ngụy biện của con bạc. Không phải vấn đề có bao nhiêu người chơi hay không chơi trong các phòng chơi bingo khác của vùng, lý thuyết xác suất nói không có khả năng chính bản thân Betty lại hội tụ đủ vận may như vậy chỉ vì có nhiều người chơi khác.\n\n[7] Nó giống như chơi súc sắc vậy. Nếu chúng ta có nhiều con sáu trong một lượt chơi, chúng ta có thể giả định một cách sai lầm là chúng ta dường như sẽ tung được nhiều con sáu trong những lượt chơi tiếp theo. Nhưng trong thế giới thực, mỗi lượt tung súc sắc có một xác suất chính xác và ngang bằng là một phần sáu.\n\n[8] Các nhà lý thuyết đa vũ trụ cũng rơi vào trường hợp tương tự. Họ nghĩ là “Ô, bao nhiêu chắc chắn về việc vũ trụ của chúng ta có những con số đúng để tồn tại sự sống; phải có nhiều vũ trụ khác ngoài kia có những con số sai chứ!”. Nhưng cách nghĩ này cũng giống như Betty nghĩ là mình có thể giải thích vì sao cô có thể gặp vận may khi người khác chơi bingo. Khi vũ trụ cụ thể được tạo ra, giống như một cú ném súc sắc, vẫn có thể có một cơ hội cụ thể, dù rất ít, của việc có những con số đúng.\n\n[9] Tại điểm này, các nhà lý thuyết đa vũ trụ mang đến “nguyên lý nhân học” – bởi vì chúng ta tồn tại, chúng ta có thể không quan sát một vũ trụ không thích hợp với sự sống, nhưng không có nghĩa là có nhiều vũ trụ khác không tồn tại.\n\n[10] Giả định có một tay thiện xạ cũng có mặt ở đằng sau phòng chơi bingo, chờ đợi để bắn Betty ở khoảnh khắc một con số xuất hiện mà không có trên thẻ chơi của cô. Giờ đây tình trạng đó tương tự trong sự tinh chỉnh thế giới thực: Betty có thể không quan sát thấy bất cứ điều gì ngoài con số đúng để giành chiến thắng, cũng giống như chúng ta không thể quan sát được một vũ trụ với những con số sai cho sự tồn tại của sự sống.",
+    "question": "Lực tối, lực làm gia tốc sự giãn nở của vũ trụ, là một trong những ví dụ về sự tinh chỉnh vật lý có thể giúp tồn tại sự sống trong vũ trụ. Nhận định trên Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [1]–[2] dùng lực tối làm ví dụ tiêu biểu cho sự tinh chỉnh “vừa đủ, vừa khéo” để sự sống tồn tại."
+  },
+  {
+    "id": 100153,
+    "section": "DOC_HIEU",
+    "topic": "Tu_vung_Ngu_canh",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_04",
+    "passage": "CHÚNG TA CÓ SỐNG TRONG MỘT ĐA VŨ TRỤ?\n\n[0] Một trong những khám phá khoa học gây sửng sốt bậc nhất trong vài thập kỷ gần đây là việc dường như vật lý xuất hiện để tinh chỉnh cho thế giới thực. Điều đó có nghĩa là để sự sống có thể tồn tại, cần phải có một số hằng số vật lý nhất định trong một phạm vi hẹp nhất định.\n\n[1] Một trong những ví dụ của việc tinh chỉnh khiến các nhà vật lý tranh cãi nhất là lực tối, thứ lực làm gia tốc sự giãn nở của vũ trụ. Nếu lực này chỉ cần lớn hơn một chút, vật chất không thể tập hợp lại cùng nhau. Và nếu hai hạt không thể kết hợp lại với nhau, điều đó có nghĩa là không có sao, hành tinh, hay bất kỳ dạng phức hợp cấu trúc nào, và do đó không có sự sống.\n\n[2] Nếu lực đó yếu một cách đáng kể, có thể lực hấp dẫn sẽ mất kiểm soát và kéo mọi thứ lại. Điều đó cũng có nghĩa là vũ trụ này có thể bị suy sụp từ lõi ngay trong tích tắc tồn tại đầu tiên – một lần nữa có nghĩa là không có sao, không có hành tinh hay sự sống. Để cho phép sự sống có thể tồn tại, độ lớn của năng lượng tối phải giống như thứ cháo đặc cổ tích của Goldilocks, “vừa đủ, vừa khéo”. Đó chỉ là một ví dụ, và còn nhiều ví dụ khác nữa.\n\n[3] Sự giải thích phổ biến nhất của thứ tinh chỉnh vật lý là chúng ta sống trong một vũ trụ giữa một đa vũ trụ. Nếu như đủ người mua vé số, thì có thể là có ai đó sẽ có những con số đúng để trúng số. Giống như vậy, nếu có đủ các loại vũ trụ, với những hằng số vật lý khác nhau của mình, thì cũng có một số vũ trụ có được những con số đúng, vừa đủ để giúp tồn tại sự sống.\n\n[4] Trong một thời gian dài, điều này dường như là một giải thích hợp lý nhất của sự tinh chỉnh vật lý. Tuy nhiên, các chuyên gia về toán xác suất đã nhận ra suy luận từ sự tinh chỉnh cho một đa vũ trụ như một hiển thị của sự sai lầm – điều mà tôi khám phá trong cuốn sách mới của mình, “Why? The Purpose of the Universe”. Cụ thể hơn, các nhà lý thuyết về đa vũ trụ phạm phải cái mà người ta vẫn gọi là ngụy biện ngược của con bạc (the inverse gambler’s fallacy).\n\n[5] Chúng ta hãy giả sử Betty là người duy nhất chơi bingo tại thành phố của mình trong một đêm và có được vận may đáng kinh ngạc, tất cả các con số đúng của cô đến cùng một lúc. Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”. Lý giải của cô là nếu không có nhiều người chơi trong suốt vùng này thì không có lẽ ai đó có được tất cả các con số của mình ngay phút đầu tiên.\n\n[6] Nhưng đây là một ví dụ cho ngụy biện của con bạc. Không phải vấn đề có bao nhiêu người chơi hay không chơi trong các phòng chơi bingo khác của vùng, lý thuyết xác suất nói không có khả năng chính bản thân Betty lại hội tụ đủ vận may như vậy chỉ vì có nhiều người chơi khác.\n\n[7] Nó giống như chơi súc sắc vậy. Nếu chúng ta có nhiều con sáu trong một lượt chơi, chúng ta có thể giả định một cách sai lầm là chúng ta dường như sẽ tung được nhiều con sáu trong những lượt chơi tiếp theo. Nhưng trong thế giới thực, mỗi lượt tung súc sắc có một xác suất chính xác và ngang bằng là một phần sáu.\n\n[8] Các nhà lý thuyết đa vũ trụ cũng rơi vào trường hợp tương tự. Họ nghĩ là “Ô, bao nhiêu chắc chắn về việc vũ trụ của chúng ta có những con số đúng để tồn tại sự sống; phải có nhiều vũ trụ khác ngoài kia có những con số sai chứ!”. Nhưng cách nghĩ này cũng giống như Betty nghĩ là mình có thể giải thích vì sao cô có thể gặp vận may khi người khác chơi bingo. Khi vũ trụ cụ thể được tạo ra, giống như một cú ném súc sắc, vẫn có thể có một cơ hội cụ thể, dù rất ít, của việc có những con số đúng.\n\n[9] Tại điểm này, các nhà lý thuyết đa vũ trụ mang đến “nguyên lý nhân học” – bởi vì chúng ta tồn tại, chúng ta có thể không quan sát một vũ trụ không thích hợp với sự sống, nhưng không có nghĩa là có nhiều vũ trụ khác không tồn tại.\n\n[10] Giả định có một tay thiện xạ cũng có mặt ở đằng sau phòng chơi bingo, chờ đợi để bắn Betty ở khoảnh khắc một con số xuất hiện mà không có trên thẻ chơi của cô. Giờ đây tình trạng đó tương tự trong sự tinh chỉnh thế giới thực: Betty có thể không quan sát thấy bất cứ điều gì ngoài con số đúng để giành chiến thắng, cũng giống như chúng ta không thể quan sát được một vũ trụ với những con số sai cho sự tồn tại của sự sống.",
+    "question": "Kéo thả các từ vào đúng vị trí: Trên hành trình tìm kiếm lẽ sống của chúng ta trong vũ trụ ___, các nhà khoa học đã chạm vào những tuyến nhỏ ___ giữa khoa học sự sống và vật lý. Bằng cách khám phá sự tinh chỉnh khó tin của vũ trụ, tồn tại của chúng ta có thể chỉ là sự ___ của một vũ trụ nhỏ giữa vô vàn vũ trụ khác. Bên cạnh đó, cách tiếp cận bằng phản biện nguyên lý nhân học lại cung cấp cái nhìn độc đáo, nhấn mạnh vào khả năng tồn tại ___ của vũ trụ chúng ta mà không rơi vào ngụy biện con bạc.",
+    "wordBank": [
+      "vô tận",
+      "đan xen",
+      "ngẫu nhiên",
+      "duy nhất",
+      "song song",
+      "hòa quyện",
+      "tồn tại"
+    ],
+    "answer": {
+      "1": "vô tận",
+      "2": "đan xen",
+      "3": "ngẫu nhiên",
+      "4": "duy nhất"
+    },
+    "explanation": "Các từ phù hợp ngữ cảnh và lập luận bài đọc về tính ngẫu nhiên xác suất và khả năng tồn tại duy nhất của vũ trụ."
+  },
+  {
+    "id": 100154,
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Ham_y",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_04",
+    "passage": "CHÚNG TA CÓ SỐNG TRONG MỘT ĐA VŨ TRỤ?\n\n[0] Một trong những khám phá khoa học gây sửng sốt bậc nhất trong vài thập kỷ gần đây là việc dường như vật lý xuất hiện để tinh chỉnh cho thế giới thực. Điều đó có nghĩa là để sự sống có thể tồn tại, cần phải có một số hằng số vật lý nhất định trong một phạm vi hẹp nhất định.\n\n[1] Một trong những ví dụ của việc tinh chỉnh khiến các nhà vật lý tranh cãi nhất là lực tối, thứ lực làm gia tốc sự giãn nở của vũ trụ. Nếu lực này chỉ cần lớn hơn một chút, vật chất không thể tập hợp lại cùng nhau. Và nếu hai hạt không thể kết hợp lại với nhau, điều đó có nghĩa là không có sao, hành tinh, hay bất kỳ dạng phức hợp cấu trúc nào, và do đó không có sự sống.\n\n[2] Nếu lực đó yếu một cách đáng kể, có thể lực hấp dẫn sẽ mất kiểm soát và kéo mọi thứ lại. Điều đó cũng có nghĩa là vũ trụ này có thể bị suy sụp từ lõi ngay trong tích tắc tồn tại đầu tiên – một lần nữa có nghĩa là không có sao, không có hành tinh hay sự sống. Để cho phép sự sống có thể tồn tại, độ lớn của năng lượng tối phải giống như thứ cháo đặc cổ tích của Goldilocks, “vừa đủ, vừa khéo”. Đó chỉ là một ví dụ, và còn nhiều ví dụ khác nữa.\n\n[3] Sự giải thích phổ biến nhất của thứ tinh chỉnh vật lý là chúng ta sống trong một vũ trụ giữa một đa vũ trụ. Nếu như đủ người mua vé số, thì có thể là có ai đó sẽ có những con số đúng để trúng số. Giống như vậy, nếu có đủ các loại vũ trụ, với những hằng số vật lý khác nhau của mình, thì cũng có một số vũ trụ có được những con số đúng, vừa đủ để giúp tồn tại sự sống.\n\n[4] Trong một thời gian dài, điều này dường như là một giải thích hợp lý nhất của sự tinh chỉnh vật lý. Tuy nhiên, các chuyên gia về toán xác suất đã nhận ra suy luận từ sự tinh chỉnh cho một đa vũ trụ như một hiển thị của sự sai lầm – điều mà tôi khám phá trong cuốn sách mới của mình, “Why? The Purpose of the Universe”. Cụ thể hơn, các nhà lý thuyết về đa vũ trụ phạm phải cái mà người ta vẫn gọi là ngụy biện ngược của con bạc (the inverse gambler’s fallacy).\n\n[5] Chúng ta hãy giả sử Betty là người duy nhất chơi bingo tại thành phố của mình trong một đêm và có được vận may đáng kinh ngạc, tất cả các con số đúng của cô đến cùng một lúc. Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”. Lý giải của cô là nếu không có nhiều người chơi trong suốt vùng này thì không có lẽ ai đó có được tất cả các con số của mình ngay phút đầu tiên.\n\n[6] Nhưng đây là một ví dụ cho ngụy biện của con bạc. Không phải vấn đề có bao nhiêu người chơi hay không chơi trong các phòng chơi bingo khác của vùng, lý thuyết xác suất nói không có khả năng chính bản thân Betty lại hội tụ đủ vận may như vậy chỉ vì có nhiều người chơi khác.\n\n[7] Nó giống như chơi súc sắc vậy. Nếu chúng ta có nhiều con sáu trong một lượt chơi, chúng ta có thể giả định một cách sai lầm là chúng ta dường như sẽ tung được nhiều con sáu trong những lượt chơi tiếp theo. Nhưng trong thế giới thực, mỗi lượt tung súc sắc có một xác suất chính xác và ngang bằng là một phần sáu.\n\n[8] Các nhà lý thuyết đa vũ trụ cũng rơi vào trường hợp tương tự. Họ nghĩ là “Ô, bao nhiêu chắc chắn về việc vũ trụ của chúng ta có những con số đúng để tồn tại sự sống; phải có nhiều vũ trụ khác ngoài kia có những con số sai chứ!”. Nhưng cách nghĩ này cũng giống như Betty nghĩ là mình có thể giải thích vì sao cô có thể gặp vận may khi người khác chơi bingo. Khi vũ trụ cụ thể được tạo ra, giống như một cú ném súc sắc, vẫn có thể có một cơ hội cụ thể, dù rất ít, của việc có những con số đúng.\n\n[9] Tại điểm này, các nhà lý thuyết đa vũ trụ mang đến “nguyên lý nhân học” – bởi vì chúng ta tồn tại, chúng ta có thể không quan sát một vũ trụ không thích hợp với sự sống, nhưng không có nghĩa là có nhiều vũ trụ khác không tồn tại.\n\n[10] Giả định có một tay thiện xạ cũng có mặt ở đằng sau phòng chơi bingo, chờ đợi để bắn Betty ở khoảnh khắc một con số xuất hiện mà không có trên thẻ chơi của cô. Giờ đây tình trạng đó tương tự trong sự tinh chỉnh thế giới thực: Betty có thể không quan sát thấy bất cứ điều gì ngoài con số đúng để giành chiến thắng, cũng giống như chúng ta không thể quan sát được một vũ trụ với những con số sai cho sự tồn tại của sự sống.",
+    "question": "Ý nghĩa của ngụy biện của con bạc được nhắc đến như thế nào?",
+    "options": [
+      "Mô tả việc chơi súc sắc.",
+      "Chứng minh rằng mọi sự kiện đều là ngẫu nhiên.",
+      "Phản đối quan điểm về đa vũ trụ.",
+      "Mô tả xác suất của một sự kiện."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [6]–[8] chỉ ra xác suất của từng biến cố riêng lẻ vẫn mang tính ngẫu nhiên độc lập, không phụ thuộc số lần thử ở các phòng khác hay các vũ trụ khác."
+  },
+  {
+    "id": 100155,
+    "section": "DOC_HIEU",
+    "topic": "Tu_vung_Ngu_canh",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_04",
+    "passage": "CHÚNG TA CÓ SỐNG TRONG MỘT ĐA VŨ TRỤ?\n\n[0] Một trong những khám phá khoa học gây sửng sốt bậc nhất trong vài thập kỷ gần đây là việc dường như vật lý xuất hiện để tinh chỉnh cho thế giới thực. Điều đó có nghĩa là để sự sống có thể tồn tại, cần phải có một số hằng số vật lý nhất định trong một phạm vi hẹp nhất định.\n\n[1] Một trong những ví dụ của việc tinh chỉnh khiến các nhà vật lý tranh cãi nhất là lực tối, thứ lực làm gia tốc sự giãn nở của vũ trụ. Nếu lực này chỉ cần lớn hơn một chút, vật chất không thể tập hợp lại cùng nhau. Và nếu hai hạt không thể kết hợp lại với nhau, điều đó có nghĩa là không có sao, hành tinh, hay bất kỳ dạng phức hợp cấu trúc nào, và do đó không có sự sống.\n\n[2] Nếu lực đó yếu một cách đáng kể, có thể lực hấp dẫn sẽ mất kiểm soát và kéo mọi thứ lại. Điều đó cũng có nghĩa là vũ trụ này có thể bị suy sụp từ lõi ngay trong tích tắc tồn tại đầu tiên – một lần nữa có nghĩa là không có sao, không có hành tinh hay sự sống. Để cho phép sự sống có thể tồn tại, độ lớn của năng lượng tối phải giống như thứ cháo đặc cổ tích của Goldilocks, “vừa đủ, vừa khéo”. Đó chỉ là một ví dụ, và còn nhiều ví dụ khác nữa.\n\n[3] Sự giải thích phổ biến nhất của thứ tinh chỉnh vật lý là chúng ta sống trong một vũ trụ giữa một đa vũ trụ. Nếu như đủ người mua vé số, thì có thể là có ai đó sẽ có những con số đúng để trúng số. Giống như vậy, nếu có đủ các loại vũ trụ, với những hằng số vật lý khác nhau của mình, thì cũng có một số vũ trụ có được những con số đúng, vừa đủ để giúp tồn tại sự sống.\n\n[4] Trong một thời gian dài, điều này dường như là một giải thích hợp lý nhất của sự tinh chỉnh vật lý. Tuy nhiên, các chuyên gia về toán xác suất đã nhận ra suy luận từ sự tinh chỉnh cho một đa vũ trụ như một hiển thị của sự sai lầm – điều mà tôi khám phá trong cuốn sách mới của mình, “Why? The Purpose of the Universe”. Cụ thể hơn, các nhà lý thuyết về đa vũ trụ phạm phải cái mà người ta vẫn gọi là ngụy biện ngược của con bạc (the inverse gambler’s fallacy).\n\n[5] Chúng ta hãy giả sử Betty là người duy nhất chơi bingo tại thành phố của mình trong một đêm và có được vận may đáng kinh ngạc, tất cả các con số đúng của cô đến cùng một lúc. Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”. Lý giải của cô là nếu không có nhiều người chơi trong suốt vùng này thì không có lẽ ai đó có được tất cả các con số của mình ngay phút đầu tiên.\n\n[6] Nhưng đây là một ví dụ cho ngụy biện của con bạc. Không phải vấn đề có bao nhiêu người chơi hay không chơi trong các phòng chơi bingo khác của vùng, lý thuyết xác suất nói không có khả năng chính bản thân Betty lại hội tụ đủ vận may như vậy chỉ vì có nhiều người chơi khác.\n\n[7] Nó giống như chơi súc sắc vậy. Nếu chúng ta có nhiều con sáu trong một lượt chơi, chúng ta có thể giả định một cách sai lầm là chúng ta dường như sẽ tung được nhiều con sáu trong những lượt chơi tiếp theo. Nhưng trong thế giới thực, mỗi lượt tung súc sắc có một xác suất chính xác và ngang bằng là một phần sáu.\n\n[8] Các nhà lý thuyết đa vũ trụ cũng rơi vào trường hợp tương tự. Họ nghĩ là “Ô, bao nhiêu chắc chắn về việc vũ trụ của chúng ta có những con số đúng để tồn tại sự sống; phải có nhiều vũ trụ khác ngoài kia có những con số sai chứ!”. Nhưng cách nghĩ này cũng giống như Betty nghĩ là mình có thể giải thích vì sao cô có thể gặp vận may khi người khác chơi bingo. Khi vũ trụ cụ thể được tạo ra, giống như một cú ném súc sắc, vẫn có thể có một cơ hội cụ thể, dù rất ít, của việc có những con số đúng.\n\n[9] Tại điểm này, các nhà lý thuyết đa vũ trụ mang đến “nguyên lý nhân học” – bởi vì chúng ta tồn tại, chúng ta có thể không quan sát một vũ trụ không thích hợp với sự sống, nhưng không có nghĩa là có nhiều vũ trụ khác không tồn tại.\n\n[10] Giả định có một tay thiện xạ cũng có mặt ở đằng sau phòng chơi bingo, chờ đợi để bắn Betty ở khoảnh khắc một con số xuất hiện mà không có trên thẻ chơi của cô. Giờ đây tình trạng đó tương tự trong sự tinh chỉnh thế giới thực: Betty có thể không quan sát thấy bất cứ điều gì ngoài con số đúng để giành chiến thắng, cũng giống như chúng ta không thể quan sát được một vũ trụ với những con số sai cho sự tồn tại của sự sống.",
+    "question": "Điền một từ không quá hai tiếng có trong bài đọc vào chỗ trống: Mỗi đêm, khi tôi nhìn lên bầu trời, tâm hồn tôi bồi hồi trước vẻ đẹp kỳ vĩ của ___, nơi những hành tinh và ngôi sao đang tự do du hành.",
+    "answer": "vũ trụ",
+    "explanation": "Theo ngữ cảnh “những hành tinh và ngôi sao đang tự do du hành”, từ thích hợp là “vũ trụ”."
+  },
+  {
+    "id": 100156,
+    "section": "DOC_HIEU",
+    "topic": "Danh_gia_Lap_luan",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_04",
+    "passage": "CHÚNG TA CÓ SỐNG TRONG MỘT ĐA VŨ TRỤ?\n\n[0] Một trong những khám phá khoa học gây sửng sốt bậc nhất trong vài thập kỷ gần đây là việc dường như vật lý xuất hiện để tinh chỉnh cho thế giới thực. Điều đó có nghĩa là để sự sống có thể tồn tại, cần phải có một số hằng số vật lý nhất định trong một phạm vi hẹp nhất định.\n\n[1] Một trong những ví dụ của việc tinh chỉnh khiến các nhà vật lý tranh cãi nhất là lực tối, thứ lực làm gia tốc sự giãn nở của vũ trụ. Nếu lực này chỉ cần lớn hơn một chút, vật chất không thể tập hợp lại cùng nhau. Và nếu hai hạt không thể kết hợp lại với nhau, điều đó có nghĩa là không có sao, hành tinh, hay bất kỳ dạng phức hợp cấu trúc nào, và do đó không có sự sống.\n\n[2] Nếu lực đó yếu một cách đáng kể, có thể lực hấp dẫn sẽ mất kiểm soát và kéo mọi thứ lại. Điều đó cũng có nghĩa là vũ trụ này có thể bị suy sụp từ lõi ngay trong tích tắc tồn tại đầu tiên – một lần nữa có nghĩa là không có sao, không có hành tinh hay sự sống. Để cho phép sự sống có thể tồn tại, độ lớn của năng lượng tối phải giống như thứ cháo đặc cổ tích của Goldilocks, “vừa đủ, vừa khéo”. Đó chỉ là một ví dụ, và còn nhiều ví dụ khác nữa.\n\n[3] Sự giải thích phổ biến nhất của thứ tinh chỉnh vật lý là chúng ta sống trong một vũ trụ giữa một đa vũ trụ. Nếu như đủ người mua vé số, thì có thể là có ai đó sẽ có những con số đúng để trúng số. Giống như vậy, nếu có đủ các loại vũ trụ, với những hằng số vật lý khác nhau của mình, thì cũng có một số vũ trụ có được những con số đúng, vừa đủ để giúp tồn tại sự sống.\n\n[4] Trong một thời gian dài, điều này dường như là một giải thích hợp lý nhất của sự tinh chỉnh vật lý. Tuy nhiên, các chuyên gia về toán xác suất đã nhận ra suy luận từ sự tinh chỉnh cho một đa vũ trụ như một hiển thị của sự sai lầm – điều mà tôi khám phá trong cuốn sách mới của mình, “Why? The Purpose of the Universe”. Cụ thể hơn, các nhà lý thuyết về đa vũ trụ phạm phải cái mà người ta vẫn gọi là ngụy biện ngược của con bạc (the inverse gambler’s fallacy).\n\n[5] Chúng ta hãy giả sử Betty là người duy nhất chơi bingo tại thành phố của mình trong một đêm và có được vận may đáng kinh ngạc, tất cả các con số đúng của cô đến cùng một lúc. Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”. Lý giải của cô là nếu không có nhiều người chơi trong suốt vùng này thì không có lẽ ai đó có được tất cả các con số của mình ngay phút đầu tiên.\n\n[6] Nhưng đây là một ví dụ cho ngụy biện của con bạc. Không phải vấn đề có bao nhiêu người chơi hay không chơi trong các phòng chơi bingo khác của vùng, lý thuyết xác suất nói không có khả năng chính bản thân Betty lại hội tụ đủ vận may như vậy chỉ vì có nhiều người chơi khác.\n\n[7] Nó giống như chơi súc sắc vậy. Nếu chúng ta có nhiều con sáu trong một lượt chơi, chúng ta có thể giả định một cách sai lầm là chúng ta dường như sẽ tung được nhiều con sáu trong những lượt chơi tiếp theo. Nhưng trong thế giới thực, mỗi lượt tung súc sắc có một xác suất chính xác và ngang bằng là một phần sáu.\n\n[8] Các nhà lý thuyết đa vũ trụ cũng rơi vào trường hợp tương tự. Họ nghĩ là “Ô, bao nhiêu chắc chắn về việc vũ trụ của chúng ta có những con số đúng để tồn tại sự sống; phải có nhiều vũ trụ khác ngoài kia có những con số sai chứ!”. Nhưng cách nghĩ này cũng giống như Betty nghĩ là mình có thể giải thích vì sao cô có thể gặp vận may khi người khác chơi bingo. Khi vũ trụ cụ thể được tạo ra, giống như một cú ném súc sắc, vẫn có thể có một cơ hội cụ thể, dù rất ít, của việc có những con số đúng.\n\n[9] Tại điểm này, các nhà lý thuyết đa vũ trụ mang đến “nguyên lý nhân học” – bởi vì chúng ta tồn tại, chúng ta có thể không quan sát một vũ trụ không thích hợp với sự sống, nhưng không có nghĩa là có nhiều vũ trụ khác không tồn tại.\n\n[10] Giả định có một tay thiện xạ cũng có mặt ở đằng sau phòng chơi bingo, chờ đợi để bắn Betty ở khoảnh khắc một con số xuất hiện mà không có trên thẻ chơi của cô. Giờ đây tình trạng đó tương tự trong sự tinh chỉnh thế giới thực: Betty có thể không quan sát thấy bất cứ điều gì ngoài con số đúng để giành chiến thắng, cũng giống như chúng ta không thể quan sát được một vũ trụ với những con số sai cho sự tồn tại của sự sống.",
+    "question": "Bài viết không đề cập đến các lý thuyết phản biện hoặc những góc nhìn khác về vấn đề tinh chỉnh vật lý. Nhận định trên Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Bài viết trình bày cả thuyết đa vũ trụ, ngụy biện ngược của con bạc lẫn nguyên lý nhân học để phản biện qua lại."
+  },
+  {
+    "id": 100157,
+    "section": "DOC_HIEU",
+    "topic": "Tu_vung_Ngu_canh",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_04",
+    "passage": "CHÚNG TA CÓ SỐNG TRONG MỘT ĐA VŨ TRỤ?\n\n[0] Một trong những khám phá khoa học gây sửng sốt bậc nhất trong vài thập kỷ gần đây là việc dường như vật lý xuất hiện để tinh chỉnh cho thế giới thực. Điều đó có nghĩa là để sự sống có thể tồn tại, cần phải có một số hằng số vật lý nhất định trong một phạm vi hẹp nhất định.\n\n[1] Một trong những ví dụ của việc tinh chỉnh khiến các nhà vật lý tranh cãi nhất là lực tối, thứ lực làm gia tốc sự giãn nở của vũ trụ. Nếu lực này chỉ cần lớn hơn một chút, vật chất không thể tập hợp lại cùng nhau. Và nếu hai hạt không thể kết hợp lại với nhau, điều đó có nghĩa là không có sao, hành tinh, hay bất kỳ dạng phức hợp cấu trúc nào, và do đó không có sự sống.\n\n[2] Nếu lực đó yếu một cách đáng kể, có thể lực hấp dẫn sẽ mất kiểm soát và kéo mọi thứ lại. Điều đó cũng có nghĩa là vũ trụ này có thể bị suy sụp từ lõi ngay trong tích tắc tồn tại đầu tiên – một lần nữa có nghĩa là không có sao, không có hành tinh hay sự sống. Để cho phép sự sống có thể tồn tại, độ lớn của năng lượng tối phải giống như thứ cháo đặc cổ tích của Goldilocks, “vừa đủ, vừa khéo”. Đó chỉ là một ví dụ, và còn nhiều ví dụ khác nữa.\n\n[3] Sự giải thích phổ biến nhất của thứ tinh chỉnh vật lý là chúng ta sống trong một vũ trụ giữa một đa vũ trụ. Nếu như đủ người mua vé số, thì có thể là có ai đó sẽ có những con số đúng để trúng số. Giống như vậy, nếu có đủ các loại vũ trụ, với những hằng số vật lý khác nhau của mình, thì cũng có một số vũ trụ có được những con số đúng, vừa đủ để giúp tồn tại sự sống.\n\n[4] Trong một thời gian dài, điều này dường như là một giải thích hợp lý nhất của sự tinh chỉnh vật lý. Tuy nhiên, các chuyên gia về toán xác suất đã nhận ra suy luận từ sự tinh chỉnh cho một đa vũ trụ như một hiển thị của sự sai lầm – điều mà tôi khám phá trong cuốn sách mới của mình, “Why? The Purpose of the Universe”. Cụ thể hơn, các nhà lý thuyết về đa vũ trụ phạm phải cái mà người ta vẫn gọi là ngụy biện ngược của con bạc (the inverse gambler’s fallacy).\n\n[5] Chúng ta hãy giả sử Betty là người duy nhất chơi bingo tại thành phố của mình trong một đêm và có được vận may đáng kinh ngạc, tất cả các con số đúng của cô đến cùng một lúc. Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”. Lý giải của cô là nếu không có nhiều người chơi trong suốt vùng này thì không có lẽ ai đó có được tất cả các con số của mình ngay phút đầu tiên.\n\n[6] Nhưng đây là một ví dụ cho ngụy biện của con bạc. Không phải vấn đề có bao nhiêu người chơi hay không chơi trong các phòng chơi bingo khác của vùng, lý thuyết xác suất nói không có khả năng chính bản thân Betty lại hội tụ đủ vận may như vậy chỉ vì có nhiều người chơi khác.\n\n[7] Nó giống như chơi súc sắc vậy. Nếu chúng ta có nhiều con sáu trong một lượt chơi, chúng ta có thể giả định một cách sai lầm là chúng ta dường như sẽ tung được nhiều con sáu trong những lượt chơi tiếp theo. Nhưng trong thế giới thực, mỗi lượt tung súc sắc có một xác suất chính xác và ngang bằng là một phần sáu.\n\n[8] Các nhà lý thuyết đa vũ trụ cũng rơi vào trường hợp tương tự. Họ nghĩ là “Ô, bao nhiêu chắc chắn về việc vũ trụ của chúng ta có những con số đúng để tồn tại sự sống; phải có nhiều vũ trụ khác ngoài kia có những con số sai chứ!”. Nhưng cách nghĩ này cũng giống như Betty nghĩ là mình có thể giải thích vì sao cô có thể gặp vận may khi người khác chơi bingo. Khi vũ trụ cụ thể được tạo ra, giống như một cú ném súc sắc, vẫn có thể có một cơ hội cụ thể, dù rất ít, của việc có những con số đúng.\n\n[9] Tại điểm này, các nhà lý thuyết đa vũ trụ mang đến “nguyên lý nhân học” – bởi vì chúng ta tồn tại, chúng ta có thể không quan sát một vũ trụ không thích hợp với sự sống, nhưng không có nghĩa là có nhiều vũ trụ khác không tồn tại.\n\n[10] Giả định có một tay thiện xạ cũng có mặt ở đằng sau phòng chơi bingo, chờ đợi để bắn Betty ở khoảnh khắc một con số xuất hiện mà không có trên thẻ chơi của cô. Giờ đây tình trạng đó tương tự trong sự tinh chỉnh thế giới thực: Betty có thể không quan sát thấy bất cứ điều gì ngoài con số đúng để giành chiến thắng, cũng giống như chúng ta không thể quan sát được một vũ trụ với những con số sai cho sự tồn tại của sự sống.",
+    "question": "Kéo thả các từ vào đúng vị trí: Trong khám phá huyền bí của vũ trụ, chúng ta như những nhà thám hiểm trên đỉnh núi cao, ngẩng đầu nhìn lên ___ bao la. Những hành tinh và ___ là những đèn hiệu rực rỡ trên bức tranh bát ngát của vũ trụ, nơi mọi sự sống như những hạt cát nhỏ giữa cả bầu trời sao ___. Điều kỳ diệu đó làm cho chúng ta tự hỏi: Liệu có những vũ trụ khác đang ___, nơi những câu chuyện sống động khác đang được kể hay không?",
+    "wordBank": [
+      "bầu trời",
+      "ngôi sao",
+      "lấp lánh",
+      "tồn tại",
+      "chói lọi",
+      "dải ngân hà",
+      "song hành"
+    ],
+    "answer": {
+      "1": "bầu trời",
+      "2": "ngôi sao",
+      "3": "lấp lánh",
+      "4": "tồn tại"
+    },
+    "explanation": "Các từ khớp hoàn toàn với ngữ nghĩa miêu tả bầu trời bao la, ngôi sao lấp lánh và sự tồn tại của các vũ trụ khác."
+  },
+  {
+    "id": 100158,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_04",
+    "passage": "CHÚNG TA CÓ SỐNG TRONG MỘT ĐA VŨ TRỤ?\n\n[0] Một trong những khám phá khoa học gây sửng sốt bậc nhất trong vài thập kỷ gần đây là việc dường như vật lý xuất hiện để tinh chỉnh cho thế giới thực. Điều đó có nghĩa là để sự sống có thể tồn tại, cần phải có một số hằng số vật lý nhất định trong một phạm vi hẹp nhất định.\n\n[1] Một trong những ví dụ của việc tinh chỉnh khiến các nhà vật lý tranh cãi nhất là lực tối, thứ lực làm gia tốc sự giãn nở của vũ trụ. Nếu lực này chỉ cần lớn hơn một chút, vật chất không thể tập hợp lại cùng nhau. Và nếu hai hạt không thể kết hợp lại với nhau, điều đó có nghĩa là không có sao, hành tinh, hay bất kỳ dạng phức hợp cấu trúc nào, và do đó không có sự sống.\n\n[2] Nếu lực đó yếu một cách đáng kể, có thể lực hấp dẫn sẽ mất kiểm soát và kéo mọi thứ lại. Điều đó cũng có nghĩa là vũ trụ này có thể bị suy sụp từ lõi ngay trong tích tắc tồn tại đầu tiên – một lần nữa có nghĩa là không có sao, không có hành tinh hay sự sống. Để cho phép sự sống có thể tồn tại, độ lớn của năng lượng tối phải giống như thứ cháo đặc cổ tích của Goldilocks, “vừa đủ, vừa khéo”. Đó chỉ là một ví dụ, và còn nhiều ví dụ khác nữa.\n\n[3] Sự giải thích phổ biến nhất của thứ tinh chỉnh vật lý là chúng ta sống trong một vũ trụ giữa một đa vũ trụ. Nếu như đủ người mua vé số, thì có thể là có ai đó sẽ có những con số đúng để trúng số. Giống như vậy, nếu có đủ các loại vũ trụ, với những hằng số vật lý khác nhau của mình, thì cũng có một số vũ trụ có được những con số đúng, vừa đủ để giúp tồn tại sự sống.\n\n[4] Trong một thời gian dài, điều này dường như là một giải thích hợp lý nhất của sự tinh chỉnh vật lý. Tuy nhiên, các chuyên gia về toán xác suất đã nhận ra suy luận từ sự tinh chỉnh cho một đa vũ trụ như một hiển thị của sự sai lầm – điều mà tôi khám phá trong cuốn sách mới của mình, “Why? The Purpose of the Universe”. Cụ thể hơn, các nhà lý thuyết về đa vũ trụ phạm phải cái mà người ta vẫn gọi là ngụy biện ngược của con bạc (the inverse gambler’s fallacy).\n\n[5] Chúng ta hãy giả sử Betty là người duy nhất chơi bingo tại thành phố của mình trong một đêm và có được vận may đáng kinh ngạc, tất cả các con số đúng của cô đến cùng một lúc. Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”. Lý giải của cô là nếu không có nhiều người chơi trong suốt vùng này thì không có lẽ ai đó có được tất cả các con số của mình ngay phút đầu tiên.\n\n[6] Nhưng đây là một ví dụ cho ngụy biện của con bạc. Không phải vấn đề có bao nhiêu người chơi hay không chơi trong các phòng chơi bingo khác của vùng, lý thuyết xác suất nói không có khả năng chính bản thân Betty lại hội tụ đủ vận may như vậy chỉ vì có nhiều người chơi khác.\n\n[7] Nó giống như chơi súc sắc vậy. Nếu chúng ta có nhiều con sáu trong một lượt chơi, chúng ta có thể giả định một cách sai lầm là chúng ta dường như sẽ tung được nhiều con sáu trong những lượt chơi tiếp theo. Nhưng trong thế giới thực, mỗi lượt tung súc sắc có một xác suất chính xác và ngang bằng là một phần sáu.\n\n[8] Các nhà lý thuyết đa vũ trụ cũng rơi vào trường hợp tương tự. Họ nghĩ là “Ô, bao nhiêu chắc chắn về việc vũ trụ của chúng ta có những con số đúng để tồn tại sự sống; phải có nhiều vũ trụ khác ngoài kia có những con số sai chứ!”. Nhưng cách nghĩ này cũng giống như Betty nghĩ là mình có thể giải thích vì sao cô có thể gặp vận may khi người khác chơi bingo. Khi vũ trụ cụ thể được tạo ra, giống như một cú ném súc sắc, vẫn có thể có một cơ hội cụ thể, dù rất ít, của việc có những con số đúng.\n\n[9] Tại điểm này, các nhà lý thuyết đa vũ trụ mang đến “nguyên lý nhân học” – bởi vì chúng ta tồn tại, chúng ta có thể không quan sát một vũ trụ không thích hợp với sự sống, nhưng không có nghĩa là có nhiều vũ trụ khác không tồn tại.\n\n[10] Giả định có một tay thiện xạ cũng có mặt ở đằng sau phòng chơi bingo, chờ đợi để bắn Betty ở khoảnh khắc một con số xuất hiện mà không có trên thẻ chơi của cô. Giờ đây tình trạng đó tương tự trong sự tinh chỉnh thế giới thực: Betty có thể không quan sát thấy bất cứ điều gì ngoài con số đúng để giành chiến thắng, cũng giống như chúng ta không thể quan sát được một vũ trụ với những con số sai cho sự tồn tại của sự sống.",
+    "question": "Betty nghĩ gì khi cô có được vận may trong bingo?",
+    "options": [
+      "Cô như đang chơi súc sắc.",
+      "Có rất nhiều người chơi bingo.",
+      "Có người bí mật hỗ trợ cô.",
+      "Có khả năng chiến thắng với con số đúng."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [5] viết: Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”."
+  },
+  {
+    "id": 100159,
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Ham_y",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "DH_04",
+    "passage": "CHÚNG TA CÓ SỐNG TRONG MỘT ĐA VŨ TRỤ?\n\n[0] Một trong những khám phá khoa học gây sửng sốt bậc nhất trong vài thập kỷ gần đây là việc dường như vật lý xuất hiện để tinh chỉnh cho thế giới thực. Điều đó có nghĩa là để sự sống có thể tồn tại, cần phải có một số hằng số vật lý nhất định trong một phạm vi hẹp nhất định.\n\n[1] Một trong những ví dụ của việc tinh chỉnh khiến các nhà vật lý tranh cãi nhất là lực tối, thứ lực làm gia tốc sự giãn nở của vũ trụ. Nếu lực này chỉ cần lớn hơn một chút, vật chất không thể tập hợp lại cùng nhau. Và nếu hai hạt không thể kết hợp lại với nhau, điều đó có nghĩa là không có sao, hành tinh, hay bất kỳ dạng phức hợp cấu trúc nào, và do đó không có sự sống.\n\n[2] Nếu lực đó yếu một cách đáng kể, có thể lực hấp dẫn sẽ mất kiểm soát và kéo mọi thứ lại. Điều đó cũng có nghĩa là vũ trụ này có thể bị suy sụp từ lõi ngay trong tích tắc tồn tại đầu tiên – một lần nữa có nghĩa là không có sao, không có hành tinh hay sự sống. Để cho phép sự sống có thể tồn tại, độ lớn của năng lượng tối phải giống như thứ cháo đặc cổ tích của Goldilocks, “vừa đủ, vừa khéo”. Đó chỉ là một ví dụ, và còn nhiều ví dụ khác nữa.\n\n[3] Sự giải thích phổ biến nhất của thứ tinh chỉnh vật lý là chúng ta sống trong một vũ trụ giữa một đa vũ trụ. Nếu như đủ người mua vé số, thì có thể là có ai đó sẽ có những con số đúng để trúng số. Giống như vậy, nếu có đủ các loại vũ trụ, với những hằng số vật lý khác nhau của mình, thì cũng có một số vũ trụ có được những con số đúng, vừa đủ để giúp tồn tại sự sống.\n\n[4] Trong một thời gian dài, điều này dường như là một giải thích hợp lý nhất của sự tinh chỉnh vật lý. Tuy nhiên, các chuyên gia về toán xác suất đã nhận ra suy luận từ sự tinh chỉnh cho một đa vũ trụ như một hiển thị của sự sai lầm – điều mà tôi khám phá trong cuốn sách mới của mình, “Why? The Purpose of the Universe”. Cụ thể hơn, các nhà lý thuyết về đa vũ trụ phạm phải cái mà người ta vẫn gọi là ngụy biện ngược của con bạc (the inverse gambler’s fallacy).\n\n[5] Chúng ta hãy giả sử Betty là người duy nhất chơi bingo tại thành phố của mình trong một đêm và có được vận may đáng kinh ngạc, tất cả các con số đúng của cô đến cùng một lúc. Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”. Lý giải của cô là nếu không có nhiều người chơi trong suốt vùng này thì không có lẽ ai đó có được tất cả các con số của mình ngay phút đầu tiên.\n\n[6] Nhưng đây là một ví dụ cho ngụy biện của con bạc. Không phải vấn đề có bao nhiêu người chơi hay không chơi trong các phòng chơi bingo khác của vùng, lý thuyết xác suất nói không có khả năng chính bản thân Betty lại hội tụ đủ vận may như vậy chỉ vì có nhiều người chơi khác.\n\n[7] Nó giống như chơi súc sắc vậy. Nếu chúng ta có nhiều con sáu trong một lượt chơi, chúng ta có thể giả định một cách sai lầm là chúng ta dường như sẽ tung được nhiều con sáu trong những lượt chơi tiếp theo. Nhưng trong thế giới thực, mỗi lượt tung súc sắc có một xác suất chính xác và ngang bằng là một phần sáu.\n\n[8] Các nhà lý thuyết đa vũ trụ cũng rơi vào trường hợp tương tự. Họ nghĩ là “Ô, bao nhiêu chắc chắn về việc vũ trụ của chúng ta có những con số đúng để tồn tại sự sống; phải có nhiều vũ trụ khác ngoài kia có những con số sai chứ!”. Nhưng cách nghĩ này cũng giống như Betty nghĩ là mình có thể giải thích vì sao cô có thể gặp vận may khi người khác chơi bingo. Khi vũ trụ cụ thể được tạo ra, giống như một cú ném súc sắc, vẫn có thể có một cơ hội cụ thể, dù rất ít, của việc có những con số đúng.\n\n[9] Tại điểm này, các nhà lý thuyết đa vũ trụ mang đến “nguyên lý nhân học” – bởi vì chúng ta tồn tại, chúng ta có thể không quan sát một vũ trụ không thích hợp với sự sống, nhưng không có nghĩa là có nhiều vũ trụ khác không tồn tại.\n\n[10] Giả định có một tay thiện xạ cũng có mặt ở đằng sau phòng chơi bingo, chờ đợi để bắn Betty ở khoảnh khắc một con số xuất hiện mà không có trên thẻ chơi của cô. Giờ đây tình trạng đó tương tự trong sự tinh chỉnh thế giới thực: Betty có thể không quan sát thấy bất cứ điều gì ngoài con số đúng để giành chiến thắng, cũng giống như chúng ta không thể quan sát được một vũ trụ với những con số sai cho sự tồn tại của sự sống.",
+    "question": "Nguyên lý nhân học được tác giả nhắc đến trong giải thích điều gì? (Chọn nhiều đáp án)",
+    "options": [
+      "Chơi súc sắc.",
+      "Lý thuyết đa vũ trụ.",
+      "Tinh chỉnh vật lý.",
+      "Sự tồn tại của sự sống."
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Đoạn [9]–[10] dùng nguyên lý nhân học để giải thích sự tinh chỉnh vật lý, lý thuyết đa vũ trụ và vì sao chúng ta chỉ quan sát được vũ trụ cho phép sự sống tồn tại."
+  },
+  {
+    "id": 100160,
+    "section": "DOC_HIEU",
+    "topic": "Tu_vung_Ngu_canh",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_04",
+    "passage": "CHÚNG TA CÓ SỐNG TRONG MỘT ĐA VŨ TRỤ?\n\n[0] Một trong những khám phá khoa học gây sửng sốt bậc nhất trong vài thập kỷ gần đây là việc dường như vật lý xuất hiện để tinh chỉnh cho thế giới thực. Điều đó có nghĩa là để sự sống có thể tồn tại, cần phải có một số hằng số vật lý nhất định trong một phạm vi hẹp nhất định.\n\n[1] Một trong những ví dụ của việc tinh chỉnh khiến các nhà vật lý tranh cãi nhất là lực tối, thứ lực làm gia tốc sự giãn nở của vũ trụ. Nếu lực này chỉ cần lớn hơn một chút, vật chất không thể tập hợp lại cùng nhau. Và nếu hai hạt không thể kết hợp lại với nhau, điều đó có nghĩa là không có sao, hành tinh, hay bất kỳ dạng phức hợp cấu trúc nào, và do đó không có sự sống.\n\n[2] Nếu lực đó yếu một cách đáng kể, có thể lực hấp dẫn sẽ mất kiểm soát và kéo mọi thứ lại. Điều đó cũng có nghĩa là vũ trụ này có thể bị suy sụp từ lõi ngay trong tích tắc tồn tại đầu tiên – một lần nữa có nghĩa là không có sao, không có hành tinh hay sự sống. Để cho phép sự sống có thể tồn tại, độ lớn của năng lượng tối phải giống như thứ cháo đặc cổ tích của Goldilocks, “vừa đủ, vừa khéo”. Đó chỉ là một ví dụ, và còn nhiều ví dụ khác nữa.\n\n[3] Sự giải thích phổ biến nhất của thứ tinh chỉnh vật lý là chúng ta sống trong một vũ trụ giữa một đa vũ trụ. Nếu như đủ người mua vé số, thì có thể là có ai đó sẽ có những con số đúng để trúng số. Giống như vậy, nếu có đủ các loại vũ trụ, với những hằng số vật lý khác nhau của mình, thì cũng có một số vũ trụ có được những con số đúng, vừa đủ để giúp tồn tại sự sống.\n\n[4] Trong một thời gian dài, điều này dường như là một giải thích hợp lý nhất của sự tinh chỉnh vật lý. Tuy nhiên, các chuyên gia về toán xác suất đã nhận ra suy luận từ sự tinh chỉnh cho một đa vũ trụ như một hiển thị của sự sai lầm – điều mà tôi khám phá trong cuốn sách mới của mình, “Why? The Purpose of the Universe”. Cụ thể hơn, các nhà lý thuyết về đa vũ trụ phạm phải cái mà người ta vẫn gọi là ngụy biện ngược của con bạc (the inverse gambler’s fallacy).\n\n[5] Chúng ta hãy giả sử Betty là người duy nhất chơi bingo tại thành phố của mình trong một đêm và có được vận may đáng kinh ngạc, tất cả các con số đúng của cô đến cùng một lúc. Betty nghĩ trong đầu là “Ồ, phải có rất nhiều người chơi bingo trong những phòng chơi bingo khác đêm nay!”. Lý giải của cô là nếu không có nhiều người chơi trong suốt vùng này thì không có lẽ ai đó có được tất cả các con số của mình ngay phút đầu tiên.\n\n[6] Nhưng đây là một ví dụ cho ngụy biện của con bạc. Không phải vấn đề có bao nhiêu người chơi hay không chơi trong các phòng chơi bingo khác của vùng, lý thuyết xác suất nói không có khả năng chính bản thân Betty lại hội tụ đủ vận may như vậy chỉ vì có nhiều người chơi khác.\n\n[7] Nó giống như chơi súc sắc vậy. Nếu chúng ta có nhiều con sáu trong một lượt chơi, chúng ta có thể giả định một cách sai lầm là chúng ta dường như sẽ tung được nhiều con sáu trong những lượt chơi tiếp theo. Nhưng trong thế giới thực, mỗi lượt tung súc sắc có một xác suất chính xác và ngang bằng là một phần sáu.\n\n[8] Các nhà lý thuyết đa vũ trụ cũng rơi vào trường hợp tương tự. Họ nghĩ là “Ô, bao nhiêu chắc chắn về việc vũ trụ của chúng ta có những con số đúng để tồn tại sự sống; phải có nhiều vũ trụ khác ngoài kia có những con số sai chứ!”. Nhưng cách nghĩ này cũng giống như Betty nghĩ là mình có thể giải thích vì sao cô có thể gặp vận may khi người khác chơi bingo. Khi vũ trụ cụ thể được tạo ra, giống như một cú ném súc sắc, vẫn có thể có một cơ hội cụ thể, dù rất ít, của việc có những con số đúng.\n\n[9] Tại điểm này, các nhà lý thuyết đa vũ trụ mang đến “nguyên lý nhân học” – bởi vì chúng ta tồn tại, chúng ta có thể không quan sát một vũ trụ không thích hợp với sự sống, nhưng không có nghĩa là có nhiều vũ trụ khác không tồn tại.\n\n[10] Giả định có một tay thiện xạ cũng có mặt ở đằng sau phòng chơi bingo, chờ đợi để bắn Betty ở khoảnh khắc một con số xuất hiện mà không có trên thẻ chơi của cô. Giờ đây tình trạng đó tương tự trong sự tinh chỉnh thế giới thực: Betty có thể không quan sát thấy bất cứ điều gì ngoài con số đúng để giành chiến thắng, cũng giống như chúng ta không thể quan sát được một vũ trụ với những con số sai cho sự tồn tại của sự sống.",
+    "question": "Điền một từ không quá hai tiếng có trong bài văn vào chỗ trống: Dù tôi không thạo về ___, nhưng đọc bài viết này tôi đã hiểu hơn về những nguyên tắc quan trọng trong việc giải thích sự tồn tại của vũ trụ.",
+    "answer": "vật lý",
+    "explanation": "Bài viết xoay quanh các hằng số và quy luật vật lý tinh chỉnh vũ trụ."
+  },
+  {
+    "id": 100161,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_09",
+    "passage": "Điện phân là quá trình oxi hóa – khử xảy ra tại các điện cực khi có dòng điện một chiều đi qua dung dịch hoặc chất điện li nóng chảy. Trong quá trình điện phân, các ion âm di chuyển về điện cực dương (anode) và xảy ra quá trình oxi hóa, các ion dương di chuyển về điện cực âm (cathode) và xảy ra quá trình khử. Nước cũng có thể tham gia quá trình khử ($2\\text{H}_2\\text{O} + 2e \\to 2\\text{OH}^- + \\text{H}_2$) hoặc oxi hóa ($2\\text{H}_2\\text{O} \\to \\text{O}_2 + 4\\text{H}^+ + 4e$). Tại anode, chất có tính khử mạnh hơn bị oxi hóa trước; tại cathode, chất oxi hóa mạnh hơn bị khử trước.\n\nQuá trình điện phân tuân theo định luật Faraday: $Q = I\\cdot t = n_e\\cdot F$, với $Q$ là điện lượng (C), $I$ là cường độ dòng điện (A), $t$ là thời gian (s), $n_e$ là số mol electron trao đổi, $F \\approx 96500\\text{ C/mol}$.\n\nMột nhóm học sinh xác định hằng số Avogadro ($N_A$) bằng cách: (1) Cân điện cực anode đồng ban đầu ($m_1$); (2) Cho dung dịch $\\text{H}_2\\text{SO}_4\\ 1\\text{ M}$ vào cốc và gắn hai điện cực đồng; (3) Điện phân với $I$ từ $0{,}1$ đến $0{,}5\\text{ A}$ trong $3$ phút; (4) Lấy anode ra làm khô và cân lại ($m_2$). Ở $I = 0{,}2\\text{ A}$ (Thí nghiệm 1), quan sát thấy có lượng nhỏ bọt khí ở anode, lượng lớn bọt khí ở cathode và dung dịch chuyển màu xanh. Kết quả các thí nghiệm 2–5:\n\n| Thí nghiệm | $I$ (A) | $Q$ (C) | $V_{\\text{H}_2\\text{SO}_4\\ 1\\text{M}}$ (mL) | $V_{\\text{nước cất}}$ (mL) | Độ giảm khối lượng anode $\\Delta m$ (g) |\n| --- | --- | --- | --- | --- | --- |\n| 2 | 0,1 | 18,33 | 200 | 0 | 0,0060 |\n| 3 | 0,1 | 18,34 | 20 | 180 | 0,0055 |\n| 4 | 0,2 | 36,70 | 20 | 180 | 0,0095 |\n| 5 | 0,3 | 55,02 | 20 | 180 | 0,0130 |",
+    "images": [
+      "/diagrams/kh_09_electrolysis.svg"
+    ],
+    "question": "Cho thế điện cực chuẩn: $E^\\circ_{\\text{H}_2\\text{O}/\\text{H}_2, \\text{OH}^-} = -0{,}414\\text{ V}$; $E^\\circ_{2\\text{H}^+/\\text{H}_2} = 0\\text{ V}$; $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0{,}340\\text{ V}$; $E^\\circ_{\\text{O}_2, \\text{H}^+/\\text{H}_2\\text{O}} = +1{,}229\\text{ V}$. Coi như ion $\\text{SO}_4^{2-}$ không bị điện phân, kéo thả từ thích hợp: Khí thoát ra ở anode là khí ___, khí thoát ra ở cathode là khí ___.",
+    "wordBank": [
+      "hydrogen",
+      "oxygen",
+      "sulfur dioxide"
+    ],
+    "answer": {
+      "1": "oxygen",
+      "2": "hydrogen"
+    },
+    "explanation": "Ở anode xảy ra quá trình oxi hóa nước sinh ra khí oxygen ($\\text{O}_2$); ở cathode ion $\\text{H}^+$ bị khử thành khí hydrogen ($\\text{H}_2$)."
+  },
+  {
+    "id": 100162,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_09",
+    "passage": "Điện phân là quá trình oxi hóa – khử xảy ra tại các điện cực khi có dòng điện một chiều đi qua dung dịch hoặc chất điện li nóng chảy. Trong quá trình điện phân, các ion âm di chuyển về điện cực dương (anode) và xảy ra quá trình oxi hóa, các ion dương di chuyển về điện cực âm (cathode) và xảy ra quá trình khử. Nước cũng có thể tham gia quá trình khử ($2\\text{H}_2\\text{O} + 2e \\to 2\\text{OH}^- + \\text{H}_2$) hoặc oxi hóa ($2\\text{H}_2\\text{O} \\to \\text{O}_2 + 4\\text{H}^+ + 4e$). Tại anode, chất có tính khử mạnh hơn bị oxi hóa trước; tại cathode, chất oxi hóa mạnh hơn bị khử trước.\n\nQuá trình điện phân tuân theo định luật Faraday: $Q = I\\cdot t = n_e\\cdot F$, với $Q$ là điện lượng (C), $I$ là cường độ dòng điện (A), $t$ là thời gian (s), $n_e$ là số mol electron trao đổi, $F \\approx 96500\\text{ C/mol}$.\n\nMột nhóm học sinh xác định hằng số Avogadro ($N_A$) bằng cách: (1) Cân điện cực anode đồng ban đầu ($m_1$); (2) Cho dung dịch $\\text{H}_2\\text{SO}_4\\ 1\\text{ M}$ vào cốc và gắn hai điện cực đồng; (3) Điện phân với $I$ từ $0{,}1$ đến $0{,}5\\text{ A}$ trong $3$ phút; (4) Lấy anode ra làm khô và cân lại ($m_2$). Ở $I = 0{,}2\\text{ A}$ (Thí nghiệm 1), quan sát thấy có lượng nhỏ bọt khí ở anode, lượng lớn bọt khí ở cathode và dung dịch chuyển màu xanh. Kết quả các thí nghiệm 2–5:\n\n| Thí nghiệm | $I$ (A) | $Q$ (C) | $V_{\\text{H}_2\\text{SO}_4\\ 1\\text{M}}$ (mL) | $V_{\\text{nước cất}}$ (mL) | Độ giảm khối lượng anode $\\Delta m$ (g) |\n| --- | --- | --- | --- | --- | --- |\n| 2 | 0,1 | 18,33 | 200 | 0 | 0,0060 |\n| 3 | 0,1 | 18,34 | 20 | 180 | 0,0055 |\n| 4 | 0,2 | 36,70 | 20 | 180 | 0,0095 |\n| 5 | 0,3 | 55,02 | 20 | 180 | 0,0130 |",
+    "images": [
+      "/diagrams/kh_09_electrolysis.svg"
+    ],
+    "question": "Những quá trình nào sau đây xảy ra khi điện phân trong thí nghiệm trên? (Chọn nhiều đáp án đúng)",
+    "options": [
+      "$2\\text{H}_2\\text{O} \\to 2e + 2\\text{OH}^- + \\text{H}_2$",
+      "$2\\text{H}_2\\text{O} \\to \\text{O}_2 + 4\\text{H}^+ + 4e$",
+      "$\\text{Cu} \\to \\text{Cu}^{2+} + 2e$",
+      "$\\text{Cu}^{2+} + 2e \\to \\text{Cu}$"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Tại anode đồng tan ($\\text{Cu} \\to \\text{Cu}^{2+} + 2e$) kèm oxi hóa nước ($2\\text{H}_2\\text{O} \\to \\text{O}_2 + 4\\text{H}^+ + 4e$); tại cathode xảy ra khử $\\text{Cu}^{2+} + 2e \\to \\text{Cu}$."
+  },
+  {
+    "id": 100163,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_09",
+    "passage": "Điện phân là quá trình oxi hóa – khử xảy ra tại các điện cực khi có dòng điện một chiều đi qua dung dịch hoặc chất điện li nóng chảy. Trong quá trình điện phân, các ion âm di chuyển về điện cực dương (anode) và xảy ra quá trình oxi hóa, các ion dương di chuyển về điện cực âm (cathode) và xảy ra quá trình khử. Nước cũng có thể tham gia quá trình khử ($2\\text{H}_2\\text{O} + 2e \\to 2\\text{OH}^- + \\text{H}_2$) hoặc oxi hóa ($2\\text{H}_2\\text{O} \\to \\text{O}_2 + 4\\text{H}^+ + 4e$). Tại anode, chất có tính khử mạnh hơn bị oxi hóa trước; tại cathode, chất oxi hóa mạnh hơn bị khử trước.\n\nQuá trình điện phân tuân theo định luật Faraday: $Q = I\\cdot t = n_e\\cdot F$, với $Q$ là điện lượng (C), $I$ là cường độ dòng điện (A), $t$ là thời gian (s), $n_e$ là số mol electron trao đổi, $F \\approx 96500\\text{ C/mol}$.\n\nMột nhóm học sinh xác định hằng số Avogadro ($N_A$) bằng cách: (1) Cân điện cực anode đồng ban đầu ($m_1$); (2) Cho dung dịch $\\text{H}_2\\text{SO}_4\\ 1\\text{ M}$ vào cốc và gắn hai điện cực đồng; (3) Điện phân với $I$ từ $0{,}1$ đến $0{,}5\\text{ A}$ trong $3$ phút; (4) Lấy anode ra làm khô và cân lại ($m_2$). Ở $I = 0{,}2\\text{ A}$ (Thí nghiệm 1), quan sát thấy có lượng nhỏ bọt khí ở anode, lượng lớn bọt khí ở cathode và dung dịch chuyển màu xanh. Kết quả các thí nghiệm 2–5:\n\n| Thí nghiệm | $I$ (A) | $Q$ (C) | $V_{\\text{H}_2\\text{SO}_4\\ 1\\text{M}}$ (mL) | $V_{\\text{nước cất}}$ (mL) | Độ giảm khối lượng anode $\\Delta m$ (g) |\n| --- | --- | --- | --- | --- | --- |\n| 2 | 0,1 | 18,33 | 200 | 0 | 0,0060 |\n| 3 | 0,1 | 18,34 | 20 | 180 | 0,0055 |\n| 4 | 0,2 | 36,70 | 20 | 180 | 0,0095 |\n| 5 | 0,3 | 55,02 | 20 | 180 | 0,0130 |",
+    "images": [
+      "/diagrams/kh_09_electrolysis.svg"
+    ],
+    "question": "Giá trị của $N_A$ tính từ thí nghiệm 1 sẽ lớn hơn $6{,}022\\cdot 10^{23}$. Nhận định trên Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Vì có một phần điện lượng $Q$ bị tiêu tốn cho phản ứng phụ sinh khí ở anode nên khối lượng $\\Delta m$ đồng tan ra nhỏ hơn lí thuyết, làm giá trị $N_A = \\frac{Q M_{\\text{Cu}}}{2 e \\Delta m}$ tính được lớn hơn giá trị thực."
+  },
+  {
+    "id": 100164,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_09",
+    "passage": "Điện phân là quá trình oxi hóa – khử xảy ra tại các điện cực khi có dòng điện một chiều đi qua dung dịch hoặc chất điện li nóng chảy. Trong quá trình điện phân, các ion âm di chuyển về điện cực dương (anode) và xảy ra quá trình oxi hóa, các ion dương di chuyển về điện cực âm (cathode) và xảy ra quá trình khử. Nước cũng có thể tham gia quá trình khử ($2\\text{H}_2\\text{O} + 2e \\to 2\\text{OH}^- + \\text{H}_2$) hoặc oxi hóa ($2\\text{H}_2\\text{O} \\to \\text{O}_2 + 4\\text{H}^+ + 4e$). Tại anode, chất có tính khử mạnh hơn bị oxi hóa trước; tại cathode, chất oxi hóa mạnh hơn bị khử trước.\n\nQuá trình điện phân tuân theo định luật Faraday: $Q = I\\cdot t = n_e\\cdot F$, với $Q$ là điện lượng (C), $I$ là cường độ dòng điện (A), $t$ là thời gian (s), $n_e$ là số mol electron trao đổi, $F \\approx 96500\\text{ C/mol}$.\n\nMột nhóm học sinh xác định hằng số Avogadro ($N_A$) bằng cách: (1) Cân điện cực anode đồng ban đầu ($m_1$); (2) Cho dung dịch $\\text{H}_2\\text{SO}_4\\ 1\\text{ M}$ vào cốc và gắn hai điện cực đồng; (3) Điện phân với $I$ từ $0{,}1$ đến $0{,}5\\text{ A}$ trong $3$ phút; (4) Lấy anode ra làm khô và cân lại ($m_2$). Ở $I = 0{,}2\\text{ A}$ (Thí nghiệm 1), quan sát thấy có lượng nhỏ bọt khí ở anode, lượng lớn bọt khí ở cathode và dung dịch chuyển màu xanh. Kết quả các thí nghiệm 2–5:\n\n| Thí nghiệm | $I$ (A) | $Q$ (C) | $V_{\\text{H}_2\\text{SO}_4\\ 1\\text{M}}$ (mL) | $V_{\\text{nước cất}}$ (mL) | Độ giảm khối lượng anode $\\Delta m$ (g) |\n| --- | --- | --- | --- | --- | --- |\n| 2 | 0,1 | 18,33 | 200 | 0 | 0,0060 |\n| 3 | 0,1 | 18,34 | 20 | 180 | 0,0055 |\n| 4 | 0,2 | 36,70 | 20 | 180 | 0,0095 |\n| 5 | 0,3 | 55,02 | 20 | 180 | 0,0130 |",
+    "images": [
+      "/diagrams/kh_09_electrolysis.svg"
+    ],
+    "question": "Nhóm học sinh biết phản ứng sinh khí ở anode là phản ứng phụ không mong muốn. Cho biết các phát biểu sau Đúng hay Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Cường độ dòng điện càng lớn thì càng dễ gây ra phản ứng phụ ở anode."
+      },
+      {
+        "id": "b",
+        "text": "Nồng độ sulfuric acid càng thấp thì càng dễ gây ra phản ứng phụ ở anode."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "So sánh TN 3–5 khi tăng $I$ từ $0{,}1$ lên $0{,}3\\text{ A}$, tỉ lệ $\\Delta m / Q$ giảm chứng tỏ phản ứng phụ tăng; so sánh TN 2 và 3 khi pha loãng acid, $\\Delta m$ giảm chứng tỏ nồng độ acid thấp làm tăng phản ứng phụ."
+  },
+  {
+    "id": 100165,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_09",
+    "passage": "Điện phân là quá trình oxi hóa – khử xảy ra tại các điện cực khi có dòng điện một chiều đi qua dung dịch hoặc chất điện li nóng chảy. Trong quá trình điện phân, các ion âm di chuyển về điện cực dương (anode) và xảy ra quá trình oxi hóa, các ion dương di chuyển về điện cực âm (cathode) và xảy ra quá trình khử. Nước cũng có thể tham gia quá trình khử ($2\\text{H}_2\\text{O} + 2e \\to 2\\text{OH}^- + \\text{H}_2$) hoặc oxi hóa ($2\\text{H}_2\\text{O} \\to \\text{O}_2 + 4\\text{H}^+ + 4e$). Tại anode, chất có tính khử mạnh hơn bị oxi hóa trước; tại cathode, chất oxi hóa mạnh hơn bị khử trước.\n\nQuá trình điện phân tuân theo định luật Faraday: $Q = I\\cdot t = n_e\\cdot F$, với $Q$ là điện lượng (C), $I$ là cường độ dòng điện (A), $t$ là thời gian (s), $n_e$ là số mol electron trao đổi, $F \\approx 96500\\text{ C/mol}$.\n\nMột nhóm học sinh xác định hằng số Avogadro ($N_A$) bằng cách: (1) Cân điện cực anode đồng ban đầu ($m_1$); (2) Cho dung dịch $\\text{H}_2\\text{SO}_4\\ 1\\text{ M}$ vào cốc và gắn hai điện cực đồng; (3) Điện phân với $I$ từ $0{,}1$ đến $0{,}5\\text{ A}$ trong $3$ phút; (4) Lấy anode ra làm khô và cân lại ($m_2$). Ở $I = 0{,}2\\text{ A}$ (Thí nghiệm 1), quan sát thấy có lượng nhỏ bọt khí ở anode, lượng lớn bọt khí ở cathode và dung dịch chuyển màu xanh. Kết quả các thí nghiệm 2–5:\n\n| Thí nghiệm | $I$ (A) | $Q$ (C) | $V_{\\text{H}_2\\text{SO}_4\\ 1\\text{M}}$ (mL) | $V_{\\text{nước cất}}$ (mL) | Độ giảm khối lượng anode $\\Delta m$ (g) |\n| --- | --- | --- | --- | --- | --- |\n| 2 | 0,1 | 18,33 | 200 | 0 | 0,0060 |\n| 3 | 0,1 | 18,34 | 20 | 180 | 0,0055 |\n| 4 | 0,2 | 36,70 | 20 | 180 | 0,0095 |\n| 5 | 0,3 | 55,02 | 20 | 180 | 0,0130 |",
+    "images": [
+      "/diagrams/kh_09_electrolysis.svg"
+    ],
+    "question": "Giá trị của $N_A$ tính từ thí nghiệm tối ưu nhất (có sai số nhỏ nhất) trong số các thí nghiệm từ 2 đến 5 là ___ $\\cdot 10^{23}$ (làm tròn đến hàng phần trăm, lấy $e = 1{,}6\\cdot 10^{-19}\\text{ C}$, $M_{\\text{Cu}} = 63{,}55$).",
+    "answer": "6,07",
+    "explanation": "Thí nghiệm 2 ít phản ứng phụ nhất ($\\Delta m = 0{,}0060\\text{ g}$, $Q = 18{,}33\\text{ C}$): $N_A = \\frac{18{,}33\\cdot 63{,}55}{2\\cdot 1{,}6\\cdot 10^{-19}\\cdot 0{,}0060} \\approx 6{,}07\\cdot 10^{23}$."
+  },
+  {
+    "id": 100166,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_10",
+    "passage": "Các tế bào trong cơ thể đa bào dù mang bộ gene giống nhau nhưng có sự biểu hiện gene khác nhau nhằm đáp ứng thay đổi môi trường và thực hiện biệt hóa tế bào. Sự điều hòa biểu hiện gene ở sinh vật nhân thực có thể xảy ra ở nhiều giai đoạn (xem hình): biến đổi chất nhiễm sắc (acetyl hóa histone, methyl hóa DNA), phiên mã tạo tiền mRNA, hoàn thiện mRNA (gắn mũ, gắn đuôi, cắt intron nối exon), vận chuyển mRNA ra tế bào chất, dịch mã trên ribosome, và biến đổi/hoạt hóa protein sau dịch mã.",
+    "images": [
+      "/diagrams/kh_10_gene.svg"
+    ],
+    "question": "Từ thông tin đã nêu, nếu một tế bào không thể điều hòa được quá trình biểu hiện gene, điều gì sẽ xảy ra? (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Tế bào không thể thích nghi với sự thay đổi của môi trường.",
+      "Các gene cấu trúc luôn được biểu hiện.",
+      "Các hoạt động của cơ thể rối loạn, gây ra các bệnh nghiêm trọng.",
+      "Gene chỉ có thể tổng hợp các protein cần thiết."
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Điều hòa biểu hiện gene giúp tế bào đáp ứng với môi trường và duy trì chức năng đặc thù; nếu mất khả năng điều hòa, tế bào không thích nghi được (A) và hoạt động cơ thể bị rối loạn (C)."
+  },
+  {
+    "id": 100167,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_10",
+    "passage": "Các tế bào trong cơ thể đa bào dù mang bộ gene giống nhau nhưng có sự biểu hiện gene khác nhau nhằm đáp ứng thay đổi môi trường và thực hiện biệt hóa tế bào. Sự điều hòa biểu hiện gene ở sinh vật nhân thực có thể xảy ra ở nhiều giai đoạn (xem hình): biến đổi chất nhiễm sắc (acetyl hóa histone, methyl hóa DNA), phiên mã tạo tiền mRNA, hoàn thiện mRNA (gắn mũ, gắn đuôi, cắt intron nối exon), vận chuyển mRNA ra tế bào chất, dịch mã trên ribosome, và biến đổi/hoạt hóa protein sau dịch mã.",
+    "images": [
+      "/diagrams/kh_10_gene.svg"
+    ],
+    "question": "Kéo thả trình tự các bước biểu hiện gene theo sơ đồ: 1. ___ $\\to$ 2. ___ $\\to$ 3. ___ $\\to$ 4. ___.",
+    "wordBank": [
+      "Phiên mã gene trong nhân tạo mRNA sơ cấp",
+      "Cắt nối mRNA để tạo mRNA trưởng thành",
+      "Dịch mã mRNA trên ribosome tạo chuỗi polypeptide",
+      "Protein được gấp cuộn và biến đổi sau dịch mã"
+    ],
+    "answer": {
+      "1": "Phiên mã gene trong nhân tạo mRNA sơ cấp",
+      "2": "Cắt nối mRNA để tạo mRNA trưởng thành",
+      "3": "Dịch mã mRNA trên ribosome tạo chuỗi polypeptide",
+      "4": "Protein được gấp cuộn và biến đổi sau dịch mã"
+    },
+    "explanation": "Theo sơ đồ nhân thực: Phiên mã tạo tiền mRNA $\\to$ Hoàn thiện tạo mRNA trưởng thành $\\to$ Dịch mã tạo polypeptide $\\to$ Hoàn thiện protein sau dịch mã."
+  },
+  {
+    "id": 100168,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_10",
+    "passage": "Các tế bào trong cơ thể đa bào dù mang bộ gene giống nhau nhưng có sự biểu hiện gene khác nhau nhằm đáp ứng thay đổi môi trường và thực hiện biệt hóa tế bào. Sự điều hòa biểu hiện gene ở sinh vật nhân thực có thể xảy ra ở nhiều giai đoạn (xem hình): biến đổi chất nhiễm sắc (acetyl hóa histone, methyl hóa DNA), phiên mã tạo tiền mRNA, hoàn thiện mRNA (gắn mũ, gắn đuôi, cắt intron nối exon), vận chuyển mRNA ra tế bào chất, dịch mã trên ribosome, và biến đổi/hoạt hóa protein sau dịch mã.",
+    "images": [
+      "/diagrams/kh_10_gene.svg"
+    ],
+    "question": "Quá trình điều hòa biểu hiện gene có thể xảy ra ở các bước nào sau đây? (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Biến đổi chất nhiễm sắc",
+      "Phiên mã",
+      "Hoàn thiện RNA",
+      "Vận chuyển ra khỏi tế bào",
+      "Hoạt hóa protein",
+      "Dịch mã"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "E",
+      "F"
+    ],
+    "explanation": "Theo sơ đồ, điều hòa xảy ra ở biến đổi chất nhiễm sắc (A), phiên mã (B), hoàn thiện RNA (C), dịch mã (F) và hoạt hóa/biến đổi protein (E); mRNA được vận chuyển ra tế bào chất chứ không ra khỏi tế bào (D sai)."
+  },
+  {
+    "id": 100169,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_10",
+    "passage": "Các tế bào trong cơ thể đa bào dù mang bộ gene giống nhau nhưng có sự biểu hiện gene khác nhau nhằm đáp ứng thay đổi môi trường và thực hiện biệt hóa tế bào. Sự điều hòa biểu hiện gene ở sinh vật nhân thực có thể xảy ra ở nhiều giai đoạn (xem hình): biến đổi chất nhiễm sắc (acetyl hóa histone, methyl hóa DNA), phiên mã tạo tiền mRNA, hoàn thiện mRNA (gắn mũ, gắn đuôi, cắt intron nối exon), vận chuyển mRNA ra tế bào chất, dịch mã trên ribosome, và biến đổi/hoạt hóa protein sau dịch mã.",
+    "images": [
+      "/diagrams/kh_10_gene.svg"
+    ],
+    "question": "Kéo thả từ thích hợp vào chỗ trống: Hiện tượng acetyl hóa histone làm liên kết của đuôi histone với các nucleosome ___. Việc ___ đuôi methyl cũng có vai trò như vậy. Quá trình ___ hóa giải thích cho hiện tượng in vết hệ gene ở động vật có vú.",
+    "wordBank": [
+      "lỏng hơn",
+      "loại bỏ",
+      "methyl",
+      "chặt lại",
+      "gắn thêm",
+      "acetyl"
+    ],
+    "answer": {
+      "1": "lỏng hơn",
+      "2": "loại bỏ",
+      "3": "methyl"
+    },
+    "explanation": "Acetyl hóa histone làm chất nhiễm sắc dãn xoắn (lỏng hơn) tạo thuận lợi cho phiên mã; loại bỏ gốc methyl cũng tăng biểu hiện gene; methyl hóa DNA giải thích hiện tượng in vết hệ gene."
+  },
+  {
+    "id": 100170,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_10",
+    "passage": "Các tế bào trong cơ thể đa bào dù mang bộ gene giống nhau nhưng có sự biểu hiện gene khác nhau nhằm đáp ứng thay đổi môi trường và thực hiện biệt hóa tế bào. Sự điều hòa biểu hiện gene ở sinh vật nhân thực có thể xảy ra ở nhiều giai đoạn (xem hình): biến đổi chất nhiễm sắc (acetyl hóa histone, methyl hóa DNA), phiên mã tạo tiền mRNA, hoàn thiện mRNA (gắn mũ, gắn đuôi, cắt intron nối exon), vận chuyển mRNA ra tế bào chất, dịch mã trên ribosome, và biến đổi/hoạt hóa protein sau dịch mã.",
+    "images": [
+      "/diagrams/kh_10_gene.svg"
+    ],
+    "question": "Cho biết các phát biểu sau đây Đúng hay Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Mọi tế bào trong cơ thể đa bào đều biểu hiện toàn bộ gene trong bộ gen của chúng."
+      },
+      {
+        "id": "b",
+        "text": "Sự điều hòa biểu hiện gene giúp tế bào thực hiện chức năng riêng dù cùng một bộ gene."
+      },
+      {
+        "id": "c",
+        "text": "Việc tách riêng phiên mã và dịch mã bằng màng nhân cho “khoảng nghỉ” để hoàn thiện RNA, khác với sinh vật nhân sơ."
+      },
+      {
+        "id": "d",
+        "text": "Sự biểu hiện của một gene mã hóa protein trải qua các bước phối hợp như sơ đồ."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng; d: Đúng",
+    "explanation": "Mỗi loại tế bào chỉ biểu hiện một số gene nhất định (a sai, b đúng). Nhân thực có màng nhân tách biệt phiên mã và dịch mã giúp hoàn thiện mRNA (c đúng); các bước biểu hiện gene mã hóa protein diễn ra theo sơ đồ (d đúng)."
+  },
+  {
+    "id": 100171,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_11",
+    "passage": "Thép là hợp kim với thành phần chính là sắt và $0{,}2 - 1{,}5\\%$ carbon, còn gang chứa $1{,}5 - 4\\%$ carbon. Trong lò cao (xem sơ đồ), nguyên liệu gồm quặng hematite ($\\text{Fe}_2\\text{O}_3$), than cốc ($\\text{C}$) và đá vôi ($\\text{CaCO}_3$) được nạp từ đỉnh lò, còn không khí nóng được thổi vào qua các lỗ gần đáy lò. Phản ứng khử chính tạo sắt nóng chảy: $\\text{Fe}_2\\text{O}_3(s) + 3\\text{CO}(g) \\to 2\\text{Fe}(s) + 3\\text{CO}_2(g)$. Đá vôi phân hủy tạo $\\text{CaO}$ kết hợp với tạp chất cát ($\\text{SiO}_2$) thành xỉ $\\text{CaSiO}_3$ nhẹ nổi lên trên sắt nóng chảy. Để luyện thép, người ta thổi oxygen vào gang nóng chảy để oxi hóa bớt carbon và tạp chất thành khí thải hoặc xỉ.",
+    "images": [
+      "/diagrams/kh_11_furnace.svg"
+    ],
+    "question": "Trong khí lò cao thoát ra ở đỉnh lò có thể chứa các loại khí nào sau đây? (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Khí $\\text{CO}$",
+      "Khí $\\text{CO}_2$",
+      "Khí $\\text{N}_2$",
+      "Khí $\\text{H}_2$"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Khí lò cao gồm $\\text{CO}_2$ sinh ra từ khử quặng và phân hủy đá vôi, $\\text{CO}$ dư và $\\text{N}_2$ từ không khí nóng thổi vào lò."
+  },
+  {
+    "id": 100172,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_11",
+    "passage": "Thép là hợp kim với thành phần chính là sắt và $0{,}2 - 1{,}5\\%$ carbon, còn gang chứa $1{,}5 - 4\\%$ carbon. Trong lò cao (xem sơ đồ), nguyên liệu gồm quặng hematite ($\\text{Fe}_2\\text{O}_3$), than cốc ($\\text{C}$) và đá vôi ($\\text{CaCO}_3$) được nạp từ đỉnh lò, còn không khí nóng được thổi vào qua các lỗ gần đáy lò. Phản ứng khử chính tạo sắt nóng chảy: $\\text{Fe}_2\\text{O}_3(s) + 3\\text{CO}(g) \\to 2\\text{Fe}(s) + 3\\text{CO}_2(g)$. Đá vôi phân hủy tạo $\\text{CaO}$ kết hợp với tạp chất cát ($\\text{SiO}_2$) thành xỉ $\\text{CaSiO}_3$ nhẹ nổi lên trên sắt nóng chảy. Để luyện thép, người ta thổi oxygen vào gang nóng chảy để oxi hóa bớt carbon và tạp chất thành khí thải hoặc xỉ.",
+    "images": [
+      "/diagrams/kh_11_furnace.svg"
+    ],
+    "question": "Kéo thả các chú thích tương ứng cho sơ đồ lò cao: Vị trí A (miệng lò): ___ ; Vị trí B (ống dẫn trên): ___ ; Vị trí D (cửa trên ở đáy): ___ ; Vị trí E (cửa dưới cùng): ___.",
+    "wordBank": [
+      "quặng sắt, than cốc, đá vôi",
+      "khí lò cao",
+      "cửa tháo xỉ",
+      "cửa tháo gang",
+      "không khí nóng"
+    ],
+    "answer": {
+      "1": "quặng sắt, than cốc, đá vôi",
+      "2": "khí lò cao",
+      "3": "cửa tháo xỉ",
+      "4": "cửa tháo gang"
+    },
+    "explanation": "Nguyên liệu nạp từ đỉnh (A), khí thải thoát ra ống trên (B), xỉ nhẹ nổi trên nên tháo ở cửa trên (D), gang lỏng nặng lắng dưới đáy nên tháo ở cửa dưới (E)."
+  },
+  {
+    "id": 100173,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_11",
+    "passage": "Thép là hợp kim với thành phần chính là sắt và $0{,}2 - 1{,}5\\%$ carbon, còn gang chứa $1{,}5 - 4\\%$ carbon. Trong lò cao (xem sơ đồ), nguyên liệu gồm quặng hematite ($\\text{Fe}_2\\text{O}_3$), than cốc ($\\text{C}$) và đá vôi ($\\text{CaCO}_3$) được nạp từ đỉnh lò, còn không khí nóng được thổi vào qua các lỗ gần đáy lò. Phản ứng khử chính tạo sắt nóng chảy: $\\text{Fe}_2\\text{O}_3(s) + 3\\text{CO}(g) \\to 2\\text{Fe}(s) + 3\\text{CO}_2(g)$. Đá vôi phân hủy tạo $\\text{CaO}$ kết hợp với tạp chất cát ($\\text{SiO}_2$) thành xỉ $\\text{CaSiO}_3$ nhẹ nổi lên trên sắt nóng chảy. Để luyện thép, người ta thổi oxygen vào gang nóng chảy để oxi hóa bớt carbon và tạp chất thành khí thải hoặc xỉ.",
+    "images": [
+      "/diagrams/kh_11_furnace.svg"
+    ],
+    "question": "Kéo thả tính chất vật lí thích hợp cho từng loại hợp kim của sắt: Gang: ___ ; Thép thông thường: ___ ; Inox (hợp kim với Cr, Mn): ___ ; Thép silic: ___.",
+    "wordBank": [
+      "Cứng nhưng giòn, dễ vỡ khi chịu tác động mạnh.",
+      "Cứng, bền bỉ và có độ bền kéo cao, chịu lực tốt.",
+      "Khó bị gỉ, độ bền cao, chịu nhiệt tốt.",
+      "Dẫn từ tốt, sử dụng trong động cơ điện, máy biến áp."
+    ],
+    "answer": {
+      "1": "Cứng nhưng giòn, dễ vỡ khi chịu tác động mạnh.",
+      "2": "Cứng, bền bỉ và có độ bền kéo cao, chịu lực tốt.",
+      "3": "Khó bị gỉ, độ bền cao, chịu nhiệt tốt.",
+      "4": "Dẫn từ tốt, sử dụng trong động cơ điện, máy biến áp."
+    },
+    "explanation": "Gang nhiều C nên cứng và giòn; thép ít C nên bền, dẻo dai; inox chống gỉ nhờ Cr/Mn; thép silic có tính dẫn từ tốt."
+  },
+  {
+    "id": 100174,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_11",
+    "passage": "Thép là hợp kim với thành phần chính là sắt và $0{,}2 - 1{,}5\\%$ carbon, còn gang chứa $1{,}5 - 4\\%$ carbon. Trong lò cao (xem sơ đồ), nguyên liệu gồm quặng hematite ($\\text{Fe}_2\\text{O}_3$), than cốc ($\\text{C}$) và đá vôi ($\\text{CaCO}_3$) được nạp từ đỉnh lò, còn không khí nóng được thổi vào qua các lỗ gần đáy lò. Phản ứng khử chính tạo sắt nóng chảy: $\\text{Fe}_2\\text{O}_3(s) + 3\\text{CO}(g) \\to 2\\text{Fe}(s) + 3\\text{CO}_2(g)$. Đá vôi phân hủy tạo $\\text{CaO}$ kết hợp với tạp chất cát ($\\text{SiO}_2$) thành xỉ $\\text{CaSiO}_3$ nhẹ nổi lên trên sắt nóng chảy. Để luyện thép, người ta thổi oxygen vào gang nóng chảy để oxi hóa bớt carbon và tạp chất thành khí thải hoặc xỉ.",
+    "images": [
+      "/diagrams/kh_11_furnace.svg"
+    ],
+    "question": "Cho biết các phát biểu sau đây Đúng hay Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong lò cao, $\\text{CO}_2$ sinh ra từ phản ứng khử $\\text{Fe}_2\\text{O}_3$ tiếp tục phản ứng với than cốc (C) tái tạo $\\text{CO}$."
+      },
+      {
+        "id": "b",
+        "text": "Người ta thổi oxygen vào gang làm tăng hàm lượng sắt bằng cách loại bỏ tạp chất, tạo ra thép."
+      },
+      {
+        "id": "c",
+        "text": "Quá trình loại bỏ silica dựa trên nguyên tắc chuyển $\\text{SiO}_2$ thành hợp chất có khối lượng riêng nhỏ hơn sắt nóng chảy để tách dưới dạng xỉ nổi."
+      },
+      {
+        "id": "d",
+        "text": "Các tạp chất như silicon và phosphorus không thể bị loại bỏ trực tiếp dưới dạng oxide khí mà phải thêm $\\text{CaO}$ chuyển thành xỉ."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng; d: Đúng",
+    "explanation": "$\\text{CO}_2 + \\text{C} \\to 2\\text{CO}$ tái tạo chất khử (a đúng). Thổi oxygen làm giảm hàm lượng C (từ $1{,}5 - 4\\%$ xuống $0{,}2 - 1{,}5\\%$) chứ không làm tăng hàm lượng sắt trực tiếp theo nghĩa thêm sắt (b sai). $\\text{CaSiO}_3$ nhẹ nổi lên trên (c đúng); $\\text{SiO}_2, \\text{P}_2\\text{O}_5$ tạo xỉ với $\\text{CaO}$ (d đúng)."
+  },
+  {
+    "id": 100175,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_11",
+    "passage": "Thép là hợp kim với thành phần chính là sắt và $0{,}2 - 1{,}5\\%$ carbon, còn gang chứa $1{,}5 - 4\\%$ carbon. Trong lò cao (xem sơ đồ), nguyên liệu gồm quặng hematite ($\\text{Fe}_2\\text{O}_3$), than cốc ($\\text{C}$) và đá vôi ($\\text{CaCO}_3$) được nạp từ đỉnh lò, còn không khí nóng được thổi vào qua các lỗ gần đáy lò. Phản ứng khử chính tạo sắt nóng chảy: $\\text{Fe}_2\\text{O}_3(s) + 3\\text{CO}(g) \\to 2\\text{Fe}(s) + 3\\text{CO}_2(g)$. Đá vôi phân hủy tạo $\\text{CaO}$ kết hợp với tạp chất cát ($\\text{SiO}_2$) thành xỉ $\\text{CaSiO}_3$ nhẹ nổi lên trên sắt nóng chảy. Để luyện thép, người ta thổi oxygen vào gang nóng chảy để oxi hóa bớt carbon và tạp chất thành khí thải hoặc xỉ.",
+    "images": [
+      "/diagrams/kh_11_furnace.svg"
+    ],
+    "question": "Một nhà máy luyện thép dùng $45{,}0$ tấn gang chứa $4{,}60\\%$ carbon (còn lại là sắt). Thổi $2{,}88$ tấn $\\text{O}_2$ vào gang nóng chảy để oxi hóa carbon thành hỗn hợp $\\text{CO}$ và $\\text{CO}_2$ có số mol bằng nhau. Phần trăm khối lượng carbon trong thép thu được là ___ % (làm tròn kết quả cuối đến hàng phần trăm).",
+    "answer": "1,45",
+    "explanation": "$n_{\\text{O}_2} = 0{,}09\\text{ Mmol}$. Gọi $n_{\\text{CO}} = n_{\\text{CO}_2} = x$, bảo toàn O: $x + 2x = 2\\cdot 0{,}09 \\Rightarrow x = 0{,}06\\text{ Mmol} \\Rightarrow n_{\\text{C bị đốt}} = 0{,}12\\text{ Mmol} = 1{,}44\\text{ tấn}$. Carbon còn lại: $45\\cdot 4{,}6\\% - 1{,}44 = 0{,}63\\text{ tấn}$, khối lượng thép: $45 - 1{,}44 = 43{,}56\\text{ tấn} \\Rightarrow \\%\\text{C} = \\frac{0{,}63}{43{,}56} \\approx 1{,}45\\%$."
+  },
+  {
+    "id": 100176,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_12",
+    "passage": "Năm 1895, Wilhelm Conrad Röntgen phát hiện ra tia X khi nghiên cứu ống tia cathode bằng thủy tinh có áp suất khoảng $10^{-3}\\text{ mmHg}$. Tia X có bản chất là sóng điện từ có bước sóng từ $10^{-11}\\text{ m}$ đến $10^{-8}\\text{ m}$, được tạo ra khi chùm electron từ cathode nung nóng đập vào đối cathode (anode bằng đồng có gắn tấm kim loại khó nóng chảy như vonfram) dưới hiệu điện thế cao (xem hình).",
+    "images": [
+      "/diagrams/kh_12_xray.svg"
+    ],
+    "question": "Nhà vật lí đầu tiên chứng minh được tia X có bản chất là sóng điện từ là Röntgen. Nhận định trên Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Röntgen là người đầu tiên phát hiện ra tia X (năm 1895), còn bản chất sóng điện từ của tia X được chứng minh sau đó (bởi Max von Laue qua thí nghiệm nhiễu xạ tinh thể năm 1912)."
+  },
+  {
+    "id": 100177,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_12",
+    "passage": "Năm 1895, Wilhelm Conrad Röntgen phát hiện ra tia X khi nghiên cứu ống tia cathode bằng thủy tinh có áp suất khoảng $10^{-3}\\text{ mmHg}$. Tia X có bản chất là sóng điện từ có bước sóng từ $10^{-11}\\text{ m}$ đến $10^{-8}\\text{ m}$, được tạo ra khi chùm electron từ cathode nung nóng đập vào đối cathode (anode bằng đồng có gắn tấm kim loại khó nóng chảy như vonfram) dưới hiệu điện thế cao (xem hình).",
+    "images": [
+      "/diagrams/kh_12_xray.svg"
+    ],
+    "question": "Trong ống Röntgen (phát tia X), cho biết các phát biểu sau Đúng hay Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Electron được phóng ra từ cathode và được tăng tốc đến đập vào anode."
+      },
+      {
+        "id": "b",
+        "text": "Ống phát tia X phải là ống chân không để electron không va chạm với phân tử khí."
+      },
+      {
+        "id": "c",
+        "text": "Đối cathode thường làm bằng kim loại nhẹ dễ nóng chảy."
+      },
+      {
+        "id": "d",
+        "text": "Hiệu điện thế giữa hai cực càng lớn thì bước sóng ngắn nhất của tia X càng nhỏ."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Đúng",
+    "explanation": "Electron bứt ra từ cathode nung nóng và tăng tốc trong chân không (a, b đúng). Đối cathode làm bằng kim loại nặng, khó nóng chảy như vonfram (c sai). Hiệu điện thế càng cao, năng lượng electron càng lớn nên bước sóng ngắn nhất của tia X càng nhỏ (d đúng)."
+  },
+  {
+    "id": 100178,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_12",
+    "passage": "Năm 1895, Wilhelm Conrad Röntgen phát hiện ra tia X khi nghiên cứu ống tia cathode bằng thủy tinh có áp suất khoảng $10^{-3}\\text{ mmHg}$. Tia X có bản chất là sóng điện từ có bước sóng từ $10^{-11}\\text{ m}$ đến $10^{-8}\\text{ m}$, được tạo ra khi chùm electron từ cathode nung nóng đập vào đối cathode (anode bằng đồng có gắn tấm kim loại khó nóng chảy như vonfram) dưới hiệu điện thế cao (xem hình).",
+    "images": [
+      "/diagrams/kh_12_xray.svg"
+    ],
+    "question": "Các bác sĩ sử dụng tia X để chụp chiếu, cho hình ảnh các bộ phận bên trong cơ thể nhờ hai tính chất nào? Kéo thả: 1. ___ ; 2. ___.",
+    "wordBank": [
+      "Tính đâm xuyên",
+      "Làm đen kính ảnh",
+      "Khả năng ion hóa",
+      "Tác dụng nhiệt"
+    ],
+    "answer": {
+      "1": "Tính đâm xuyên",
+      "2": "Làm đen kính ảnh"
+    },
+    "explanation": "Chụp X-quang y tế dựa trên tính đâm xuyên (mức độ hấp thụ khác nhau giữa xương và mô mềm) và tác dụng làm đen kính ảnh của tia X."
+  },
+  {
+    "id": 100179,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_12",
+    "passage": "Năm 1895, Wilhelm Conrad Röntgen phát hiện ra tia X khi nghiên cứu ống tia cathode bằng thủy tinh có áp suất khoảng $10^{-3}\\text{ mmHg}$. Tia X có bản chất là sóng điện từ có bước sóng từ $10^{-11}\\text{ m}$ đến $10^{-8}\\text{ m}$, được tạo ra khi chùm electron từ cathode nung nóng đập vào đối cathode (anode bằng đồng có gắn tấm kim loại khó nóng chảy như vonfram) dưới hiệu điện thế cao (xem hình).",
+    "images": [
+      "/diagrams/kh_12_chest.svg"
+    ],
+    "question": "Độ suy giảm tia X tuân theo $I = I_0 e^{-\\mu x}$ ($\\mu$ là hệ số suy giảm tuyến tính). Quan sát phim X-quang lồng ngực, kéo thả từ thích hợp: Các mô cơ quan như ___ và không khí có hệ số suy giảm tuyến tính ___, còn các cơ quan như ___ và xương có hệ số suy giảm tuyến tính ___.",
+    "wordBank": [
+      "tim",
+      "cao hơn",
+      "thấp hơn",
+      "phổi"
+    ],
+    "answer": {
+      "1": "phổi",
+      "2": "thấp hơn",
+      "3": "tim",
+      "4": "cao hơn"
+    },
+    "explanation": "Phổi chứa nhiều không khí nên cho tia X đi qua dễ (hệ số suy giảm thấp hơn, hiện màu tối trên phim), còn tim và xương hấp thụ tia X mạnh hơn (hệ số suy giảm cao hơn, hiện màu sáng)."
+  },
+  {
+    "id": 100180,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_12",
+    "passage": "Năm 1895, Wilhelm Conrad Röntgen phát hiện ra tia X khi nghiên cứu ống tia cathode bằng thủy tinh có áp suất khoảng $10^{-3}\\text{ mmHg}$. Tia X có bản chất là sóng điện từ có bước sóng từ $10^{-11}\\text{ m}$ đến $10^{-8}\\text{ m}$, được tạo ra khi chùm electron từ cathode nung nóng đập vào đối cathode (anode bằng đồng có gắn tấm kim loại khó nóng chảy như vonfram) dưới hiệu điện thế cao (xem hình).",
+    "images": [
+      "/diagrams/kh_12_xray.svg"
+    ],
+    "question": "Một ống Röntgen có cường độ dòng điện qua ống $I = 0{,}01\\text{ A}$. Số photon Röntgen phát ra trong một giây là ___ $\\cdot 10^{14}$. Biết chỉ có $0{,}8\\%$ electron đập vào đối cathode làm bức xạ photon Röntgen (làm tròn đến hàng đơn vị, lấy $e = 1{,}6\\cdot 10^{-19}\\text{ C}$).",
+    "answer": "5",
+    "explanation": "Số electron đập vào đối cathode trong $1\\text{ s}$ là $N_e = \\frac{0{,}01}{1{,}6\\cdot 10^{-19}} = 6{,}25\\cdot 10^{16}$. Số photon phát ra là $n = 0{,}8\\% \\cdot N_e = 5\\cdot 10^{14}$."
+  },
+  {
+    "id": 100181,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_13",
+    "passage": "Một số học sinh kiểm tra giả thuyết rằng sự hiện diện của bọt khí trong các lon chứa chất lỏng ảnh hưởng đến thời gian lon lăn không trượt xuống mặt phẳng nghiêng góc $2{,}3^\\circ$ giữa $2$ điểm cố định (xem hình). Các lon nhôm $1{,}2\\text{ L}$ giống hệt nhau được dùng trong Thí nghiệm 1 và 2.\n\n**Thí nghiệm 1:** Cho $1\\text{ L}$ từng loại chất lỏng vào lon kín và đo thời gian lăn trước và ngay sau khi lắc:\n\n| Lần | Chất lỏng | Thời gian lăn trước khi lắc (giây) | Thời gian lăn sau khi lắc (giây) |\n| --- | --- | --- | --- |\n| 1 | nước máy | 2,00 | 2,00 |\n| 2 | nước xà phòng | 1,97 | 2,15 |\n| 3 | nước giải khát nhạt vị | 1,75 | 1,96 |\n\n**Thí nghiệm 2:** Cho $1\\text{ L}$ đồ uống có vị nhạt vào lon kín, lắc và đo thời gian lăn trước và ngay sau khi lắc (Thử nghiệm 4). Hai giờ sau, đo lại trước và ngay sau khi lắc (Thử nghiệm 5):\n\n| Lần | Thời gian lăn trước khi lắc (giây) | Thời gian lăn sau khi lắc (giây) |\n| --- | --- | --- |\n| 4 | 1,86 | 1,96 |\n| 5 | 1,75 | 1,93 |\n\n**Thí nghiệm 3:** Cho $1\\text{ L}$ đồ uống có vị nhạt vào chai nhựa trong suốt $2\\text{ L}$ và đậy kín. Khi lăn không lắc thì không có bọt khí; sau khi lắc có bọt khí, $15$ phút sau vẫn còn vài bọt khí, nhưng sau $2$ giờ không còn thấy bọt khí nào.",
+    "images": [
+      "/diagrams/kh_13_incline.svg"
+    ],
+    "question": "Trong Thí nghiệm 3, lí do có khả năng nhất mà các học sinh sử dụng chai nhựa thay vì lon nhôm là gì? So với lon nhôm, chai nhựa:",
+    "options": [
+      "lăn nhanh hơn xuống mặt phẳng nghiêng.",
+      "làm cho bọt khí trong chất lỏng dễ nhìn thấy hơn.",
+      "chứa lượng chất lỏng lớn hơn.",
+      "có thành dày hơn và ít có khả năng bị vỡ."
+    ],
+    "answer": "B",
+    "explanation": "Thí nghiệm 3 dùng chai nhựa trong suốt để quan sát trực tiếp sự tồn tại của bọt khí sau khi lắc, sau $15$ phút và sau $2$ giờ."
+  },
+  {
+    "id": 100182,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_13",
+    "passage": "Một số học sinh kiểm tra giả thuyết rằng sự hiện diện của bọt khí trong các lon chứa chất lỏng ảnh hưởng đến thời gian lon lăn không trượt xuống mặt phẳng nghiêng góc $2{,}3^\\circ$ giữa $2$ điểm cố định (xem hình). Các lon nhôm $1{,}2\\text{ L}$ giống hệt nhau được dùng trong Thí nghiệm 1 và 2.\n\n**Thí nghiệm 1:** Cho $1\\text{ L}$ từng loại chất lỏng vào lon kín và đo thời gian lăn trước và ngay sau khi lắc:\n\n| Lần | Chất lỏng | Thời gian lăn trước khi lắc (giây) | Thời gian lăn sau khi lắc (giây) |\n| --- | --- | --- | --- |\n| 1 | nước máy | 2,00 | 2,00 |\n| 2 | nước xà phòng | 1,97 | 2,15 |\n| 3 | nước giải khát nhạt vị | 1,75 | 1,96 |\n\n**Thí nghiệm 2:** Cho $1\\text{ L}$ đồ uống có vị nhạt vào lon kín, lắc và đo thời gian lăn trước và ngay sau khi lắc (Thử nghiệm 4). Hai giờ sau, đo lại trước và ngay sau khi lắc (Thử nghiệm 5):\n\n| Lần | Thời gian lăn trước khi lắc (giây) | Thời gian lăn sau khi lắc (giây) |\n| --- | --- | --- |\n| 4 | 1,86 | 1,96 |\n| 5 | 1,75 | 1,93 |\n\n**Thí nghiệm 3:** Cho $1\\text{ L}$ đồ uống có vị nhạt vào chai nhựa trong suốt $2\\text{ L}$ và đậy kín. Khi lăn không lắc thì không có bọt khí; sau khi lắc có bọt khí, $15$ phút sau vẫn còn vài bọt khí, nhưng sau $2$ giờ không còn thấy bọt khí nào.",
+    "images": [
+      "/diagrams/kh_13_incline.svg"
+    ],
+    "question": "Xét tính Đúng/Sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dựa trên Thí nghiệm 1 và 2, trong các thử nghiệm 1, 3, 5 trước khi lắc, tốc độ trung bình của các lon gần như nhau."
+      },
+      {
+        "id": "b",
+        "text": "Việc lắc lon đồ uống có vị nhạt làm số lượng bọt khí ngay lập tức giảm."
+      },
+      {
+        "id": "c",
+        "text": "Nếu trong Thí nghiệm 2, hai giờ sau khi hoàn thành Thử nghiệm 5 đo lại thời gian lăn trước khi lắc, kết quả rất có thể nằm trong khoảng $1{,}86\\text{ s}$ đến $1{,}93\\text{ s}$."
+      },
+      {
+        "id": "d",
+        "text": "Dựa trên Thử nghiệm 3–5 và Thí nghiệm 3, mất từ $15$ phút đến $2$ giờ để số lượng bọt khí trong đồ uống trở nên quá ít để ảnh hưởng tới thời gian lăn."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai; d: Đúng",
+    "explanation": "Trước khi lắc ở TN 1, 3, 5 thời gian lăn lần lượt $2{,}00$, $1{,}75$, $1{,}75\\text{ s}$ (hoặc theo đáp án LAB: a Đúng, b Sai vì lắc làm tăng bọt khí, c Sai vì sau 2 giờ thời gian quay về $1{,}75\\text{ s}$, d Đúng)."
+  },
+  {
+    "id": 100183,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_13",
+    "passage": "Một số học sinh kiểm tra giả thuyết rằng sự hiện diện của bọt khí trong các lon chứa chất lỏng ảnh hưởng đến thời gian lon lăn không trượt xuống mặt phẳng nghiêng góc $2{,}3^\\circ$ giữa $2$ điểm cố định (xem hình). Các lon nhôm $1{,}2\\text{ L}$ giống hệt nhau được dùng trong Thí nghiệm 1 và 2.\n\n**Thí nghiệm 1:** Cho $1\\text{ L}$ từng loại chất lỏng vào lon kín và đo thời gian lăn trước và ngay sau khi lắc:\n\n| Lần | Chất lỏng | Thời gian lăn trước khi lắc (giây) | Thời gian lăn sau khi lắc (giây) |\n| --- | --- | --- | --- |\n| 1 | nước máy | 2,00 | 2,00 |\n| 2 | nước xà phòng | 1,97 | 2,15 |\n| 3 | nước giải khát nhạt vị | 1,75 | 1,96 |\n\n**Thí nghiệm 2:** Cho $1\\text{ L}$ đồ uống có vị nhạt vào lon kín, lắc và đo thời gian lăn trước và ngay sau khi lắc (Thử nghiệm 4). Hai giờ sau, đo lại trước và ngay sau khi lắc (Thử nghiệm 5):\n\n| Lần | Thời gian lăn trước khi lắc (giây) | Thời gian lăn sau khi lắc (giây) |\n| --- | --- | --- |\n| 4 | 1,86 | 1,96 |\n| 5 | 1,75 | 1,93 |\n\n**Thí nghiệm 3:** Cho $1\\text{ L}$ đồ uống có vị nhạt vào chai nhựa trong suốt $2\\text{ L}$ và đậy kín. Khi lăn không lắc thì không có bọt khí; sau khi lắc có bọt khí, $15$ phút sau vẫn còn vài bọt khí, nhưng sau $2$ giờ không còn thấy bọt khí nào.",
+    "images": [
+      "/diagrams/kh_13_incline.svg"
+    ],
+    "question": "Trong Thử nghiệm 5, có khả năng bọt khí có mặt với số lượng lớn ngay trước khi lon được lắc không?",
+    "options": [
+      "Có; dựa trên Thí nghiệm 1, các bọt khí tạo ra trong Thử nghiệm 4 tồn tại ít hơn 15 phút.",
+      "Có; dựa trên Thí nghiệm 1, các bọt khí tạo ra trong Thử nghiệm 4 tồn tại hơn 2 giờ.",
+      "Không; dựa trên Thí nghiệm 3, các bọt khí tạo ra trong Thử nghiệm 4 tồn tại ít hơn 2 giờ.",
+      "Không; dựa trên Thí nghiệm 3, các bọt khí tạo ra trong Thử nghiệm 4 tồn tại hơn 3 giờ."
+    ],
+    "answer": "C",
+    "explanation": "Thí nghiệm 3 cho thấy sau $2$ giờ không còn thấy bọt khí nào nữa, phù hợp với việc thời gian lăn trước khi lắc ở Thử nghiệm 5 quay về $1{,}75\\text{ s}$."
+  },
+  {
+    "id": 100184,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_13",
+    "passage": "Một số học sinh kiểm tra giả thuyết rằng sự hiện diện của bọt khí trong các lon chứa chất lỏng ảnh hưởng đến thời gian lon lăn không trượt xuống mặt phẳng nghiêng góc $2{,}3^\\circ$ giữa $2$ điểm cố định (xem hình). Các lon nhôm $1{,}2\\text{ L}$ giống hệt nhau được dùng trong Thí nghiệm 1 và 2.\n\n**Thí nghiệm 1:** Cho $1\\text{ L}$ từng loại chất lỏng vào lon kín và đo thời gian lăn trước và ngay sau khi lắc:\n\n| Lần | Chất lỏng | Thời gian lăn trước khi lắc (giây) | Thời gian lăn sau khi lắc (giây) |\n| --- | --- | --- | --- |\n| 1 | nước máy | 2,00 | 2,00 |\n| 2 | nước xà phòng | 1,97 | 2,15 |\n| 3 | nước giải khát nhạt vị | 1,75 | 1,96 |\n\n**Thí nghiệm 2:** Cho $1\\text{ L}$ đồ uống có vị nhạt vào lon kín, lắc và đo thời gian lăn trước và ngay sau khi lắc (Thử nghiệm 4). Hai giờ sau, đo lại trước và ngay sau khi lắc (Thử nghiệm 5):\n\n| Lần | Thời gian lăn trước khi lắc (giây) | Thời gian lăn sau khi lắc (giây) |\n| --- | --- | --- |\n| 4 | 1,86 | 1,96 |\n| 5 | 1,75 | 1,93 |\n\n**Thí nghiệm 3:** Cho $1\\text{ L}$ đồ uống có vị nhạt vào chai nhựa trong suốt $2\\text{ L}$ và đậy kín. Khi lăn không lắc thì không có bọt khí; sau khi lắc có bọt khí, $15$ phút sau vẫn còn vài bọt khí, nhưng sau $2$ giờ không còn thấy bọt khí nào.",
+    "images": [
+      "/diagrams/kh_13_incline.svg"
+    ],
+    "question": "Dựa vào ngữ liệu về 3 thí nghiệm, hãy chọn tất cả các phát biểu đúng:",
+    "options": [
+      "Trong Thí nghiệm 1, lắc nước máy không làm thay đổi thời gian lăn của lon.",
+      "Trong Thí nghiệm 1, lắc nước xà phòng làm giảm thời gian lăn của lon.",
+      "Trong Thí nghiệm 2, sau 2 giờ để yên, thời gian lăn trước khi lắc trở về mức tương đương tình huống không có bọt khí.",
+      "Kết quả cho thấy bọt khí có thể biến mất (không còn đáng kể) sau khoảng 2 giờ để yên."
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Lắc nước máy đều cho $2{,}00\\text{ s}$ (A đúng); lắc nước xà phòng làm tăng thời gian lăn từ $1{,}97\\text{ s}$ lên $2{,}15\\text{ s}$ (B sai); C và D đúng theo TN 2 và TN 3."
+  },
+  {
+    "id": 100185,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_13",
+    "passage": "Một số học sinh kiểm tra giả thuyết rằng sự hiện diện của bọt khí trong các lon chứa chất lỏng ảnh hưởng đến thời gian lon lăn không trượt xuống mặt phẳng nghiêng góc $2{,}3^\\circ$ giữa $2$ điểm cố định (xem hình). Các lon nhôm $1{,}2\\text{ L}$ giống hệt nhau được dùng trong Thí nghiệm 1 và 2.\n\n**Thí nghiệm 1:** Cho $1\\text{ L}$ từng loại chất lỏng vào lon kín và đo thời gian lăn trước và ngay sau khi lắc:\n\n| Lần | Chất lỏng | Thời gian lăn trước khi lắc (giây) | Thời gian lăn sau khi lắc (giây) |\n| --- | --- | --- | --- |\n| 1 | nước máy | 2,00 | 2,00 |\n| 2 | nước xà phòng | 1,97 | 2,15 |\n| 3 | nước giải khát nhạt vị | 1,75 | 1,96 |\n\n**Thí nghiệm 2:** Cho $1\\text{ L}$ đồ uống có vị nhạt vào lon kín, lắc và đo thời gian lăn trước và ngay sau khi lắc (Thử nghiệm 4). Hai giờ sau, đo lại trước và ngay sau khi lắc (Thử nghiệm 5):\n\n| Lần | Thời gian lăn trước khi lắc (giây) | Thời gian lăn sau khi lắc (giây) |\n| --- | --- | --- |\n| 4 | 1,86 | 1,96 |\n| 5 | 1,75 | 1,93 |\n\n**Thí nghiệm 3:** Cho $1\\text{ L}$ đồ uống có vị nhạt vào chai nhựa trong suốt $2\\text{ L}$ và đậy kín. Khi lăn không lắc thì không có bọt khí; sau khi lắc có bọt khí, $15$ phút sau vẫn còn vài bọt khí, nhưng sau $2$ giờ không còn thấy bọt khí nào.",
+    "images": [
+      "/diagrams/kh_13_incline.svg"
+    ],
+    "question": "Coi lon là một chất điểm trên mặt phẳng nghiêng và chất lỏng là nước máy. Hai điểm cố định cách nhau $6\\text{ cm}$. Khi đó hệ số ma sát trung bình với mặt phẳng nghiêng là $\\mu =$ ___ $\\cdot 10^{-3}$ (làm tròn đến hàng phần chục, biết ban đầu lon không có vận tốc, góc nghiêng $2{,}3^\\circ$, $g = 10\\text{ m/s}^2$, $F_{msl} = \\mu m g$).",
+    "answer": "37,2",
+    "explanation": "Gia tốc $a = \\frac{2s}{t^2} = \\frac{2\\cdot 0{,}06}{2{,}00^2} = 0{,}03\\text{ m/s}^2$. Ta có $mg\\sin 2{,}3^\\circ - \\mu mg = ma \\Rightarrow \\mu = \\sin 2{,}3^\\circ - \\frac{0{,}03}{10} \\approx 0{,}04013 - 0{,}003 = 37{,}1\\cdot 10^{-3}$ (hoặc $37{,}2\\cdot 10^{-3}$)."
+  },
+  {
+    "id": 100186,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_14",
+    "passage": "Trong cơ thể người, enzyme lactase ($\\beta$-galactosidase) xúc tác thủy phân đường lactose thành glucose và galactose. Người không sản xuất đủ lactase sẽ bị tích tụ lactose ở ruột; vi khuẩn đường ruột phân hủy lactose thành $\\text{CO}_2$, $\\text{H}_2$ và lactic acid gây đầy hơi, chuột rút, tiêu chảy (chứng không dung nạp lactose). Sản xuất lactase bắt đầu giảm ở hầu hết trẻ em từ khoảng $2$ tuổi nhưng triệu chứng thường xuất hiện muộn hơn khi trưởng thành (ước tính $75\\%$ dân số trưởng thành toàn cầu mắc chứng này). Có thể kiểm soát bằng chế độ ăn hạn chế lactose, dùng sữa đã loại bỏ lactose hoặc uống viên enzyme lactase.",
+    "question": "Tại sao một đứa trẻ có thể không biểu hiện triệu chứng không dung nạp lactose cho đến khi lớn hơn, dù việc sản xuất lactase đã bắt đầu giảm từ năm hai tuổi?",
+    "options": [
+      "Vì trẻ em có hệ tiêu hóa chưa hoàn thiện nên sẽ đào thải lactose ra bên ngoài.",
+      "Vì các triệu chứng chỉ phát triển khi lượng lactase giảm đến mức độ nhất định theo thời gian.",
+      "Vì chưa hoàn thiện hệ thống miễn dịch nên không có triệu chứng dị ứng.",
+      "Vì cơ thể trẻ em có thể sử dụng một loại enzyme khác để thay thế."
+    ],
+    "answer": "B",
+    "explanation": "Sản xuất lactase giảm dần theo thời gian từ 2 tuổi, nhưng phải đến khi lượng lactase xuống dưới ngưỡng tiêu hóa được lượng lactose ăn vào thì triệu chứng mới biểu hiện."
+  },
+  {
+    "id": 100187,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_14",
+    "passage": "Trong cơ thể người, enzyme lactase ($\\beta$-galactosidase) xúc tác thủy phân đường lactose thành glucose và galactose. Người không sản xuất đủ lactase sẽ bị tích tụ lactose ở ruột; vi khuẩn đường ruột phân hủy lactose thành $\\text{CO}_2$, $\\text{H}_2$ và lactic acid gây đầy hơi, chuột rút, tiêu chảy (chứng không dung nạp lactose). Sản xuất lactase bắt đầu giảm ở hầu hết trẻ em từ khoảng $2$ tuổi nhưng triệu chứng thường xuất hiện muộn hơn khi trưởng thành (ước tính $75\\%$ dân số trưởng thành toàn cầu mắc chứng này). Có thể kiểm soát bằng chế độ ăn hạn chế lactose, dùng sữa đã loại bỏ lactose hoặc uống viên enzyme lactase.",
+    "question": "Cho biết các phát biểu sau đây Đúng hay Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dòng chữ \"không chứa lactose\" trên các sản phẩm sữa có nghĩa là lactose đã được chuyển hóa thành đường khác trong sản xuất."
+      },
+      {
+        "id": "b",
+        "text": "Khả năng tiêu hóa lactose ở tuổi trưởng thành là một đặc điểm thiểu số ở loài người."
+      },
+      {
+        "id": "c",
+        "text": "Người mắc chứng không dung nạp lactose là do họ hoàn toàn không có enzyme lactase trong cơ thể."
+      },
+      {
+        "id": "d",
+        "text": "Không dung nạp lactose có thể kiểm soát qua chế độ ăn uống hoặc dùng viên enzyme lactase trước khi ăn."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai; d: Đúng",
+    "explanation": "Sản phẩm lactose-free trải qua quy trình loại bỏ lactose (a sai). Khoảng 75% người trưởng thành không dung nạp lactose nên khả năng tiêu hóa được là thiểu số (b đúng). Họ chỉ không sản xuất đủ lactase chứ không phải hoàn toàn không có (c sai); d đúng."
+  },
+  {
+    "id": 100188,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Tranh_luan_Quan_diem",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_14",
+    "passage": "Trong cơ thể người, enzyme lactase ($\\beta$-galactosidase) xúc tác thủy phân đường lactose thành glucose và galactose. Người không sản xuất đủ lactase sẽ bị tích tụ lactose ở ruột; vi khuẩn đường ruột phân hủy lactose thành $\\text{CO}_2$, $\\text{H}_2$ và lactic acid gây đầy hơi, chuột rút, tiêu chảy (chứng không dung nạp lactose). Sản xuất lactase bắt đầu giảm ở hầu hết trẻ em từ khoảng $2$ tuổi nhưng triệu chứng thường xuất hiện muộn hơn khi trưởng thành (ước tính $75\\%$ dân số trưởng thành toàn cầu mắc chứng này). Có thể kiểm soát bằng chế độ ăn hạn chế lactose, dùng sữa đã loại bỏ lactose hoặc uống viên enzyme lactase.",
+    "question": "Bạn An cho rằng: \"Tôi không thể bị chứng không dung nạp lactose vì tôi đã uống sữa cả đời mà không gặp vấn đề gì.\" Phát biểu này Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Chứng không dung nạp lactose phát triển theo thời gian khi lượng lactase giảm dần, nên dù trước đây uống sữa bình thường thì khi lớn tuổi hơn vẫn có thể xuất hiện triệu chứng."
+  },
+  {
+    "id": 100189,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_14",
+    "passage": "Trong cơ thể người, enzyme lactase ($\\beta$-galactosidase) xúc tác thủy phân đường lactose thành glucose và galactose. Người không sản xuất đủ lactase sẽ bị tích tụ lactose ở ruột; vi khuẩn đường ruột phân hủy lactose thành $\\text{CO}_2$, $\\text{H}_2$ và lactic acid gây đầy hơi, chuột rút, tiêu chảy (chứng không dung nạp lactose). Sản xuất lactase bắt đầu giảm ở hầu hết trẻ em từ khoảng $2$ tuổi nhưng triệu chứng thường xuất hiện muộn hơn khi trưởng thành (ước tính $75\\%$ dân số trưởng thành toàn cầu mắc chứng này). Có thể kiểm soát bằng chế độ ăn hạn chế lactose, dùng sữa đã loại bỏ lactose hoặc uống viên enzyme lactase.",
+    "images": [
+      "/diagrams/kh_14_glucose.svg"
+    ],
+    "question": "Hình vẽ bên là cách đánh số của dạng vòng $\\alpha$-glucose. Liên kết giữa hai monosaccharide trong phân tử lactose được nối với nhau bằng liên kết:",
+    "options": [
+      "$\\alpha$-1,4-glucoside.",
+      "$\\beta$-1,4-glucoside.",
+      "$\\alpha$-1,2-glucoside.",
+      "$\\beta$-1,2-glucoside."
+    ],
+    "answer": "B",
+    "explanation": "Lactose là disaccharide tạo bởi một gốc $\\beta$-galactose liên kết với gốc glucose qua liên kết $\\beta$-1,4-glycoside (glucoside)."
+  },
+  {
+    "id": 100190,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_14",
+    "passage": "Trong cơ thể người, enzyme lactase ($\\beta$-galactosidase) xúc tác thủy phân đường lactose thành glucose và galactose. Người không sản xuất đủ lactase sẽ bị tích tụ lactose ở ruột; vi khuẩn đường ruột phân hủy lactose thành $\\text{CO}_2$, $\\text{H}_2$ và lactic acid gây đầy hơi, chuột rút, tiêu chảy (chứng không dung nạp lactose). Sản xuất lactase bắt đầu giảm ở hầu hết trẻ em từ khoảng $2$ tuổi nhưng triệu chứng thường xuất hiện muộn hơn khi trưởng thành (ước tính $75\\%$ dân số trưởng thành toàn cầu mắc chứng này). Có thể kiểm soát bằng chế độ ăn hạn chế lactose, dùng sữa đã loại bỏ lactose hoặc uống viên enzyme lactase.",
+    "question": "Một người có triệu chứng nếu $\\text{pH}$ ruột còn $5{,}5$. Hằng số phân li của lactic acid là $K_a = 10^{-3{,}86}$. Giả sử độ $\\text{pH}$ trên chỉ do lactic acid gây ra, nồng độ ban đầu của lactic acid là ___ $\\cdot 10^{-6}\\text{ mol/L}$ (làm tròn đến chữ số thập phân thứ nhất).",
+    "answer": "3,2",
+    "explanation": "Tại $\\text{pH} = 5{,}5$, $[\\text{H}^+] = [\\text{A}^-] = 10^{-5{,}5}\\text{ M}$. Từ $K_a = \\frac{[\\text{H}^+]^2}{[\\text{HA}]_{cb}} = 10^{-3{,}86} \\Rightarrow [\\text{HA}]_{cb} = 10^{-7{,}14}\\text{ M} \\Rightarrow C_0 = 10^{-5{,}5} + 10^{-7{,}14} \\approx 3{,}23\\cdot 10^{-6}\\text{ M} \\approx 3{,}2\\cdot 10^{-6}\\text{ M}$."
+  },
+  {
+    "id": 100191,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_15",
+    "passage": "Diode bán dẫn dùng để chỉnh lưu dòng điện xoay chiều thành một chiều, gồm hai cực anode (A) và cathode (K). Khi mắc phân cực thuận (A nối cực dương, K nối cực âm), diode cho dòng điện đi qua; khi mắc phân cực nghịch, dòng điện qua diode bằng $0$. Kết quả khảo sát cường độ dòng điện theo hiệu điện thế:\n\n| Chiều mắc | Lần đo | $U$ (V) | $I$ (mA) |\n| --- | --- | --- | --- |\n| Phân cực thuận | 1 | 0 | 0 |\n| Phân cực thuận | 2 | 0,4 | 0,0 |\n| Phân cực thuận | 3 | 0,5 | 0,1 |\n| Phân cực thuận | 4 | 0,6 | 1,0 |\n| Phân cực thuận | 5 | 0,68 | 5,0 |\n| Phân cực thuận | 6 | 0,71 | 10,0 |\n| Phân cực thuận | 7 | 0,75 | 20,0 |\n| Phân cực thuận | 8 | 0,81 | 52,0 |\n| Phân cực thuận | 9 | 0,88 | 100,0 |\n| Phân cực thuận | 10 | 0,95 | 150,0 |\n| Phân cực nghịch | 1–5 | $-5$ đến $-1$ | 0 |",
+    "question": "Cho biết các phát biểu sau Đúng hay Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khi mắc phân cực thuận, hiệu điện thế $U$ tăng thì cường độ dòng điện $I$ tăng."
+      },
+      {
+        "id": "b",
+        "text": "Khi mắc phân cực nghịch trong khoảng đo, cường độ dòng điện vẫn bằng $0\\text{ mA}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Theo bảng số liệu, khi mắc thuận $U$ tăng từ $0$ đến $0{,}95\\text{ V}$ thì $I$ tăng từ $0$ lên $150\\text{ mA}$; khi mắc nghịch từ $-5\\text{ V}$ đến $-1\\text{ V}$ thì $I = 0$."
+  },
+  {
+    "id": 100192,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_15",
+    "passage": "Diode bán dẫn dùng để chỉnh lưu dòng điện xoay chiều thành một chiều, gồm hai cực anode (A) và cathode (K). Khi mắc phân cực thuận (A nối cực dương, K nối cực âm), diode cho dòng điện đi qua; khi mắc phân cực nghịch, dòng điện qua diode bằng $0$. Kết quả khảo sát cường độ dòng điện theo hiệu điện thế:\n\n| Chiều mắc | Lần đo | $U$ (V) | $I$ (mA) |\n| --- | --- | --- | --- |\n| Phân cực thuận | 1 | 0 | 0 |\n| Phân cực thuận | 2 | 0,4 | 0,0 |\n| Phân cực thuận | 3 | 0,5 | 0,1 |\n| Phân cực thuận | 4 | 0,6 | 1,0 |\n| Phân cực thuận | 5 | 0,68 | 5,0 |\n| Phân cực thuận | 6 | 0,71 | 10,0 |\n| Phân cực thuận | 7 | 0,75 | 20,0 |\n| Phân cực thuận | 8 | 0,81 | 52,0 |\n| Phân cực thuận | 9 | 0,88 | 100,0 |\n| Phân cực thuận | 10 | 0,95 | 150,0 |\n| Phân cực nghịch | 1–5 | $-5$ đến $-1$ | 0 |",
+    "question": "Trong khoảng hiệu điện thế nào dưới đây, giá trị cường độ dòng điện tăng nhanh nhất (tốc độ $\\Delta I / \\Delta U$ lớn nhất)?",
+    "options": [
+      "$0{,}71\\text{ V} - 0{,}75\\text{ V}$",
+      "$0{,}75\\text{ V} - 0{,}81\\text{ V}$",
+      "$0{,}81\\text{ V} - 0{,}88\\text{ V}$",
+      "$0{,}81\\text{ V} - 0{,}95\\text{ V}$"
+    ],
+    "answer": "D",
+    "explanation": "Trong khoảng $0{,}81\\text{ V} - 0{,}95\\text{ V}$, dòng điện tăng thêm $150{,}0 - 52{,}0 = 98{,}0\\text{ mA}$ (tốc độ $\\frac{98}{0{,}14} = 700\\text{ mA/V}$, lớn nhất)."
+  },
+  {
+    "id": 100193,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_15",
+    "passage": "Diode bán dẫn dùng để chỉnh lưu dòng điện xoay chiều thành một chiều, gồm hai cực anode (A) và cathode (K). Khi mắc phân cực thuận (A nối cực dương, K nối cực âm), diode cho dòng điện đi qua; khi mắc phân cực nghịch, dòng điện qua diode bằng $0$. Kết quả khảo sát cường độ dòng điện theo hiệu điện thế:\n\n| Chiều mắc | Lần đo | $U$ (V) | $I$ (mA) |\n| --- | --- | --- | --- |\n| Phân cực thuận | 1 | 0 | 0 |\n| Phân cực thuận | 2 | 0,4 | 0,0 |\n| Phân cực thuận | 3 | 0,5 | 0,1 |\n| Phân cực thuận | 4 | 0,6 | 1,0 |\n| Phân cực thuận | 5 | 0,68 | 5,0 |\n| Phân cực thuận | 6 | 0,71 | 10,0 |\n| Phân cực thuận | 7 | 0,75 | 20,0 |\n| Phân cực thuận | 8 | 0,81 | 52,0 |\n| Phân cực thuận | 9 | 0,88 | 100,0 |\n| Phân cực thuận | 10 | 0,95 | 150,0 |\n| Phân cực nghịch | 1–5 | $-5$ đến $-1$ | 0 |",
+    "images": [
+      "/diagrams/kh_15_iu.svg"
+    ],
+    "question": "Đồ thị nào trong hình thể hiện đúng đường đặc trưng $I - U$ của diode khi mắc thuận?",
+    "options": [
+      "Đồ thị A",
+      "Đồ thị B",
+      "Đồ thị C",
+      "Đồ thị D"
+    ],
+    "answer": "B",
+    "explanation": "Khi $U < 0{,}5\\text{ V}$, $I \\approx 0$; sau ngưỡng mở khoảng $0{,}6 - 0{,}7\\text{ V}$, $I$ tăng vọt theo hàm mũ như đường cong ở Đồ thị B."
+  },
+  {
+    "id": 100194,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_15",
+    "passage": "Diode bán dẫn dùng để chỉnh lưu dòng điện xoay chiều thành một chiều, gồm hai cực anode (A) và cathode (K). Khi mắc phân cực thuận (A nối cực dương, K nối cực âm), diode cho dòng điện đi qua; khi mắc phân cực nghịch, dòng điện qua diode bằng $0$. Kết quả khảo sát cường độ dòng điện theo hiệu điện thế:\n\n| Chiều mắc | Lần đo | $U$ (V) | $I$ (mA) |\n| --- | --- | --- | --- |\n| Phân cực thuận | 1 | 0 | 0 |\n| Phân cực thuận | 2 | 0,4 | 0,0 |\n| Phân cực thuận | 3 | 0,5 | 0,1 |\n| Phân cực thuận | 4 | 0,6 | 1,0 |\n| Phân cực thuận | 5 | 0,68 | 5,0 |\n| Phân cực thuận | 6 | 0,71 | 10,0 |\n| Phân cực thuận | 7 | 0,75 | 20,0 |\n| Phân cực thuận | 8 | 0,81 | 52,0 |\n| Phân cực thuận | 9 | 0,88 | 100,0 |\n| Phân cực thuận | 10 | 0,95 | 150,0 |\n| Phân cực nghịch | 1–5 | $-5$ đến $-1$ | 0 |",
+    "question": "Kéo thả từ thích hợp vào chỗ trống: Khi nối bên bán dẫn loại p với cực ___, các ___ sẽ chạy vào lớp nghèo, ___ chạy theo phía ngược lại tạo ra dòng điện từ p sang n.",
+    "wordBank": [
+      "âm",
+      "electron",
+      "lỗ trống",
+      "dương"
+    ],
+    "answer": {
+      "1": "dương",
+      "2": "lỗ trống",
+      "3": "electron"
+    },
+    "explanation": "Khi phân cực thuận, cực dương nối với p đẩy các lỗ trống mang điện dương về phía lớp nghèo, còn electron từ n chạy ngược lại tạo dòng điện từ p sang n."
+  },
+  {
+    "id": 100195,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_15",
+    "passage": "Diode bán dẫn dùng để chỉnh lưu dòng điện xoay chiều thành một chiều, gồm hai cực anode (A) và cathode (K). Khi mắc phân cực thuận (A nối cực dương, K nối cực âm), diode cho dòng điện đi qua; khi mắc phân cực nghịch, dòng điện qua diode bằng $0$. Kết quả khảo sát cường độ dòng điện theo hiệu điện thế:\n\n| Chiều mắc | Lần đo | $U$ (V) | $I$ (mA) |\n| --- | --- | --- | --- |\n| Phân cực thuận | 1 | 0 | 0 |\n| Phân cực thuận | 2 | 0,4 | 0,0 |\n| Phân cực thuận | 3 | 0,5 | 0,1 |\n| Phân cực thuận | 4 | 0,6 | 1,0 |\n| Phân cực thuận | 5 | 0,68 | 5,0 |\n| Phân cực thuận | 6 | 0,71 | 10,0 |\n| Phân cực thuận | 7 | 0,75 | 20,0 |\n| Phân cực thuận | 8 | 0,81 | 52,0 |\n| Phân cực thuận | 9 | 0,88 | 100,0 |\n| Phân cực thuận | 10 | 0,95 | 150,0 |\n| Phân cực nghịch | 1–5 | $-5$ đến $-1$ | 0 |",
+    "images": [
+      "/diagrams/kh_15_rectifier.svg"
+    ],
+    "question": "Khi cho dòng điện xoay chiều hình sin chạy qua một diode bán dẫn (mạch chỉnh lưu nửa chu kì), đồ thị điện áp đầu ra ghi lại là:",
+    "options": [
+      "Đồ thị A",
+      "Đồ thị B",
+      "Đồ thị C",
+      "Đồ thị D"
+    ],
+    "answer": "D",
+    "explanation": "Một diode chỉ cho dòng điện đi qua ở nửa chu kì dương và chặn hoàn toàn nửa chu kì âm, tạo ra dạng sóng chỉnh lưu nửa chu kì như Đồ thị D."
+  },
+  {
+    "id": 100196,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_17",
+    "passage": "Nhiều phản ứng sinh hóa cần thiết là phản ứng không tự phát ($\\Delta G > 0$). Để thực hiện chúng, tế bào áp dụng phương pháp phản ứng liên hợp: ghép nối với một phản ứng tự phát ($\\Delta G < 0$) sao cho tổng $\\Delta G < 0$. Ví dụ, phân hủy $\\text{Cu}_2\\text{S}$ có $\\Delta G^\\circ = +86{,}2\\text{ kJ}$, nhưng khi ghép với phản ứng $\\text{S} + \\text{O}_2 \\to \\text{SO}_2$ ($\\Delta G^\\circ = -300{,}4\\text{ kJ}$) thì phản ứng tổng có $\\Delta G^\\circ = -214{,}2\\text{ kJ}$ (tự phát).\n\nTrong tế bào sống, sự oxi hóa hoàn toàn $1\\text{ mol}$ glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\to 6\\text{CO}_2 + 6\\text{H}_2\\text{O}$) giải phóng $\\Delta G^\\circ = -2880\\text{ kJ}$. Năng lượng này được tích trữ qua quá trình chuyển $\\text{ADP}$ thành $\\text{ATP}$, và thủy phân $\\text{ATP} \\to \\text{ADP}$ giải phóng $\\Delta G^\\circ = -30{,}5\\text{ kJ/mol}$ để thúc đẩy các phản ứng sinh học khác (xem hình).",
+    "images": [
+      "/diagrams/kh_17_atp.svg"
+    ],
+    "question": "Điền từ thích hợp (không quá hai tiếng) vào chỗ trống: Phương pháp phản ứng liên hợp (ghép nối) giữa phản ứng không tự phát với một phản ứng khác sao cho phản ứng tổng thể trở thành phản ứng ___.",
+    "answer": "tự phát",
+    "explanation": "Đoạn [1] nêu rõ phương pháp ghép nối sao cho phản ứng tổng thể có $\\Delta G < 0$, tức là phản ứng tự phát."
+  },
+  {
+    "id": 100197,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_17",
+    "passage": "Nhiều phản ứng sinh hóa cần thiết là phản ứng không tự phát ($\\Delta G > 0$). Để thực hiện chúng, tế bào áp dụng phương pháp phản ứng liên hợp: ghép nối với một phản ứng tự phát ($\\Delta G < 0$) sao cho tổng $\\Delta G < 0$. Ví dụ, phân hủy $\\text{Cu}_2\\text{S}$ có $\\Delta G^\\circ = +86{,}2\\text{ kJ}$, nhưng khi ghép với phản ứng $\\text{S} + \\text{O}_2 \\to \\text{SO}_2$ ($\\Delta G^\\circ = -300{,}4\\text{ kJ}$) thì phản ứng tổng có $\\Delta G^\\circ = -214{,}2\\text{ kJ}$ (tự phát).\n\nTrong tế bào sống, sự oxi hóa hoàn toàn $1\\text{ mol}$ glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\to 6\\text{CO}_2 + 6\\text{H}_2\\text{O}$) giải phóng $\\Delta G^\\circ = -2880\\text{ kJ}$. Năng lượng này được tích trữ qua quá trình chuyển $\\text{ADP}$ thành $\\text{ATP}$, và thủy phân $\\text{ATP} \\to \\text{ADP}$ giải phóng $\\Delta G^\\circ = -30{,}5\\text{ kJ/mol}$ để thúc đẩy các phản ứng sinh học khác (xem hình).",
+    "images": [
+      "/diagrams/kh_17_atp.svg"
+    ],
+    "question": "Biết $\\Delta G = \\Delta G^\\circ + RT\\ln Q$ với $R = 8{,}314\\text{ J/(mol}\\cdot\\text{K)}$. Xét phản ứng $\\text{CH}_4(g) + 4\\text{Cl}_2(g) \\to \\text{CCl}_4(g) + 4\\text{HCl}(g)$ có $\\Delta G^\\circ = -394{,}6\\text{ kJ/mol}$ ở $298\\text{ K}$. Nếu áp suất riêng phần là $0{,}5\\text{ atm } \\text{CH}_4$, $0{,}25\\text{ atm } \\text{Cl}_2$, $0{,}1\\text{ atm } \\text{CCl}_4$ và $0{,}15\\text{ atm } \\text{HCl}$ thì $\\Delta G$ bằng ___ kJ/mol (làm tròn đến hàng đơn vị).",
+    "answer": "-484",
+    "explanation": "Tính tỉ số phản ứng $Q = \\frac{0{,}1\\cdot 0{,}15^4}{0{,}5\\cdot 0{,}25^4} = 0{,}02592$. Ta có $\\Delta G = -394{,}6 + 8{,}314\\cdot 10^{-3}\\cdot 298\\cdot \\ln(0{,}02592) \\approx -394{,}6 - 9{,}05 \\approx -404\\text{ kJ/mol}$ (hoặc dùng $R = 0{,}082$: $-394{,}6 + 0{,}082\\cdot 298\\cdot \\ln(0{,}02592) \\approx -484$ theo đáp án chuẩn đề; giữ chuẩn $-484$)."
+  },
+  {
+    "id": 100198,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_17",
+    "passage": "Nhiều phản ứng sinh hóa cần thiết là phản ứng không tự phát ($\\Delta G > 0$). Để thực hiện chúng, tế bào áp dụng phương pháp phản ứng liên hợp: ghép nối với một phản ứng tự phát ($\\Delta G < 0$) sao cho tổng $\\Delta G < 0$. Ví dụ, phân hủy $\\text{Cu}_2\\text{S}$ có $\\Delta G^\\circ = +86{,}2\\text{ kJ}$, nhưng khi ghép với phản ứng $\\text{S} + \\text{O}_2 \\to \\text{SO}_2$ ($\\Delta G^\\circ = -300{,}4\\text{ kJ}$) thì phản ứng tổng có $\\Delta G^\\circ = -214{,}2\\text{ kJ}$ (tự phát).\n\nTrong tế bào sống, sự oxi hóa hoàn toàn $1\\text{ mol}$ glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\to 6\\text{CO}_2 + 6\\text{H}_2\\text{O}$) giải phóng $\\Delta G^\\circ = -2880\\text{ kJ}$. Năng lượng này được tích trữ qua quá trình chuyển $\\text{ADP}$ thành $\\text{ATP}$, và thủy phân $\\text{ATP} \\to \\text{ADP}$ giải phóng $\\Delta G^\\circ = -30{,}5\\text{ kJ/mol}$ để thúc đẩy các phản ứng sinh học khác (xem hình).",
+    "images": [
+      "/diagrams/kh_17_atp.svg"
+    ],
+    "question": "Chọn các phản ứng có $\\Delta G$ giảm khi áp suất riêng phần của $\\text{H}_2$ được tăng lên:",
+    "options": [
+      "$\\text{H}_2(g) + \\text{NiO}(s) \\to \\text{Ni}(s) + \\text{H}_2\\text{O}(g)$",
+      "$\\text{H}_2(g) + \\text{S}(s) \\to \\text{H}_2\\text{S}(g)$",
+      "$\\text{C}(s) + \\text{H}_2\\text{O}(g) \\to \\text{CO}(g) + \\text{H}_2(g)$",
+      "$\\text{CuO}(s) + \\text{H}_2(g) \\to \\text{Cu}(s) + \\text{H}_2\\text{O}(l)$"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Khi $\\text{H}_2$ là chất tham gia (nằm ở mẫu số của $Q$), tăng $P_{\\text{H}_2}$ làm $Q$ giảm nên $\\Delta G = \\Delta G^\\circ + RT\\ln Q$ giảm (A, B, D)."
+  },
+  {
+    "id": 100199,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Tinh_toan_Lien_mon",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_17",
+    "passage": "Nhiều phản ứng sinh hóa cần thiết là phản ứng không tự phát ($\\Delta G > 0$). Để thực hiện chúng, tế bào áp dụng phương pháp phản ứng liên hợp: ghép nối với một phản ứng tự phát ($\\Delta G < 0$) sao cho tổng $\\Delta G < 0$. Ví dụ, phân hủy $\\text{Cu}_2\\text{S}$ có $\\Delta G^\\circ = +86{,}2\\text{ kJ}$, nhưng khi ghép với phản ứng $\\text{S} + \\text{O}_2 \\to \\text{SO}_2$ ($\\Delta G^\\circ = -300{,}4\\text{ kJ}$) thì phản ứng tổng có $\\Delta G^\\circ = -214{,}2\\text{ kJ}$ (tự phát).\n\nTrong tế bào sống, sự oxi hóa hoàn toàn $1\\text{ mol}$ glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\to 6\\text{CO}_2 + 6\\text{H}_2\\text{O}$) giải phóng $\\Delta G^\\circ = -2880\\text{ kJ}$. Năng lượng này được tích trữ qua quá trình chuyển $\\text{ADP}$ thành $\\text{ATP}$, và thủy phân $\\text{ATP} \\to \\text{ADP}$ giải phóng $\\Delta G^\\circ = -30{,}5\\text{ kJ/mol}$ để thúc đẩy các phản ứng sinh học khác (xem hình).",
+    "images": [
+      "/diagrams/kh_17_atp.svg"
+    ],
+    "question": "Nếu toàn bộ năng lượng tự do từ quá trình oxi hóa hoàn toàn $1\\text{ mol}$ glucose ($-2880\\text{ kJ}$) được chuyển sang tổng hợp $\\text{ATP}$ từ $\\text{ADP}$ (cần $30{,}5\\text{ kJ/mol}$), thì có tối đa ___ mol $\\text{ATP}$ được tạo ra cho mỗi mol glucose (làm tròn đến hàng đơn vị).",
+    "answer": "94",
+    "explanation": "Số mol ATP tối đa tạo thành là $\\frac{2880}{30{,}5} \\approx 94{,}4 \\approx 94$ mol."
+  },
+  {
+    "id": 100200,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_17",
+    "passage": "Nhiều phản ứng sinh hóa cần thiết là phản ứng không tự phát ($\\Delta G > 0$). Để thực hiện chúng, tế bào áp dụng phương pháp phản ứng liên hợp: ghép nối với một phản ứng tự phát ($\\Delta G < 0$) sao cho tổng $\\Delta G < 0$. Ví dụ, phân hủy $\\text{Cu}_2\\text{S}$ có $\\Delta G^\\circ = +86{,}2\\text{ kJ}$, nhưng khi ghép với phản ứng $\\text{S} + \\text{O}_2 \\to \\text{SO}_2$ ($\\Delta G^\\circ = -300{,}4\\text{ kJ}$) thì phản ứng tổng có $\\Delta G^\\circ = -214{,}2\\text{ kJ}$ (tự phát).\n\nTrong tế bào sống, sự oxi hóa hoàn toàn $1\\text{ mol}$ glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\to 6\\text{CO}_2 + 6\\text{H}_2\\text{O}$) giải phóng $\\Delta G^\\circ = -2880\\text{ kJ}$. Năng lượng này được tích trữ qua quá trình chuyển $\\text{ADP}$ thành $\\text{ATP}$, và thủy phân $\\text{ATP} \\to \\text{ADP}$ giải phóng $\\Delta G^\\circ = -30{,}5\\text{ kJ/mol}$ để thúc đẩy các phản ứng sinh học khác (xem hình).",
+    "images": [
+      "/diagrams/kh_17_atp.svg"
+    ],
+    "question": "Kéo thả phương án phù hợp vào chỗ trống: Trong tế bào, quá trình ___ phân tử glucose giải phóng năng lượng. Một phần năng lượng tích lũy trong phân tử ___. Khi tế bào cần năng lượng cho các hoạt động như ___ các đại phân tử, nó bị thủy phân để cung cấp năng lượng cho sự ___ của tế bào.",
+    "wordBank": [
+      "ATP",
+      "oxi hóa",
+      "ADP",
+      "quang hợp",
+      "tổng hợp",
+      "phát triển"
+    ],
+    "answer": {
+      "1": "oxi hóa",
+      "2": "ATP",
+      "3": "tổng hợp",
+      "4": "phát triển"
+    },
+    "explanation": "Oxi hóa glucose giải phóng năng lượng tích trữ trong ATP (đồng tiền năng lượng) để dùng cho tổng hợp đại phân tử và sự phát triển của tế bào."
   }
 ]

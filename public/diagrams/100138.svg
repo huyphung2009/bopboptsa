@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190" font-family="Arial, sans-serif">
+  <rect width="460" height="190" fill="#ffffff"/>
+  <!-- Left: Circle with cut sector theta -->
+  <g transform="translate(95,95)">
+    <circle cx="0" cy="0" r="65" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <path d="M 0,0 L 65,0 A 65,65 0 0,1 32.5,56.3 Z" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <line x1="0" y1="0" x2="0" y2="-65" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="-16" y="-28" font-size="12" font-style="italic" font-weight="bold" fill="#0f172a">R</text>
+    <text x="16" y="18" font-size="12" font-style="italic" font-weight="bold" fill="#0f172a">θ</text>
+  </g>
+  <!-- Arrow -->
+  <line x1="185" y1="95" x2="245" y2="95" stroke="#0284c7" stroke-width="2"/>
+  <polygon points="245,95 236,90 236,100" fill="#0284c7"/>
+  <!-- Right: Cone -->
+  <g transform="translate(345,25)">
+    <ellipse cx="0" cy="120" rx="65" ry="18" fill="#bae6fd" stroke="#0284c7" stroke-width="2" stroke-dasharray="5,4"/>
+    <path d="M-65,120 A65,18 0 0,0 65,120" fill="none" stroke="#0284c7" stroke-width="2"/>
+    <polygon points="0,10 -65,120 65,120" fill="#e0f2fe" fill-opacity="0.6" stroke="#0284c7" stroke-width="2"/>
+    <text x="42" y="65" font-size="13" font-style="italic" font-weight="bold" fill="#0f172a">R</text>
+  </g>
+</svg>

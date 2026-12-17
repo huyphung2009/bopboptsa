@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" font-family="Arial, sans-serif">
+  <rect width="460" height="220" fill="#ffffff"/>
+  <!-- Model 1: Square prism 5x5x12 -->
+  <g transform="translate(55,25)">
+    <polygon points="0,35 70,35 70,155 0,155" fill="#e0f2fe" fill-opacity="0.65" stroke="#0284c7" stroke-width="2"/>
+    <polygon points="0,35 30,12 100,12 70,35" fill="#bae6fd" fill-opacity="0.7" stroke="#0284c7" stroke-width="2"/>
+    <polygon points="70,35 100,12 100,132 70,155" fill="#93c5fd" fill-opacity="0.55" stroke="#0284c7" stroke-width="2"/>
+    <line x1="30" y1="12" x2="30" y2="132" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="30" y1="132" x2="0" y2="155" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="30" y1="132" x2="100" y2="132" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <text x="35" y="172" text-anchor="middle" font-size="12" fill="#0f172a">5 (cm)</text>
+    <text x="108" y="148" font-size="12" fill="#0f172a">5 (cm)</text>
+    <text x="108" y="75" font-size="12" fill="#0f172a">12 (cm)</text>
+  </g>
+  <!-- Model 2: Circumscribed cylinder -->
+  <g transform="translate(275,25)">
+    <ellipse cx="60" cy="24" rx="58" ry="18" fill="#bae6fd" fill-opacity="0.7" stroke="#0284c7" stroke-width="2"/>
+    <ellipse cx="60" cy="144" rx="58" ry="18" fill="#e0f2fe" fill-opacity="0.6" stroke="#0284c7" stroke-width="2"/>
+    <line x1="2" y1="24" x2="2" y2="144" stroke="#0284c7" stroke-width="2"/>
+    <line x1="118" y1="24" x2="118" y2="144" stroke="#0284c7" stroke-width="2"/>
+    <!-- Inscribed prism edges -->
+    <polygon points="18,34 62,42 102,34 58,10" fill="none" stroke="#0369a1" stroke-width="1.5"/>
+    <polygon points="18,154 62,162 102,154" fill="none" stroke="#0369a1" stroke-width="1.5"/>
+    <line x1="18" y1="34" x2="18" y2="154" stroke="#0369a1" stroke-width="1.5"/>
+    <line x1="62" y1="42" x2="62" y2="162" stroke="#0369a1" stroke-width="1.5"/>
+    <line x1="102" y1="34" x2="102" y2="154" stroke="#0369a1" stroke-width="1.5"/>
+  </g>
+</svg>
