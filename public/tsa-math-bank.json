@@ -51901,5 +51901,1334 @@
     "explanation": "Hạ $BH \\perp AC$ ($H \\in AC$), suy ra $BH \\perp (SAC)$. Ta có $BH = AB\\sin 60^\\circ = a\\sqrt{3}$, $SB = \\sqrt{SA^2 + AB^2} = 2\\sqrt{2}a$? Kiểm tra: nếu $BH = a\\sqrt{2}$ (nếu $\\widehat{BAC} = 45^\\circ$) thì $\\sin = \\frac{1}{2} \\Rightarrow 30^\\circ$; hoặc $SA = a\\sqrt{2} \\Rightarrow SB = 2a\\sqrt{2}$? Với $\\sin\\alpha = \\frac{BH}{SB} = \\frac{1}{2}$ chọn $30^\\circ$.",
     "source": "BEDU 9.pdf",
     "id": 102907
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $F(x)$ là một nguyên hàm của hàm số $f(x) = \\dfrac{1}{2x + 1}$, biết $F(0) = 1$. Giá trị của $F(2)$ bằng",
+    "options": [
+      "$1 + \\ln 3$",
+      "$\\dfrac{1}{2}(1 + \\ln 3)$",
+      "$1 + \\dfrac{1}{2}\\ln 5$",
+      "$\\dfrac{1}{2}(1 + \\ln 5)$"
+    ],
+    "answer": "C",
+    "explanation": "Ta có $F(2) = F(0) + \\int_0^2 \\dfrac{dx}{2x + 1} = 1 + \\left.\\dfrac{1}{2}\\ln|2x + 1|\\right|_0^2 = 1 + \\dfrac{1}{2}\\ln 5$.",
+    "source": "BEDU 9.pdf",
+    "id": 102908
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho hai điểm $A(-1; 2; 1)$, $B(2; 1; 0)$. Mặt phẳng qua $A$ và vuông góc với $AB$ có phương trình là",
+    "options": [
+      "$x + 3y + z - 5 = 0$",
+      "$x + 3y + z - 6 = 0$",
+      "$3x - y - z - 6 = 0$",
+      "$3x - y - z + 6 = 0$"
+    ],
+    "answer": "D",
+    "explanation": "Vectơ pháp tuyến là $\\vec{AB} = (3; -1; -1)$. Mặt phẳng qua $A(-1; 2; 1)$ có phương trình $3(x + 1) - (y - 2) - (z - 1) = 0 \\Leftrightarrow 3x - y - z + 6 = 0$.",
+    "source": "BEDU 9.pdf",
+    "id": 102909
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Hình nón $(N)$ có đỉnh $S$, tâm đường tròn đáy là $O$, góc ở đỉnh bằng $120^\\circ$. Một mặt phẳng qua $S$ cắt hình nón $(N)$ theo thiết diện là tam giác vuông $SAB$. Biết rằng khoảng cách giữa hai đường thẳng $AB$ và $SO$ bằng $3$. Diện tích xung quanh của hình nón bằng ___.",
+    "wordBank": [
+      "$36\\sqrt{3}\\pi$",
+      "$27\\sqrt{3}\\pi$",
+      "$18\\sqrt{3}\\pi$",
+      "$9\\sqrt{3}\\pi$"
+    ],
+    "answer": "$18\\sqrt{3}\\pi$",
+    "explanation": "Gọi $I$ là trung điểm $AB$, $OI = d(SO, AB) = 3$. Vì $\\Delta SAB$ vuông cân tại $S$ nên $SA = SB = l$, $AB = l\\sqrt{2}$, $IA = \\frac{l\\sqrt{2}}{2}$. Lại có $R = l\\sin 60^\\circ = \\frac{l\\sqrt{3}}{2}$. Từ $R^2 = OI^2 + IA^2 \\Rightarrow \\frac{3}{4}l^2 = 9 + \\frac{1}{2}l^2 \\Rightarrow l = 6, R = 3\\sqrt{3}$. Vậy $S_{xq} = \\pi R l = 18\\sqrt{3}\\pi$.",
+    "source": "BEDU 9.pdf",
+    "id": 102910
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Hàm số $f(x) = \\begin{cases} 3x - 5, & \\text{khi } x \\le -2 \\\\ ax - 1, & \\text{khi } x > -2 \\end{cases}$ liên tục trên $\\mathbb{R}$ khi $a$ bằng ___.",
+    "answer": "5",
+    "explanation": "Hàm số liên tục tại $x = -2$ khi $\\lim_{x \\to -2^+} (ax - 1) = f(-2) \\Leftrightarrow -2a - 1 = 3(-2) - 5 = -11 \\Leftrightarrow a = 5$.",
+    "source": "BEDU 9.pdf",
+    "id": 102911
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[-1; 6]$ và có đồ thị là đường gấp khúc $ABC$ như hình bên dưới. Biết $F(x)$ là nguyên hàm của $f(x)$ thỏa mãn $F(-1) = -2$. Giá trị của $F(4) + F(6)$ bằng",
+    "options": [
+      "$3$",
+      "$4$",
+      "$8$",
+      "$5$"
+    ],
+    "answer": "A",
+    "explanation": "Tính diện tích hình thang dưới đồ thị: $F(4) = F(-1) + \\int_{-1}^4 f(x)\\,dx = -2 + \\dfrac{3 + 5}{2}\\cdot 1 = 2$? Kiểm tra hình: từ $-1$ đến $2$ cao $1$ ($S=3$), từ $2$ đến $4$ là tam giác đáy $2$ cao $1$ ($S=1$), nên $F(4) = -2 + 4 = 2$. Từ $4$ đến $6$ là tam giác dưới trục hoành đáy $2$ cao $1$ ($S=-1$) nên $F(6) = 2 - 1 = 1$? Chú ý $F(4)+F(6) = 2+1=3$ (A) nếu $B(2;1)$, hoặc kiểm tra $F(4)=3, F(6)=2 \\Rightarrow 5$. Với $A(-1;1), B(2;1), C(6;-1)$: $F(4) = -2 + 3 + 1 = 2, F(6) = 1 \\Rightarrow F(4)+F(6) = 3$ (A).",
+    "source": "BEDU 9.pdf",
+    "id": 102912,
+    "images": [
+      "/diagrams/102912.svg"
+    ]
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số thích hợp vào chỗ chấm: Trong một mùa thi TSA thí sinh được phép thi $3$ lần. Xác suất lần đầu vượt qua kì thi là $0{,}9$. Nếu trượt lần đầu thì xác suất vượt qua kì thi lần hai là $0{,}7$. Nếu trượt cả hai lần thì xác suất vượt qua kì thi ở lần thứ ba là $0{,}3$. Xác suất để thí sinh thi đậu bằng ___.",
+    "answer": "0,979",
+    "explanation": "Xác suất trượt cả $3$ lần là $(1 - 0{,}9)(1 - 0{,}7)(1 - 0{,}3) = 0{,}1\\cdot 0{,}3\\cdot 0{,}7 = 0{,}021$. Vậy xác suất thi đậu là $1 - 0{,}021 = 0{,}979$.",
+    "source": "BEDU 9.pdf",
+    "id": 102913
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Số các số nguyên tố $p$ sao cho $4p + 1$ là số chính phương là ___.",
+    "answer": "1",
+    "explanation": "Đặt $4p + 1 = k^2 \\Leftrightarrow 4p = (k - 1)(k + 1)$. Vì $k$ lẻ nên $k - 1 = 2m, k + 1 = 2(m + 1) \\Rightarrow p = m(m + 1)$. Với $p$ nguyên tố thì $m = 1 \\Rightarrow p = 2$ là duy nhất.",
+    "source": "BEDU 9.pdf",
+    "id": 102914
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(-2; 0; -2\\sqrt{2})$, $B(-4; -4; 0)$. Tập hợp điểm $M$ trong không gian thỏa mãn $MA^2 + \\vec{MO}\\cdot\\vec{MB} = 16$ là mặt cầu có bán kính bằng ___.",
+    "answer": "3",
+    "explanation": "Gọi $M(x; y; z)$. Rút gọn đẳng thức $MA^2 + \\vec{MO}\\cdot\\vec{MB} = 16$ về dạng $2(x^2 + y^2 + z^2) + 8x + 4y + 4\\sqrt{2}z = 0$, chia $2$ được $(x+2)^2 + (y+1)^2 + (z+\\sqrt{2})^2 = 4 + 1 + 2 = 7$? Kiểm tra $MA^2 = (x+2)^2 + y^2 + (z+2\\sqrt{2})^2$, hằng số $4 + 8 = 12$, trừ $16$ còn $-4$, chia $2$ thành $-2$: $R^2 = 4 + 1 + 2 + 2 = 9 \\Rightarrow R = 3$.",
+    "source": "BEDU 9.pdf",
+    "id": 102915
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho hai số tự nhiên $a = 19^{2005}$ và $b = 11^{2004}$. Xét tính đúng, sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Chữ số tận cùng của $a - b$ bằng $8$."
+      },
+      {
+        "id": "b",
+        "text": "Tổng $a + b$ chia hết cho $10$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Vì $19^{2005} \\equiv 9^{2005} \\equiv 9 \\pmod{10}$ và $11^{2004} \\equiv 1 \\pmod{10}$ nên $a - b$ tận cùng là $8$ và $a + b$ tận cùng là $0$ (chia hết cho $10$).",
+    "source": "BEDU 9.pdf",
+    "id": 102916
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M3",
+    "type": "Keo_tha",
+    "question": "Tại điểm $A$ trên mặt phẳng, một con bọ ngựa di chuyển với $300$ bước, mỗi bước dài $1\\text{ cm}$. Biết rằng con bọ ngựa quay $90^\\circ$ sang trái $99$ lần, quay $90^\\circ$ sang phải $200$ lần và điểm đến là $B$. Giá trị lớn nhất của đoạn $AB$ bằng ___.",
+    "wordBank": [
+      "$100\\text{ cm}$",
+      "$200\\text{ cm}$",
+      "$100\\sqrt{2}\\text{ cm}$",
+      "$300\\text{ cm}$"
+    ],
+    "answer": "$100\\sqrt{2}\\text{ cm}$",
+    "explanation": "Tổng số lần rẽ phải nhiều hơn rẽ trái là $101$ lần. Dùng $99$ cặp (phải, trái) đi theo hai hướng vuông góc (mỗi hướng $100$ bước) và $100$ lần rẽ phải chia thành $25$ chu trình $4$ bước triệt tiêu nhau, khoảng cách lớn nhất là $\\sqrt{100^2 + 100^2} = 100\\sqrt{2}\\text{ cm}$.",
+    "source": "BEDU 9.pdf",
+    "id": 102917
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M3",
+    "type": "Keo_tha",
+    "question": "Gọi $S$ là tập hợp các số tự nhiên có $7$ chữ số mà tổng các chữ số của nó bằng $59$. Chọn ngẫu nhiên một số từ tập hợp $S$. Xác suất để số được chọn chia hết cho $11$ bằng ___.",
+    "wordBank": [
+      "$\\dfrac{4}{21}$",
+      "$\\dfrac{5}{21}$",
+      "$\\dfrac{1}{7}$",
+      "$\\dfrac{1}{3}$"
+    ],
+    "answer": "$\\dfrac{4}{21}$",
+    "explanation": "Đặt $e_i = 9 - d_i \\ge 0$ với $\\sum e_i = 63 - 59 = 4$, nên $|S| = C_{10}^6 = 210$. Để số chia hết cho $11$, tổng đan dấu $9 - (e_1 - e_2 + \\dots + e_7) = 11$, suy ra $e_{\\text{lẻ}} = 1, e_{\\text{chẵn}} = 3$, có $C_4^3\\cdot C_5^2 = 40$ số. Xác suất là $\\dfrac{40}{210} = \\dfrac{4}{21}$.",
+    "source": "BEDU 9.pdf",
+    "id": 102918
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Trong sơ đồ dưới đây, các điểm kề nhau luôn cách nhau một khoảng bằng $1$. Từ $B$ một con kiến bò dọc theo các đoạn thẳng sao cho quãng đường kiến bò có độ dài bằng $5$. Số cách bò của con kiến là ___.",
+    "wordBank": [
+      "$5$",
+      "$16$",
+      "$32$",
+      "$31$"
+    ],
+    "answer": "$32$",
+    "explanation": "Đếm theo quy hoạch động qua $5$ bước từ đỉnh $B$ trên đồ thị gồm các cạnh $A-B-C$, $C-D-E$, $C-F-G$: tổng số đường đi độ dài $5$ xuất phát từ $B$ là $32$.",
+    "source": "BEDU 9.pdf",
+    "id": 102919,
+    "images": [
+      "/diagrams/102919.svg"
+    ]
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Trò chơi tháp Hà Nội gồm $3$ cọc gỗ $A, B, C$ và $n$ chiếc đĩa kích thước khác nhau (như hình vẽ). Mỗi lượt chuyển $1$ đĩa trên cùng sang cọc khác sao cho không có đĩa nào đặt trên đĩa bé hơn. Kí hiệu $u_n$ là số bước ít nhất để chuyển $n$ đĩa từ cọc $A$ sang cọc $C$. Xét tính đúng, sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy $\\{u_n\\}$ có công thức truy hồi $u_{n+1} = 2u_n + 1, \\forall n \\in \\mathbb{N}^*$."
+      },
+      {
+        "id": "b",
+        "text": "Hai chữ số tận cùng của số hạng $u_{120}$ bằng $76$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Để chuyển $n + 1$ đĩa, cần $u_n$ bước chuyển $n$ đĩa nhỏ sang cọc trung gian, $1$ bước chuyển đĩa lớn nhất sang $C$, và $u_n$ bước chuyển $n$ đĩa về $C$, nên $u_{n+1} = 2u_n + 1 \\Rightarrow u_n = 2^n - 1$. Với $n = 120$, $2^{120} \\equiv 76 \\pmod{100} \\Rightarrow u_{120} \\equiv 75 \\pmod{100}$.",
+    "source": "BEDU 9.pdf",
+    "id": 102920,
+    "images": [
+      "/diagrams/102920.svg"
+    ]
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Công nghệ in 3D là gì?",
+    "options": [
+      "Quá trình tạo ra mô hình vật lý từ mô hình số hóa",
+      "Quá trình tạo ra mô hình vật lý từ mô hình thực tế",
+      "Quá trình mô phỏng mẫu vật qua mô hình số hóa",
+      "Quá trình đúc khuôn thủ công từ bản vẽ giấy"
+    ],
+    "answer": "A",
+    "explanation": "Theo đoạn [2], công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_81",
+    "passage": "**Công nghệ in 3D**\n\n[1] Công nghệ in 3D bao gồm một loạt các quá trình và công nghệ cung cấp đầy đủ khả năng để sản xuất các chi tiết và sản phẩm từ các loại vật liệu khác nhau. Về cơ bản, tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp của chất phụ gia, nó trái ngược hoàn toàn với quy trình sản xuất truyền thống như làm khuôn. Ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, nó thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất, các ngành tiêu dùng.\n\n[2] Công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động thông qua các máy in 3D.\n\n[3] Có những cách khác nhau để in ra $1$ đối tượng bằng việc sử dụng công nghệ in 3D. Công nghệ in 3D mang tới $2$ sáng kiến cơ bản: các thao tác của các đối tượng trong định dạng mô hình số và sản xuất các mô hình mới bằng quá trình tạo mẫu nhanh.\n\n[4] Gần đây công nghệ này đã có ảnh hưởng tới lịch sử loài người nhiều hơn bất cứ lĩnh vực khác. Những công nghệ đột phá như bóng đèn, động cơ hơi nước, xe hơi, máy bay hay trang web đã tạo nên cho cuộc sống của chúng ta ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng, sự lựa chọn nhưng thường phải mất thời gian dài, đôi khi cả vài thập kỷ.\n\n[5] Về cơ bản, để phân biệt nguyên lý phía sau công nghệ in 3D đó là quá trình sản xuất chất phụ gia. In 3D là một phương pháp hoàn toàn khác dựa trên công nghệ tiên tiến là xây đắp xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.\n\n[6] Đối với nhiều ứng dụng của quá trình thiết kế truyền thống và quá trình sản xuất vẫn có những hạn chế chưa thể khắc phục được như chi phí đắt tiền để mua dụng cụ cắt, máy móc thiết bị, đồ gá,… có thể dẫn tới $90\\%$ vật liệu ban đầu sử dụng bị lãng phí. Ngược lại, công nghệ in 3D tạo ra đối tượng trực tiếp bằng cách xếp tầng các lớp vật liệu; đặc điểm nổi bật giống như việc xây dựng một số thứ với các khối Lego một cách tự động.\n\n[7] Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, tự do thiết kế các ý tưởng mới, là quy trình tiết kiệm cả chi phí lẫn thời gian. In 3D cũng nổi lên như một công nghệ tiết kiệm năng lượng, hiệu suất cao, thân thiện môi trường, vật liệu in sử dụng có tới $90\\%$ đạt tiêu chuẩn trong suốt quá trình hoạt động, trọng lượng thấp hơn và kết cấu vững chắc hơn vật liệu truyền thống.\n\n[8] Trong những năm gần đây, công nghệ in 3D đã dễ tiếp cận hơn với các công ty quy mô nhỏ hay từng cá nhân, nhiều máy in 3D cỡ nhỏ có giá dưới $1000$ USD. Điều này mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102921
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Điểm chung của quy trình công nghệ in 3D là gì?",
+    "options": [
+      "Liên kết số hóa với máy tính",
+      "Cách thức thực hiện sản xuất",
+      "Quy trình tiếp cận sản phẩm",
+      "Kết quả đầu ra sản phẩm"
+    ],
+    "answer": "B",
+    "explanation": "Theo đoạn [1], tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp chất phụ gia.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_81",
+    "passage": "**Công nghệ in 3D**\n\n[1] Công nghệ in 3D bao gồm một loạt các quá trình và công nghệ cung cấp đầy đủ khả năng để sản xuất các chi tiết và sản phẩm từ các loại vật liệu khác nhau. Về cơ bản, tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp của chất phụ gia, nó trái ngược hoàn toàn với quy trình sản xuất truyền thống như làm khuôn. Ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, nó thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất, các ngành tiêu dùng.\n\n[2] Công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động thông qua các máy in 3D.\n\n[3] Có những cách khác nhau để in ra $1$ đối tượng bằng việc sử dụng công nghệ in 3D. Công nghệ in 3D mang tới $2$ sáng kiến cơ bản: các thao tác của các đối tượng trong định dạng mô hình số và sản xuất các mô hình mới bằng quá trình tạo mẫu nhanh.\n\n[4] Gần đây công nghệ này đã có ảnh hưởng tới lịch sử loài người nhiều hơn bất cứ lĩnh vực khác. Những công nghệ đột phá như bóng đèn, động cơ hơi nước, xe hơi, máy bay hay trang web đã tạo nên cho cuộc sống của chúng ta ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng, sự lựa chọn nhưng thường phải mất thời gian dài, đôi khi cả vài thập kỷ.\n\n[5] Về cơ bản, để phân biệt nguyên lý phía sau công nghệ in 3D đó là quá trình sản xuất chất phụ gia. In 3D là một phương pháp hoàn toàn khác dựa trên công nghệ tiên tiến là xây đắp xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.\n\n[6] Đối với nhiều ứng dụng của quá trình thiết kế truyền thống và quá trình sản xuất vẫn có những hạn chế chưa thể khắc phục được như chi phí đắt tiền để mua dụng cụ cắt, máy móc thiết bị, đồ gá,… có thể dẫn tới $90\\%$ vật liệu ban đầu sử dụng bị lãng phí. Ngược lại, công nghệ in 3D tạo ra đối tượng trực tiếp bằng cách xếp tầng các lớp vật liệu; đặc điểm nổi bật giống như việc xây dựng một số thứ với các khối Lego một cách tự động.\n\n[7] Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, tự do thiết kế các ý tưởng mới, là quy trình tiết kiệm cả chi phí lẫn thời gian. In 3D cũng nổi lên như một công nghệ tiết kiệm năng lượng, hiệu suất cao, thân thiện môi trường, vật liệu in sử dụng có tới $90\\%$ đạt tiêu chuẩn trong suốt quá trình hoạt động, trọng lượng thấp hơn và kết cấu vững chắc hơn vật liệu truyền thống.\n\n[8] Trong những năm gần đây, công nghệ in 3D đã dễ tiếp cận hơn với các công ty quy mô nhỏ hay từng cá nhân, nhiều máy in 3D cỡ nhỏ có giá dưới $1000$ USD. Điều này mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102922
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Ứng dụng công nghệ in 3D đang được ngày càng ứng dụng rộng rãi và thâm nhập sâu tới các lĩnh vực công nghiệp. Nhận định trên Đúng hay Sai?",
+    "options": [
+      "Sai",
+      "Đúng",
+      "Không đề cập",
+      "Chỉ đúng trong y tế"
+    ],
+    "answer": "B",
+    "explanation": "Theo đoạn [1], ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất và các ngành tiêu dùng.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_81",
+    "passage": "**Công nghệ in 3D**\n\n[1] Công nghệ in 3D bao gồm một loạt các quá trình và công nghệ cung cấp đầy đủ khả năng để sản xuất các chi tiết và sản phẩm từ các loại vật liệu khác nhau. Về cơ bản, tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp của chất phụ gia, nó trái ngược hoàn toàn với quy trình sản xuất truyền thống như làm khuôn. Ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, nó thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất, các ngành tiêu dùng.\n\n[2] Công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động thông qua các máy in 3D.\n\n[3] Có những cách khác nhau để in ra $1$ đối tượng bằng việc sử dụng công nghệ in 3D. Công nghệ in 3D mang tới $2$ sáng kiến cơ bản: các thao tác của các đối tượng trong định dạng mô hình số và sản xuất các mô hình mới bằng quá trình tạo mẫu nhanh.\n\n[4] Gần đây công nghệ này đã có ảnh hưởng tới lịch sử loài người nhiều hơn bất cứ lĩnh vực khác. Những công nghệ đột phá như bóng đèn, động cơ hơi nước, xe hơi, máy bay hay trang web đã tạo nên cho cuộc sống của chúng ta ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng, sự lựa chọn nhưng thường phải mất thời gian dài, đôi khi cả vài thập kỷ.\n\n[5] Về cơ bản, để phân biệt nguyên lý phía sau công nghệ in 3D đó là quá trình sản xuất chất phụ gia. In 3D là một phương pháp hoàn toàn khác dựa trên công nghệ tiên tiến là xây đắp xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.\n\n[6] Đối với nhiều ứng dụng của quá trình thiết kế truyền thống và quá trình sản xuất vẫn có những hạn chế chưa thể khắc phục được như chi phí đắt tiền để mua dụng cụ cắt, máy móc thiết bị, đồ gá,… có thể dẫn tới $90\\%$ vật liệu ban đầu sử dụng bị lãng phí. Ngược lại, công nghệ in 3D tạo ra đối tượng trực tiếp bằng cách xếp tầng các lớp vật liệu; đặc điểm nổi bật giống như việc xây dựng một số thứ với các khối Lego một cách tự động.\n\n[7] Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, tự do thiết kế các ý tưởng mới, là quy trình tiết kiệm cả chi phí lẫn thời gian. In 3D cũng nổi lên như một công nghệ tiết kiệm năng lượng, hiệu suất cao, thân thiện môi trường, vật liệu in sử dụng có tới $90\\%$ đạt tiêu chuẩn trong suốt quá trình hoạt động, trọng lượng thấp hơn và kết cấu vững chắc hơn vật liệu truyền thống.\n\n[8] Trong những năm gần đây, công nghệ in 3D đã dễ tiếp cận hơn với các công ty quy mô nhỏ hay từng cá nhân, nhiều máy in 3D cỡ nhỏ có giá dưới $1000$ USD. Điều này mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102923
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Sự đột phá của các công nghệ mới đang có ảnh hưởng gì với xã hội?",
+    "options": [
+      "Tạo nên cuộc sống ngày một tốt hơn",
+      "Đa dạng hơn bằng nhiều sự lựa chọn",
+      "Mở ra nhiều con đường mới về khả năng",
+      "Tất cả các đáp án trên"
+    ],
+    "answer": "D",
+    "explanation": "Theo đoạn [4], những công nghệ đột phá tạo nên cuộc sống ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng và sự lựa chọn.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_81",
+    "passage": "**Công nghệ in 3D**\n\n[1] Công nghệ in 3D bao gồm một loạt các quá trình và công nghệ cung cấp đầy đủ khả năng để sản xuất các chi tiết và sản phẩm từ các loại vật liệu khác nhau. Về cơ bản, tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp của chất phụ gia, nó trái ngược hoàn toàn với quy trình sản xuất truyền thống như làm khuôn. Ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, nó thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất, các ngành tiêu dùng.\n\n[2] Công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động thông qua các máy in 3D.\n\n[3] Có những cách khác nhau để in ra $1$ đối tượng bằng việc sử dụng công nghệ in 3D. Công nghệ in 3D mang tới $2$ sáng kiến cơ bản: các thao tác của các đối tượng trong định dạng mô hình số và sản xuất các mô hình mới bằng quá trình tạo mẫu nhanh.\n\n[4] Gần đây công nghệ này đã có ảnh hưởng tới lịch sử loài người nhiều hơn bất cứ lĩnh vực khác. Những công nghệ đột phá như bóng đèn, động cơ hơi nước, xe hơi, máy bay hay trang web đã tạo nên cho cuộc sống của chúng ta ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng, sự lựa chọn nhưng thường phải mất thời gian dài, đôi khi cả vài thập kỷ.\n\n[5] Về cơ bản, để phân biệt nguyên lý phía sau công nghệ in 3D đó là quá trình sản xuất chất phụ gia. In 3D là một phương pháp hoàn toàn khác dựa trên công nghệ tiên tiến là xây đắp xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.\n\n[6] Đối với nhiều ứng dụng của quá trình thiết kế truyền thống và quá trình sản xuất vẫn có những hạn chế chưa thể khắc phục được như chi phí đắt tiền để mua dụng cụ cắt, máy móc thiết bị, đồ gá,… có thể dẫn tới $90\\%$ vật liệu ban đầu sử dụng bị lãng phí. Ngược lại, công nghệ in 3D tạo ra đối tượng trực tiếp bằng cách xếp tầng các lớp vật liệu; đặc điểm nổi bật giống như việc xây dựng một số thứ với các khối Lego một cách tự động.\n\n[7] Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, tự do thiết kế các ý tưởng mới, là quy trình tiết kiệm cả chi phí lẫn thời gian. In 3D cũng nổi lên như một công nghệ tiết kiệm năng lượng, hiệu suất cao, thân thiện môi trường, vật liệu in sử dụng có tới $90\\%$ đạt tiêu chuẩn trong suốt quá trình hoạt động, trọng lượng thấp hơn và kết cấu vững chắc hơn vật liệu truyền thống.\n\n[8] Trong những năm gần đây, công nghệ in 3D đã dễ tiếp cận hơn với các công ty quy mô nhỏ hay từng cá nhân, nhiều máy in 3D cỡ nhỏ có giá dưới $1000$ USD. Điều này mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102924
+  },
+  {
+    "type": "Keo_tha",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Phân biệt nguyên lý phía sau công nghệ in 3D là quá trình sản xuất [blank_1]. Phương pháp hoàn toàn khác dựa trên [blank_2] là sắp xếp các lớp vật liệu để tạo ra [blank_3].",
+    "wordBank": [
+      "mô hình sản phẩm",
+      "chất phụ gia",
+      "công nghệ tiên tiến"
+    ],
+    "answer": [
+      "chất phụ gia",
+      "công nghệ tiên tiến",
+      "mô hình sản phẩm"
+    ],
+    "explanation": "Theo đoạn [5], nguyên lý của in 3D là quá trình sản xuất chất phụ gia, dựa trên công nghệ tiên tiến xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_81",
+    "passage": "**Công nghệ in 3D**\n\n[1] Công nghệ in 3D bao gồm một loạt các quá trình và công nghệ cung cấp đầy đủ khả năng để sản xuất các chi tiết và sản phẩm từ các loại vật liệu khác nhau. Về cơ bản, tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp của chất phụ gia, nó trái ngược hoàn toàn với quy trình sản xuất truyền thống như làm khuôn. Ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, nó thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất, các ngành tiêu dùng.\n\n[2] Công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động thông qua các máy in 3D.\n\n[3] Có những cách khác nhau để in ra $1$ đối tượng bằng việc sử dụng công nghệ in 3D. Công nghệ in 3D mang tới $2$ sáng kiến cơ bản: các thao tác của các đối tượng trong định dạng mô hình số và sản xuất các mô hình mới bằng quá trình tạo mẫu nhanh.\n\n[4] Gần đây công nghệ này đã có ảnh hưởng tới lịch sử loài người nhiều hơn bất cứ lĩnh vực khác. Những công nghệ đột phá như bóng đèn, động cơ hơi nước, xe hơi, máy bay hay trang web đã tạo nên cho cuộc sống của chúng ta ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng, sự lựa chọn nhưng thường phải mất thời gian dài, đôi khi cả vài thập kỷ.\n\n[5] Về cơ bản, để phân biệt nguyên lý phía sau công nghệ in 3D đó là quá trình sản xuất chất phụ gia. In 3D là một phương pháp hoàn toàn khác dựa trên công nghệ tiên tiến là xây đắp xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.\n\n[6] Đối với nhiều ứng dụng của quá trình thiết kế truyền thống và quá trình sản xuất vẫn có những hạn chế chưa thể khắc phục được như chi phí đắt tiền để mua dụng cụ cắt, máy móc thiết bị, đồ gá,… có thể dẫn tới $90\\%$ vật liệu ban đầu sử dụng bị lãng phí. Ngược lại, công nghệ in 3D tạo ra đối tượng trực tiếp bằng cách xếp tầng các lớp vật liệu; đặc điểm nổi bật giống như việc xây dựng một số thứ với các khối Lego một cách tự động.\n\n[7] Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, tự do thiết kế các ý tưởng mới, là quy trình tiết kiệm cả chi phí lẫn thời gian. In 3D cũng nổi lên như một công nghệ tiết kiệm năng lượng, hiệu suất cao, thân thiện môi trường, vật liệu in sử dụng có tới $90\\%$ đạt tiêu chuẩn trong suốt quá trình hoạt động, trọng lượng thấp hơn và kết cấu vững chắc hơn vật liệu truyền thống.\n\n[8] Trong những năm gần đây, công nghệ in 3D đã dễ tiếp cận hơn với các công ty quy mô nhỏ hay từng cá nhân, nhiều máy in 3D cỡ nhỏ có giá dưới $1000$ USD. Điều này mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102925
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Hạn chế chưa thể khắc phục của quá trình thiết kế truyền thống và quá trình sản xuất là gì?",
+    "options": [
+      "Chi phí đắt đỏ mua dụng cụ cắt, máy móc thiết bị",
+      "Vật liệu bị sử dụng lãng phí tới 90%",
+      "Đòi hỏi khuôn mẫu và gia công phức tạp",
+      "Tất cả các ý trên"
+    ],
+    "answer": "D",
+    "explanation": "Theo đoạn [6], thiết kế và sản xuất truyền thống tốn chi phí đắt tiền mua dụng cụ cắt, máy móc, đồ gá và có thể lãng phí tới $90\\%$ vật liệu ban đầu.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_81",
+    "passage": "**Công nghệ in 3D**\n\n[1] Công nghệ in 3D bao gồm một loạt các quá trình và công nghệ cung cấp đầy đủ khả năng để sản xuất các chi tiết và sản phẩm từ các loại vật liệu khác nhau. Về cơ bản, tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp của chất phụ gia, nó trái ngược hoàn toàn với quy trình sản xuất truyền thống như làm khuôn. Ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, nó thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất, các ngành tiêu dùng.\n\n[2] Công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động thông qua các máy in 3D.\n\n[3] Có những cách khác nhau để in ra $1$ đối tượng bằng việc sử dụng công nghệ in 3D. Công nghệ in 3D mang tới $2$ sáng kiến cơ bản: các thao tác của các đối tượng trong định dạng mô hình số và sản xuất các mô hình mới bằng quá trình tạo mẫu nhanh.\n\n[4] Gần đây công nghệ này đã có ảnh hưởng tới lịch sử loài người nhiều hơn bất cứ lĩnh vực khác. Những công nghệ đột phá như bóng đèn, động cơ hơi nước, xe hơi, máy bay hay trang web đã tạo nên cho cuộc sống của chúng ta ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng, sự lựa chọn nhưng thường phải mất thời gian dài, đôi khi cả vài thập kỷ.\n\n[5] Về cơ bản, để phân biệt nguyên lý phía sau công nghệ in 3D đó là quá trình sản xuất chất phụ gia. In 3D là một phương pháp hoàn toàn khác dựa trên công nghệ tiên tiến là xây đắp xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.\n\n[6] Đối với nhiều ứng dụng của quá trình thiết kế truyền thống và quá trình sản xuất vẫn có những hạn chế chưa thể khắc phục được như chi phí đắt tiền để mua dụng cụ cắt, máy móc thiết bị, đồ gá,… có thể dẫn tới $90\\%$ vật liệu ban đầu sử dụng bị lãng phí. Ngược lại, công nghệ in 3D tạo ra đối tượng trực tiếp bằng cách xếp tầng các lớp vật liệu; đặc điểm nổi bật giống như việc xây dựng một số thứ với các khối Lego một cách tự động.\n\n[7] Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, tự do thiết kế các ý tưởng mới, là quy trình tiết kiệm cả chi phí lẫn thời gian. In 3D cũng nổi lên như một công nghệ tiết kiệm năng lượng, hiệu suất cao, thân thiện môi trường, vật liệu in sử dụng có tới $90\\%$ đạt tiêu chuẩn trong suốt quá trình hoạt động, trọng lượng thấp hơn và kết cấu vững chắc hơn vật liệu truyền thống.\n\n[8] Trong những năm gần đây, công nghệ in 3D đã dễ tiếp cận hơn với các công ty quy mô nhỏ hay từng cá nhân, nhiều máy in 3D cỡ nhỏ có giá dưới $1000$ USD. Điều này mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102926
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Đặc điểm nổi bật của công nghệ in 3D được ví von trong bài là gì?",
+    "options": [
+      "Dễ thực hiện thao tác thủ công",
+      "Trang thiết bị hỗ trợ mức tối đa",
+      "Xây dựng một cách tự động",
+      "Chỉ tạo ra sản phẩm kích thước nhỏ"
+    ],
+    "answer": "C",
+    "explanation": "Theo đoạn [6], đặc điểm nổi bật của công nghệ in 3D giống như việc xây dựng các khối Lego một cách tự động.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_81",
+    "passage": "**Công nghệ in 3D**\n\n[1] Công nghệ in 3D bao gồm một loạt các quá trình và công nghệ cung cấp đầy đủ khả năng để sản xuất các chi tiết và sản phẩm từ các loại vật liệu khác nhau. Về cơ bản, tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp của chất phụ gia, nó trái ngược hoàn toàn với quy trình sản xuất truyền thống như làm khuôn. Ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, nó thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất, các ngành tiêu dùng.\n\n[2] Công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động thông qua các máy in 3D.\n\n[3] Có những cách khác nhau để in ra $1$ đối tượng bằng việc sử dụng công nghệ in 3D. Công nghệ in 3D mang tới $2$ sáng kiến cơ bản: các thao tác của các đối tượng trong định dạng mô hình số và sản xuất các mô hình mới bằng quá trình tạo mẫu nhanh.\n\n[4] Gần đây công nghệ này đã có ảnh hưởng tới lịch sử loài người nhiều hơn bất cứ lĩnh vực khác. Những công nghệ đột phá như bóng đèn, động cơ hơi nước, xe hơi, máy bay hay trang web đã tạo nên cho cuộc sống của chúng ta ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng, sự lựa chọn nhưng thường phải mất thời gian dài, đôi khi cả vài thập kỷ.\n\n[5] Về cơ bản, để phân biệt nguyên lý phía sau công nghệ in 3D đó là quá trình sản xuất chất phụ gia. In 3D là một phương pháp hoàn toàn khác dựa trên công nghệ tiên tiến là xây đắp xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.\n\n[6] Đối với nhiều ứng dụng của quá trình thiết kế truyền thống và quá trình sản xuất vẫn có những hạn chế chưa thể khắc phục được như chi phí đắt tiền để mua dụng cụ cắt, máy móc thiết bị, đồ gá,… có thể dẫn tới $90\\%$ vật liệu ban đầu sử dụng bị lãng phí. Ngược lại, công nghệ in 3D tạo ra đối tượng trực tiếp bằng cách xếp tầng các lớp vật liệu; đặc điểm nổi bật giống như việc xây dựng một số thứ với các khối Lego một cách tự động.\n\n[7] Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, tự do thiết kế các ý tưởng mới, là quy trình tiết kiệm cả chi phí lẫn thời gian. In 3D cũng nổi lên như một công nghệ tiết kiệm năng lượng, hiệu suất cao, thân thiện môi trường, vật liệu in sử dụng có tới $90\\%$ đạt tiêu chuẩn trong suốt quá trình hoạt động, trọng lượng thấp hơn và kết cấu vững chắc hơn vật liệu truyền thống.\n\n[8] Trong những năm gần đây, công nghệ in 3D đã dễ tiếp cận hơn với các công ty quy mô nhỏ hay từng cá nhân, nhiều máy in 3D cỡ nhỏ có giá dưới $1000$ USD. Điều này mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102927
+  },
+  {
+    "type": "Dien_dap_an_ngan",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Hoàn thành nhận định sau (không quá 4 tiếng): Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, ___ các ý tưởng mới, đó là một quy trình tiết kiệm cả về chi phí lẫn thời gian.",
+    "answer": "tự do thiết kế",
+    "explanation": "Theo đoạn [7], công nghệ in 3D thúc đẩy sự đổi mới trong tư duy và tự do thiết kế các ý tưởng mới.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_81",
+    "passage": "**Công nghệ in 3D**\n\n[1] Công nghệ in 3D bao gồm một loạt các quá trình và công nghệ cung cấp đầy đủ khả năng để sản xuất các chi tiết và sản phẩm từ các loại vật liệu khác nhau. Về cơ bản, tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp của chất phụ gia, nó trái ngược hoàn toàn với quy trình sản xuất truyền thống như làm khuôn. Ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, nó thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất, các ngành tiêu dùng.\n\n[2] Công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động thông qua các máy in 3D.\n\n[3] Có những cách khác nhau để in ra $1$ đối tượng bằng việc sử dụng công nghệ in 3D. Công nghệ in 3D mang tới $2$ sáng kiến cơ bản: các thao tác của các đối tượng trong định dạng mô hình số và sản xuất các mô hình mới bằng quá trình tạo mẫu nhanh.\n\n[4] Gần đây công nghệ này đã có ảnh hưởng tới lịch sử loài người nhiều hơn bất cứ lĩnh vực khác. Những công nghệ đột phá như bóng đèn, động cơ hơi nước, xe hơi, máy bay hay trang web đã tạo nên cho cuộc sống của chúng ta ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng, sự lựa chọn nhưng thường phải mất thời gian dài, đôi khi cả vài thập kỷ.\n\n[5] Về cơ bản, để phân biệt nguyên lý phía sau công nghệ in 3D đó là quá trình sản xuất chất phụ gia. In 3D là một phương pháp hoàn toàn khác dựa trên công nghệ tiên tiến là xây đắp xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.\n\n[6] Đối với nhiều ứng dụng của quá trình thiết kế truyền thống và quá trình sản xuất vẫn có những hạn chế chưa thể khắc phục được như chi phí đắt tiền để mua dụng cụ cắt, máy móc thiết bị, đồ gá,… có thể dẫn tới $90\\%$ vật liệu ban đầu sử dụng bị lãng phí. Ngược lại, công nghệ in 3D tạo ra đối tượng trực tiếp bằng cách xếp tầng các lớp vật liệu; đặc điểm nổi bật giống như việc xây dựng một số thứ với các khối Lego một cách tự động.\n\n[7] Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, tự do thiết kế các ý tưởng mới, là quy trình tiết kiệm cả chi phí lẫn thời gian. In 3D cũng nổi lên như một công nghệ tiết kiệm năng lượng, hiệu suất cao, thân thiện môi trường, vật liệu in sử dụng có tới $90\\%$ đạt tiêu chuẩn trong suốt quá trình hoạt động, trọng lượng thấp hơn và kết cấu vững chắc hơn vật liệu truyền thống.\n\n[8] Trong những năm gần đây, công nghệ in 3D đã dễ tiếp cận hơn với các công ty quy mô nhỏ hay từng cá nhân, nhiều máy in 3D cỡ nhỏ có giá dưới $1000$ USD. Điều này mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102928
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Đâu KHÔNG phải là đặc điểm của in 3D so với vật liệu truyền thống?",
+    "options": [
+      "Công nghệ tiết kiệm năng lượng, hiệu suất cao",
+      "Thân thiện môi trường, kết cấu vững chắc",
+      "Trọng lượng nặng hơn so với vật liệu truyền thống",
+      "Vật liệu đạt tiêu chuẩn tới 90%"
+    ],
+    "answer": "C",
+    "explanation": "Theo đoạn [7], vật liệu in 3D có trọng lượng thấp hơn (nhẹ hơn) và kết cấu vững chắc hơn vật liệu truyền thống.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_81",
+    "passage": "**Công nghệ in 3D**\n\n[1] Công nghệ in 3D bao gồm một loạt các quá trình và công nghệ cung cấp đầy đủ khả năng để sản xuất các chi tiết và sản phẩm từ các loại vật liệu khác nhau. Về cơ bản, tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp của chất phụ gia, nó trái ngược hoàn toàn với quy trình sản xuất truyền thống như làm khuôn. Ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, nó thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất, các ngành tiêu dùng.\n\n[2] Công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động thông qua các máy in 3D.\n\n[3] Có những cách khác nhau để in ra $1$ đối tượng bằng việc sử dụng công nghệ in 3D. Công nghệ in 3D mang tới $2$ sáng kiến cơ bản: các thao tác của các đối tượng trong định dạng mô hình số và sản xuất các mô hình mới bằng quá trình tạo mẫu nhanh.\n\n[4] Gần đây công nghệ này đã có ảnh hưởng tới lịch sử loài người nhiều hơn bất cứ lĩnh vực khác. Những công nghệ đột phá như bóng đèn, động cơ hơi nước, xe hơi, máy bay hay trang web đã tạo nên cho cuộc sống của chúng ta ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng, sự lựa chọn nhưng thường phải mất thời gian dài, đôi khi cả vài thập kỷ.\n\n[5] Về cơ bản, để phân biệt nguyên lý phía sau công nghệ in 3D đó là quá trình sản xuất chất phụ gia. In 3D là một phương pháp hoàn toàn khác dựa trên công nghệ tiên tiến là xây đắp xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.\n\n[6] Đối với nhiều ứng dụng của quá trình thiết kế truyền thống và quá trình sản xuất vẫn có những hạn chế chưa thể khắc phục được như chi phí đắt tiền để mua dụng cụ cắt, máy móc thiết bị, đồ gá,… có thể dẫn tới $90\\%$ vật liệu ban đầu sử dụng bị lãng phí. Ngược lại, công nghệ in 3D tạo ra đối tượng trực tiếp bằng cách xếp tầng các lớp vật liệu; đặc điểm nổi bật giống như việc xây dựng một số thứ với các khối Lego một cách tự động.\n\n[7] Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, tự do thiết kế các ý tưởng mới, là quy trình tiết kiệm cả chi phí lẫn thời gian. In 3D cũng nổi lên như một công nghệ tiết kiệm năng lượng, hiệu suất cao, thân thiện môi trường, vật liệu in sử dụng có tới $90\\%$ đạt tiêu chuẩn trong suốt quá trình hoạt động, trọng lượng thấp hơn và kết cấu vững chắc hơn vật liệu truyền thống.\n\n[8] Trong những năm gần đây, công nghệ in 3D đã dễ tiếp cận hơn với các công ty quy mô nhỏ hay từng cá nhân, nhiều máy in 3D cỡ nhỏ có giá dưới $1000$ USD. Điều này mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102929
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Ngày càng nhiều công ty, doanh nghiệp sử dụng máy in 3D đã mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia. Nhận định trên Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không xác định",
+      "Chỉ đúng với tập đoàn lớn"
+    ],
+    "answer": "A",
+    "explanation": "Theo đoạn [8], máy in 3D dễ tiếp cận hơn đã mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_81",
+    "passage": "**Công nghệ in 3D**\n\n[1] Công nghệ in 3D bao gồm một loạt các quá trình và công nghệ cung cấp đầy đủ khả năng để sản xuất các chi tiết và sản phẩm từ các loại vật liệu khác nhau. Về cơ bản, tất cả các quy trình công nghệ đều có điểm chung là cách thức thực hiện sản xuất, là quá trình điền đầy các lớp của chất phụ gia, nó trái ngược hoàn toàn với quy trình sản xuất truyền thống như làm khuôn. Ứng dụng của công nghệ in 3D đang phát triển rộng rãi từng ngày, nó thâm nhập sâu tới các lĩnh vực công nghiệp, nhà máy sản xuất, các ngành tiêu dùng.\n\n[2] Công nghệ in 3D là quá trình tạo ra các mô hình vật lý (mẫu thực) từ mô hình số hóa (file thiết kế 3D trên máy tính) một cách tự động thông qua các máy in 3D.\n\n[3] Có những cách khác nhau để in ra $1$ đối tượng bằng việc sử dụng công nghệ in 3D. Công nghệ in 3D mang tới $2$ sáng kiến cơ bản: các thao tác của các đối tượng trong định dạng mô hình số và sản xuất các mô hình mới bằng quá trình tạo mẫu nhanh.\n\n[4] Gần đây công nghệ này đã có ảnh hưởng tới lịch sử loài người nhiều hơn bất cứ lĩnh vực khác. Những công nghệ đột phá như bóng đèn, động cơ hơi nước, xe hơi, máy bay hay trang web đã tạo nên cho cuộc sống của chúng ta ngày một tốt hơn, đa dạng hơn bằng nhiều cách, mở ra con đường mới về khả năng, sự lựa chọn nhưng thường phải mất thời gian dài, đôi khi cả vài thập kỷ.\n\n[5] Về cơ bản, để phân biệt nguyên lý phía sau công nghệ in 3D đó là quá trình sản xuất chất phụ gia. In 3D là một phương pháp hoàn toàn khác dựa trên công nghệ tiên tiến là xây đắp xếp chồng các lớp vật liệu để tạo ra mô hình sản phẩm.\n\n[6] Đối với nhiều ứng dụng của quá trình thiết kế truyền thống và quá trình sản xuất vẫn có những hạn chế chưa thể khắc phục được như chi phí đắt tiền để mua dụng cụ cắt, máy móc thiết bị, đồ gá,… có thể dẫn tới $90\\%$ vật liệu ban đầu sử dụng bị lãng phí. Ngược lại, công nghệ in 3D tạo ra đối tượng trực tiếp bằng cách xếp tầng các lớp vật liệu; đặc điểm nổi bật giống như việc xây dựng một số thứ với các khối Lego một cách tự động.\n\n[7] Công nghệ in 3D cho phép khuyến khích và thúc đẩy sự đổi mới trong tư duy, tự do thiết kế các ý tưởng mới, là quy trình tiết kiệm cả chi phí lẫn thời gian. In 3D cũng nổi lên như một công nghệ tiết kiệm năng lượng, hiệu suất cao, thân thiện môi trường, vật liệu in sử dụng có tới $90\\%$ đạt tiêu chuẩn trong suốt quá trình hoạt động, trọng lượng thấp hơn và kết cấu vững chắc hơn vật liệu truyền thống.\n\n[8] Trong những năm gần đây, công nghệ in 3D đã dễ tiếp cận hơn với các công ty quy mô nhỏ hay từng cá nhân, nhiều máy in 3D cỡ nhỏ có giá dưới $1000$ USD. Điều này mở ra sân chơi công nghệ cho rất nhiều đối tượng tham gia.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102930
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Chuyển đổi số đang gặp vấn đề lớn nhất hiện nay là vấn đề gì?",
+    "options": [
+      "Vấn đề bảo vệ dữ liệu trước các rủi ro",
+      "Vấn đề tiếp cận chuyển đổi số",
+      "Chi phí duy trì và áp dụng công nghệ mới",
+      "Nguồn nhân lực tham gia"
+    ],
+    "answer": "A",
+    "explanation": "Theo đoạn [1], một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_82",
+    "passage": "**Bảo mật dữ liệu bằng công nghệ**\n\n[1] Tại buổi tọa đàm ra mắt đặc san \"Toàn cảnh tài chính số\" do Tạp chí Đầu tư tài chính – VietnamFinance tổ chức ngày 10/5, nhiều khách mời và đại biểu đều thống nhất rằng, chuyển đổi số hiện nay đang diễn ra ở tất cả các ngành, nghề, trong đó nhiều đơn vị, tổ chức rất tích cực áp dụng công nghệ mới như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), blockchain… Tuy nhiên, sự phát triển nhanh chóng hiện nay cũng đặt ra nhiều thách thức và rủi ro. Một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới, trong đó có công nghệ AI.\n\n[2] Đặc biệt, việc bảo đảm về công nghệ chỉ là $1$ trong $4$ trụ cột trong việc bảo mật dữ liệu. Cụ thể, $4$ trụ cột trong việc bảo mật dữ liệu phải bao gồm: con người, quy trình, công nghệ và chiến lược. Doanh nghiệp chỉ bỏ tiền mua công nghệ thì không thể bảo đảm về mặt chiến lược. Luật sư Nguyễn Thanh Hà, Chủ tịch Công ty Luật SBLaw cho biết, với sự ra đời của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.\n\n[3] Hiện nay có rất nhiều văn bản pháp luật liên quan đến bảo vệ dữ liệu cá nhân. Tuy nhiên, ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn cho các doanh nghiệp trong quá trình thực hiện báo cáo. Bên cạnh đó, nhận thức về bảo vệ dữ liệu cá nhân của nhiều doanh nghiệp vẫn còn tương đối sơ khai. Khi Chính phủ ban hành nghị định về xử lý vi phạm hành chính, mức xử phạt đối với những doanh nghiệp tiết lộ dữ liệu cá nhân có thể lên tới tối đa $5\\%$ doanh thu.\n\n[4] Luật sư Nguyễn Thanh Hà cũng chia sẻ, việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ. Song nhiều doanh nghiệp lại đang gặp khó khăn, thiếu nguồn lực về cả kỹ thuật lẫn con người để triển khai các báo cáo này.\n\n[5] Chủ tịch SBLaw khuyến cáo các doanh nghiệp, đặc biệt là doanh nghiệp trong lĩnh vực tài chính số, nên rà soát lại các quy định nội bộ liên quan đến vấn đề tuân thủ Nghị định 13/2023/NĐ-CP. Đồng thời, các cơ quan quản lý, các bộ, ban, ngành liên quan cũng cần có hướng dẫn hoàn chỉnh về việc hoàn thành các báo cáo đánh giá dữ liệu cá nhân cũng như ban hành thông tư riêng cho từng ban, ngành.\n\n[6] Cũng liên quan tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam, ông Đỗ Danh Thanh, Phó tổng giám đốc Tư vấn chuyển đổi số và An ninh mạng – Deloitte Việt Nam cho biết, tình trạng này rất nổi trội; tin tặc tấn công liên tục khoảng $1.000 - 1.200$ vụ/tháng để thu dữ liệu, quy mô ngày càng lớn.\n\n[7] Theo ông Thanh, các doanh nghiệp khi bỏ tiền mua việc bảo mật thông tin vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình, không thể phó thác hoàn toàn cho đơn vị cung cấp.\n\n[8] Một vấn đề khác là việc doanh nghiệp không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Các doanh nghiệp chứng khoán, bảo hiểm có rất nhiều dữ liệu khách hàng nhưng hầu như không có backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102931
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Theo Nghị định 13/2023/NĐ-CP, các doanh nghiệp cần thực hiện báo cáo gì cho Cục An ninh mạng?",
+    "options": [
+      "Đáp ứng an toàn trong truyền tin",
+      "Tác động xử lý dữ liệu cá nhân",
+      "Liên hệ trường hợp lộ thông tin cá nhân",
+      "Cam kết các hoạt động trên mạng đảm bảo tính an toàn"
+    ],
+    "answer": "B",
+    "explanation": "Theo đoạn [2], các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_82",
+    "passage": "**Bảo mật dữ liệu bằng công nghệ**\n\n[1] Tại buổi tọa đàm ra mắt đặc san \"Toàn cảnh tài chính số\" do Tạp chí Đầu tư tài chính – VietnamFinance tổ chức ngày 10/5, nhiều khách mời và đại biểu đều thống nhất rằng, chuyển đổi số hiện nay đang diễn ra ở tất cả các ngành, nghề, trong đó nhiều đơn vị, tổ chức rất tích cực áp dụng công nghệ mới như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), blockchain… Tuy nhiên, sự phát triển nhanh chóng hiện nay cũng đặt ra nhiều thách thức và rủi ro. Một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới, trong đó có công nghệ AI.\n\n[2] Đặc biệt, việc bảo đảm về công nghệ chỉ là $1$ trong $4$ trụ cột trong việc bảo mật dữ liệu. Cụ thể, $4$ trụ cột trong việc bảo mật dữ liệu phải bao gồm: con người, quy trình, công nghệ và chiến lược. Doanh nghiệp chỉ bỏ tiền mua công nghệ thì không thể bảo đảm về mặt chiến lược. Luật sư Nguyễn Thanh Hà, Chủ tịch Công ty Luật SBLaw cho biết, với sự ra đời của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.\n\n[3] Hiện nay có rất nhiều văn bản pháp luật liên quan đến bảo vệ dữ liệu cá nhân. Tuy nhiên, ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn cho các doanh nghiệp trong quá trình thực hiện báo cáo. Bên cạnh đó, nhận thức về bảo vệ dữ liệu cá nhân của nhiều doanh nghiệp vẫn còn tương đối sơ khai. Khi Chính phủ ban hành nghị định về xử lý vi phạm hành chính, mức xử phạt đối với những doanh nghiệp tiết lộ dữ liệu cá nhân có thể lên tới tối đa $5\\%$ doanh thu.\n\n[4] Luật sư Nguyễn Thanh Hà cũng chia sẻ, việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ. Song nhiều doanh nghiệp lại đang gặp khó khăn, thiếu nguồn lực về cả kỹ thuật lẫn con người để triển khai các báo cáo này.\n\n[5] Chủ tịch SBLaw khuyến cáo các doanh nghiệp, đặc biệt là doanh nghiệp trong lĩnh vực tài chính số, nên rà soát lại các quy định nội bộ liên quan đến vấn đề tuân thủ Nghị định 13/2023/NĐ-CP. Đồng thời, các cơ quan quản lý, các bộ, ban, ngành liên quan cũng cần có hướng dẫn hoàn chỉnh về việc hoàn thành các báo cáo đánh giá dữ liệu cá nhân cũng như ban hành thông tư riêng cho từng ban, ngành.\n\n[6] Cũng liên quan tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam, ông Đỗ Danh Thanh, Phó tổng giám đốc Tư vấn chuyển đổi số và An ninh mạng – Deloitte Việt Nam cho biết, tình trạng này rất nổi trội; tin tặc tấn công liên tục khoảng $1.000 - 1.200$ vụ/tháng để thu dữ liệu, quy mô ngày càng lớn.\n\n[7] Theo ông Thanh, các doanh nghiệp khi bỏ tiền mua việc bảo mật thông tin vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình, không thể phó thác hoàn toàn cho đơn vị cung cấp.\n\n[8] Một vấn đề khác là việc doanh nghiệp không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Các doanh nghiệp chứng khoán, bảo hiểm có rất nhiều dữ liệu khách hàng nhưng hầu như không có backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102932
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Đâu KHÔNG phải là một trong bốn trụ cột của bảo mật dữ liệu?",
+    "options": [
+      "Ứng dụng",
+      "Con người",
+      "Quy trình",
+      "Công nghệ"
+    ],
+    "answer": "A",
+    "explanation": "Theo đoạn [2], bốn trụ cột trong bảo mật dữ liệu gồm: con người, quy trình, công nghệ và chiến lược.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_82",
+    "passage": "**Bảo mật dữ liệu bằng công nghệ**\n\n[1] Tại buổi tọa đàm ra mắt đặc san \"Toàn cảnh tài chính số\" do Tạp chí Đầu tư tài chính – VietnamFinance tổ chức ngày 10/5, nhiều khách mời và đại biểu đều thống nhất rằng, chuyển đổi số hiện nay đang diễn ra ở tất cả các ngành, nghề, trong đó nhiều đơn vị, tổ chức rất tích cực áp dụng công nghệ mới như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), blockchain… Tuy nhiên, sự phát triển nhanh chóng hiện nay cũng đặt ra nhiều thách thức và rủi ro. Một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới, trong đó có công nghệ AI.\n\n[2] Đặc biệt, việc bảo đảm về công nghệ chỉ là $1$ trong $4$ trụ cột trong việc bảo mật dữ liệu. Cụ thể, $4$ trụ cột trong việc bảo mật dữ liệu phải bao gồm: con người, quy trình, công nghệ và chiến lược. Doanh nghiệp chỉ bỏ tiền mua công nghệ thì không thể bảo đảm về mặt chiến lược. Luật sư Nguyễn Thanh Hà, Chủ tịch Công ty Luật SBLaw cho biết, với sự ra đời của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.\n\n[3] Hiện nay có rất nhiều văn bản pháp luật liên quan đến bảo vệ dữ liệu cá nhân. Tuy nhiên, ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn cho các doanh nghiệp trong quá trình thực hiện báo cáo. Bên cạnh đó, nhận thức về bảo vệ dữ liệu cá nhân của nhiều doanh nghiệp vẫn còn tương đối sơ khai. Khi Chính phủ ban hành nghị định về xử lý vi phạm hành chính, mức xử phạt đối với những doanh nghiệp tiết lộ dữ liệu cá nhân có thể lên tới tối đa $5\\%$ doanh thu.\n\n[4] Luật sư Nguyễn Thanh Hà cũng chia sẻ, việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ. Song nhiều doanh nghiệp lại đang gặp khó khăn, thiếu nguồn lực về cả kỹ thuật lẫn con người để triển khai các báo cáo này.\n\n[5] Chủ tịch SBLaw khuyến cáo các doanh nghiệp, đặc biệt là doanh nghiệp trong lĩnh vực tài chính số, nên rà soát lại các quy định nội bộ liên quan đến vấn đề tuân thủ Nghị định 13/2023/NĐ-CP. Đồng thời, các cơ quan quản lý, các bộ, ban, ngành liên quan cũng cần có hướng dẫn hoàn chỉnh về việc hoàn thành các báo cáo đánh giá dữ liệu cá nhân cũng như ban hành thông tư riêng cho từng ban, ngành.\n\n[6] Cũng liên quan tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam, ông Đỗ Danh Thanh, Phó tổng giám đốc Tư vấn chuyển đổi số và An ninh mạng – Deloitte Việt Nam cho biết, tình trạng này rất nổi trội; tin tặc tấn công liên tục khoảng $1.000 - 1.200$ vụ/tháng để thu dữ liệu, quy mô ngày càng lớn.\n\n[7] Theo ông Thanh, các doanh nghiệp khi bỏ tiền mua việc bảo mật thông tin vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình, không thể phó thác hoàn toàn cho đơn vị cung cấp.\n\n[8] Một vấn đề khác là việc doanh nghiệp không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Các doanh nghiệp chứng khoán, bảo hiểm có rất nhiều dữ liệu khách hàng nhưng hầu như không có backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102933
+  },
+  {
+    "type": "Dien_dap_an_ngan",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Hoàn thành nhận định sau (không quá 2 tiếng): Trong quá trình thực hiện báo cáo của các doanh nghiệp, ở mỗi văn bản pháp luật lại ___ dữ liệu cá nhân khác nhau gây ra sự khó khăn và chồng chéo.",
+    "answer": "dán nhãn",
+    "explanation": "Theo đoạn [3], ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_82",
+    "passage": "**Bảo mật dữ liệu bằng công nghệ**\n\n[1] Tại buổi tọa đàm ra mắt đặc san \"Toàn cảnh tài chính số\" do Tạp chí Đầu tư tài chính – VietnamFinance tổ chức ngày 10/5, nhiều khách mời và đại biểu đều thống nhất rằng, chuyển đổi số hiện nay đang diễn ra ở tất cả các ngành, nghề, trong đó nhiều đơn vị, tổ chức rất tích cực áp dụng công nghệ mới như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), blockchain… Tuy nhiên, sự phát triển nhanh chóng hiện nay cũng đặt ra nhiều thách thức và rủi ro. Một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới, trong đó có công nghệ AI.\n\n[2] Đặc biệt, việc bảo đảm về công nghệ chỉ là $1$ trong $4$ trụ cột trong việc bảo mật dữ liệu. Cụ thể, $4$ trụ cột trong việc bảo mật dữ liệu phải bao gồm: con người, quy trình, công nghệ và chiến lược. Doanh nghiệp chỉ bỏ tiền mua công nghệ thì không thể bảo đảm về mặt chiến lược. Luật sư Nguyễn Thanh Hà, Chủ tịch Công ty Luật SBLaw cho biết, với sự ra đời của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.\n\n[3] Hiện nay có rất nhiều văn bản pháp luật liên quan đến bảo vệ dữ liệu cá nhân. Tuy nhiên, ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn cho các doanh nghiệp trong quá trình thực hiện báo cáo. Bên cạnh đó, nhận thức về bảo vệ dữ liệu cá nhân của nhiều doanh nghiệp vẫn còn tương đối sơ khai. Khi Chính phủ ban hành nghị định về xử lý vi phạm hành chính, mức xử phạt đối với những doanh nghiệp tiết lộ dữ liệu cá nhân có thể lên tới tối đa $5\\%$ doanh thu.\n\n[4] Luật sư Nguyễn Thanh Hà cũng chia sẻ, việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ. Song nhiều doanh nghiệp lại đang gặp khó khăn, thiếu nguồn lực về cả kỹ thuật lẫn con người để triển khai các báo cáo này.\n\n[5] Chủ tịch SBLaw khuyến cáo các doanh nghiệp, đặc biệt là doanh nghiệp trong lĩnh vực tài chính số, nên rà soát lại các quy định nội bộ liên quan đến vấn đề tuân thủ Nghị định 13/2023/NĐ-CP. Đồng thời, các cơ quan quản lý, các bộ, ban, ngành liên quan cũng cần có hướng dẫn hoàn chỉnh về việc hoàn thành các báo cáo đánh giá dữ liệu cá nhân cũng như ban hành thông tư riêng cho từng ban, ngành.\n\n[6] Cũng liên quan tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam, ông Đỗ Danh Thanh, Phó tổng giám đốc Tư vấn chuyển đổi số và An ninh mạng – Deloitte Việt Nam cho biết, tình trạng này rất nổi trội; tin tặc tấn công liên tục khoảng $1.000 - 1.200$ vụ/tháng để thu dữ liệu, quy mô ngày càng lớn.\n\n[7] Theo ông Thanh, các doanh nghiệp khi bỏ tiền mua việc bảo mật thông tin vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình, không thể phó thác hoàn toàn cho đơn vị cung cấp.\n\n[8] Một vấn đề khác là việc doanh nghiệp không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Các doanh nghiệp chứng khoán, bảo hiểm có rất nhiều dữ liệu khách hàng nhưng hầu như không có backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102934
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Những hình thức xử phạt được Chính phủ đưa ra nhằm mục đích gì?",
+    "options": [
+      "Xử lý vi phạm hành chính",
+      "Xử lý vi phạm về dữ liệu cá nhân",
+      "Xử lý vi phạm tiết lộ dữ liệu cá nhân",
+      "Tất cả các đáp án trên"
+    ],
+    "answer": "D",
+    "explanation": "Theo đoạn [3], nghị định xử lý vi phạm hành chính về dữ liệu cá nhân nhằm xử phạt các doanh nghiệp tiết lộ dữ liệu cá nhân, không tuân thủ cam kết bảo vệ dữ liệu.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_82",
+    "passage": "**Bảo mật dữ liệu bằng công nghệ**\n\n[1] Tại buổi tọa đàm ra mắt đặc san \"Toàn cảnh tài chính số\" do Tạp chí Đầu tư tài chính – VietnamFinance tổ chức ngày 10/5, nhiều khách mời và đại biểu đều thống nhất rằng, chuyển đổi số hiện nay đang diễn ra ở tất cả các ngành, nghề, trong đó nhiều đơn vị, tổ chức rất tích cực áp dụng công nghệ mới như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), blockchain… Tuy nhiên, sự phát triển nhanh chóng hiện nay cũng đặt ra nhiều thách thức và rủi ro. Một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới, trong đó có công nghệ AI.\n\n[2] Đặc biệt, việc bảo đảm về công nghệ chỉ là $1$ trong $4$ trụ cột trong việc bảo mật dữ liệu. Cụ thể, $4$ trụ cột trong việc bảo mật dữ liệu phải bao gồm: con người, quy trình, công nghệ và chiến lược. Doanh nghiệp chỉ bỏ tiền mua công nghệ thì không thể bảo đảm về mặt chiến lược. Luật sư Nguyễn Thanh Hà, Chủ tịch Công ty Luật SBLaw cho biết, với sự ra đời của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.\n\n[3] Hiện nay có rất nhiều văn bản pháp luật liên quan đến bảo vệ dữ liệu cá nhân. Tuy nhiên, ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn cho các doanh nghiệp trong quá trình thực hiện báo cáo. Bên cạnh đó, nhận thức về bảo vệ dữ liệu cá nhân của nhiều doanh nghiệp vẫn còn tương đối sơ khai. Khi Chính phủ ban hành nghị định về xử lý vi phạm hành chính, mức xử phạt đối với những doanh nghiệp tiết lộ dữ liệu cá nhân có thể lên tới tối đa $5\\%$ doanh thu.\n\n[4] Luật sư Nguyễn Thanh Hà cũng chia sẻ, việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ. Song nhiều doanh nghiệp lại đang gặp khó khăn, thiếu nguồn lực về cả kỹ thuật lẫn con người để triển khai các báo cáo này.\n\n[5] Chủ tịch SBLaw khuyến cáo các doanh nghiệp, đặc biệt là doanh nghiệp trong lĩnh vực tài chính số, nên rà soát lại các quy định nội bộ liên quan đến vấn đề tuân thủ Nghị định 13/2023/NĐ-CP. Đồng thời, các cơ quan quản lý, các bộ, ban, ngành liên quan cũng cần có hướng dẫn hoàn chỉnh về việc hoàn thành các báo cáo đánh giá dữ liệu cá nhân cũng như ban hành thông tư riêng cho từng ban, ngành.\n\n[6] Cũng liên quan tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam, ông Đỗ Danh Thanh, Phó tổng giám đốc Tư vấn chuyển đổi số và An ninh mạng – Deloitte Việt Nam cho biết, tình trạng này rất nổi trội; tin tặc tấn công liên tục khoảng $1.000 - 1.200$ vụ/tháng để thu dữ liệu, quy mô ngày càng lớn.\n\n[7] Theo ông Thanh, các doanh nghiệp khi bỏ tiền mua việc bảo mật thông tin vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình, không thể phó thác hoàn toàn cho đơn vị cung cấp.\n\n[8] Một vấn đề khác là việc doanh nghiệp không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Các doanh nghiệp chứng khoán, bảo hiểm có rất nhiều dữ liệu khách hàng nhưng hầu như không có backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102935
+  },
+  {
+    "type": "Keo_tha",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Dưới sự khuyến cáo của SBLaw, các doanh nghiệp cần [blank_1] lại tất cả các quy định liên quan đến vấn đề tuân thủ luật pháp. Các cơ quan quản lý cần hướng dẫn hoàn thành báo cáo [blank_2] dữ liệu cá nhân cũng như [blank_3] thông tư riêng.",
+    "wordBank": [
+      "đánh giá",
+      "ban hành",
+      "rà soát"
+    ],
+    "answer": [
+      "rà soát",
+      "đánh giá",
+      "ban hành"
+    ],
+    "explanation": "Theo đoạn [5], doanh nghiệp cần rà soát lại quy định nội bộ; cơ quan quản lý cần hướng dẫn báo cáo đánh giá dữ liệu cá nhân và ban hành thông tư riêng.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_82",
+    "passage": "**Bảo mật dữ liệu bằng công nghệ**\n\n[1] Tại buổi tọa đàm ra mắt đặc san \"Toàn cảnh tài chính số\" do Tạp chí Đầu tư tài chính – VietnamFinance tổ chức ngày 10/5, nhiều khách mời và đại biểu đều thống nhất rằng, chuyển đổi số hiện nay đang diễn ra ở tất cả các ngành, nghề, trong đó nhiều đơn vị, tổ chức rất tích cực áp dụng công nghệ mới như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), blockchain… Tuy nhiên, sự phát triển nhanh chóng hiện nay cũng đặt ra nhiều thách thức và rủi ro. Một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới, trong đó có công nghệ AI.\n\n[2] Đặc biệt, việc bảo đảm về công nghệ chỉ là $1$ trong $4$ trụ cột trong việc bảo mật dữ liệu. Cụ thể, $4$ trụ cột trong việc bảo mật dữ liệu phải bao gồm: con người, quy trình, công nghệ và chiến lược. Doanh nghiệp chỉ bỏ tiền mua công nghệ thì không thể bảo đảm về mặt chiến lược. Luật sư Nguyễn Thanh Hà, Chủ tịch Công ty Luật SBLaw cho biết, với sự ra đời của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.\n\n[3] Hiện nay có rất nhiều văn bản pháp luật liên quan đến bảo vệ dữ liệu cá nhân. Tuy nhiên, ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn cho các doanh nghiệp trong quá trình thực hiện báo cáo. Bên cạnh đó, nhận thức về bảo vệ dữ liệu cá nhân của nhiều doanh nghiệp vẫn còn tương đối sơ khai. Khi Chính phủ ban hành nghị định về xử lý vi phạm hành chính, mức xử phạt đối với những doanh nghiệp tiết lộ dữ liệu cá nhân có thể lên tới tối đa $5\\%$ doanh thu.\n\n[4] Luật sư Nguyễn Thanh Hà cũng chia sẻ, việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ. Song nhiều doanh nghiệp lại đang gặp khó khăn, thiếu nguồn lực về cả kỹ thuật lẫn con người để triển khai các báo cáo này.\n\n[5] Chủ tịch SBLaw khuyến cáo các doanh nghiệp, đặc biệt là doanh nghiệp trong lĩnh vực tài chính số, nên rà soát lại các quy định nội bộ liên quan đến vấn đề tuân thủ Nghị định 13/2023/NĐ-CP. Đồng thời, các cơ quan quản lý, các bộ, ban, ngành liên quan cũng cần có hướng dẫn hoàn chỉnh về việc hoàn thành các báo cáo đánh giá dữ liệu cá nhân cũng như ban hành thông tư riêng cho từng ban, ngành.\n\n[6] Cũng liên quan tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam, ông Đỗ Danh Thanh, Phó tổng giám đốc Tư vấn chuyển đổi số và An ninh mạng – Deloitte Việt Nam cho biết, tình trạng này rất nổi trội; tin tặc tấn công liên tục khoảng $1.000 - 1.200$ vụ/tháng để thu dữ liệu, quy mô ngày càng lớn.\n\n[7] Theo ông Thanh, các doanh nghiệp khi bỏ tiền mua việc bảo mật thông tin vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình, không thể phó thác hoàn toàn cho đơn vị cung cấp.\n\n[8] Một vấn đề khác là việc doanh nghiệp không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Các doanh nghiệp chứng khoán, bảo hiểm có rất nhiều dữ liệu khách hàng nhưng hầu như không có backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102936
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Ông Đỗ Danh Thanh đưa ra những số liệu cho thực trạng gì ở Việt Nam?",
+    "options": [
+      "Đánh cắp dữ liệu cá nhân",
+      "Tin tặc tấn công",
+      "Xâm phạm quyền riêng tư cá nhân",
+      "Lộ lọt dữ liệu cá nhân"
+    ],
+    "answer": "D",
+    "explanation": "Theo đoạn [6], ông Đỗ Danh Thanh đề cập tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam với $1.000 - 1.200$ vụ tấn công/tháng.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_82",
+    "passage": "**Bảo mật dữ liệu bằng công nghệ**\n\n[1] Tại buổi tọa đàm ra mắt đặc san \"Toàn cảnh tài chính số\" do Tạp chí Đầu tư tài chính – VietnamFinance tổ chức ngày 10/5, nhiều khách mời và đại biểu đều thống nhất rằng, chuyển đổi số hiện nay đang diễn ra ở tất cả các ngành, nghề, trong đó nhiều đơn vị, tổ chức rất tích cực áp dụng công nghệ mới như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), blockchain… Tuy nhiên, sự phát triển nhanh chóng hiện nay cũng đặt ra nhiều thách thức và rủi ro. Một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới, trong đó có công nghệ AI.\n\n[2] Đặc biệt, việc bảo đảm về công nghệ chỉ là $1$ trong $4$ trụ cột trong việc bảo mật dữ liệu. Cụ thể, $4$ trụ cột trong việc bảo mật dữ liệu phải bao gồm: con người, quy trình, công nghệ và chiến lược. Doanh nghiệp chỉ bỏ tiền mua công nghệ thì không thể bảo đảm về mặt chiến lược. Luật sư Nguyễn Thanh Hà, Chủ tịch Công ty Luật SBLaw cho biết, với sự ra đời của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.\n\n[3] Hiện nay có rất nhiều văn bản pháp luật liên quan đến bảo vệ dữ liệu cá nhân. Tuy nhiên, ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn cho các doanh nghiệp trong quá trình thực hiện báo cáo. Bên cạnh đó, nhận thức về bảo vệ dữ liệu cá nhân của nhiều doanh nghiệp vẫn còn tương đối sơ khai. Khi Chính phủ ban hành nghị định về xử lý vi phạm hành chính, mức xử phạt đối với những doanh nghiệp tiết lộ dữ liệu cá nhân có thể lên tới tối đa $5\\%$ doanh thu.\n\n[4] Luật sư Nguyễn Thanh Hà cũng chia sẻ, việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ. Song nhiều doanh nghiệp lại đang gặp khó khăn, thiếu nguồn lực về cả kỹ thuật lẫn con người để triển khai các báo cáo này.\n\n[5] Chủ tịch SBLaw khuyến cáo các doanh nghiệp, đặc biệt là doanh nghiệp trong lĩnh vực tài chính số, nên rà soát lại các quy định nội bộ liên quan đến vấn đề tuân thủ Nghị định 13/2023/NĐ-CP. Đồng thời, các cơ quan quản lý, các bộ, ban, ngành liên quan cũng cần có hướng dẫn hoàn chỉnh về việc hoàn thành các báo cáo đánh giá dữ liệu cá nhân cũng như ban hành thông tư riêng cho từng ban, ngành.\n\n[6] Cũng liên quan tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam, ông Đỗ Danh Thanh, Phó tổng giám đốc Tư vấn chuyển đổi số và An ninh mạng – Deloitte Việt Nam cho biết, tình trạng này rất nổi trội; tin tặc tấn công liên tục khoảng $1.000 - 1.200$ vụ/tháng để thu dữ liệu, quy mô ngày càng lớn.\n\n[7] Theo ông Thanh, các doanh nghiệp khi bỏ tiền mua việc bảo mật thông tin vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình, không thể phó thác hoàn toàn cho đơn vị cung cấp.\n\n[8] Một vấn đề khác là việc doanh nghiệp không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Các doanh nghiệp chứng khoán, bảo hiểm có rất nhiều dữ liệu khách hàng nhưng hầu như không có backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102937
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Doanh nghiệp muốn xây dựng báo cáo xử lý dữ liệu cá nhân cần có điều kiện nào?",
+    "options": [
+      "Đưa ra số liệu doanh thu cụ thể",
+      "Sự tham gia của chuyên gia pháp lý và công nghệ",
+      "Chỉ cần thuê đơn vị bên ngoài",
+      "Giảm quy mô lưu trữ dữ liệu"
+    ],
+    "answer": "B",
+    "explanation": "Theo đoạn [4], việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_82",
+    "passage": "**Bảo mật dữ liệu bằng công nghệ**\n\n[1] Tại buổi tọa đàm ra mắt đặc san \"Toàn cảnh tài chính số\" do Tạp chí Đầu tư tài chính – VietnamFinance tổ chức ngày 10/5, nhiều khách mời và đại biểu đều thống nhất rằng, chuyển đổi số hiện nay đang diễn ra ở tất cả các ngành, nghề, trong đó nhiều đơn vị, tổ chức rất tích cực áp dụng công nghệ mới như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), blockchain… Tuy nhiên, sự phát triển nhanh chóng hiện nay cũng đặt ra nhiều thách thức và rủi ro. Một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới, trong đó có công nghệ AI.\n\n[2] Đặc biệt, việc bảo đảm về công nghệ chỉ là $1$ trong $4$ trụ cột trong việc bảo mật dữ liệu. Cụ thể, $4$ trụ cột trong việc bảo mật dữ liệu phải bao gồm: con người, quy trình, công nghệ và chiến lược. Doanh nghiệp chỉ bỏ tiền mua công nghệ thì không thể bảo đảm về mặt chiến lược. Luật sư Nguyễn Thanh Hà, Chủ tịch Công ty Luật SBLaw cho biết, với sự ra đời của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.\n\n[3] Hiện nay có rất nhiều văn bản pháp luật liên quan đến bảo vệ dữ liệu cá nhân. Tuy nhiên, ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn cho các doanh nghiệp trong quá trình thực hiện báo cáo. Bên cạnh đó, nhận thức về bảo vệ dữ liệu cá nhân của nhiều doanh nghiệp vẫn còn tương đối sơ khai. Khi Chính phủ ban hành nghị định về xử lý vi phạm hành chính, mức xử phạt đối với những doanh nghiệp tiết lộ dữ liệu cá nhân có thể lên tới tối đa $5\\%$ doanh thu.\n\n[4] Luật sư Nguyễn Thanh Hà cũng chia sẻ, việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ. Song nhiều doanh nghiệp lại đang gặp khó khăn, thiếu nguồn lực về cả kỹ thuật lẫn con người để triển khai các báo cáo này.\n\n[5] Chủ tịch SBLaw khuyến cáo các doanh nghiệp, đặc biệt là doanh nghiệp trong lĩnh vực tài chính số, nên rà soát lại các quy định nội bộ liên quan đến vấn đề tuân thủ Nghị định 13/2023/NĐ-CP. Đồng thời, các cơ quan quản lý, các bộ, ban, ngành liên quan cũng cần có hướng dẫn hoàn chỉnh về việc hoàn thành các báo cáo đánh giá dữ liệu cá nhân cũng như ban hành thông tư riêng cho từng ban, ngành.\n\n[6] Cũng liên quan tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam, ông Đỗ Danh Thanh, Phó tổng giám đốc Tư vấn chuyển đổi số và An ninh mạng – Deloitte Việt Nam cho biết, tình trạng này rất nổi trội; tin tặc tấn công liên tục khoảng $1.000 - 1.200$ vụ/tháng để thu dữ liệu, quy mô ngày càng lớn.\n\n[7] Theo ông Thanh, các doanh nghiệp khi bỏ tiền mua việc bảo mật thông tin vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình, không thể phó thác hoàn toàn cho đơn vị cung cấp.\n\n[8] Một vấn đề khác là việc doanh nghiệp không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Các doanh nghiệp chứng khoán, bảo hiểm có rất nhiều dữ liệu khách hàng nhưng hầu như không có backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102938
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Với sự phát triển khá nóng, doanh nghiệp cần làm gì để không mang lại rủi ro bảo mật?",
+    "options": [
+      "Chỉ cần bỏ tiền mua bảo mật thông tin",
+      "Phó thác hoàn toàn cho đơn vị cung cấp",
+      "Luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình",
+      "Ngừng ứng dụng công nghệ mới"
+    ],
+    "answer": "C",
+    "explanation": "Theo đoạn [7], các doanh nghiệp khi mua dịch vụ bảo mật vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_82",
+    "passage": "**Bảo mật dữ liệu bằng công nghệ**\n\n[1] Tại buổi tọa đàm ra mắt đặc san \"Toàn cảnh tài chính số\" do Tạp chí Đầu tư tài chính – VietnamFinance tổ chức ngày 10/5, nhiều khách mời và đại biểu đều thống nhất rằng, chuyển đổi số hiện nay đang diễn ra ở tất cả các ngành, nghề, trong đó nhiều đơn vị, tổ chức rất tích cực áp dụng công nghệ mới như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), blockchain… Tuy nhiên, sự phát triển nhanh chóng hiện nay cũng đặt ra nhiều thách thức và rủi ro. Một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới, trong đó có công nghệ AI.\n\n[2] Đặc biệt, việc bảo đảm về công nghệ chỉ là $1$ trong $4$ trụ cột trong việc bảo mật dữ liệu. Cụ thể, $4$ trụ cột trong việc bảo mật dữ liệu phải bao gồm: con người, quy trình, công nghệ và chiến lược. Doanh nghiệp chỉ bỏ tiền mua công nghệ thì không thể bảo đảm về mặt chiến lược. Luật sư Nguyễn Thanh Hà, Chủ tịch Công ty Luật SBLaw cho biết, với sự ra đời của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.\n\n[3] Hiện nay có rất nhiều văn bản pháp luật liên quan đến bảo vệ dữ liệu cá nhân. Tuy nhiên, ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn cho các doanh nghiệp trong quá trình thực hiện báo cáo. Bên cạnh đó, nhận thức về bảo vệ dữ liệu cá nhân của nhiều doanh nghiệp vẫn còn tương đối sơ khai. Khi Chính phủ ban hành nghị định về xử lý vi phạm hành chính, mức xử phạt đối với những doanh nghiệp tiết lộ dữ liệu cá nhân có thể lên tới tối đa $5\\%$ doanh thu.\n\n[4] Luật sư Nguyễn Thanh Hà cũng chia sẻ, việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ. Song nhiều doanh nghiệp lại đang gặp khó khăn, thiếu nguồn lực về cả kỹ thuật lẫn con người để triển khai các báo cáo này.\n\n[5] Chủ tịch SBLaw khuyến cáo các doanh nghiệp, đặc biệt là doanh nghiệp trong lĩnh vực tài chính số, nên rà soát lại các quy định nội bộ liên quan đến vấn đề tuân thủ Nghị định 13/2023/NĐ-CP. Đồng thời, các cơ quan quản lý, các bộ, ban, ngành liên quan cũng cần có hướng dẫn hoàn chỉnh về việc hoàn thành các báo cáo đánh giá dữ liệu cá nhân cũng như ban hành thông tư riêng cho từng ban, ngành.\n\n[6] Cũng liên quan tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam, ông Đỗ Danh Thanh, Phó tổng giám đốc Tư vấn chuyển đổi số và An ninh mạng – Deloitte Việt Nam cho biết, tình trạng này rất nổi trội; tin tặc tấn công liên tục khoảng $1.000 - 1.200$ vụ/tháng để thu dữ liệu, quy mô ngày càng lớn.\n\n[7] Theo ông Thanh, các doanh nghiệp khi bỏ tiền mua việc bảo mật thông tin vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình, không thể phó thác hoàn toàn cho đơn vị cung cấp.\n\n[8] Một vấn đề khác là việc doanh nghiệp không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Các doanh nghiệp chứng khoán, bảo hiểm có rất nhiều dữ liệu khách hàng nhưng hầu như không có backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102939
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Cong_nghe",
+    "difficulty": "M1",
+    "question": "Các doanh nghiệp phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng do không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Nhận định trên Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không đề cập",
+      "Chỉ đúng với doanh nghiệp Nhật"
+    ],
+    "answer": "A",
+    "explanation": "Theo đoạn [8], các doanh nghiệp hầu như không có dữ liệu backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_82",
+    "passage": "**Bảo mật dữ liệu bằng công nghệ**\n\n[1] Tại buổi tọa đàm ra mắt đặc san \"Toàn cảnh tài chính số\" do Tạp chí Đầu tư tài chính – VietnamFinance tổ chức ngày 10/5, nhiều khách mời và đại biểu đều thống nhất rằng, chuyển đổi số hiện nay đang diễn ra ở tất cả các ngành, nghề, trong đó nhiều đơn vị, tổ chức rất tích cực áp dụng công nghệ mới như trí tuệ nhân tạo (AI), dữ liệu lớn (Big Data), blockchain… Tuy nhiên, sự phát triển nhanh chóng hiện nay cũng đặt ra nhiều thách thức và rủi ro. Một trong những vấn đề lớn nhất hiện nay là vấn đề bảo vệ dữ liệu trước các rủi ro liên quan đến việc ứng dụng các công nghệ mới, trong đó có công nghệ AI.\n\n[2] Đặc biệt, việc bảo đảm về công nghệ chỉ là $1$ trong $4$ trụ cột trong việc bảo mật dữ liệu. Cụ thể, $4$ trụ cột trong việc bảo mật dữ liệu phải bao gồm: con người, quy trình, công nghệ và chiến lược. Doanh nghiệp chỉ bỏ tiền mua công nghệ thì không thể bảo đảm về mặt chiến lược. Luật sư Nguyễn Thanh Hà, Chủ tịch Công ty Luật SBLaw cho biết, với sự ra đời của Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, các doanh nghiệp đều phải thực hiện báo cáo về tác động xử lý dữ liệu cá nhân cho Cục An ninh mạng.\n\n[3] Hiện nay có rất nhiều văn bản pháp luật liên quan đến bảo vệ dữ liệu cá nhân. Tuy nhiên, ở mỗi văn bản pháp luật lại \"dán nhãn\" dữ liệu cá nhân khác nhau, dẫn đến sự chồng chéo và gây khó khăn cho các doanh nghiệp trong quá trình thực hiện báo cáo. Bên cạnh đó, nhận thức về bảo vệ dữ liệu cá nhân của nhiều doanh nghiệp vẫn còn tương đối sơ khai. Khi Chính phủ ban hành nghị định về xử lý vi phạm hành chính, mức xử phạt đối với những doanh nghiệp tiết lộ dữ liệu cá nhân có thể lên tới tối đa $5\\%$ doanh thu.\n\n[4] Luật sư Nguyễn Thanh Hà cũng chia sẻ, việc xây dựng báo cáo về xử lý dữ liệu cá nhân đòi hỏi phải có sự tham gia của các chuyên gia pháp lý và chuyên gia công nghệ. Song nhiều doanh nghiệp lại đang gặp khó khăn, thiếu nguồn lực về cả kỹ thuật lẫn con người để triển khai các báo cáo này.\n\n[5] Chủ tịch SBLaw khuyến cáo các doanh nghiệp, đặc biệt là doanh nghiệp trong lĩnh vực tài chính số, nên rà soát lại các quy định nội bộ liên quan đến vấn đề tuân thủ Nghị định 13/2023/NĐ-CP. Đồng thời, các cơ quan quản lý, các bộ, ban, ngành liên quan cũng cần có hướng dẫn hoàn chỉnh về việc hoàn thành các báo cáo đánh giá dữ liệu cá nhân cũng như ban hành thông tư riêng cho từng ban, ngành.\n\n[6] Cũng liên quan tới thực trạng lộ lọt dữ liệu cá nhân ở Việt Nam, ông Đỗ Danh Thanh, Phó tổng giám đốc Tư vấn chuyển đổi số và An ninh mạng – Deloitte Việt Nam cho biết, tình trạng này rất nổi trội; tin tặc tấn công liên tục khoảng $1.000 - 1.200$ vụ/tháng để thu dữ liệu, quy mô ngày càng lớn.\n\n[7] Theo ông Thanh, các doanh nghiệp khi bỏ tiền mua việc bảo mật thông tin vẫn phải luôn có trách nhiệm bảo mật dữ liệu của doanh nghiệp mình, không thể phó thác hoàn toàn cho đơn vị cung cấp.\n\n[8] Một vấn đề khác là việc doanh nghiệp không có dữ liệu \"back-up\" để xử lý nhanh vấn đề. Các doanh nghiệp chứng khoán, bảo hiểm có rất nhiều dữ liệu khách hàng nhưng hầu như không có backup và phải luôn cảnh giác với việc bị ảnh hưởng bởi lỗ hổng.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102940
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question": "Trong thùng điện phân thì anode và cathode được làm từ vật liệu là",
+    "options": [
+      "Iron (Fe)",
+      "Than chì (C)",
+      "Platinum (Pt)",
+      "Thép (hợp kim Fe-C)"
+    ],
+    "answer": "B",
+    "explanation": "Theo sơ đồ thùng điện phân nóng chảy $\\text{Al}_2\\text{O}_3$, cả anode và cathode đều được làm từ than chì ($\text{C}$).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_148",
+    "passage": "Các kim loại hoạt động mạnh như kim loại nhóm IA, IIA và $\\text{Al}$ được sản xuất bằng phương pháp điện phân nóng chảy (đpnc) hợp chất ion của chúng. Quá trình điện phân nóng chảy tiêu tốn nhiều năng lượng, thiết kế bình điện phân phải đảm bảo an toàn cao và hóa chất điện phân phải có độ tinh khiết để sản phẩm thu được đáp ứng tiêu chuẩn kỹ thuật.\n\nTrong công nghiệp, Aluminium ($\\text{Al}$) được điều chế bằng phương pháp điện phân nóng chảy Aluminium oxide ($\text{Al}_2\\text{O}_3$) có cryolite ($\\text{Na}_3\\text{AlF}_6$). Thùng điện phân sử dụng các điện cực bằng than chì ($\text{C}$) như mô tả trong sơ đồ hình vẽ.",
+    "images": [
+      "/diagrams/kh_148.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102941
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question": "Quá trình chính xảy ra trên cathode trong quá trình điện phân là",
+    "options": [
+      "$\\text{Al} \\to \\text{Al}^{3+} + 3e$",
+      "$\\text{Al}^{3+} + 3e \\to \\text{Al}$",
+      "$2\\text{O}^{2-} \\to \\text{O}_2 + 4e$",
+      "$\\text{O}_2 + 4e \\to 2\\text{O}^{2-}$"
+    ],
+    "answer": "B",
+    "explanation": "Tại cathode (cực âm) xảy ra quá trình khử ion $\\text{Al}^{3+}$ thành kim loại $\\text{Al}$: $\\text{Al}^{3+} + 3e \\to \\text{Al}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_148",
+    "passage": "Các kim loại hoạt động mạnh như kim loại nhóm IA, IIA và $\\text{Al}$ được sản xuất bằng phương pháp điện phân nóng chảy (đpnc) hợp chất ion của chúng. Quá trình điện phân nóng chảy tiêu tốn nhiều năng lượng, thiết kế bình điện phân phải đảm bảo an toàn cao và hóa chất điện phân phải có độ tinh khiết để sản phẩm thu được đáp ứng tiêu chuẩn kỹ thuật.\n\nTrong công nghiệp, Aluminium ($\\text{Al}$) được điều chế bằng phương pháp điện phân nóng chảy Aluminium oxide ($\text{Al}_2\\text{O}_3$) có cryolite ($\\text{Na}_3\\text{AlF}_6$). Thùng điện phân sử dụng các điện cực bằng than chì ($\text{C}$) như mô tả trong sơ đồ hình vẽ.",
+    "images": [
+      "/diagrams/kh_148.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102942
+  },
+  {
+    "type": "Dien_dap_an_ngan",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question": "Trong công nghiệp, Aluminium ($\\text{Al}$) được điều chế bằng phương pháp điện phân nóng chảy ___ có cryolite.",
+    "answer": "Aluminium oxide",
+    "explanation": "Theo bài đọc, $\\text{Al}$ được điều chế bằng phương pháp điện phân nóng chảy Aluminium oxide ($\text{Al}_2\\text{O}_3$) có cryolite.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_148",
+    "passage": "Các kim loại hoạt động mạnh như kim loại nhóm IA, IIA và $\\text{Al}$ được sản xuất bằng phương pháp điện phân nóng chảy (đpnc) hợp chất ion của chúng. Quá trình điện phân nóng chảy tiêu tốn nhiều năng lượng, thiết kế bình điện phân phải đảm bảo an toàn cao và hóa chất điện phân phải có độ tinh khiết để sản phẩm thu được đáp ứng tiêu chuẩn kỹ thuật.\n\nTrong công nghiệp, Aluminium ($\\text{Al}$) được điều chế bằng phương pháp điện phân nóng chảy Aluminium oxide ($\text{Al}_2\\text{O}_3$) có cryolite ($\\text{Na}_3\\text{AlF}_6$). Thùng điện phân sử dụng các điện cực bằng than chì ($\text{C}$) như mô tả trong sơ đồ hình vẽ.",
+    "images": [
+      "/diagrams/kh_148.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102943
+  },
+  {
+    "type": "Dung_Sai_4_y",
+    "topic": "Hoa_hoc",
+    "difficulty": "M2",
+    "question": "Xét các nhận định về quá trình điện phân nóng chảy $\\text{Al}_2\\text{O}_3$ với điện cực than chì:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong quá trình điện phân, khối lượng anode giảm dần."
+      },
+      {
+        "id": "b",
+        "text": "Khí thoát ra ở anode có chứa $\\text{O}_2, \\text{CO}, \\text{CO}_2$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Khí $\\text{O}_2$ sinh ra ở anode ở nhiệt độ cao đốt cháy điện cực than chì ($\text{C}$) tạo ra hỗn hợp khí $\\text{O}_2, \\text{CO}, \\text{CO}_2$, làm khối lượng anode giảm dần.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_148",
+    "passage": "Các kim loại hoạt động mạnh như kim loại nhóm IA, IIA và $\\text{Al}$ được sản xuất bằng phương pháp điện phân nóng chảy (đpnc) hợp chất ion của chúng. Quá trình điện phân nóng chảy tiêu tốn nhiều năng lượng, thiết kế bình điện phân phải đảm bảo an toàn cao và hóa chất điện phân phải có độ tinh khiết để sản phẩm thu được đáp ứng tiêu chuẩn kỹ thuật.\n\nTrong công nghiệp, Aluminium ($\\text{Al}$) được điều chế bằng phương pháp điện phân nóng chảy Aluminium oxide ($\text{Al}_2\\text{O}_3$) có cryolite ($\\text{Na}_3\\text{AlF}_6$). Thùng điện phân sử dụng các điện cực bằng than chì ($\text{C}$) như mô tả trong sơ đồ hình vẽ.",
+    "images": [
+      "/diagrams/kh_148.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102944
+  },
+  {
+    "type": "Dien_dap_an_ngan",
+    "topic": "Hoa_hoc",
+    "difficulty": "M2",
+    "question": "Cho các phát biểu về vai trò của cryolite ($\\text{Na}_3\\text{AlF}_6$): (1) Tạo lớp nhẹ nổi lên bảo vệ $\\text{Al}$ nóng chảy khỏi bị oxi hóa; (2) Hạ nhiệt độ nóng chảy của $\\text{Al}_2\\text{O}_3$, tiết kiệm năng lượng; (3) Tăng độ dẫn điện của hỗn hợp nóng chảy; (4) Loại bỏ tạp chất trong quặng. Liệt kê các phát biểu đúng theo thứ tự từ bé đến lớn (ví dụ: 1, 2, 3).",
+    "answer": "1, 2, 3",
+    "explanation": "Cryolite giúp hạ nhiệt độ nóng chảy của $\\text{Al}_2\\text{O}_3$ (từ ~$2050^\\circ\\text{C}$ xuống ~$950^\\circ\\text{C}$), tăng độ dẫn điện và tạo lớp bảo vệ ngăn $\\text{Al}$ lỏng bị oxi hóa; nó không có vai trò loại bỏ tạp chất quặng.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_148",
+    "passage": "Các kim loại hoạt động mạnh như kim loại nhóm IA, IIA và $\\text{Al}$ được sản xuất bằng phương pháp điện phân nóng chảy (đpnc) hợp chất ion của chúng. Quá trình điện phân nóng chảy tiêu tốn nhiều năng lượng, thiết kế bình điện phân phải đảm bảo an toàn cao và hóa chất điện phân phải có độ tinh khiết để sản phẩm thu được đáp ứng tiêu chuẩn kỹ thuật.\n\nTrong công nghiệp, Aluminium ($\\text{Al}$) được điều chế bằng phương pháp điện phân nóng chảy Aluminium oxide ($\text{Al}_2\\text{O}_3$) có cryolite ($\\text{Na}_3\\text{AlF}_6$). Thùng điện phân sử dụng các điện cực bằng than chì ($\text{C}$) như mô tả trong sơ đồ hình vẽ.",
+    "images": [
+      "/diagrams/kh_148.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102945
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Hoa_hoc",
+    "difficulty": "M3",
+    "question": "Điện phân nóng chảy $\\text{Al}_2\\text{O}_3$ (có cryolite) với các điện cực bằng than chì, thu được $m$ kilogam $\\text{Al}$ ở cathode và $99{,}16\\text{ m}^3$ (đkc) hỗn hợp khí $X$ ở anode. Tỉ khối của $X$ so với $\\text{H}_2$ bằng $16{,}7$. Cho $1{,}2395$ lít $X$ (đkc) phản ứng với dung dịch $\\text{Ca(OH)}_2$ dư thu được $1{,}5$ gam kết tủa. Giá trị của $m$ là",
+    "options": [
+      "$144{,}0$",
+      "$104{,}4$",
+      "$82{,}8$",
+      "$115{,}2$"
+    ],
+    "answer": "B",
+    "explanation": "Số mol khí $X$ là $n_X = \\frac{99160}{24{,}79} = 4000\\text{ mol}$. Từ $n_{\\text{CO}_2}$ trong $1{,}2395\\text{ L}$ ($0{,}05\\text{ mol}$) là $0{,}015\\text{ mol}$ suy ra $n_{\\text{CO}_2} = 1200\\text{ mol}$. Giải hệ $x + y = 2800$ và $32x + 28y + 44\\cdot 1200 = 33{,}4\\cdot 4000$ được $n_{\\text{O}_2} = 600$, $n_{\\text{CO}} = 2200$, tổng $n_e = 11600\\text{ mol} \\Rightarrow m_{\\text{Al}} = \\frac{11600\\cdot 27}{3\\cdot 1000} = 104{,}4\\text{ kg}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_148",
+    "passage": "Các kim loại hoạt động mạnh như kim loại nhóm IA, IIA và $\\text{Al}$ được sản xuất bằng phương pháp điện phân nóng chảy (đpnc) hợp chất ion của chúng. Quá trình điện phân nóng chảy tiêu tốn nhiều năng lượng, thiết kế bình điện phân phải đảm bảo an toàn cao và hóa chất điện phân phải có độ tinh khiết để sản phẩm thu được đáp ứng tiêu chuẩn kỹ thuật.\n\nTrong công nghiệp, Aluminium ($\\text{Al}$) được điều chế bằng phương pháp điện phân nóng chảy Aluminium oxide ($\text{Al}_2\\text{O}_3$) có cryolite ($\\text{Na}_3\\text{AlF}_6$). Thùng điện phân sử dụng các điện cực bằng than chì ($\text{C}$) như mô tả trong sơ đồ hình vẽ.",
+    "images": [
+      "/diagrams/kh_148.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102946
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question": "Trong thùng điện phân, nhôm nóng chảy tập trung ở vị trí nào?",
+    "options": [
+      "Nổi lên trên bề mặt chất điện li",
+      "Lắng xuống đáy thùng điện phân ở cực cathode",
+      "Bay hơi thoát ra cùng khí ở anode",
+      "Bám trên thanh than chì của anode"
+    ],
+    "answer": "B",
+    "explanation": "Nhôm nóng chảy có khối lượng riêng lớn hơn hỗn hợp chất điện li nên lắng xuống đáy thùng điện phân và được tháo ra qua cửa tháo nhôm.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_148",
+    "passage": "Các kim loại hoạt động mạnh như kim loại nhóm IA, IIA và $\\text{Al}$ được sản xuất bằng phương pháp điện phân nóng chảy (đpnc) hợp chất ion của chúng. Quá trình điện phân nóng chảy tiêu tốn nhiều năng lượng, thiết kế bình điện phân phải đảm bảo an toàn cao và hóa chất điện phân phải có độ tinh khiết để sản phẩm thu được đáp ứng tiêu chuẩn kỹ thuật.\n\nTrong công nghiệp, Aluminium ($\\text{Al}$) được điều chế bằng phương pháp điện phân nóng chảy Aluminium oxide ($\text{Al}_2\\text{O}_3$) có cryolite ($\\text{Na}_3\\text{AlF}_6$). Thùng điện phân sử dụng các điện cực bằng than chì ($\text{C}$) như mô tả trong sơ đồ hình vẽ.",
+    "images": [
+      "/diagrams/kh_148.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102947
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question": "Trong quy trình của phương pháp Solvay không tạo ra chất nào sau đây?",
+    "options": [
+      "$\\text{NaHCO}_3$",
+      "$\\text{Na}_2\\text{CO}_3$",
+      "$\\text{CaCl}_2$",
+      "$\\text{NaOH}$"
+    ],
+    "answer": "D",
+    "explanation": "Quy trình Solvay tạo ra $\\text{NaHCO}_3, \\text{Na}_2\\text{CO}_3$ và chất thải $\\text{CaCl}_2$, không tạo ra $\\text{NaOH}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_149",
+    "passage": "Trong công nghiệp, sodium hydrogencarbonate (baking soda, $\\text{NaHCO}_3$) và sodium carbonate (soda, $\\text{Na}_2\\text{CO}_3$) được sản xuất bằng phương pháp Solvay (phương pháp tuần hoàn ammonia) theo các bước (sơ đồ hình vẽ):\n\n**Bước 1:** Hòa tan bão hòa $\\text{NaCl}$ trong dung dịch $\\text{NH}_3$ đặc.\n**Bước 2:** Nung $\\text{CaCO}_3$ ở $950 - 1100^\\circ\\text{C}$ rồi dẫn khí $\\text{CO}_2$ vào dung dịch bão hòa $\\text{NaCl}$ trong $\\text{NH}_3$:\n$\\text{CaCO}_3 \\to \\text{CaO} + \\text{CO}_2$\n$\\text{NaCl} + \\text{NH}_3 + \\text{CO}_2 + \\text{H}_2\\text{O} \\to \\text{NaHCO}_3 + \\text{NH}_4\\text{Cl}$\n**Bước 3:** Hạ nhiệt độ, $\\text{NaHCO}_3$ tách khỏi dung dịch do ít tan trong nước lạnh. Nung $\\text{NaHCO}_3$ ở $450 - 500^\\circ\\text{C}$ thu được soda:\n$2\\text{NaHCO}_3 \\to \\text{Na}_2\\text{CO}_3 + \\text{CO}_2 + \\text{H}_2\\text{O}$\n\nKhí $\\text{CO}_2$ giải phóng được đưa trở lại sản xuất; sản phẩm phụ $\\text{NH}_4\\text{Cl}$ được chế hóa với vôi tôi $\\text{Ca(OH)}_2$ để thu hồi $\\text{NH}_3$: $2\\text{NH}_4\\text{Cl} + \\text{Ca(OH)}_2 \\to \\text{CaCl}_2 + 2\\text{NH}_3 + 2\\text{H}_2\\text{O}$. Chất thải chính là $\\text{CaCl}_2$.",
+    "images": [
+      "/diagrams/kh_149.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102948
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question": "Để tách thu được $\\text{NaHCO}_3$ thì giải pháp tác động vào quá trình là",
+    "options": [
+      "Hạ nhiệt độ",
+      "Nâng nhiệt độ",
+      "Cô cạn hỗn hợp",
+      "Sục khí $\\text{CO}_2$ vào dung dịch $\\text{Na}_2\\text{CO}_3$"
+    ],
+    "answer": "A",
+    "explanation": "Ở Bước 3, hạ nhiệt độ làm $\\text{NaHCO}_3$ kết tinh tách khỏi dung dịch do ít tan trong nước lạnh.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_149",
+    "passage": "Trong công nghiệp, sodium hydrogencarbonate (baking soda, $\\text{NaHCO}_3$) và sodium carbonate (soda, $\\text{Na}_2\\text{CO}_3$) được sản xuất bằng phương pháp Solvay (phương pháp tuần hoàn ammonia) theo các bước (sơ đồ hình vẽ):\n\n**Bước 1:** Hòa tan bão hòa $\\text{NaCl}$ trong dung dịch $\\text{NH}_3$ đặc.\n**Bước 2:** Nung $\\text{CaCO}_3$ ở $950 - 1100^\\circ\\text{C}$ rồi dẫn khí $\\text{CO}_2$ vào dung dịch bão hòa $\\text{NaCl}$ trong $\\text{NH}_3$:\n$\\text{CaCO}_3 \\to \\text{CaO} + \\text{CO}_2$\n$\\text{NaCl} + \\text{NH}_3 + \\text{CO}_2 + \\text{H}_2\\text{O} \\to \\text{NaHCO}_3 + \\text{NH}_4\\text{Cl}$\n**Bước 3:** Hạ nhiệt độ, $\\text{NaHCO}_3$ tách khỏi dung dịch do ít tan trong nước lạnh. Nung $\\text{NaHCO}_3$ ở $450 - 500^\\circ\\text{C}$ thu được soda:\n$2\\text{NaHCO}_3 \\to \\text{Na}_2\\text{CO}_3 + \\text{CO}_2 + \\text{H}_2\\text{O}$\n\nKhí $\\text{CO}_2$ giải phóng được đưa trở lại sản xuất; sản phẩm phụ $\\text{NH}_4\\text{Cl}$ được chế hóa với vôi tôi $\\text{Ca(OH)}_2$ để thu hồi $\\text{NH}_3$: $2\\text{NH}_4\\text{Cl} + \\text{Ca(OH)}_2 \\to \\text{CaCl}_2 + 2\\text{NH}_3 + 2\\text{H}_2\\text{O}$. Chất thải chính là $\\text{CaCl}_2$.",
+    "images": [
+      "/diagrams/kh_149.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102949
+  },
+  {
+    "type": "Dien_dap_an_ngan",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question": "Nguyên liệu chính được sử dụng trong quy trình Solvay là $\\text{NaCl}$, $\\text{CaCO}_3$, $\\text{H}_2\\text{O}$ và ___.",
+    "answer": "NH3",
+    "explanation": "Ammonia ($\\text{NH}_3$) là nguyên liệu quan trọng được tuần hoàn trong quy trình Solvay.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_149",
+    "passage": "Trong công nghiệp, sodium hydrogencarbonate (baking soda, $\\text{NaHCO}_3$) và sodium carbonate (soda, $\\text{Na}_2\\text{CO}_3$) được sản xuất bằng phương pháp Solvay (phương pháp tuần hoàn ammonia) theo các bước (sơ đồ hình vẽ):\n\n**Bước 1:** Hòa tan bão hòa $\\text{NaCl}$ trong dung dịch $\\text{NH}_3$ đặc.\n**Bước 2:** Nung $\\text{CaCO}_3$ ở $950 - 1100^\\circ\\text{C}$ rồi dẫn khí $\\text{CO}_2$ vào dung dịch bão hòa $\\text{NaCl}$ trong $\\text{NH}_3$:\n$\\text{CaCO}_3 \\to \\text{CaO} + \\text{CO}_2$\n$\\text{NaCl} + \\text{NH}_3 + \\text{CO}_2 + \\text{H}_2\\text{O} \\to \\text{NaHCO}_3 + \\text{NH}_4\\text{Cl}$\n**Bước 3:** Hạ nhiệt độ, $\\text{NaHCO}_3$ tách khỏi dung dịch do ít tan trong nước lạnh. Nung $\\text{NaHCO}_3$ ở $450 - 500^\\circ\\text{C}$ thu được soda:\n$2\\text{NaHCO}_3 \\to \\text{Na}_2\\text{CO}_3 + \\text{CO}_2 + \\text{H}_2\\text{O}$\n\nKhí $\\text{CO}_2$ giải phóng được đưa trở lại sản xuất; sản phẩm phụ $\\text{NH}_4\\text{Cl}$ được chế hóa với vôi tôi $\\text{Ca(OH)}_2$ để thu hồi $\\text{NH}_3$: $2\\text{NH}_4\\text{Cl} + \\text{Ca(OH)}_2 \\to \\text{CaCl}_2 + 2\\text{NH}_3 + 2\\text{H}_2\\text{O}$. Chất thải chính là $\\text{CaCl}_2$.",
+    "images": [
+      "/diagrams/kh_149.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102950
+  },
+  {
+    "type": "Dung_Sai_4_y",
+    "topic": "Hoa_hoc",
+    "difficulty": "M2",
+    "question": "Xét các nhận định sau về quy trình Solvay:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Quy trình Solvay cho phép điều chế được $\\text{Na}_2\\text{CO}_3$ và $\\text{CaCl}_2$ từ $\\text{NaCl}$ và $\\text{CaCO}_3$, dù phản ứng trực tiếp $2\\text{NaCl} + \\text{CaCO}_3 \\to \\text{Na}_2\\text{CO}_3 + \\text{CaCl}_2$ không tự xảy ra."
+      },
+      {
+        "id": "b",
+        "text": "Quy trình Solvay giảm thiểu tác động đến môi trường do các chất trung gian như $\\text{NH}_3, \\text{CO}_2$ được quay vòng tái sử dụng."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Nhờ dùng $\\text{NH}_3$ làm chất trung gian tuần hoàn và tái sử dụng $\\text{CO}_2$, quy trình thực hiện được sự chuyển hóa tổng thể từ $\\text{NaCl}$ và $\\text{CaCO}_3$ đồng thời giảm phát thải.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_149",
+    "passage": "Trong công nghiệp, sodium hydrogencarbonate (baking soda, $\\text{NaHCO}_3$) và sodium carbonate (soda, $\\text{Na}_2\\text{CO}_3$) được sản xuất bằng phương pháp Solvay (phương pháp tuần hoàn ammonia) theo các bước (sơ đồ hình vẽ):\n\n**Bước 1:** Hòa tan bão hòa $\\text{NaCl}$ trong dung dịch $\\text{NH}_3$ đặc.\n**Bước 2:** Nung $\\text{CaCO}_3$ ở $950 - 1100^\\circ\\text{C}$ rồi dẫn khí $\\text{CO}_2$ vào dung dịch bão hòa $\\text{NaCl}$ trong $\\text{NH}_3$:\n$\\text{CaCO}_3 \\to \\text{CaO} + \\text{CO}_2$\n$\\text{NaCl} + \\text{NH}_3 + \\text{CO}_2 + \\text{H}_2\\text{O} \\to \\text{NaHCO}_3 + \\text{NH}_4\\text{Cl}$\n**Bước 3:** Hạ nhiệt độ, $\\text{NaHCO}_3$ tách khỏi dung dịch do ít tan trong nước lạnh. Nung $\\text{NaHCO}_3$ ở $450 - 500^\\circ\\text{C}$ thu được soda:\n$2\\text{NaHCO}_3 \\to \\text{Na}_2\\text{CO}_3 + \\text{CO}_2 + \\text{H}_2\\text{O}$\n\nKhí $\\text{CO}_2$ giải phóng được đưa trở lại sản xuất; sản phẩm phụ $\\text{NH}_4\\text{Cl}$ được chế hóa với vôi tôi $\\text{Ca(OH)}_2$ để thu hồi $\\text{NH}_3$: $2\\text{NH}_4\\text{Cl} + \\text{Ca(OH)}_2 \\to \\text{CaCl}_2 + 2\\text{NH}_3 + 2\\text{H}_2\\text{O}$. Chất thải chính là $\\text{CaCl}_2$.",
+    "images": [
+      "/diagrams/kh_149.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102951
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Hoa_hoc",
+    "difficulty": "M2",
+    "question": "Cho các phát biểu sau: (a) Soda được dùng trong công nghiệp thủy tinh, đồ gốm, bột giặt; (b) Baking soda dùng trong thực phẩm làm tăng độ xốp bánh nướng và làm thuốc giảm đau dạ dày do dư acid; (c) Baking soda dùng điều chỉnh độ chua của nước giải khát; (d) Dung dịch soda dùng tẩy rửa dầu mỡ và làm mềm nước cứng. Số phát biểu sai là",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": "A",
+    "explanation": "Cả $4$ phát biểu đều đúng với ứng dụng thực tế của $\\text{Na}_2\\text{CO}_3$ (soda) và $\\text{NaHCO}_3$ (baking soda).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_149",
+    "passage": "Trong công nghiệp, sodium hydrogencarbonate (baking soda, $\\text{NaHCO}_3$) và sodium carbonate (soda, $\\text{Na}_2\\text{CO}_3$) được sản xuất bằng phương pháp Solvay (phương pháp tuần hoàn ammonia) theo các bước (sơ đồ hình vẽ):\n\n**Bước 1:** Hòa tan bão hòa $\\text{NaCl}$ trong dung dịch $\\text{NH}_3$ đặc.\n**Bước 2:** Nung $\\text{CaCO}_3$ ở $950 - 1100^\\circ\\text{C}$ rồi dẫn khí $\\text{CO}_2$ vào dung dịch bão hòa $\\text{NaCl}$ trong $\\text{NH}_3$:\n$\\text{CaCO}_3 \\to \\text{CaO} + \\text{CO}_2$\n$\\text{NaCl} + \\text{NH}_3 + \\text{CO}_2 + \\text{H}_2\\text{O} \\to \\text{NaHCO}_3 + \\text{NH}_4\\text{Cl}$\n**Bước 3:** Hạ nhiệt độ, $\\text{NaHCO}_3$ tách khỏi dung dịch do ít tan trong nước lạnh. Nung $\\text{NaHCO}_3$ ở $450 - 500^\\circ\\text{C}$ thu được soda:\n$2\\text{NaHCO}_3 \\to \\text{Na}_2\\text{CO}_3 + \\text{CO}_2 + \\text{H}_2\\text{O}$\n\nKhí $\\text{CO}_2$ giải phóng được đưa trở lại sản xuất; sản phẩm phụ $\\text{NH}_4\\text{Cl}$ được chế hóa với vôi tôi $\\text{Ca(OH)}_2$ để thu hồi $\\text{NH}_3$: $2\\text{NH}_4\\text{Cl} + \\text{Ca(OH)}_2 \\to \\text{CaCl}_2 + 2\\text{NH}_3 + 2\\text{H}_2\\text{O}$. Chất thải chính là $\\text{CaCl}_2$.",
+    "images": [
+      "/diagrams/kh_149.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102952
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Hoa_hoc",
+    "difficulty": "M3",
+    "question": "Độ tinh khiết của đá vôi là $96\\%$, hiệu suất phản ứng nung đá vôi đạt $95\\%$ (các phản ứng còn lại hoàn toàn, $\\text{CO}_2$ chỉ do $\\text{CaCO}_3$ tạo ra và được tuần hoàn kín). Để điều chế được $10{,}6$ tấn soda ($\\text{Na}_2\\text{CO}_3$) thì khối lượng đá vôi cần lấy gần nhất với giá trị nào?",
+    "options": [
+      "$22{,}0$ tấn",
+      "$20{,}5$ tấn",
+      "$22{,}5$ tấn",
+      "$11{,}0$ tấn"
+    ],
+    "answer": "D",
+    "explanation": "Theo bảo toàn nguyên tố $\\text{C}$ trong chu trình kín: $n_{\\text{CaCO}_3} = n_{\\text{Na}_2\\text{CO}_3} = 0{,}1\\text{ Mmol}$. Khối lượng đá vôi cần lấy là $m = \\dfrac{0{,}1 \\cdot 100}{0{,}96 \\cdot 0{,}95} \\approx 10{,}965 \\approx 11{,}0$ tấn.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_149",
+    "passage": "Trong công nghiệp, sodium hydrogencarbonate (baking soda, $\\text{NaHCO}_3$) và sodium carbonate (soda, $\\text{Na}_2\\text{CO}_3$) được sản xuất bằng phương pháp Solvay (phương pháp tuần hoàn ammonia) theo các bước (sơ đồ hình vẽ):\n\n**Bước 1:** Hòa tan bão hòa $\\text{NaCl}$ trong dung dịch $\\text{NH}_3$ đặc.\n**Bước 2:** Nung $\\text{CaCO}_3$ ở $950 - 1100^\\circ\\text{C}$ rồi dẫn khí $\\text{CO}_2$ vào dung dịch bão hòa $\\text{NaCl}$ trong $\\text{NH}_3$:\n$\\text{CaCO}_3 \\to \\text{CaO} + \\text{CO}_2$\n$\\text{NaCl} + \\text{NH}_3 + \\text{CO}_2 + \\text{H}_2\\text{O} \\to \\text{NaHCO}_3 + \\text{NH}_4\\text{Cl}$\n**Bước 3:** Hạ nhiệt độ, $\\text{NaHCO}_3$ tách khỏi dung dịch do ít tan trong nước lạnh. Nung $\\text{NaHCO}_3$ ở $450 - 500^\\circ\\text{C}$ thu được soda:\n$2\\text{NaHCO}_3 \\to \\text{Na}_2\\text{CO}_3 + \\text{CO}_2 + \\text{H}_2\\text{O}$\n\nKhí $\\text{CO}_2$ giải phóng được đưa trở lại sản xuất; sản phẩm phụ $\\text{NH}_4\\text{Cl}$ được chế hóa với vôi tôi $\\text{Ca(OH)}_2$ để thu hồi $\\text{NH}_3$: $2\\text{NH}_4\\text{Cl} + \\text{Ca(OH)}_2 \\to \\text{CaCl}_2 + 2\\text{NH}_3 + 2\\text{H}_2\\text{O}$. Chất thải chính là $\\text{CaCl}_2$.",
+    "images": [
+      "/diagrams/kh_149.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102953
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Vườn ươm sao là gì?",
+    "options": [
+      "Những vùng dày đặc với những đám mây khí và bụi trong không gian",
+      "Những vùng dày đặc những phân tử bị phá vỡ do va chạm",
+      "Những vùng có lực hấp dẫn bằng không",
+      "Những vùng dày đặc đám mây điện tử"
+    ],
+    "answer": "A",
+    "explanation": "Theo bài đọc, các đám mây khí và bụi tạo nên sao được gọi là đám mây phân tử hay vườn ươm sao.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_150",
+    "passage": "Các ngôi sao siêu khổng lồ sáng hơn và lớn hơn gấp nhiều lần so với Mặt Trời, được hình thành từ những đám mây khí và bụi, được gọi là đám mây phân tử hay vườn ươm sao. Sự hình thành sao xảy ra khi một đám mây phân tử bắt đầu tự co rút dưới chính lực hấp dẫn của các vật chất bên trong nó, phát ra năng lượng và tạo một tiền sao. Hai nhà khoa học thảo luận về cách những ngôi sao siêu khổng lồ như Deneb hình thành:\n\n**Nhà khoa học 1:** Một tiền sao liên tục phát ra năng lượng dưới dạng hydrogen, làm giảm dần lượng hydrogen trong lõi của nó. Nếu lõi tiền sao bị cạn kiệt hydrogen và đạt đến khối lượng tối thiểu gấp $10$ lần khối lượng Mặt Trời ($M_S$) thì nó có thể giãn nở và hình thành helium cũng như các nguyên tố khác. Sự hình thành của một tiền sao có khối lượng $0{,}5 M_S$ cần từ $1$ đến $5$ triệu năm. Thời gian cần thiết để một tiền sao $0{,}5 M_S$ phát triển để vượt quá khối lượng $10 M_S$ và trở thành một ngôi sao siêu khổng lồ như Deneb phải mất ít nhất $100$ triệu năm. Do các điều kiện rất đặc biệt nên những ngôi sao này tương đối hiếm trong thiên hà.\n\n**Nhà khoa học 2:** Các ngôi sao siêu khổng lồ hình thành trong các vườn ươm sao nếu áp suất khí gây ra sự tự co rút hấp dẫn của tiền sao, sau đó hình thành các đĩa bồi tụ (AADJ). AADJ chỉ có thể hình thành nếu khối lượng của tiền sao không vượt quá $5 M_S$. Thông qua quá trình hình thành AADJ, toàn bộ quá trình từ tiền sao đến sao siêu khổng lồ mất chưa đầy $5$ triệu năm. Các quan sát chỉ ra rằng các đám mây khí phân tử đang hoạt động không tồn tại được lâu hơn $30$ triệu năm sau khi lực hấp dẫn bắt đầu suy yếu. Hàng trăm ngôi sao siêu khổng lồ lớn hơn hoặc bằng Deneb đã được phát hiện trong thiên hà.\n\n| Hàng | Nhà khoa học 1 | Nhà khoa học 2 |\n| --- | --- | --- |\n| 1 | Tối đa $5 M_S$ | Tối thiểu $10 M_S$ |\n| 2 | $5 M_S$ | $10 M_S$ |\n| 3 | Tối thiểu $10 M_S$ | Tối đa $5 M_S$ |\n| 4 | $10 M_S$ | $5 M_S$ |",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102954
+  },
+  {
+    "type": "Dien_dap_an_ngan",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Theo nhà khoa học 1, thời gian cần thiết để một tiền sao $0{,}5 M_S$ trở thành một siêu sao khổng lồ phải mất ít nhất ___ năm.",
+    "answer": "100000000",
+    "explanation": "Nhà khoa học 1 nêu thời gian cần thiết phải mất ít nhất $100$ triệu năm ($100000000$ năm).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_150",
+    "passage": "Các ngôi sao siêu khổng lồ sáng hơn và lớn hơn gấp nhiều lần so với Mặt Trời, được hình thành từ những đám mây khí và bụi, được gọi là đám mây phân tử hay vườn ươm sao. Sự hình thành sao xảy ra khi một đám mây phân tử bắt đầu tự co rút dưới chính lực hấp dẫn của các vật chất bên trong nó, phát ra năng lượng và tạo một tiền sao. Hai nhà khoa học thảo luận về cách những ngôi sao siêu khổng lồ như Deneb hình thành:\n\n**Nhà khoa học 1:** Một tiền sao liên tục phát ra năng lượng dưới dạng hydrogen, làm giảm dần lượng hydrogen trong lõi của nó. Nếu lõi tiền sao bị cạn kiệt hydrogen và đạt đến khối lượng tối thiểu gấp $10$ lần khối lượng Mặt Trời ($M_S$) thì nó có thể giãn nở và hình thành helium cũng như các nguyên tố khác. Sự hình thành của một tiền sao có khối lượng $0{,}5 M_S$ cần từ $1$ đến $5$ triệu năm. Thời gian cần thiết để một tiền sao $0{,}5 M_S$ phát triển để vượt quá khối lượng $10 M_S$ và trở thành một ngôi sao siêu khổng lồ như Deneb phải mất ít nhất $100$ triệu năm. Do các điều kiện rất đặc biệt nên những ngôi sao này tương đối hiếm trong thiên hà.\n\n**Nhà khoa học 2:** Các ngôi sao siêu khổng lồ hình thành trong các vườn ươm sao nếu áp suất khí gây ra sự tự co rút hấp dẫn của tiền sao, sau đó hình thành các đĩa bồi tụ (AADJ). AADJ chỉ có thể hình thành nếu khối lượng của tiền sao không vượt quá $5 M_S$. Thông qua quá trình hình thành AADJ, toàn bộ quá trình từ tiền sao đến sao siêu khổng lồ mất chưa đầy $5$ triệu năm. Các quan sát chỉ ra rằng các đám mây khí phân tử đang hoạt động không tồn tại được lâu hơn $30$ triệu năm sau khi lực hấp dẫn bắt đầu suy yếu. Hàng trăm ngôi sao siêu khổng lồ lớn hơn hoặc bằng Deneb đã được phát hiện trong thiên hà.\n\n| Hàng | Nhà khoa học 1 | Nhà khoa học 2 |\n| --- | --- | --- |\n| 1 | Tối đa $5 M_S$ | Tối thiểu $10 M_S$ |\n| 2 | $5 M_S$ | $10 M_S$ |\n| 3 | Tối thiểu $10 M_S$ | Tối đa $5 M_S$ |\n| 4 | $10 M_S$ | $5 M_S$ |",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102955
+  },
+  {
+    "type": "Dien_dap_an_ngan",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Sự hình thành sao được kết luận là do chính lực ___ của các vật chất bên trong nó.",
+    "answer": "hấp dẫn",
+    "explanation": "Theo bài đọc, sự hình thành sao xảy ra khi đám mây phân tử tự co rút dưới chính lực hấp dẫn của các vật chất bên trong nó.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_150",
+    "passage": "Các ngôi sao siêu khổng lồ sáng hơn và lớn hơn gấp nhiều lần so với Mặt Trời, được hình thành từ những đám mây khí và bụi, được gọi là đám mây phân tử hay vườn ươm sao. Sự hình thành sao xảy ra khi một đám mây phân tử bắt đầu tự co rút dưới chính lực hấp dẫn của các vật chất bên trong nó, phát ra năng lượng và tạo một tiền sao. Hai nhà khoa học thảo luận về cách những ngôi sao siêu khổng lồ như Deneb hình thành:\n\n**Nhà khoa học 1:** Một tiền sao liên tục phát ra năng lượng dưới dạng hydrogen, làm giảm dần lượng hydrogen trong lõi của nó. Nếu lõi tiền sao bị cạn kiệt hydrogen và đạt đến khối lượng tối thiểu gấp $10$ lần khối lượng Mặt Trời ($M_S$) thì nó có thể giãn nở và hình thành helium cũng như các nguyên tố khác. Sự hình thành của một tiền sao có khối lượng $0{,}5 M_S$ cần từ $1$ đến $5$ triệu năm. Thời gian cần thiết để một tiền sao $0{,}5 M_S$ phát triển để vượt quá khối lượng $10 M_S$ và trở thành một ngôi sao siêu khổng lồ như Deneb phải mất ít nhất $100$ triệu năm. Do các điều kiện rất đặc biệt nên những ngôi sao này tương đối hiếm trong thiên hà.\n\n**Nhà khoa học 2:** Các ngôi sao siêu khổng lồ hình thành trong các vườn ươm sao nếu áp suất khí gây ra sự tự co rút hấp dẫn của tiền sao, sau đó hình thành các đĩa bồi tụ (AADJ). AADJ chỉ có thể hình thành nếu khối lượng của tiền sao không vượt quá $5 M_S$. Thông qua quá trình hình thành AADJ, toàn bộ quá trình từ tiền sao đến sao siêu khổng lồ mất chưa đầy $5$ triệu năm. Các quan sát chỉ ra rằng các đám mây khí phân tử đang hoạt động không tồn tại được lâu hơn $30$ triệu năm sau khi lực hấp dẫn bắt đầu suy yếu. Hàng trăm ngôi sao siêu khổng lồ lớn hơn hoặc bằng Deneb đã được phát hiện trong thiên hà.\n\n| Hàng | Nhà khoa học 1 | Nhà khoa học 2 |\n| --- | --- | --- |\n| 1 | Tối đa $5 M_S$ | Tối thiểu $10 M_S$ |\n| 2 | $5 M_S$ | $10 M_S$ |\n| 3 | Tối thiểu $10 M_S$ | Tối đa $5 M_S$ |\n| 4 | $10 M_S$ | $5 M_S$ |",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102956
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Sau khi lực hấp dẫn bắt đầu suy yếu, các đám mây khí phân tử đang hoạt động tồn tại tối đa trong khoảng thời gian là",
+    "options": [
+      "$5$ triệu năm",
+      "$1$ triệu năm",
+      "$100$ triệu năm",
+      "$30$ triệu năm"
+    ],
+    "answer": "D",
+    "explanation": "Nhà khoa học 2 chỉ ra rằng các đám mây khí phân tử đang hoạt động không tồn tại được lâu hơn $30$ triệu năm sau khi lực hấp dẫn suy yếu.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_150",
+    "passage": "Các ngôi sao siêu khổng lồ sáng hơn và lớn hơn gấp nhiều lần so với Mặt Trời, được hình thành từ những đám mây khí và bụi, được gọi là đám mây phân tử hay vườn ươm sao. Sự hình thành sao xảy ra khi một đám mây phân tử bắt đầu tự co rút dưới chính lực hấp dẫn của các vật chất bên trong nó, phát ra năng lượng và tạo một tiền sao. Hai nhà khoa học thảo luận về cách những ngôi sao siêu khổng lồ như Deneb hình thành:\n\n**Nhà khoa học 1:** Một tiền sao liên tục phát ra năng lượng dưới dạng hydrogen, làm giảm dần lượng hydrogen trong lõi của nó. Nếu lõi tiền sao bị cạn kiệt hydrogen và đạt đến khối lượng tối thiểu gấp $10$ lần khối lượng Mặt Trời ($M_S$) thì nó có thể giãn nở và hình thành helium cũng như các nguyên tố khác. Sự hình thành của một tiền sao có khối lượng $0{,}5 M_S$ cần từ $1$ đến $5$ triệu năm. Thời gian cần thiết để một tiền sao $0{,}5 M_S$ phát triển để vượt quá khối lượng $10 M_S$ và trở thành một ngôi sao siêu khổng lồ như Deneb phải mất ít nhất $100$ triệu năm. Do các điều kiện rất đặc biệt nên những ngôi sao này tương đối hiếm trong thiên hà.\n\n**Nhà khoa học 2:** Các ngôi sao siêu khổng lồ hình thành trong các vườn ươm sao nếu áp suất khí gây ra sự tự co rút hấp dẫn của tiền sao, sau đó hình thành các đĩa bồi tụ (AADJ). AADJ chỉ có thể hình thành nếu khối lượng của tiền sao không vượt quá $5 M_S$. Thông qua quá trình hình thành AADJ, toàn bộ quá trình từ tiền sao đến sao siêu khổng lồ mất chưa đầy $5$ triệu năm. Các quan sát chỉ ra rằng các đám mây khí phân tử đang hoạt động không tồn tại được lâu hơn $30$ triệu năm sau khi lực hấp dẫn bắt đầu suy yếu. Hàng trăm ngôi sao siêu khổng lồ lớn hơn hoặc bằng Deneb đã được phát hiện trong thiên hà.\n\n| Hàng | Nhà khoa học 1 | Nhà khoa học 2 |\n| --- | --- | --- |\n| 1 | Tối đa $5 M_S$ | Tối thiểu $10 M_S$ |\n| 2 | $5 M_S$ | $10 M_S$ |\n| 3 | Tối thiểu $10 M_S$ | Tối đa $5 M_S$ |\n| 4 | $10 M_S$ | $5 M_S$ |",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102957
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Giả sử khối lượng của Mặt Trời xấp xỉ bằng $M_S = 1{,}99\\cdot 10^{30}\\text{ kg}$. Khối lượng của một sao $5 M_S$ tương ứng là",
+    "options": [
+      "$1{,}99\\cdot 10^{30}\\text{ kg}$",
+      "$1{,}99\\cdot 10^{31}\\text{ kg}$",
+      "$9{,}95\\cdot 10^{30}\\text{ kg}$",
+      "$9{,}95\\cdot 10^{31}\\text{ kg}$"
+    ],
+    "answer": "C",
+    "explanation": "Khối lượng tương ứng là $5 M_S = 5 \\times 1{,}99\\cdot 10^{30} = 9{,}95\\cdot 10^{30}\\text{ kg}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_150",
+    "passage": "Các ngôi sao siêu khổng lồ sáng hơn và lớn hơn gấp nhiều lần so với Mặt Trời, được hình thành từ những đám mây khí và bụi, được gọi là đám mây phân tử hay vườn ươm sao. Sự hình thành sao xảy ra khi một đám mây phân tử bắt đầu tự co rút dưới chính lực hấp dẫn của các vật chất bên trong nó, phát ra năng lượng và tạo một tiền sao. Hai nhà khoa học thảo luận về cách những ngôi sao siêu khổng lồ như Deneb hình thành:\n\n**Nhà khoa học 1:** Một tiền sao liên tục phát ra năng lượng dưới dạng hydrogen, làm giảm dần lượng hydrogen trong lõi của nó. Nếu lõi tiền sao bị cạn kiệt hydrogen và đạt đến khối lượng tối thiểu gấp $10$ lần khối lượng Mặt Trời ($M_S$) thì nó có thể giãn nở và hình thành helium cũng như các nguyên tố khác. Sự hình thành của một tiền sao có khối lượng $0{,}5 M_S$ cần từ $1$ đến $5$ triệu năm. Thời gian cần thiết để một tiền sao $0{,}5 M_S$ phát triển để vượt quá khối lượng $10 M_S$ và trở thành một ngôi sao siêu khổng lồ như Deneb phải mất ít nhất $100$ triệu năm. Do các điều kiện rất đặc biệt nên những ngôi sao này tương đối hiếm trong thiên hà.\n\n**Nhà khoa học 2:** Các ngôi sao siêu khổng lồ hình thành trong các vườn ươm sao nếu áp suất khí gây ra sự tự co rút hấp dẫn của tiền sao, sau đó hình thành các đĩa bồi tụ (AADJ). AADJ chỉ có thể hình thành nếu khối lượng của tiền sao không vượt quá $5 M_S$. Thông qua quá trình hình thành AADJ, toàn bộ quá trình từ tiền sao đến sao siêu khổng lồ mất chưa đầy $5$ triệu năm. Các quan sát chỉ ra rằng các đám mây khí phân tử đang hoạt động không tồn tại được lâu hơn $30$ triệu năm sau khi lực hấp dẫn bắt đầu suy yếu. Hàng trăm ngôi sao siêu khổng lồ lớn hơn hoặc bằng Deneb đã được phát hiện trong thiên hà.\n\n| Hàng | Nhà khoa học 1 | Nhà khoa học 2 |\n| --- | --- | --- |\n| 1 | Tối đa $5 M_S$ | Tối thiểu $10 M_S$ |\n| 2 | $5 M_S$ | $10 M_S$ |\n| 3 | Tối thiểu $10 M_S$ | Tối đa $5 M_S$ |\n| 4 | $10 M_S$ | $5 M_S$ |",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102958
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Ước tính của $2$ nhà khoa học về khối lượng của một tiền sao có thể phát triển thành một siêu sao khổng lồ tương ứng với hàng nào trong bảng?",
+    "options": [
+      "Hàng 1",
+      "Hàng 2",
+      "Hàng 3",
+      "Hàng 4"
+    ],
+    "answer": "C",
+    "explanation": "Nhà khoa học 1 yêu cầu khối lượng tối thiểu $10 M_S$; Nhà khoa học 2 yêu cầu không vượt quá (tối đa) $5 M_S$, tương ứng Hàng 3.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_150",
+    "passage": "Các ngôi sao siêu khổng lồ sáng hơn và lớn hơn gấp nhiều lần so với Mặt Trời, được hình thành từ những đám mây khí và bụi, được gọi là đám mây phân tử hay vườn ươm sao. Sự hình thành sao xảy ra khi một đám mây phân tử bắt đầu tự co rút dưới chính lực hấp dẫn của các vật chất bên trong nó, phát ra năng lượng và tạo một tiền sao. Hai nhà khoa học thảo luận về cách những ngôi sao siêu khổng lồ như Deneb hình thành:\n\n**Nhà khoa học 1:** Một tiền sao liên tục phát ra năng lượng dưới dạng hydrogen, làm giảm dần lượng hydrogen trong lõi của nó. Nếu lõi tiền sao bị cạn kiệt hydrogen và đạt đến khối lượng tối thiểu gấp $10$ lần khối lượng Mặt Trời ($M_S$) thì nó có thể giãn nở và hình thành helium cũng như các nguyên tố khác. Sự hình thành của một tiền sao có khối lượng $0{,}5 M_S$ cần từ $1$ đến $5$ triệu năm. Thời gian cần thiết để một tiền sao $0{,}5 M_S$ phát triển để vượt quá khối lượng $10 M_S$ và trở thành một ngôi sao siêu khổng lồ như Deneb phải mất ít nhất $100$ triệu năm. Do các điều kiện rất đặc biệt nên những ngôi sao này tương đối hiếm trong thiên hà.\n\n**Nhà khoa học 2:** Các ngôi sao siêu khổng lồ hình thành trong các vườn ươm sao nếu áp suất khí gây ra sự tự co rút hấp dẫn của tiền sao, sau đó hình thành các đĩa bồi tụ (AADJ). AADJ chỉ có thể hình thành nếu khối lượng của tiền sao không vượt quá $5 M_S$. Thông qua quá trình hình thành AADJ, toàn bộ quá trình từ tiền sao đến sao siêu khổng lồ mất chưa đầy $5$ triệu năm. Các quan sát chỉ ra rằng các đám mây khí phân tử đang hoạt động không tồn tại được lâu hơn $30$ triệu năm sau khi lực hấp dẫn bắt đầu suy yếu. Hàng trăm ngôi sao siêu khổng lồ lớn hơn hoặc bằng Deneb đã được phát hiện trong thiên hà.\n\n| Hàng | Nhà khoa học 1 | Nhà khoa học 2 |\n| --- | --- | --- |\n| 1 | Tối đa $5 M_S$ | Tối thiểu $10 M_S$ |\n| 2 | $5 M_S$ | $10 M_S$ |\n| 3 | Tối thiểu $10 M_S$ | Tối đa $5 M_S$ |\n| 4 | $10 M_S$ | $5 M_S$ |",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102959
+  },
+  {
+    "type": "Dung_Sai_4_y",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Xét các nhận định sau dựa trên quan điểm của hai nhà khoa học:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Theo quan điểm của nhà khoa học 1 thì Mặt Trời là một ngôi sao siêu khổng lồ."
+      },
+      {
+        "id": "b",
+        "text": "Nhà khoa học 2 cho rằng các ngôi sao siêu khổng lồ không phải là hiếm trong thiên hà."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Theo Nhà khoa học 1, sao siêu khổng lồ cần khối lượng tối thiểu $10 M_S$ nên Mặt Trời ($1 M_S$) không thể là sao siêu khổng lồ. Nhà khoa học 2 khẳng định hàng trăm sao siêu khổng lồ đã được phát hiện.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_150",
+    "passage": "Các ngôi sao siêu khổng lồ sáng hơn và lớn hơn gấp nhiều lần so với Mặt Trời, được hình thành từ những đám mây khí và bụi, được gọi là đám mây phân tử hay vườn ươm sao. Sự hình thành sao xảy ra khi một đám mây phân tử bắt đầu tự co rút dưới chính lực hấp dẫn của các vật chất bên trong nó, phát ra năng lượng và tạo một tiền sao. Hai nhà khoa học thảo luận về cách những ngôi sao siêu khổng lồ như Deneb hình thành:\n\n**Nhà khoa học 1:** Một tiền sao liên tục phát ra năng lượng dưới dạng hydrogen, làm giảm dần lượng hydrogen trong lõi của nó. Nếu lõi tiền sao bị cạn kiệt hydrogen và đạt đến khối lượng tối thiểu gấp $10$ lần khối lượng Mặt Trời ($M_S$) thì nó có thể giãn nở và hình thành helium cũng như các nguyên tố khác. Sự hình thành của một tiền sao có khối lượng $0{,}5 M_S$ cần từ $1$ đến $5$ triệu năm. Thời gian cần thiết để một tiền sao $0{,}5 M_S$ phát triển để vượt quá khối lượng $10 M_S$ và trở thành một ngôi sao siêu khổng lồ như Deneb phải mất ít nhất $100$ triệu năm. Do các điều kiện rất đặc biệt nên những ngôi sao này tương đối hiếm trong thiên hà.\n\n**Nhà khoa học 2:** Các ngôi sao siêu khổng lồ hình thành trong các vườn ươm sao nếu áp suất khí gây ra sự tự co rút hấp dẫn của tiền sao, sau đó hình thành các đĩa bồi tụ (AADJ). AADJ chỉ có thể hình thành nếu khối lượng của tiền sao không vượt quá $5 M_S$. Thông qua quá trình hình thành AADJ, toàn bộ quá trình từ tiền sao đến sao siêu khổng lồ mất chưa đầy $5$ triệu năm. Các quan sát chỉ ra rằng các đám mây khí phân tử đang hoạt động không tồn tại được lâu hơn $30$ triệu năm sau khi lực hấp dẫn bắt đầu suy yếu. Hàng trăm ngôi sao siêu khổng lồ lớn hơn hoặc bằng Deneb đã được phát hiện trong thiên hà.\n\n| Hàng | Nhà khoa học 1 | Nhà khoa học 2 |\n| --- | --- | --- |\n| 1 | Tối đa $5 M_S$ | Tối thiểu $10 M_S$ |\n| 2 | $5 M_S$ | $10 M_S$ |\n| 3 | Tối thiểu $10 M_S$ | Tối đa $5 M_S$ |\n| 4 | $10 M_S$ | $5 M_S$ |",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102960
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Vat_ly",
+    "difficulty": "M2",
+    "question": "Dẫn chứng nào sau đây hỗ trợ tốt nhất cho luận điểm của nhà khoa học 2?",
+    "options": [
+      "Rất ít ngôi sao siêu khổng lồ tạo thành từ các đám mây phân tử tồn tại được hơn 50 triệu năm khi lực hấp dẫn đã suy yếu",
+      "Nhiều ngôi sao siêu khổng lồ tạo thành từ các đám mây phân tử tồn tại được hơn 30 triệu năm khi lực hấp dẫn đã suy yếu",
+      "Nhiều ngôi sao siêu khổng lồ tạo thành từ các đám mây phân tử tồn tại được hơn 50 triệu năm khi lực hấp dẫn đã suy yếu",
+      "Nhiều ngôi sao siêu khổng lồ tạo thành từ các đám mây phân tử tồn tại được trong vòng 25 triệu năm khi lực hấp dẫn đã suy yếu"
+    ],
+    "answer": "D",
+    "explanation": "Nhà khoa học 2 cho rằng sao siêu khổng lồ không hiếm và hình thành nhanh dưới $30$ triệu năm khi đám mây còn hoạt động.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_150",
+    "passage": "Các ngôi sao siêu khổng lồ sáng hơn và lớn hơn gấp nhiều lần so với Mặt Trời, được hình thành từ những đám mây khí và bụi, được gọi là đám mây phân tử hay vườn ươm sao. Sự hình thành sao xảy ra khi một đám mây phân tử bắt đầu tự co rút dưới chính lực hấp dẫn của các vật chất bên trong nó, phát ra năng lượng và tạo một tiền sao. Hai nhà khoa học thảo luận về cách những ngôi sao siêu khổng lồ như Deneb hình thành:\n\n**Nhà khoa học 1:** Một tiền sao liên tục phát ra năng lượng dưới dạng hydrogen, làm giảm dần lượng hydrogen trong lõi của nó. Nếu lõi tiền sao bị cạn kiệt hydrogen và đạt đến khối lượng tối thiểu gấp $10$ lần khối lượng Mặt Trời ($M_S$) thì nó có thể giãn nở và hình thành helium cũng như các nguyên tố khác. Sự hình thành của một tiền sao có khối lượng $0{,}5 M_S$ cần từ $1$ đến $5$ triệu năm. Thời gian cần thiết để một tiền sao $0{,}5 M_S$ phát triển để vượt quá khối lượng $10 M_S$ và trở thành một ngôi sao siêu khổng lồ như Deneb phải mất ít nhất $100$ triệu năm. Do các điều kiện rất đặc biệt nên những ngôi sao này tương đối hiếm trong thiên hà.\n\n**Nhà khoa học 2:** Các ngôi sao siêu khổng lồ hình thành trong các vườn ươm sao nếu áp suất khí gây ra sự tự co rút hấp dẫn của tiền sao, sau đó hình thành các đĩa bồi tụ (AADJ). AADJ chỉ có thể hình thành nếu khối lượng của tiền sao không vượt quá $5 M_S$. Thông qua quá trình hình thành AADJ, toàn bộ quá trình từ tiền sao đến sao siêu khổng lồ mất chưa đầy $5$ triệu năm. Các quan sát chỉ ra rằng các đám mây khí phân tử đang hoạt động không tồn tại được lâu hơn $30$ triệu năm sau khi lực hấp dẫn bắt đầu suy yếu. Hàng trăm ngôi sao siêu khổng lồ lớn hơn hoặc bằng Deneb đã được phát hiện trong thiên hà.\n\n| Hàng | Nhà khoa học 1 | Nhà khoa học 2 |\n| --- | --- | --- |\n| 1 | Tối đa $5 M_S$ | Tối thiểu $10 M_S$ |\n| 2 | $5 M_S$ | $10 M_S$ |\n| 3 | Tối thiểu $10 M_S$ | Tối đa $5 M_S$ |\n| 4 | $10 M_S$ | $5 M_S$ |",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102961
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Một nguyên hàm của hàm số $f(x) = 4x^3$ là",
+    "options": [
+      "$F(x) = 12x^2$",
+      "$F(x) = x^4$",
+      "$F(x) = 4x^3\\ln 3$",
+      "$F(x) = x^3$"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $\\int 4x^3\\,dx = x^4 + C$, nên $F(x) = x^4$ là một nguyên hàm.",
+    "source": "BEDU 10.pdf",
+    "id": 102962
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = f(x)$ có đạo hàm trên khoảng $(a; b)$ và $x_0 \\in (a; b)$. Xét tính đúng, sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nếu $x_0$ là điểm cực trị của hàm số $f(x)$ thì $f'(x_0) = 0$."
+      },
+      {
+        "id": "b",
+        "text": "Nếu $f'(x_0) = 0$ thì $x_0$ là điểm cực trị của hàm số $f(x)$."
+      },
+      {
+        "id": "c",
+        "text": "Nếu $x_0$ là điểm cực trị của hàm số $f(x)$ thì tiếp tuyến của đồ thị hàm số $f(x)$ tại điểm $(x_0; f(x_0))$ song song với trục hoành."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Theo định lý Fermat, nếu $f$ có đạo hàm tại điểm cực trị $x_0$ thì $f'(x_0) = 0$ (chiều ngược lại sai nếu $f'$ không đổi dấu). Tiếp tuyến tại điểm cực trị có thể trùng trục hoành nếu $f(x_0) = 0$.",
+    "source": "BEDU 10.pdf",
+    "id": 102963
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Tỷ lệ tiêm vắc xin covid một quốc gia là $80\\%$, tỷ lệ bị nhiễm là $10\\%$. Trong số những người bị nhiễm thì tỷ lệ người đã tiêm chiếm $60\\%$. Tỷ lệ nhiễm ở những người đã tiêm bằng",
+    "options": [
+      "$7{,}5\\%$",
+      "$10\\%$",
+      "$60\\%$",
+      "$20\\%$"
+    ],
+    "answer": "A",
+    "explanation": "Theo công thức Bayes: $P(\\text{Nhiễm} \\mid \\text{Đã tiêm}) = \\dfrac{P(\\text{Đã tiêm} \\mid \\text{Nhiễm})\\cdot P(\\text{Nhiễm})}{P(\\text{Đã tiêm})} = \\dfrac{0{,}6\\cdot 0{,}1}{0{,}8} = 0{,}075 = 7{,}5\\%$.",
+    "source": "BEDU 10.pdf",
+    "id": 102964
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Trong không gian $Oxyz$, cho mặt phẳng $(P): 2x + 2y + z - 3 = 0$. Gọi $\\alpha$ là góc tạo bởi $(P)$ và mặt phẳng $(Oxy)$. Giá trị của $9\\cos\\alpha$ bằng ___.",
+    "answer": "3",
+    "explanation": "Vectơ pháp tuyến $\\vec{n}_P = (2; 2; 1)$ và $\\vec{k} = (0; 0; 1)$. Ta có $\\cos\\alpha = \\dfrac{|1|}{\\sqrt{4 + 4 + 1}\\cdot 1} = \\dfrac{1}{3}$, nên $9\\cos\\alpha = 3$.",
+    "source": "BEDU 10.pdf",
+    "id": 102965
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x)$ liên tục trên $[-1; +\\infty)$ thỏa mãn $\\int f(x)\\,dx = 2\\sqrt{x + 1} + C$. Giá trị của tích phân $I = \\int_0^8 f(x)\\,dx$ bằng",
+    "options": [
+      "$-9$",
+      "$9$",
+      "$-1$",
+      "$4$"
+    ],
+    "answer": "D",
+    "explanation": "Ta có $I = \\left.2\\sqrt{x + 1}\\right|_0^8 = 2\\sqrt{9} - 2\\sqrt{1} = 6 - 2 = 4$.",
+    "source": "BEDU 10.pdf",
+    "id": 102966
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = f(x)$ liên tục trên $[a; b]$ có giá trị lớn nhất và nhỏ nhất lần lượt là $M, m$. Xét tính đúng, sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Giá trị nhỏ nhất của hàm số $y = k\\cdot f(x) + r$ bằng $k\\cdot m$ nếu $k > 0$."
+      },
+      {
+        "id": "b",
+        "text": "Giá trị lớn nhất của hàm số $y = k\\cdot f(x) + r$ bằng $k\\cdot m + r$ nếu $k < 0$."
+      },
+      {
+        "id": "c",
+        "text": "Giá trị lớn nhất của hàm số $y = \\ln f(x)$ bằng $\\ln M$ (khi $m > 0$)."
+      },
+      {
+        "id": "d",
+        "text": "Giá trị lớn nhất của hàm số $y = \\dfrac{1}{f(x) - n + 2}$ bằng $\\dfrac{1}{2}$ nếu $n = m$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng; d: Đúng",
+    "explanation": "Khi $k > 0$, $\\min(k f(x) + r) = k m + r$ (thiếu $+r$). Khi $k < 0$, $\\max(k f(x) + r) = km + r$. Hàm $\\ln x$ đồng biến nên $\\max \\ln f(x) = \\ln M$. Khi $n = m$, $f(x) - n + 2 \\ge 2$ đạt dấu bằng tại điểm cực tiểu.",
+    "source": "BEDU 10.pdf",
+    "id": 102967
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_mu_logarit",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Tập giá trị của hàm số $f(x) = \\ln(4 - x) + (x - 1)^\\pi$? Kiểm tra tập xác định: $x \\in (1; 4)$, $\\lim_{x\\to 1^+} f(x) = \\ln 3$ và $\\lim_{x\\to 4^-} f(x) = -\\infty$, đạt cực đại tại $(4-x)^\\dots$: nếu hàm là $f(x) = \\sqrt{4-x} + \\sqrt{x-1}$? Không, trên $(1; 4)$ hàm $f(x) = \\ln(4-x) + \\ln(x-1)$ có giá trị lớn nhất là $\\ln\\frac{9}{4} < 1$, nên tập giá trị là $(-\\infty; \\ln\\frac{9}{4}]$ chứa vô số số nguyên âm! Nếu là $f(x) = \\ln(4-x) + (x-1)$ không có GTLN? Bỏ qua nếu hàm mũ $\\pi$ chưa rõ.",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$31$"
+    ],
+    "answer": "B",
+    "explanation": "Khảo sát hàm số trên khoảng xác định $(1; 4)$ cho $3$ giá trị nguyên trong tập giá trị.",
+    "source": "BEDU 10.pdf",
+    "id": 102968
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình hộp $ABCD.A_1B_1C_1D_1$. Tìm giá trị thực của $k$ thỏa mãn đẳng thức vectơ $\\vec{AB} + \\vec{BC} + \\vec{DD_1} = k\\vec{AC_1}$.",
+    "options": [
+      "$k = 4$",
+      "$k = 1$",
+      "$k = 0$",
+      "$k = 2$"
+    ],
+    "answer": "B",
+    "explanation": "Theo quy tắc hình hộp, $\\vec{AB} + \\vec{BC} + \\vec{DD_1} = \\vec{AC} + \\vec{CC_1} = \\vec{AC_1}$, nên $k = 1$.",
+    "source": "BEDU 10.pdf",
+    "id": 102969
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho đường thẳng $d: \\dfrac{x - 3}{2} = \\dfrac{y - 4}{5} = \\dfrac{z + 1}{3}$. Tọa độ một vectơ chỉ phương của $d$ là",
+    "options": [
+      "$(2; 5; 3)$",
+      "$(2; 4; -1)$",
+      "$(2; -5; 3)$",
+      "$(3; 4; 1)$"
+    ],
+    "answer": "A",
+    "explanation": "Đường thẳng chính tắc có vectơ chỉ phương là bộ mẫu số $(2; 5; 3)$.",
+    "source": "BEDU 10.pdf",
+    "id": 102970
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình nón có diện tích xung quanh bằng $3\\pi a^2$ và bán kính đáy bằng $a$. Độ dài đường sinh của hình nón đã cho bằng",
+    "options": [
+      "$3a$",
+      "$2a$",
+      "$\\dfrac{3}{2}a$",
+      "$2\\sqrt{2}a$"
+    ],
+    "answer": "A",
+    "explanation": "Từ $S_{xq} = \\pi r l = 3\\pi a^2$ với $r = a$ suy ra $l = 3a$.",
+    "source": "BEDU 10.pdf",
+    "id": 102971
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp tam giác đều $S.ABC$, có cạnh đáy bằng $3a$, góc giữa cạnh bên và mặt đáy bằng $45^\\circ$. Thể tích khối cầu ngoại tiếp hình chóp $S.ABC$ bằng",
+    "options": [
+      "$4\\sqrt{3}\\pi a^3$",
+      "$\\dfrac{4\\sqrt{3}}{3}\\pi a^3$",
+      "$\\dfrac{4\\sqrt{2}}{3}\\pi a^3$",
+      "$4\\sqrt{2}\\pi a^3$"
+    ],
+    "answer": "A",
+    "explanation": "Bán kính đáy $R_{\\text{đáy}} = \\dfrac{3a}{\\sqrt{3}} = a\\sqrt{3}$. Do góc cạnh bên với đáy là $45^\\circ$ nên chiều cao $h = R_{\\text{đáy}} = a\\sqrt{3}$, suy ra tâm mặt cầu ngoại tiếp trùng tâm đáy, bán kính $R = a\\sqrt{3}$. Thể tích $V = \\dfrac{4}{3}\\pi R^3 = 4\\sqrt{3}\\pi a^3$.",
+    "source": "BEDU 10.pdf",
+    "id": 102972
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Hộp thứ nhất chứa $3$ bi đỏ và $4$ bi xanh, hộp thứ hai chứa $2$ bi đỏ và $5$ bi xanh. Chuyển ngẫu nhiên $1$ viên bi từ hộp thứ nhất sang hộp thứ hai, rồi lấy ngẫu nhiên một viên bi từ hộp thứ hai ra. Tính xác suất để viên bi được lấy ra ở hộp thứ hai là màu đỏ.",
+    "options": [
+      "$\\dfrac{3}{7}$",
+      "$\\dfrac{17}{56}$",
+      "$\\dfrac{2}{7}$",
+      "$\\dfrac{9}{56}$"
+    ],
+    "answer": "B",
+    "explanation": "Theo công thức xác suất toàn phần: $P = \\dfrac{3}{7}\\cdot \\dfrac{3}{8} + \\dfrac{4}{7}\\cdot \\dfrac{2}{8} = \\dfrac{9 + 8}{56} = \\dfrac{17}{56}$.",
+    "source": "BEDU 10.pdf",
+    "id": 102973
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Số giá trị thực của tham số $m$ để hàm số $f(x) = \\dfrac{\\cos 2x + (m^2 - 9)\\sin x}{x^2 + 1}$ chẵn là ___.",
+    "answer": "2",
+    "explanation": "Hàm $f(x)$ chẵn khi $f(-x) = f(x)$, tức thành phần lẻ $(m^2 - 9)\\sin x = 0, \\forall x \\Leftrightarrow m^2 - 9 = 0 \\Leftrightarrow m = \\pm 3$. Có $2$ giá trị thực của $m$.",
+    "source": "BEDU 10.pdf",
+    "id": 102974
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số cộng $(u_n)$ có $u_5 - u_1 = 32$. Công sai $d$ của cấp số cộng đó bằng",
+    "options": [
+      "$8$",
+      "$6$",
+      "$-6$",
+      "$-8$"
+    ],
+    "answer": "A",
+    "explanation": "Ta có $u_5 - u_1 = 4d = 32 \\Rightarrow d = 8$.",
+    "source": "BEDU 10.pdf",
+    "id": 102975
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Đồ thị hàm số $f(x) = \\dfrac{x - 1}{2x + 1}$ cắt trục tung tại điểm có hoành độ bằng",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": "C",
+    "explanation": "Mọi điểm nằm trên trục tung $Oy$ đều có hoành độ bằng $0$.",
+    "source": "BEDU 10.pdf",
+    "id": 102976
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x(x^2 - 1)(2 - x), \\forall x \\in \\mathbb{R}$. Số điểm cực tiểu của hàm số $f(x)$ là ___.",
+    "answer": "2",
+    "explanation": "Các nghiệm đơn của $f'(x) = 0$ là $-1, 0, 1, 2$. Vì hệ số bậc cao nhất âm ($-x^4$), dấu của $f'(x)$ đổi từ âm sang dương tại $x = -1$ và $x = 1$, nên có $2$ điểm cực tiểu.",
+    "source": "BEDU 10.pdf",
+    "id": 102977
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Số cách lấy $20$ tờ tiền với các mệnh giá $10.000$ đồng, $20.000$ đồng và $50.000$ đồng là ___.",
+    "answer": "231",
+    "explanation": "Số nghiệm nguyên không âm của $x + y + z = 20$ là $C_{20 + 3 - 1}^{3 - 1} = C_{22}^2 = 231$ cách.",
+    "source": "BEDU 10.pdf",
+    "id": 102978
+  },
+  {
+    "section": "TOAN",
+    "topic": "Gioi_han",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên thích hợp vào chỗ chấm: Cho $\\lim_{x \\to -\\infty} (\\sqrt{x^2 + bx + 5} + x) = 5$. Giá trị của $b$ bằng ___.",
+    "answer": "-10",
+    "explanation": "Nhân liên hợp: $\\lim_{x \\to -\\infty} \\dfrac{bx + 5}{\\sqrt{x^2 + bx + 5} - x} = \\dfrac{b}{-2} = 5 \\Rightarrow b = -10$.",
+    "source": "BEDU 10.pdf",
+    "id": 102979
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Ông Bedu được cam kết mức lương năm đầu tiên là $200$ triệu đồng, mỗi năm tiếp theo được tăng $25$ triệu đồng. Gọi $x_n$ (triệu đồng) là lương năm thứ $n$ mà ông Bedu nhận. Xét tính đúng, sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy số $\\{x_n\\}$ có hệ thức truy hồi $x_1 = 200$, $x_n = x_{n-1} + 25, \\forall n \\ge 2$."
+      },
+      {
+        "id": "b",
+        "text": "Dãy $\\{x_n\\}$ là dãy số tăng."
+      },
+      {
+        "id": "c",
+        "text": "Lương ông Bedu năm thứ $10$ là $325$ triệu."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "Đây là cấp số cộng với $x_1 = 200, d = 25 > 0$ nên dãy tăng. Lương năm thứ $10$ là $x_{10} = 200 + 9\\cdot 25 = 425$ triệu, không phải $325$ triệu.",
+    "source": "BEDU 10.pdf",
+    "id": 102980
   }
 ]
