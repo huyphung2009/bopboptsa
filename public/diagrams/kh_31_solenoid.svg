@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" width="520" height="220">
+  <rect width="520" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Top row of dots (current out of page) -->
+  <g stroke="#0f172a" stroke-width="1.6" fill="#ffffff">
+    <circle cx="195" cy="55" r="10"/><circle cx="217" cy="55" r="10"/><circle cx="239" cy="55" r="10"/>
+    <circle cx="261" cy="55" r="10"/><circle cx="283" cy="55" r="10"/><circle cx="305" cy="55" r="10"/><circle cx="327" cy="55" r="10"/>
+  </g>
+  <g fill="#0f172a">
+    <circle cx="195" cy="55" r="2.6"/><circle cx="217" cy="55" r="2.6"/><circle cx="239" cy="55" r="2.6"/>
+    <circle cx="261" cy="55" r="2.6"/><circle cx="283" cy="55" r="2.6"/><circle cx="305" cy="55" r="2.6"/><circle cx="327" cy="55" r="2.6"/>
+  </g>
+  <!-- Bottom row of crosses (current into page) -->
+  <g stroke="#0f172a" stroke-width="1.6" fill="#ffffff">
+    <circle cx="195" cy="165" r="10"/><circle cx="217" cy="165" r="10"/><circle cx="239" cy="165" r="10"/>
+    <circle cx="261" cy="165" r="10"/><circle cx="283" cy="165" r="10"/><circle cx="305" cy="165" r="10"/><circle cx="327" cy="165" r="10"/>
+  </g>
+  <g stroke="#0f172a" stroke-width="1.6">
+    <line x1="189" y1="159" x2="201" y2="171"/><line x1="201" y1="159" x2="189" y2="171"/>
+    <line x1="211" y1="159" x2="223" y2="171"/><line x1="223" y1="159" x2="211" y2="171"/>
+    <line x1="233" y1="159" x2="245" y2="171"/><line x1="245" y1="159" x2="233" y2="171"/>
+    <line x1="255" y1="159" x2="267" y2="171"/><line x1="267" y1="159" x2="255" y2="171"/>
+    <line x1="277" y1="159" x2="289" y2="171"/><line x1="289" y1="159" x2="277" y2="171"/>
+    <line x1="299" y1="159" x2="311" y2="171"/><line x1="311" y1="159" x2="299" y2="171"/>
+    <line x1="321" y1="159" x2="333" y2="171"/><line x1="333" y1="159" x2="321" y2="171"/>
+  </g>
+  <!-- Magnetic field lines -->
+  <g fill="none" stroke="#1e293b" stroke-width="1.4" marker-mid="url(#arr)" marker-end="url(#arr)">
+    <path d="M 70 110 L 260 110 L 450 110"/>
+    <path d="M 80 96 C 145 96, 175 100, 260 100 C 345 100, 375 96, 440 96"/>
+    <path d="M 80 124 C 145 124, 175 120, 260 120 C 345 120, 375 124, 440 124"/>
+    <path d="M 95 75 C 155 78, 180 88, 260 88 C 340 88, 365 78, 425 75"/>
+    <path d="M 95 145 C 155 142, 180 132, 260 132 C 340 132, 365 142, 425 145"/>
+    <path d="M 130 40 C 165 60, 185 75, 260 75 C 335 75, 355 60, 390 40"/>
+    <path d="M 130 180 C 165 160, 185 145, 260 145 C 335 145, 355 160, 390 180"/>
+  </g>
+</svg>

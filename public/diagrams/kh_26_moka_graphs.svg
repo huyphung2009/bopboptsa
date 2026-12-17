@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230" font-family="Arial, sans-serif">
+  <rect width="640" height="230" fill="#ffffff"/>
+  <!-- Hình 2: Water displaced vs T -->
+  <g transform="translate(55,20)">
+    <text x="115" y="10" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e293b">Hình 2: Thể tích nước dâng (mL)</text>
+    <line x1="0" y1="165" x2="230" y2="165" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="0" y1="20" x2="0" y2="165" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="-6" y="168" text-anchor="end" font-size="9" fill="#334155">0</text>
+    <text x="-6" y="116" text-anchor="end" font-size="9" fill="#334155">48</text>
+    <text x="-6" y="34" text-anchor="end" font-size="9" fill="#334155">138</text>
+    <text x="0" y="178" text-anchor="middle" font-size="9" fill="#334155">20</text>
+    <text x="58" y="178" text-anchor="middle" font-size="9" fill="#334155">40</text>
+    <text x="115" y="178" text-anchor="middle" font-size="9" fill="#334155">60</text>
+    <text x="172" y="178" text-anchor="middle" font-size="9" fill="#334155">80</text>
+    <text x="225" y="178" text-anchor="middle" font-size="9" fill="#334155">100°C</text>
+    <!-- Curves: 225ml (green), 100ml (blue), 30ml (red) -->
+    <path d="M 0,165 Q 85,130 150,25" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="5,3"/>
+    <path d="M 0,165 Q 115,140 172,34" fill="none" stroke="#0284c7" stroke-width="2.2"/>
+    <path d="M 0,165 Q 165,152 220,30" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="2,2"/>
+    <!-- Guides for 100ml at 67C -> 48ml and 80C -> 138ml -->
+    <line x1="0" y1="116" x2="135" y2="116" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <line x1="135" y1="116" x2="135" y2="165" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3"/>
+    <text x="135" y="188" text-anchor="middle" font-size="9" font-weight="bold" fill="#0284c7">67°C</text>
+    <text x="35" y="42" font-size="9" fill="#16a34a">--- 225 mL</text>
+    <text x="35" y="55" font-size="9" fill="#0284c7">— 100 mL</text>
+    <text x="35" y="68" font-size="9" fill="#dc2626">··· 30 mL</text>
+  </g>
+  <!-- Hình 3: Heating curve of ice -->
+  <g transform="translate(365,20)">
+    <text x="115" y="10" text-anchor="middle" font-size="11" font-weight="bold" fill="#1e293b">Hình 3: Nhiệt độ (K) theo Năng lượng (J)</text>
+    <line x1="0" y1="165" x2="230" y2="165" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="0" y1="20" x2="0" y2="165" stroke="#1e293b" stroke-width="1.5"/>
+    <polyline points="0,165 40,125 95,125 140,65 185,65 215,28" fill="none" stroke="#0284c7" stroke-width="2.4"/>
+    <text x="38" y="118" font-size="11" font-weight="bold" fill="#0f172a">A</text>
+    <text x="95" y="140" font-size="11" font-weight="bold" fill="#0f172a">B</text>
+    <text x="138" y="58" font-size="11" font-weight="bold" fill="#0f172a">C</text>
+    <text x="185" y="80" font-size="11" font-weight="bold" fill="#0f172a">D</text>
+    <text x="115" y="188" text-anchor="middle" font-size="10" fill="#1e293b">Năng lượng (J)</text>
+  </g>
+</svg>
