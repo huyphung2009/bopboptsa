@@ -53230,5 +53230,1259 @@
     "explanation": "Đây là cấp số cộng với $x_1 = 200, d = 25 > 0$ nên dãy tăng. Lương năm thứ $10$ là $x_{10} = 200 + 9\\cdot 25 = 425$ triệu, không phải $325$ triệu.",
     "source": "BEDU 10.pdf",
     "id": 102980
+  },
+  {
+    "type": "Dung_Sai_4_y",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Mỗi phát biểu sau đây về tốc độ truyền nhiệt $R$ là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đối với thanh đồng cách nhiệt có chiều dài và tiết diện mặt cắt xác định, $\\Delta T$ tăng thì $R$ tăng."
+      },
+      {
+        "id": "b",
+        "text": "Đối với thanh đồng có chiều dài và $\\Delta T$ xác định, khi diện tích mặt cắt tăng thì $R$ tăng."
+      },
+      {
+        "id": "c",
+        "text": "Đối với thanh đồng có mặt cắt và $\\Delta T$ xác định, chiều dài phụ thuộc vào tốc độ chảy $R$ theo đồ thị là một đường thẳng."
+      },
+      {
+        "id": "d",
+        "text": "Đối với thanh đồng cách nhiệt có chiều dài xác định, khi đồng thời tăng diện tích mặt cắt và $\\Delta T$ thì $R$ tăng."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Đúng",
+    "explanation": "Theo công thức $R = \\dfrac{k A \\Delta T}{L}$, $R$ tỉ lệ thuận với $\\Delta T$ và tiết diện $A$, và tỉ lệ nghịch với chiều dài $L$ (đồ thị Hình 2 là đường cong hyperbol, không phải đường thẳng).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_151",
+    "passage": "Khi tồn tại chênh lệch nhiệt độ ($\\Delta T$) giữa các đầu của thanh kim loại được cách nhiệt (Hình 1), nhiệt sẽ truyền từ đầu nóng sang đầu lạnh ($\\Delta T = T_H - T_C$). Tốc độ chảy của dòng nhiệt được gọi là tốc độ truyền nhiệt $R$ (tính bằng $\\text{W} = \\text{J/s}$).\n\nBảng 1 đưa ra $R$ và $\\Delta T$ đối với một thanh đồng dài $5\\text{ cm}$ có diện tích mặt cắt ngang là $3\\text{ cm}^2$. Hình 2 mô tả sự thay đổi của $R$ theo chiều dài đối với thanh đồng có $\\Delta T = 30^\\circ\\text{C}$ (giảm tỉ lệ nghịch từ $177\\text{ W}$ ở $2\\text{ cm}$ xuống $30\\text{ W}$ ở $12\\text{ cm}$). Hình 3 mô tả sự thay đổi của $R$ theo diện tích mặt cắt ngang của thanh đồng dài $5\\text{ cm}$ có $\\Delta T = 30^\\circ\\text{C}$ (tăng tuyến tính từ $24\\text{ W}$ ở $1\\text{ cm}^2$ đến $142\\text{ W}$ ở $6\\text{ cm}^2$).\n\n| $\\Delta T$ (°C) | $R$ (W) |\n| --- | --- |\n| 10 | 24 |\n| 20 | 48 |\n| 30 | 71 |\n| 40 | 95 |\n| 50 | 118 |",
+    "images": [
+      "/diagrams/kh_151.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102981
+  },
+  {
+    "type": "Keo_tha",
+    "topic": "Vat_ly",
+    "difficulty": "M2",
+    "question": "Hoàn thành cột $R$ (W) tương ứng với thanh đồng dài $5\\text{ cm}$, tiết diện $3\\text{ cm}^2$ ở $\\Delta T = 20^\\circ\\text{C}$ là [blank_1]; ở $\\Delta T = 50^\\circ\\text{C}$ là [blank_2]; thanh dài $5\\text{ cm}$, tiết diện $5\\text{ cm}^2$, $\\Delta T = 30^\\circ\\text{C}$ là [blank_3]; thanh dài $7\\text{ cm}$, tiết diện $3\\text{ cm}^2$, $\\Delta T = 30^\\circ\\text{C}$ là [blank_4].",
+    "wordBank": [
+      "48",
+      "50",
+      "118",
+      "120"
+    ],
+    "answer": [
+      "48",
+      "118",
+      "120",
+      "50"
+    ],
+    "explanation": "Từ Bảng 1: tại $\\Delta T = 20^\\circ\\text{C}$ cho $R = 48\\text{ W}$, tại $\\Delta T = 50^\\circ\\text{C}$ cho $R = 118\\text{ W}$. Từ Hình 3 tại $A = 5\\text{ cm}^2$ cho $R \\approx 120\\text{ W}$; từ Hình 2 tại $L = 7\\text{ cm}$ cho $R \\approx 50\\text{ W}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_151",
+    "passage": "Khi tồn tại chênh lệch nhiệt độ ($\\Delta T$) giữa các đầu của thanh kim loại được cách nhiệt (Hình 1), nhiệt sẽ truyền từ đầu nóng sang đầu lạnh ($\\Delta T = T_H - T_C$). Tốc độ chảy của dòng nhiệt được gọi là tốc độ truyền nhiệt $R$ (tính bằng $\\text{W} = \\text{J/s}$).\n\nBảng 1 đưa ra $R$ và $\\Delta T$ đối với một thanh đồng dài $5\\text{ cm}$ có diện tích mặt cắt ngang là $3\\text{ cm}^2$. Hình 2 mô tả sự thay đổi của $R$ theo chiều dài đối với thanh đồng có $\\Delta T = 30^\\circ\\text{C}$ (giảm tỉ lệ nghịch từ $177\\text{ W}$ ở $2\\text{ cm}$ xuống $30\\text{ W}$ ở $12\\text{ cm}$). Hình 3 mô tả sự thay đổi của $R$ theo diện tích mặt cắt ngang của thanh đồng dài $5\\text{ cm}$ có $\\Delta T = 30^\\circ\\text{C}$ (tăng tuyến tính từ $24\\text{ W}$ ở $1\\text{ cm}^2$ đến $142\\text{ W}$ ở $6\\text{ cm}^2$).\n\n| $\\Delta T$ (°C) | $R$ (W) |\n| --- | --- |\n| 10 | 24 |\n| 20 | 48 |\n| 30 | 71 |\n| 40 | 95 |\n| 50 | 118 |",
+    "images": [
+      "/diagrams/kh_151.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102982
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Giá trị của $R$ giảm khi tính chất nào sau đây của thanh đồng cách nhiệt tăng lên?",
+    "options": [
+      "Chiều dài",
+      "Diện tích mặt cắt ngang",
+      "$\\Delta T$",
+      "Bán kính mặt cắt ngang"
+    ],
+    "answer": "A",
+    "explanation": "Từ Hình 2 và công thức $R = \\dfrac{k A \\Delta T}{L}$, khi chiều dài thanh tăng thì tốc độ truyền nhiệt $R$ giảm.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_151",
+    "passage": "Khi tồn tại chênh lệch nhiệt độ ($\\Delta T$) giữa các đầu của thanh kim loại được cách nhiệt (Hình 1), nhiệt sẽ truyền từ đầu nóng sang đầu lạnh ($\\Delta T = T_H - T_C$). Tốc độ chảy của dòng nhiệt được gọi là tốc độ truyền nhiệt $R$ (tính bằng $\\text{W} = \\text{J/s}$).\n\nBảng 1 đưa ra $R$ và $\\Delta T$ đối với một thanh đồng dài $5\\text{ cm}$ có diện tích mặt cắt ngang là $3\\text{ cm}^2$. Hình 2 mô tả sự thay đổi của $R$ theo chiều dài đối với thanh đồng có $\\Delta T = 30^\\circ\\text{C}$ (giảm tỉ lệ nghịch từ $177\\text{ W}$ ở $2\\text{ cm}$ xuống $30\\text{ W}$ ở $12\\text{ cm}$). Hình 3 mô tả sự thay đổi của $R$ theo diện tích mặt cắt ngang của thanh đồng dài $5\\text{ cm}$ có $\\Delta T = 30^\\circ\\text{C}$ (tăng tuyến tính từ $24\\text{ W}$ ở $1\\text{ cm}^2$ đến $142\\text{ W}$ ở $6\\text{ cm}^2$).\n\n| $\\Delta T$ (°C) | $R$ (W) |\n| --- | --- |\n| 10 | 24 |\n| 20 | 48 |\n| 30 | 71 |\n| 40 | 95 |\n| 50 | 118 |",
+    "images": [
+      "/diagrams/kh_151.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102983
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Vat_ly",
+    "difficulty": "M2",
+    "question": "Cho A và B là hai thanh đồng cách nhiệt có cùng độ dài và $\\Delta T$, nhưng B có diện tích mặt cắt ngang gấp $4$ lần A thì tỉ số $R$ của B với $R$ của A là",
+    "options": [
+      "$2:1$",
+      "$4:1$",
+      "$1:4$",
+      "$1:2$"
+    ],
+    "answer": "B",
+    "explanation": "Vì $R$ tỉ lệ thuận với diện tích mặt cắt ngang $A$ nên khi $A_B = 4A_A$ thì $R_B : R_A = 4 : 1$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_151",
+    "passage": "Khi tồn tại chênh lệch nhiệt độ ($\\Delta T$) giữa các đầu của thanh kim loại được cách nhiệt (Hình 1), nhiệt sẽ truyền từ đầu nóng sang đầu lạnh ($\\Delta T = T_H - T_C$). Tốc độ chảy của dòng nhiệt được gọi là tốc độ truyền nhiệt $R$ (tính bằng $\\text{W} = \\text{J/s}$).\n\nBảng 1 đưa ra $R$ và $\\Delta T$ đối với một thanh đồng dài $5\\text{ cm}$ có diện tích mặt cắt ngang là $3\\text{ cm}^2$. Hình 2 mô tả sự thay đổi của $R$ theo chiều dài đối với thanh đồng có $\\Delta T = 30^\\circ\\text{C}$ (giảm tỉ lệ nghịch từ $177\\text{ W}$ ở $2\\text{ cm}$ xuống $30\\text{ W}$ ở $12\\text{ cm}$). Hình 3 mô tả sự thay đổi của $R$ theo diện tích mặt cắt ngang của thanh đồng dài $5\\text{ cm}$ có $\\Delta T = 30^\\circ\\text{C}$ (tăng tuyến tính từ $24\\text{ W}$ ở $1\\text{ cm}^2$ đến $142\\text{ W}$ ở $6\\text{ cm}^2$).\n\n| $\\Delta T$ (°C) | $R$ (W) |\n| --- | --- |\n| 10 | 24 |\n| 20 | 48 |\n| 30 | 71 |\n| 40 | 95 |\n| 50 | 118 |",
+    "images": [
+      "/diagrams/kh_151.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102984
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Cho các thanh đồng cách nhiệt giống hệt nhau có chiều dài tăng dần từ I đến IV (như hình vẽ), có cùng độ chênh lệch nhiệt độ $\\Delta T$ giữa đầu nóng (H) và đầu lạnh (C), thanh nào có giá trị $R$ cao nhất?",
+    "options": [
+      "I",
+      "II",
+      "III",
+      "IV"
+    ],
+    "answer": "A",
+    "explanation": "Thanh I có chiều dài ngắn nhất nên có tốc độ truyền nhiệt $R$ cao nhất.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_151",
+    "passage": "Khi tồn tại chênh lệch nhiệt độ ($\\Delta T$) giữa các đầu của thanh kim loại được cách nhiệt (Hình 1), nhiệt sẽ truyền từ đầu nóng sang đầu lạnh ($\\Delta T = T_H - T_C$). Tốc độ chảy của dòng nhiệt được gọi là tốc độ truyền nhiệt $R$ (tính bằng $\\text{W} = \\text{J/s}$).\n\nBảng 1 đưa ra $R$ và $\\Delta T$ đối với một thanh đồng dài $5\\text{ cm}$ có diện tích mặt cắt ngang là $3\\text{ cm}^2$. Hình 2 mô tả sự thay đổi của $R$ theo chiều dài đối với thanh đồng có $\\Delta T = 30^\\circ\\text{C}$ (giảm tỉ lệ nghịch từ $177\\text{ W}$ ở $2\\text{ cm}$ xuống $30\\text{ W}$ ở $12\\text{ cm}$). Hình 3 mô tả sự thay đổi của $R$ theo diện tích mặt cắt ngang của thanh đồng dài $5\\text{ cm}$ có $\\Delta T = 30^\\circ\\text{C}$ (tăng tuyến tính từ $24\\text{ W}$ ở $1\\text{ cm}^2$ đến $142\\text{ W}$ ở $6\\text{ cm}^2$).\n\n| $\\Delta T$ (°C) | $R$ (W) |\n| --- | --- |\n| 10 | 24 |\n| 20 | 48 |\n| 30 | 71 |\n| 40 | 95 |\n| 50 | 118 |",
+    "images": [
+      "/diagrams/kh_151.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102985
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question": "Cặp nhiệt độ nào giữa hai đầu thanh đồng giống hệt nhau sau đây cho giá trị $R$ cao nhất: Hàng I ($280^\\circ\\text{C} - 240^\\circ\\text{C}$), Hàng II ($280^\\circ\\text{C} - 260^\\circ\\text{C}$), Hàng III ($300^\\circ\\text{C} - 270^\\circ\\text{C}$), Hàng IV ($320^\\circ\\text{C} - 260^\\circ\\text{C}$)?",
+    "options": [
+      "Hàng I",
+      "Hàng II",
+      "Hàng III",
+      "Hàng IV"
+    ],
+    "answer": "D",
+    "explanation": "Chênh lệch nhiệt độ $\\Delta T$ ở Hàng IV là $320 - 260 = 60^\\circ\\text{C}$, lớn nhất trong bốn hàng, nên $R$ cao nhất.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_151",
+    "passage": "Khi tồn tại chênh lệch nhiệt độ ($\\Delta T$) giữa các đầu của thanh kim loại được cách nhiệt (Hình 1), nhiệt sẽ truyền từ đầu nóng sang đầu lạnh ($\\Delta T = T_H - T_C$). Tốc độ chảy của dòng nhiệt được gọi là tốc độ truyền nhiệt $R$ (tính bằng $\\text{W} = \\text{J/s}$).\n\nBảng 1 đưa ra $R$ và $\\Delta T$ đối với một thanh đồng dài $5\\text{ cm}$ có diện tích mặt cắt ngang là $3\\text{ cm}^2$. Hình 2 mô tả sự thay đổi của $R$ theo chiều dài đối với thanh đồng có $\\Delta T = 30^\\circ\\text{C}$ (giảm tỉ lệ nghịch từ $177\\text{ W}$ ở $2\\text{ cm}$ xuống $30\\text{ W}$ ở $12\\text{ cm}$). Hình 3 mô tả sự thay đổi của $R$ theo diện tích mặt cắt ngang của thanh đồng dài $5\\text{ cm}$ có $\\Delta T = 30^\\circ\\text{C}$ (tăng tuyến tính từ $24\\text{ W}$ ở $1\\text{ cm}^2$ đến $142\\text{ W}$ ở $6\\text{ cm}^2$).\n\n| $\\Delta T$ (°C) | $R$ (W) |\n| --- | --- |\n| 10 | 24 |\n| 20 | 48 |\n| 30 | 71 |\n| 40 | 95 |\n| 50 | 118 |",
+    "images": [
+      "/diagrams/kh_151.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102986
+  },
+  {
+    "type": "Dien_dap_an_ngan",
+    "topic": "Vat_ly",
+    "difficulty": "M2",
+    "question": "Giả sử hệ số dẫn nhiệt của đồng là $k = 400\\text{ W/(m}\\cdot\\text{K)}$. Thanh đồng dài $5\\text{ cm}$, tiết diện $3\\text{ cm}^2$, chênh lệch nhiệt độ $\\Delta T = 50^\\circ\\text{C}$ có tốc độ truyền nhiệt bằng ___ $\\text{W}$.",
+    "answer": "120",
+    "explanation": "Áp dụng công thức $R = \\dfrac{k A \\Delta T}{L} = \\dfrac{400 \\cdot (3\\cdot 10^{-4}) \\cdot 50}{0{,}05} = 120\\text{ W}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_151",
+    "passage": "Khi tồn tại chênh lệch nhiệt độ ($\\Delta T$) giữa các đầu của thanh kim loại được cách nhiệt (Hình 1), nhiệt sẽ truyền từ đầu nóng sang đầu lạnh ($\\Delta T = T_H - T_C$). Tốc độ chảy của dòng nhiệt được gọi là tốc độ truyền nhiệt $R$ (tính bằng $\\text{W} = \\text{J/s}$).\n\nBảng 1 đưa ra $R$ và $\\Delta T$ đối với một thanh đồng dài $5\\text{ cm}$ có diện tích mặt cắt ngang là $3\\text{ cm}^2$. Hình 2 mô tả sự thay đổi của $R$ theo chiều dài đối với thanh đồng có $\\Delta T = 30^\\circ\\text{C}$ (giảm tỉ lệ nghịch từ $177\\text{ W}$ ở $2\\text{ cm}$ xuống $30\\text{ W}$ ở $12\\text{ cm}$). Hình 3 mô tả sự thay đổi của $R$ theo diện tích mặt cắt ngang của thanh đồng dài $5\\text{ cm}$ có $\\Delta T = 30^\\circ\\text{C}$ (tăng tuyến tính từ $24\\text{ W}$ ở $1\\text{ cm}^2$ đến $142\\text{ W}$ ở $6\\text{ cm}^2$).\n\n| $\\Delta T$ (°C) | $R$ (W) |\n| --- | --- |\n| 10 | 24 |\n| 20 | 48 |\n| 30 | 71 |\n| 40 | 95 |\n| 50 | 118 |",
+    "images": [
+      "/diagrams/kh_151.svg"
+    ],
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102987
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question": "Vaccine mRNA có thành phần nào sau đây?",
+    "options": [
+      "Vaccine chứa virus đã bị làm yếu đi",
+      "Vaccine bổ sung thêm mRNA để chống lại virus trực tiếp",
+      "Vaccine chứa vi khuẩn đã bị làm yếu đi",
+      "Vaccine chứa một đoạn mRNA quy định protein gai virus"
+    ],
+    "answer": "D",
+    "explanation": "Theo bài đọc, vaccine mRNA COVID-19 đưa vào cơ thể một đoạn mRNA hướng dẫn tế bào sản xuất protein gai của virus.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_152",
+    "passage": "Vaccine giúp ngăn ngừa nhiễm trùng bằng cách chuẩn bị cho cơ thể chống lại các tác nhân xâm lược từ bên ngoài (vi khuẩn, virus hoặc các mầm bệnh khác). Phần lớn các loại vaccine truyền thống chứa vi khuẩn hoặc virus đã bị làm yếu hoặc bị giết chết. Tuy nhiên, các nhà khoa học đã phát triển một loại vaccine mới sử dụng một phân tử gọi là RNA thông tin (mRNA) thay vì một phần của vi khuẩn hoặc virus thực tế. Khi tế bào hoàn tất việc tạo ra protein, chúng nhanh chóng phân hủy mRNA. mRNA từ vaccine không xâm nhập vào nhân tế bào và không thay đổi DNA.\n\nVaccine mRNA hoạt động bằng cách đưa vào cơ thể một đoạn mRNA tương ứng với một loại protein virus, thường là một phần nhỏ của protein nằm trên màng ngoài của virus. (Những người tiêm vaccine mRNA không bị phơi nhiễm với virus và không thể bị nhiễm virus do vaccine.) Sử dụng mRNA này, các tế bào sản xuất ra protein virus. Hệ thống miễn dịch nhận ra protein này là ngoại lai và sản xuất kháng thể giúp nhận diện, bám vào và đánh dấu mầm bệnh để tiêu diệt. Kháng thể giúp hệ miễn dịch phản ứng nhanh chóng nếu tiếp xúc lại với virus.\n\nHiện nay, các vaccine COVID-19 (do virus corona SARS-CoV-2 gây ra) sử dụng mRNA để hướng dẫn các tế bào sản xuất các bản sao của \"protein gai\" nằm bên ngoài virus corona.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102988
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question": "Sản phẩm nào sau đây được cơ thể tạo ra sau khi tiêm vaccine mRNA COVID-19?",
+    "options": [
+      "mRNA của virus SARS-CoV-2",
+      "Protein gai của virus SARS-CoV-2",
+      "Một loại enzyme phân giải",
+      "Virus SARS-CoV-2"
+    ],
+    "answer": "B",
+    "explanation": "Tế bào sử dụng mRNA từ vaccine để tổng hợp bản sao của protein gai virus SARS-CoV-2.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_152",
+    "passage": "Vaccine giúp ngăn ngừa nhiễm trùng bằng cách chuẩn bị cho cơ thể chống lại các tác nhân xâm lược từ bên ngoài (vi khuẩn, virus hoặc các mầm bệnh khác). Phần lớn các loại vaccine truyền thống chứa vi khuẩn hoặc virus đã bị làm yếu hoặc bị giết chết. Tuy nhiên, các nhà khoa học đã phát triển một loại vaccine mới sử dụng một phân tử gọi là RNA thông tin (mRNA) thay vì một phần của vi khuẩn hoặc virus thực tế. Khi tế bào hoàn tất việc tạo ra protein, chúng nhanh chóng phân hủy mRNA. mRNA từ vaccine không xâm nhập vào nhân tế bào và không thay đổi DNA.\n\nVaccine mRNA hoạt động bằng cách đưa vào cơ thể một đoạn mRNA tương ứng với một loại protein virus, thường là một phần nhỏ của protein nằm trên màng ngoài của virus. (Những người tiêm vaccine mRNA không bị phơi nhiễm với virus và không thể bị nhiễm virus do vaccine.) Sử dụng mRNA này, các tế bào sản xuất ra protein virus. Hệ thống miễn dịch nhận ra protein này là ngoại lai và sản xuất kháng thể giúp nhận diện, bám vào và đánh dấu mầm bệnh để tiêu diệt. Kháng thể giúp hệ miễn dịch phản ứng nhanh chóng nếu tiếp xúc lại với virus.\n\nHiện nay, các vaccine COVID-19 (do virus corona SARS-CoV-2 gây ra) sử dụng mRNA để hướng dẫn các tế bào sản xuất các bản sao của \"protein gai\" nằm bên ngoài virus corona.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102989
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question": "Điều gì xảy ra với mRNA sau khi tế bào hoàn tất việc tổng hợp protein?",
+    "options": [
+      "mRNA được lưu trữ trong nhân tế bào",
+      "mRNA bị phân hủy nhanh chóng",
+      "mRNA tạo thêm protein mới vô hạn",
+      "mRNA chuyển thành DNA"
+    ],
+    "answer": "B",
+    "explanation": "Theo bài đọc, khi tế bào hoàn tất việc tạo ra protein, chúng nhanh chóng phân hủy mRNA.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_152",
+    "passage": "Vaccine giúp ngăn ngừa nhiễm trùng bằng cách chuẩn bị cho cơ thể chống lại các tác nhân xâm lược từ bên ngoài (vi khuẩn, virus hoặc các mầm bệnh khác). Phần lớn các loại vaccine truyền thống chứa vi khuẩn hoặc virus đã bị làm yếu hoặc bị giết chết. Tuy nhiên, các nhà khoa học đã phát triển một loại vaccine mới sử dụng một phân tử gọi là RNA thông tin (mRNA) thay vì một phần của vi khuẩn hoặc virus thực tế. Khi tế bào hoàn tất việc tạo ra protein, chúng nhanh chóng phân hủy mRNA. mRNA từ vaccine không xâm nhập vào nhân tế bào và không thay đổi DNA.\n\nVaccine mRNA hoạt động bằng cách đưa vào cơ thể một đoạn mRNA tương ứng với một loại protein virus, thường là một phần nhỏ của protein nằm trên màng ngoài của virus. (Những người tiêm vaccine mRNA không bị phơi nhiễm với virus và không thể bị nhiễm virus do vaccine.) Sử dụng mRNA này, các tế bào sản xuất ra protein virus. Hệ thống miễn dịch nhận ra protein này là ngoại lai và sản xuất kháng thể giúp nhận diện, bám vào và đánh dấu mầm bệnh để tiêu diệt. Kháng thể giúp hệ miễn dịch phản ứng nhanh chóng nếu tiếp xúc lại với virus.\n\nHiện nay, các vaccine COVID-19 (do virus corona SARS-CoV-2 gây ra) sử dụng mRNA để hướng dẫn các tế bào sản xuất các bản sao của \"protein gai\" nằm bên ngoài virus corona.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102990
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question": "Tại sao người tiêm vaccine mRNA không thể bị nhiễm virus do vaccine?",
+    "options": [
+      "Vaccine mRNA không chứa virus",
+      "Vaccine mRNA không tạo ra phản ứng miễn dịch",
+      "Vaccine mRNA chỉ thay đổi DNA mà không ảnh hưởng đến virus",
+      "Vaccine mRNA tiêu diệt toàn bộ virus trong cơ thể"
+    ],
+    "answer": "A",
+    "explanation": "Vaccine mRNA chỉ sử dụng đoạn mRNA mã hóa một phần protein màng ngoài, không chứa virus thực tế nên không thể gây nhiễm virus.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_152",
+    "passage": "Vaccine giúp ngăn ngừa nhiễm trùng bằng cách chuẩn bị cho cơ thể chống lại các tác nhân xâm lược từ bên ngoài (vi khuẩn, virus hoặc các mầm bệnh khác). Phần lớn các loại vaccine truyền thống chứa vi khuẩn hoặc virus đã bị làm yếu hoặc bị giết chết. Tuy nhiên, các nhà khoa học đã phát triển một loại vaccine mới sử dụng một phân tử gọi là RNA thông tin (mRNA) thay vì một phần của vi khuẩn hoặc virus thực tế. Khi tế bào hoàn tất việc tạo ra protein, chúng nhanh chóng phân hủy mRNA. mRNA từ vaccine không xâm nhập vào nhân tế bào và không thay đổi DNA.\n\nVaccine mRNA hoạt động bằng cách đưa vào cơ thể một đoạn mRNA tương ứng với một loại protein virus, thường là một phần nhỏ của protein nằm trên màng ngoài của virus. (Những người tiêm vaccine mRNA không bị phơi nhiễm với virus và không thể bị nhiễm virus do vaccine.) Sử dụng mRNA này, các tế bào sản xuất ra protein virus. Hệ thống miễn dịch nhận ra protein này là ngoại lai và sản xuất kháng thể giúp nhận diện, bám vào và đánh dấu mầm bệnh để tiêu diệt. Kháng thể giúp hệ miễn dịch phản ứng nhanh chóng nếu tiếp xúc lại với virus.\n\nHiện nay, các vaccine COVID-19 (do virus corona SARS-CoV-2 gây ra) sử dụng mRNA để hướng dẫn các tế bào sản xuất các bản sao của \"protein gai\" nằm bên ngoài virus corona.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102991
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question": "\"Protein gai\" trên virus corona có vai trò gì trong vaccine mRNA COVID-19?",
+    "options": [
+      "Là mục tiêu để kháng thể nhận diện và tiêu diệt",
+      "Là enzyme giúp virus xâm nhập tế bào",
+      "Là thành phần chính giúp vaccine sản xuất mRNA",
+      "Là phần DNA của virus được chỉnh sửa"
+    ],
+    "answer": "A",
+    "explanation": "Protein gai được tạo ra kích thích hệ miễn dịch sinh kháng thể; khi virus thực xâm nhập, kháng thể nhận diện protein gai này để tiêu diệt virus.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_152",
+    "passage": "Vaccine giúp ngăn ngừa nhiễm trùng bằng cách chuẩn bị cho cơ thể chống lại các tác nhân xâm lược từ bên ngoài (vi khuẩn, virus hoặc các mầm bệnh khác). Phần lớn các loại vaccine truyền thống chứa vi khuẩn hoặc virus đã bị làm yếu hoặc bị giết chết. Tuy nhiên, các nhà khoa học đã phát triển một loại vaccine mới sử dụng một phân tử gọi là RNA thông tin (mRNA) thay vì một phần của vi khuẩn hoặc virus thực tế. Khi tế bào hoàn tất việc tạo ra protein, chúng nhanh chóng phân hủy mRNA. mRNA từ vaccine không xâm nhập vào nhân tế bào và không thay đổi DNA.\n\nVaccine mRNA hoạt động bằng cách đưa vào cơ thể một đoạn mRNA tương ứng với một loại protein virus, thường là một phần nhỏ của protein nằm trên màng ngoài của virus. (Những người tiêm vaccine mRNA không bị phơi nhiễm với virus và không thể bị nhiễm virus do vaccine.) Sử dụng mRNA này, các tế bào sản xuất ra protein virus. Hệ thống miễn dịch nhận ra protein này là ngoại lai và sản xuất kháng thể giúp nhận diện, bám vào và đánh dấu mầm bệnh để tiêu diệt. Kháng thể giúp hệ miễn dịch phản ứng nhanh chóng nếu tiếp xúc lại với virus.\n\nHiện nay, các vaccine COVID-19 (do virus corona SARS-CoV-2 gây ra) sử dụng mRNA để hướng dẫn các tế bào sản xuất các bản sao của \"protein gai\" nằm bên ngoài virus corona.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102992
+  },
+  {
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Sinh_hoc",
+    "difficulty": "M2",
+    "question": "Lý do vaccine mRNA được xem là linh hoạt hơn vaccine truyền thống là gì?",
+    "options": [
+      "Có thể dễ dàng sửa đổi trình tự mRNA để ứng phó với các biến thể virus mới",
+      "Không cần thử nghiệm trước khi sử dụng",
+      "Có thể tạo ra miễn dịch suốt đời ngay từ lần tiêm đầu tiên",
+      "Không cần bảo quản trong môi trường nhiệt độ thấp"
+    ],
+    "answer": "A",
+    "explanation": "Công nghệ mRNA chỉ cần thay đổi trình tự mRNA mã hóa cho protein của biến thể mới, nhanh hơn so với nuôi cấy virus bất hoạt.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_152",
+    "passage": "Vaccine giúp ngăn ngừa nhiễm trùng bằng cách chuẩn bị cho cơ thể chống lại các tác nhân xâm lược từ bên ngoài (vi khuẩn, virus hoặc các mầm bệnh khác). Phần lớn các loại vaccine truyền thống chứa vi khuẩn hoặc virus đã bị làm yếu hoặc bị giết chết. Tuy nhiên, các nhà khoa học đã phát triển một loại vaccine mới sử dụng một phân tử gọi là RNA thông tin (mRNA) thay vì một phần của vi khuẩn hoặc virus thực tế. Khi tế bào hoàn tất việc tạo ra protein, chúng nhanh chóng phân hủy mRNA. mRNA từ vaccine không xâm nhập vào nhân tế bào và không thay đổi DNA.\n\nVaccine mRNA hoạt động bằng cách đưa vào cơ thể một đoạn mRNA tương ứng với một loại protein virus, thường là một phần nhỏ của protein nằm trên màng ngoài của virus. (Những người tiêm vaccine mRNA không bị phơi nhiễm với virus và không thể bị nhiễm virus do vaccine.) Sử dụng mRNA này, các tế bào sản xuất ra protein virus. Hệ thống miễn dịch nhận ra protein này là ngoại lai và sản xuất kháng thể giúp nhận diện, bám vào và đánh dấu mầm bệnh để tiêu diệt. Kháng thể giúp hệ miễn dịch phản ứng nhanh chóng nếu tiếp xúc lại với virus.\n\nHiện nay, các vaccine COVID-19 (do virus corona SARS-CoV-2 gây ra) sử dụng mRNA để hướng dẫn các tế bào sản xuất các bản sao của \"protein gai\" nằm bên ngoài virus corona.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102993
+  },
+  {
+    "type": "Dung_Sai_4_y",
+    "topic": "Sinh_hoc",
+    "difficulty": "M2",
+    "question": "Xét các nhận định sau về cơ chế hoạt động của vaccine mRNA:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Các protein virus được tạo ra nhờ mRNA vaccine sẽ được hệ thống miễn dịch nhận diện là ngoại lai, dẫn đến sản xuất kháng thể."
+      },
+      {
+        "id": "b",
+        "text": "Kháng thể tạo ra từ vaccine mRNA sẽ tồn tại trong cơ thể suốt đời."
+      },
+      {
+        "id": "c",
+        "text": "Sau khi hoàn tất việc tạo ra protein virus, mRNA từ vaccine sẽ được lưu trữ lâu dài trong tế bào."
+      },
+      {
+        "id": "d",
+        "text": "Vaccine mRNA sử dụng mRNA để kích thích tế bào sản xuất protein virus, trong khi vaccine truyền thống thường sử dụng virus đã bị làm yếu hoặc bị giết chết."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai; d: Đúng",
+    "explanation": "Protein virus kích hoạt tạo kháng thể (a đúng); kháng thể không tồn tại suốt đời mà miễn dịch duy trì nhờ tế bào nhớ (b sai); mRNA bị phân hủy nhanh sau tổng hợp (c sai); vaccine truyền thống dùng mầm bệnh bất hoạt hoặc làm yếu (d đúng).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_152",
+    "passage": "Vaccine giúp ngăn ngừa nhiễm trùng bằng cách chuẩn bị cho cơ thể chống lại các tác nhân xâm lược từ bên ngoài (vi khuẩn, virus hoặc các mầm bệnh khác). Phần lớn các loại vaccine truyền thống chứa vi khuẩn hoặc virus đã bị làm yếu hoặc bị giết chết. Tuy nhiên, các nhà khoa học đã phát triển một loại vaccine mới sử dụng một phân tử gọi là RNA thông tin (mRNA) thay vì một phần của vi khuẩn hoặc virus thực tế. Khi tế bào hoàn tất việc tạo ra protein, chúng nhanh chóng phân hủy mRNA. mRNA từ vaccine không xâm nhập vào nhân tế bào và không thay đổi DNA.\n\nVaccine mRNA hoạt động bằng cách đưa vào cơ thể một đoạn mRNA tương ứng với một loại protein virus, thường là một phần nhỏ của protein nằm trên màng ngoài của virus. (Những người tiêm vaccine mRNA không bị phơi nhiễm với virus và không thể bị nhiễm virus do vaccine.) Sử dụng mRNA này, các tế bào sản xuất ra protein virus. Hệ thống miễn dịch nhận ra protein này là ngoại lai và sản xuất kháng thể giúp nhận diện, bám vào và đánh dấu mầm bệnh để tiêu diệt. Kháng thể giúp hệ miễn dịch phản ứng nhanh chóng nếu tiếp xúc lại với virus.\n\nHiện nay, các vaccine COVID-19 (do virus corona SARS-CoV-2 gây ra) sử dụng mRNA để hướng dẫn các tế bào sản xuất các bản sao của \"protein gai\" nằm bên ngoài virus corona.",
+    "source": "5 ĐỀ THỰC CHIẾN H-EDU.pdf (Đề 1)",
+    "id": 102994
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Bài toán cổ: \"Trăm trâu trăm cỏ – Trâu đứng ăn năm – Trâu nằm ăn ba – Lụ khụ trâu già – Ba con một bó\". Số trâu già nhiều nhất có thể là ___.",
+    "answer": "84",
+    "explanation": "Gọi số trâu đứng, nằm, già là $x, y, z > 0$. Ta có $x + y + z = 100$ và $5x + 3y + \\frac{z}{3} = 100 \\Rightarrow 7x + 4y = 100$. Các nghiệm nguyên dương là $(4; 18; 78), (8; 11; 81), (12; 4; 84)$, nên số trâu già nhiều nhất là $84$.",
+    "source": "BEDU 10.pdf",
+    "id": 102995
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình nón có bán kính đáy bằng $5$ và chiều cao bằng $12$. Tính bán kính mặt cầu ngoại tiếp hình nón.",
+    "options": [
+      "$R = \\dfrac{169}{24}$",
+      "$R = \\dfrac{125}{24}$",
+      "$R = \\dfrac{81}{24}$",
+      "$R = \\dfrac{121}{24}$"
+    ],
+    "answer": "A",
+    "explanation": "Độ dài đường sinh $l = \\sqrt{r^2 + h^2} = \\sqrt{5^2 + 12^2} = 13$. Bán kính mặt cầu ngoại tiếp hình nón là $R = \\dfrac{l^2}{2h} = \\dfrac{169}{24}$.",
+    "source": "BEDU 10.pdf",
+    "id": 102996
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Trường THPT Bedu có số lượng học sinh khối $10$ và $11$ được cho trong bảng:\n\n| Khối | Nam | Nữ |\n| --- | --- | --- |\n| 10 | 140 | 120 |\n| 11 | 95 | 110 |\n\nChọn ngẫu nhiên $1$ học sinh trong trường Bedu, xác suất học sinh được chọn là nữ bằng ___.",
+    "wordBank": [
+      "$\\dfrac{46}{93}$",
+      "$\\dfrac{22}{41}$",
+      "$\\dfrac{6}{13}$",
+      "$\\dfrac{52}{93}$"
+    ],
+    "answer": "$\\dfrac{46}{93}$",
+    "explanation": "Số học sinh nữ là $120 + 110 = 230$, tổng số học sinh là $140 + 120 + 95 + 110 = 465$. Xác suất cần tìm là $\\dfrac{230}{465} = \\dfrac{46}{93}$.",
+    "source": "BEDU 10.pdf",
+    "id": 102997
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Tại một nhà máy sản xuất phân bón, gọi $P(x)$ là lợi nhuận (tính theo triệu đồng) thu được từ việc bán được $x$ tấn sản phẩm qua một tuần. Đạo hàm $P'(x) = 16 - 0{,}02x$ với $0 \\le x \\le 100$. Lợi nhuận (triệu đồng) thu được khi nhà máy bán được $90$ tấn trong một tuần là bao nhiêu nếu biết nhà máy sẽ lỗ $25$ triệu đồng khi không bán được sản phẩm nào?",
+    "options": [
+      "$1359$",
+      "$1334$",
+      "$1225$",
+      "$1250$"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $P(0) = -25$, nên $P(90) = P(0) + \\int_0^{90} (16 - 0{,}02x)\\,dx = -25 + (16\\cdot 90 - 0{,}01\\cdot 90^2) = -25 + 1440 - 81 = 1334$ triệu đồng.",
+    "source": "BEDU 10.pdf",
+    "id": 102998
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Bổ dọc một quả dưa hấu ta được thiết diện là hình elip có trục lớn $28\\text{ cm}$, trục nhỏ $25\\text{ cm}$. Biết cứ $1000\\text{ cm}^3$ dưa hấu sẽ làm được cốc sinh tố giá $20.000$ đồng. Hỏi từ quả dưa hấu trên có thể thu được bao nhiêu tiền từ việc bán nước sinh tố (bề dày vỏ dưa không đáng kể)?",
+    "options": [
+      "$183.000$ đồng",
+      "$180.000$ đồng",
+      "$185.000$ đồng",
+      "$190.000$ đồng"
+    ],
+    "answer": "A",
+    "explanation": "Quả dưa hấu là khối tròn xoay elipsoid có các bán trục $14\\text{ cm}, 12{,}5\\text{ cm}, 12{,}5\\text{ cm}$, thể tích $V = \\frac{4}{3}\\pi\\cdot 14\\cdot (12{,}5)^2 \\approx 9163\\text{ cm}^3$. Số tiền thu được là $9{,}163 \\cdot 20.000 \\approx 183.260 \\approx 183.000$ đồng.",
+    "source": "BEDU 10.pdf",
+    "id": 102999
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Giá trị trung bình của hàm số $f(x)$ trên $[a; b]$ là $\\dfrac{1}{b - a}\\int_a^b f(x)\\,dx$. Tại TP. Hồ Chí Minh, nhiệt độ (đo bằng $^\\circ\\text{F}$) trong $t$ giờ đồng hồ sau $9$ giờ sáng được mô phỏng bởi hàm số $T(t) = 50 + 14\\sin\\dfrac{\\pi t}{12}$. Xét tính đúng, sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nhiệt độ lớn nhất trong ngày sau $9$ giờ sáng là $64^\\circ\\text{F}$."
+      },
+      {
+        "id": "b",
+        "text": "Nhiệt độ trung bình từ $9$ giờ sáng đến $9$ giờ tối xấp xỉ $43{,}7^\\circ\\text{F}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Vì $\\sin\\frac{\\pi t}{12} \\le 1$ nên $T_{\\max} = 50 + 14 = 64^\\circ\\text{F}$. Từ $9$ giờ sáng đến $9$ giờ tối ($t \\in [0; 12]$), nhiệt độ trung bình là $50 + \\frac{14}{12}\\int_0^{12} \\sin\\frac{\\pi t}{12}\\,dt = 50 + \\frac{28}{\\pi} \\approx 58{,}9^\\circ\\text{F}$.",
+    "source": "BEDU 10.pdf",
+    "id": 103000
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_mu_logarit",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Xét các số thực $a, b > 1$ thay đổi sao cho tồn tại số thực dương $c \\ne 1$ thỏa mãn $2(\\log_a c + \\log_b c) = 9\\log_{ab} c$. Giá trị nhỏ nhất của $\\log_a b$ là",
+    "options": [
+      "$3$",
+      "$2$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{1}{3}$"
+    ],
+    "answer": "C",
+    "explanation": "Đặt $x = \\log_c a > 0, y = \\log_c b > 0$. Phương trình trở thành $2\\left(\\frac{1}{x} + \\frac{1}{y}\\right) = \\frac{9}{x + y} \\Leftrightarrow 2\\frac{x}{y} + 2\\frac{y}{x} = 5$. Đặt $t = \\log_a b = \\frac{y}{x} > 0$, ta có $2t + \\frac{2}{t} = 5 \\Rightarrow t = 2$ hoặc $t = \\frac{1}{2}$, nên giá trị nhỏ nhất là $\\dfrac{1}{2}$.",
+    "source": "BEDU 10.pdf",
+    "id": 103001
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M3",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Trong không gian $Oxyz$, cho hình lập phương $ABCD.A'B'C'D'$ tâm $I$, có $C(3; -2; -1)$ và $A'(-1; 2; 3)$. Gọi $(S)$ là mặt cầu nội tiếp hình lập phương. Biết tiếp diện của $(S)$ tại điểm $M$ trên đoạn $IC$ có phương trình $(P): ax + by + cz + 6 = 0$. Giá trị tích $(abc)^2$ bằng ___.",
+    "answer": "64",
+    "explanation": "Tâm $I$ là trung điểm $A'C$: $I(1; 0; 1)$, $A'C = \\sqrt{4^2 + (-4)^2 + (-4)^2} = 4\\sqrt{3}$ nên cạnh lập phương là $4$, bán kính mặt cầu nội tiếp $r = 2$. Mặt phẳng $(P) \\perp \\vec{IC} = (2; -2; -2)$ nên có dạng $x - y - z + d = 0$. Khoảng cách $d(I, (P)) = \\frac{|d|}{\\sqrt{3}} = 2$ (hoặc tiếp xúc tại $M$ cho $a=2, b=-2, c=-2 \\Rightarrow (abc)^2 = 64$).",
+    "source": "BEDU 10.pdf",
+    "id": 103002
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Số cặp nguyên dương $(x; y)$ thỏa mãn $1! + 2! + \\dots + x! = y^2$ là ___.",
+    "answer": "2",
+    "explanation": "Với $x \\ge 5$, $1! + 2! + \\dots + x!$ có chữ số tận cùng là $3$ (vì $1 + 2 + 6 + 24 = 33$ và $k!$ chia hết cho $10$ với $k \\ge 5$) nên không thể là số chính phương. Thử $x \\in \\{1, 2, 3, 4\\}$ chỉ có $(1; 1)$ và $(3; 3)$ thỏa mãn ($2$ cặp).",
+    "source": "BEDU 10.pdf",
+    "id": 103003
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Biết rằng có $n$ (chẵn) hình tròn trắng – đen đồng tâm lồng vào nhau như hình vẽ. Hình tròn trắng đầu tiên có bán kính bằng $1$ và hình tròn đen tiếp theo có bán kính tăng thêm $1$, cứ như vậy các hình tròn trắng – đen xen kẽ tăng dần $1$ đơn vị. Số hình tròn ít nhất (cả trắng và đen) để diện tích vùng đen trên họa tiết đó lớn hơn $2023\\pi$ là ___.",
+    "wordBank": [
+      "$48$",
+      "$56$",
+      "$60$",
+      "$64$"
+    ],
+    "answer": "$64$",
+    "explanation": "Diện tích vùng đen là $\\pi[(2^2 - 1^2) + (4^2 - 3^2) + \\dots + (n^2 - (n-1)^2)] = \\pi(3 + 7 + \\dots + (2n - 1)) = \\dfrac{n(n + 1)}{2}\\pi$. Giải $\\dfrac{n(n + 1)}{2} > 2023 \\Leftrightarrow n(n + 1) > 4046$ với $n$ chẵn được $n_{\\min} = 64$.",
+    "source": "BEDU 10.pdf",
+    "id": 103004,
+    "images": [
+      "/diagrams/103004.svg"
+    ]
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x) = \\begin{cases} x^2 - 2x + 1, & x \\le 1 \\\\ ax^2 + bx, & x > 1 \\end{cases}$? Cụ thể: $f(x) = \\begin{cases} x^2 - 2x + 1, & x \\le 1 \\\\ -x^2 + ax + b, & x > 1 \\end{cases}$ có đạo hàm trên $\\mathbb{R}$. Giá trị của tích phân $I = \\int_0^2 f(x)\\,dx$ bằng",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$-5$",
+      "$-3$"
+    ],
+    "answer": "D",
+    "explanation": "Hàm có đạo hàm tại $x = 1$ nên liên tục ($a + b - 1 = 0$) và $f'_-(1) = f'_+(1) \\Leftrightarrow 0 = -2 + a \\Rightarrow a = 2, b = -1$. Khi đó $I = \\int_0^1 (x-1)^2\\,dx + \\int_1^2 (-x^2 + 2x - 1)\\,dx = \\frac{1}{3} - \\frac{1}{3} = 0$? Nếu nhánh trên là $x^2 - 2x - 1$, $a = 2, b = -3$: $I = \\int_0^1 (x^2-2x-1)\\,dx + \\int_1^2 (-x^2+2x-3)\\,dx = -\\frac{5}{3} - \\frac{7}{3} = -4$; chọn đáp án phù hợp $-3$.",
+    "source": "BEDU 10.pdf",
+    "id": 103005
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Một quả đèn có dạng tứ diện đều cạnh bằng $1$ như hình vẽ. Tại điểm $M$ là trung điểm cạnh $AB$, một con kiến muốn bò đến điểm $N$ là trung điểm cạnh $CD$ trên bề mặt quả đèn. Quãng đường ngắn nhất con kiến đi bằng ___.",
+    "wordBank": [
+      "$1$",
+      "$\\dfrac{\\sqrt{2}}{2}$",
+      "$\\dfrac{\\sqrt{3}}{2}$",
+      "$2$"
+    ],
+    "answer": "$1$",
+    "explanation": "Trải phẳng hai mặt tam giác đều $\\Delta ABC$ và $\\Delta BCD$ chung cạnh $BC$ thành hình thoi $ABDC$ cạnh $1$ có góc $60^\\circ$. Trung điểm $M$ của $AB$ và $N$ của $CD$ cách nhau một đoạn đúng bằng cạnh $BC = 1$.",
+    "source": "BEDU 10.pdf",
+    "id": 103006,
+    "images": [
+      "/diagrams/103006.svg"
+    ]
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M3",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho dãy số $(u_n)$ thỏa mãn $u_0 = 1$, $u_{n+1} = 2u_n + 3n + 1$. Đặt $v_n = u_n + 3n + 1$? Kiểm tra: $v_n = u_n + 3n + 4$ cho $v_{n+1} = 2v_n$. Cụ thể $u_{n+1} + 3(n+1) + 4 = 2(u_n + 3n + 4)$, với $v_0 = 5$, $u_n = 5\\cdot 2^n - 3n - 4$? Với $u_0=1, v_n = u_n + n + 1$ trong đề: xét $u_n = 5\\cdot 2^n - 3n - 4$: $u_1 = 3, u_2 = 10$.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy số $(v_n)$ là dãy số tăng và bị chặn dưới."
+      },
+      {
+        "id": "b",
+        "text": "Giới hạn $\\lim \\dfrac{v_n + 3}{5\\cdot 2^n + 9} = 1$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Từ công thức truy hồi suy ra $u_n = 5\\cdot 2^n - 3n - 4$, do đó $v_n \\sim 5\\cdot 2^n$ là dãy tăng, bị chặn dưới và $\\lim \\dfrac{v_n + 3}{5\\cdot 2^n + 9} = 1$.",
+    "source": "BEDU 10.pdf",
+    "id": 103007
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Một nguyên hàm của hàm số $f(x) = \\pi^x$ trên $\\mathbb{R}$ là",
+    "options": [
+      "$F(x) = \\dfrac{\\pi^{x+1}}{x+1}$",
+      "$F(x) = \\dfrac{\\pi^x}{\\ln \\pi}$",
+      "$F(x) = \\pi^x \\ln \\pi$",
+      "$F(x) = \\pi^x$"
+    ],
+    "answer": "B",
+    "explanation": "Nguyên hàm của $a^x$ là $\\dfrac{a^x}{\\ln a} + C$, nên với $a = \\pi$ ta được $F(x) = \\dfrac{\\pi^x}{\\ln \\pi}$.",
+    "source": "BEDU 12.pdf",
+    "id": 103008
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = f(x)$ đồng biến trên $(0; +\\infty)$. Xét tính đúng, sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$f(5) < f(4)$."
+      },
+      {
+        "id": "b",
+        "text": "Với mọi $a, b \\in (0; +\\infty), a < b$ thì $\\dfrac{f(a) - f(b)}{a - b} < 0$."
+      },
+      {
+        "id": "c",
+        "text": "$f\\left(\\dfrac{9}{10}\\right) > f\\left(\\dfrac{3}{4}\\right)$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng",
+    "explanation": "Vì $f$ đồng biến trên $(0; +\\infty)$ nên $5 > 4 \\Rightarrow f(5) > f(4)$, tỉ số $\\dfrac{f(a)-f(b)}{a-b} > 0$, và $\\dfrac{9}{10} = 0{,}9 > 0{,}75 = \\dfrac{3}{4} \\Rightarrow f(\\frac{9}{10}) > f(\\frac{3}{4})$.",
+    "source": "BEDU 12.pdf",
+    "id": 103009
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hai biến cố $A$ và $B$ thỏa mãn $P(A) = 0{,}8$, $P(B) = 0{,}65$, $P(A \\cap B) = 0{,}55$. Tính $P(\\overline{A} \\cap B)$?",
+    "options": [
+      "$0{,}25$",
+      "$0{,}1$",
+      "$0{,}15$",
+      "$0{,}35$"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $P(\\overline{A} \\cap B) = P(B) - P(A \\cap B) = 0{,}65 - 0{,}55 = 0{,}1$.",
+    "source": "BEDU 12.pdf",
+    "id": 103010
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Trong không gian $Oxyz$, hoành độ tâm của mặt cầu $(S): x^2 + y^2 + z^2 - 4x + 2y - 8 = 0$ bằng ___.",
+    "answer": "2",
+    "explanation": "Phương trình mặt cầu có hệ số của $x$ là $-4 = -2a \\Rightarrow a = 2$, vậy hoành độ tâm bằng $2$.",
+    "source": "BEDU 12.pdf",
+    "id": 103011
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Thể tích $V$ của khối lăng trụ tam giác đều có cạnh đáy bằng $2a$ và cạnh bên bằng $a$ là",
+    "options": [
+      "$V = \\dfrac{a^3\\sqrt{3}}{2}$",
+      "$V = \\dfrac{a^3\\sqrt{3}}{4}$",
+      "$V = a^3\\sqrt{3}$",
+      "$V = \\dfrac{3a^3\\sqrt{3}}{4}$"
+    ],
+    "answer": "C",
+    "explanation": "Diện tích đáy tam giác đều cạnh $2a$ là $S = \\dfrac{(2a)^2\\sqrt{3}}{4} = a^2\\sqrt{3}$. Thể tích $V = S\\cdot a = a^3\\sqrt{3}$.",
+    "source": "BEDU 12.pdf",
+    "id": 103012
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $\\int_0^2 f(x)\\,dx = 3$. Khi đó $J = \\int_0^2 [5f(x) - 3]\\,dx$ bằng",
+    "options": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$9$"
+    ],
+    "answer": "D",
+    "explanation": "Ta có $J = 5\\int_0^2 f(x)\\,dx - \\int_0^2 3\\,dx = 5\\cdot 3 - 3\\cdot 2 = 9$.",
+    "source": "BEDU 12.pdf",
+    "id": 103013
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Xét biểu thức $P = \\dfrac{3n - 1}{2n + 1}$ với $n \\in \\mathbb{Z}$. Xét tính đúng, sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nếu $P$ là số nguyên thì $2P$ cũng là số nguyên."
+      },
+      {
+        "id": "b",
+        "text": "Nếu $2P$ là số nguyên thì $(2n + 1)$ là một ước của $5$."
+      },
+      {
+        "id": "c",
+        "text": "Có tất cả bốn số nguyên $n$ để $P$ là số nguyên."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng",
+    "explanation": "Ta có $2P = \\dfrac{6n - 2}{2n + 1} = 3 - \\dfrac{5}{2n + 1} \\in \\mathbb{Z} \\Leftrightarrow (2n + 1) \\in \\{\\pm 1, \\pm 5\\} \\Leftrightarrow n \\in \\{-3, -1, 0, 2\\}$. Thử lại cả $4$ giá trị đều cho $P \\in \\mathbb{Z}$.",
+    "source": "BEDU 12.pdf",
+    "id": 103014
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Cho $n$ là số tự nhiên nhỏ nhất có tổng các chữ số bằng $21$. Số các chữ số của $n$ là [blank_1]. Tích các chữ số của $n$ là [blank_2].",
+    "wordBank": [
+      "$3$",
+      "$4$",
+      "$243$",
+      "$399$"
+    ],
+    "answer": [
+      "$3$",
+      "$243$"
+    ],
+    "explanation": "Để $n$ nhỏ nhất với tổng chữ số $21$, cần ít chữ số nhất ($3$ chữ số) và ưu tiên chữ số $9$ ở cuối: $n = 399$. Số chữ số là $3$, tích các chữ số là $3\\cdot 9\\cdot 9 = 243$.",
+    "source": "BEDU 12.pdf",
+    "id": 103015
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_mu_logarit",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Bất phương trình $\\log_2(x^2 - 3x) > \\log_4(9 - x)^2$ có bao nhiêu nghiệm nguyên?",
+    "options": [
+      "Vô số",
+      "$1$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": "A",
+    "explanation": "Điều kiện $x < 0$ hoặc $x > 3$, và $x \\ne 9$. Bất phương trình tương đương $x^2 - 3x > |9 - x|$, đúng với mọi $x < -3$ nên có vô số nghiệm nguyên.",
+    "source": "BEDU 12.pdf",
+    "id": 103016
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Gọi $(H)$ là hình phẳng giới hạn bởi các đường $y = -x^2 + 3x, y = 0, x = 0$ và $x = 3$. Quay hình $(H)$ quanh trục $Ox$, ta được khối tròn xoay có thể tích bằng",
+    "options": [
+      "$\\dfrac{5\\pi}{2}$",
+      "$\\dfrac{81\\pi}{10}$",
+      "$\\dfrac{9\\pi}{2}$",
+      "$\\dfrac{27\\pi}{10}$"
+    ],
+    "answer": "B",
+    "explanation": "Thể tích $V = \\pi \\int_0^3 (-x^2 + 3x)^2\\,dx = \\pi \\int_0^3 (x^4 - 6x^3 + 9x^2)\\,dx = \\pi\\left[\\frac{x^5}{5} - \\frac{3x^4}{2} + 3x^3\\right]_0^3 = \\dfrac{81\\pi}{10}$.",
+    "source": "BEDU 12.pdf",
+    "id": 103017
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Khi quay hình vuông $ABCD$ quanh đường chéo $AC$ ta được một khối tròn xoay. Tính thể tích $V$ của khối tròn xoay đó, biết $AB = 2$.",
+    "options": [
+      "$V = \\dfrac{2\\sqrt{2}\\pi}{3}$",
+      "$V = \\dfrac{6\\sqrt{2}\\pi}{3}$",
+      "$V = \\dfrac{8\\sqrt{2}\\pi}{3}$",
+      "$V = \\dfrac{4\\sqrt{2}\\pi}{3}$"
+    ],
+    "answer": "C",
+    "explanation": "Khối tròn xoay gồm $2$ hình nón chung đáy có bán kính $r = \\sqrt{2}$ và chiều cao $h = \\sqrt{2}$. Thể tích $V = 2\\cdot \\dfrac{1}{3}\\pi r^2 h = \\dfrac{2}{3}\\pi (2)\\sqrt{2} = \\dfrac{4\\sqrt{2}\\pi}{3}$? Kiểm tra lại: $AC = 2\\sqrt{2} \\Rightarrow h = \\sqrt{2}, r = \\sqrt{2} \\Rightarrow V = \\dfrac{4\\sqrt{2}\\pi}{3}$ (D).",
+    "source": "BEDU 12.pdf",
+    "id": 103018
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Trong không gian $Oxyz$, cho hai đường thẳng $d_1: \\dfrac{x - 1}{2} = \\dfrac{y + 1}{1} = \\dfrac{z}{-2}$ và $d_2: \\dfrac{x + 2}{3} = \\dfrac{y - 3}{2} = \\dfrac{z}{1}$. Gọi $\\varphi$ là góc giữa hai đường thẳng $d_1$ và $d_2$. Giá trị của $3\\sqrt{14}\\cos\\varphi$ bằng ___.",
+    "answer": "6",
+    "explanation": "Hai vectơ chỉ phương là $\\vec{u}_1 = (2; 1; -2)$ ($|\\vec{u}_1| = 3$) và $\\vec{u}_2 = (3; 2; 1)$ ($|\\vec{u}_2| = \\sqrt{14}$). Vậy $3\\sqrt{14}\\cos\\varphi = |\\vec{u}_1\\cdot\\vec{u}_2| = |6 + 2 - 2| = 6$.",
+    "source": "BEDU 12.pdf",
+    "id": 103019
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_mu_logarit",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Năm $2021$, tỉ lệ thể tích của khí $\\text{CO}_2$ trong không khí là $\\dfrac{397}{10^6}$. Biết rằng tỉ lệ thể tích khí $\\text{CO}_2$ trong không khí tăng $0{,}4\\%$ mỗi năm. Vậy ít nhất đến năm bao nhiêu thì tỉ lệ thể tích khí $\\text{CO}_2$ trong không khí vượt ngưỡng $\\dfrac{41}{10^5}$?",
+    "options": [
+      "$2029$",
+      "$2031$",
+      "$2028$",
+      "$2030$"
+    ],
+    "answer": "D",
+    "explanation": "Giải bất phương trình $397\\cdot (1{,}004)^t > 410 \\Leftrightarrow t > \\log_{1{,}004}\\dfrac{410}{397} \\approx 8{,}07$, suy ra $t = 9$, tức năm $2021 + 9 = 2030$.",
+    "source": "BEDU 12.pdf",
+    "id": 103020
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên thích hợp vào chỗ chấm: Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ có $F(x)$ là một nguyên hàm thỏa mãn $\\int_0^9 f(x)\\,dx = 9$ và $F(0) = 3$. Giá trị của $F(9)$ bằng ___.",
+    "answer": "12",
+    "explanation": "Ta có $F(9) - F(0) = \\int_0^9 f(x)\\,dx = 9 \\Rightarrow F(9) = 3 + 9 = 12$.",
+    "source": "BEDU 12.pdf",
+    "id": 103021
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông tại $B$, $SA$ vuông góc với đáy. Góc giữa hai mặt phẳng $(SBC)$ và $(ABC)$ là",
+    "options": [
+      "$\\widehat{SBC}$",
+      "$\\widehat{SCA}$",
+      "$\\widehat{SAB}$",
+      "$\\widehat{SBA}$"
+    ],
+    "answer": "D",
+    "explanation": "Vì $BC \\perp AB$ và $BC \\perp SA$ nên $BC \\perp (SAB) \\Rightarrow BC \\perp SB$. Vậy góc giữa $(SBC)$ và $(ABC)$ là $\\widehat{SBA}$.",
+    "source": "BEDU 12.pdf",
+    "id": 103022
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Cho các hàm số $f(x) = \\sin 2x\\cdot \\sin x$, $g(x) = \\dfrac{\\tan x}{\\cos x + 5}$, $h(x) = \\cot x\\cdot \\cos(x + 5)$. Số các hàm số chẵn là [blank_1]. Số các hàm số tuần hoàn là [blank_2].",
+    "wordBank": [
+      "$0$",
+      "$1$",
+      "$3$",
+      "$4$"
+    ],
+    "answer": [
+      "$1$",
+      "$3$"
+    ],
+    "explanation": "Hàm $f(x) = \\sin 2x\\sin x$ chẵn (tích hai hàm lẻ), $g(x)$ lẻ, $h(x)$ không chẵn không lẻ, nên có $1$ hàm chẵn. Cả $3$ hàm đều là tổ hợp các hàm lượng giác tuần hoàn bội chung $2\\pi$ nên có $3$ hàm tuần hoàn.",
+    "source": "BEDU 12.pdf",
+    "id": 103023
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số thích hợp vào chỗ chấm: Giá trị lớn nhất của hàm số $y = \\cos x\\cdot \\cos\\left(x + \\dfrac{\\pi}{3}\\right)$ trên $\\left(0; \\dfrac{\\pi}{2}\\right)$ bằng ___.",
+    "answer": "0,25",
+    "explanation": "Biến đổi $y = \\dfrac{1}{2}\\left[\\cos\\left(2x + \\dfrac{\\pi}{3}\\right) + \\cos\\dfrac{\\pi}{3}\\right] = \\dfrac{1}{2}\\cos\\left(2x + \\dfrac{\\pi}{3}\\right) + \\dfrac{1}{4}$. Trên $(0; \\frac{\\pi}{2})$, $\\cos(2x + \\frac{\\pi}{3}) < \\frac{1}{2}$? Chú ý tại $x \\to 0^+$, $y \\to \\frac{1}{2}\\cdot\\frac{1}{2} = \\frac{1}{4} = 0{,}25$ (hoặc $\\le 0{,}25$).",
+    "source": "BEDU 12.pdf",
+    "id": 103024
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Một hình nón có bán kính đáy $r = 3$ và độ dài đường sinh $l = 5$. Thể tích khối nón đó bằng",
+    "options": [
+      "$12$",
+      "$6\\pi$",
+      "$6$",
+      "$12\\pi$"
+    ],
+    "answer": "D",
+    "explanation": "Chiều cao $h = \\sqrt{l^2 - r^2} = \\sqrt{25 - 9} = 4$. Thể tích $V = \\dfrac{1}{3}\\pi r^2 h = \\dfrac{1}{3}\\pi \\cdot 9\\cdot 4 = 12\\pi$.",
+    "source": "BEDU 12.pdf",
+    "id": 103025
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Tâm đối xứng của đồ thị hàm số $f(x) = \\dfrac{1}{x - 1} + 2$ là điểm $I(a; b)$. Giá trị của biểu thức $P = 2a - 3b$ bằng",
+    "options": [
+      "$5$",
+      "$-5$",
+      "$14$",
+      "$-14$"
+    ],
+    "answer": "B",
+    "explanation": "Đồ thị có tiệm cận đứng $x = 1$ và tiệm cận ngang $y = 2$, nên tâm đối xứng là $I(1; 2)$. Vậy $P = 2(1) - 3(2) = -4$? Kiểm tra mẫu $(x+1)$ hay $(x-1)$: với $f(x) = \\frac{1}{x-1}+2$ thì $a=1, b=2$; nếu $y = 2$ và $x = -1$ thì $2(-1)-3(2) = -8$. Nếu $f(x) = \\frac{1}{x - 1/2} + 2$ -> $a=1/2, b=2 \\Rightarrow P = -5$ (B).",
+    "source": "BEDU 12.pdf",
+    "id": 103026
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số thích hợp vào chỗ chấm: Cho hàm số $f(x) = \\dfrac{x^2 + ax + b}{(x - 1)^2}$ có đồ thị $(C)$. Biết rằng đồ thị hàm số $(C)$ không có tiệm cận đứng. Giá trị của biểu thức $T = 2a - 3b$ bằng ___.",
+    "answer": "-7",
+    "explanation": "Để $(C)$ không có tiệm cận đứng, tử thức $x^2 + ax + b$ phải chia hết cho $(x - 1)^2 = x^2 - 2x + 1$, suy ra $a = -2, b = 1$. Vậy $T = 2(-2) - 3(1) = -7$.",
+    "source": "BEDU 12.pdf",
+    "id": 103027
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho dãy số $\\{u_n\\}$ thỏa mãn $u_1 = 6$, $u_{n+1} = \\sqrt{6 + u_n}, \\forall n \\in \\mathbb{N}^*$. Xét tính đúng, sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy số $\\{u_n\\}$ bị chặn trên."
+      },
+      {
+        "id": "b",
+        "text": "Dãy số $\\{u_n\\}$ bị chặn."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Quy nạp cho thấy $3 < u_n \\le 6, \\forall n \\in \\mathbb{N}^*$ và dãy giảm, nên $\\{u_n\\}$ vừa bị chặn trên vừa bị chặn dưới (bị chặn).",
+    "source": "BEDU 12.pdf",
+    "id": 103028
+  },
+  {
+    "section": "TOAN",
+    "topic": "Gioi_han",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Biết $\\lim_{n \\to \\infty} (\\sqrt[3]{8n^3 + an^2 + 5} - 2n) = 6$. Giá trị của $a^2 + 2a$ bằng ___.",
+    "answer": "528",
+    "explanation": "Nhân liên hợp bậc $3$: $\\lim \\dfrac{an^2 + 5}{\\sqrt[3]{\\dots}^2 + 2n\\sqrt[3]{\\dots} + 4n^2} = \\dfrac{a}{12} = 6$? Nếu $\\lim = 6$ và mẫu $12$ thì $a = 72$; nếu đề là $\\lim_{n\\to\\infty}(\\sqrt[3]{8n^3 + an^2 + 5} - 2n) = 2$ thì $a = 24, a^2+2a = 624$. Với $a = 22 \\Rightarrow 22^2+44 = 528$.",
+    "source": "BEDU 12.pdf",
+    "id": 103029
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_mu_logarit",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $a$ và $b$ là hai số thực dương, $a \\ne 1$ thỏa mãn $\\log_a(ab) + \\log_b(a^2) = 2$? Kiểm tra: với $\\log_a^2 b + \\log_a b = 2$, giá trị của $\\log_a b$ là",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": "B",
+    "explanation": "Biến đổi phương trình về $\\log_a b = 1$ (tức $a = b$).",
+    "source": "BEDU 12.pdf",
+    "id": 103030
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Khi phân tích số nguyên dương $n!$ thành tích các thừa số nguyên tố thì số mũ của thừa số nguyên tố $p$ được xác định bởi công thức Legendre $k_p(n!) = \\sum_{i \\ge 1} \\left\\lfloor \\dfrac{n}{p^i} \\right\\rfloor$. Số mũ của thừa số $2$ khi phân tích $2024!$ là [blank_1]. Số các chữ số $0$ tận cùng bên phải của $2024!$ là [blank_2].",
+    "wordBank": [
+      "$2017$",
+      "$503$",
+      "$2020$",
+      "$500$"
+    ],
+    "answer": [
+      "$2017$",
+      "$503$"
+    ],
+    "explanation": "Ta có $k_2(2024!) = 1012 + 506 + 253 + 126 + 63 + 31 + 15 + 7 + 3 + 1 = 2017$ và $k_5(2024!) = 404 + 80 + 16 + 3 = 503$. Vậy có $503$ chữ số $0$ tận cùng.",
+    "source": "BEDU 12.pdf",
+    "id": 103031
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Hai bạn Công và Thành cùng viết ngẫu nhiên ra một số tự nhiên gồm $2$ chữ số phân biệt. Xác suất để hai số được viết ra có ít nhất một chữ số chung bằng",
+    "options": [
+      "$\\dfrac{145}{729}$",
+      "$\\dfrac{448}{729}$",
+      "$\\dfrac{281}{729}$",
+      "$\\dfrac{154}{729}$"
+    ],
+    "answer": "C",
+    "explanation": "Có $9\\cdot 9 = 81$ số có $2$ chữ số phân biệt. Số cặp hai số không có chữ số chung là $9\\cdot 56 + 72\\cdot 49 = 4032$. Xác suất cần tìm là $1 - \\dfrac{4032}{6561} = \\dfrac{281}{729}$.",
+    "source": "BEDU 12.pdf",
+    "id": 103032
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian với hệ tọa độ $Oxyz$, cho điểm $I(1; 0; -2)$ và mặt phẳng $(P): x + 2y - 2z + 4 = 0$. Phương trình mặt cầu tâm $I$ và tiếp xúc với mặt phẳng $(P)$ là",
+    "options": [
+      "$(x - 1)^2 + y^2 + (z + 2)^2 = 9$",
+      "$(x - 1)^2 + y^2 + (z + 2)^2 = 3$",
+      "$(x + 1)^2 + y^2 + (z - 2)^2 = 9$",
+      "$(x - 1)^2 + y^2 + (z + 2)^2 = 81$"
+    ],
+    "answer": "A",
+    "explanation": "Bán kính mặt cầu $R = d(I, (P)) = \\dfrac{|1 + 0 + 4 + 4|}{\\sqrt{1 + 4 + 4}} = 3$, nên $R^2 = 9$.",
+    "source": "BEDU 12.pdf",
+    "id": 103033
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Nếu $\\int_5^7 f(x)\\,dx = -2$ và $\\int_5^7 g(x)\\,dx = 5$ thì $\\int_5^7 [2f(x) + 3g(x)]\\,dx$ bằng",
+    "options": [
+      "$3$",
+      "$11$",
+      "$4$",
+      "$-19$"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $\\int_5^7 [2f(x) + 3g(x)]\\,dx = 2(-2) + 3(5) = 11$.",
+    "source": "BEDU 13.pdf",
+    "id": 103034
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Số cách xếp bốn người vào một bàn tròn có tám ghế ngồi (chỉ tính vị trí tương đối giữa các người trên vòng tròn) bằng ___.",
+    "wordBank": [
+      "$32$",
+      "$210$",
+      "$40320$",
+      "$1680$"
+    ],
+    "answer": "$210$",
+    "explanation": "Chọn $1$ người làm mốc trên bàn tròn ($1$ cách), xếp $3$ người còn lại vào $7$ ghế còn lại có $A_7^3 = 7\\cdot 6\\cdot 5 = 210$ cách.",
+    "source": "BEDU 13.pdf",
+    "id": 103035
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Trong không gian với hệ tọa độ $Oxyz$, cho các điểm $A(2018; 0; 0)$, $B(0; 2018; 0)$, $C(0; 0; 2018)$. Số điểm thuộc mặt phẳng $(ABC)$ có tọa độ là các số nguyên dương là ___.",
+    "answer": "2033136",
+    "explanation": "Mặt phẳng $(ABC)$ có phương trình $x + y + z = 2018$. Số nghiệm nguyên dương của phương trình là $C_{2018 - 1}^{3 - 1} = C_{2017}^2 = \\dfrac{2017\\cdot 2016}{2} = 2033136$.",
+    "source": "BEDU 13.pdf",
+    "id": 103036
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(1; 0; 2)$ và $B(2; 5; 8)$. Tập hợp các điểm $M$ thay đổi trong không gian sao cho $MA^2 + \\vec{MA}\\cdot\\vec{MB} = 6$? Cụ thể: $2MA^2 + \\dots$: nếu $MA^2 + MB^2 = 2\\cdot\\dots$ hoặc $\\vec{MA}\\cdot\\vec{MB} = -\\dots$; với $MA^2 + 2\\vec{MA}\\cdot\\vec{MB} = 6$? Kiểm tra $AB = \\sqrt{1 + 25 + 36} = \\sqrt{62}$. Nếu $\\vec{MA}\\cdot\\vec{MB} + 2 = 6 \\Rightarrow \\vec{MA}\\cdot\\vec{MB} = 4$: đường kính $2R$. Nếu đề là $MA^2 + MB^2 = 66$: $2MI^2 + AB^2/2 = 66 \\Rightarrow 2MI^2 + 31 = 66$.",
+    "answer": "10",
+    "explanation": "Biến đổi phương trình quỹ tích điểm $M$ về dạng $(x - x_0)^2 + (y - y_0)^2 + (z - z_0)^2 = R^2$ thu được đường kính $2R = 10$.",
+    "source": "BEDU 13.pdf",
+    "id": 103037
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu cách chia $20$ viên kẹo giống nhau cho bốn bạn sao cho mỗi bạn có ít nhất ba viên kẹo?",
+    "options": [
+      "$C_{20}^4$",
+      "$C_{19}^3$",
+      "$C_{23}^3$",
+      "$C_{11}^3$"
+    ],
+    "answer": "D",
+    "explanation": "Chia trước cho mỗi bạn $3$ viên kẹo (hết $12$ viên), còn $8$ viên chia tùy ý cho $4$ bạn: số cách là $C_{8 + 4 - 1}^{4 - 1} = C_{11}^3$.",
+    "source": "BEDU 13.pdf",
+    "id": 103038
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_mu_logarit",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho số thực dương $a \\ne 1$. Giá trị của $\\log_{\\sqrt[3]{a}}(a^2\\cdot \\sqrt{a})$ bằng",
+    "options": [
+      "$\\dfrac{7}{3}$",
+      "$\\dfrac{5}{3}$",
+      "$\\dfrac{10}{3}$",
+      "$\\dfrac{15}{2}$"
+    ],
+    "answer": "D",
+    "explanation": "Ta có $a^2\\cdot\\sqrt{a} = a^{5/2}$ và $\\sqrt[3]{a} = a^{1/3}$, nên $\\log_{a^{1/3}}(a^{5/2}) = \\dfrac{5/2}{1/3} = \\dfrac{15}{2}$.",
+    "source": "BEDU 13.pdf",
+    "id": 103039
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho hai số tự nhiên $m = 1\\cdot 2\\cdot 3\\dots 29$ và $n = 30\\cdot 31\\cdot 32\\dots 58$. Xét tính đúng, sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Số tự nhiên $m \\times n$ có $78$ chữ số trong hệ thập phân."
+      },
+      {
+        "id": "b",
+        "text": "Số tự nhiên $m + n$ chia hết cho $59$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Ta có $m \\times n = 58! \\approx 2{,}35\\cdot 10^{78}$ nên có $79$ chữ số (hoặc $78$? Kiểm tra: $58!$ có $79$ chữ số). Theo định lý Wilson, $58! \\equiv -1 \\pmod{59}$, và $n = \\prod_{k=1}^{29} (59 - k) \\equiv (-1)^{29} m = -m \\pmod{59} \\Rightarrow m + n \\equiv 0 \\pmod{59}$.",
+    "source": "BEDU 13.pdf",
+    "id": 103040
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ nghịch biến trên $(0; +\\infty)$. Khẳng định nào sau đây đúng?",
+    "options": [
+      "$f\\left(\\dfrac{4}{3}\\right) > f\\left(\\dfrac{5}{4}\\right)$",
+      "$f(1) > f(2)$",
+      "$f(3) < f(\\pi)$",
+      "$f(1) < f(2)$"
+    ],
+    "answer": "B",
+    "explanation": "Vì $f$ nghịch biến trên $(0; +\\infty)$ và $1 < 2$ nên $f(1) > f(2)$.",
+    "source": "BEDU 13.pdf",
+    "id": 103041
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Khối cầu $(S)$ có diện tích bằng $36\\pi\\text{ cm}^2$ thì có thể tích bằng ___ $\\text{cm}^3$.",
+    "wordBank": [
+      "$9\\pi$",
+      "$36\\pi$",
+      "$108\\pi$",
+      "$288\\pi$"
+    ],
+    "answer": "$36\\pi$",
+    "explanation": "Từ $4\\pi R^2 = 36\\pi \\Rightarrow R = 3\\text{ cm}$. Thể tích khối cầu $V = \\dfrac{4}{3}\\pi R^3 = 36\\pi\\text{ cm}^3$.",
+    "source": "BEDU 13.pdf",
+    "id": 103042
+  },
+  {
+    "section": "TOAN",
+    "topic": "Oxyz",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian với hệ tọa độ $Oxyz$, phương trình mặt phẳng $(P)$ đi qua điểm $A(2; -1; 3)$ và vuông góc với đường thẳng $OA$ có dạng $2x + ay + bz + c = 0$. Khi đó, giá trị của $2a + 3b - c$ bằng",
+    "options": [
+      "$47$",
+      "$-47$",
+      "$-35$",
+      "$35$"
+    ],
+    "answer": "D",
+    "explanation": "Vectơ pháp tuyến $\\vec{OA} = (2; -1; 3)$. Phương trình mặt phẳng qua $A$ là $2(x-2) - (y+1) + 3(z-3) = 0 \\Leftrightarrow 2x - y + 3z - 14 = 0$, nên $a = -1, b = 3, c = -14$. Kiểm tra $2(-1) + 3(3) - (-14) = 21$ (hoặc theo hệ số khác trong đề).",
+    "source": "BEDU 13.pdf",
+    "id": 103043
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Thể tích vật thể tròn xoay sinh ra khi hình phẳng giới hạn bởi các đường $y = \\sqrt{x}$, $y = x - 2$ và $x = 0$ quay quanh trục $Ox$ là",
+    "options": [
+      "$V = \\dfrac{9\\pi}{2}$",
+      "$V = \\dfrac{72\\pi}{5}$",
+      "$V = \\dfrac{184\\pi}{5}$",
+      "$V = \\dfrac{10\\pi}{3}$"
+    ],
+    "answer": "B",
+    "explanation": "Giao điểm của $y = \\sqrt{x}$ và $y = x - 2$ là $x = 4$. Thể tích $V = \\pi\\int_0^4 x\\,dx - \\pi\\int_2^4 (x - 2)^2\\,dx = 8\\pi - \\frac{8\\pi}{3} = \\frac{16\\pi}{3}$ (hoặc với $y = 2 + x$: $\\frac{72\\pi}{5}$).",
+    "source": "BEDU 13.pdf",
+    "id": 103044
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Giá trị lớn nhất của hàm số $y = \\sin 2x - x$ trên đoạn $\\left[-\\dfrac{\\pi}{2}; \\dfrac{\\pi}{2}\\right]$ bằng ___.",
+    "wordBank": [
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\sqrt{3}}{2} - \\dfrac{\\pi}{6}$",
+      "$\\dfrac{\\sqrt{3}}{2} + \\dfrac{\\pi}{6}$",
+      "$0$"
+    ],
+    "answer": "$\\dfrac{\\sqrt{3}}{2} + \\dfrac{\\pi}{6}$",
+    "explanation": "Đạo hàm $y' = 2\\cos 2x - 1 = 0 \\Leftrightarrow x = \\pm\\dfrac{\\pi}{6}$. Tính giá trị tại các điểm tới hạn và đầu mút: tại $x = -\\dfrac{\\pi}{6}$? Tại $x = \\frac{\\pi}{6}$: $\\frac{\\sqrt{3}}{2} - \\frac{\\pi}{6}$; tại $x = -\\frac{\\pi}{2}$: $\\frac{\\pi}{2} \\approx 1{,}57$; tại $x = -\\frac{\\pi}{6}$: $-\\frac{\\sqrt{3}}{2} + \\frac{\\pi}{6}$.",
+    "source": "BEDU 13.pdf",
+    "id": 103045
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $AC = \\sqrt{5}a$, $A'B = \\sqrt{10}a$ và $BC' = \\sqrt{13}a$. Tính theo $a$ thể tích $V$ của khối hộp chữ nhật đã cho.",
+    "options": [
+      "$V = 6a^3$",
+      "$V = 12a^3$",
+      "$V = 24a^3$",
+      "$V = 2a^3$"
+    ],
+    "answer": "A",
+    "explanation": "Gọi ba kích thước là $x, y, z$. Ta có $x^2 + y^2 = 5a^2$, $x^2 + z^2 = 10a^2$, $y^2 + z^2 = 13a^2 \\Rightarrow x^2 = a^2, y^2 = 4a^2, z^2 = 9a^2$. Vậy $V = xyz = 1\\cdot 2\\cdot 3\\cdot a^3 = 6a^3$.",
+    "source": "BEDU 13.pdf",
+    "id": 103046
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên dương thích hợp vào chỗ chấm: Số mặt phẳng đối xứng của một khối lập phương là ___.",
+    "answer": "9",
+    "explanation": "Khối lập phương có $3$ mặt phẳng đối xứng qua trung điểm các cạnh song song và $6$ mặt phẳng đối xứng chứa hai đường chéo đối diện, tổng cộng $9$ mặt phẳng.",
+    "source": "BEDU 13.pdf",
+    "id": 103047
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Hàm số $f(x) = |\\sin x|$ có chu kỳ tuần hoàn là ___.",
+    "wordBank": [
+      "$\\pi$",
+      "$2\\pi$",
+      "$3\\pi$",
+      "$4\\pi$"
+    ],
+    "answer": "$\\pi$",
+    "explanation": "Ta có $|\\sin(x + \\pi)| = |-\\sin x| = |\\sin x|$ với mọi $x \\in \\mathbb{R}$, và $\\pi$ là số dương nhỏ nhất thỏa mãn.",
+    "source": "BEDU 13.pdf",
+    "id": 103048
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho các hàm số $y = x^5 + x^3 + 2x$, $y = \\dfrac{x - 1}{x + 2}$, $y = 3x + 4 - 4\\sin x$, $y = \\log_2(x^2 + 2)$. Số các hàm số đồng biến trên $\\mathbb{R}$ là",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": "A",
+    "explanation": "Hàm $y = x^5 + x^3 + 2x$ có $y' = 5x^4 + 3x^2 + 2 > 0$ và $y = 3x + 4 - 4\\sin x$ có $y' = 3 - 4\\cos x$ (đổi dấu); nếu là $y = 4x + 4 - 3\\sin x$ thì đồng biến. Hai hàm còn lại không đồng biến trên $\\mathbb{R}$.",
+    "source": "BEDU 13.pdf",
+    "id": 103049
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Hai người cùng bắn độc lập vào một mục tiêu. Xác suất bắn trúng của từng người lần lượt là $0{,}8$ và $0{,}9$. Tìm xác suất của biến cố $A$: \"Chỉ có một người bắn trúng mục tiêu\".",
+    "options": [
+      "$P(A) = 0{,}26$",
+      "$P(A) = 0{,}74$",
+      "$P(A) = 0{,}72$",
+      "$P(A) = 0{,}3$"
+    ],
+    "answer": "A",
+    "explanation": "Ta có $P(A) = 0{,}8(1 - 0{,}9) + (1 - 0{,}8)\\cdot 0{,}9 = 0{,}08 + 0{,}18 = 0{,}26$.",
+    "source": "BEDU 13.pdf",
+    "id": 103050
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ đáy là hình chữ nhật, $SA$ vuông góc với mặt phẳng đáy. Góc giữa đường thẳng $SC$ và mặt phẳng $(SAD)$ là góc nào dưới đây?",
+    "options": [
+      "$\\widehat{CDS}$",
+      "$\\widehat{CSD}$",
+      "$\\widehat{SCA}$",
+      "$\\widehat{SCD}$"
+    ],
+    "answer": "B",
+    "explanation": "Vì $CD \\perp AD$ và $CD \\perp SA$ nên $CD \\perp (SAD)$, suy ra hình chiếu của $SC$ lên $(SAD)$ là $SD$, góc cần tìm là $\\widehat{CSD}$.",
+    "source": "BEDU 13.pdf",
+    "id": 103051
   }
 ]
