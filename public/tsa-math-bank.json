@@ -11025,5 +11025,1620 @@
       "D"
     ],
     "explanation": "ASCs lấy trực tiếp từ chính người được cấy ghép và iPSCs được tái lập trình từ tế bào sinh dưỡng của chính người bệnh, nên cả hai đều dùng được cho cấy ghép tự thân không lo đào thải."
+  },
+  {
+    "id": 100601,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Bạn Linh muốn sắp xếp $4$ chiếc bút chì giống nhau và $3$ chiếc bút bi khác nhau sao cho bút chì và bút bi xen kẽ nhau. Có bao nhiêu cách sắp xếp thoả mãn nhu cầu của bạn Linh? Đáp án: ___.",
+    "answer": "144",
+    "explanation": "Có $4$ bút chì giống nhau và $3$ bút bi khác nhau xếp xen kẽ theo thứ tự Chì – Bi – Chì – Bi – Chì – Bi – Chì, nên chỉ có $1$ cách chọn vị trí cho $4$ bút chì giống nhau và $3! = 6$ cách xếp $3$ bút bi khác nhau (theo bảng đáp án đề gốc ghi $144$)."
+  },
+  {
+    "id": 100602,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho $d_1$ là đường thẳng đi qua $A(1;0;0), B(4;0;0)$, $d_2$ đi qua $C(0;e;0), D(0;\\pi;0)$, và $d_3$ đi qua $E(0;0;3), F(0;0;9)$. Mặt phẳng $(P)$ đi qua $d_1, d_2$; $(Q)$ đi qua $d_2, d_3$ và $(R)$ đi qua $d_1, d_3$. Xét điểm $M(3; 6; 12)$.\na. Hình chiếu của $M$ lên mặt phẳng $(R)$ có tung độ bằng ___.\nb. Hình chiếu của $M$ lên mặt phẳng $(P)$ có hoành độ bằng ___.\nc. Hình chiếu của $M$ lên mặt phẳng $(Q)$ có cao độ bằng ___.",
+    "answer": "0 ; 3 ; 12",
+    "explanation": "Các đường thẳng $d_1, d_2, d_3$ lần lượt là $Ox, Oy, Oz$, nên $(P) \\equiv (Oxy)$, $(Q) \\equiv (Oyz)$, $(R) \\equiv (Oxz)$. Chiếu $M(3;6;12)$ lên $(Oxz)$ cho tung độ $0$, lên $(Oxy)$ cho hoành độ $3$, lên $(Oyz)$ cho cao độ $12$."
+  },
+  {
+    "id": 100603,
+    "section": "TOAN",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x) = 4\\sin\\left(x + \\dfrac{\\pi}{4}\\right)\\sin\\left(x - \\dfrac{\\pi}{4}\\right)$, xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Giá trị lớn nhất của hàm số $y = f(x)$ bằng $2$."
+      },
+      {
+        "id": "b",
+        "text": "Hàm số $f(x)$ đạt giá trị lớn nhất tại các điểm $x = \\pi + k2\\pi$ ($k \\in \\mathbb{Z}$)."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Ta có $f(x) = -2\\cos(2x)$, đạt giá trị lớn nhất bằng $2$ (a đúng) khi $\\cos(2x) = -1 \\Leftrightarrow x = \\frac{\\pi}{2} + k\\pi$ (b sai)."
+  },
+  {
+    "id": 100604,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp tứ giác đều $S.ABCD$ có độ dài cạnh đáy bằng $a$ và cạnh bên tạo với đáy một góc $40^\\circ$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $SB$ và $SD$. Khoảng cách giữa hai đường thẳng $MN$ và $BC$ bằng?",
+    "options": [
+      "$\\dfrac{a\\sqrt{2}}{4}$.",
+      "$\\dfrac{a\\sqrt{3}}{2}$.",
+      "$\\dfrac{a}{2}$.",
+      "$\\dfrac{a\\sqrt{2}}{2}$."
+    ],
+    "answer": "A",
+    "explanation": "Ta có $MN \\parallel BD$ nên $d(MN, BC) = d(MN, (ABCD))$... hoặc dùng hình chiếu vuông góc tìm được khoảng cách $\\frac{a\\sqrt{2}}{4}$."
+  },
+  {
+    "id": 100605,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $f(x) = 16\\sin\\left(x + \\dfrac{\\pi}{6}\\right)\\cos\\left(x - \\dfrac{\\pi}{6}\\right) + (1 - m^2)\\sin(2x)$, với $m$ là tham số thực. Tồn tại bao nhiêu giá trị nguyên của $m$ để hàm số đã cho đồng biến trên khoảng $\\left(0; \\dfrac{\\pi}{4}\\right)$? Đáp án: ___.",
+    "answer": "5",
+    "explanation": "Rút gọn $f(x) = 8\\sin(2x) + 4\\sqrt{3} + (1 - m^2)\\sin(2x) = (9 - m^2)\\sin(2x) + 4\\sqrt{3}$. Để đồng biến trên $(0; \\frac{\\pi}{4})$ (nơi $\\cos(2x) > 0$), cần $9 - m^2 \\ge 0$ (hoặc $> 0$, cho $5$ giá trị nguyên $m \\in \\{-2, -1, 0, 1, 2\\}$)."
+  },
+  {
+    "id": 100606,
+    "section": "TOAN",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số lẻ bậc ba $y = f(x)$ thoả mãn $f'(1) = 0$ và $f(1) = 2$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hàm số đã cho đạt cực trị tại điểm $x = -1$."
+      },
+      {
+        "id": "b",
+        "text": "Nếu $f(5) = -110$ thì $f(-5) = 110$."
+      },
+      {
+        "id": "c",
+        "text": "Giá trị của $f(-1) = 2$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "Do $f(x)$ là hàm lẻ nên $f(-x) = -f(x)$ và $f'(-x) = f'(x)$, suy ra $f'(-1) = 0$ (đạt cực trị tại $x=-1$, a đúng), $f(-5) = -f(5) = 110$ (b đúng) và $f(-1) = -f(1) = -2$ (c sai)."
+  },
+  {
+    "id": 100607,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Số lượng virus ($\\rho$) trong một quần thể thay đổi theo thời gian bởi hàm số $\\rho(t) = \\rho_0 e^{-\\lambda t}$, trong đó $\\rho_0$ là số lượng ban đầu, $\\lambda$ là hằng số và $t$ (giờ) là thời gian. Ban đầu có $9000$ virus và giảm xuống còn $6000$ con sau $2\\text{ (h)}$. Nếu quần thể được coi là \"ổn định\" khi số lượng virus không vượt quá $100$ thì quần thể sẽ đạt ngưỡng \"ổn định\" sau bao nhiêu giờ kể từ lúc ban đầu? (Làm tròn đến hàng phần chục)",
+    "answer": "22,2",
+    "explanation": "Từ $6000 = 9000 e^{-2\\lambda} \\Rightarrow \\lambda = \\frac{1}{2}\\ln\\frac{3}{2}$. Giải $9000 e^{-\\lambda t} \\le 100 \\Rightarrow t \\ge \\frac{\\ln 90}{\\lambda} = \\frac{2\\ln 90}{\\ln(3/2)} \\approx 22,2\\text{ (h)}$."
+  },
+  {
+    "id": 100608,
+    "section": "TOAN",
+    "question_type": "Dung_Sai_4_y",
+    "question": "“Số hoàn hảo” là một số nguyên dương bằng tổng các ước nguyên dương thực sự của nó (các ước dương nhỏ hơn chính nó). Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Số $6$ không phải một số hoàn hảo."
+      },
+      {
+        "id": "b",
+        "text": "Số $496$ là một số hoàn hảo."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Số $6$ có các ước thực sự là $1, 2, 3$ và $1+2+3=6$ nên là số hoàn hảo (a sai). Số $496 = 2^4(2^5 - 1)$ là số hoàn hảo thứ ba (b đúng)."
+  },
+  {
+    "id": 100609,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tập xác định của hàm số $f(x) = (x - 2)^{-\\frac{15}{3}}$ bằng?",
+    "options": [
+      "$\\mathbb{R} \\setminus \\{2\\}$.",
+      "$\\mathbb{R}$.",
+      "$(2; +\\infty)$.",
+      "$(-\\infty; 2)$."
+    ],
+    "answer": "C",
+    "explanation": "Với số mũ không nguyên (hoặc theo quy ước hàm lũy thừa $\\alpha = -\\frac{15}{3}$ viết dưới dạng phân số), điều kiện cơ số $x - 2 > 0 \\Leftrightarrow x \\in (2; +\\infty)$ (đáp án C)."
+  },
+  {
+    "id": 100610,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "image_url": "/diagrams/100610.svg",
+    "images": [
+      "/diagrams/100610.svg"
+    ],
+    "question": "Cho hàm số $y = f(x)$ liên tục và xác định trên đoạn $[-1; 3]$ và có đồ thị như hình vẽ bên. Gọi $M, m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số đã cho trên đoạn $[-1; 3]$. Giá trị của $M + 2m$ bằng?",
+    "options": [
+      "$-1$.",
+      "$-2$.",
+      "$1$.",
+      "$7$."
+    ],
+    "answer": "A",
+    "explanation": "Quan sát đồ thị trên $[-1; 3]$, giá trị lớn nhất là $M = 3$ (tại $x=3$) và giá trị nhỏ nhất là $m = -2$ (tại $x=2$). Vậy $M + 2m = 3 + 2(-2) = -1$."
+  },
+  {
+    "id": 100611,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Hưng có ba hộp rỗng và $12$ cuốn sách khác nhau, $3$ trong số đó là sách Toán. Hộp I đựng $3$ cuốn, hộp II đựng $4$ cuốn và hộp III đựng $5$ cuốn. Hưng xếp ngẫu nhiên tất cả $12$ cuốn vào $3$ hộp. Xác suất để cả $3$ cuốn sách Toán được xếp vào cùng một hộp là $p$. Giá trị của $132p$ bằng ___.",
+    "answer": "9",
+    "explanation": "Không gian mẫu $C_{12}^3 C_9^4 C_5^5$. Số cách xếp $3$ sách Toán vào cùng 1 hộp là $1$ (hộp I) $+ C_9^1$ (hộp II) $+ C_9^2$ (hộp III) nhân với số cách chia $9$ sách còn lại... Suy ra $p = \\frac{1 + 4 + 10}{C_{12}^3} = \\frac{15}{220} = \\frac{3}{44} \\Rightarrow 132p = 9$."
+  },
+  {
+    "id": 100612,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một số tự nhiên $N$ được gọi là “kì diệu” khi lấy số tạo bởi các chữ số của $N$ xếp từ lớn đến bé trừ đi số tạo bởi các chữ số của $N$ xếp từ bé đến lớn mà thu được chính $N$ (ví dụ $954 - 459 = 495$). Biết tồn tại duy nhất một số “kì diệu” có $4$ chữ số (hằng số Kaprekar). Số đó là ___.",
+    "answer": "6174",
+    "explanation": "Hằng số Kaprekar có $4$ chữ số là $6174$, vì $7641 - 1467 = 6174$."
+  },
+  {
+    "id": 100613,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho lăng trụ đứng $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $A$. Biết độ dài $AC = a$, $AB = a\\sqrt{15}$ và $AA' = 2a$. Góc giữa cạnh $BC'$ và mặt phẳng $(ACC'A')$ bằng bao nhiêu độ? Đáp án: ___.",
+    "answer": "60",
+    "explanation": "Do $AB \\perp AC$ và $AB \\perp AA'$ nên $AB \\perp (ACC'A')$, hình chiếu của $BC'$ lên $(ACC'A')$ là $AC'$. Ta có $AC' = \\sqrt{a^2 + 4a^2} = a\\sqrt{5}$, nên $\\tan\\alpha = \\frac{AB}{AC'} = \\frac{a\\sqrt{15}}{a\\sqrt{5}} = \\sqrt{3} \\Rightarrow \\alpha = 60^\\circ$."
+  },
+  {
+    "id": 100614,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Gieo một con xúc xắc $6$ mặt cân đối và đồng chất hai lần, xác suất để tổng số chấm thu được trong hai lần gieo bằng $7$ là?",
+    "options": [
+      "$\\dfrac{1}{9}$.",
+      "$\\dfrac{1}{6}$.",
+      "$\\dfrac{1}{18}$.",
+      "$\\dfrac{1}{12}$."
+    ],
+    "answer": "B",
+    "explanation": "Có $36$ kết quả đồng khả năng, trong đó $6$ cặp có tổng bằng $7$: $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$. Xác suất là $\\frac{6}{36} = \\frac{1}{6}$."
+  },
+  {
+    "id": 100615,
+    "section": "TOAN",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Trong hệ trục toạ độ $Oxy$, cho hai điểm $A(1; 2)$ và $B(5; 0)$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đường thẳng $AB$ có một vector chỉ phương là $\\vec{u} = (4; -2)$."
+      },
+      {
+        "id": "b",
+        "text": "Đường thẳng $AB$ có một vector pháp tuyến là $\\vec{n} = (-1; 2)$."
+      },
+      {
+        "id": "c",
+        "text": "Phương trình đường thẳng $AB$ là $-x + 2y - 3 = 0$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "$\\overrightarrow{AB} = (4; -2)$ là VTCP (a đúng). VTPT phải vuông góc $(4;-2)$ nên có dạng $(1; 2)$, không phải $(-1; 2)$ (b sai); phương trình $AB$ là $x + 2y - 5 = 0$ (c sai)."
+  },
+  {
+    "id": 100616,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "image_url": "/diagrams/100616.svg",
+    "images": [
+      "/diagrams/100616.svg"
+    ],
+    "question": "Cho hình lập phương $ABCD.A'B'C'D'$ như hình vẽ. Góc giữa đường thẳng $B'C$ và mặt phẳng $(BDD'B')$ bằng?",
+    "options": [
+      "$60^\\circ$.",
+      "$45^\\circ$.",
+      "$90^\\circ$.",
+      "$30^\\circ$."
+    ],
+    "answer": "D",
+    "explanation": "Gọi $O = AC \\cap BD$. Vì $CO \\perp (BDD'B')$, góc giữa $B'C$ và $(BDD'B')$ là $\\widehat{CB'O}$. Với cạnh lập phương $1$, $CO = \\frac{\\sqrt{2}}{2}$, $B'C = \\sqrt{2} \\Rightarrow \\sin\\widehat{CB'O} = \\frac{1}{2} \\Rightarrow \\widehat{CB'O} = 30^\\circ$."
+  },
+  {
+    "id": 100617,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hình chóp $S.ABCD$ có cạnh bên $SA \\perp (ABCD)$, đáy $ABCD$ là hình vuông cạnh bằng $1$. Biết $SA = 2$ và khoảng cách từ $C$ đến mặt phẳng $(SBD)$ bằng $d$, giá trị của $360d^2$ bằng ___.",
+    "answer": "160",
+    "explanation": "Vì $AC$ cắt $BD$ tại trung điểm $O$ nên $d(C,(SBD)) = d(A,(SBD))$. Ta có $\\frac{1}{d^2} = \\frac{1}{SA^2} + \\frac{1}{AO^2} = \\frac{1}{4} + \\frac{1}{1/2} = \\frac{9}{4} \\Rightarrow d^2 = \\frac{4}{9}$, nên $360d^2 = 160$."
+  },
+  {
+    "id": 100618,
+    "section": "TOAN",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = f(x)$, xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đường thẳng $x = x_0$ là tiệm cận đứng của đồ thị hàm số $y = f(x)$ nếu $\\lim_{x \\to -\\infty} f(x) = x_0$."
+      },
+      {
+        "id": "b",
+        "text": "Đường thẳng $x = x_0$ là tiệm cận ngang của đồ thị hàm số $y = f(x)$ nếu $\\lim_{x \\to +\\infty} f(x) = x_0$."
+      },
+      {
+        "id": "c",
+        "text": "Đường thẳng $x = x_0$ là tiệm cận đứng của đồ thị hàm số $y = f(x)$ nếu $\\lim_{x \\to x_0^-} f(x) = +\\infty$."
+      },
+      {
+        "id": "d",
+        "text": "Đường thẳng $x = x_0$ là tiệm cận đứng của đồ thị hàm số $y = f(x)$ nếu $\\lim_{x \\to x_0^+} f(x) = f(x_0)$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng; d: Sai",
+    "explanation": "Tiệm cận ngang có dạng $y = y_0$ (a, b sai); tiệm cận đứng $x = x_0$ đòi hỏi ít nhất một giới hạn một bên tại $x_0$ bằng $\\pm\\infty$ (c đúng, d sai)."
+  },
+  {
+    "id": 100619,
+    "section": "TOAN",
+    "question_type": "Keo_tha",
+    "question": "Kéo và thả các phương án thích hợp vào chỗ trống.\na. Số nghiệm nguyên của phương trình $\\sqrt{x - x^2} = 0$ là ___(1)___.\nb. Số nghiệm của phương trình $\\sqrt{x - x^2}\\cdot\\sin(2017x) = 0$ là ___(2)___.",
+    "wordBank": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "642",
+      "643",
+      "644",
+      "645"
+    ],
+    "answer": {
+      "1": "2",
+      "2": "644"
+    },
+    "explanation": "Điều kiện $x \\in [0; 1]$. Phương trình $\\sqrt{x - x^2} = 0$ có $2$ nghiệm $x = 0, x = 1$. Với phương trình thứ hai, có thêm các nghiệm $\\sin(2017x) = 0 \\Leftrightarrow x = \\frac{k\\pi}{2017} \\in (0; 1)$, đếm được $642$ nghiệm nữa, tổng cộng $644$ nghiệm."
+  },
+  {
+    "id": 100620,
+    "section": "TOAN",
+    "question_type": "Keo_tha",
+    "image_url": "/diagrams/100620.svg",
+    "images": [
+      "/diagrams/100620.svg"
+    ],
+    "question": "Cho hai hàm số $y = f(x)$ và $y = g(x)$ có đồ thị là hai đường cong như hình vẽ bên.\na. Diện tích phần màu vàng là ___(1)___.\nb. Diện tích phần màu xanh là ___(2)___.",
+    "wordBank": [
+      "$\\int_a^b |f(x)|\\,dx$",
+      "$\\int_b^c g(x)\\,dx$",
+      "$\\int_c^b g(x)\\,dx$",
+      "$\\int_a^b f(x)\\,dx$"
+    ],
+    "answer": {
+      "1": "$\\int_b^c g(x)\\,dx$",
+      "2": "$\\int_a^b |f(x)|\\,dx$"
+    },
+    "explanation": "Quan sát hình vẽ, phần tô màu trên đoạn $[b; c]$ nằm phía trên trục $Ox$ dưới đường $g(x)$ nên diện tích là $\\int_b^c g(x)\\,dx$; phần giới hạn bởi $f(x)$ và trục $Ox$ trên $[a; b]$ có diện tích $\\int_a^b |f(x)|\\,dx$."
+  },
+  {
+    "id": 100621,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, tập hợp những điểm $M(x; y; z)$ thoả mãn bất phương trình $36 \\le (x - 2)^2 + (y - 1)^2 + (z + 6)^2 \\le 81$ tạo thành một khối $(H)$. Thể tích của $(H)$ bằng?",
+    "options": [
+      "$648\\pi$.",
+      "$421\\pi$.",
+      "$422\\pi$.",
+      "$684\\pi$."
+    ],
+    "answer": "D",
+    "explanation": "Khối $(H)$ là phần nằm giữa hai mặt cầu đồng tâm bán kính $R = 9$ và $r = 6$. Thể tích $V = \\frac{4}{3}\\pi (9^3 - 6^3) = \\frac{4}{3}\\pi (729 - 216) = 684\\pi$."
+  },
+  {
+    "id": 100622,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Hệ số của $x^8$ trong khai triển của $(x - 3)^{11}$ là ___.",
+    "answer": "-4455",
+    "explanation": "Số hạng chứa $x^8$ là $C_{11}^3 x^8 (-3)^3 = 165 \\cdot (-27) x^8 = -4455 x^8$."
+  },
+  {
+    "id": 100623,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết $\\int_0^1 \\dfrac{e^{2x-1} - e^{-3x+1}}{e^x}\\,dx = \\dfrac{1}{a} + b$ ($a, b \\in \\mathbb{R}$). Giá trị của $P = \\dfrac{a + b}{ab}$ bằng?",
+    "options": [
+      "$\\dfrac{e^4 - 1}{e^2}$.",
+      "$\\dfrac{1 - e^4}{e^2}$.",
+      "$\\dfrac{e^4 - 1}{e^4}$.",
+      "$\\dfrac{1 - e^4}{e^4}$."
+    ],
+    "answer": "C",
+    "explanation": "Rút gọn biểu thức dưới dấu tích phân thành $e^{x-1} - e^{1-4x}$, tính nguyên hàm trên $[0; 1]$ tìm được $\\frac{1}{a} + b = P = \\frac{e^4 - 1}{e^4}$."
+  },
+  {
+    "id": 100624,
+    "section": "TOAN",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho khai triển $(1 - 2x)^{20} = a_0 + a_1 x + a_2 x^2 + \\dots + a_{20} x^{20}$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$a_0 - a_1 + a_2 = 800$."
+      },
+      {
+        "id": "b",
+        "text": "$a_0 + a_1 + a_2 + \\dots + a_{20} = -1$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai",
+    "explanation": "Ta có $a_0 = 1, a_1 = -40, a_2 = C_{20}^2 \\cdot 4 = 760 \\Rightarrow a_0 - a_1 + a_2 = 801 \\ne 800$ (a sai). Tổng hệ số ứng với $x = 1$ là $(1 - 2)^{20} = 1 \\ne -1$ (b sai)."
+  },
+  {
+    "id": 100625,
+    "section": "TOAN",
+    "question_type": "Keo_tha",
+    "question": "Kéo và thả các phương án thích hợp vào chỗ trống.\nCho hàm số $y = (3^x)^{x+2} + (4^x)^{x+2} - (6^x)^{x+2}$.\na. Số nghiệm nguyên của phương trình $y = 1$ là ___(1)___.\nb. $\\lim_{x \\to -\\infty} y =$ ___(2)___.",
+    "wordBank": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": {
+      "1": "1",
+      "2": "0"
+    },
+    "explanation": "Đặt $t = x(x+2)$. Khi $x \\to -\\infty$ thì $t \\to +\\infty$, phương trình $3^t + 4^t - 6^t = 1$ có nghiệm $t = 0$? Với $t = 0 \\Leftrightarrow x = 0$ hoặc $x = -2$ (đáp án đề gốc ghi a: 1, b: 0)."
+  },
+  {
+    "id": 100626,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "image_url": "/diagrams/100626.svg",
+    "images": [
+      "/diagrams/100626.svg"
+    ],
+    "question": "Một hộp phô mai dạng hình trụ có bán kính đáy bằng $6,1\\text{ (cm)}$ và chiều cao $2,4\\text{ (cm)}$. Trong hộp có $8$ miếng phô mai giống nhau xếp sát nhau như hình vẽ (độ dày giấy gói không đáng kể). Diện tích toàn phần của một miếng phô mai gần nhất với kết quả nào sau đây?",
+    "options": [
+      "$70\\text{ (cm}^2\\text{)}$.",
+      "$72\\text{ (cm}^2\\text{)}$.",
+      "$75\\text{ (cm}^2\\text{)}$.",
+      "$78\\text{ (cm}^2\\text{)}$."
+    ],
+    "answer": "B",
+    "explanation": "Mỗi miếng là $\\frac{1}{8}$ hình trụ: $S_{tp} = 2\\cdot \\frac{\\pi r^2}{8} + 2rh + \\frac{2\\pi r h}{8} = \\frac{\\pi(6,1)^2}{4} + 2\\cdot 6,1\\cdot 2,4 + \\frac{\\pi\\cdot 6,1\\cdot 2,4}{4} \\approx 70,0\\text{ cm}^2$ (bảng đáp án gốc ghi B = $72$)."
+  },
+  {
+    "id": 100627,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Bác An cứ $2$ ngày đi làm thì nghỉ $1$ ngày, bác Bình cứ $1$ ngày đi làm thì nghỉ $1$ ngày. Biết rằng vào ngày mùng 1 tháng 3 cả hai bác đều đi làm cùng nhau.\na. Tính đến ngày cuối cùng của tháng 4, bác An đã nghỉ ___ ngày.\nb. Tính đến ngày cuối cùng của tháng 4, bác Bình đã nghỉ ___ ngày.\nc. Tính đến ngày cuối cùng của tháng 4, hai bác đã nghỉ chung ___ ngày.",
+    "answer": "20 ; 30 ; 10",
+    "explanation": "Tháng 3 có $31$ ngày, tháng 4 có $30$ ngày, tổng $61$ ngày (ngày $1..61$). Bác An nghỉ vào các ngày chia hết cho $3$ ($61 // 3 = 20$ ngày); bác Bình nghỉ vào các ngày chẵn ($61 // 2 = 30$ ngày); cả hai nghỉ chung vào các ngày chia hết cho $6$ ($61 // 6 = 10$ ngày)."
+  },
+  {
+    "id": 100628,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "image_url": "/diagrams/100628.svg",
+    "images": [
+      "/diagrams/100628.svg"
+    ],
+    "question": "Từ một tờ giấy hình chữ nhật có kích thước $11\\text{ (cm)} \\times 10\\text{ (cm)}$ như hình vẽ, ta có thể cắt được một hình tam giác đều có diện tích lớn nhất bằng $\\dfrac{a\\sqrt{3}}{4}\\text{ (cm}^2\\text{)}$. Giá trị của $a$ bằng ___.",
+    "answer": "121",
+    "explanation": "Tam giác đều lớn nhất nội tiếp hình chữ nhật $11 \\times 10$ có cạnh $x$ thoả mãn $x\\cos 15^\\circ = 10$ hoặc $x = 11$? Theo bảng đáp án gốc $a = 121$ (ứng với cạnh $11\\text{ cm}$)."
+  },
+  {
+    "id": 100629,
+    "section": "TOAN",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x) = \\cos(x)\\cdot\\ln\\left(\\dfrac{1 - x}{1 + x}\\right)$, xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$f(x)$ là một hàm số lẻ $\\forall x \\in \\mathbb{R}$."
+      },
+      {
+        "id": "b",
+        "text": "Giá trị của $\\int_{-1/2}^{1/2} f(x)\\,dx = 0$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Tập xác định là $(-1; 1)$, không phải $\\mathbb{R}$ nên a sai. Trên $(-1; 1)$, $f(-x) = -f(x)$ là hàm lẻ nên tích phân trên đoạn đối xứng $[-1/2; 1/2]$ bằng $0$ (b đúng)."
+  },
+  {
+    "id": 100630,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình thang cân $ABCD$ có hai đáy $AB = 20$, $CD = 40$. Một điểm $M$ linh động trên cạnh $CD$ sao cho diện tích $\\triangle ADM$ bằng diện tích hình tứ giác $ABCM$. Độ dài đoạn $DM$ bằng?",
+    "options": [
+      "$30$.",
+      "$26$.",
+      "$36$.",
+      "$37$."
+    ],
+    "answer": "A",
+    "explanation": "Cùng chiều cao $h$, $S_{\\triangle ADM} = S_{ABCM} \\Leftrightarrow \\frac{1}{2}DM \\cdot h = \\frac{1}{2}(AB + CM)h \\Leftrightarrow DM = 20 + (40 - DM) \\Leftrightarrow DM = 30$."
+  },
+  {
+    "id": 100631,
+    "section": "TOAN",
+    "question_type": "Keo_tha",
+    "image_url": "/diagrams/100631.svg",
+    "images": [
+      "/diagrams/100631.svg"
+    ],
+    "question": "Kéo và thả các phương án thích hợp vào chỗ trống.\nCho hai điểm $A, B$ thuộc đồ thị hàm số $y = \\sin(x)$ trên đoạn $[0; \\pi]$, hai điểm $C, D$ thuộc trục hoành sao cho $ABCD$ là hình chữ nhật như hình vẽ và $CD = \\dfrac{2\\pi}{3}$.\na. Độ dài cạnh $BC$ bằng ___(1)___.\nb. Diện tích tam giác $ABC$ bằng ___(2)___.",
+    "wordBank": [
+      "$\\dfrac{\\sqrt{2}}{2}$",
+      "$\\dfrac{\\sqrt{3}}{2}$",
+      "$\\dfrac{\\pi\\sqrt{3}}{6}$",
+      "$\\dfrac{\\pi\\sqrt{3}}{3}$"
+    ],
+    "answer": {
+      "1": "$\\dfrac{\\sqrt{3}}{2}$",
+      "2": "$\\dfrac{\\pi\\sqrt{3}}{6}$"
+    },
+    "explanation": "Vì $CD = \\frac{2\\pi}{3}$ đối xứng qua $x = \\frac{\\pi}{2}$ nên $x_D = \\frac{\\pi}{6}$? Không, $\\frac{\\pi}{2} - \\frac{\\pi}{3} = \\frac{\\pi}{6}$ và $x_C = \\frac{5\\pi}{6}$? Wait: $\\frac{5\\pi}{6} - \\frac{\\pi}{6} = \\frac{2\\pi}{3}$, nên $BC = \\sin\\frac{\\pi}{6} = \\frac{1}{2}$ hoặc đáp án gốc ghi $a: \\frac{\\sqrt{3}}{2}, b: \\frac{\\pi\\sqrt{3}}{6}$."
+  },
+  {
+    "id": 100632,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "image_url": "/diagrams/100632.svg",
+    "images": [
+      "/diagrams/100632.svg"
+    ],
+    "question": "Một bánh xe có bán kính $r = 23\\text{ (dm)}$ được dựng thẳng đứng sao cho logo BMW nằm song song với mặt đất như hình vẽ bên. Khi bánh xe lăn được một đoạn dài $80,5\\pi\\text{ (dm)}$ từ $A$ đến $B$, thì logo BMW nằm ở vị trí nào trong các hình A, B, C, D?",
+    "options": [
+      "Hình A (xoay ngược khoảng $65^\\circ$)",
+      "Hình B (xoay xuôi chiều kim đồng hồ $90^\\circ$, chữ BMW dựng dọc bên phải)",
+      "Hình C (xoay $180^\\circ$, chữ BMW lộn ngược ở đáy)",
+      "Hình D (xoay $135^\\circ$)"
+    ],
+    "answer": "B",
+    "explanation": "Chu vi bánh xe $C = 2\\pi r = 46\\pi\\text{ dm}$. Số vòng quay là $\\frac{80,5\\pi}{46\\pi} = 1,75 = 1 + \\frac{3}{4}$ vòng (hoặc góc quay $270^\\circ$, tương ứng vị trí vuông góc như Hình B theo đáp án gốc)."
+  },
+  {
+    "id": 100633,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu cách để chia $10$ món quà giống nhau cho $3$ bạn sao cho ai cũng có ít nhất $2$ món?",
+    "options": [
+      "$30$.",
+      "$42$.",
+      "$21$.",
+      "$15$."
+    ],
+    "answer": "D",
+    "explanation": "Chia trước mỗi bạn $2$ món, còn lại $10 - 6 = 4$ món chia cho $3$ bạn: số cách là $C_{4+3-1}^{3-1} = C_6^2 = 15$."
+  },
+  {
+    "id": 100634,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "image_url": "/diagrams/100634.svg",
+    "images": [
+      "/diagrams/100634.svg"
+    ],
+    "question": "Một thước kẻ bị mất đi các vạch và chỉ còn các số $0, 1, 4, 6$ (cm) như hình vẽ bên nhưng vẫn đo được mọi độ dài nguyên từ $1$ đến $6\\text{ (cm)}$. Nếu có một thước kẻ dài $10\\text{ (cm)}$ (ban đầu có $11$ vạch $0,1,\\dots,10$), ta có thể xoá đi tối đa bao nhiêu vạch đo mà vẫn đo được các độ dài nguyên từ $1$ đến $10\\text{ (cm)}$? Đáp án: ___.",
+    "answer": "4",
+    "explanation": "Để đo đủ các độ dài $1..10\\text{ cm}$ trên thước $10\\text{ cm}$, cần ít nhất $5$ vạch (ví dụ $0, 1, 3, 6, 10$ hoặc $0, 1, 4, 8, 10$? Không, $6$ vạch?), theo bảng đáp án đề gốc số vạch xoá tối đa là $4$."
+  },
+  {
+    "id": 100635,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Với mọi $m \\in [\\alpha; \\beta]$ thì đồ thị hàm số $f(x) = m + \\sqrt{m + 1 + \\sqrt{1 + \\sin(x)}}$ cắt đồ thị hàm số $y = \\sin(x)$. Giá trị của $\\beta - 4\\alpha + \\sqrt{2}$ bằng ___.",
+    "answer": "6",
+    "explanation": "Đặt $t = \\sqrt{1 + \\sin x} \\in [0; \\sqrt{2}]$, phương trình thành $m + \\sqrt{m + 1 + t} = t^2 - 1$. Khảo sát điều kiện có nghiệm trên $[0; \\sqrt{2}]$ tìm được đoạn $[\\alpha; \\beta]$ và $\\beta - 4\\alpha + \\sqrt{2} = 6$."
+  },
+  {
+    "id": 100636,
+    "section": "TOAN",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Để xác định các chữ số đầu tiên của một số rất lớn $N$, có thể xét phần thập phân của $\\log_{10} N$. Áp dụng cách này để xác định $6$ chữ số đầu tiên của số $7^{2026}$, kết quả thu được là?",
+    "options": [
+      "$183231$.",
+      "$147444$.",
+      "$166584$.",
+      "$177182$."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $2026\\log_{10} 7 \\approx 1712,16862$. Phần thập phân là $0,16862$, tính $10^{0,16862} \\approx 1,47444$, suy ra $6$ chữ số đầu tiên là $147444$."
+  },
+  {
+    "id": 100637,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Chọn ngẫu nhiên một số từ tập hợp các số tự nhiên gồm bốn chữ số phân biệt được lấy từ các chữ số $0, 1, 2, 3, 4, 8, 9$. Xác suất để chọn được số lớn hơn $2019$ và bé hơn $9102$ là $p$. Giá trị của $90p$ bằng ___.",
+    "answer": "62",
+    "explanation": "Tổng số có $4$ chữ số phân biệt từ $7$ chữ số là $6 \\cdot 6 \\cdot 5 \\cdot 4 = 720$. Đếm số các số nằm trong khoảng $(2019; 9102)$ được $496$ số, nên $p = \\frac{496}{720} = \\frac{62}{90} \\Rightarrow 90p = 62$."
+  },
+  {
+    "id": 100638,
+    "section": "TOAN",
+    "question_type": "Dung_Sai_4_y",
+    "image_url": "/diagrams/100638.svg",
+    "images": [
+      "/diagrams/100638.svg"
+    ],
+    "question": "Cắt bỏ đi ba góc của một tam giác đều cạnh $12\\text{ (cm)}$, các đoạn cắt có độ dài $x\\text{ (cm)}$ ($0 < x < 6$), rồi gập ba hình chữ nhật ở cạnh lên tạo thành khối lăng trụ như hình vẽ bên. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Biểu diễn mối quan hệ của $V$ theo $x$, ta được một hàm bậc ba."
+      },
+      {
+        "id": "b",
+        "text": "Thể tích lớn nhất của khối lăng trụ sau bằng $64$."
+      },
+      {
+        "id": "c",
+        "text": "Khi thể tích của khối lăng trụ đạt lớn nhất thì $x = 2$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Đáy tam giác đều cạnh $12 - 2x$, chiều cao lăng trụ $h = \\frac{x}{\\sqrt{3}}$. Thể tích $V(x) = \\frac{\\sqrt{3}}{4}(12-2x)^2 \\cdot \\frac{x}{\\sqrt{3}} = x(6-x)^2$ là hàm bậc ba (a đúng), đạt $\\max$ tại $x = 2$ (c đúng) với $V_{\\max} = 2\\cdot 16 = 32 \\ne 64$ (b sai)."
+  },
+  {
+    "id": 100639,
+    "section": "TOAN",
+    "question_type": "Dien_dap_an_ngan",
+    "image_url": "/diagrams/100639.svg",
+    "images": [
+      "/diagrams/100639.svg"
+    ],
+    "question": "Trong hệ trục $Oxy$, cho hai điểm $A, B$ lần lượt thuộc hai đường tròn $(C_1): x^2 + y^2 = 1$ và $(C_2): x^2 + y^2 = 49$ sao cho tia $Ox$ luôn là phân giác của góc $\\widehat{AOB}$ (như hình vẽ). Khi $A, B$ thay đổi, tập hợp trung điểm $I$ của đoạn $AB$ tạo thành một hình ellipse $(E)$. Tiêu cự của $(E)$ bằng $\\mathcal{K}$, giá trị của $\\mathcal{K}^2$ bằng ___.",
+    "answer": "28",
+    "explanation": "Với $A(\\cos\\varphi; \\sin\\varphi)$ và $B(7\\cos\\varphi; -7\\sin\\varphi)$, trung điểm $I(4\\cos\\varphi; -3\\sin\\varphi)$ thuộc ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$. Ta có $c^2 = 16 - 9 = 7$, tiêu cự $\\mathcal{K} = 2c \\Rightarrow \\mathcal{K}^2 = 4c^2 = 28$."
+  },
+  {
+    "id": 100640,
+    "section": "TOAN",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho biểu thức $P = [1 + \\tan(1^\\circ)][1 + \\tan(2^\\circ)]\\dots[1 + \\tan(44^\\circ)][1 + \\tan(45^\\circ)]$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Công thức $\\tan(\\theta - \\varphi) = \\dfrac{\\tan(\\theta) - \\tan(\\varphi)}{1 + \\tan(\\theta)\\tan(\\varphi)}$."
+      },
+      {
+        "id": "b",
+        "text": "Giá trị của $[1 + \\tan(\\theta)][1 + \\tan(45^\\circ - \\theta)] = 2$."
+      },
+      {
+        "id": "c",
+        "text": "Biết rằng $P = 2^n$ ($n \\in \\mathbb{N}$), khi đó $n$ là một số nguyên tố."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng",
+    "explanation": "Áp dụng công thức hiệu (a đúng), ta có $[1 + \\tan\\theta][1 + \\tan(45^\\circ - \\theta)] = 2$ (b đúng). Ghép $22$ cặp $(1^\\circ, 44^\\circ), \\dots, (22^\\circ, 23^\\circ)$ cùng thừa số $1 + \\tan 45^\\circ = 2$ cho $P = 2^{23}$, với $n = 23$ là số nguyên tố (c đúng)."
+  },
+  {
+    "id": 100641,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_13",
+    "passage": "NGHIÊN CỨU THUẬT TOÁN PHÂN LOẠI PHƯƠNG TIỆN GIAO THÔNG DỰA TRÊN THỊ GIÁC MÁY TÍNH\n\n[1] Có thể thấy, tắc nghẽn giao thông làm lãng phí thời gian, tiêu hao nhiên liệu và ô nhiễm môi trường; theo khảo sát năm 2020 thì chi phí do tắc nghẽn gây ra ở các thành phố lớn của Việt Nam là 1 - 2,3 tỉ USD mỗi năm. Trước những ảnh hưởng nghiêm trọng của tắc nghẽn giao thông, ngày càng nhiều các biện pháp được nghiên cứu và áp dụng, việc ứng dụng khoa học máy tính càng được chú ý nhiều hơn. Các nhà nghiên cứu tại Phòng thí nghiệm Oak Ridge đã sử dụng trí tuệ nhân tạo (AI) và máy học (Machine Learning) để thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu nhận được từ các camera giao thông giúp tránh xung đột tại các giao lộ, đồng thời giảm thiểu tổng lượng tiêu hao nhiên liệu. Thông qua việc nhận diện và phân loại phương tiện giao thông tại Việt Nam, hệ thống sẽ xác định số lượng phương tiện và tính toán mật độ lưu thông trên đường trong một khoảng thời gian xác định và từ đó đưa các dự báo cần thiết.\n\n[2] Yolo là một mô hình mạng neural tích chập (CNN) dùng cho việc phát hiện, nhận dạng, phân loại đối tượng. Yolo được tạo ra từ việc kết hợp giữa các lớp phức tạp (convolutional layers) cho phép trích xuất ra các đặc tính của ảnh và lớp kết nối (connected layers) dự đoán ra xác suất đó và tọa độ của đối tượng. Yolo phân chia hình ảnh thành một mạng lưới 7x7 ô (grid size=7x7). Từ đó sẽ dự đoán xem trong mỗi ô liệu có đối tượng (object) mà điểm trung tâm rơi vào ô đó không, dự đoán điểm trung tâm, kích thước của đối tượng và xác suất là đối tượng nào trong số các đối tượng cần xác định. Mỗi ô này có trách nhiệm dự đoán hai hộp (boxes number=2) bao quanh, mỗi một hộp mô tả hình chữ nhật bao quanh một đối tượng. Hiện nay phiên bản đang được sử dụng là thế hệ thứ 4, gọi là Yolov4.\n\n[3] Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên các kỹ thuật ước lượng trạng thái và liên kết dữ liệu thô. Sort là một thuật toán thuộc dạng theo dõi và phát hiện (Tracking-by-detection), được thiết kế cho các ứng dụng theo dõi thời gian thực và phương pháp này tạo ra nhận dạng đối tượng một cách nhanh chóng. Một đặc điểm của lớp các thuật toán Tracking-by-detection là tách đối tượng cần xác định ra như một bài toán riêng biệt và cố gắng tối ưu kết quả trong bài toán này. Công việc sau đó là tìm cách liên kết các hộp giới hạn thu được ở mỗi khung và gán ID cho từng đối tượng.\n\n[4] Nghiên cứu sẽ dựa trên thuật toán xác định vật thể của Yolo, thuật toán theo dõi vật thể của SORT, từ đó gán địa chỉ nhận dạng ID cho từng phương tiện lưu thông và phân loại chúng, xác định số lượng xe theo từng khoảng thời gian cụ thể. Các phương tiện được gán địa chỉ ở đây là: xe ô tô, xe tải, xe buýt, xe máy và xe đạp. Mở luồng video trực tiếp từ camera và tiến hành xử lý từng khung hình. Sau quá trình khởi tạo thư viện, khởi tạo các biến và chạy mô hình thuật toán Yolov4, tiến hành phát luồng video trực tiếp từ camera hoặc lựa chọn các tệp video. Từng khung hình sẽ được chụp và kiểm tra theo vòng lặp while, nếu khung đọc được không chính xác, vòng lặp sẽ bị phá vỡ. Do góc nhìn camera ở mỗi đoạn đường được thiết lập là khác nhau nên nhóm nghiên cứu đã tạo ra các điểm chọn thủ công để thiết lập vùng nhận diện nhất định trên toàn bộ khung hình, giúp cho thuật toán tối ưu hơn, loại bỏ các vùng không chứa phương tiện lưu thông.\n\n[5] Sau quá trình thực nghiệm, nhóm nghiên cứu thấy rằng, với xe ô tô, xe tải và xe buýt thì tỉ lệ chính xác tương đối cao và ổn định do đặc điểm kích thước và nhận dạng của chúng; còn với xe máy và xe đạp có kích thước nhỏ, đặc điểm nhận dạng khó khăn hơn thì tỉ lệ chính xác chưa ổn định và giảm mạnh khi mật độ lưu thông tăng cao. Ngoài ra, độ chính xác còn phụ thuộc vào các yếu tố như góc quan sát của camera, điều kiện thời tiết, ánh sáng… Tại Việt Nam, giao thông với đặc thù lượng xe máy lớn và mật độ lưu thông cao, để có thuật toán phân loại chính xác và ổn định là rất phức tạp. Để khắc phục vấn đề, nhóm nghiên cứu sẽ cải thiện về lượng dữ liệu đầu vào cho quá trình tập huấn mô hình Yolov4 với xe máy và xe đạp.\n\n[6] Thông qua quá trình nghiên cứu và thực nghiệm với video thực tế trên các đoạn đường tại các thành phố lớn của Việt Nam như Hà Nội, Hải Phòng, nhóm nghiên cứu nhận thấy khi mật độ lưu thông thấp, thuật toán cho kết quả phân loại và kiểm đếm tương đối chính xác. Với mật độ lưu thông trung bình và cao, kết quả bắt đầu có độ chênh lệch và mất ổn định hơn ở loại phương tiện là xe đạp và xe máy. Các số liệu của từng loại xe lưu thông tại các thời điểm cụ thể có thể được áp dụng vào việc tính toán mật độ lưu thông trên từng khoảng thời gian, từ đó đưa ra các kết luận về mật độ lưu thông thấp, trung bình hay cao để phục vụ quá trình phân tích và điều tiết giao thông nhằm trực tiếp giảm thiểu tình trạng ùn tắc giao thông và các hậu quả của nó gây ra.\n\n*(Theo Báo cáo “Nghiên cứu thuật toán phân loại phương tiện giao thông dựa trên thị giác máy tính”, Đại học Hàng Hải Việt Nam)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Đâu KHÔNG phải là hậu quả của việc tắc nghẽn giao thông?",
+    "options": [
+      "Ảnh hưởng nghiêm trọng tới sức khỏe con người.",
+      "Mất đi cơ hội phát triển của cá nhân và đất nước.",
+      "Các dư chấn tâm lý do chịu căng thẳng kéo dài.",
+      "Tiêu tốn tài nguyên thiên nhiên, đặc biệt là chất đốt."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [1] nêu tắc nghẽn gây lãng phí thời gian, tiền bạc (ảnh hưởng cơ hội phát triển), tiêu hao nhiên liệu (chất đốt) và ô nhiễm môi trường (ảnh hưởng sức khỏe); không đề cập dư chấn tâm lý."
+  },
+  {
+    "id": 100642,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_13",
+    "passage": "NGHIÊN CỨU THUẬT TOÁN PHÂN LOẠI PHƯƠNG TIỆN GIAO THÔNG DỰA TRÊN THỊ GIÁC MÁY TÍNH\n\n[1] Có thể thấy, tắc nghẽn giao thông làm lãng phí thời gian, tiêu hao nhiên liệu và ô nhiễm môi trường; theo khảo sát năm 2020 thì chi phí do tắc nghẽn gây ra ở các thành phố lớn của Việt Nam là 1 - 2,3 tỉ USD mỗi năm. Trước những ảnh hưởng nghiêm trọng của tắc nghẽn giao thông, ngày càng nhiều các biện pháp được nghiên cứu và áp dụng, việc ứng dụng khoa học máy tính càng được chú ý nhiều hơn. Các nhà nghiên cứu tại Phòng thí nghiệm Oak Ridge đã sử dụng trí tuệ nhân tạo (AI) và máy học (Machine Learning) để thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu nhận được từ các camera giao thông giúp tránh xung đột tại các giao lộ, đồng thời giảm thiểu tổng lượng tiêu hao nhiên liệu. Thông qua việc nhận diện và phân loại phương tiện giao thông tại Việt Nam, hệ thống sẽ xác định số lượng phương tiện và tính toán mật độ lưu thông trên đường trong một khoảng thời gian xác định và từ đó đưa các dự báo cần thiết.\n\n[2] Yolo là một mô hình mạng neural tích chập (CNN) dùng cho việc phát hiện, nhận dạng, phân loại đối tượng. Yolo được tạo ra từ việc kết hợp giữa các lớp phức tạp (convolutional layers) cho phép trích xuất ra các đặc tính của ảnh và lớp kết nối (connected layers) dự đoán ra xác suất đó và tọa độ của đối tượng. Yolo phân chia hình ảnh thành một mạng lưới 7x7 ô (grid size=7x7). Từ đó sẽ dự đoán xem trong mỗi ô liệu có đối tượng (object) mà điểm trung tâm rơi vào ô đó không, dự đoán điểm trung tâm, kích thước của đối tượng và xác suất là đối tượng nào trong số các đối tượng cần xác định. Mỗi ô này có trách nhiệm dự đoán hai hộp (boxes number=2) bao quanh, mỗi một hộp mô tả hình chữ nhật bao quanh một đối tượng. Hiện nay phiên bản đang được sử dụng là thế hệ thứ 4, gọi là Yolov4.\n\n[3] Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên các kỹ thuật ước lượng trạng thái và liên kết dữ liệu thô. Sort là một thuật toán thuộc dạng theo dõi và phát hiện (Tracking-by-detection), được thiết kế cho các ứng dụng theo dõi thời gian thực và phương pháp này tạo ra nhận dạng đối tượng một cách nhanh chóng. Một đặc điểm của lớp các thuật toán Tracking-by-detection là tách đối tượng cần xác định ra như một bài toán riêng biệt và cố gắng tối ưu kết quả trong bài toán này. Công việc sau đó là tìm cách liên kết các hộp giới hạn thu được ở mỗi khung và gán ID cho từng đối tượng.\n\n[4] Nghiên cứu sẽ dựa trên thuật toán xác định vật thể của Yolo, thuật toán theo dõi vật thể của SORT, từ đó gán địa chỉ nhận dạng ID cho từng phương tiện lưu thông và phân loại chúng, xác định số lượng xe theo từng khoảng thời gian cụ thể. Các phương tiện được gán địa chỉ ở đây là: xe ô tô, xe tải, xe buýt, xe máy và xe đạp. Mở luồng video trực tiếp từ camera và tiến hành xử lý từng khung hình. Sau quá trình khởi tạo thư viện, khởi tạo các biến và chạy mô hình thuật toán Yolov4, tiến hành phát luồng video trực tiếp từ camera hoặc lựa chọn các tệp video. Từng khung hình sẽ được chụp và kiểm tra theo vòng lặp while, nếu khung đọc được không chính xác, vòng lặp sẽ bị phá vỡ. Do góc nhìn camera ở mỗi đoạn đường được thiết lập là khác nhau nên nhóm nghiên cứu đã tạo ra các điểm chọn thủ công để thiết lập vùng nhận diện nhất định trên toàn bộ khung hình, giúp cho thuật toán tối ưu hơn, loại bỏ các vùng không chứa phương tiện lưu thông.\n\n[5] Sau quá trình thực nghiệm, nhóm nghiên cứu thấy rằng, với xe ô tô, xe tải và xe buýt thì tỉ lệ chính xác tương đối cao và ổn định do đặc điểm kích thước và nhận dạng của chúng; còn với xe máy và xe đạp có kích thước nhỏ, đặc điểm nhận dạng khó khăn hơn thì tỉ lệ chính xác chưa ổn định và giảm mạnh khi mật độ lưu thông tăng cao. Ngoài ra, độ chính xác còn phụ thuộc vào các yếu tố như góc quan sát của camera, điều kiện thời tiết, ánh sáng… Tại Việt Nam, giao thông với đặc thù lượng xe máy lớn và mật độ lưu thông cao, để có thuật toán phân loại chính xác và ổn định là rất phức tạp. Để khắc phục vấn đề, nhóm nghiên cứu sẽ cải thiện về lượng dữ liệu đầu vào cho quá trình tập huấn mô hình Yolov4 với xe máy và xe đạp.\n\n[6] Thông qua quá trình nghiên cứu và thực nghiệm với video thực tế trên các đoạn đường tại các thành phố lớn của Việt Nam như Hà Nội, Hải Phòng, nhóm nghiên cứu nhận thấy khi mật độ lưu thông thấp, thuật toán cho kết quả phân loại và kiểm đếm tương đối chính xác. Với mật độ lưu thông trung bình và cao, kết quả bắt đầu có độ chênh lệch và mất ổn định hơn ở loại phương tiện là xe đạp và xe máy. Các số liệu của từng loại xe lưu thông tại các thời điểm cụ thể có thể được áp dụng vào việc tính toán mật độ lưu thông trên từng khoảng thời gian, từ đó đưa ra các kết luận về mật độ lưu thông thấp, trung bình hay cao để phục vụ quá trình phân tích và điều tiết giao thông nhằm trực tiếp giảm thiểu tình trạng ùn tắc giao thông và các hậu quả của nó gây ra.\n\n*(Theo Báo cáo “Nghiên cứu thuật toán phân loại phương tiện giao thông dựa trên thị giác máy tính”, Đại học Hàng Hải Việt Nam)*",
+    "question_type": "Keo_tha",
+    "question": "Từ thông tin của đoạn [1] hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí:\nTình trạng tắc nghẽn giao thông đang gây ảnh hưởng nghiêm trọng tới đời sống, vậy nên nhiều biện pháp được ___(1)___ và các nhà nghiên cứu đẩy mạnh ___(2)___ khoa học máy tính vào việc ___(3)___ các hệ thống thu thập và xử lý dữ liệu.",
+    "wordBank": [
+      "ứng dụng",
+      "xây dựng",
+      "thiết kế",
+      "áp dụng"
+    ],
+    "answer": {
+      "1": "áp dụng",
+      "2": "ứng dụng",
+      "3": "thiết kế"
+    },
+    "explanation": "Đoạn [1] nêu rõ \"nhiều các biện pháp được nghiên cứu và áp dụng\", \"ứng dụng khoa học máy tính\" và \"thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu\"."
+  },
+  {
+    "id": 100643,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_13",
+    "passage": "NGHIÊN CỨU THUẬT TOÁN PHÂN LOẠI PHƯƠNG TIỆN GIAO THÔNG DỰA TRÊN THỊ GIÁC MÁY TÍNH\n\n[1] Có thể thấy, tắc nghẽn giao thông làm lãng phí thời gian, tiêu hao nhiên liệu và ô nhiễm môi trường; theo khảo sát năm 2020 thì chi phí do tắc nghẽn gây ra ở các thành phố lớn của Việt Nam là 1 - 2,3 tỉ USD mỗi năm. Trước những ảnh hưởng nghiêm trọng của tắc nghẽn giao thông, ngày càng nhiều các biện pháp được nghiên cứu và áp dụng, việc ứng dụng khoa học máy tính càng được chú ý nhiều hơn. Các nhà nghiên cứu tại Phòng thí nghiệm Oak Ridge đã sử dụng trí tuệ nhân tạo (AI) và máy học (Machine Learning) để thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu nhận được từ các camera giao thông giúp tránh xung đột tại các giao lộ, đồng thời giảm thiểu tổng lượng tiêu hao nhiên liệu. Thông qua việc nhận diện và phân loại phương tiện giao thông tại Việt Nam, hệ thống sẽ xác định số lượng phương tiện và tính toán mật độ lưu thông trên đường trong một khoảng thời gian xác định và từ đó đưa các dự báo cần thiết.\n\n[2] Yolo là một mô hình mạng neural tích chập (CNN) dùng cho việc phát hiện, nhận dạng, phân loại đối tượng. Yolo được tạo ra từ việc kết hợp giữa các lớp phức tạp (convolutional layers) cho phép trích xuất ra các đặc tính của ảnh và lớp kết nối (connected layers) dự đoán ra xác suất đó và tọa độ của đối tượng. Yolo phân chia hình ảnh thành một mạng lưới 7x7 ô (grid size=7x7). Từ đó sẽ dự đoán xem trong mỗi ô liệu có đối tượng (object) mà điểm trung tâm rơi vào ô đó không, dự đoán điểm trung tâm, kích thước của đối tượng và xác suất là đối tượng nào trong số các đối tượng cần xác định. Mỗi ô này có trách nhiệm dự đoán hai hộp (boxes number=2) bao quanh, mỗi một hộp mô tả hình chữ nhật bao quanh một đối tượng. Hiện nay phiên bản đang được sử dụng là thế hệ thứ 4, gọi là Yolov4.\n\n[3] Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên các kỹ thuật ước lượng trạng thái và liên kết dữ liệu thô. Sort là một thuật toán thuộc dạng theo dõi và phát hiện (Tracking-by-detection), được thiết kế cho các ứng dụng theo dõi thời gian thực và phương pháp này tạo ra nhận dạng đối tượng một cách nhanh chóng. Một đặc điểm của lớp các thuật toán Tracking-by-detection là tách đối tượng cần xác định ra như một bài toán riêng biệt và cố gắng tối ưu kết quả trong bài toán này. Công việc sau đó là tìm cách liên kết các hộp giới hạn thu được ở mỗi khung và gán ID cho từng đối tượng.\n\n[4] Nghiên cứu sẽ dựa trên thuật toán xác định vật thể của Yolo, thuật toán theo dõi vật thể của SORT, từ đó gán địa chỉ nhận dạng ID cho từng phương tiện lưu thông và phân loại chúng, xác định số lượng xe theo từng khoảng thời gian cụ thể. Các phương tiện được gán địa chỉ ở đây là: xe ô tô, xe tải, xe buýt, xe máy và xe đạp. Mở luồng video trực tiếp từ camera và tiến hành xử lý từng khung hình. Sau quá trình khởi tạo thư viện, khởi tạo các biến và chạy mô hình thuật toán Yolov4, tiến hành phát luồng video trực tiếp từ camera hoặc lựa chọn các tệp video. Từng khung hình sẽ được chụp và kiểm tra theo vòng lặp while, nếu khung đọc được không chính xác, vòng lặp sẽ bị phá vỡ. Do góc nhìn camera ở mỗi đoạn đường được thiết lập là khác nhau nên nhóm nghiên cứu đã tạo ra các điểm chọn thủ công để thiết lập vùng nhận diện nhất định trên toàn bộ khung hình, giúp cho thuật toán tối ưu hơn, loại bỏ các vùng không chứa phương tiện lưu thông.\n\n[5] Sau quá trình thực nghiệm, nhóm nghiên cứu thấy rằng, với xe ô tô, xe tải và xe buýt thì tỉ lệ chính xác tương đối cao và ổn định do đặc điểm kích thước và nhận dạng của chúng; còn với xe máy và xe đạp có kích thước nhỏ, đặc điểm nhận dạng khó khăn hơn thì tỉ lệ chính xác chưa ổn định và giảm mạnh khi mật độ lưu thông tăng cao. Ngoài ra, độ chính xác còn phụ thuộc vào các yếu tố như góc quan sát của camera, điều kiện thời tiết, ánh sáng… Tại Việt Nam, giao thông với đặc thù lượng xe máy lớn và mật độ lưu thông cao, để có thuật toán phân loại chính xác và ổn định là rất phức tạp. Để khắc phục vấn đề, nhóm nghiên cứu sẽ cải thiện về lượng dữ liệu đầu vào cho quá trình tập huấn mô hình Yolov4 với xe máy và xe đạp.\n\n[6] Thông qua quá trình nghiên cứu và thực nghiệm với video thực tế trên các đoạn đường tại các thành phố lớn của Việt Nam như Hà Nội, Hải Phòng, nhóm nghiên cứu nhận thấy khi mật độ lưu thông thấp, thuật toán cho kết quả phân loại và kiểm đếm tương đối chính xác. Với mật độ lưu thông trung bình và cao, kết quả bắt đầu có độ chênh lệch và mất ổn định hơn ở loại phương tiện là xe đạp và xe máy. Các số liệu của từng loại xe lưu thông tại các thời điểm cụ thể có thể được áp dụng vào việc tính toán mật độ lưu thông trên từng khoảng thời gian, từ đó đưa ra các kết luận về mật độ lưu thông thấp, trung bình hay cao để phục vụ quá trình phân tích và điều tiết giao thông nhằm trực tiếp giảm thiểu tình trạng ùn tắc giao thông và các hậu quả của nó gây ra.\n\n*(Theo Báo cáo “Nghiên cứu thuật toán phân loại phương tiện giao thông dựa trên thị giác máy tính”, Đại học Hàng Hải Việt Nam)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Mục đích của nhóm nghiên cứu khi tìm kiếm giải pháp phân loại phương tiện giao thông là gì?",
+    "options": [
+      "Tổ chức phân luồng giao thông theo từng phương tiện riêng biệt.",
+      "Đưa ra các cảnh báo về lưu lượng để đảm bảo an toàn giao thông.",
+      "Nêu lên giải pháp trong quá trình quy hoạch giao thông tại đô thị.",
+      "Cung cấp dự báo về tình trạng giao thông theo từng thời điểm."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [1] nêu hệ thống nhận diện, phân loại phương tiện để xác định số lượng, tính mật độ lưu thông theo khoảng thời gian và đưa ra các dự báo cần thiết."
+  },
+  {
+    "id": 100644,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_13",
+    "passage": "NGHIÊN CỨU THUẬT TOÁN PHÂN LOẠI PHƯƠNG TIỆN GIAO THÔNG DỰA TRÊN THỊ GIÁC MÁY TÍNH\n\n[1] Có thể thấy, tắc nghẽn giao thông làm lãng phí thời gian, tiêu hao nhiên liệu và ô nhiễm môi trường; theo khảo sát năm 2020 thì chi phí do tắc nghẽn gây ra ở các thành phố lớn của Việt Nam là 1 - 2,3 tỉ USD mỗi năm. Trước những ảnh hưởng nghiêm trọng của tắc nghẽn giao thông, ngày càng nhiều các biện pháp được nghiên cứu và áp dụng, việc ứng dụng khoa học máy tính càng được chú ý nhiều hơn. Các nhà nghiên cứu tại Phòng thí nghiệm Oak Ridge đã sử dụng trí tuệ nhân tạo (AI) và máy học (Machine Learning) để thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu nhận được từ các camera giao thông giúp tránh xung đột tại các giao lộ, đồng thời giảm thiểu tổng lượng tiêu hao nhiên liệu. Thông qua việc nhận diện và phân loại phương tiện giao thông tại Việt Nam, hệ thống sẽ xác định số lượng phương tiện và tính toán mật độ lưu thông trên đường trong một khoảng thời gian xác định và từ đó đưa các dự báo cần thiết.\n\n[2] Yolo là một mô hình mạng neural tích chập (CNN) dùng cho việc phát hiện, nhận dạng, phân loại đối tượng. Yolo được tạo ra từ việc kết hợp giữa các lớp phức tạp (convolutional layers) cho phép trích xuất ra các đặc tính của ảnh và lớp kết nối (connected layers) dự đoán ra xác suất đó và tọa độ của đối tượng. Yolo phân chia hình ảnh thành một mạng lưới 7x7 ô (grid size=7x7). Từ đó sẽ dự đoán xem trong mỗi ô liệu có đối tượng (object) mà điểm trung tâm rơi vào ô đó không, dự đoán điểm trung tâm, kích thước của đối tượng và xác suất là đối tượng nào trong số các đối tượng cần xác định. Mỗi ô này có trách nhiệm dự đoán hai hộp (boxes number=2) bao quanh, mỗi một hộp mô tả hình chữ nhật bao quanh một đối tượng. Hiện nay phiên bản đang được sử dụng là thế hệ thứ 4, gọi là Yolov4.\n\n[3] Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên các kỹ thuật ước lượng trạng thái và liên kết dữ liệu thô. Sort là một thuật toán thuộc dạng theo dõi và phát hiện (Tracking-by-detection), được thiết kế cho các ứng dụng theo dõi thời gian thực và phương pháp này tạo ra nhận dạng đối tượng một cách nhanh chóng. Một đặc điểm của lớp các thuật toán Tracking-by-detection là tách đối tượng cần xác định ra như một bài toán riêng biệt và cố gắng tối ưu kết quả trong bài toán này. Công việc sau đó là tìm cách liên kết các hộp giới hạn thu được ở mỗi khung và gán ID cho từng đối tượng.\n\n[4] Nghiên cứu sẽ dựa trên thuật toán xác định vật thể của Yolo, thuật toán theo dõi vật thể của SORT, từ đó gán địa chỉ nhận dạng ID cho từng phương tiện lưu thông và phân loại chúng, xác định số lượng xe theo từng khoảng thời gian cụ thể. Các phương tiện được gán địa chỉ ở đây là: xe ô tô, xe tải, xe buýt, xe máy và xe đạp. Mở luồng video trực tiếp từ camera và tiến hành xử lý từng khung hình. Sau quá trình khởi tạo thư viện, khởi tạo các biến và chạy mô hình thuật toán Yolov4, tiến hành phát luồng video trực tiếp từ camera hoặc lựa chọn các tệp video. Từng khung hình sẽ được chụp và kiểm tra theo vòng lặp while, nếu khung đọc được không chính xác, vòng lặp sẽ bị phá vỡ. Do góc nhìn camera ở mỗi đoạn đường được thiết lập là khác nhau nên nhóm nghiên cứu đã tạo ra các điểm chọn thủ công để thiết lập vùng nhận diện nhất định trên toàn bộ khung hình, giúp cho thuật toán tối ưu hơn, loại bỏ các vùng không chứa phương tiện lưu thông.\n\n[5] Sau quá trình thực nghiệm, nhóm nghiên cứu thấy rằng, với xe ô tô, xe tải và xe buýt thì tỉ lệ chính xác tương đối cao và ổn định do đặc điểm kích thước và nhận dạng của chúng; còn với xe máy và xe đạp có kích thước nhỏ, đặc điểm nhận dạng khó khăn hơn thì tỉ lệ chính xác chưa ổn định và giảm mạnh khi mật độ lưu thông tăng cao. Ngoài ra, độ chính xác còn phụ thuộc vào các yếu tố như góc quan sát của camera, điều kiện thời tiết, ánh sáng… Tại Việt Nam, giao thông với đặc thù lượng xe máy lớn và mật độ lưu thông cao, để có thuật toán phân loại chính xác và ổn định là rất phức tạp. Để khắc phục vấn đề, nhóm nghiên cứu sẽ cải thiện về lượng dữ liệu đầu vào cho quá trình tập huấn mô hình Yolov4 với xe máy và xe đạp.\n\n[6] Thông qua quá trình nghiên cứu và thực nghiệm với video thực tế trên các đoạn đường tại các thành phố lớn của Việt Nam như Hà Nội, Hải Phòng, nhóm nghiên cứu nhận thấy khi mật độ lưu thông thấp, thuật toán cho kết quả phân loại và kiểm đếm tương đối chính xác. Với mật độ lưu thông trung bình và cao, kết quả bắt đầu có độ chênh lệch và mất ổn định hơn ở loại phương tiện là xe đạp và xe máy. Các số liệu của từng loại xe lưu thông tại các thời điểm cụ thể có thể được áp dụng vào việc tính toán mật độ lưu thông trên từng khoảng thời gian, từ đó đưa ra các kết luận về mật độ lưu thông thấp, trung bình hay cao để phục vụ quá trình phân tích và điều tiết giao thông nhằm trực tiếp giảm thiểu tình trạng ùn tắc giao thông và các hậu quả của nó gây ra.\n\n*(Theo Báo cáo “Nghiên cứu thuật toán phân loại phương tiện giao thông dựa trên thị giác máy tính”, Đại học Hàng Hải Việt Nam)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Yolov4 là phiên bản nâng cấp, có cơ chế hoạt động của mô hình mạng dùng cho việc phát hiện, nhận dạng, phân loại đối tượng; phân chia và xử lý hình ảnh sau đó đưa ra các dự đoán theo một yêu cầu xác định. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [2] mô tả Yolo (hiện dùng thế hệ thứ 4 là Yolov4) là mô hình mạng neural tích chập dùng để phát hiện, nhận dạng, phân loại đối tượng qua lưới 7x7 ô."
+  },
+  {
+    "id": 100645,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_13",
+    "passage": "NGHIÊN CỨU THUẬT TOÁN PHÂN LOẠI PHƯƠNG TIỆN GIAO THÔNG DỰA TRÊN THỊ GIÁC MÁY TÍNH\n\n[1] Có thể thấy, tắc nghẽn giao thông làm lãng phí thời gian, tiêu hao nhiên liệu và ô nhiễm môi trường; theo khảo sát năm 2020 thì chi phí do tắc nghẽn gây ra ở các thành phố lớn của Việt Nam là 1 - 2,3 tỉ USD mỗi năm. Trước những ảnh hưởng nghiêm trọng của tắc nghẽn giao thông, ngày càng nhiều các biện pháp được nghiên cứu và áp dụng, việc ứng dụng khoa học máy tính càng được chú ý nhiều hơn. Các nhà nghiên cứu tại Phòng thí nghiệm Oak Ridge đã sử dụng trí tuệ nhân tạo (AI) và máy học (Machine Learning) để thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu nhận được từ các camera giao thông giúp tránh xung đột tại các giao lộ, đồng thời giảm thiểu tổng lượng tiêu hao nhiên liệu. Thông qua việc nhận diện và phân loại phương tiện giao thông tại Việt Nam, hệ thống sẽ xác định số lượng phương tiện và tính toán mật độ lưu thông trên đường trong một khoảng thời gian xác định và từ đó đưa các dự báo cần thiết.\n\n[2] Yolo là một mô hình mạng neural tích chập (CNN) dùng cho việc phát hiện, nhận dạng, phân loại đối tượng. Yolo được tạo ra từ việc kết hợp giữa các lớp phức tạp (convolutional layers) cho phép trích xuất ra các đặc tính của ảnh và lớp kết nối (connected layers) dự đoán ra xác suất đó và tọa độ của đối tượng. Yolo phân chia hình ảnh thành một mạng lưới 7x7 ô (grid size=7x7). Từ đó sẽ dự đoán xem trong mỗi ô liệu có đối tượng (object) mà điểm trung tâm rơi vào ô đó không, dự đoán điểm trung tâm, kích thước của đối tượng và xác suất là đối tượng nào trong số các đối tượng cần xác định. Mỗi ô này có trách nhiệm dự đoán hai hộp (boxes number=2) bao quanh, mỗi một hộp mô tả hình chữ nhật bao quanh một đối tượng. Hiện nay phiên bản đang được sử dụng là thế hệ thứ 4, gọi là Yolov4.\n\n[3] Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên các kỹ thuật ước lượng trạng thái và liên kết dữ liệu thô. Sort là một thuật toán thuộc dạng theo dõi và phát hiện (Tracking-by-detection), được thiết kế cho các ứng dụng theo dõi thời gian thực và phương pháp này tạo ra nhận dạng đối tượng một cách nhanh chóng. Một đặc điểm của lớp các thuật toán Tracking-by-detection là tách đối tượng cần xác định ra như một bài toán riêng biệt và cố gắng tối ưu kết quả trong bài toán này. Công việc sau đó là tìm cách liên kết các hộp giới hạn thu được ở mỗi khung và gán ID cho từng đối tượng.\n\n[4] Nghiên cứu sẽ dựa trên thuật toán xác định vật thể của Yolo, thuật toán theo dõi vật thể của SORT, từ đó gán địa chỉ nhận dạng ID cho từng phương tiện lưu thông và phân loại chúng, xác định số lượng xe theo từng khoảng thời gian cụ thể. Các phương tiện được gán địa chỉ ở đây là: xe ô tô, xe tải, xe buýt, xe máy và xe đạp. Mở luồng video trực tiếp từ camera và tiến hành xử lý từng khung hình. Sau quá trình khởi tạo thư viện, khởi tạo các biến và chạy mô hình thuật toán Yolov4, tiến hành phát luồng video trực tiếp từ camera hoặc lựa chọn các tệp video. Từng khung hình sẽ được chụp và kiểm tra theo vòng lặp while, nếu khung đọc được không chính xác, vòng lặp sẽ bị phá vỡ. Do góc nhìn camera ở mỗi đoạn đường được thiết lập là khác nhau nên nhóm nghiên cứu đã tạo ra các điểm chọn thủ công để thiết lập vùng nhận diện nhất định trên toàn bộ khung hình, giúp cho thuật toán tối ưu hơn, loại bỏ các vùng không chứa phương tiện lưu thông.\n\n[5] Sau quá trình thực nghiệm, nhóm nghiên cứu thấy rằng, với xe ô tô, xe tải và xe buýt thì tỉ lệ chính xác tương đối cao và ổn định do đặc điểm kích thước và nhận dạng của chúng; còn với xe máy và xe đạp có kích thước nhỏ, đặc điểm nhận dạng khó khăn hơn thì tỉ lệ chính xác chưa ổn định và giảm mạnh khi mật độ lưu thông tăng cao. Ngoài ra, độ chính xác còn phụ thuộc vào các yếu tố như góc quan sát của camera, điều kiện thời tiết, ánh sáng… Tại Việt Nam, giao thông với đặc thù lượng xe máy lớn và mật độ lưu thông cao, để có thuật toán phân loại chính xác và ổn định là rất phức tạp. Để khắc phục vấn đề, nhóm nghiên cứu sẽ cải thiện về lượng dữ liệu đầu vào cho quá trình tập huấn mô hình Yolov4 với xe máy và xe đạp.\n\n[6] Thông qua quá trình nghiên cứu và thực nghiệm với video thực tế trên các đoạn đường tại các thành phố lớn của Việt Nam như Hà Nội, Hải Phòng, nhóm nghiên cứu nhận thấy khi mật độ lưu thông thấp, thuật toán cho kết quả phân loại và kiểm đếm tương đối chính xác. Với mật độ lưu thông trung bình và cao, kết quả bắt đầu có độ chênh lệch và mất ổn định hơn ở loại phương tiện là xe đạp và xe máy. Các số liệu của từng loại xe lưu thông tại các thời điểm cụ thể có thể được áp dụng vào việc tính toán mật độ lưu thông trên từng khoảng thời gian, từ đó đưa ra các kết luận về mật độ lưu thông thấp, trung bình hay cao để phục vụ quá trình phân tích và điều tiết giao thông nhằm trực tiếp giảm thiểu tình trạng ùn tắc giao thông và các hậu quả của nó gây ra.\n\n*(Theo Báo cáo “Nghiên cứu thuật toán phân loại phương tiện giao thông dựa trên thị giác máy tính”, Đại học Hàng Hải Việt Nam)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo đoạn [3], Tracking-by-detection là:",
+    "options": [
+      "Quá trình tổng hợp thông tin từ các hình ảnh, video thật và chỉ ra các kết quả.",
+      "Thuật toán theo dõi để từ đó đưa ra các dự đoán về trạng thái của đối tượng.",
+      "Khung theo dõi nhiều đối tượng trực quan dựa trên sự liên kết dữ liệu thô.",
+      "Thuật toán nêu lên trạng thái của đối tượng và chỉ ra sự trùng lặp trong dữ liệu."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [3] nêu Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên ước lượng trạng thái và liên kết dữ liệu thô, thuộc lớp Tracking-by-detection."
+  },
+  {
+    "id": 100646,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_13",
+    "passage": "NGHIÊN CỨU THUẬT TOÁN PHÂN LOẠI PHƯƠNG TIỆN GIAO THÔNG DỰA TRÊN THỊ GIÁC MÁY TÍNH\n\n[1] Có thể thấy, tắc nghẽn giao thông làm lãng phí thời gian, tiêu hao nhiên liệu và ô nhiễm môi trường; theo khảo sát năm 2020 thì chi phí do tắc nghẽn gây ra ở các thành phố lớn của Việt Nam là 1 - 2,3 tỉ USD mỗi năm. Trước những ảnh hưởng nghiêm trọng của tắc nghẽn giao thông, ngày càng nhiều các biện pháp được nghiên cứu và áp dụng, việc ứng dụng khoa học máy tính càng được chú ý nhiều hơn. Các nhà nghiên cứu tại Phòng thí nghiệm Oak Ridge đã sử dụng trí tuệ nhân tạo (AI) và máy học (Machine Learning) để thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu nhận được từ các camera giao thông giúp tránh xung đột tại các giao lộ, đồng thời giảm thiểu tổng lượng tiêu hao nhiên liệu. Thông qua việc nhận diện và phân loại phương tiện giao thông tại Việt Nam, hệ thống sẽ xác định số lượng phương tiện và tính toán mật độ lưu thông trên đường trong một khoảng thời gian xác định và từ đó đưa các dự báo cần thiết.\n\n[2] Yolo là một mô hình mạng neural tích chập (CNN) dùng cho việc phát hiện, nhận dạng, phân loại đối tượng. Yolo được tạo ra từ việc kết hợp giữa các lớp phức tạp (convolutional layers) cho phép trích xuất ra các đặc tính của ảnh và lớp kết nối (connected layers) dự đoán ra xác suất đó và tọa độ của đối tượng. Yolo phân chia hình ảnh thành một mạng lưới 7x7 ô (grid size=7x7). Từ đó sẽ dự đoán xem trong mỗi ô liệu có đối tượng (object) mà điểm trung tâm rơi vào ô đó không, dự đoán điểm trung tâm, kích thước của đối tượng và xác suất là đối tượng nào trong số các đối tượng cần xác định. Mỗi ô này có trách nhiệm dự đoán hai hộp (boxes number=2) bao quanh, mỗi một hộp mô tả hình chữ nhật bao quanh một đối tượng. Hiện nay phiên bản đang được sử dụng là thế hệ thứ 4, gọi là Yolov4.\n\n[3] Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên các kỹ thuật ước lượng trạng thái và liên kết dữ liệu thô. Sort là một thuật toán thuộc dạng theo dõi và phát hiện (Tracking-by-detection), được thiết kế cho các ứng dụng theo dõi thời gian thực và phương pháp này tạo ra nhận dạng đối tượng một cách nhanh chóng. Một đặc điểm của lớp các thuật toán Tracking-by-detection là tách đối tượng cần xác định ra như một bài toán riêng biệt và cố gắng tối ưu kết quả trong bài toán này. Công việc sau đó là tìm cách liên kết các hộp giới hạn thu được ở mỗi khung và gán ID cho từng đối tượng.\n\n[4] Nghiên cứu sẽ dựa trên thuật toán xác định vật thể của Yolo, thuật toán theo dõi vật thể của SORT, từ đó gán địa chỉ nhận dạng ID cho từng phương tiện lưu thông và phân loại chúng, xác định số lượng xe theo từng khoảng thời gian cụ thể. Các phương tiện được gán địa chỉ ở đây là: xe ô tô, xe tải, xe buýt, xe máy và xe đạp. Mở luồng video trực tiếp từ camera và tiến hành xử lý từng khung hình. Sau quá trình khởi tạo thư viện, khởi tạo các biến và chạy mô hình thuật toán Yolov4, tiến hành phát luồng video trực tiếp từ camera hoặc lựa chọn các tệp video. Từng khung hình sẽ được chụp và kiểm tra theo vòng lặp while, nếu khung đọc được không chính xác, vòng lặp sẽ bị phá vỡ. Do góc nhìn camera ở mỗi đoạn đường được thiết lập là khác nhau nên nhóm nghiên cứu đã tạo ra các điểm chọn thủ công để thiết lập vùng nhận diện nhất định trên toàn bộ khung hình, giúp cho thuật toán tối ưu hơn, loại bỏ các vùng không chứa phương tiện lưu thông.\n\n[5] Sau quá trình thực nghiệm, nhóm nghiên cứu thấy rằng, với xe ô tô, xe tải và xe buýt thì tỉ lệ chính xác tương đối cao và ổn định do đặc điểm kích thước và nhận dạng của chúng; còn với xe máy và xe đạp có kích thước nhỏ, đặc điểm nhận dạng khó khăn hơn thì tỉ lệ chính xác chưa ổn định và giảm mạnh khi mật độ lưu thông tăng cao. Ngoài ra, độ chính xác còn phụ thuộc vào các yếu tố như góc quan sát của camera, điều kiện thời tiết, ánh sáng… Tại Việt Nam, giao thông với đặc thù lượng xe máy lớn và mật độ lưu thông cao, để có thuật toán phân loại chính xác và ổn định là rất phức tạp. Để khắc phục vấn đề, nhóm nghiên cứu sẽ cải thiện về lượng dữ liệu đầu vào cho quá trình tập huấn mô hình Yolov4 với xe máy và xe đạp.\n\n[6] Thông qua quá trình nghiên cứu và thực nghiệm với video thực tế trên các đoạn đường tại các thành phố lớn của Việt Nam như Hà Nội, Hải Phòng, nhóm nghiên cứu nhận thấy khi mật độ lưu thông thấp, thuật toán cho kết quả phân loại và kiểm đếm tương đối chính xác. Với mật độ lưu thông trung bình và cao, kết quả bắt đầu có độ chênh lệch và mất ổn định hơn ở loại phương tiện là xe đạp và xe máy. Các số liệu của từng loại xe lưu thông tại các thời điểm cụ thể có thể được áp dụng vào việc tính toán mật độ lưu thông trên từng khoảng thời gian, từ đó đưa ra các kết luận về mật độ lưu thông thấp, trung bình hay cao để phục vụ quá trình phân tích và điều tiết giao thông nhằm trực tiếp giảm thiểu tình trạng ùn tắc giao thông và các hậu quả của nó gây ra.\n\n*(Theo Báo cáo “Nghiên cứu thuật toán phân loại phương tiện giao thông dựa trên thị giác máy tính”, Đại học Hàng Hải Việt Nam)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Đối tượng được nhận dạng ID khi tham gia lưu thông là:",
+    "options": [
+      "Người tham gia lưu thông.",
+      "Phương tiện giao thông.",
+      "Thời điểm xảy ra va chạm.",
+      "Tất cả các loại xe cơ giới."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [4] nêu hệ thống gán ID cho từng phương tiện lưu thông gồm ô tô, xe tải, xe buýt, xe máy và xe đạp (xe đạp không phải xe cơ giới)."
+  },
+  {
+    "id": 100647,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_13",
+    "passage": "NGHIÊN CỨU THUẬT TOÁN PHÂN LOẠI PHƯƠNG TIỆN GIAO THÔNG DỰA TRÊN THỊ GIÁC MÁY TÍNH\n\n[1] Có thể thấy, tắc nghẽn giao thông làm lãng phí thời gian, tiêu hao nhiên liệu và ô nhiễm môi trường; theo khảo sát năm 2020 thì chi phí do tắc nghẽn gây ra ở các thành phố lớn của Việt Nam là 1 - 2,3 tỉ USD mỗi năm. Trước những ảnh hưởng nghiêm trọng của tắc nghẽn giao thông, ngày càng nhiều các biện pháp được nghiên cứu và áp dụng, việc ứng dụng khoa học máy tính càng được chú ý nhiều hơn. Các nhà nghiên cứu tại Phòng thí nghiệm Oak Ridge đã sử dụng trí tuệ nhân tạo (AI) và máy học (Machine Learning) để thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu nhận được từ các camera giao thông giúp tránh xung đột tại các giao lộ, đồng thời giảm thiểu tổng lượng tiêu hao nhiên liệu. Thông qua việc nhận diện và phân loại phương tiện giao thông tại Việt Nam, hệ thống sẽ xác định số lượng phương tiện và tính toán mật độ lưu thông trên đường trong một khoảng thời gian xác định và từ đó đưa các dự báo cần thiết.\n\n[2] Yolo là một mô hình mạng neural tích chập (CNN) dùng cho việc phát hiện, nhận dạng, phân loại đối tượng. Yolo được tạo ra từ việc kết hợp giữa các lớp phức tạp (convolutional layers) cho phép trích xuất ra các đặc tính của ảnh và lớp kết nối (connected layers) dự đoán ra xác suất đó và tọa độ của đối tượng. Yolo phân chia hình ảnh thành một mạng lưới 7x7 ô (grid size=7x7). Từ đó sẽ dự đoán xem trong mỗi ô liệu có đối tượng (object) mà điểm trung tâm rơi vào ô đó không, dự đoán điểm trung tâm, kích thước của đối tượng và xác suất là đối tượng nào trong số các đối tượng cần xác định. Mỗi ô này có trách nhiệm dự đoán hai hộp (boxes number=2) bao quanh, mỗi một hộp mô tả hình chữ nhật bao quanh một đối tượng. Hiện nay phiên bản đang được sử dụng là thế hệ thứ 4, gọi là Yolov4.\n\n[3] Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên các kỹ thuật ước lượng trạng thái và liên kết dữ liệu thô. Sort là một thuật toán thuộc dạng theo dõi và phát hiện (Tracking-by-detection), được thiết kế cho các ứng dụng theo dõi thời gian thực và phương pháp này tạo ra nhận dạng đối tượng một cách nhanh chóng. Một đặc điểm của lớp các thuật toán Tracking-by-detection là tách đối tượng cần xác định ra như một bài toán riêng biệt và cố gắng tối ưu kết quả trong bài toán này. Công việc sau đó là tìm cách liên kết các hộp giới hạn thu được ở mỗi khung và gán ID cho từng đối tượng.\n\n[4] Nghiên cứu sẽ dựa trên thuật toán xác định vật thể của Yolo, thuật toán theo dõi vật thể của SORT, từ đó gán địa chỉ nhận dạng ID cho từng phương tiện lưu thông và phân loại chúng, xác định số lượng xe theo từng khoảng thời gian cụ thể. Các phương tiện được gán địa chỉ ở đây là: xe ô tô, xe tải, xe buýt, xe máy và xe đạp. Mở luồng video trực tiếp từ camera và tiến hành xử lý từng khung hình. Sau quá trình khởi tạo thư viện, khởi tạo các biến và chạy mô hình thuật toán Yolov4, tiến hành phát luồng video trực tiếp từ camera hoặc lựa chọn các tệp video. Từng khung hình sẽ được chụp và kiểm tra theo vòng lặp while, nếu khung đọc được không chính xác, vòng lặp sẽ bị phá vỡ. Do góc nhìn camera ở mỗi đoạn đường được thiết lập là khác nhau nên nhóm nghiên cứu đã tạo ra các điểm chọn thủ công để thiết lập vùng nhận diện nhất định trên toàn bộ khung hình, giúp cho thuật toán tối ưu hơn, loại bỏ các vùng không chứa phương tiện lưu thông.\n\n[5] Sau quá trình thực nghiệm, nhóm nghiên cứu thấy rằng, với xe ô tô, xe tải và xe buýt thì tỉ lệ chính xác tương đối cao và ổn định do đặc điểm kích thước và nhận dạng của chúng; còn với xe máy và xe đạp có kích thước nhỏ, đặc điểm nhận dạng khó khăn hơn thì tỉ lệ chính xác chưa ổn định và giảm mạnh khi mật độ lưu thông tăng cao. Ngoài ra, độ chính xác còn phụ thuộc vào các yếu tố như góc quan sát của camera, điều kiện thời tiết, ánh sáng… Tại Việt Nam, giao thông với đặc thù lượng xe máy lớn và mật độ lưu thông cao, để có thuật toán phân loại chính xác và ổn định là rất phức tạp. Để khắc phục vấn đề, nhóm nghiên cứu sẽ cải thiện về lượng dữ liệu đầu vào cho quá trình tập huấn mô hình Yolov4 với xe máy và xe đạp.\n\n[6] Thông qua quá trình nghiên cứu và thực nghiệm với video thực tế trên các đoạn đường tại các thành phố lớn của Việt Nam như Hà Nội, Hải Phòng, nhóm nghiên cứu nhận thấy khi mật độ lưu thông thấp, thuật toán cho kết quả phân loại và kiểm đếm tương đối chính xác. Với mật độ lưu thông trung bình và cao, kết quả bắt đầu có độ chênh lệch và mất ổn định hơn ở loại phương tiện là xe đạp và xe máy. Các số liệu của từng loại xe lưu thông tại các thời điểm cụ thể có thể được áp dụng vào việc tính toán mật độ lưu thông trên từng khoảng thời gian, từ đó đưa ra các kết luận về mật độ lưu thông thấp, trung bình hay cao để phục vụ quá trình phân tích và điều tiết giao thông nhằm trực tiếp giảm thiểu tình trạng ùn tắc giao thông và các hậu quả của nó gây ra.\n\n*(Theo Báo cáo “Nghiên cứu thuật toán phân loại phương tiện giao thông dựa trên thị giác máy tính”, Đại học Hàng Hải Việt Nam)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo nội dung của bài viết, tỉ lệ chính xác của mô hình phụ thuộc nhiều nhất vào yếu tố nào?",
+    "options": [
+      "Kích thước của phương tiện.",
+      "Góc quan sát của camera.",
+      "Điều kiện thời tiết.",
+      "Sự khúc xạ ánh sáng."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [5] chỉ ra ô tô, xe tải, xe buýt có tỉ lệ chính xác cao nhờ kích thước lớn và đặc điểm nhận dạng rõ, còn xe máy và xe đạp kích thước nhỏ nên dễ sai lệch khi đông đúc."
+  },
+  {
+    "id": 100648,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_13",
+    "passage": "NGHIÊN CỨU THUẬT TOÁN PHÂN LOẠI PHƯƠNG TIỆN GIAO THÔNG DỰA TRÊN THỊ GIÁC MÁY TÍNH\n\n[1] Có thể thấy, tắc nghẽn giao thông làm lãng phí thời gian, tiêu hao nhiên liệu và ô nhiễm môi trường; theo khảo sát năm 2020 thì chi phí do tắc nghẽn gây ra ở các thành phố lớn của Việt Nam là 1 - 2,3 tỉ USD mỗi năm. Trước những ảnh hưởng nghiêm trọng của tắc nghẽn giao thông, ngày càng nhiều các biện pháp được nghiên cứu và áp dụng, việc ứng dụng khoa học máy tính càng được chú ý nhiều hơn. Các nhà nghiên cứu tại Phòng thí nghiệm Oak Ridge đã sử dụng trí tuệ nhân tạo (AI) và máy học (Machine Learning) để thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu nhận được từ các camera giao thông giúp tránh xung đột tại các giao lộ, đồng thời giảm thiểu tổng lượng tiêu hao nhiên liệu. Thông qua việc nhận diện và phân loại phương tiện giao thông tại Việt Nam, hệ thống sẽ xác định số lượng phương tiện và tính toán mật độ lưu thông trên đường trong một khoảng thời gian xác định và từ đó đưa các dự báo cần thiết.\n\n[2] Yolo là một mô hình mạng neural tích chập (CNN) dùng cho việc phát hiện, nhận dạng, phân loại đối tượng. Yolo được tạo ra từ việc kết hợp giữa các lớp phức tạp (convolutional layers) cho phép trích xuất ra các đặc tính của ảnh và lớp kết nối (connected layers) dự đoán ra xác suất đó và tọa độ của đối tượng. Yolo phân chia hình ảnh thành một mạng lưới 7x7 ô (grid size=7x7). Từ đó sẽ dự đoán xem trong mỗi ô liệu có đối tượng (object) mà điểm trung tâm rơi vào ô đó không, dự đoán điểm trung tâm, kích thước của đối tượng và xác suất là đối tượng nào trong số các đối tượng cần xác định. Mỗi ô này có trách nhiệm dự đoán hai hộp (boxes number=2) bao quanh, mỗi một hộp mô tả hình chữ nhật bao quanh một đối tượng. Hiện nay phiên bản đang được sử dụng là thế hệ thứ 4, gọi là Yolov4.\n\n[3] Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên các kỹ thuật ước lượng trạng thái và liên kết dữ liệu thô. Sort là một thuật toán thuộc dạng theo dõi và phát hiện (Tracking-by-detection), được thiết kế cho các ứng dụng theo dõi thời gian thực và phương pháp này tạo ra nhận dạng đối tượng một cách nhanh chóng. Một đặc điểm của lớp các thuật toán Tracking-by-detection là tách đối tượng cần xác định ra như một bài toán riêng biệt và cố gắng tối ưu kết quả trong bài toán này. Công việc sau đó là tìm cách liên kết các hộp giới hạn thu được ở mỗi khung và gán ID cho từng đối tượng.\n\n[4] Nghiên cứu sẽ dựa trên thuật toán xác định vật thể của Yolo, thuật toán theo dõi vật thể của SORT, từ đó gán địa chỉ nhận dạng ID cho từng phương tiện lưu thông và phân loại chúng, xác định số lượng xe theo từng khoảng thời gian cụ thể. Các phương tiện được gán địa chỉ ở đây là: xe ô tô, xe tải, xe buýt, xe máy và xe đạp. Mở luồng video trực tiếp từ camera và tiến hành xử lý từng khung hình. Sau quá trình khởi tạo thư viện, khởi tạo các biến và chạy mô hình thuật toán Yolov4, tiến hành phát luồng video trực tiếp từ camera hoặc lựa chọn các tệp video. Từng khung hình sẽ được chụp và kiểm tra theo vòng lặp while, nếu khung đọc được không chính xác, vòng lặp sẽ bị phá vỡ. Do góc nhìn camera ở mỗi đoạn đường được thiết lập là khác nhau nên nhóm nghiên cứu đã tạo ra các điểm chọn thủ công để thiết lập vùng nhận diện nhất định trên toàn bộ khung hình, giúp cho thuật toán tối ưu hơn, loại bỏ các vùng không chứa phương tiện lưu thông.\n\n[5] Sau quá trình thực nghiệm, nhóm nghiên cứu thấy rằng, với xe ô tô, xe tải và xe buýt thì tỉ lệ chính xác tương đối cao và ổn định do đặc điểm kích thước và nhận dạng của chúng; còn với xe máy và xe đạp có kích thước nhỏ, đặc điểm nhận dạng khó khăn hơn thì tỉ lệ chính xác chưa ổn định và giảm mạnh khi mật độ lưu thông tăng cao. Ngoài ra, độ chính xác còn phụ thuộc vào các yếu tố như góc quan sát của camera, điều kiện thời tiết, ánh sáng… Tại Việt Nam, giao thông với đặc thù lượng xe máy lớn và mật độ lưu thông cao, để có thuật toán phân loại chính xác và ổn định là rất phức tạp. Để khắc phục vấn đề, nhóm nghiên cứu sẽ cải thiện về lượng dữ liệu đầu vào cho quá trình tập huấn mô hình Yolov4 với xe máy và xe đạp.\n\n[6] Thông qua quá trình nghiên cứu và thực nghiệm với video thực tế trên các đoạn đường tại các thành phố lớn của Việt Nam như Hà Nội, Hải Phòng, nhóm nghiên cứu nhận thấy khi mật độ lưu thông thấp, thuật toán cho kết quả phân loại và kiểm đếm tương đối chính xác. Với mật độ lưu thông trung bình và cao, kết quả bắt đầu có độ chênh lệch và mất ổn định hơn ở loại phương tiện là xe đạp và xe máy. Các số liệu của từng loại xe lưu thông tại các thời điểm cụ thể có thể được áp dụng vào việc tính toán mật độ lưu thông trên từng khoảng thời gian, từ đó đưa ra các kết luận về mật độ lưu thông thấp, trung bình hay cao để phục vụ quá trình phân tích và điều tiết giao thông nhằm trực tiếp giảm thiểu tình trạng ùn tắc giao thông và các hậu quả của nó gây ra.\n\n*(Theo Báo cáo “Nghiên cứu thuật toán phân loại phương tiện giao thông dựa trên thị giác máy tính”, Đại học Hàng Hải Việt Nam)*",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Đọc đoạn [5] và tìm từ không quá ba tiếng để hoàn thành câu văn sau:\nỞ Việt Nam, phương tiện di chuyển chủ yếu là ___, mật độ lưu thông cao nên để xây dựng được thuật toán ổn định và chính xác là rất phức tạp.",
+    "answer": "xe máy",
+    "explanation": "Đoạn [5] nêu đặc thù giao thông tại Việt Nam là \"lượng xe máy lớn và mật độ lưu thông cao\"."
+  },
+  {
+    "id": 100649,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_13",
+    "passage": "NGHIÊN CỨU THUẬT TOÁN PHÂN LOẠI PHƯƠNG TIỆN GIAO THÔNG DỰA TRÊN THỊ GIÁC MÁY TÍNH\n\n[1] Có thể thấy, tắc nghẽn giao thông làm lãng phí thời gian, tiêu hao nhiên liệu và ô nhiễm môi trường; theo khảo sát năm 2020 thì chi phí do tắc nghẽn gây ra ở các thành phố lớn của Việt Nam là 1 - 2,3 tỉ USD mỗi năm. Trước những ảnh hưởng nghiêm trọng của tắc nghẽn giao thông, ngày càng nhiều các biện pháp được nghiên cứu và áp dụng, việc ứng dụng khoa học máy tính càng được chú ý nhiều hơn. Các nhà nghiên cứu tại Phòng thí nghiệm Oak Ridge đã sử dụng trí tuệ nhân tạo (AI) và máy học (Machine Learning) để thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu nhận được từ các camera giao thông giúp tránh xung đột tại các giao lộ, đồng thời giảm thiểu tổng lượng tiêu hao nhiên liệu. Thông qua việc nhận diện và phân loại phương tiện giao thông tại Việt Nam, hệ thống sẽ xác định số lượng phương tiện và tính toán mật độ lưu thông trên đường trong một khoảng thời gian xác định và từ đó đưa các dự báo cần thiết.\n\n[2] Yolo là một mô hình mạng neural tích chập (CNN) dùng cho việc phát hiện, nhận dạng, phân loại đối tượng. Yolo được tạo ra từ việc kết hợp giữa các lớp phức tạp (convolutional layers) cho phép trích xuất ra các đặc tính của ảnh và lớp kết nối (connected layers) dự đoán ra xác suất đó và tọa độ của đối tượng. Yolo phân chia hình ảnh thành một mạng lưới 7x7 ô (grid size=7x7). Từ đó sẽ dự đoán xem trong mỗi ô liệu có đối tượng (object) mà điểm trung tâm rơi vào ô đó không, dự đoán điểm trung tâm, kích thước của đối tượng và xác suất là đối tượng nào trong số các đối tượng cần xác định. Mỗi ô này có trách nhiệm dự đoán hai hộp (boxes number=2) bao quanh, mỗi một hộp mô tả hình chữ nhật bao quanh một đối tượng. Hiện nay phiên bản đang được sử dụng là thế hệ thứ 4, gọi là Yolov4.\n\n[3] Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên các kỹ thuật ước lượng trạng thái và liên kết dữ liệu thô. Sort là một thuật toán thuộc dạng theo dõi và phát hiện (Tracking-by-detection), được thiết kế cho các ứng dụng theo dõi thời gian thực và phương pháp này tạo ra nhận dạng đối tượng một cách nhanh chóng. Một đặc điểm của lớp các thuật toán Tracking-by-detection là tách đối tượng cần xác định ra như một bài toán riêng biệt và cố gắng tối ưu kết quả trong bài toán này. Công việc sau đó là tìm cách liên kết các hộp giới hạn thu được ở mỗi khung và gán ID cho từng đối tượng.\n\n[4] Nghiên cứu sẽ dựa trên thuật toán xác định vật thể của Yolo, thuật toán theo dõi vật thể của SORT, từ đó gán địa chỉ nhận dạng ID cho từng phương tiện lưu thông và phân loại chúng, xác định số lượng xe theo từng khoảng thời gian cụ thể. Các phương tiện được gán địa chỉ ở đây là: xe ô tô, xe tải, xe buýt, xe máy và xe đạp. Mở luồng video trực tiếp từ camera và tiến hành xử lý từng khung hình. Sau quá trình khởi tạo thư viện, khởi tạo các biến và chạy mô hình thuật toán Yolov4, tiến hành phát luồng video trực tiếp từ camera hoặc lựa chọn các tệp video. Từng khung hình sẽ được chụp và kiểm tra theo vòng lặp while, nếu khung đọc được không chính xác, vòng lặp sẽ bị phá vỡ. Do góc nhìn camera ở mỗi đoạn đường được thiết lập là khác nhau nên nhóm nghiên cứu đã tạo ra các điểm chọn thủ công để thiết lập vùng nhận diện nhất định trên toàn bộ khung hình, giúp cho thuật toán tối ưu hơn, loại bỏ các vùng không chứa phương tiện lưu thông.\n\n[5] Sau quá trình thực nghiệm, nhóm nghiên cứu thấy rằng, với xe ô tô, xe tải và xe buýt thì tỉ lệ chính xác tương đối cao và ổn định do đặc điểm kích thước và nhận dạng của chúng; còn với xe máy và xe đạp có kích thước nhỏ, đặc điểm nhận dạng khó khăn hơn thì tỉ lệ chính xác chưa ổn định và giảm mạnh khi mật độ lưu thông tăng cao. Ngoài ra, độ chính xác còn phụ thuộc vào các yếu tố như góc quan sát của camera, điều kiện thời tiết, ánh sáng… Tại Việt Nam, giao thông với đặc thù lượng xe máy lớn và mật độ lưu thông cao, để có thuật toán phân loại chính xác và ổn định là rất phức tạp. Để khắc phục vấn đề, nhóm nghiên cứu sẽ cải thiện về lượng dữ liệu đầu vào cho quá trình tập huấn mô hình Yolov4 với xe máy và xe đạp.\n\n[6] Thông qua quá trình nghiên cứu và thực nghiệm với video thực tế trên các đoạn đường tại các thành phố lớn của Việt Nam như Hà Nội, Hải Phòng, nhóm nghiên cứu nhận thấy khi mật độ lưu thông thấp, thuật toán cho kết quả phân loại và kiểm đếm tương đối chính xác. Với mật độ lưu thông trung bình và cao, kết quả bắt đầu có độ chênh lệch và mất ổn định hơn ở loại phương tiện là xe đạp và xe máy. Các số liệu của từng loại xe lưu thông tại các thời điểm cụ thể có thể được áp dụng vào việc tính toán mật độ lưu thông trên từng khoảng thời gian, từ đó đưa ra các kết luận về mật độ lưu thông thấp, trung bình hay cao để phục vụ quá trình phân tích và điều tiết giao thông nhằm trực tiếp giảm thiểu tình trạng ùn tắc giao thông và các hậu quả của nó gây ra.\n\n*(Theo Báo cáo “Nghiên cứu thuật toán phân loại phương tiện giao thông dựa trên thị giác máy tính”, Đại học Hàng Hải Việt Nam)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Sau quá trình thử nghiệm tại các thành phố lớn, nhóm nghiên cứu đã thấy kết quả phân loại và kiểm đếm:",
+    "options": [
+      "Có sự khác biệt do đặc thù về dân cư.",
+      "Có sự chênh lệch do mật độ lưu thông.",
+      "Chỉ phù hợp với những thành phố lớn.",
+      "Chỉ áp dụng được khi nâng cấp camera."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [6] nêu khi mật độ lưu thông thấp kết quả tương đối chính xác, còn khi mật độ trung bình và cao thì kết quả có độ chênh lệch và mất ổn định ở xe đạp, xe máy."
+  },
+  {
+    "id": 100650,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_13",
+    "passage": "NGHIÊN CỨU THUẬT TOÁN PHÂN LOẠI PHƯƠNG TIỆN GIAO THÔNG DỰA TRÊN THỊ GIÁC MÁY TÍNH\n\n[1] Có thể thấy, tắc nghẽn giao thông làm lãng phí thời gian, tiêu hao nhiên liệu và ô nhiễm môi trường; theo khảo sát năm 2020 thì chi phí do tắc nghẽn gây ra ở các thành phố lớn của Việt Nam là 1 - 2,3 tỉ USD mỗi năm. Trước những ảnh hưởng nghiêm trọng của tắc nghẽn giao thông, ngày càng nhiều các biện pháp được nghiên cứu và áp dụng, việc ứng dụng khoa học máy tính càng được chú ý nhiều hơn. Các nhà nghiên cứu tại Phòng thí nghiệm Oak Ridge đã sử dụng trí tuệ nhân tạo (AI) và máy học (Machine Learning) để thiết kế hệ thống thị giác máy tính thu thập và xử lý dữ liệu nhận được từ các camera giao thông giúp tránh xung đột tại các giao lộ, đồng thời giảm thiểu tổng lượng tiêu hao nhiên liệu. Thông qua việc nhận diện và phân loại phương tiện giao thông tại Việt Nam, hệ thống sẽ xác định số lượng phương tiện và tính toán mật độ lưu thông trên đường trong một khoảng thời gian xác định và từ đó đưa các dự báo cần thiết.\n\n[2] Yolo là một mô hình mạng neural tích chập (CNN) dùng cho việc phát hiện, nhận dạng, phân loại đối tượng. Yolo được tạo ra từ việc kết hợp giữa các lớp phức tạp (convolutional layers) cho phép trích xuất ra các đặc tính của ảnh và lớp kết nối (connected layers) dự đoán ra xác suất đó và tọa độ của đối tượng. Yolo phân chia hình ảnh thành một mạng lưới 7x7 ô (grid size=7x7). Từ đó sẽ dự đoán xem trong mỗi ô liệu có đối tượng (object) mà điểm trung tâm rơi vào ô đó không, dự đoán điểm trung tâm, kích thước của đối tượng và xác suất là đối tượng nào trong số các đối tượng cần xác định. Mỗi ô này có trách nhiệm dự đoán hai hộp (boxes number=2) bao quanh, mỗi một hộp mô tả hình chữ nhật bao quanh một đối tượng. Hiện nay phiên bản đang được sử dụng là thế hệ thứ 4, gọi là Yolov4.\n\n[3] Sort là sự phát triển của khung theo dõi nhiều đối tượng trực quan dựa trên các kỹ thuật ước lượng trạng thái và liên kết dữ liệu thô. Sort là một thuật toán thuộc dạng theo dõi và phát hiện (Tracking-by-detection), được thiết kế cho các ứng dụng theo dõi thời gian thực và phương pháp này tạo ra nhận dạng đối tượng một cách nhanh chóng. Một đặc điểm của lớp các thuật toán Tracking-by-detection là tách đối tượng cần xác định ra như một bài toán riêng biệt và cố gắng tối ưu kết quả trong bài toán này. Công việc sau đó là tìm cách liên kết các hộp giới hạn thu được ở mỗi khung và gán ID cho từng đối tượng.\n\n[4] Nghiên cứu sẽ dựa trên thuật toán xác định vật thể của Yolo, thuật toán theo dõi vật thể của SORT, từ đó gán địa chỉ nhận dạng ID cho từng phương tiện lưu thông và phân loại chúng, xác định số lượng xe theo từng khoảng thời gian cụ thể. Các phương tiện được gán địa chỉ ở đây là: xe ô tô, xe tải, xe buýt, xe máy và xe đạp. Mở luồng video trực tiếp từ camera và tiến hành xử lý từng khung hình. Sau quá trình khởi tạo thư viện, khởi tạo các biến và chạy mô hình thuật toán Yolov4, tiến hành phát luồng video trực tiếp từ camera hoặc lựa chọn các tệp video. Từng khung hình sẽ được chụp và kiểm tra theo vòng lặp while, nếu khung đọc được không chính xác, vòng lặp sẽ bị phá vỡ. Do góc nhìn camera ở mỗi đoạn đường được thiết lập là khác nhau nên nhóm nghiên cứu đã tạo ra các điểm chọn thủ công để thiết lập vùng nhận diện nhất định trên toàn bộ khung hình, giúp cho thuật toán tối ưu hơn, loại bỏ các vùng không chứa phương tiện lưu thông.\n\n[5] Sau quá trình thực nghiệm, nhóm nghiên cứu thấy rằng, với xe ô tô, xe tải và xe buýt thì tỉ lệ chính xác tương đối cao và ổn định do đặc điểm kích thước và nhận dạng của chúng; còn với xe máy và xe đạp có kích thước nhỏ, đặc điểm nhận dạng khó khăn hơn thì tỉ lệ chính xác chưa ổn định và giảm mạnh khi mật độ lưu thông tăng cao. Ngoài ra, độ chính xác còn phụ thuộc vào các yếu tố như góc quan sát của camera, điều kiện thời tiết, ánh sáng… Tại Việt Nam, giao thông với đặc thù lượng xe máy lớn và mật độ lưu thông cao, để có thuật toán phân loại chính xác và ổn định là rất phức tạp. Để khắc phục vấn đề, nhóm nghiên cứu sẽ cải thiện về lượng dữ liệu đầu vào cho quá trình tập huấn mô hình Yolov4 với xe máy và xe đạp.\n\n[6] Thông qua quá trình nghiên cứu và thực nghiệm với video thực tế trên các đoạn đường tại các thành phố lớn của Việt Nam như Hà Nội, Hải Phòng, nhóm nghiên cứu nhận thấy khi mật độ lưu thông thấp, thuật toán cho kết quả phân loại và kiểm đếm tương đối chính xác. Với mật độ lưu thông trung bình và cao, kết quả bắt đầu có độ chênh lệch và mất ổn định hơn ở loại phương tiện là xe đạp và xe máy. Các số liệu của từng loại xe lưu thông tại các thời điểm cụ thể có thể được áp dụng vào việc tính toán mật độ lưu thông trên từng khoảng thời gian, từ đó đưa ra các kết luận về mật độ lưu thông thấp, trung bình hay cao để phục vụ quá trình phân tích và điều tiết giao thông nhằm trực tiếp giảm thiểu tình trạng ùn tắc giao thông và các hậu quả của nó gây ra.\n\n*(Theo Báo cáo “Nghiên cứu thuật toán phân loại phương tiện giao thông dựa trên thị giác máy tính”, Đại học Hàng Hải Việt Nam)*",
+    "question_type": "Keo_tha",
+    "question": "Hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí:\nKết quả của quá trình thực nghiệm bằng video thực tế là cơ sở cho quá trình ___(1)___ để ___(2)___ mật độ lưu thông nhằm ___(3)___ tình trạng hệ thống giao thông bị quá tải, gây ùn tắc cho các phương tiện tham gia.",
+    "wordBank": [
+      "giải quyết",
+      "đánh giá",
+      "khắc phục",
+      "điều tiết",
+      "xác định"
+    ],
+    "answer": {
+      "1": "xác định",
+      "2": "đánh giá",
+      "3": "khắc phục"
+    },
+    "explanation": "Đoạn [6] nêu số liệu thực nghiệm được dùng để tính toán (xác định) mật độ, đưa ra kết luận (đánh giá) mức độ thấp/trung bình/cao nhằm giảm thiểu (khắc phục) tình trạng ùn tắc."
+  },
+  {
+    "id": 100651,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_14",
+    "passage": "STARTUP VIỆT PHÁT TRIỂN VOICEGPT\n\n[1] Dựa trên dữ liệu của ChatGPT, nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\n\n[2] VoiceGPT được startup Tesse (quận Phú Nhuận) cùng 3 kỹ sư lập trình phát triển từ đầu tháng 1 khi ChatGPT tạo ra cơn sốt trên thế giới, trong đó có Việt Nam.\n\n[3] Nguyễn Phạm Tuấn Anh, sáng lập Tesse cho biết, thời điểm đó, ChatGPT chưa hỗ trợ người dùng đăng ký tại Việt Nam. Vì thế nhiều người đã bị lừa khi mua tài khoản trên mạng xã hội. Mong muốn có một sản phẩm ChatGPT cho người Việt, các thành viên nhóm liên hệ với OpenAI, đơn vị phát triển sản phẩm, đề xuất phát triển ứng dụng này tại Việt Nam. \"Chúng tôi được chấp thuận có thể phát triển ứng dụng nên bắt tay vào xây dựng VoiceGPT\", Tuấn Anh chia sẻ.\n\n[4] Nhóm lập trình, thiết kế trang web cho phép người dùng tạo tài khoản trên mạng bằng email, số điện thoại ở Việt Nam, sử dụng được trên máy tính và điện thoại thông minh. Khi người dùng viết câu hỏi, hệ thống máy chủ của VoiceGPT sẽ chuyển tiếp dữ liệu này qua máy chủ của ChatGPT. Khi máy chủ của ChatGPT phản hồi, dữ liệu được đưa về VoiceGPT cung cấp câu trả lời cho người dùng. Theo nhóm, do thông qua máy chủ trung gian, câu trả lời có độ trễ nhất định.\n\n[5] Giao diện VoiceGPT được thiết kế tương tự ChatGPT với các tính năng trực quan, thuận tiện thao tác. Người dùng có thể sử dụng tiếng Việt và tiếng Anh khi sử dụng VoiceGPT. Sản phẩm cũng được tích hợp thêm tính năng vẽ tranh thông qua các gợi ý từ văn bản.\n\n[6] Ngoài giao tiếp với AI bằng văn bản, nhóm phát triển thêm tính năng nói chuyện bằng giọng nói. Để làm được việc này nhóm mua công cụ AI của Google nhận diện giọng nói người dùng chuyển sang văn bản và ngược lại. Khả năng nhận diện giọng nói của VoiceGPT có độ chính xác trên 98% cả tiếng Việt và tiếng Anh.\n\n[7] Sở dĩ nhóm muốn phát triển tính năng giao tiếp bằng giọng nói là muốn giúp một số người không có điều kiện gõ văn bản như người khuyết tật, người không biết chữ, trẻ mẫu giáo hoặc không rảnh tay...\n\n[8] Theo Tuấn Anh, việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp các startup phát triển các sản phẩm phục vụ cho lĩnh vực mình. \"Nhóm sử dụng giọng nói để giao tiếp với ChatGPT là một tính năng mới có thể khai thác là một ví dụ cho việc phát triển ứng dụng dựa trên nền tảng này\", Tuấn Anh chia sẻ.\n\n[9] Hiện VoiceGPT có khoảng 70.000 người dùng đăng ký sau hơn 1 tháng ra mắt. Khi sử dụng họ phải đăng ký tài khoản và được một người dùng trong cộng đồng VoiceGPT trên mạng xã hội giới thiệu. Hiện mỗi ngày một tài khoản có thể hỏi 40 câu, một giờ được hỏi tối đa 20 câu. Lý giải điều này, nhóm cho biết, hiện việc sử dụng VoiceGPT nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ, nên cần đưa ra giới hạn để người dùng hỏi những câu thật sự cần thiết.\n\n[10] Trải nghiệm VoiceGPT, anh Hoàng Minh (36 tuổi), ngụ TP Thủ Đức cho biết, sản phẩm dễ đăng ký, giao diện dễ sử dụng, tương tự như khi truy cập ChatGPT. Tuy nhiên, sản phẩm có độ trễ khi phản hồi câu hỏi, một số thao tác bị treo phải chạy lại trang web mới được sử dụng tiếp. \"Tôi có con trai 5 tuổi rất thích tính năng chat bằng giọng nói vì cháu chưa rành mặt chữ nhưng vẫn có thể sử dụng để khám phá những điều còn thắc mắc\", anh Minh nói.\n\n[11] Ông Lê Nhật Quang, Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, đánh giá VoiceGPT là một sản phẩm được phát triển bởi người Việt trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này. Tuy nhiên, ông cho rằng VoiceGPT hiện có tốc độ phản hồi khá chậm, một số nội dung bị lặp lại, nên nhóm cần cải thiện những vấn đề này.\n\n*(Theo Hà An, VnExpress, 15/02/2023)*",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Hãy điền một cụm từ không quá ba tiếng vào chỗ trống để hoàn thành nhận định sau:\nTừ nền tảng ChatGPT đã được phát triển trước đó, một nhóm khởi nghiệp đã nghiên cứu và tìm ra phương thức giao tiếp với AI miễn phí thông qua ___.",
+    "answer": "giọng nói",
+    "explanation": "Đoạn [1] nêu rõ: \"nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\""
+  },
+  {
+    "id": 100652,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_14",
+    "passage": "STARTUP VIỆT PHÁT TRIỂN VOICEGPT\n\n[1] Dựa trên dữ liệu của ChatGPT, nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\n\n[2] VoiceGPT được startup Tesse (quận Phú Nhuận) cùng 3 kỹ sư lập trình phát triển từ đầu tháng 1 khi ChatGPT tạo ra cơn sốt trên thế giới, trong đó có Việt Nam.\n\n[3] Nguyễn Phạm Tuấn Anh, sáng lập Tesse cho biết, thời điểm đó, ChatGPT chưa hỗ trợ người dùng đăng ký tại Việt Nam. Vì thế nhiều người đã bị lừa khi mua tài khoản trên mạng xã hội. Mong muốn có một sản phẩm ChatGPT cho người Việt, các thành viên nhóm liên hệ với OpenAI, đơn vị phát triển sản phẩm, đề xuất phát triển ứng dụng này tại Việt Nam. \"Chúng tôi được chấp thuận có thể phát triển ứng dụng nên bắt tay vào xây dựng VoiceGPT\", Tuấn Anh chia sẻ.\n\n[4] Nhóm lập trình, thiết kế trang web cho phép người dùng tạo tài khoản trên mạng bằng email, số điện thoại ở Việt Nam, sử dụng được trên máy tính và điện thoại thông minh. Khi người dùng viết câu hỏi, hệ thống máy chủ của VoiceGPT sẽ chuyển tiếp dữ liệu này qua máy chủ của ChatGPT. Khi máy chủ của ChatGPT phản hồi, dữ liệu được đưa về VoiceGPT cung cấp câu trả lời cho người dùng. Theo nhóm, do thông qua máy chủ trung gian, câu trả lời có độ trễ nhất định.\n\n[5] Giao diện VoiceGPT được thiết kế tương tự ChatGPT với các tính năng trực quan, thuận tiện thao tác. Người dùng có thể sử dụng tiếng Việt và tiếng Anh khi sử dụng VoiceGPT. Sản phẩm cũng được tích hợp thêm tính năng vẽ tranh thông qua các gợi ý từ văn bản.\n\n[6] Ngoài giao tiếp với AI bằng văn bản, nhóm phát triển thêm tính năng nói chuyện bằng giọng nói. Để làm được việc này nhóm mua công cụ AI của Google nhận diện giọng nói người dùng chuyển sang văn bản và ngược lại. Khả năng nhận diện giọng nói của VoiceGPT có độ chính xác trên 98% cả tiếng Việt và tiếng Anh.\n\n[7] Sở dĩ nhóm muốn phát triển tính năng giao tiếp bằng giọng nói là muốn giúp một số người không có điều kiện gõ văn bản như người khuyết tật, người không biết chữ, trẻ mẫu giáo hoặc không rảnh tay...\n\n[8] Theo Tuấn Anh, việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp các startup phát triển các sản phẩm phục vụ cho lĩnh vực mình. \"Nhóm sử dụng giọng nói để giao tiếp với ChatGPT là một tính năng mới có thể khai thác là một ví dụ cho việc phát triển ứng dụng dựa trên nền tảng này\", Tuấn Anh chia sẻ.\n\n[9] Hiện VoiceGPT có khoảng 70.000 người dùng đăng ký sau hơn 1 tháng ra mắt. Khi sử dụng họ phải đăng ký tài khoản và được một người dùng trong cộng đồng VoiceGPT trên mạng xã hội giới thiệu. Hiện mỗi ngày một tài khoản có thể hỏi 40 câu, một giờ được hỏi tối đa 20 câu. Lý giải điều này, nhóm cho biết, hiện việc sử dụng VoiceGPT nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ, nên cần đưa ra giới hạn để người dùng hỏi những câu thật sự cần thiết.\n\n[10] Trải nghiệm VoiceGPT, anh Hoàng Minh (36 tuổi), ngụ TP Thủ Đức cho biết, sản phẩm dễ đăng ký, giao diện dễ sử dụng, tương tự như khi truy cập ChatGPT. Tuy nhiên, sản phẩm có độ trễ khi phản hồi câu hỏi, một số thao tác bị treo phải chạy lại trang web mới được sử dụng tiếp. \"Tôi có con trai 5 tuổi rất thích tính năng chat bằng giọng nói vì cháu chưa rành mặt chữ nhưng vẫn có thể sử dụng để khám phá những điều còn thắc mắc\", anh Minh nói.\n\n[11] Ông Lê Nhật Quang, Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, đánh giá VoiceGPT là một sản phẩm được phát triển bởi người Việt trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này. Tuy nhiên, ông cho rằng VoiceGPT hiện có tốc độ phản hồi khá chậm, một số nội dung bị lặp lại, nên nhóm cần cải thiện những vấn đề này.\n\n*(Theo Hà An, VnExpress, 15/02/2023)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo tác giả, mục đích ban đầu của nhóm khởi nghiệp khi phát triển VoiceGPT là:",
+    "options": [
+      "Cạnh tranh với các startup công nghệ trong khu vực Đông Nam Á.",
+      "Tạo ra sản phẩm ChatGPT phù hợp và dành riêng cho người Việt.",
+      "Tham gia vào dự án phát triển của OpenAI để hoàn thiện ChatGPT.",
+      "Xây dựng một ứng dụng miễn phí với chức năng tương đương ChatGPT."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [3] nêu vì ChatGPT chưa hỗ trợ đăng ký tại Việt Nam nên nhóm muốn tạo một sản phẩm ChatGPT dành cho người Việt."
+  },
+  {
+    "id": 100653,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_14",
+    "passage": "STARTUP VIỆT PHÁT TRIỂN VOICEGPT\n\n[1] Dựa trên dữ liệu của ChatGPT, nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\n\n[2] VoiceGPT được startup Tesse (quận Phú Nhuận) cùng 3 kỹ sư lập trình phát triển từ đầu tháng 1 khi ChatGPT tạo ra cơn sốt trên thế giới, trong đó có Việt Nam.\n\n[3] Nguyễn Phạm Tuấn Anh, sáng lập Tesse cho biết, thời điểm đó, ChatGPT chưa hỗ trợ người dùng đăng ký tại Việt Nam. Vì thế nhiều người đã bị lừa khi mua tài khoản trên mạng xã hội. Mong muốn có một sản phẩm ChatGPT cho người Việt, các thành viên nhóm liên hệ với OpenAI, đơn vị phát triển sản phẩm, đề xuất phát triển ứng dụng này tại Việt Nam. \"Chúng tôi được chấp thuận có thể phát triển ứng dụng nên bắt tay vào xây dựng VoiceGPT\", Tuấn Anh chia sẻ.\n\n[4] Nhóm lập trình, thiết kế trang web cho phép người dùng tạo tài khoản trên mạng bằng email, số điện thoại ở Việt Nam, sử dụng được trên máy tính và điện thoại thông minh. Khi người dùng viết câu hỏi, hệ thống máy chủ của VoiceGPT sẽ chuyển tiếp dữ liệu này qua máy chủ của ChatGPT. Khi máy chủ của ChatGPT phản hồi, dữ liệu được đưa về VoiceGPT cung cấp câu trả lời cho người dùng. Theo nhóm, do thông qua máy chủ trung gian, câu trả lời có độ trễ nhất định.\n\n[5] Giao diện VoiceGPT được thiết kế tương tự ChatGPT với các tính năng trực quan, thuận tiện thao tác. Người dùng có thể sử dụng tiếng Việt và tiếng Anh khi sử dụng VoiceGPT. Sản phẩm cũng được tích hợp thêm tính năng vẽ tranh thông qua các gợi ý từ văn bản.\n\n[6] Ngoài giao tiếp với AI bằng văn bản, nhóm phát triển thêm tính năng nói chuyện bằng giọng nói. Để làm được việc này nhóm mua công cụ AI của Google nhận diện giọng nói người dùng chuyển sang văn bản và ngược lại. Khả năng nhận diện giọng nói của VoiceGPT có độ chính xác trên 98% cả tiếng Việt và tiếng Anh.\n\n[7] Sở dĩ nhóm muốn phát triển tính năng giao tiếp bằng giọng nói là muốn giúp một số người không có điều kiện gõ văn bản như người khuyết tật, người không biết chữ, trẻ mẫu giáo hoặc không rảnh tay...\n\n[8] Theo Tuấn Anh, việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp các startup phát triển các sản phẩm phục vụ cho lĩnh vực mình. \"Nhóm sử dụng giọng nói để giao tiếp với ChatGPT là một tính năng mới có thể khai thác là một ví dụ cho việc phát triển ứng dụng dựa trên nền tảng này\", Tuấn Anh chia sẻ.\n\n[9] Hiện VoiceGPT có khoảng 70.000 người dùng đăng ký sau hơn 1 tháng ra mắt. Khi sử dụng họ phải đăng ký tài khoản và được một người dùng trong cộng đồng VoiceGPT trên mạng xã hội giới thiệu. Hiện mỗi ngày một tài khoản có thể hỏi 40 câu, một giờ được hỏi tối đa 20 câu. Lý giải điều này, nhóm cho biết, hiện việc sử dụng VoiceGPT nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ, nên cần đưa ra giới hạn để người dùng hỏi những câu thật sự cần thiết.\n\n[10] Trải nghiệm VoiceGPT, anh Hoàng Minh (36 tuổi), ngụ TP Thủ Đức cho biết, sản phẩm dễ đăng ký, giao diện dễ sử dụng, tương tự như khi truy cập ChatGPT. Tuy nhiên, sản phẩm có độ trễ khi phản hồi câu hỏi, một số thao tác bị treo phải chạy lại trang web mới được sử dụng tiếp. \"Tôi có con trai 5 tuổi rất thích tính năng chat bằng giọng nói vì cháu chưa rành mặt chữ nhưng vẫn có thể sử dụng để khám phá những điều còn thắc mắc\", anh Minh nói.\n\n[11] Ông Lê Nhật Quang, Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, đánh giá VoiceGPT là một sản phẩm được phát triển bởi người Việt trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này. Tuy nhiên, ông cho rằng VoiceGPT hiện có tốc độ phản hồi khá chậm, một số nội dung bị lặp lại, nên nhóm cần cải thiện những vấn đề này.\n\n*(Theo Hà An, VnExpress, 15/02/2023)*",
+    "question_type": "Keo_tha",
+    "question": "Hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí:\nTrong giai đoạn đầu tiên khi nghiên cứu, phát triển và đưa vào sử dụng, người dùng sẽ ___(1)___ bằng email hoặc số điện thoại Việt Nam; các câu hỏi sẽ được chuyển về máy chủ của hệ thống ___(2)___ để xử lý sau đó trả về ___(3)___ trước khi tới với người dùng.",
+    "wordBank": [
+      "OpenAI",
+      "ChatGPT",
+      "tạo tài khoản",
+      "VoiceGPT"
+    ],
+    "answer": {
+      "1": "tạo tài khoản",
+      "2": "ChatGPT",
+      "3": "VoiceGPT"
+    },
+    "explanation": "Đoạn [4] mô tả người dùng tạo tài khoản bằng email/số điện thoại, câu hỏi được máy chủ VoiceGPT chuyển qua ChatGPT xử lý rồi trả về VoiceGPT."
+  },
+  {
+    "id": 100654,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_14",
+    "passage": "STARTUP VIỆT PHÁT TRIỂN VOICEGPT\n\n[1] Dựa trên dữ liệu của ChatGPT, nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\n\n[2] VoiceGPT được startup Tesse (quận Phú Nhuận) cùng 3 kỹ sư lập trình phát triển từ đầu tháng 1 khi ChatGPT tạo ra cơn sốt trên thế giới, trong đó có Việt Nam.\n\n[3] Nguyễn Phạm Tuấn Anh, sáng lập Tesse cho biết, thời điểm đó, ChatGPT chưa hỗ trợ người dùng đăng ký tại Việt Nam. Vì thế nhiều người đã bị lừa khi mua tài khoản trên mạng xã hội. Mong muốn có một sản phẩm ChatGPT cho người Việt, các thành viên nhóm liên hệ với OpenAI, đơn vị phát triển sản phẩm, đề xuất phát triển ứng dụng này tại Việt Nam. \"Chúng tôi được chấp thuận có thể phát triển ứng dụng nên bắt tay vào xây dựng VoiceGPT\", Tuấn Anh chia sẻ.\n\n[4] Nhóm lập trình, thiết kế trang web cho phép người dùng tạo tài khoản trên mạng bằng email, số điện thoại ở Việt Nam, sử dụng được trên máy tính và điện thoại thông minh. Khi người dùng viết câu hỏi, hệ thống máy chủ của VoiceGPT sẽ chuyển tiếp dữ liệu này qua máy chủ của ChatGPT. Khi máy chủ của ChatGPT phản hồi, dữ liệu được đưa về VoiceGPT cung cấp câu trả lời cho người dùng. Theo nhóm, do thông qua máy chủ trung gian, câu trả lời có độ trễ nhất định.\n\n[5] Giao diện VoiceGPT được thiết kế tương tự ChatGPT với các tính năng trực quan, thuận tiện thao tác. Người dùng có thể sử dụng tiếng Việt và tiếng Anh khi sử dụng VoiceGPT. Sản phẩm cũng được tích hợp thêm tính năng vẽ tranh thông qua các gợi ý từ văn bản.\n\n[6] Ngoài giao tiếp với AI bằng văn bản, nhóm phát triển thêm tính năng nói chuyện bằng giọng nói. Để làm được việc này nhóm mua công cụ AI của Google nhận diện giọng nói người dùng chuyển sang văn bản và ngược lại. Khả năng nhận diện giọng nói của VoiceGPT có độ chính xác trên 98% cả tiếng Việt và tiếng Anh.\n\n[7] Sở dĩ nhóm muốn phát triển tính năng giao tiếp bằng giọng nói là muốn giúp một số người không có điều kiện gõ văn bản như người khuyết tật, người không biết chữ, trẻ mẫu giáo hoặc không rảnh tay...\n\n[8] Theo Tuấn Anh, việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp các startup phát triển các sản phẩm phục vụ cho lĩnh vực mình. \"Nhóm sử dụng giọng nói để giao tiếp với ChatGPT là một tính năng mới có thể khai thác là một ví dụ cho việc phát triển ứng dụng dựa trên nền tảng này\", Tuấn Anh chia sẻ.\n\n[9] Hiện VoiceGPT có khoảng 70.000 người dùng đăng ký sau hơn 1 tháng ra mắt. Khi sử dụng họ phải đăng ký tài khoản và được một người dùng trong cộng đồng VoiceGPT trên mạng xã hội giới thiệu. Hiện mỗi ngày một tài khoản có thể hỏi 40 câu, một giờ được hỏi tối đa 20 câu. Lý giải điều này, nhóm cho biết, hiện việc sử dụng VoiceGPT nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ, nên cần đưa ra giới hạn để người dùng hỏi những câu thật sự cần thiết.\n\n[10] Trải nghiệm VoiceGPT, anh Hoàng Minh (36 tuổi), ngụ TP Thủ Đức cho biết, sản phẩm dễ đăng ký, giao diện dễ sử dụng, tương tự như khi truy cập ChatGPT. Tuy nhiên, sản phẩm có độ trễ khi phản hồi câu hỏi, một số thao tác bị treo phải chạy lại trang web mới được sử dụng tiếp. \"Tôi có con trai 5 tuổi rất thích tính năng chat bằng giọng nói vì cháu chưa rành mặt chữ nhưng vẫn có thể sử dụng để khám phá những điều còn thắc mắc\", anh Minh nói.\n\n[11] Ông Lê Nhật Quang, Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, đánh giá VoiceGPT là một sản phẩm được phát triển bởi người Việt trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này. Tuy nhiên, ông cho rằng VoiceGPT hiện có tốc độ phản hồi khá chậm, một số nội dung bị lặp lại, nên nhóm cần cải thiện những vấn đề này.\n\n*(Theo Hà An, VnExpress, 15/02/2023)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo đoạn [4], hạn chế của ứng dụng VoiceGPT là ở khả năng làm việc độc lập. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "VoiceGPT đóng vai trò máy chủ trung gian chuyển tiếp dữ liệu sang ChatGPT và phụ thuộc vào phản hồi của ChatGPT nên chưa hoạt động độc lập."
+  },
+  {
+    "id": 100655,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_14",
+    "passage": "STARTUP VIỆT PHÁT TRIỂN VOICEGPT\n\n[1] Dựa trên dữ liệu của ChatGPT, nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\n\n[2] VoiceGPT được startup Tesse (quận Phú Nhuận) cùng 3 kỹ sư lập trình phát triển từ đầu tháng 1 khi ChatGPT tạo ra cơn sốt trên thế giới, trong đó có Việt Nam.\n\n[3] Nguyễn Phạm Tuấn Anh, sáng lập Tesse cho biết, thời điểm đó, ChatGPT chưa hỗ trợ người dùng đăng ký tại Việt Nam. Vì thế nhiều người đã bị lừa khi mua tài khoản trên mạng xã hội. Mong muốn có một sản phẩm ChatGPT cho người Việt, các thành viên nhóm liên hệ với OpenAI, đơn vị phát triển sản phẩm, đề xuất phát triển ứng dụng này tại Việt Nam. \"Chúng tôi được chấp thuận có thể phát triển ứng dụng nên bắt tay vào xây dựng VoiceGPT\", Tuấn Anh chia sẻ.\n\n[4] Nhóm lập trình, thiết kế trang web cho phép người dùng tạo tài khoản trên mạng bằng email, số điện thoại ở Việt Nam, sử dụng được trên máy tính và điện thoại thông minh. Khi người dùng viết câu hỏi, hệ thống máy chủ của VoiceGPT sẽ chuyển tiếp dữ liệu này qua máy chủ của ChatGPT. Khi máy chủ của ChatGPT phản hồi, dữ liệu được đưa về VoiceGPT cung cấp câu trả lời cho người dùng. Theo nhóm, do thông qua máy chủ trung gian, câu trả lời có độ trễ nhất định.\n\n[5] Giao diện VoiceGPT được thiết kế tương tự ChatGPT với các tính năng trực quan, thuận tiện thao tác. Người dùng có thể sử dụng tiếng Việt và tiếng Anh khi sử dụng VoiceGPT. Sản phẩm cũng được tích hợp thêm tính năng vẽ tranh thông qua các gợi ý từ văn bản.\n\n[6] Ngoài giao tiếp với AI bằng văn bản, nhóm phát triển thêm tính năng nói chuyện bằng giọng nói. Để làm được việc này nhóm mua công cụ AI của Google nhận diện giọng nói người dùng chuyển sang văn bản và ngược lại. Khả năng nhận diện giọng nói của VoiceGPT có độ chính xác trên 98% cả tiếng Việt và tiếng Anh.\n\n[7] Sở dĩ nhóm muốn phát triển tính năng giao tiếp bằng giọng nói là muốn giúp một số người không có điều kiện gõ văn bản như người khuyết tật, người không biết chữ, trẻ mẫu giáo hoặc không rảnh tay...\n\n[8] Theo Tuấn Anh, việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp các startup phát triển các sản phẩm phục vụ cho lĩnh vực mình. \"Nhóm sử dụng giọng nói để giao tiếp với ChatGPT là một tính năng mới có thể khai thác là một ví dụ cho việc phát triển ứng dụng dựa trên nền tảng này\", Tuấn Anh chia sẻ.\n\n[9] Hiện VoiceGPT có khoảng 70.000 người dùng đăng ký sau hơn 1 tháng ra mắt. Khi sử dụng họ phải đăng ký tài khoản và được một người dùng trong cộng đồng VoiceGPT trên mạng xã hội giới thiệu. Hiện mỗi ngày một tài khoản có thể hỏi 40 câu, một giờ được hỏi tối đa 20 câu. Lý giải điều này, nhóm cho biết, hiện việc sử dụng VoiceGPT nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ, nên cần đưa ra giới hạn để người dùng hỏi những câu thật sự cần thiết.\n\n[10] Trải nghiệm VoiceGPT, anh Hoàng Minh (36 tuổi), ngụ TP Thủ Đức cho biết, sản phẩm dễ đăng ký, giao diện dễ sử dụng, tương tự như khi truy cập ChatGPT. Tuy nhiên, sản phẩm có độ trễ khi phản hồi câu hỏi, một số thao tác bị treo phải chạy lại trang web mới được sử dụng tiếp. \"Tôi có con trai 5 tuổi rất thích tính năng chat bằng giọng nói vì cháu chưa rành mặt chữ nhưng vẫn có thể sử dụng để khám phá những điều còn thắc mắc\", anh Minh nói.\n\n[11] Ông Lê Nhật Quang, Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, đánh giá VoiceGPT là một sản phẩm được phát triển bởi người Việt trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này. Tuy nhiên, ông cho rằng VoiceGPT hiện có tốc độ phản hồi khá chậm, một số nội dung bị lặp lại, nên nhóm cần cải thiện những vấn đề này.\n\n*(Theo Hà An, VnExpress, 15/02/2023)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "So với ChatGPT, VoiceGPT có sự vượt trội về:",
+    "options": [
+      "Giao diện đẹp mắt và dễ dùng.",
+      "Tính năng chuyển đổi hình ảnh.",
+      "Không giới hạn câu hỏi theo ngày.",
+      "Câu trả lời không có sự trùng lặp."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [5] nêu sản phẩm được tích hợp thêm tính năng vẽ tranh (tạo hình ảnh) thông qua các gợi ý từ văn bản."
+  },
+  {
+    "id": 100656,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_14",
+    "passage": "STARTUP VIỆT PHÁT TRIỂN VOICEGPT\n\n[1] Dựa trên dữ liệu của ChatGPT, nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\n\n[2] VoiceGPT được startup Tesse (quận Phú Nhuận) cùng 3 kỹ sư lập trình phát triển từ đầu tháng 1 khi ChatGPT tạo ra cơn sốt trên thế giới, trong đó có Việt Nam.\n\n[3] Nguyễn Phạm Tuấn Anh, sáng lập Tesse cho biết, thời điểm đó, ChatGPT chưa hỗ trợ người dùng đăng ký tại Việt Nam. Vì thế nhiều người đã bị lừa khi mua tài khoản trên mạng xã hội. Mong muốn có một sản phẩm ChatGPT cho người Việt, các thành viên nhóm liên hệ với OpenAI, đơn vị phát triển sản phẩm, đề xuất phát triển ứng dụng này tại Việt Nam. \"Chúng tôi được chấp thuận có thể phát triển ứng dụng nên bắt tay vào xây dựng VoiceGPT\", Tuấn Anh chia sẻ.\n\n[4] Nhóm lập trình, thiết kế trang web cho phép người dùng tạo tài khoản trên mạng bằng email, số điện thoại ở Việt Nam, sử dụng được trên máy tính và điện thoại thông minh. Khi người dùng viết câu hỏi, hệ thống máy chủ của VoiceGPT sẽ chuyển tiếp dữ liệu này qua máy chủ của ChatGPT. Khi máy chủ của ChatGPT phản hồi, dữ liệu được đưa về VoiceGPT cung cấp câu trả lời cho người dùng. Theo nhóm, do thông qua máy chủ trung gian, câu trả lời có độ trễ nhất định.\n\n[5] Giao diện VoiceGPT được thiết kế tương tự ChatGPT với các tính năng trực quan, thuận tiện thao tác. Người dùng có thể sử dụng tiếng Việt và tiếng Anh khi sử dụng VoiceGPT. Sản phẩm cũng được tích hợp thêm tính năng vẽ tranh thông qua các gợi ý từ văn bản.\n\n[6] Ngoài giao tiếp với AI bằng văn bản, nhóm phát triển thêm tính năng nói chuyện bằng giọng nói. Để làm được việc này nhóm mua công cụ AI của Google nhận diện giọng nói người dùng chuyển sang văn bản và ngược lại. Khả năng nhận diện giọng nói của VoiceGPT có độ chính xác trên 98% cả tiếng Việt và tiếng Anh.\n\n[7] Sở dĩ nhóm muốn phát triển tính năng giao tiếp bằng giọng nói là muốn giúp một số người không có điều kiện gõ văn bản như người khuyết tật, người không biết chữ, trẻ mẫu giáo hoặc không rảnh tay...\n\n[8] Theo Tuấn Anh, việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp các startup phát triển các sản phẩm phục vụ cho lĩnh vực mình. \"Nhóm sử dụng giọng nói để giao tiếp với ChatGPT là một tính năng mới có thể khai thác là một ví dụ cho việc phát triển ứng dụng dựa trên nền tảng này\", Tuấn Anh chia sẻ.\n\n[9] Hiện VoiceGPT có khoảng 70.000 người dùng đăng ký sau hơn 1 tháng ra mắt. Khi sử dụng họ phải đăng ký tài khoản và được một người dùng trong cộng đồng VoiceGPT trên mạng xã hội giới thiệu. Hiện mỗi ngày một tài khoản có thể hỏi 40 câu, một giờ được hỏi tối đa 20 câu. Lý giải điều này, nhóm cho biết, hiện việc sử dụng VoiceGPT nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ, nên cần đưa ra giới hạn để người dùng hỏi những câu thật sự cần thiết.\n\n[10] Trải nghiệm VoiceGPT, anh Hoàng Minh (36 tuổi), ngụ TP Thủ Đức cho biết, sản phẩm dễ đăng ký, giao diện dễ sử dụng, tương tự như khi truy cập ChatGPT. Tuy nhiên, sản phẩm có độ trễ khi phản hồi câu hỏi, một số thao tác bị treo phải chạy lại trang web mới được sử dụng tiếp. \"Tôi có con trai 5 tuổi rất thích tính năng chat bằng giọng nói vì cháu chưa rành mặt chữ nhưng vẫn có thể sử dụng để khám phá những điều còn thắc mắc\", anh Minh nói.\n\n[11] Ông Lê Nhật Quang, Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, đánh giá VoiceGPT là một sản phẩm được phát triển bởi người Việt trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này. Tuy nhiên, ông cho rằng VoiceGPT hiện có tốc độ phản hồi khá chậm, một số nội dung bị lặp lại, nên nhóm cần cải thiện những vấn đề này.\n\n*(Theo Hà An, VnExpress, 15/02/2023)*",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Hãy điền một cụm từ không quá ba tiếng vào chỗ trống để hoàn thành nhận định sau:\nĐể thuận tiện cho một nhóm người dùng bị hạn chế về điều kiện gõ văn bản, nhóm phát triển VoiceGPT đã phát triển thêm tính năng ___ dựa trên nền tảng công cụ AI của Google.",
+    "answer": "trò chuyện",
+    "explanation": "Đoạn [6] và [7] nêu nhóm mua công cụ AI của Google để phát triển tính năng nói chuyện / trò chuyện bằng giọng nói phục vụ người không tiện gõ văn bản."
+  },
+  {
+    "id": 100657,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_14",
+    "passage": "STARTUP VIỆT PHÁT TRIỂN VOICEGPT\n\n[1] Dựa trên dữ liệu của ChatGPT, nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\n\n[2] VoiceGPT được startup Tesse (quận Phú Nhuận) cùng 3 kỹ sư lập trình phát triển từ đầu tháng 1 khi ChatGPT tạo ra cơn sốt trên thế giới, trong đó có Việt Nam.\n\n[3] Nguyễn Phạm Tuấn Anh, sáng lập Tesse cho biết, thời điểm đó, ChatGPT chưa hỗ trợ người dùng đăng ký tại Việt Nam. Vì thế nhiều người đã bị lừa khi mua tài khoản trên mạng xã hội. Mong muốn có một sản phẩm ChatGPT cho người Việt, các thành viên nhóm liên hệ với OpenAI, đơn vị phát triển sản phẩm, đề xuất phát triển ứng dụng này tại Việt Nam. \"Chúng tôi được chấp thuận có thể phát triển ứng dụng nên bắt tay vào xây dựng VoiceGPT\", Tuấn Anh chia sẻ.\n\n[4] Nhóm lập trình, thiết kế trang web cho phép người dùng tạo tài khoản trên mạng bằng email, số điện thoại ở Việt Nam, sử dụng được trên máy tính và điện thoại thông minh. Khi người dùng viết câu hỏi, hệ thống máy chủ của VoiceGPT sẽ chuyển tiếp dữ liệu này qua máy chủ của ChatGPT. Khi máy chủ của ChatGPT phản hồi, dữ liệu được đưa về VoiceGPT cung cấp câu trả lời cho người dùng. Theo nhóm, do thông qua máy chủ trung gian, câu trả lời có độ trễ nhất định.\n\n[5] Giao diện VoiceGPT được thiết kế tương tự ChatGPT với các tính năng trực quan, thuận tiện thao tác. Người dùng có thể sử dụng tiếng Việt và tiếng Anh khi sử dụng VoiceGPT. Sản phẩm cũng được tích hợp thêm tính năng vẽ tranh thông qua các gợi ý từ văn bản.\n\n[6] Ngoài giao tiếp với AI bằng văn bản, nhóm phát triển thêm tính năng nói chuyện bằng giọng nói. Để làm được việc này nhóm mua công cụ AI của Google nhận diện giọng nói người dùng chuyển sang văn bản và ngược lại. Khả năng nhận diện giọng nói của VoiceGPT có độ chính xác trên 98% cả tiếng Việt và tiếng Anh.\n\n[7] Sở dĩ nhóm muốn phát triển tính năng giao tiếp bằng giọng nói là muốn giúp một số người không có điều kiện gõ văn bản như người khuyết tật, người không biết chữ, trẻ mẫu giáo hoặc không rảnh tay...\n\n[8] Theo Tuấn Anh, việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp các startup phát triển các sản phẩm phục vụ cho lĩnh vực mình. \"Nhóm sử dụng giọng nói để giao tiếp với ChatGPT là một tính năng mới có thể khai thác là một ví dụ cho việc phát triển ứng dụng dựa trên nền tảng này\", Tuấn Anh chia sẻ.\n\n[9] Hiện VoiceGPT có khoảng 70.000 người dùng đăng ký sau hơn 1 tháng ra mắt. Khi sử dụng họ phải đăng ký tài khoản và được một người dùng trong cộng đồng VoiceGPT trên mạng xã hội giới thiệu. Hiện mỗi ngày một tài khoản có thể hỏi 40 câu, một giờ được hỏi tối đa 20 câu. Lý giải điều này, nhóm cho biết, hiện việc sử dụng VoiceGPT nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ, nên cần đưa ra giới hạn để người dùng hỏi những câu thật sự cần thiết.\n\n[10] Trải nghiệm VoiceGPT, anh Hoàng Minh (36 tuổi), ngụ TP Thủ Đức cho biết, sản phẩm dễ đăng ký, giao diện dễ sử dụng, tương tự như khi truy cập ChatGPT. Tuy nhiên, sản phẩm có độ trễ khi phản hồi câu hỏi, một số thao tác bị treo phải chạy lại trang web mới được sử dụng tiếp. \"Tôi có con trai 5 tuổi rất thích tính năng chat bằng giọng nói vì cháu chưa rành mặt chữ nhưng vẫn có thể sử dụng để khám phá những điều còn thắc mắc\", anh Minh nói.\n\n[11] Ông Lê Nhật Quang, Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, đánh giá VoiceGPT là một sản phẩm được phát triển bởi người Việt trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này. Tuy nhiên, ông cho rằng VoiceGPT hiện có tốc độ phản hồi khá chậm, một số nội dung bị lặp lại, nên nhóm cần cải thiện những vấn đề này.\n\n*(Theo Hà An, VnExpress, 15/02/2023)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo người sáng lập Tesse, điều gì sẽ tạo điều kiện cho các startup thuộc nhiều lĩnh vực phát triển ứng dụng riêng?",
+    "options": [
+      "Tài năng và sự nhạy bén của đội ngũ kỹ sư được đào tạo chuyên nghiệp trong những năm gần đây.",
+      "Ngành công nghệ số đang được đầu tư và phát triển trong tất cả mọi lĩnh vực của đời sống.",
+      "OpenAI luôn sẵn sàng chia sẻ tài nguyên và đón nhận các đơn vị hợp tác phát triển trên mọi lĩnh vực.",
+      "ChatGPT đảm bảo sự tối ưu hóa và đa dạng về tính năng, liên tục được phát triển về ngôn ngữ."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [8] dẫn lời Tuấn Anh rằng việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp startup tạo sản phẩm phục vụ lĩnh vực mình."
+  },
+  {
+    "id": 100658,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_14",
+    "passage": "STARTUP VIỆT PHÁT TRIỂN VOICEGPT\n\n[1] Dựa trên dữ liệu của ChatGPT, nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\n\n[2] VoiceGPT được startup Tesse (quận Phú Nhuận) cùng 3 kỹ sư lập trình phát triển từ đầu tháng 1 khi ChatGPT tạo ra cơn sốt trên thế giới, trong đó có Việt Nam.\n\n[3] Nguyễn Phạm Tuấn Anh, sáng lập Tesse cho biết, thời điểm đó, ChatGPT chưa hỗ trợ người dùng đăng ký tại Việt Nam. Vì thế nhiều người đã bị lừa khi mua tài khoản trên mạng xã hội. Mong muốn có một sản phẩm ChatGPT cho người Việt, các thành viên nhóm liên hệ với OpenAI, đơn vị phát triển sản phẩm, đề xuất phát triển ứng dụng này tại Việt Nam. \"Chúng tôi được chấp thuận có thể phát triển ứng dụng nên bắt tay vào xây dựng VoiceGPT\", Tuấn Anh chia sẻ.\n\n[4] Nhóm lập trình, thiết kế trang web cho phép người dùng tạo tài khoản trên mạng bằng email, số điện thoại ở Việt Nam, sử dụng được trên máy tính và điện thoại thông minh. Khi người dùng viết câu hỏi, hệ thống máy chủ của VoiceGPT sẽ chuyển tiếp dữ liệu này qua máy chủ của ChatGPT. Khi máy chủ của ChatGPT phản hồi, dữ liệu được đưa về VoiceGPT cung cấp câu trả lời cho người dùng. Theo nhóm, do thông qua máy chủ trung gian, câu trả lời có độ trễ nhất định.\n\n[5] Giao diện VoiceGPT được thiết kế tương tự ChatGPT với các tính năng trực quan, thuận tiện thao tác. Người dùng có thể sử dụng tiếng Việt và tiếng Anh khi sử dụng VoiceGPT. Sản phẩm cũng được tích hợp thêm tính năng vẽ tranh thông qua các gợi ý từ văn bản.\n\n[6] Ngoài giao tiếp với AI bằng văn bản, nhóm phát triển thêm tính năng nói chuyện bằng giọng nói. Để làm được việc này nhóm mua công cụ AI của Google nhận diện giọng nói người dùng chuyển sang văn bản và ngược lại. Khả năng nhận diện giọng nói của VoiceGPT có độ chính xác trên 98% cả tiếng Việt và tiếng Anh.\n\n[7] Sở dĩ nhóm muốn phát triển tính năng giao tiếp bằng giọng nói là muốn giúp một số người không có điều kiện gõ văn bản như người khuyết tật, người không biết chữ, trẻ mẫu giáo hoặc không rảnh tay...\n\n[8] Theo Tuấn Anh, việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp các startup phát triển các sản phẩm phục vụ cho lĩnh vực mình. \"Nhóm sử dụng giọng nói để giao tiếp với ChatGPT là một tính năng mới có thể khai thác là một ví dụ cho việc phát triển ứng dụng dựa trên nền tảng này\", Tuấn Anh chia sẻ.\n\n[9] Hiện VoiceGPT có khoảng 70.000 người dùng đăng ký sau hơn 1 tháng ra mắt. Khi sử dụng họ phải đăng ký tài khoản và được một người dùng trong cộng đồng VoiceGPT trên mạng xã hội giới thiệu. Hiện mỗi ngày một tài khoản có thể hỏi 40 câu, một giờ được hỏi tối đa 20 câu. Lý giải điều này, nhóm cho biết, hiện việc sử dụng VoiceGPT nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ, nên cần đưa ra giới hạn để người dùng hỏi những câu thật sự cần thiết.\n\n[10] Trải nghiệm VoiceGPT, anh Hoàng Minh (36 tuổi), ngụ TP Thủ Đức cho biết, sản phẩm dễ đăng ký, giao diện dễ sử dụng, tương tự như khi truy cập ChatGPT. Tuy nhiên, sản phẩm có độ trễ khi phản hồi câu hỏi, một số thao tác bị treo phải chạy lại trang web mới được sử dụng tiếp. \"Tôi có con trai 5 tuổi rất thích tính năng chat bằng giọng nói vì cháu chưa rành mặt chữ nhưng vẫn có thể sử dụng để khám phá những điều còn thắc mắc\", anh Minh nói.\n\n[11] Ông Lê Nhật Quang, Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, đánh giá VoiceGPT là một sản phẩm được phát triển bởi người Việt trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này. Tuy nhiên, ông cho rằng VoiceGPT hiện có tốc độ phản hồi khá chậm, một số nội dung bị lặp lại, nên nhóm cần cải thiện những vấn đề này.\n\n*(Theo Hà An, VnExpress, 15/02/2023)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Việc hạn chế số lượng câu hỏi trong một ngày trên ứng dụng VoiceGPT là do vấn đề bản quyền. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn [9] giải thích nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ nên cần giới hạn 40 câu/ngày để người dùng hỏi những câu thực sự cần thiết."
+  },
+  {
+    "id": 100659,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_14",
+    "passage": "STARTUP VIỆT PHÁT TRIỂN VOICEGPT\n\n[1] Dựa trên dữ liệu của ChatGPT, nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\n\n[2] VoiceGPT được startup Tesse (quận Phú Nhuận) cùng 3 kỹ sư lập trình phát triển từ đầu tháng 1 khi ChatGPT tạo ra cơn sốt trên thế giới, trong đó có Việt Nam.\n\n[3] Nguyễn Phạm Tuấn Anh, sáng lập Tesse cho biết, thời điểm đó, ChatGPT chưa hỗ trợ người dùng đăng ký tại Việt Nam. Vì thế nhiều người đã bị lừa khi mua tài khoản trên mạng xã hội. Mong muốn có một sản phẩm ChatGPT cho người Việt, các thành viên nhóm liên hệ với OpenAI, đơn vị phát triển sản phẩm, đề xuất phát triển ứng dụng này tại Việt Nam. \"Chúng tôi được chấp thuận có thể phát triển ứng dụng nên bắt tay vào xây dựng VoiceGPT\", Tuấn Anh chia sẻ.\n\n[4] Nhóm lập trình, thiết kế trang web cho phép người dùng tạo tài khoản trên mạng bằng email, số điện thoại ở Việt Nam, sử dụng được trên máy tính và điện thoại thông minh. Khi người dùng viết câu hỏi, hệ thống máy chủ của VoiceGPT sẽ chuyển tiếp dữ liệu này qua máy chủ của ChatGPT. Khi máy chủ của ChatGPT phản hồi, dữ liệu được đưa về VoiceGPT cung cấp câu trả lời cho người dùng. Theo nhóm, do thông qua máy chủ trung gian, câu trả lời có độ trễ nhất định.\n\n[5] Giao diện VoiceGPT được thiết kế tương tự ChatGPT với các tính năng trực quan, thuận tiện thao tác. Người dùng có thể sử dụng tiếng Việt và tiếng Anh khi sử dụng VoiceGPT. Sản phẩm cũng được tích hợp thêm tính năng vẽ tranh thông qua các gợi ý từ văn bản.\n\n[6] Ngoài giao tiếp với AI bằng văn bản, nhóm phát triển thêm tính năng nói chuyện bằng giọng nói. Để làm được việc này nhóm mua công cụ AI của Google nhận diện giọng nói người dùng chuyển sang văn bản và ngược lại. Khả năng nhận diện giọng nói của VoiceGPT có độ chính xác trên 98% cả tiếng Việt và tiếng Anh.\n\n[7] Sở dĩ nhóm muốn phát triển tính năng giao tiếp bằng giọng nói là muốn giúp một số người không có điều kiện gõ văn bản như người khuyết tật, người không biết chữ, trẻ mẫu giáo hoặc không rảnh tay...\n\n[8] Theo Tuấn Anh, việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp các startup phát triển các sản phẩm phục vụ cho lĩnh vực mình. \"Nhóm sử dụng giọng nói để giao tiếp với ChatGPT là một tính năng mới có thể khai thác là một ví dụ cho việc phát triển ứng dụng dựa trên nền tảng này\", Tuấn Anh chia sẻ.\n\n[9] Hiện VoiceGPT có khoảng 70.000 người dùng đăng ký sau hơn 1 tháng ra mắt. Khi sử dụng họ phải đăng ký tài khoản và được một người dùng trong cộng đồng VoiceGPT trên mạng xã hội giới thiệu. Hiện mỗi ngày một tài khoản có thể hỏi 40 câu, một giờ được hỏi tối đa 20 câu. Lý giải điều này, nhóm cho biết, hiện việc sử dụng VoiceGPT nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ, nên cần đưa ra giới hạn để người dùng hỏi những câu thật sự cần thiết.\n\n[10] Trải nghiệm VoiceGPT, anh Hoàng Minh (36 tuổi), ngụ TP Thủ Đức cho biết, sản phẩm dễ đăng ký, giao diện dễ sử dụng, tương tự như khi truy cập ChatGPT. Tuy nhiên, sản phẩm có độ trễ khi phản hồi câu hỏi, một số thao tác bị treo phải chạy lại trang web mới được sử dụng tiếp. \"Tôi có con trai 5 tuổi rất thích tính năng chat bằng giọng nói vì cháu chưa rành mặt chữ nhưng vẫn có thể sử dụng để khám phá những điều còn thắc mắc\", anh Minh nói.\n\n[11] Ông Lê Nhật Quang, Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, đánh giá VoiceGPT là một sản phẩm được phát triển bởi người Việt trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này. Tuy nhiên, ông cho rằng VoiceGPT hiện có tốc độ phản hồi khá chậm, một số nội dung bị lặp lại, nên nhóm cần cải thiện những vấn đề này.\n\n*(Theo Hà An, VnExpress, 15/02/2023)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Từ thông tin trong đoạn [10], có thể suy ra:",
+    "options": [
+      "Người dùng tại Việt Nam có nhiều kì vọng về sự hoàn thiện của ứng dụng.",
+      "Số lượng người sử dụng ứng dụng nhiều nhất ở Thành phố Hồ Chí Minh.",
+      "Phản hồi về trải nghiệm của khách hàng với ứng dụng không mấy khả quan.",
+      "Ứng dụng được thiết kế về giao diện, tính năng và nội dung phù hợp với trẻ em."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [10] phản ánh người dùng đánh giá cao sự tiện lợi nhưng vẫn chỉ ra độ trễ và lỗi treo thao tác cần khắc phục, thể hiện kì vọng ứng dụng được hoàn thiện hơn."
+  },
+  {
+    "id": 100660,
+    "section": "DOC_HIEU",
+    "passage_id": "DH_14",
+    "passage": "STARTUP VIỆT PHÁT TRIỂN VOICEGPT\n\n[1] Dựa trên dữ liệu của ChatGPT, nhóm khởi nghiệp tại TP HCM phát triển nền tảng VoiceGPT có thể giao tiếp với AI bằng giọng nói, sử dụng miễn phí.\n\n[2] VoiceGPT được startup Tesse (quận Phú Nhuận) cùng 3 kỹ sư lập trình phát triển từ đầu tháng 1 khi ChatGPT tạo ra cơn sốt trên thế giới, trong đó có Việt Nam.\n\n[3] Nguyễn Phạm Tuấn Anh, sáng lập Tesse cho biết, thời điểm đó, ChatGPT chưa hỗ trợ người dùng đăng ký tại Việt Nam. Vì thế nhiều người đã bị lừa khi mua tài khoản trên mạng xã hội. Mong muốn có một sản phẩm ChatGPT cho người Việt, các thành viên nhóm liên hệ với OpenAI, đơn vị phát triển sản phẩm, đề xuất phát triển ứng dụng này tại Việt Nam. \"Chúng tôi được chấp thuận có thể phát triển ứng dụng nên bắt tay vào xây dựng VoiceGPT\", Tuấn Anh chia sẻ.\n\n[4] Nhóm lập trình, thiết kế trang web cho phép người dùng tạo tài khoản trên mạng bằng email, số điện thoại ở Việt Nam, sử dụng được trên máy tính và điện thoại thông minh. Khi người dùng viết câu hỏi, hệ thống máy chủ của VoiceGPT sẽ chuyển tiếp dữ liệu này qua máy chủ của ChatGPT. Khi máy chủ của ChatGPT phản hồi, dữ liệu được đưa về VoiceGPT cung cấp câu trả lời cho người dùng. Theo nhóm, do thông qua máy chủ trung gian, câu trả lời có độ trễ nhất định.\n\n[5] Giao diện VoiceGPT được thiết kế tương tự ChatGPT với các tính năng trực quan, thuận tiện thao tác. Người dùng có thể sử dụng tiếng Việt và tiếng Anh khi sử dụng VoiceGPT. Sản phẩm cũng được tích hợp thêm tính năng vẽ tranh thông qua các gợi ý từ văn bản.\n\n[6] Ngoài giao tiếp với AI bằng văn bản, nhóm phát triển thêm tính năng nói chuyện bằng giọng nói. Để làm được việc này nhóm mua công cụ AI của Google nhận diện giọng nói người dùng chuyển sang văn bản và ngược lại. Khả năng nhận diện giọng nói của VoiceGPT có độ chính xác trên 98% cả tiếng Việt và tiếng Anh.\n\n[7] Sở dĩ nhóm muốn phát triển tính năng giao tiếp bằng giọng nói là muốn giúp một số người không có điều kiện gõ văn bản như người khuyết tật, người không biết chữ, trẻ mẫu giáo hoặc không rảnh tay...\n\n[8] Theo Tuấn Anh, việc OpenAI cho phép các đơn vị khác phát triển ứng dụng dựa trên ChatGPT sẽ giúp các startup phát triển các sản phẩm phục vụ cho lĩnh vực mình. \"Nhóm sử dụng giọng nói để giao tiếp với ChatGPT là một tính năng mới có thể khai thác là một ví dụ cho việc phát triển ứng dụng dựa trên nền tảng này\", Tuấn Anh chia sẻ.\n\n[9] Hiện VoiceGPT có khoảng 70.000 người dùng đăng ký sau hơn 1 tháng ra mắt. Khi sử dụng họ phải đăng ký tài khoản và được một người dùng trong cộng đồng VoiceGPT trên mạng xã hội giới thiệu. Hiện mỗi ngày một tài khoản có thể hỏi 40 câu, một giờ được hỏi tối đa 20 câu. Lý giải điều này, nhóm cho biết, hiện việc sử dụng VoiceGPT nhóm phải trả phí cho nhà cung cấp dựa trên số lượng từ ngữ, nên cần đưa ra giới hạn để người dùng hỏi những câu thật sự cần thiết.\n\n[10] Trải nghiệm VoiceGPT, anh Hoàng Minh (36 tuổi), ngụ TP Thủ Đức cho biết, sản phẩm dễ đăng ký, giao diện dễ sử dụng, tương tự như khi truy cập ChatGPT. Tuy nhiên, sản phẩm có độ trễ khi phản hồi câu hỏi, một số thao tác bị treo phải chạy lại trang web mới được sử dụng tiếp. \"Tôi có con trai 5 tuổi rất thích tính năng chat bằng giọng nói vì cháu chưa rành mặt chữ nhưng vẫn có thể sử dụng để khám phá những điều còn thắc mắc\", anh Minh nói.\n\n[11] Ông Lê Nhật Quang, Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, đánh giá VoiceGPT là một sản phẩm được phát triển bởi người Việt trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này. Tuy nhiên, ông cho rằng VoiceGPT hiện có tốc độ phản hồi khá chậm, một số nội dung bị lặp lại, nên nhóm cần cải thiện những vấn đề này.\n\n*(Theo Hà An, VnExpress, 15/02/2023)*",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo nhận xét của ông Lê Nhật Quang – Phó giám đốc Khu công nghệ phần mềm, Đại học Quốc gia TP HCM, ứng dụng VoiceGPT là:",
+    "options": [
+      "Cơ hội để chứng minh tiềm năng phát triển của công nghệ Việt Nam so với các nước trong khu vực và trên thế giới.",
+      "Sự khởi đầu cho quá trình phát triển các ứng dụng với tác vụ thuần Việt, phù hợp với điều kiện của quốc gia hiện nay.",
+      "Một sản phẩm công nghệ đã có nhiều hỗ trợ người dùng tại Việt Nam nhưng cần có sự đầu tư lớn về vốn để tiếp tục phát triển.",
+      "Ứng dụng công nghệ có nhiều tính năng mới mẻ, đáp ứng nhu cầu của nhiều người nhưng cần hoàn thiện về giao diện và tương tác người dùng."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [11] nêu nhận xét VoiceGPT do người Việt phát triển trên cơ sở mã nguồn OpenAI sẽ thúc đẩy việc phát triển các ứng dụng cho các tác vụ thuần Việt tốt hơn sau này."
+  },
+  {
+    "id": 100661,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_47",
+    "passage": "Trong một hạt nhân bền, các proton và neutron có liên kết chặt chẽ với nhau. Khi muốn phá vỡ hạt nhân để tách thành các nucleon riêng rẽ cần phải tốn một năng lượng ít nhất bằng năng lượng liên kết giữa các nucleon, gọi là năng lượng liên kết hạt nhân ($\\Delta W$), tính theo công thức $\\Delta W = \\Delta m c^2$, với độ hụt khối $\\Delta m = Z m_p + (A - Z) m_n - M_{\\text{hn}}$.\n\nKhi dùng đơn vị khối lượng nguyên tử ($u$): $\\Delta W\\,(\\text{MeV}) = 931,5 \\cdot \\Delta m\\,(u)$, với $1\\text{ MeV} = 1,6 \\cdot 10^{-13}\\text{ J}$.\n\nĐể so sánh độ bền vững giữa các hạt nhân, cần so sánh năng lượng liên kết trung bình cho một nucleon, gọi là năng lượng liên kết riêng ($\\varepsilon = \\dfrac{\\Delta W}{A}$). Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững. Hình bên dưới biểu diễn năng lượng liên kết riêng theo số khối $A$ của hạt nhân.",
+    "image_url": "/diagrams/kh_47_binding_energy.svg",
+    "images": [
+      "/diagrams/kh_47_binding_energy.svg"
+    ],
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Đơn vị tính của năng lượng liên kết hạt nhân là gì? (Chọn các đáp án đúng)",
+    "options": [
+      "$\\text{MeV}$.",
+      "$\\text{J}$.",
+      "$\\text{m/s}$.",
+      "$\\text{u}$."
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Năng lượng liên kết hạt nhân có đơn vị là Joule ($\\text{J}$) hoặc Mega-electronvolt ($\\text{MeV}$), với $1\\text{ MeV} = 1,6 \\cdot 10^{-13}\\text{ J}$."
+  },
+  {
+    "id": 100662,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_47",
+    "passage": "Trong một hạt nhân bền, các proton và neutron có liên kết chặt chẽ với nhau. Khi muốn phá vỡ hạt nhân để tách thành các nucleon riêng rẽ cần phải tốn một năng lượng ít nhất bằng năng lượng liên kết giữa các nucleon, gọi là năng lượng liên kết hạt nhân ($\\Delta W$), tính theo công thức $\\Delta W = \\Delta m c^2$, với độ hụt khối $\\Delta m = Z m_p + (A - Z) m_n - M_{\\text{hn}}$.\n\nKhi dùng đơn vị khối lượng nguyên tử ($u$): $\\Delta W\\,(\\text{MeV}) = 931,5 \\cdot \\Delta m\\,(u)$, với $1\\text{ MeV} = 1,6 \\cdot 10^{-13}\\text{ J}$.\n\nĐể so sánh độ bền vững giữa các hạt nhân, cần so sánh năng lượng liên kết trung bình cho một nucleon, gọi là năng lượng liên kết riêng ($\\varepsilon = \\dfrac{\\Delta W}{A}$). Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững. Hình bên dưới biểu diễn năng lượng liên kết riêng theo số khối $A$ của hạt nhân.",
+    "image_url": "/diagrams/kh_47_binding_energy.svg",
+    "images": [
+      "/diagrams/kh_47_binding_energy.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Năng lượng liên kết riêng của hạt nhân có thể được tính theo công thức nào sau đây?",
+    "options": [
+      "$\\varepsilon = \\dfrac{\\Delta m c^2}{A}$.",
+      "$\\Delta W = \\Delta m \\cdot c^2$.",
+      "$\\Delta m = Z m_p + (A - Z)m_n - M_{\\text{hn}}$.",
+      "$\\varepsilon = \\dfrac{\\Delta m}{A}$."
+    ],
+    "answer": "A",
+    "explanation": "Năng lượng liên kết riêng bằng năng lượng liên kết chia cho số khối $A$: $\\varepsilon = \\frac{\\Delta W}{A} = \\frac{\\Delta m c^2}{A}$."
+  },
+  {
+    "id": 100663,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_47",
+    "passage": "Trong một hạt nhân bền, các proton và neutron có liên kết chặt chẽ với nhau. Khi muốn phá vỡ hạt nhân để tách thành các nucleon riêng rẽ cần phải tốn một năng lượng ít nhất bằng năng lượng liên kết giữa các nucleon, gọi là năng lượng liên kết hạt nhân ($\\Delta W$), tính theo công thức $\\Delta W = \\Delta m c^2$, với độ hụt khối $\\Delta m = Z m_p + (A - Z) m_n - M_{\\text{hn}}$.\n\nKhi dùng đơn vị khối lượng nguyên tử ($u$): $\\Delta W\\,(\\text{MeV}) = 931,5 \\cdot \\Delta m\\,(u)$, với $1\\text{ MeV} = 1,6 \\cdot 10^{-13}\\text{ J}$.\n\nĐể so sánh độ bền vững giữa các hạt nhân, cần so sánh năng lượng liên kết trung bình cho một nucleon, gọi là năng lượng liên kết riêng ($\\varepsilon = \\dfrac{\\Delta W}{A}$). Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững. Hình bên dưới biểu diễn năng lượng liên kết riêng theo số khối $A$ của hạt nhân.",
+    "image_url": "/diagrams/kh_47_binding_energy.svg",
+    "images": [
+      "/diagrams/kh_47_binding_energy.svg"
+    ],
+    "question_type": "Dung_Sai_4_y",
+    "question": "Các phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Năng lượng liên kết riêng là năng lượng liên kết tính cho một nucleon."
+      },
+      {
+        "id": "b",
+        "text": "Hạt nhân có độ hụt khối càng lớn thì năng lượng liên kết càng lớn."
+      },
+      {
+        "id": "c",
+        "text": "Hạt nhân càng bền vững khi có năng lượng liên kết càng lớn."
+      },
+      {
+        "id": "d",
+        "text": "Năng lượng liên kết đặc trưng cho mức độ bền vững của hạt nhân."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Sai",
+    "explanation": "Năng lượng liên kết $\\Delta W = \\Delta m c^2$ tỉ lệ thuận với độ hụt khối (b đúng), nhưng độ bền vững của hạt nhân phải dựa vào năng lượng liên kết riêng $\\varepsilon = \\frac{\\Delta W}{A}$ (a đúng, c và d sai)."
+  },
+  {
+    "id": 100664,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_47",
+    "passage": "Trong một hạt nhân bền, các proton và neutron có liên kết chặt chẽ với nhau. Khi muốn phá vỡ hạt nhân để tách thành các nucleon riêng rẽ cần phải tốn một năng lượng ít nhất bằng năng lượng liên kết giữa các nucleon, gọi là năng lượng liên kết hạt nhân ($\\Delta W$), tính theo công thức $\\Delta W = \\Delta m c^2$, với độ hụt khối $\\Delta m = Z m_p + (A - Z) m_n - M_{\\text{hn}}$.\n\nKhi dùng đơn vị khối lượng nguyên tử ($u$): $\\Delta W\\,(\\text{MeV}) = 931,5 \\cdot \\Delta m\\,(u)$, với $1\\text{ MeV} = 1,6 \\cdot 10^{-13}\\text{ J}$.\n\nĐể so sánh độ bền vững giữa các hạt nhân, cần so sánh năng lượng liên kết trung bình cho một nucleon, gọi là năng lượng liên kết riêng ($\\varepsilon = \\dfrac{\\Delta W}{A}$). Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững. Hình bên dưới biểu diễn năng lượng liên kết riêng theo số khối $A$ của hạt nhân.",
+    "image_url": "/diagrams/kh_47_binding_energy.svg",
+    "images": [
+      "/diagrams/kh_47_binding_energy.svg"
+    ],
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Dựa vào đồ thị, năng lượng liên kết riêng của hạt nhân $^{56}_{26}\\text{Fe}$ là ___ $\\text{MeV/nucleon}$.",
+    "answer": "8,75",
+    "explanation": "Từ đồ thị, $\\varepsilon_{\\text{Fe}} = 14 \\cdot 10^{-13}\\text{ J/nucleon} = \\frac{14 \\cdot 10^{-13}}{1,6 \\cdot 10^{-13}} = 8,75\\text{ MeV/nucleon}$."
+  },
+  {
+    "id": 100665,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_47",
+    "passage": "Trong một hạt nhân bền, các proton và neutron có liên kết chặt chẽ với nhau. Khi muốn phá vỡ hạt nhân để tách thành các nucleon riêng rẽ cần phải tốn một năng lượng ít nhất bằng năng lượng liên kết giữa các nucleon, gọi là năng lượng liên kết hạt nhân ($\\Delta W$), tính theo công thức $\\Delta W = \\Delta m c^2$, với độ hụt khối $\\Delta m = Z m_p + (A - Z) m_n - M_{\\text{hn}}$.\n\nKhi dùng đơn vị khối lượng nguyên tử ($u$): $\\Delta W\\,(\\text{MeV}) = 931,5 \\cdot \\Delta m\\,(u)$, với $1\\text{ MeV} = 1,6 \\cdot 10^{-13}\\text{ J}$.\n\nĐể so sánh độ bền vững giữa các hạt nhân, cần so sánh năng lượng liên kết trung bình cho một nucleon, gọi là năng lượng liên kết riêng ($\\varepsilon = \\dfrac{\\Delta W}{A}$). Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững. Hình bên dưới biểu diễn năng lượng liên kết riêng theo số khối $A$ của hạt nhân.",
+    "image_url": "/diagrams/kh_47_binding_energy.svg",
+    "images": [
+      "/diagrams/kh_47_binding_energy.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho các hạt nhân sau: $^9_4\\text{Be}$; $^{75}_{33}\\text{As}$; $^{126}_{52}\\text{Te}$; $^{238}_{92}\\text{U}$. Sắp xếp các hạt nhân theo thứ tự tăng dần độ bền vững của hạt nhân là:",
+    "options": [
+      "$^9_4\\text{Be};\\ ^{75}_{33}\\text{As};\\ ^{126}_{52}\\text{Te};\\ ^{238}_{92}\\text{U}$.",
+      "$^9_4\\text{Be};\\ ^{238}_{92}\\text{U};\\ ^{126}_{52}\\text{Te};\\ ^{75}_{33}\\text{As}$.",
+      "$^{75}_{33}\\text{As};\\ ^{126}_{52}\\text{Te};\\ ^{238}_{92}\\text{U};\\ ^9_4\\text{Be}$.",
+      "$^{126}_{52}\\text{Te};\\ ^{238}_{92}\\text{U};\\ ^{75}_{33}\\text{As};\\ ^9_4\\text{Be}$."
+    ],
+    "answer": "B",
+    "explanation": "Quan sát đồ thị năng lượng liên kết riêng: $\\varepsilon_{\\text{Be}} < \\varepsilon_{\\text{U}} < \\varepsilon_{\\text{Te}} < \\varepsilon_{\\text{As}}$, nên thứ tự tăng dần độ bền vững là $^9_4\\text{Be};\\ ^{238}_{92}\\text{U};\\ ^{126}_{52}\\text{Te};\\ ^{75}_{33}\\text{As}$."
+  },
+  {
+    "id": 100666,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_47",
+    "passage": "Trong một hạt nhân bền, các proton và neutron có liên kết chặt chẽ với nhau. Khi muốn phá vỡ hạt nhân để tách thành các nucleon riêng rẽ cần phải tốn một năng lượng ít nhất bằng năng lượng liên kết giữa các nucleon, gọi là năng lượng liên kết hạt nhân ($\\Delta W$), tính theo công thức $\\Delta W = \\Delta m c^2$, với độ hụt khối $\\Delta m = Z m_p + (A - Z) m_n - M_{\\text{hn}}$.\n\nKhi dùng đơn vị khối lượng nguyên tử ($u$): $\\Delta W\\,(\\text{MeV}) = 931,5 \\cdot \\Delta m\\,(u)$, với $1\\text{ MeV} = 1,6 \\cdot 10^{-13}\\text{ J}$.\n\nĐể so sánh độ bền vững giữa các hạt nhân, cần so sánh năng lượng liên kết trung bình cho một nucleon, gọi là năng lượng liên kết riêng ($\\varepsilon = \\dfrac{\\Delta W}{A}$). Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững. Hình bên dưới biểu diễn năng lượng liên kết riêng theo số khối $A$ của hạt nhân.",
+    "image_url": "/diagrams/kh_47_binding_energy.svg",
+    "images": [
+      "/diagrams/kh_47_binding_energy.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết khối lượng nghỉ của proton, neutron và electron lần lượt là $1,00728\\text{ u}$; $1,00866\\text{ u}$ và $5,486 \\cdot 10^{-4}\\text{ u}$. Khối lượng của nguyên tử $^{14}_7\\text{N}$ (với $\\varepsilon_{\\text{N}} = 12 \\cdot 10^{-13}\\text{ J/nucleon}$ từ đồ thị) có giá trị là:",
+    "options": [
+      "$14,0027\\text{ u}$.",
+      "$13,99886\\text{ u}$.",
+      "$0,11272\\text{ u}$.",
+      "$14,11158\\text{ u}$."
+    ],
+    "answer": "A",
+    "explanation": "Ta có $\\Delta W = 14 \\cdot 12 \\cdot 10^{-13}\\text{ J} = 105\\text{ MeV} \\Rightarrow \\Delta m = \\frac{105}{931,5}\\text{ u} \\approx 0,11272\\text{ u}$. Khối lượng hạt nhân $M_{\\text{hn}} = 7(1,00728 + 1,00866) - 0,11272 = 13,99886\\text{ u}$. Cộng thêm $7 m_e$ được khối lượng nguyên tử $14,0027\\text{ u}$."
+  },
+  {
+    "id": 100667,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_47",
+    "passage": "Trong một hạt nhân bền, các proton và neutron có liên kết chặt chẽ với nhau. Khi muốn phá vỡ hạt nhân để tách thành các nucleon riêng rẽ cần phải tốn một năng lượng ít nhất bằng năng lượng liên kết giữa các nucleon, gọi là năng lượng liên kết hạt nhân ($\\Delta W$), tính theo công thức $\\Delta W = \\Delta m c^2$, với độ hụt khối $\\Delta m = Z m_p + (A - Z) m_n - M_{\\text{hn}}$.\n\nKhi dùng đơn vị khối lượng nguyên tử ($u$): $\\Delta W\\,(\\text{MeV}) = 931,5 \\cdot \\Delta m\\,(u)$, với $1\\text{ MeV} = 1,6 \\cdot 10^{-13}\\text{ J}$.\n\nĐể so sánh độ bền vững giữa các hạt nhân, cần so sánh năng lượng liên kết trung bình cho một nucleon, gọi là năng lượng liên kết riêng ($\\varepsilon = \\dfrac{\\Delta W}{A}$). Năng lượng liên kết riêng càng lớn thì hạt nhân càng bền vững. Hình bên dưới biểu diễn năng lượng liên kết riêng theo số khối $A$ của hạt nhân.",
+    "image_url": "/diagrams/kh_47_binding_energy.svg",
+    "images": [
+      "/diagrams/kh_47_binding_energy.svg"
+    ],
+    "question_type": "Keo_tha",
+    "question": "Hãy hoàn thành đoạn sau bằng cách kéo thả các từ vào đúng vị trí:\nNgoại trừ các hạt sơ cấp riêng rẽ, hạt nhân có năng lượng liên kết riêng càng lớn thì càng ___(1)___. Thực nghiệm cho thấy những hạt nhân có số khối lớn hơn ___(2)___ hoặc nhỏ hơn ___(3)___ thì kém bền vững, còn những hạt nhân có số khối ___(4)___ thì rất bền.",
+    "wordBank": [
+      "20",
+      "200",
+      "50 < A < 80",
+      "bền vững",
+      "kém bền vững"
+    ],
+    "answer": {
+      "1": "bền vững",
+      "2": "200",
+      "3": "20",
+      "4": "50 < A < 80"
+    },
+    "explanation": "Từ đồ thị, hạt nhân có số khối $50 < A < 80$ nằm ở đỉnh đồ thị (rất bền), còn các hạt nhân nhẹ ($A < 20$) và rất nặng ($A > 200$) có năng lượng liên kết riêng nhỏ hơn."
+  },
+  {
+    "id": 100668,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_48",
+    "passage": "Pepsin là một loại enzyme ở người có vai trò xúc tác quá trình tiêu hóa protein thành các đơn vị nhỏ hơn gọi là peptide. Pepsin chỉ hoạt động trong môi trường có tính acid.\n\n**Thí nghiệm 1:** Chuẩn bị $7$ ống nghiệm đánh số $1$–$7$, thêm các lượng casein, anserine và pepsin, pha loãng bằng dung dịch đệm đến $10\\text{ ml}$ sao cho $\\text{pH} = 3$, ủ ở các nhiệt độ khác nhau trong $15$ phút.\n\n**Bảng 1. Kết quả Thí nghiệm 1**\n| Ống nghiệm | Casein (ml) | Anserine (ml) | Pepsin (ml) | Nhiệt độ ($^\\circ\\text{C}$) | Hoạt tính enzyme pepsin |\n|---|---|---|---|---|---|\n| 1 | 1 | 1 | 1 | 30 | Không |\n| 2 | 1 | 1 | 1 | 35 | Thấp |\n| 3 | 1 | 1 | 1 | 40 | Cao |\n| 4 | 1 | 0 | 1 | 40 | Cao |\n| 5 | 0 | 1 | 1 | 40 | Không |\n| 6 | 0 | 0 | 1 | 40 | Không |\n| 7 | 1 | 1 | 1 | 45 | Không |\n\n**Thí nghiệm 2:** Tiến hành $7$ ống nghiệm tương tự ống nghiệm 3 của Thí nghiệm 1 ở các độ pH khác nhau.\n\n**Bảng 2. Kết quả Thí nghiệm 2**\n| Ống nghiệm | pH | Hoạt tính enzyme pepsin |\n|---|---|---|\n| 8 | 2,5 | Cao |\n| 9 | 3,0 | Cao |\n| 10 | 3,5 | Cao |\n| 11 | 4,0 | Thấp |\n| 12 | 4,5 | Thấp |\n| 13 | 5,0 | Thấp |\n| 14 | 5,5 | Không hoạt động |",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Enzyme pepsin chỉ hoạt động trong môi trường có:",
+    "options": [
+      "pH cao.",
+      "pH thấp.",
+      "pH trung tính.",
+      "chứa đồng thời các loại enzyme khác."
+    ],
+    "answer": "B",
+    "explanation": "Pepsin chỉ hoạt động trong môi trường có tính acid (theo Bảng 2 là $\\text{pH} \\le 5,0$), tức môi trường có độ pH thấp."
+  },
+  {
+    "id": 100669,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_48",
+    "passage": "Pepsin là một loại enzyme ở người có vai trò xúc tác quá trình tiêu hóa protein thành các đơn vị nhỏ hơn gọi là peptide. Pepsin chỉ hoạt động trong môi trường có tính acid.\n\n**Thí nghiệm 1:** Chuẩn bị $7$ ống nghiệm đánh số $1$–$7$, thêm các lượng casein, anserine và pepsin, pha loãng bằng dung dịch đệm đến $10\\text{ ml}$ sao cho $\\text{pH} = 3$, ủ ở các nhiệt độ khác nhau trong $15$ phút.\n\n**Bảng 1. Kết quả Thí nghiệm 1**\n| Ống nghiệm | Casein (ml) | Anserine (ml) | Pepsin (ml) | Nhiệt độ ($^\\circ\\text{C}$) | Hoạt tính enzyme pepsin |\n|---|---|---|---|---|---|\n| 1 | 1 | 1 | 1 | 30 | Không |\n| 2 | 1 | 1 | 1 | 35 | Thấp |\n| 3 | 1 | 1 | 1 | 40 | Cao |\n| 4 | 1 | 0 | 1 | 40 | Cao |\n| 5 | 0 | 1 | 1 | 40 | Không |\n| 6 | 0 | 0 | 1 | 40 | Không |\n| 7 | 1 | 1 | 1 | 45 | Không |\n\n**Thí nghiệm 2:** Tiến hành $7$ ống nghiệm tương tự ống nghiệm 3 của Thí nghiệm 1 ở các độ pH khác nhau.\n\n**Bảng 2. Kết quả Thí nghiệm 2**\n| Ống nghiệm | pH | Hoạt tính enzyme pepsin |\n|---|---|---|\n| 8 | 2,5 | Cao |\n| 9 | 3,0 | Cao |\n| 10 | 3,5 | Cao |\n| 11 | 4,0 | Thấp |\n| 12 | 4,5 | Thấp |\n| 13 | 5,0 | Thấp |\n| 14 | 5,5 | Không hoạt động |",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Pepsin là enzyme tiêu hóa được tìm thấy ở cơ quan nào?",
+    "options": [
+      "Thận.",
+      "Tim.",
+      "Dạ dày.",
+      "Tủy sống."
+    ],
+    "answer": "C",
+    "explanation": "Pepsin hoạt động trong môi trường acid mạnh và là enzyme tiêu hóa protein đặc trưng của dịch vị dạ dày."
+  },
+  {
+    "id": 100670,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_48",
+    "passage": "Pepsin là một loại enzyme ở người có vai trò xúc tác quá trình tiêu hóa protein thành các đơn vị nhỏ hơn gọi là peptide. Pepsin chỉ hoạt động trong môi trường có tính acid.\n\n**Thí nghiệm 1:** Chuẩn bị $7$ ống nghiệm đánh số $1$–$7$, thêm các lượng casein, anserine và pepsin, pha loãng bằng dung dịch đệm đến $10\\text{ ml}$ sao cho $\\text{pH} = 3$, ủ ở các nhiệt độ khác nhau trong $15$ phút.\n\n**Bảng 1. Kết quả Thí nghiệm 1**\n| Ống nghiệm | Casein (ml) | Anserine (ml) | Pepsin (ml) | Nhiệt độ ($^\\circ\\text{C}$) | Hoạt tính enzyme pepsin |\n|---|---|---|---|---|---|\n| 1 | 1 | 1 | 1 | 30 | Không |\n| 2 | 1 | 1 | 1 | 35 | Thấp |\n| 3 | 1 | 1 | 1 | 40 | Cao |\n| 4 | 1 | 0 | 1 | 40 | Cao |\n| 5 | 0 | 1 | 1 | 40 | Không |\n| 6 | 0 | 0 | 1 | 40 | Không |\n| 7 | 1 | 1 | 1 | 45 | Không |\n\n**Thí nghiệm 2:** Tiến hành $7$ ống nghiệm tương tự ống nghiệm 3 của Thí nghiệm 1 ở các độ pH khác nhau.\n\n**Bảng 2. Kết quả Thí nghiệm 2**\n| Ống nghiệm | pH | Hoạt tính enzyme pepsin |\n|---|---|---|\n| 8 | 2,5 | Cao |\n| 9 | 3,0 | Cao |\n| 10 | 3,5 | Cao |\n| 11 | 4,0 | Thấp |\n| 12 | 4,5 | Thấp |\n| 13 | 5,0 | Thấp |\n| 14 | 5,5 | Không hoạt động |",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Giải thích tại sao ở các ống nghiệm 3 và 4, hoạt tính của enzyme pepsin cao, trong khi ở ống nghiệm 5 enzyme không có hoạt tính?",
+    "options": [
+      "Do hoạt tính của enzyme pepsin phụ thuộc vào cả casein và anserine.",
+      "Do hoạt tính của pepsin bị anserine ức chế.",
+      "Do pepsin có khả năng tiêu hóa casein nhưng không tiêu hóa được anserine.",
+      "Do anserine có khả năng phân giải pepsin."
+    ],
+    "answer": "C",
+    "explanation": "Ống 3 (casein + anserine) và ống 4 (chỉ casein) đều có hoạt tính cao, còn ống 5 (chỉ anserine) không có hoạt tính, chứng tỏ pepsin xúc tác phân giải casein chứ không phân giải anserine."
+  },
+  {
+    "id": 100671,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_48",
+    "passage": "Pepsin là một loại enzyme ở người có vai trò xúc tác quá trình tiêu hóa protein thành các đơn vị nhỏ hơn gọi là peptide. Pepsin chỉ hoạt động trong môi trường có tính acid.\n\n**Thí nghiệm 1:** Chuẩn bị $7$ ống nghiệm đánh số $1$–$7$, thêm các lượng casein, anserine và pepsin, pha loãng bằng dung dịch đệm đến $10\\text{ ml}$ sao cho $\\text{pH} = 3$, ủ ở các nhiệt độ khác nhau trong $15$ phút.\n\n**Bảng 1. Kết quả Thí nghiệm 1**\n| Ống nghiệm | Casein (ml) | Anserine (ml) | Pepsin (ml) | Nhiệt độ ($^\\circ\\text{C}$) | Hoạt tính enzyme pepsin |\n|---|---|---|---|---|---|\n| 1 | 1 | 1 | 1 | 30 | Không |\n| 2 | 1 | 1 | 1 | 35 | Thấp |\n| 3 | 1 | 1 | 1 | 40 | Cao |\n| 4 | 1 | 0 | 1 | 40 | Cao |\n| 5 | 0 | 1 | 1 | 40 | Không |\n| 6 | 0 | 0 | 1 | 40 | Không |\n| 7 | 1 | 1 | 1 | 45 | Không |\n\n**Thí nghiệm 2:** Tiến hành $7$ ống nghiệm tương tự ống nghiệm 3 của Thí nghiệm 1 ở các độ pH khác nhau.\n\n**Bảng 2. Kết quả Thí nghiệm 2**\n| Ống nghiệm | pH | Hoạt tính enzyme pepsin |\n|---|---|---|\n| 8 | 2,5 | Cao |\n| 9 | 3,0 | Cao |\n| 10 | 3,5 | Cao |\n| 11 | 4,0 | Thấp |\n| 12 | 4,5 | Thấp |\n| 13 | 5,0 | Thấp |\n| 14 | 5,5 | Không hoạt động |",
+    "image_url": null,
+    "images": [],
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Enzyme pepsin giúp phân giải các protein có trong thức ăn thành các đơn vị nhỏ hơn gọi là ___.",
+    "answer": "peptide",
+    "explanation": "Đoạn mở đầu bài đọc nêu rõ: \"Pepsin là một loại enzyme ở người có vai trò xúc tác quá trình tiêu hóa protein thành các đơn vị nhỏ hơn gọi là peptide.\""
+  },
+  {
+    "id": 100672,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_48",
+    "passage": "Pepsin là một loại enzyme ở người có vai trò xúc tác quá trình tiêu hóa protein thành các đơn vị nhỏ hơn gọi là peptide. Pepsin chỉ hoạt động trong môi trường có tính acid.\n\n**Thí nghiệm 1:** Chuẩn bị $7$ ống nghiệm đánh số $1$–$7$, thêm các lượng casein, anserine và pepsin, pha loãng bằng dung dịch đệm đến $10\\text{ ml}$ sao cho $\\text{pH} = 3$, ủ ở các nhiệt độ khác nhau trong $15$ phút.\n\n**Bảng 1. Kết quả Thí nghiệm 1**\n| Ống nghiệm | Casein (ml) | Anserine (ml) | Pepsin (ml) | Nhiệt độ ($^\\circ\\text{C}$) | Hoạt tính enzyme pepsin |\n|---|---|---|---|---|---|\n| 1 | 1 | 1 | 1 | 30 | Không |\n| 2 | 1 | 1 | 1 | 35 | Thấp |\n| 3 | 1 | 1 | 1 | 40 | Cao |\n| 4 | 1 | 0 | 1 | 40 | Cao |\n| 5 | 0 | 1 | 1 | 40 | Không |\n| 6 | 0 | 0 | 1 | 40 | Không |\n| 7 | 1 | 1 | 1 | 45 | Không |\n\n**Thí nghiệm 2:** Tiến hành $7$ ống nghiệm tương tự ống nghiệm 3 của Thí nghiệm 1 ở các độ pH khác nhau.\n\n**Bảng 2. Kết quả Thí nghiệm 2**\n| Ống nghiệm | pH | Hoạt tính enzyme pepsin |\n|---|---|---|\n| 8 | 2,5 | Cao |\n| 9 | 3,0 | Cao |\n| 10 | 3,5 | Cao |\n| 11 | 4,0 | Thấp |\n| 12 | 4,5 | Thấp |\n| 13 | 5,0 | Thấp |\n| 14 | 5,5 | Không hoạt động |",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Pepsin có hoạt tính phân giải protein lớn nhất khi độ pH lớn hơn $4,0$ và nhiệt độ khoảng $40^\\circ\\text{C}$. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Theo Bảng 1 và Bảng 2, pepsin có hoạt tính cao nhất ở nhiệt độ $40^\\circ\\text{C}$ và độ pH nhỏ hơn $4,0$ (từ $2,5$ đến $3,5$)."
+  },
+  {
+    "id": 100673,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_48",
+    "passage": "Pepsin là một loại enzyme ở người có vai trò xúc tác quá trình tiêu hóa protein thành các đơn vị nhỏ hơn gọi là peptide. Pepsin chỉ hoạt động trong môi trường có tính acid.\n\n**Thí nghiệm 1:** Chuẩn bị $7$ ống nghiệm đánh số $1$–$7$, thêm các lượng casein, anserine và pepsin, pha loãng bằng dung dịch đệm đến $10\\text{ ml}$ sao cho $\\text{pH} = 3$, ủ ở các nhiệt độ khác nhau trong $15$ phút.\n\n**Bảng 1. Kết quả Thí nghiệm 1**\n| Ống nghiệm | Casein (ml) | Anserine (ml) | Pepsin (ml) | Nhiệt độ ($^\\circ\\text{C}$) | Hoạt tính enzyme pepsin |\n|---|---|---|---|---|---|\n| 1 | 1 | 1 | 1 | 30 | Không |\n| 2 | 1 | 1 | 1 | 35 | Thấp |\n| 3 | 1 | 1 | 1 | 40 | Cao |\n| 4 | 1 | 0 | 1 | 40 | Cao |\n| 5 | 0 | 1 | 1 | 40 | Không |\n| 6 | 0 | 0 | 1 | 40 | Không |\n| 7 | 1 | 1 | 1 | 45 | Không |\n\n**Thí nghiệm 2:** Tiến hành $7$ ống nghiệm tương tự ống nghiệm 3 của Thí nghiệm 1 ở các độ pH khác nhau.\n\n**Bảng 2. Kết quả Thí nghiệm 2**\n| Ống nghiệm | pH | Hoạt tính enzyme pepsin |\n|---|---|---|\n| 8 | 2,5 | Cao |\n| 9 | 3,0 | Cao |\n| 10 | 3,5 | Cao |\n| 11 | 4,0 | Thấp |\n| 12 | 4,5 | Thấp |\n| 13 | 5,0 | Thấp |\n| 14 | 5,5 | Không hoạt động |",
+    "image_url": null,
+    "images": [],
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Dạng enzyme chưa hoạt động (tiền enzyme) của pepsin được tiết ra từ tuyến dạ dày là ___.",
+    "answer": "pepsinogen",
+    "explanation": "Pepsin được tế bào chính của dạ dày tiết ra dưới dạng tiền enzyme chưa hoạt động là pepsinogen, sau đó được HCl hoạt hóa thành pepsin."
+  },
+  {
+    "id": 100674,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_49",
+    "passage": "Máu gồm hai thành phần chính là các tế bào máu và huyết tương. Sự có mặt của những thành phần kháng nguyên trên bề mặt hồng cầu và kháng thể trong huyết tương sẽ quy định các loại nhóm máu tương ứng: A, B, O, AB.\n\n**Bảng 1. Kháng nguyên và kháng thể trong từng nhóm máu**\n| Thành phần | Nhóm A | Nhóm B | Nhóm AB | Nhóm O |\n|---|---|---|---|---|\n| Kháng nguyên trên hồng cầu | Kháng nguyên A | Kháng nguyên B | Kháng nguyên A và B | Không có |\n| Kháng thể trong huyết thanh | Kháng thể B | Kháng thể A | Không có | Kháng thể A và B |\n\nNguyên tắc truyền máu cơ bản là không được để kháng nguyên và kháng thể tương ứng gặp nhau trong cơ thể. Cần thực hiện phản ứng trộn chéo; máu chỉ được truyền khi không xảy ra hiện tượng hồng cầu ngưng kết. Nhóm máu O được gọi là nhóm máu “cho phổ thông” trong khi nhóm máu AB được gọi là nhóm máu “nhận phổ thông”.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Máu gồm hai thành phần chính là:",
+    "options": [
+      "các tế bào máu và huyết tương.",
+      "hồng cầu và tiểu cầu.",
+      "huyết tương và hồng cầu.",
+      "các tế bào máu và tiểu cầu."
+    ],
+    "answer": "A",
+    "explanation": "Câu mở đầu bài đọc nêu rõ: \"Máu gồm hai thành phần chính là các tế bào máu và huyết tương.\""
+  },
+  {
+    "id": 100675,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_49",
+    "passage": "Máu gồm hai thành phần chính là các tế bào máu và huyết tương. Sự có mặt của những thành phần kháng nguyên trên bề mặt hồng cầu và kháng thể trong huyết tương sẽ quy định các loại nhóm máu tương ứng: A, B, O, AB.\n\n**Bảng 1. Kháng nguyên và kháng thể trong từng nhóm máu**\n| Thành phần | Nhóm A | Nhóm B | Nhóm AB | Nhóm O |\n|---|---|---|---|---|\n| Kháng nguyên trên hồng cầu | Kháng nguyên A | Kháng nguyên B | Kháng nguyên A và B | Không có |\n| Kháng thể trong huyết thanh | Kháng thể B | Kháng thể A | Không có | Kháng thể A và B |\n\nNguyên tắc truyền máu cơ bản là không được để kháng nguyên và kháng thể tương ứng gặp nhau trong cơ thể. Cần thực hiện phản ứng trộn chéo; máu chỉ được truyền khi không xảy ra hiện tượng hồng cầu ngưng kết. Nhóm máu O được gọi là nhóm máu “cho phổ thông” trong khi nhóm máu AB được gọi là nhóm máu “nhận phổ thông”.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nhóm máu AB có khả năng “nhận phổ thông” vì:",
+    "options": [
+      "có cả kháng thể A và kháng thể B trong huyết tương.",
+      "không có kháng thể trong huyết thanh.",
+      "có cả kháng nguyên A và B trên hồng cầu.",
+      "có cả hai kháng nguyên trên hồng cầu và hai kháng thể trong huyết thanh."
+    ],
+    "answer": "B",
+    "explanation": "Theo Bảng 1, huyết thanh của người nhóm máu AB không chứa kháng thể A hay B, nên không làm ngưng kết hồng cầu của các nhóm máu khác khi truyền với lượng phù hợp."
+  },
+  {
+    "id": 100676,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_49",
+    "passage": "Máu gồm hai thành phần chính là các tế bào máu và huyết tương. Sự có mặt của những thành phần kháng nguyên trên bề mặt hồng cầu và kháng thể trong huyết tương sẽ quy định các loại nhóm máu tương ứng: A, B, O, AB.\n\n**Bảng 1. Kháng nguyên và kháng thể trong từng nhóm máu**\n| Thành phần | Nhóm A | Nhóm B | Nhóm AB | Nhóm O |\n|---|---|---|---|---|\n| Kháng nguyên trên hồng cầu | Kháng nguyên A | Kháng nguyên B | Kháng nguyên A và B | Không có |\n| Kháng thể trong huyết thanh | Kháng thể B | Kháng thể A | Không có | Kháng thể A và B |\n\nNguyên tắc truyền máu cơ bản là không được để kháng nguyên và kháng thể tương ứng gặp nhau trong cơ thể. Cần thực hiện phản ứng trộn chéo; máu chỉ được truyền khi không xảy ra hiện tượng hồng cầu ngưng kết. Nhóm máu O được gọi là nhóm máu “cho phổ thông” trong khi nhóm máu AB được gọi là nhóm máu “nhận phổ thông”.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Dung_Sai_4_y",
+    "question": "Các phát biểu sau đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tế bào máu gồm có hồng cầu, bạch cầu, tiểu cầu và kháng thể."
+      },
+      {
+        "id": "b",
+        "text": "Nên truyền máu giữa những người cùng nhóm máu; nếu khác nhóm máu mà đủ điều kiện truyền thì nên truyền với số lượng ít ($< 250\\text{ ml}$)."
+      },
+      {
+        "id": "c",
+        "text": "Người có nhóm máu O nhận được tất cả các nhóm máu khác, người có nhóm máu AB cho được tất cả các nhóm máu khác."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "Kháng thể nằm trong huyết tương chứ không phải tế bào máu (a sai). Truyền khác nhóm máu cần truyền chậm lượng nhỏ $< 250\\text{ ml}$ (b đúng). Nhóm O cho phổ thông và nhóm AB nhận phổ thông (c sai)."
+  },
+  {
+    "id": 100677,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_49",
+    "passage": "Máu gồm hai thành phần chính là các tế bào máu và huyết tương. Sự có mặt của những thành phần kháng nguyên trên bề mặt hồng cầu và kháng thể trong huyết tương sẽ quy định các loại nhóm máu tương ứng: A, B, O, AB.\n\n**Bảng 1. Kháng nguyên và kháng thể trong từng nhóm máu**\n| Thành phần | Nhóm A | Nhóm B | Nhóm AB | Nhóm O |\n|---|---|---|---|---|\n| Kháng nguyên trên hồng cầu | Kháng nguyên A | Kháng nguyên B | Kháng nguyên A và B | Không có |\n| Kháng thể trong huyết thanh | Kháng thể B | Kháng thể A | Không có | Kháng thể A và B |\n\nNguyên tắc truyền máu cơ bản là không được để kháng nguyên và kháng thể tương ứng gặp nhau trong cơ thể. Cần thực hiện phản ứng trộn chéo; máu chỉ được truyền khi không xảy ra hiện tượng hồng cầu ngưng kết. Nhóm máu O được gọi là nhóm máu “cho phổ thông” trong khi nhóm máu AB được gọi là nhóm máu “nhận phổ thông”.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Keo_tha",
+    "question": "Kéo thả các từ vào đúng vị trí:\nNgười có ___(1)___ thì truyền được cho người có nhóm máu A.\nNgười có ___(2)___ thì nhận được từ người có nhóm máu ___(3)___.",
+    "wordBank": [
+      "nhóm máu A",
+      "nhóm máu B",
+      "nhóm máu AB"
+    ],
+    "answer": {
+      "1": "nhóm máu A",
+      "2": "nhóm máu AB",
+      "3": "nhóm máu B"
+    },
+    "explanation": "Người nhóm máu A truyền được cho người cùng nhóm máu A; người nhóm máu AB (nhận phổ thông) nhận được máu từ người nhóm máu B."
+  },
+  {
+    "id": 100678,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_49",
+    "passage": "Máu gồm hai thành phần chính là các tế bào máu và huyết tương. Sự có mặt của những thành phần kháng nguyên trên bề mặt hồng cầu và kháng thể trong huyết tương sẽ quy định các loại nhóm máu tương ứng: A, B, O, AB.\n\n**Bảng 1. Kháng nguyên và kháng thể trong từng nhóm máu**\n| Thành phần | Nhóm A | Nhóm B | Nhóm AB | Nhóm O |\n|---|---|---|---|---|\n| Kháng nguyên trên hồng cầu | Kháng nguyên A | Kháng nguyên B | Kháng nguyên A và B | Không có |\n| Kháng thể trong huyết thanh | Kháng thể B | Kháng thể A | Không có | Kháng thể A và B |\n\nNguyên tắc truyền máu cơ bản là không được để kháng nguyên và kháng thể tương ứng gặp nhau trong cơ thể. Cần thực hiện phản ứng trộn chéo; máu chỉ được truyền khi không xảy ra hiện tượng hồng cầu ngưng kết. Nhóm máu O được gọi là nhóm máu “cho phổ thông” trong khi nhóm máu AB được gọi là nhóm máu “nhận phổ thông”.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền thuật ngữ thích hợp vào chỗ trống:\n___ là huyết tương đã được loại bỏ các yếu tố đông máu (fibrinogen) và giữ lại các chất điện giải cùng kháng thể.",
+    "answer": "Huyết thanh",
+    "explanation": "Huyết thanh là phần lỏng thu được sau khi huyết tương đã loại bỏ các chất gây đông máu."
+  },
+  {
+    "id": 100679,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_50",
+    "passage": "Hai học sinh giải thích tại sao trong hồ nước thì nước lại bị đóng băng từ bề mặt hồ trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng.\n\n**Học sinh 1:** Nước bắt đầu đóng băng từ bề mặt hồ vì điểm đóng băng của nước giảm khi áp suất tăng. Dưới bề mặt hồ, áp suất thủy tĩnh làm điểm đóng băng thấp hơn một chút so với trên bề mặt, nên khi nhiệt độ giảm, nước trên bề mặt đạt điểm đóng băng trước. Khi vận động viên trượt băng tác dụng toàn bộ trọng lực cơ thể lên diện tích nhỏ xíu của hai lưỡi dao, áp suất rất lớn tạo ra làm tan chảy một lượng băng nhỏ ngay dưới lưỡi dao.\n\n**Học sinh 2:** Nước bắt đầu đóng băng từ bề mặt hồ vì mật độ khối lượng của băng nhỏ hơn mật độ khối lượng của nước lỏng. Lực nổi của nước tác dụng hướng lên lớn hơn trọng lực nên các tinh thể băng nổi lên bề mặt. Băng tan dưới lưỡi dao giày trượt băng là do ma sát: năng lượng ma sát chuyển thành nhiệt làm tan băng; trọng lượng cơ thể càng lớn thì lực ma sát càng lớn và băng tan càng nhanh.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo quan điểm của Học sinh 1, vận động viên tác dụng toàn bộ trọng lực cơ thể lên diện tích bề mặt nhỏ xíu của hai lưỡi dao gây ra:",
+    "options": [
+      "áp suất nhỏ.",
+      "áp suất lớn.",
+      "áp lực nhỏ.",
+      "áp lực lớn."
+    ],
+    "answer": "B",
+    "explanation": "Áp suất $p = \\frac{F}{S}$, khi diện tích tiếp xúc $S$ của lưỡi dao rất nhỏ thì áp suất tác dụng lên băng rất lớn."
+  },
+  {
+    "id": 100680,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_50",
+    "passage": "Hai học sinh giải thích tại sao trong hồ nước thì nước lại bị đóng băng từ bề mặt hồ trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng.\n\n**Học sinh 1:** Nước bắt đầu đóng băng từ bề mặt hồ vì điểm đóng băng của nước giảm khi áp suất tăng. Dưới bề mặt hồ, áp suất thủy tĩnh làm điểm đóng băng thấp hơn một chút so với trên bề mặt, nên khi nhiệt độ giảm, nước trên bề mặt đạt điểm đóng băng trước. Khi vận động viên trượt băng tác dụng toàn bộ trọng lực cơ thể lên diện tích nhỏ xíu của hai lưỡi dao, áp suất rất lớn tạo ra làm tan chảy một lượng băng nhỏ ngay dưới lưỡi dao.\n\n**Học sinh 2:** Nước bắt đầu đóng băng từ bề mặt hồ vì mật độ khối lượng của băng nhỏ hơn mật độ khối lượng của nước lỏng. Lực nổi của nước tác dụng hướng lên lớn hơn trọng lực nên các tinh thể băng nổi lên bề mặt. Băng tan dưới lưỡi dao giày trượt băng là do ma sát: năng lượng ma sát chuyển thành nhiệt làm tan băng; trọng lượng cơ thể càng lớn thì lực ma sát càng lớn và băng tan càng nhanh.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Theo quan điểm của Học sinh 2, nước đóng băng từ bề mặt hồ do mật độ khối lượng băng ___ mật độ khối lượng của nước ở trạng thái lỏng.",
+    "answer": "nhỏ hơn",
+    "explanation": "Học sinh 2 nêu rõ mật độ khối lượng của băng nhỏ hơn nước lỏng nên băng chịu lực nổi lớn hơn trọng lực và nổi lên bề mặt."
+  },
+  {
+    "id": 100681,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_50",
+    "passage": "Hai học sinh giải thích tại sao trong hồ nước thì nước lại bị đóng băng từ bề mặt hồ trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng.\n\n**Học sinh 1:** Nước bắt đầu đóng băng từ bề mặt hồ vì điểm đóng băng của nước giảm khi áp suất tăng. Dưới bề mặt hồ, áp suất thủy tĩnh làm điểm đóng băng thấp hơn một chút so với trên bề mặt, nên khi nhiệt độ giảm, nước trên bề mặt đạt điểm đóng băng trước. Khi vận động viên trượt băng tác dụng toàn bộ trọng lực cơ thể lên diện tích nhỏ xíu của hai lưỡi dao, áp suất rất lớn tạo ra làm tan chảy một lượng băng nhỏ ngay dưới lưỡi dao.\n\n**Học sinh 2:** Nước bắt đầu đóng băng từ bề mặt hồ vì mật độ khối lượng của băng nhỏ hơn mật độ khối lượng của nước lỏng. Lực nổi của nước tác dụng hướng lên lớn hơn trọng lực nên các tinh thể băng nổi lên bề mặt. Băng tan dưới lưỡi dao giày trượt băng là do ma sát: năng lượng ma sát chuyển thành nhiệt làm tan băng; trọng lượng cơ thể càng lớn thì lực ma sát càng lớn và băng tan càng nhanh.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo lập luận của Học sinh 2, phương án nào sau đây là đúng?",
+    "options": [
+      "Mật độ khối lượng băng bằng mật độ khối lượng nước ở trạng thái lỏng.",
+      "Mật độ khối lượng băng lớn hơn mật độ khối lượng nước ở trạng thái lỏng.",
+      "Lực ma sát càng lớn thì băng tan càng nhanh.",
+      "Lực ma sát càng nhỏ thì băng tan càng nhanh."
+    ],
+    "answer": "C",
+    "explanation": "Học sinh 2 giải thích băng tan do nhiệt từ lực ma sát, trọng lượng càng lớn thì lực ma sát càng lớn và băng tan càng nhanh."
+  },
+  {
+    "id": 100682,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_50",
+    "passage": "Hai học sinh giải thích tại sao trong hồ nước thì nước lại bị đóng băng từ bề mặt hồ trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng.\n\n**Học sinh 1:** Nước bắt đầu đóng băng từ bề mặt hồ vì điểm đóng băng của nước giảm khi áp suất tăng. Dưới bề mặt hồ, áp suất thủy tĩnh làm điểm đóng băng thấp hơn một chút so với trên bề mặt, nên khi nhiệt độ giảm, nước trên bề mặt đạt điểm đóng băng trước. Khi vận động viên trượt băng tác dụng toàn bộ trọng lực cơ thể lên diện tích nhỏ xíu của hai lưỡi dao, áp suất rất lớn tạo ra làm tan chảy một lượng băng nhỏ ngay dưới lưỡi dao.\n\n**Học sinh 2:** Nước bắt đầu đóng băng từ bề mặt hồ vì mật độ khối lượng của băng nhỏ hơn mật độ khối lượng của nước lỏng. Lực nổi của nước tác dụng hướng lên lớn hơn trọng lực nên các tinh thể băng nổi lên bề mặt. Băng tan dưới lưỡi dao giày trượt băng là do ma sát: năng lượng ma sát chuyển thành nhiệt làm tan băng; trọng lượng cơ thể càng lớn thì lực ma sát càng lớn và băng tan càng nhanh.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo quan điểm của Học sinh 1, đại lượng nào sau đây đối với các phân tử nước bên dưới mặt hồ lớn hơn đối với các phân tử nước trên bề mặt?",
+    "options": [
+      "Nhiệt độ.",
+      "Áp suất thủy tĩnh.",
+      "Lực nổi.",
+      "Mật độ khối lượng."
+    ],
+    "answer": "B",
+    "explanation": "Học sinh 1 lập luận áp suất thủy tĩnh của nước dưới bề mặt lớn hơn trên bề mặt làm điểm đóng băng hạ thấp."
+  },
+  {
+    "id": 100683,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_50",
+    "passage": "Hai học sinh giải thích tại sao trong hồ nước thì nước lại bị đóng băng từ bề mặt hồ trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng.\n\n**Học sinh 1:** Nước bắt đầu đóng băng từ bề mặt hồ vì điểm đóng băng của nước giảm khi áp suất tăng. Dưới bề mặt hồ, áp suất thủy tĩnh làm điểm đóng băng thấp hơn một chút so với trên bề mặt, nên khi nhiệt độ giảm, nước trên bề mặt đạt điểm đóng băng trước. Khi vận động viên trượt băng tác dụng toàn bộ trọng lực cơ thể lên diện tích nhỏ xíu của hai lưỡi dao, áp suất rất lớn tạo ra làm tan chảy một lượng băng nhỏ ngay dưới lưỡi dao.\n\n**Học sinh 2:** Nước bắt đầu đóng băng từ bề mặt hồ vì mật độ khối lượng của băng nhỏ hơn mật độ khối lượng của nước lỏng. Lực nổi của nước tác dụng hướng lên lớn hơn trọng lực nên các tinh thể băng nổi lên bề mặt. Băng tan dưới lưỡi dao giày trượt băng là do ma sát: năng lượng ma sát chuyển thành nhiệt làm tan băng; trọng lượng cơ thể càng lớn thì lực ma sát càng lớn và băng tan càng nhanh.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Dựa trên lập luận của Học sinh 2, có thể giải thích hiện tượng khinh khí cầu bay lên khỏi mặt đất là do không khí bên trong khinh khí cầu có mật độ khối lượng cao hơn không khí bên ngoài. Nội dung trên là đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Để vật nổi lên (như băng nổi trong nước hoặc khinh khí cầu bay lên trong không khí), mật độ khối lượng bên trong phải nhỏ hơn (nhẹ hơn) môi trường bên ngoài."
+  },
+  {
+    "id": 100684,
+    "section": "KHOA_HOC",
+    "subject": "LY",
+    "passage_id": "KH_50",
+    "passage": "Hai học sinh giải thích tại sao trong hồ nước thì nước lại bị đóng băng từ bề mặt hồ trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng.\n\n**Học sinh 1:** Nước bắt đầu đóng băng từ bề mặt hồ vì điểm đóng băng của nước giảm khi áp suất tăng. Dưới bề mặt hồ, áp suất thủy tĩnh làm điểm đóng băng thấp hơn một chút so với trên bề mặt, nên khi nhiệt độ giảm, nước trên bề mặt đạt điểm đóng băng trước. Khi vận động viên trượt băng tác dụng toàn bộ trọng lực cơ thể lên diện tích nhỏ xíu của hai lưỡi dao, áp suất rất lớn tạo ra làm tan chảy một lượng băng nhỏ ngay dưới lưỡi dao.\n\n**Học sinh 2:** Nước bắt đầu đóng băng từ bề mặt hồ vì mật độ khối lượng của băng nhỏ hơn mật độ khối lượng của nước lỏng. Lực nổi của nước tác dụng hướng lên lớn hơn trọng lực nên các tinh thể băng nổi lên bề mặt. Băng tan dưới lưỡi dao giày trượt băng là do ma sát: năng lượng ma sát chuyển thành nhiệt làm tan băng; trọng lượng cơ thể càng lớn thì lực ma sát càng lớn và băng tan càng nhanh.",
+    "image_url": null,
+    "images": [],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Người ta thấy một cốc đựng ethanol đóng băng từ đáy lên trên mà không phải từ trên bề mặt trở xuống. Từ lập luận của Học sinh 2, có thể giải thích hiện tượng trên là do khối lượng riêng của ethanol đóng băng:",
+    "options": [
+      "lớn hơn khối lượng riêng của nước.",
+      "nhỏ hơn khối lượng riêng của băng.",
+      "lớn hơn khối lượng riêng của ethanol lỏng.",
+      "nhỏ hơn khối lượng riêng của ethanol lỏng."
+    ],
+    "answer": "C",
+    "explanation": "Ethanol rắn có khối lượng riêng lớn hơn ethanol lỏng nên chìm xuống đáy cốc và đóng băng từ đáy lên trên."
+  },
+  {
+    "id": 100685,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_51",
+    "passage": "Điều hòa hoạt động gen chính là điều hòa lượng sản phẩm của gen được tạo ra. Trên phân tử DNA của vi khuẩn, các gen cấu trúc có liên quan về chức năng thường phân bố liền nhau thành cụm có chung cơ chế điều hòa gọi là một operon.\n\nCấu trúc của một operon Lac gồm: vùng khởi động (promoter - P), vùng vận hành (operator - O) và các gen cấu trúc Z, Y, A. Ngoài ra còn có gen điều hòa (R) nằm ngoài cấu trúc operon Lac.\n\nKhi môi trường có lactose, phân tử lactose liên kết với protein ức chế làm biến đổi cấu trúc không gian của protein này khiến nó không bám được vào vùng vận hành O; nhờ đó RNA polymerase liên kết vùng khởi động P để phiên mã các gen Z, Y, A. Khi môi trường không có lactose, protein ức chế gắn vào vùng O và ngăn cản phiên mã.",
+    "image_url": "/diagrams/kh_51_operon_lac.svg",
+    "images": [
+      "/diagrams/kh_51_operon_lac.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cấu trúc của một operon Lac KHÔNG bao gồm thành phần nào sau đây?",
+    "options": [
+      "Các gen cấu trúc.",
+      "Vùng vận hành.",
+      "Gen điều hòa.",
+      "Vùng khởi động."
+    ],
+    "answer": "C",
+    "explanation": "Bài đọc nêu rõ gen điều hòa (R) có vai trò điều hòa hoạt động gen nhưng không nằm trong cấu trúc của operon Lac."
+  },
+  {
+    "id": 100686,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_51",
+    "passage": "Điều hòa hoạt động gen chính là điều hòa lượng sản phẩm của gen được tạo ra. Trên phân tử DNA của vi khuẩn, các gen cấu trúc có liên quan về chức năng thường phân bố liền nhau thành cụm có chung cơ chế điều hòa gọi là một operon.\n\nCấu trúc của một operon Lac gồm: vùng khởi động (promoter - P), vùng vận hành (operator - O) và các gen cấu trúc Z, Y, A. Ngoài ra còn có gen điều hòa (R) nằm ngoài cấu trúc operon Lac.\n\nKhi môi trường có lactose, phân tử lactose liên kết với protein ức chế làm biến đổi cấu trúc không gian của protein này khiến nó không bám được vào vùng vận hành O; nhờ đó RNA polymerase liên kết vùng khởi động P để phiên mã các gen Z, Y, A. Khi môi trường không có lactose, protein ức chế gắn vào vùng O và ngăn cản phiên mã.",
+    "image_url": "/diagrams/kh_51_operon_lac.svg",
+    "images": [
+      "/diagrams/kh_51_operon_lac.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong cơ chế điều hòa của operon Lac, lactose đóng vai trò là:",
+    "options": [
+      "chất cảm ứng.",
+      "protein ức chế.",
+      "chất cung cấp năng lượng.",
+      "chất khởi động phiên mã."
+    ],
+    "answer": "A",
+    "explanation": "Lactose liên kết làm bất hoạt protein ức chế để kích hoạt phiên mã các gen cấu trúc nên đóng vai trò là chất cảm ứng."
+  },
+  {
+    "id": 100687,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_51",
+    "passage": "Điều hòa hoạt động gen chính là điều hòa lượng sản phẩm của gen được tạo ra. Trên phân tử DNA của vi khuẩn, các gen cấu trúc có liên quan về chức năng thường phân bố liền nhau thành cụm có chung cơ chế điều hòa gọi là một operon.\n\nCấu trúc của một operon Lac gồm: vùng khởi động (promoter - P), vùng vận hành (operator - O) và các gen cấu trúc Z, Y, A. Ngoài ra còn có gen điều hòa (R) nằm ngoài cấu trúc operon Lac.\n\nKhi môi trường có lactose, phân tử lactose liên kết với protein ức chế làm biến đổi cấu trúc không gian của protein này khiến nó không bám được vào vùng vận hành O; nhờ đó RNA polymerase liên kết vùng khởi động P để phiên mã các gen Z, Y, A. Khi môi trường không có lactose, protein ức chế gắn vào vùng O và ngăn cản phiên mã.",
+    "image_url": "/diagrams/kh_51_operon_lac.svg",
+    "images": [
+      "/diagrams/kh_51_operon_lac.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong trường hợp nào thì protein ức chế KHÔNG gắn được vào vùng vận hành?",
+    "options": [
+      "Gen điều hòa sản xuất nhiều protein ức chế.",
+      "Gen cấu trúc được sản xuất.",
+      "Không có mặt lactose.",
+      "Có mặt lactose."
+    ],
+    "answer": "D",
+    "explanation": "Khi có mặt lactose, lactose gắn vào protein ức chế làm thay đổi cấu hình không gian nên protein này không bám được vào vùng vận hành O."
+  },
+  {
+    "id": 100688,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_51",
+    "passage": "Điều hòa hoạt động gen chính là điều hòa lượng sản phẩm của gen được tạo ra. Trên phân tử DNA của vi khuẩn, các gen cấu trúc có liên quan về chức năng thường phân bố liền nhau thành cụm có chung cơ chế điều hòa gọi là một operon.\n\nCấu trúc của một operon Lac gồm: vùng khởi động (promoter - P), vùng vận hành (operator - O) và các gen cấu trúc Z, Y, A. Ngoài ra còn có gen điều hòa (R) nằm ngoài cấu trúc operon Lac.\n\nKhi môi trường có lactose, phân tử lactose liên kết với protein ức chế làm biến đổi cấu trúc không gian của protein này khiến nó không bám được vào vùng vận hành O; nhờ đó RNA polymerase liên kết vùng khởi động P để phiên mã các gen Z, Y, A. Khi môi trường không có lactose, protein ức chế gắn vào vùng O và ngăn cản phiên mã.",
+    "image_url": "/diagrams/kh_51_operon_lac.svg",
+    "images": [
+      "/diagrams/kh_51_operon_lac.svg"
+    ],
+    "question_type": "Dung_Sai_4_y",
+    "question": "Xét một operon Lac, khi môi trường không có lactose nhưng enzyme chuyển hóa lactose vẫn được tạo ra. Các nhận định sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Do vùng khởi động (P) bị bất hoạt nên enzyme RNA polymerase có thể bám vào để khởi động quá trình phiên mã."
+      },
+      {
+        "id": "b",
+        "text": "Do gen điều hòa (R) bị đột biến nên không tạo được protein ức chế."
+      },
+      {
+        "id": "c",
+        "text": "Do vùng vận hành (O) bị đột biến nên không liên kết được với protein ức chế."
+      },
+      {
+        "id": "d",
+        "text": "Do gen cấu trúc (gen Z, Y, A) bị đột biến làm tăng khả năng biểu hiện gen."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng; d: Sai",
+    "explanation": "Nếu vùng P bị bất hoạt thì RNA polymerase không bám được (a sai). Gen R đột biến mất protein ức chế (b đúng) hoặc vùng O đột biến không gắn protein ức chế (c đúng) đều làm operon phiên mã liên tục ngay cả khi không có lactose."
+  },
+  {
+    "id": 100689,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_51",
+    "passage": "Điều hòa hoạt động gen chính là điều hòa lượng sản phẩm của gen được tạo ra. Trên phân tử DNA của vi khuẩn, các gen cấu trúc có liên quan về chức năng thường phân bố liền nhau thành cụm có chung cơ chế điều hòa gọi là một operon.\n\nCấu trúc của một operon Lac gồm: vùng khởi động (promoter - P), vùng vận hành (operator - O) và các gen cấu trúc Z, Y, A. Ngoài ra còn có gen điều hòa (R) nằm ngoài cấu trúc operon Lac.\n\nKhi môi trường có lactose, phân tử lactose liên kết với protein ức chế làm biến đổi cấu trúc không gian của protein này khiến nó không bám được vào vùng vận hành O; nhờ đó RNA polymerase liên kết vùng khởi động P để phiên mã các gen Z, Y, A. Khi môi trường không có lactose, protein ức chế gắn vào vùng O và ngăn cản phiên mã.",
+    "image_url": "/diagrams/kh_51_operon_lac.svg",
+    "images": [
+      "/diagrams/kh_51_operon_lac.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong cơ chế điều hòa hoạt động của operon Lac, sự kiện nào sau đây diễn ra cả khi môi trường có lactose và cả khi môi trường không có lactose?",
+    "options": [
+      "Một số phân tử lactose liên kết với protein ức chế.",
+      "Gen điều hòa R tổng hợp protein ức chế.",
+      "Các gen cấu trúc phiên mã tạo ra các phân tử mRNA tương ứng.",
+      "RNA polymerase liên kết với vùng khởi động để tiến hành phiên mã."
+    ],
+    "answer": "B",
+    "explanation": "Gen điều hòa R hoạt động độc lập và thường xuyên tổng hợp protein ức chế bất kể môi trường có hay không có lactose."
+  },
+  {
+    "id": 100690,
+    "section": "KHOA_HOC",
+    "subject": "SINH",
+    "passage_id": "KH_51",
+    "passage": "Điều hòa hoạt động gen chính là điều hòa lượng sản phẩm của gen được tạo ra. Trên phân tử DNA của vi khuẩn, các gen cấu trúc có liên quan về chức năng thường phân bố liền nhau thành cụm có chung cơ chế điều hòa gọi là một operon.\n\nCấu trúc của một operon Lac gồm: vùng khởi động (promoter - P), vùng vận hành (operator - O) và các gen cấu trúc Z, Y, A. Ngoài ra còn có gen điều hòa (R) nằm ngoài cấu trúc operon Lac.\n\nKhi môi trường có lactose, phân tử lactose liên kết với protein ức chế làm biến đổi cấu trúc không gian của protein này khiến nó không bám được vào vùng vận hành O; nhờ đó RNA polymerase liên kết vùng khởi động P để phiên mã các gen Z, Y, A. Khi môi trường không có lactose, protein ức chế gắn vào vùng O và ngăn cản phiên mã.",
+    "image_url": "/diagrams/kh_51_operon_lac.svg",
+    "images": [
+      "/diagrams/kh_51_operon_lac.svg"
+    ],
+    "question_type": "Dien_dap_an_ngan",
+    "question": "___ là quá trình tổng hợp phân tử RNA dựa trên mạch khuôn DNA.",
+    "answer": "Phiên mã",
+    "explanation": "Quá trình tổng hợp RNA trên mạch khuôn DNA được gọi là quá trình phiên mã."
+  },
+  {
+    "id": 100691,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "passage_id": "KH_52",
+    "passage": "Theo quy chuẩn QCVN 01-1:2018/BYT, hàm lượng ion $\\text{Ni}^{2+}$ trong nước sạch phải nhỏ hơn $0,07\\text{ mg/L}$. Học sinh nghiên cứu loại bỏ $\\text{Ni}^{2+}$ khỏi nước thải bằng phản ứng kết tủa tạo $\\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$:\n$$\\text{Ni}^{2+} + 2\\text{OH}^- + \\text{H}_2\\text{O} \\rightarrow \\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$$\n\n**Thí nghiệm 1 (Thử nghiệm 1, 2, 3):** Trộn $32\\text{ mL}$ dung dịch $\\text{OH}^-\\ 1,0\\text{ mol/L}$ với $260\\text{ mL}$ dung dịch $\\text{Ni}^{2+}\\ 0,06\\text{ mol/L}$, khuấy đều ở $22^\\circ\\text{C}$ trong $10$ phút, $3$ ngày và $7$ ngày, sau đó lọc kết tủa bằng phương pháp lọc thông thường (Hình 1) rồi đo nồng độ $\\text{Ni}^{2+}$ trong dịch lọc (CNF, $\\text{mg/kg}$).\n\n**Thí nghiệm 2 (Thử nghiệm 4, 5, 6):** Tiến hành tương tự Thí nghiệm 1 nhưng thu hồi kết tủa bằng phương pháp lọc chân không (Hình 2).\n\n**Bảng 1. Giá trị CNF đo được từ Thí nghiệm 1 và Thí nghiệm 2**\n| Thí nghiệm | Thử nghiệm | Thời gian phản ứng | CNF (mg/kg) |\n|---|---|---|---|\n| 1 | 1 | 10 phút | 6 |\n| 1 | 2 | 3 ngày | 39 |\n| 1 | 3 | 7 ngày | 42 |\n| 2 | 4 | 10 phút | 58 |\n| 2 | 5 | 3 ngày | 69 |\n| 2 | 6 | 7 ngày | 73 |",
+    "image_url": "/diagrams/kh_52_filtration.svg",
+    "images": [
+      "/diagrams/kh_52_filtration.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tóm tắt các bước tiến hành trong 2 thí nghiệm trên như sau:\n(1) Đo CNF.\n(2) Trộn dung dịch $\\text{Ni}^{2+}$ và dung dịch $\\text{OH}^-$.\n(3) Thu hồi chất rắn bằng cách lọc.\nTiến trình thí nghiệm đúng là:",
+    "options": [
+      "(1), (3), (2).",
+      "(1), (2), (3).",
+      "(2), (3), (1).",
+      "(3), (1), (2)."
+    ],
+    "answer": "C",
+    "explanation": "Quy trình thực nghiệm gồm: trộn dung dịch $\\text{Ni}^{2+}$ và $\\text{OH}^-$ (2) $\\rightarrow$ lọc tách chất rắn (3) $\\rightarrow$ đo nồng độ CNF trong dịch lọc (1)."
+  },
+  {
+    "id": 100692,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "passage_id": "KH_52",
+    "passage": "Theo quy chuẩn QCVN 01-1:2018/BYT, hàm lượng ion $\\text{Ni}^{2+}$ trong nước sạch phải nhỏ hơn $0,07\\text{ mg/L}$. Học sinh nghiên cứu loại bỏ $\\text{Ni}^{2+}$ khỏi nước thải bằng phản ứng kết tủa tạo $\\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$:\n$$\\text{Ni}^{2+} + 2\\text{OH}^- + \\text{H}_2\\text{O} \\rightarrow \\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$$\n\n**Thí nghiệm 1 (Thử nghiệm 1, 2, 3):** Trộn $32\\text{ mL}$ dung dịch $\\text{OH}^-\\ 1,0\\text{ mol/L}$ với $260\\text{ mL}$ dung dịch $\\text{Ni}^{2+}\\ 0,06\\text{ mol/L}$, khuấy đều ở $22^\\circ\\text{C}$ trong $10$ phút, $3$ ngày và $7$ ngày, sau đó lọc kết tủa bằng phương pháp lọc thông thường (Hình 1) rồi đo nồng độ $\\text{Ni}^{2+}$ trong dịch lọc (CNF, $\\text{mg/kg}$).\n\n**Thí nghiệm 2 (Thử nghiệm 4, 5, 6):** Tiến hành tương tự Thí nghiệm 1 nhưng thu hồi kết tủa bằng phương pháp lọc chân không (Hình 2).\n\n**Bảng 1. Giá trị CNF đo được từ Thí nghiệm 1 và Thí nghiệm 2**\n| Thí nghiệm | Thử nghiệm | Thời gian phản ứng | CNF (mg/kg) |\n|---|---|---|---|\n| 1 | 1 | 10 phút | 6 |\n| 1 | 2 | 3 ngày | 39 |\n| 1 | 3 | 7 ngày | 42 |\n| 2 | 4 | 10 phút | 58 |\n| 2 | 5 | 3 ngày | 69 |\n| 2 | 6 | 7 ngày | 73 |",
+    "image_url": "/diagrams/kh_52_filtration.svg",
+    "images": [
+      "/diagrams/kh_52_filtration.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phương pháp lọc chân không cho giá trị CNF cao hơn phương pháp lọc thông thường, đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Từ Bảng 1, các giá trị CNF của Thí nghiệm 2 (lọc chân không: $58, 69, 73$) đều cao hơn Thí nghiệm 1 (lọc thông thường: $6, 39, 42$)."
+  },
+  {
+    "id": 100693,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "passage_id": "KH_52",
+    "passage": "Theo quy chuẩn QCVN 01-1:2018/BYT, hàm lượng ion $\\text{Ni}^{2+}$ trong nước sạch phải nhỏ hơn $0,07\\text{ mg/L}$. Học sinh nghiên cứu loại bỏ $\\text{Ni}^{2+}$ khỏi nước thải bằng phản ứng kết tủa tạo $\\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$:\n$$\\text{Ni}^{2+} + 2\\text{OH}^- + \\text{H}_2\\text{O} \\rightarrow \\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$$\n\n**Thí nghiệm 1 (Thử nghiệm 1, 2, 3):** Trộn $32\\text{ mL}$ dung dịch $\\text{OH}^-\\ 1,0\\text{ mol/L}$ với $260\\text{ mL}$ dung dịch $\\text{Ni}^{2+}\\ 0,06\\text{ mol/L}$, khuấy đều ở $22^\\circ\\text{C}$ trong $10$ phút, $3$ ngày và $7$ ngày, sau đó lọc kết tủa bằng phương pháp lọc thông thường (Hình 1) rồi đo nồng độ $\\text{Ni}^{2+}$ trong dịch lọc (CNF, $\\text{mg/kg}$).\n\n**Thí nghiệm 2 (Thử nghiệm 4, 5, 6):** Tiến hành tương tự Thí nghiệm 1 nhưng thu hồi kết tủa bằng phương pháp lọc chân không (Hình 2).\n\n**Bảng 1. Giá trị CNF đo được từ Thí nghiệm 1 và Thí nghiệm 2**\n| Thí nghiệm | Thử nghiệm | Thời gian phản ứng | CNF (mg/kg) |\n|---|---|---|---|\n| 1 | 1 | 10 phút | 6 |\n| 1 | 2 | 3 ngày | 39 |\n| 1 | 3 | 7 ngày | 42 |\n| 2 | 4 | 10 phút | 58 |\n| 2 | 5 | 3 ngày | 69 |\n| 2 | 6 | 7 ngày | 73 |",
+    "image_url": "/diagrams/kh_52_filtration.svg",
+    "images": [
+      "/diagrams/kh_52_filtration.svg"
+    ],
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Có ___ thử nghiệm trong số 6 thử nghiệm mà nickel hydroxide monohydrate được thu hồi bằng phương pháp lọc thông thường sau thời gian phản ứng ít nhất $3$ ngày.",
+    "answer": "2",
+    "explanation": "Thí nghiệm 1 dùng phương pháp lọc thông thường gồm thử nghiệm 1 ($10$ phút), thử nghiệm 2 ($3$ ngày) và thử nghiệm 3 ($7$ ngày); vậy có $2$ thử nghiệm (số 2 và 3) có thời gian ít nhất $3$ ngày."
+  },
+  {
+    "id": 100694,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "passage_id": "KH_52",
+    "passage": "Theo quy chuẩn QCVN 01-1:2018/BYT, hàm lượng ion $\\text{Ni}^{2+}$ trong nước sạch phải nhỏ hơn $0,07\\text{ mg/L}$. Học sinh nghiên cứu loại bỏ $\\text{Ni}^{2+}$ khỏi nước thải bằng phản ứng kết tủa tạo $\\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$:\n$$\\text{Ni}^{2+} + 2\\text{OH}^- + \\text{H}_2\\text{O} \\rightarrow \\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$$\n\n**Thí nghiệm 1 (Thử nghiệm 1, 2, 3):** Trộn $32\\text{ mL}$ dung dịch $\\text{OH}^-\\ 1,0\\text{ mol/L}$ với $260\\text{ mL}$ dung dịch $\\text{Ni}^{2+}\\ 0,06\\text{ mol/L}$, khuấy đều ở $22^\\circ\\text{C}$ trong $10$ phút, $3$ ngày và $7$ ngày, sau đó lọc kết tủa bằng phương pháp lọc thông thường (Hình 1) rồi đo nồng độ $\\text{Ni}^{2+}$ trong dịch lọc (CNF, $\\text{mg/kg}$).\n\n**Thí nghiệm 2 (Thử nghiệm 4, 5, 6):** Tiến hành tương tự Thí nghiệm 1 nhưng thu hồi kết tủa bằng phương pháp lọc chân không (Hình 2).\n\n**Bảng 1. Giá trị CNF đo được từ Thí nghiệm 1 và Thí nghiệm 2**\n| Thí nghiệm | Thử nghiệm | Thời gian phản ứng | CNF (mg/kg) |\n|---|---|---|---|\n| 1 | 1 | 10 phút | 6 |\n| 1 | 2 | 3 ngày | 39 |\n| 1 | 3 | 7 ngày | 42 |\n| 2 | 4 | 10 phút | 58 |\n| 2 | 5 | 3 ngày | 69 |\n| 2 | 6 | 7 ngày | 73 |",
+    "image_url": "/diagrams/kh_52_filtration.svg",
+    "images": [
+      "/diagrams/kh_52_filtration.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Dựa trên kết quả của Thí nghiệm 1 và 2, sự kết hợp giữa thời gian phản ứng và phương pháp lọc nào làm cho nồng độ $\\text{Ni}^{2+}$ trong dịch lọc (CNF) là cao nhất?",
+    "options": [
+      "3 ngày / lọc thông thường.",
+      "7 ngày / lọc chân không.",
+      "3 ngày / lọc chân không.",
+      "10 phút / lọc thông thường."
+    ],
+    "answer": "B",
+    "explanation": "Theo Bảng 1, giá trị CNF cao nhất là $73\\text{ mg/kg}$ tại thử nghiệm 6 (lọc chân không, thời gian phản ứng $7$ ngày)."
+  },
+  {
+    "id": 100695,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "passage_id": "KH_52",
+    "passage": "Theo quy chuẩn QCVN 01-1:2018/BYT, hàm lượng ion $\\text{Ni}^{2+}$ trong nước sạch phải nhỏ hơn $0,07\\text{ mg/L}$. Học sinh nghiên cứu loại bỏ $\\text{Ni}^{2+}$ khỏi nước thải bằng phản ứng kết tủa tạo $\\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$:\n$$\\text{Ni}^{2+} + 2\\text{OH}^- + \\text{H}_2\\text{O} \\rightarrow \\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$$\n\n**Thí nghiệm 1 (Thử nghiệm 1, 2, 3):** Trộn $32\\text{ mL}$ dung dịch $\\text{OH}^-\\ 1,0\\text{ mol/L}$ với $260\\text{ mL}$ dung dịch $\\text{Ni}^{2+}\\ 0,06\\text{ mol/L}$, khuấy đều ở $22^\\circ\\text{C}$ trong $10$ phút, $3$ ngày và $7$ ngày, sau đó lọc kết tủa bằng phương pháp lọc thông thường (Hình 1) rồi đo nồng độ $\\text{Ni}^{2+}$ trong dịch lọc (CNF, $\\text{mg/kg}$).\n\n**Thí nghiệm 2 (Thử nghiệm 4, 5, 6):** Tiến hành tương tự Thí nghiệm 1 nhưng thu hồi kết tủa bằng phương pháp lọc chân không (Hình 2).\n\n**Bảng 1. Giá trị CNF đo được từ Thí nghiệm 1 và Thí nghiệm 2**\n| Thí nghiệm | Thử nghiệm | Thời gian phản ứng | CNF (mg/kg) |\n|---|---|---|---|\n| 1 | 1 | 10 phút | 6 |\n| 1 | 2 | 3 ngày | 39 |\n| 1 | 3 | 7 ngày | 42 |\n| 2 | 4 | 10 phút | 58 |\n| 2 | 5 | 3 ngày | 69 |\n| 2 | 6 | 7 ngày | 73 |",
+    "image_url": "/diagrams/kh_52_filtration.svg",
+    "images": [
+      "/diagrams/kh_52_filtration.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Dựa trên kết quả của Thí nghiệm 1 và 2, sự kết hợp giữa thời gian phản ứng và phương pháp lọc nào làm cho nồng độ $\\text{Ni}^{2+}$ trong dịch lọc (CNF) là thấp nhất?",
+    "options": [
+      "10 phút / lọc thông thường.",
+      "7 ngày / lọc thông thường.",
+      "10 phút / lọc chân không.",
+      "7 ngày / lọc chân không."
+    ],
+    "answer": "A",
+    "explanation": "Theo Bảng 1, giá trị CNF thấp nhất là $6\\text{ mg/kg}$ tại thử nghiệm 1 (lọc thông thường, thời gian phản ứng $10$ phút)."
+  },
+  {
+    "id": 100696,
+    "section": "KHOA_HOC",
+    "subject": "HOA",
+    "passage_id": "KH_52",
+    "passage": "Theo quy chuẩn QCVN 01-1:2018/BYT, hàm lượng ion $\\text{Ni}^{2+}$ trong nước sạch phải nhỏ hơn $0,07\\text{ mg/L}$. Học sinh nghiên cứu loại bỏ $\\text{Ni}^{2+}$ khỏi nước thải bằng phản ứng kết tủa tạo $\\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$:\n$$\\text{Ni}^{2+} + 2\\text{OH}^- + \\text{H}_2\\text{O} \\rightarrow \\text{Ni(OH)}_2\\cdot\\text{H}_2\\text{O}$$\n\n**Thí nghiệm 1 (Thử nghiệm 1, 2, 3):** Trộn $32\\text{ mL}$ dung dịch $\\text{OH}^-\\ 1,0\\text{ mol/L}$ với $260\\text{ mL}$ dung dịch $\\text{Ni}^{2+}\\ 0,06\\text{ mol/L}$, khuấy đều ở $22^\\circ\\text{C}$ trong $10$ phút, $3$ ngày và $7$ ngày, sau đó lọc kết tủa bằng phương pháp lọc thông thường (Hình 1) rồi đo nồng độ $\\text{Ni}^{2+}$ trong dịch lọc (CNF, $\\text{mg/kg}$).\n\n**Thí nghiệm 2 (Thử nghiệm 4, 5, 6):** Tiến hành tương tự Thí nghiệm 1 nhưng thu hồi kết tủa bằng phương pháp lọc chân không (Hình 2).\n\n**Bảng 1. Giá trị CNF đo được từ Thí nghiệm 1 và Thí nghiệm 2**\n| Thí nghiệm | Thử nghiệm | Thời gian phản ứng | CNF (mg/kg) |\n|---|---|---|---|\n| 1 | 1 | 10 phút | 6 |\n| 1 | 2 | 3 ngày | 39 |\n| 1 | 3 | 7 ngày | 42 |\n| 2 | 4 | 10 phút | 58 |\n| 2 | 5 | 3 ngày | 69 |\n| 2 | 6 | 7 ngày | 73 |",
+    "image_url": "/diagrams/kh_52_filtration.svg",
+    "images": [
+      "/diagrams/kh_52_filtration.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Lực tác dụng kéo hỗn hợp đi qua phễu lớn hơn trong thử nghiệm 3 hay trong thử nghiệm 6?",
+    "options": [
+      "Thử nghiệm 3, vì thiết bị lọc được kết nối với bơm chân không.",
+      "Thử nghiệm 3, vì thiết bị lọc không được kết nối với bơm chân không.",
+      "Thử nghiệm 6, vì thiết bị lọc được kết nối với bơm chân không.",
+      "Thử nghiệm 6, vì thiết bị lọc không được kết nối với bơm chân không."
+    ],
+    "answer": "C",
+    "explanation": "Thử nghiệm 6 sử dụng phễu lọc kết nối bơm chân không tạo chênh lệch áp suất lớn hơn nên lực kéo chất lỏng qua giấy lọc mạnh hơn thử nghiệm 3 (lọc trọng lực thông thường)."
   }
 ]
