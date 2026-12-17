@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="Arial, Helvetica, sans-serif">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <text x="330" y="26" text-anchor="middle" font-size="14" font-weight="bold" fill="#111827">Hình 1. Lượng khí clo sinh ra trong mỗi thử nghiệm</text>
+  <!-- Plot box: x=95..595 (w=500, 9 intervals of 55.55 for 0..3.00: ticks 0,0.25,0.50,0.75,1.00,1.50,2.00,2.50,3.00) -->
+  <!-- Note: Looking at p318.png, ticks on x-axis are evenly spaced categorical/trial ticks: 0, 0.25, 0.50, 0.75, 1.00, 1.50, 2.00, 2.50, 3.00 -->
+  <!-- y=50..290 (h=240 for 0..35g) -->
+  <g stroke="#d1d5db" stroke-width="1" stroke-dasharray="3,3">
+    <!-- Horizontal grid every 5g: 240/7 = 34.2857 -->
+    <line x1="95" y1="50" x2="595" y2="50"/>
+    <line x1="95" y1="84.3" x2="595" y2="84.3"/>
+    <line x1="95" y1="118.6" x2="595" y2="118.6"/>
+    <line x1="95" y1="152.9" x2="595" y2="152.9"/>
+    <line x1="95" y1="187.1" x2="595" y2="187.1"/>
+    <line x1="95" y1="221.4" x2="595" y2="221.4"/>
+    <line x1="95" y1="255.7" x2="595" y2="255.7"/>
+    <!-- Vertical grid at x ticks -->
+    <line x1="150.5" y1="50" x2="150.5" y2="290"/>
+    <line x1="206.1" y1="50" x2="206.1" y2="290"/>
+    <line x1="261.7" y1="50" x2="261.7" y2="290"/>
+    <line x1="317.2" y1="50" x2="317.2" y2="290"/>
+    <line x1="372.8" y1="50" x2="372.8" y2="290"/>
+    <line x1="428.3" y1="50" x2="428.3" y2="290"/>
+    <line x1="483.9" y1="50" x2="483.9" y2="290"/>
+    <line x1="539.4" y1="50" x2="539.4" y2="290"/>
+    <line x1="595" y1="50" x2="595" y2="290"/>
+  </g>
+  <!-- Axes -->
+  <line x1="95" y1="45" x2="95" y2="290" stroke="#111827" stroke-width="1.8"/>
+  <line x1="95" y1="290" x2="605" y2="290" stroke="#111827" stroke-width="1.8"/>
+  <!-- Y labels -->
+  <g font-size="11" fill="#111827" text-anchor="end">
+    <text x="87" y="54">35</text><text x="87" y="88">30</text><text x="87" y="122">25</text>
+    <text x="87" y="157">20</text><text x="87" y="191">15</text><text x="87" y="225">10</text>
+    <text x="87" y="260">5</text><text x="87" y="294">0</text>
+  </g>
+  <text x="42" y="170" text-anchor="middle" font-size="13" fill="#111827" transform="rotate(-90 42 170)">Lượng Cl₂ sinh ra (g)</text>
+  <!-- X labels -->
+  <g font-size="11" fill="#111827" text-anchor="middle">
+    <text x="95" y="308">0</text><text x="150.5" y="308">0,25</text><text x="206.1" y="308">0,50</text>
+    <text x="261.7" y="308">0,75</text><text x="317.2" y="308">1,00</text><text x="372.8" y="308">1,50</text>
+    <text x="428.3" y="308">2,00</text><text x="483.9" y="308">2,50</text><text x="539.4" y="308">3,00</text>
+  </g>
+  <text x="345" y="334" text-anchor="middle" font-size="13" fill="#111827">Lượng NaOCl thêm vào (mol)</text>
+
+  <!-- Data polyline:
+    (0.25, 2.5g -> 272.9), (0.50, 2.5g -> 272.9), (0.75, 22.5g -> 135.7),
+    (1.00, 32.5g -> 67.1), (1.50, 28.5g -> 94.6), (2.00, 8.0g -> 235.1),
+    (2.50, 2.5g -> 272.9), (3.00, 2.5g -> 272.9)
+  -->
+  <polyline points="150.5,272.9 206.1,272.9 261.7,135.7 317.2,67.1 372.8,94.6 428.3,235.1 483.9,272.9 539.4,272.9"
+            fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <g fill="#1d4ed8">
+    <circle cx="150.5" cy="272.9" r="4.2"/>
+    <circle cx="206.1" cy="272.9" r="4.2"/>
+    <circle cx="261.7" cy="135.7" r="4.2"/>
+    <circle cx="317.2" cy="67.1" r="4.2"/>
+    <circle cx="372.8" cy="94.6" r="4.2"/>
+    <circle cx="428.3" cy="235.1" r="4.2"/>
+    <circle cx="483.9" cy="272.9" r="4.2"/>
+    <circle cx="539.4" cy="272.9" r="4.2"/>
+  </g>
+</svg>

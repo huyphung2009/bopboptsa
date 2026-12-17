@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" width="480" height="230" font-family="Arial, Helvetica, sans-serif">
+  <rect width="480" height="230" fill="#ffffff"/>
+  <!-- Horizontal base -->
+  <line x1="70" y1="190" x2="430" y2="190" stroke="#111827" stroke-width="2"/>
+  <!-- Inclined plane at 20 deg: from (400,190) up-left to (80,73.5) -->
+  <line x1="80" y1="73.5" x2="400" y2="190" stroke="#111827" stroke-width="2.5"/>
+  <!-- Oil layer (thin blue strip) -->
+  <polygon points="150,99 280,146.3 282,140.8 152,93.5" fill="#bfdbfe" stroke="#2563eb" stroke-width="1"/>
+  <!-- Sliding plate (hatched rectangle tilted 20 deg) -->
+  <g transform="translate(215, 114) rotate(20)">
+    <rect x="-55" y="-14" width="110" height="14" fill="#e5e7eb" stroke="#111827" stroke-width="1.8"/>
+    <line x1="-45" y1="-14" x2="-35" y2="0" stroke="#4b5563" stroke-width="1.2"/>
+    <line x1="-25" y1="-14" x2="-15" y2="0" stroke="#4b5563" stroke-width="1.2"/>
+    <line x1="-5" y1="-14" x2="5" y2="0" stroke="#4b5563" stroke-width="1.2"/>
+    <line x1="15" y1="-14" x2="25" y2="0" stroke="#4b5563" stroke-width="1.2"/>
+    <line x1="35" y1="-14" x2="45" y2="0" stroke="#4b5563" stroke-width="1.2"/>
+  </g>
+  <!-- Labels & callouts -->
+  <line x1="162" y1="98" x2="120" y2="48" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="115" y="42" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">Lớp dầu (t)</text>
+  <line x1="235" y1="106" x2="285" y2="55" stroke="#111827" stroke-width="1.2"/>
+  <text x="310" y="50" text-anchor="middle" font-size="13" font-weight="bold" fill="#111827">Tấm phẳng (v)</text>
+  <!-- Angle 20 deg -->
+  <path d="M 335 190 A 65 65 0 0 1 339 167.8" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <text x="312" y="182" font-size="13" font-weight="bold" fill="#111827">20°</text>
+</svg>
