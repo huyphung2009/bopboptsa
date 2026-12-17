@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" font-family="Arial, sans-serif">
+  <rect width="640" height="250" fill="#ffffff"/>
+  <!-- Left: Hinh 1 IR Spectrum -->
+  <g transform="translate(55,25)">
+    <text x="125" y="-6" text-anchor="middle" font-size="12" font-weight="bold">Hình 1. Phổ hồng ngoại BD &amp; PD</text>
+    <rect x="0" y="10" width="250" height="165" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <!-- BD solid line -->
+    <polyline points="0,165 20,163 32,115 44,162 80,160 112,155 128,85 138,118 148,132 168,145 175,112 184,158 192,112 200,158 228,162 238,32 246,162 250,165" fill="none" stroke="#0f172a" stroke-width="1.6"/>
+    <!-- PD dashed line -->
+    <polyline points="0,170 25,168 32,152 40,168 135,168 175,148 184,166 192,115 200,166 250,170" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4,3"/>
+    <g font-size="10" fill="#334155">
+      <text x="-6" y="175" text-anchor="end">0.00</text>
+      <text x="-6" y="125" text-anchor="end">0.05</text>
+      <text x="-6" y="75" text-anchor="end">0.10</text>
+      <text x="-6" y="25" text-anchor="end">0.15</text>
+      <text x="0"   y="190" text-anchor="middle">600</text>
+      <text x="42"  y="190" text-anchor="middle">800</text>
+      <text x="83"  y="190" text-anchor="middle">1000</text>
+      <text x="125" y="190" text-anchor="middle">1200</text>
+      <text x="167" y="190" text-anchor="middle">1400</text>
+      <text x="208" y="190" text-anchor="middle">1600</text>
+      <text x="250" y="190" text-anchor="middle">1800</text>
+    </g>
+    <text x="125" y="208" text-anchor="middle" font-size="11" font-weight="bold">Số sóng (cm⁻¹)</text>
+    <text x="-38" y="95" text-anchor="middle" font-size="11" font-weight="bold" transform="rotate(-90 -38 95)">Độ hấp thụ A</text>
+    <!-- Legend -->
+    <rect x="175" y="16" width="68" height="32" fill="#ffffff" stroke="#cbd5e1"/>
+    <line x1="182" y1="26" x2="205" y2="26" stroke="#0f172a" stroke-width="1.8"/><text x="210" y="30" font-size="10">BD</text>
+    <line x1="182" y1="40" x2="205" y2="40" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4,2"/><text x="210" y="44" font-size="10">PD</text>
+  </g>
+
+  <!-- Right: Hinh 2 Calibration line at 1746 cm-1 -->
+  <g transform="translate(375,25)">
+    <text x="115" y="-6" text-anchor="middle" font-size="12" font-weight="bold">Hình 2. Độ hấp thụ A tại 1746 cm⁻¹</text>
+    <rect x="0" y="10" width="230" height="165" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+    <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,2">
+      <line x1="0" y1="43" x2="230" y2="43"/><line x1="0" y1="76" x2="230" y2="76"/>
+      <line x1="0" y1="109" x2="230" y2="109"/><line x1="0" y1="142" x2="230" y2="142"/>
+    </g>
+    <line x1="0" y1="175" x2="230" y2="14" stroke="#0f172a" stroke-width="2"/>
+    <g fill="#0f172a">
+      <circle cx="0" cy="175" r="3"/><circle cx="23" cy="159" r="3"/><circle cx="46" cy="143" r="3"/>
+      <circle cx="69" cy="127" r="3"/><circle cx="92" cy="111" r="3"/><circle cx="115" cy="95" r="3"/>
+      <circle cx="172" cy="54" r="3"/><circle cx="230" cy="14" r="3"/>
+    </g>
+    <g font-size="10" fill="#334155">
+      <text x="-6" y="178" text-anchor="end">0.0</text>
+      <text x="-6" y="145" text-anchor="end">0.2</text>
+      <text x="-6" y="112" text-anchor="end">0.4</text>
+      <text x="-6" y="79"  text-anchor="end">0.6</text>
+      <text x="-6" y="46"  text-anchor="end">0.8</text>
+      <text x="-6" y="15"  text-anchor="end">1.0</text>
+      <text x="0"   y="190" text-anchor="middle">0</text>
+      <text x="46"  y="190" text-anchor="middle">20</text>
+      <text x="92"  y="190" text-anchor="middle">40</text>
+      <text x="138" y="190" text-anchor="middle">60</text>
+      <text x="184" y="190" text-anchor="middle">80</text>
+      <text x="230" y="190" text-anchor="middle">100</text>
+    </g>
+    <text x="115" y="208" text-anchor="middle" font-size="11" font-weight="bold">Tỉ lệ BD theo thể tích (%)</text>
+  </g>
+</svg>

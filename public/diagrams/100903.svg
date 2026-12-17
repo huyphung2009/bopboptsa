@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" font-family="Arial, sans-serif">
+  <rect width="320" height="220" fill="#ffffff"/>
+  <!-- Axes -->
+  <line x1="20" y1="110" x2="305" y2="110" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="305,110 298,106 298,114" fill="#1e293b"/>
+  <text x="300" y="98" font-size="13" font-style="italic">x</text>
+  <line x1="160" y1="205" x2="160" y2="15" stroke="#1e293b" stroke-width="1.5"/>
+  <polygon points="160,15 156,22 164,22" fill="#1e293b"/>
+  <text x="167" y="25" font-size="13" font-style="italic">y</text>
+  <!-- Asymptotes x=-3 (85), x=3 (235), x=-5 (35), x=5 (285) -->
+  <g stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3">
+    <line x1="35"  y1="25" x2="35"  y2="195"/>
+    <line x1="85"  y1="25" x2="85"  y2="195"/>
+    <line x1="235" y1="25" x2="235" y2="195"/>
+    <line x1="285" y1="25" x2="285" y2="195"/>
+  </g>
+  <!-- Left branch (-5 to -3) -->
+  <path d="M 40 30 Q 52 105 60 110 Q 72 125 80 190" fill="none" stroke="#6d28d9" stroke-width="2.2"/>
+  <!-- Middle branch (-3 to 3): (-3,-inf) -> (-1.5,0) -> (-0.5,2) -> (0,0) -> (1.2,-2) -> (3,+inf) -->
+  <path d="M 92 190 Q 120 72 145 72 Q 160 72 175 110 Q 190 148 202 148 Q 220 148 228 30" fill="none" stroke="#6d28d9" stroke-width="2.2"/>
+  <!-- Right branch (3 to 5) -->
+  <path d="M 240 190 Q 252 115 260 110 Q 272 100 280 30" fill="none" stroke="#6d28d9" stroke-width="2.2"/>
+  <text x="148" y="123" font-size="12" font-style="italic">O</text>
+  <text x="165" y="75" font-size="12">2</text>
+  <text x="140" y="152" font-size="12">−2</text>
+  <text x="42" y="124" font-size="11">−5</text>
+  <text x="64" y="124" font-size="11">−4</text>
+  <text x="257" y="124" font-size="11">4</text>
+  <text x="288" y="124" font-size="11">5</text>
+</svg>

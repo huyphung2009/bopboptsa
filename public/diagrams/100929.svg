@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200" font-family="Arial, sans-serif">
+  <rect width="280" height="200" fill="#ffffff"/>
+  <!-- Axes -->
+  <line x1="20" y1="170" x2="265" y2="170" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="260" y="160" font-size="12" font-style="italic">x</text>
+  <line x1="115" y1="190" x2="115" y2="15" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="104" y="24" font-size="12" font-style="italic">y</text>
+  <text x="103" y="184" font-size="12" font-style="italic">O</text>
+  <!-- Shaded area between C1 (left, vertex x=-2), C (vertex x=0), C2 (right, vertex x=4) -->
+  <!-- C1: (75,170), C: (115,170), C2: (195,170); scale: 20px/unit -> y = 0.025*(x-x0)^2*... wait 4 units apart -->
+  <path d="M 75 170 Q 95 140 115 170 Z" fill="none"/>
+  <!-- Let's shade central region bounded by C1 (vertex 75,170), C (115,170), C2 (195,170) -->
+  <path d="M 115 170 Q 135 125 155 110 Q 135 80 115 20" fill="none"/>
+  <path d="M 95 158 Q 115 170 135 158 L 135 105 Q 115 80 95 105 Z" fill="#ddd6fe" opacity="0.7"/>
+  <!-- C1: vertex (75,170) -->
+  <path d="M 20 20 Q 75 320 130 20" fill="none" stroke="#5b21b6" stroke-width="2"/>
+  <!-- C: vertex (115,170) -->
+  <path d="M 60 20 Q 115 320 170 20" fill="none" stroke="#5b21b6" stroke-width="2"/>
+  <!-- C2: vertex (195,170) -->
+  <path d="M 140 20 Q 195 320 250 20" fill="none" stroke="#5b21b6" stroke-width="2"/>
+</svg>
