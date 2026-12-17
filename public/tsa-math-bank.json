@@ -44230,5 +44230,176 @@
     "question_type": "Dien_dap_an_ngan",
     "answer": "vật lý",
     "explanation": "Bài đọc bàn về sự tinh chỉnh 'vật lý' và các nguyên lý giải thích sự tồn tại của vũ trụ."
+  },
+  {
+    "id": 102165,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1-2.pdf",
+    "question": "Cho hàm số $f(x) = (x + 10)^6$. Tính $f''(2)$.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "622080",
+    "explanation": "Ta có $f'(x) = 6(x+10)^5$ và $f''(x) = 30(x+10)^4$. Thay $x = 2$: $f''(2) = 30 \\cdot 12^4 = 30 \\cdot 20736 = 622080$."
+  },
+  {
+    "id": 102166,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1-2.pdf",
+    "question": "Cho hàm số $y = \\frac{1+x}{1-x}$. Nhận xét nào sau đây đúng?",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "options": [
+      "Đồ thị hàm số có TCN $y = 1$, TCĐ $x = 1$",
+      "Đồ thị hàm số có TCN $y = -1$, TCĐ $x = 1$",
+      "Đồ thị hàm số có TCN $y = 1$, TCĐ $x = -1$",
+      "Đồ thị hàm số có TCN $y = -1$, TCĐ $x = -1$"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $\\lim_{x \\to \\pm\\infty} \\frac{1+x}{1-x} = -1$ nên tiệm cận ngang là $y = -1$, và mẫu $1 - x = 0 \\Leftrightarrow x = 1$ nên tiệm cận đứng là $x = 1$."
+  },
+  {
+    "id": 102167,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1-2.pdf",
+    "question": "Một hàng học sinh gồm 3 nam và 7 nữ được xếp thành 1 hàng ngang. Tính xác suất để không có bất kì 2 bạn nam nào đứng cạnh nhau.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "7/15",
+    "explanation": "Số cách xếp 7 nữ là $7!$, tạo 8 khoảng trống. Xếp 3 nam vào 3 trong 8 khoảng trống có $A_8^3$ cách. Xác suất là $\\frac{7! \\cdot A_8^3}{10!} = \\frac{8 \\cdot 7 \\cdot 6}{10 \\cdot 9 \\cdot 8} = \\frac{7}{15}$."
+  },
+  {
+    "id": 102168,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1-2.pdf",
+    "question": "Trong không gian $Oxyz$, có điểm $A(a, b, c)$ và điểm $B(m, n, p)$ di chuyển nhưng luôn thỏa mãn $a^2 + b^2 + c^2 = 9$ và $m^2 + n^2 + p^2 = 36$. Nhận định nào sau đây là sai?",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "options": [
+      "Điểm $A$ thuộc một mặt cầu cố định.",
+      "Độ dài ngắn nhất của $AB$ là $3$.",
+      "Độ dài $AB$ đạt cực tiểu $\\Leftrightarrow \\overrightarrow{OA} \\cdot \\overrightarrow{OB} = 36$.",
+      "Độ dài $AB$ đạt cực tiểu $\\Leftrightarrow A$ là trung điểm $OB$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $OA = 3, OB = 6$. Độ dài $AB$ nhỏ nhất bằng $|OB - OA| = 3$ khi $\\overrightarrow{OA}, \\overrightarrow{OB}$ cùng hướng (tức $A$ là trung điểm $OB$). Khi đó $\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = 3 \\cdot 6 = 18 \\ne 36$."
+  },
+  {
+    "id": 102169,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1-2.pdf",
+    "question": "Một hộp bi có 5 viên bi trong đó có 3 viên vàng và 2 viên xanh. Tính xác suất khi lấy 2 viên bi cùng lúc sẽ được 2 màu khác nhau.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "3/5",
+    "explanation": "Số phần tử không gian mẫu là $C_5^2 = 10$. Số cách lấy 1 bi vàng và 1 bi xanh là $3 \\cdot 2 = 6$. Xác suất cần tìm là $\\frac{6}{10} = \\frac{3}{5}$."
+  },
+  {
+    "id": 102170,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1-2.pdf",
+    "question": "Cho hàm số $f(x) = x^2 - x$. Với $F(x)$ là một nguyên hàm của $f(x)$ thỏa mãn $F(0) = 1$, tính $F(6)$.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "55",
+    "explanation": "Ta có $F(x) = \\frac{x^3}{3} - \\frac{x^2}{2} + C$. Do $F(0) = 1$ nên $C = 1$. Suy ra $F(6) = \\frac{216}{3} - \\frac{36}{2} + 1 = 72 - 18 + 1 = 55$."
+  },
+  {
+    "id": 102171,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1-2.pdf",
+    "question": "Cho parabol $(P): y = ax^2 + bx + c$ có đỉnh $I(6, -12)$ và cắt trục hoành tại điểm $M$ có hoành độ bằng $8$. Tính giá trị biểu thức $a + b + c$.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "63",
+    "explanation": "Parabol có dạng $y = a(x - 6)^2 - 12$. Vì $(P)$ qua $M(8, 0)$ nên $4a - 12 = 0 \\Rightarrow a = 3$. Giá trị $a + b + c = y(1) = 3(1 - 6)^2 - 12 = 75 - 12 = 63$."
+  },
+  {
+    "id": 102172,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1.pdf",
+    "question": "Cho tập hợp $A = \\{1; 2; 3; 4; 5; 6; 7; 8\\}$. Chọn ngẫu nhiên một tập con của tập $A$. Biết xác suất để tập con được chọn có chứa đồng thời cả hai phần tử $1$ và $2$ là phân số tối giản $\\frac{a}{b}$. Tính giá trị biểu thức $T = a - b$.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "-3",
+    "explanation": "Tập $A$ có $2^8$ tập con. Số tập con chứa cả $1$ và $2$ là $2^6$. Xác suất là $\\frac{2^6}{2^8} = \\frac{1}{4}$, suy ra $a = 1, b = 4$ và $T = 1 - 4 = -3$."
+  },
+  {
+    "id": 102173,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1.pdf",
+    "question": "Bạn Linh viết một cấp số cộng đặc biệt: 'Tổng số hạng đầu và số hạng thứ hai bằng số hạng thứ ba; đồng thời tổng bình phương số hạng đầu và bình phương công sai bằng số hạng thứ tư'. Số hạng thứ năm của dãy bằng:",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": "A",
+    "explanation": "Ta có $u_1 + (u_1 + d) = u_1 + 2d \\Rightarrow u_1 = d$. Từ $u_1^2 + d^2 = u_1 + 3d \\Rightarrow 2d^2 = 4d \\Rightarrow d = 2$ (vì $u_5 > 0$), suy ra $u_5 = u_1 + 4d = 10$."
+  },
+  {
+    "id": 102174,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1.pdf",
+    "question": "Cho đa giác đều $(H)$ có tất cả $30$ đỉnh. Chọn ngẫu nhiên đồng thời $4$ đỉnh của đa giác $(H)$. Tính xác suất để $4$ đỉnh được chọn tạo thành một hình chữ nhật.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "1/261",
+    "explanation": "Đa giác đều $30$ đỉnh có $15$ đường chéo đi qua tâm; mỗi cặp $2$ đường chéo tạo thành $1$ hình chữ nhật nên có $C_{15}^2 = 105$ hình chữ nhật. Xác suất là $\\frac{105}{C_{30}^4} = \\frac{105}{27405} = \\frac{1}{261}$."
+  },
+  {
+    "id": 102175,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1.pdf",
+    "question": "Bạn Hùng có $10$ quyển sách khác nhau gồm $4$ quyển Toán, $3$ quyển Tiếng Anh và $3$ quyển Vật lý. Có bao nhiêu cách xếp chúng lên kệ sao cho các quyển cùng môn đứng cạnh nhau?",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "5184",
+    "explanation": "Hoán vị $3$ nhóm môn học có $3!$ cách. Hoán vị sách trong từng môn có $4! \\cdot 3! \\cdot 3!$ cách. Tổng số cách là $3! \\cdot 4! \\cdot 3! \\cdot 3! = 6 \\cdot 24 \\cdot 6 \\cdot 6 = 5184$."
+  },
+  {
+    "id": 102176,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1.pdf",
+    "question": "Cho nguyên hàm $\\int \\frac{\\cos^2 x - \\sin^2 x}{\\sin^2 x \\cos^2 x}\\,dx = a\\tan x + b\\cot x + C$. Tính giá trị biểu thức $a + 2b$.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "-3",
+    "explanation": "Ta có $\\frac{\\cos^2 x - \\sin^2 x}{\\sin^2 x \\cos^2 x} = \\frac{1}{\\sin^2 x} - \\frac{1}{\\cos^2 x}$, nguyên hàm là $-\\cot x - \\tan x + C$. Suy ra $a = -1, b = -1$ nên $a + 2b = -3$."
+  },
+  {
+    "id": 102177,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1.pdf",
+    "question": "Cho hàm số $f(x)$ thỏa mãn $g(x) = f(x) + x^2 - 2x$ và có đạo hàm $g'(x) = x^2 - 2x + 3$. Biết $f(2) = \\frac{1}{3}$, hãy tính giá trị của $f(0)$.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "-13/3",
+    "explanation": "Ta có $g(x) = \\frac{x^3}{3} - x^2 + 3x + C \\Rightarrow f(x) = \\frac{x^3}{3} - 2x^2 + 5x + C$. Từ $f(2) = \\frac{14}{3} + C = \\frac{1}{3} \\Rightarrow C = -\\frac{13}{3}$, suy ra $f(0) = -\\frac{13}{3}$."
+  },
+  {
+    "id": 102178,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1.pdf",
+    "question": "Giải bất phương trình $\\log_2(x - 1) < 1$. Nếu tập nghiệm là khoảng $(a; b)$, hãy tính tổng $S = a + b$.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "4",
+    "explanation": "Điều kiện $x > 1$. Bất phương trình tương đương $x - 1 < 2^1 \\Leftrightarrow x < 3$. Tập nghiệm là $(1; 3)$ nên $S = 1 + 3 = 4$."
+  },
+  {
+    "id": 102179,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1.pdf",
+    "question": "Gieo một con xúc xắc cân đối hai lần. Biết lần gieo thứ nhất được mặt $5$ chấm, tính xác suất để tổng số chấm hai lần gieo bằng $7$ (dạng phân số tối giản $a/b$). Tính $a + b$.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "7",
+    "explanation": "Biết lần $1$ ra $5$ chấm, để tổng bằng $7$ thì lần $2$ phải ra $2$ chấm, xác suất là $\\frac{1}{6}$. Vậy $a = 1, b = 6$ và $a + b = 7$."
+  },
+  {
+    "id": 102180,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1.pdf",
+    "question": "Cho điểm $M \\in (P): 2x + y - 2z - 1 = 0$ và điểm $A(-1; 1; 5)$. Biết $AM \\cdot AN = 16$ với $N$ là hình chiếu của $A$ lên $(P)$. Tính khoảng cách $d(A; (P))$.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "4",
+    "explanation": "Khoảng cách từ $A$ đến $(P)$ là $d(A; (P)) = \\frac{|2(-1) + 1 - 2\\cdot 5 - 1|}{\\sqrt{2^2 + 1^2 + (-2)^2}} = \\frac{|-12|}{3} = 4$."
+  },
+  {
+    "id": 102181,
+    "section": "TOAN",
+    "sourceExam": "KÍP 1.pdf",
+    "question": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật với $AB = 2, AD = 1$, $SA \\perp (ABCD)$. Cạnh bên $SB$ tạo với mặt phẳng đáy một góc $45^\\circ$. Tính chiều cao $SA$.",
+    "question_type": "Dien_dap_an_ngan",
+    "answer": "2",
+    "explanation": "Vì $SA \\perp (ABCD)$ nên góc giữa $SB$ và $(ABCD)$ là $\\widehat{SBA} = 45^\\circ$. Do đó $SA = AB \\cdot \\tan 45^\\circ = 2 \\cdot 1 = 2$."
   }
 ]
