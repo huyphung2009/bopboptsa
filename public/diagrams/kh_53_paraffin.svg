@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" font-family="Arial, sans-serif">
+  <rect width="640" height="250" fill="#ffffff"/>
+  <!-- Ruler at bottom -->
+  <line x1="60" y1="205" x2="580" y2="205" stroke="#334155" stroke-width="2"/>
+  <rect x="60" y="195" width="520" height="14" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
+  <g stroke="#64748b" stroke-width="1">
+    <line x1="100" y1="195" x2="100" y2="209"/><line x1="140" y1="195" x2="140" y2="205"/>
+    <line x1="180" y1="195" x2="180" y2="209"/><line x1="220" y1="195" x2="220" y2="205"/>
+    <line x1="260" y1="195" x2="260" y2="209"/><line x1="300" y1="195" x2="300" y2="205"/>
+    <line x1="340" y1="195" x2="340" y2="209"/><line x1="380" y1="195" x2="380" y2="205"/>
+    <line x1="420" y1="195" x2="420" y2="209"/><line x1="460" y1="195" x2="460" y2="205"/>
+    <line x1="500" y1="195" x2="500" y2="209"/><line x1="540" y1="195" x2="540" y2="205"/>
+  </g>
+  <text x="320" y="232" text-anchor="middle" font-size="13" fill="#475569">Thước đo khoảng cách</text>
+
+  <!-- Mach 1 (left) -->
+  <rect x="75" y="150" width="95" height="22" rx="3" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+  <text x="122" y="188" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">Mạch 1</text>
+  <!-- 5 bulbs A-E -->
+  <g stroke="#334155" stroke-width="1.2">
+    <circle cx="88" cy="135" r="8" fill="#fef08a"/><text x="88" y="120" text-anchor="middle" font-size="12" stroke="none" fill="#0f172a">A</text>
+    <circle cx="105" cy="135" r="8" fill="#fef08a"/><text x="105" y="120" text-anchor="middle" font-size="12" stroke="none" fill="#0f172a">B</text>
+    <circle cx="122" cy="135" r="8" fill="#fef08a"/><text x="122" y="120" text-anchor="middle" font-size="12" stroke="none" fill="#0f172a">C</text>
+    <circle cx="139" cy="135" r="8" fill="#fef08a"/><text x="139" y="120" text-anchor="middle" font-size="12" stroke="none" fill="#0f172a">D</text>
+    <circle cx="156" cy="135" r="8" fill="#fef08a"/><text x="156" y="120" text-anchor="middle" font-size="12" stroke="none" fill="#0f172a">E</text>
+  </g>
+
+  <!-- Two paraffin blocks + Aluminum foil in the middle -->
+  <rect x="295" y="110" width="48" height="62" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="343" y="102" width="5" height="70" fill="#64748b" stroke="#1e293b" stroke-width="1"/>
+  <rect x="348" y="110" width="48" height="62" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="345" y="92" text-anchor="middle" font-size="13" font-weight="bold" fill="#0f172a">2 khối parafin &amp; lá nhôm</text>
+
+  <!-- Mach 2 (right) -->
+  <rect x="505" y="150" width="55" height="22" rx="3" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="532" cy="135" r="9" fill="#fef08a" stroke="#334155" stroke-width="1.2"/>
+  <text x="532" y="120" text-anchor="middle" font-size="12" fill="#0f172a">F</text>
+  <text x="532" y="188" text-anchor="middle" font-size="13" font-weight="bold" fill="#1e293b">Mạch 2</text>
+
+  <!-- Distance arrows L and 0.200 m -->
+  <line x1="170" y1="65" x2="343" y2="65" stroke="#dc2626" stroke-width="1.5"/>
+  <polygon points="170,65 178,61 178,69" fill="#dc2626"/>
+  <polygon points="343,65 335,61 335,69" fill="#dc2626"/>
+  <text x="256" y="57" text-anchor="middle" font-size="14" font-weight="bold" fill="#dc2626">L</text>
+
+  <line x1="348" y1="65" x2="505" y2="65" stroke="#2563eb" stroke-width="1.5"/>
+  <polygon points="348,65 356,61 356,69" fill="#2563eb"/>
+  <polygon points="505,65 497,61 497,69" fill="#2563eb"/>
+  <text x="426" y="57" text-anchor="middle" font-size="13" font-weight="bold" fill="#2563eb">0,200 m</text>
+</svg>
