@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" width="600" height="310" font-family="Arial, sans-serif" font-size="11" fill="#0f172a">
+  <rect width="600" height="310" fill="#ffffff"/>
+  <text x="300" y="18" text-anchor="middle" font-weight="bold" font-size="12">Hình 2. Tỉ lệ chết tích lũy (%) của cá tra cảm nhiễm FC-HN2 và FC-CT2</text>
+  <!-- Plot area: x=60..410 (10 intervals of 35px for 12..120h), y=35..260 (225px for 0..100%) -->
+  <rect x="60" y="35" width="350" height="225" fill="#f8fafc" stroke="#64748b" stroke-width="1"/>
+  <!-- Grid & Y labels -->
+  <g stroke="#cbd5e1" stroke-width="0.8">
+    <line x1="60" y1="215" x2="410" y2="215"/>
+    <line x1="60" y1="170" x2="410" y2="170"/>
+    <line x1="60" y1="125" x2="410" y2="125"/>
+    <line x1="60" y1="80" x2="410" y2="80"/>
+    <line x1="60" y1="35" x2="410" y2="35"/>
+  </g>
+  <text x="54" y="264" text-anchor="end">0</text>
+  <text x="54" y="219" text-anchor="end">20</text>
+  <text x="54" y="174" text-anchor="end">40</text>
+  <text x="54" y="129" text-anchor="end">60</text>
+  <text x="54" y="84" text-anchor="end">80</text>
+  <text x="54" y="39" text-anchor="end">100</text>
+  <text x="18" y="148" text-anchor="middle" transform="rotate(-90 18 148)">Tỉ lệ chết tích lũy (%)</text>
+  <!-- X labels: 12, 24, 36, 48, 60, 72, 84, 96, 108, 120 -->
+  <g text-anchor="middle">
+    <text x="60" y="276">12</text><text x="98.9" y="276">24</text><text x="137.8" y="276">36</text>
+    <text x="176.7" y="276">48</text><text x="215.6" y="276">60</text><text x="254.4" y="276">72</text>
+    <text x="293.3" y="276">84</text><text x="332.2" y="276">96</text><text x="371.1" y="276">108</text>
+    <text x="410" y="276">120</text>
+  </g>
+  <text x="235" y="296" text-anchor="middle">Thời gian cá chết (giờ)</text>
+  <!-- Series (y = 260 - 2.25 * pct) -->
+  <!-- 10^7 FC-HN2 (blue): 23, 73, 97, 100... -->
+  <polyline points="60,208 98.9,96 137.8,42 176.7,35 215.6,35 254.4,35 293.3,35 332.2,35 371.1,35 410,35" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+  <!-- 10^7 FC-CT2 (cyan): 10, 47, 83, 97, 99, 100... -->
+  <polyline points="60,237.5 98.9,154 137.8,73 176.7,42 215.6,37 254.4,35 293.3,35 332.2,35 371.1,35 410,35" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <!-- 10^6 FC-HN2 (magenta): 0, 10, 30, 40, 70, 80, 83, 90, 97, 100 -->
+  <polyline points="60,260 98.9,237.5 137.8,192.5 176.7,170 215.6,102.5 254.4,80 293.3,73 332.2,57.5 371.1,42 410,35" fill="none" stroke="#db2777" stroke-width="1.8"/>
+  <!-- 10^6 FC-CT2 (purple): 0, 3, 20, 34, 57, 73, 80, 83, 83, 83 -->
+  <polyline points="60,260 98.9,253 137.8,215 176.7,183.5 215.6,132 254.4,96 293.3,80 332.2,73 371.1,73 410,73" fill="none" stroke="#7e22ce" stroke-width="1.8"/>
+  <!-- 10^5 FC-HN2 (gold): 0, 0, 12, 22, 36, 52, 57, 63, 63, 63 -->
+  <polyline points="60,260 98.9,260 137.8,233 176.7,210.5 215.6,179 254.4,143 293.3,132 332.2,118 371.1,118 410,118" fill="none" stroke="#eab308" stroke-width="1.8"/>
+  <!-- 10^5 FC-CT2 (brown): 0, 3, 10, 20, 34, 47, 56, 56, 56, 56 -->
+  <polyline points="60,260 98.9,253 137.8,237.5 176.7,215 215.6,183.5 254.4,154 293.3,134 332.2,134 371.1,134 410,134" fill="none" stroke="#854d0e" stroke-width="1.8"/>
+  <!-- Doi chung (teal): 0... -->
+  <polyline points="60,260 410,260" fill="none" stroke="#0d9488" stroke-width="1.8"/>
+  <!-- Legend -->
+  <g transform="translate(422, 48)">
+    <line x1="0" y1="6" x2="18" y2="6" stroke="#1d4ed8" stroke-width="2"/><text x="24" y="10">10⁷ cfu/ml (FC-HN2)</text>
+    <line x1="0" y1="26" x2="18" y2="26" stroke="#db2777" stroke-width="2"/><text x="24" y="30">10⁶ cfu/ml (FC-HN2)</text>
+    <line x1="0" y1="46" x2="18" y2="46" stroke="#eab308" stroke-width="2"/><text x="24" y="50">10⁵ cfu/ml (FC-HN2)</text>
+    <line x1="0" y1="66" x2="18" y2="66" stroke="#0284c7" stroke-width="2"/><text x="24" y="70">10⁷ cfu/ml (FC-CT2)</text>
+    <line x1="0" y1="86" x2="18" y2="86" stroke="#7e22ce" stroke-width="2"/><text x="24" y="90">10⁶ cfu/ml (FC-CT2)</text>
+    <line x1="0" y1="106" x2="18" y2="106" stroke="#854d0e" stroke-width="2"/><text x="24" y="110">10⁵ cfu/ml (FC-CT2)</text>
+    <line x1="0" y1="126" x2="18" y2="126" stroke="#0d9488" stroke-width="2"/><text x="24" y="130">Đối chứng</text>
+  </g>
+</svg>
