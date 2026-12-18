@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230" width="420" height="230" font-family="Arial, sans-serif">
+  <rect width="420" height="230" fill="#ffffff"/>
+  <defs>
+    <marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+    <marker id="arr4s" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <!-- Inner shaded cavity -->
+  <polygon points="75,65 245,65 245,140 75,140" fill="#cbd5e1" fill-opacity="0.65" stroke="#475569" stroke-width="1" stroke-dasharray="4,3"/>
+  <polygon points="245,65 295,35 295,110 245,140" fill="#94a3b8" fill-opacity="0.45" stroke="#475569" stroke-width="1" stroke-dasharray="4,3"/>
+  <!-- Outer prism hidden edges -->
+  <line x1="115" y1="20" x2="115" y2="115" stroke="#334155" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="60" y1="150" x2="115" y2="115" stroke="#334155" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <line x1="115" y1="115" x2="315" y2="115" stroke="#334155" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <!-- Outer prism visible edges -->
+  <rect x="60" y="55" width="200" height="95" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <polygon points="60,55 115,20 315,20 260,55" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <polygon points="260,55 315,20 315,115 260,150" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <!-- Dimension arrows -->
+  <line x1="60" y1="175" x2="260" y2="175" stroke="#0f172a" stroke-width="1.5" marker-start="url(#arr4s)" marker-end="url(#arr4)"/>
+  <text x="152" y="195" font-size="14" font-style="italic" fill="#0f172a">2x</text>
+  <line x1="270" y1="170" x2="325" y2="135" stroke="#0f172a" stroke-width="1.5" marker-start="url(#arr4s)" marker-end="url(#arr4)"/>
+  <text x="303" y="162" font-size="14" font-style="italic" fill="#0f172a">x</text>
+  <line x1="340" y1="20" x2="340" y2="115" stroke="#0f172a" stroke-width="1.5" marker-start="url(#arr4s)" marker-end="url(#arr4)"/>
+  <text x="348" y="72" font-size="14" font-style="italic" fill="#0f172a">1,5 m</text>
+</svg>
