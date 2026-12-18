@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 150" width="460" height="150">
+  <rect width="460" height="150" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.5" fill="none">
+    <line x1="20" y1="45" x2="440" y2="45"/>
+    <line x1="75" y1="15" x2="75" y2="135"/>
+    <!-- Double vertical asymptote line at x = 1 -->
+    <line x1="255" y1="15" x2="255" y2="135"/>
+    <line x1="261" y1="15" x2="261" y2="135"/>
+    <!-- Arrows -->
+    <line x1="115" y1="70" x2="225" y2="115" marker-end="url(#arrow)"/>
+    <line x1="295" y1="70" x2="405" y2="115" marker-end="url(#arrow)"/>
+  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <g font-family="serif" font-size="16" fill="#0f172a" text-anchor="middle">
+    <text x="48" y="34" font-style="italic">x</text>
+    <text x="95" y="34">−∞</text>
+    <text x="258" y="34">1</text>
+    <text x="422" y="34">+∞</text>
+    <text x="48" y="95" font-style="italic">f(x)</text>
+    <text x="95" y="68">3</text>
+    <text x="238" y="128">−∞</text>
+    <text x="282" y="68">+∞</text>
+    <text x="422" y="128">3</text>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <rect width="280" height="200" fill="#ffffff"/>
+  <!-- Bottom-left 3x2 grid: x in [40..160] step 40, y in [100..180] step 40 -->
+  <!-- Top-right 2x2 grid: x in [160..240] step 40, y in [20..100] step 40 -->
+  <g stroke="#475569" stroke-width="1.5" fill="none">
+    <!-- Bottom-left 3x2 -->
+    <rect x="40" y="100" width="120" height="80"/>
+    <line x1="80" y1="100" x2="80" y2="180"/>
+    <line x1="120" y1="100" x2="120" y2="180"/>
+    <line x1="40" y1="140" x2="160" y2="140"/>
+    <!-- Top-right 2x2 -->
+    <rect x="160" y="20" width="80" height="80"/>
+    <line x1="200" y1="20" x2="200" y2="100"/>
+    <line x1="160" y1="60" x2="240" y2="60"/>
+  </g>
+  <g fill="#dc2626">
+    <circle cx="40" cy="180" r="3.5"/>
+    <circle cx="240" cy="20" r="3.5"/>
+    <circle cx="200" cy="100" r="3.5"/>
+  </g>
+  <g font-family="serif" font-size="16" font-style="italic" fill="#0f172a">
+    <text x="24" y="185">A</text>
+    <text x="245" y="26">B</text>
+    <text x="195" y="118">C</text>
+  </g>
+</svg>
