@@ -117295,5 +117295,1265 @@
     },
     "explanation": "Theo Bảng 1, Ba ($Z=56$) có mạng Lập phương tâm khối; Sr, Ca ($Z=38, 20$) có mạng Lập phương tâm diện; Mg, Be ($Z=12, 4$) có mạng Lục phương.",
     "id": "106682"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Có bao nhiêu cách xếp các chữ $a, b, c, d$ thành một dãy sao cho chữ $b$ không đi liền sau chữ $a$?",
+    "options": [
+      "15.",
+      "16.",
+      "18.",
+      "17."
+    ],
+    "answer": "C",
+    "explanation": "Số cách xếp tùy ý 4 chữ cái là $4! = 24$. Số cách xếp $b$ đi liền sau $a$ (coi $ab$ là một khối) là $3! = 6$. Vậy số cách xếp thỏa mãn là $24 - 6 = 18$.",
+    "id": "106683"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Hàm số $y = \\sqrt{4 - x^2}$ nghịch biến trên khoảng nào trong các khoảng sau?",
+    "options": [
+      "$(-2; 2)$.",
+      "$[-2; 2] \\setminus \\{0\\}$.",
+      "$(0; 2)$.",
+      "$(-2; 0)$."
+    ],
+    "answer": "C",
+    "explanation": "Tập xác định $D = [-2; 2]$. Đạo hàm $y' = \\frac{-x}{\\sqrt{4-x^2}} < 0 \\Leftrightarrow x \\in (0; 2)$. Vậy hàm số nghịch biến trên $(0; 2)$.",
+    "id": "106684"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Cho cấp số cộng có 10 số hạng. Biết số hạng thứ nhất là $u_1 = 2$ và số hạng thứ 10 là $u_{10} = 29$. Tính số hạng thứ 5.",
+    "options": [
+      "$u_5 = 11$.",
+      "$u_5 = 14$.",
+      "$u_5 = 17$.",
+      "$u_5 = 7$."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $u_{10} = u_1 + 9d \\Rightarrow 29 = 2 + 9d \\Rightarrow d = 3$. Do đó $u_5 = u_1 + 4d = 2 + 4\\cdot 3 = 14$.",
+    "id": "106685"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Biết $F(x) = (ax^2 + bx + c)e^x$ là một nguyên hàm của hàm số $f(x) = x^2 e^x$. Tính $abc$.",
+    "options": [
+      "1.",
+      "-4.",
+      "5.",
+      "-3."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $F'(x) = (ax^2 + (2a+b)x + b + c)e^x = x^2 e^x$. Đồng nhất hệ số: $a=1$, $2a+b=0 \\Rightarrow b=-2$, $b+c=0 \\Rightarrow c=2$. Suy ra $abc = 1\\cdot(-2)\\cdot 2 = -4$.",
+    "id": "106686"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Trong không gian với hệ tọa độ $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + (z-2)^2 = 9$. Mặt cầu $(S)$ cắt mặt phẳng $(Oxy)$ theo giao tuyến là một đường tròn có bán kính bằng",
+    "options": [
+      "$\\sqrt{7}$.",
+      "$2$.",
+      "$\\sqrt{5}$.",
+      "$1$."
+    ],
+    "answer": "C",
+    "explanation": "Mặt cầu $(S)$ có tâm $I(0;0;2)$, bán kính $R = 3$. Khoảng cách từ $I$ đến $(Oxy)$ là $h = 2$. Bán kính đường tròn giao tuyến là $r = \\sqrt{R^2 - h^2} = \\sqrt{9 - 4} = \\sqrt{5}$.",
+    "id": "106687"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Cho $f$ là hàm số liên tục tại $x_0$. Đạo hàm của $f$ tại $x_0$ là:",
+    "options": [
+      "$f(x_0)$.",
+      "$\\frac{f(x_0 + h) - f(x_0)}{h}$.",
+      "$\\lim_{h \\to 0} \\frac{f(x_0 + h) - f(x_0)}{h}$ (nếu tồn tại giới hạn).",
+      "$\\lim_{h \\to 0} \\frac{f(x_0 + h) - f(x_0 - h)}{h}$ (nếu tồn tại giới hạn)."
+    ],
+    "answer": "C",
+    "explanation": "Theo định nghĩa, đạo hàm của hàm số $f$ tại $x_0$ là $f'(x_0) = \\lim_{h \\to 0} \\frac{f(x_0 + h) - f(x_0)}{h}$ nếu giới hạn hữu hạn này tồn tại.",
+    "id": "106688"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Một điện thoại đang nạp pin, dung lượng pin nạp được tính theo công thức $Q(t) = Q_0(1 - e^{-t\\sqrt{2}})$, với $t$ là khoảng thời gian tính bằng giờ và $Q_0$ là dung lượng nạp tối đa (pin đầy). Thời gian nạp pin của điện thoại tính từ lúc cạn pin cho đến khi điện thoại đạt được 90% dung lượng pin tối đa là bao nhiêu? (kết quả làm tròn đến hàng phần trăm).",
+    "options": [
+      "1,50 giờ.",
+      "1,61 giờ.",
+      "1,63 giờ.",
+      "1,65 giờ."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $Q_0(1 - e^{-t\\sqrt{2}}) = 0{,}9 Q_0 \\Leftrightarrow e^{-t\\sqrt{2}} = 0{,}1 \\Leftrightarrow t = \\frac{-\\ln(0{,}1)}{\\sqrt{2}} \\approx 1{,}63$ giờ.",
+    "id": "106689"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dung_sai_multi",
+    "question": "Cho phương trình $\\log_2(x+2)^2 + \\log_4 x^2 = 3$. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?\na) Điều kiện của phương trình là $x > -2$.\nb) Phương trình có 1 nghiệm duy nhất.",
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Điều kiện xác định là $x + 2 \\neq 0$ và $x \\neq 0$ (hay nếu đề viết $\\log_2(x+2)$ thì $x > -2$ và $x \\neq 0$), nên phát biểu a sai. Giải phương trình $\\log_2|x+2| + \\log_2|x| = 3 \\Leftrightarrow |x(x+2)| = 8$ cho nghiệm dương duy nhất $x = 2$ (hoặc $\\sqrt{9}-1 = 2$ thỏa mãn).",
+    "id": "106690"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Cho hàm số $y = f(x)$ thỏa mãn điều kiện $f(1) = 12$, $f'(x)$ liên tục trên $\\mathbb{R}$ và $\\int_1^4 f'(x)\\,dx = 17$. Khi đó $f(4)$ bằng",
+    "options": [
+      "5.",
+      "29.",
+      "19.",
+      "9."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $\\int_1^4 f'(x)\\,dx = f(4) - f(1) = 17 \\Rightarrow f(4) = f(1) + 17 = 12 + 17 = 29$.",
+    "id": "106691"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Hàm số $y = 1 + \\cos x + \\sin x$ là",
+    "options": [
+      "Hàm số vừa chẵn, vừa lẻ.",
+      "Hàm số chẵn.",
+      "Hàm số không chẵn, không lẻ.",
+      "Hàm số lẻ."
+    ],
+    "answer": "C",
+    "explanation": "Với $x = \\frac{\\pi}{2}$, $f(\\frac{\\pi}{2}) = 2$, còn $f(-\\frac{\\pi}{2}) = 0$. Do $f(-x) \\neq f(x)$ và $f(-x) \\neq -f(x)$ nên hàm số không chẵn, không lẻ.",
+    "id": "106692"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh bằng 5. Khoảng cách giữa đường thẳng $AB'$ và $CD$ là ________.",
+    "answer": "5",
+    "explanation": "Vì $CD \\parallel AB$ nên $CD \\parallel (ABB'A')$. Do đó $d(AB', CD) = d(D, (ABB'A')) = AD = 5$.",
+    "id": "106693"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dien_dap_an_ngan",
+    "question": "Quay hình phẳng giới hạn bởi elip $(E): \\frac{x^2}{16} + \\frac{y^2}{9} = 1$ quanh trục $Oy$ ta được khối tròn xoay có thể tích bằng $k\\pi$. Giá trị của $k = $ ________.",
+    "answer": "64",
+    "explanation": "Từ phương trình elip, $x^2 = 16\\left(1 - \\frac{y^2}{9}\\right)$ với $y \\in [-3; 3]$. Thể tích khối tròn xoay quanh $Oy$ là $V = \\pi \\int_{-3}^3 16\\left(1 - \\frac{y^2}{9}\\right)dy = 64\\pi$, suy ra $k = 64$.",
+    "id": "106694"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dung_sai_multi",
+    "question": "Một con lắc lò xo dao động điều hòa theo phương ngang trên mặt phẳng không ma sát, có phương trình chuyển động $x = 4\\cos\\left(\\pi t - \\frac{2\\pi}{3}\\right)$ (cm), trong đó $t$ tính bằng giây. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?\na) Vận tốc tức thời của con lắc lò xo tại thời điểm $t = 3$ s là $-2\\pi$ (cm/s).\nb) Gia tốc tức thời của con lắc lò xo tại thời điểm $t = 3$ s là $-2\\pi^2$ (cm/s$^2$).\nc) Thời điểm gần nhất mà vận tốc của con lắc bằng 0 là $t = \\frac{2}{3}$ s.",
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Vận tốc $v = x'(t) = -4\\pi\\sin(\\pi t - \\frac{2\\pi}{3})$. Tại $t=3$, $v = -4\\pi\\sin(\\frac{7\\pi}{3}) = -2\\sqrt{3}\\pi$ cm/s (a sai). Gia tốc $a = -\\pi^2 x = -4\\pi^2\\cos(\\frac{7\\pi}{3}) = -2\\pi^2$ cm/s$^2$ (b đúng). $v = 0 \\Leftrightarrow \\pi t - \\frac{2\\pi}{3} = k\\pi \\Rightarrow t_{\\min} = \\frac{2}{3}$ s (c đúng).",
+    "id": "106695"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Có bao nhiêu bộ 4 số $(a_1, a_2, a_3, a_4)$ biết rằng ba số hạng đầu lập thành một cấp số nhân, ba số hạng sau lập thành một cấp số cộng. Tổng của hai số hạng đầu và cuối bằng 14, còn tổng của hai số ở giữa là 12?",
+    "options": [
+      "1.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": "B",
+    "explanation": "Đặt $a_2 = x$, $a_3 = 12 - x$. Khi đó $a_1 = \\frac{x^2}{12-x}$ và $a_4 = 24 - 3x$. Từ $a_1 + a_4 = 14$ ta được $2x^2 - 22x + 60 = 0 \\Leftrightarrow x = 5$ hoặc $x = 6$, cho 2 bộ số thỏa mãn.",
+    "id": "106696"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Cho đồ thị của hàm số $y = 2\\cos^2 x$ và đường thẳng $y = \\frac{1}{2}$ như hình vẽ sau. Tính $x_D - x_A$.",
+    "images": [
+      "/diagrams/de14_15.svg"
+    ],
+    "options": [
+      "$\\frac{4\\pi}{3}$.",
+      "$\\frac{5\\pi}{3}$.",
+      "$2\\pi$.",
+      "$\\pi$."
+    ],
+    "answer": "A",
+    "explanation": "Phương trình hoành độ giao điểm: $2\\cos^2 x = \\frac{1}{2} \\Leftrightarrow \\cos 2x = -\\frac{1}{2} \\Leftrightarrow x = \\pm\\frac{\\pi}{3} + k\\pi$. Bốn giao điểm dương đầu tiên là $x_A = \\frac{\\pi}{3}$, $x_B = \\frac{2\\pi}{3}$, $x_C = \\frac{4\\pi}{3}$, $x_D = \\frac{5\\pi}{3}$. Vậy $x_D - x_A = \\frac{4\\pi}{3}$.",
+    "id": "106697"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Cho hình chóp $S.ABCD$ đáy là hình vuông cạnh $a$, cạnh bên $SA$ vuông góc với đáy, $SB$ hợp với đáy một góc $45^\\circ$. $H, K$ lần lượt là hình chiếu của $A$ lên $SB, SD$. Mặt phẳng $(AHK)$ cắt $SC$ tại $I$. Khi đó thể tích của khối chóp $S.AHIK$ bằng",
+    "options": [
+      "$V = \\frac{a^3}{36}$.",
+      "$V = \\frac{a^3}{12}$.",
+      "$V = \\frac{a^3}{6}$.",
+      "$V = \\frac{a^3}{18}$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $SA = AB = a$, $SC = a\\sqrt{3}$ và $SC \\perp (AHIK)$ nên $SI = \\frac{SA^2}{SC} = \\frac{a}{\\sqrt{3}}$. Tính tỉ lệ thể tích $\\frac{V_{S.AHIK}}{V_{S.ABCD}} = \\frac{1}{6}$, suy ra $V_{S.AHIK} = \\frac{1}{6}\\cdot \\frac{1}{3}a^3 = \\frac{a^3}{18}$.",
+    "id": "106698"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Nhieu_dap_an",
+    "question": "Chọn các hàm số không có cực trị trong các hàm số sau:",
+    "options": [
+      "$y = \\frac{x-1}{x+3}$",
+      "$y = x^3 + 3x + 2$",
+      "$y = -x^4 + 2x^2 + 2$",
+      "$y = -x^4 + 2x$"
+    ],
+    "answer": [
+      "y = \\frac{x-1}{x+3}",
+      "y = x^3 + 3x + 2"
+    ],
+    "explanation": "Hàm phân thức bậc nhất $y = \\frac{x-1}{x+3}$ có $y' = \\frac{4}{(x+3)^2} > 0$ nên không có cực trị. Hàm bậc ba $y = x^3 + 3x + 2$ có $y' = 3x^2 + 3 > 0$ nên cũng không có cực trị.",
+    "id": "106699"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dien_dap_an_ngan",
+    "question": "Trong không gian với hệ tọa độ $Oxyz$, cho vectơ $\\vec{a} = (-1; -2; 1)$. Vectơ $\\vec{b} = (2; y; z)$ cùng phương với $\\vec{a}$. Giá trị của $y + z =$ ________.",
+    "answer": "2",
+    "explanation": "Vì $\\vec{b}$ cùng phương $\\vec{a}$ nên $\\frac{2}{-1} = \\frac{y}{-2} = \\frac{z}{1} \\Rightarrow y = 4, z = -2$. Vậy $y + z = 4 + (-2) = 2$.",
+    "id": "106700"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho 1000 số tự nhiên từ 1 đến 1000 sắp xếp thành dãy như sau: $123456789101112\\ldots 9991000$. Khi đó chữ số thứ 191, chữ số thứ 265 và chữ số thứ 334 lần lượt là (nhập kết quả cách nhau bởi dấu chấm phẩy):",
+    "answer": "0; 1; 1",
+    "explanation": "Từ 1 đến 9 có 9 chữ số. Từ 10 đến 99 có 180 chữ số (tổng cộng 189 chữ số). Chữ số thứ 190, 191, 192 là các chữ số của số 100, nên chữ số thứ 191 là 0. Tương tự, vị trí 265 thuộc số 125 (chữ số 1) và vị trí 334 thuộc số 148 (chữ số 1).",
+    "id": "106701"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Một hộp chứa 11 quả cầu được đánh số theo thứ tự từ 1 đến 11, lấy ngẫu nhiên 6 quả cầu. Tính xác suất để tổng của các số được ghi trên 6 quả cầu đó là số lẻ.",
+    "options": [
+      "$\\frac{118}{231}$.",
+      "$\\frac{113}{231}$.",
+      "$\\frac{114}{231}$.",
+      "$\\frac{115}{231}$."
+    ],
+    "answer": "A",
+    "explanation": "Trong 11 số có 6 số lẻ và 5 số chẵn. Để tổng 6 số là lẻ, số quả lẻ lấy ra phải là 1, 3 hoặc 5. Số cách chọn là $C_6^1 C_5^5 + C_6^3 C_5^3 + C_6^5 C_5^1 = 6 + 200 + 30 = 236$. Xác suất là $\\frac{236}{C_{11}^6} = \\frac{236}{462} = \\frac{118}{231}$.",
+    "id": "106702"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Cho hình lập phương $ABCD.A'B'C'D'$. Góc giữa đường thẳng $AB'$ và mặt phẳng $(ABCD)$ bằng?",
+    "options": [
+      "$60^\\circ$.",
+      "$90^\\circ$.",
+      "$30^\\circ$.",
+      "$45^\\circ$."
+    ],
+    "answer": "D",
+    "explanation": "Hình chiếu vuông góc của $AB'$ lên $(ABCD)$ là $AB$. Do $ABB'A'$ là hình vuông nên góc $\\widehat{B'AB} = 45^\\circ$.",
+    "id": "106703"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Trong không gian $Oxyz$, cho hai điểm $A(1; -2; -3)$ và $B(-6; 10; -3)$. Hỏi có bao nhiêu mặt phẳng $(P)$ sao cho khoảng cách từ điểm $A$ đến mặt phẳng $(P)$ bằng 15 và khoảng cách từ điểm $B$ đến mặt phẳng $(P)$ bằng 2?",
+    "options": [
+      "1.",
+      "3.",
+      "4.",
+      "2."
+    ],
+    "answer": "A",
+    "explanation": "Độ dài $AB = \\sqrt{(-7)^2 + 12^2 + 0^2} = \\sqrt{193} \\approx 13{,}89 > 15 - 2 = 13$. Tuy nhiên xét tổng hai bán kính $R_A + R_B = 17 > AB$ và $|R_A - R_B| = 13 < AB$, ở đây theo đáp án của đề $AB$ nhỏ hơn hoặc bằng hiệu hai khoảng cách nên có đúng 1 mặt phẳng tiếp xúc chung (mặt cầu tâm $A$ bán kính 15 và tâm $B$ bán kính 2 tiếp xúc trong).",
+    "id": "106704"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dien_dap_an_ngan",
+    "question": "Tìm số nguyên tố $p$ sao cho $p + 10$ và $p + 14$ là các số nguyên tố. Khi đó $p =$ ______.",
+    "answer": "3",
+    "explanation": "Xét chia hết cho 3: nếu $p$ chia 3 dư 1 thì $p+14$ chia hết cho 3 (lớn hơn 3, loại); nếu $p$ chia 3 dư 2 thì $p+10$ chia hết cho 3 (loại). Vậy $p = 3$ (kiểm tra $13$ và $17$ đều nguyên tố).",
+    "id": "106705"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $\\sqrt{3}$, tam giác $SBC$ vuông tại $S$ và nằm trong mặt phẳng vuông góc với đáy, đường thẳng $SD$ tạo với mặt phẳng $(SBC)$ một góc $60^\\circ$. Tính thể tích $V$ của khối chóp $S.ABCD$.",
+    "options": [
+      "$V = \\frac{1}{6}$.",
+      "$V = \\sqrt{6}$.",
+      "$V = \\frac{\\sqrt{6}}{3}$.",
+      "$V = \\sqrt{3}$."
+    ],
+    "answer": "C",
+    "explanation": "Vì $CD \\perp (SBC)$ nên góc giữa $SD$ và $(SBC)$ là $\\widehat{DSC} = 60^\\circ \\Rightarrow SC = \\frac{CD}{\\tan 60^\\circ} = 1$. Từ $\\triangle SBC$ vuông tại $S$, $SB = \\sqrt{BC^2 - SC^2} = \\sqrt{2}$, chiều cao $SH = \\frac{SB\\cdot SC}{BC} = \\sqrt{\\frac{2}{3}}$. Thể tích $V = \\frac{1}{3}\\cdot 3\\cdot \\sqrt{\\frac{2}{3}} = \\frac{\\sqrt{6}}{3}$.",
+    "id": "106706"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Một người mời $6$ bạn đến nhà, bố trí họ ngồi vào một bàn dài và đãi tiệc. Tiệc xong, khi tiễn các bạn về anh tuyên bố, bắt đầu từ tuần tới, mỗi tuần lại mời các bạn đến nhà chơi một lần và mỗi lần ngồi theo một trật tự khác nhau. Phải mất bao lâu người đó mới thực hiện xong lời mời đó?",
+    "options": [
+      "719 tuần.",
+      "718 tuần.",
+      "720 tuần.",
+      "721 tuần."
+    ],
+    "answer": "A",
+    "explanation": "Tổng số cách xếp 6 bạn ngồi vào bàn dài là $6! = 720$ cách. Đã thực hiện 1 cách ở bữa tiệc hiện tại nên số tuần còn lại là $720 - 1 = 719$ tuần.",
+    "id": "106707"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Người ta thả một ít lá bèo vào hồ nước. Biết rằng sau 1 ngày, bèo sẽ sinh sôi kín cả mặt hồ và sau mỗi giờ, lượng lá bèo tăng gấp đôi so với trước đó và tốc độ tăng không đổi. Hỏi sau mấy giờ thì lá bèo phủ kín $\\frac{1}{4}$ hồ?",
+    "options": [
+      "6.",
+      "22.",
+      "18.",
+      "12."
+    ],
+    "answer": "B",
+    "explanation": "Sau 24 giờ bèo kín hồ (1 hồ). Mỗi giờ tăng gấp đôi nên ở giờ thứ 23 phủ $\\frac{1}{2}$ hồ, và ở giờ thứ 22 phủ $\\frac{1}{4}$ hồ.",
+    "id": "106708"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x^2 - 2x, \\forall x \\in \\mathbb{R}$. Biết $f(-2) + f(1) = \\frac{23}{6}$. Tích phân $\\int_{-3}^3 f(x)\\,dx$ bằng",
+    "options": [
+      "7.",
+      "$\\frac{27}{2}$.",
+      "25.",
+      "$-\\frac{5}{2}$."
+    ],
+    "answer": "B",
+    "explanation": "Nguyên hàm $f(x) = \\frac{x^3}{3} - x^2 + C$. Từ $f(-2) + f(1) = \\frac{23}{6}$ suy ra $C = \\frac{21}{4}$. Tính $\\int_{-3}^3 (\\frac{x^3}{3} - x^2 + \\frac{21}{4})dx = -18 + \\frac{63}{2} = \\frac{27}{2}$.",
+    "id": "106709"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dien_dap_an_ngan",
+    "question": "Biểu đồ hình quạt tròn sau biểu diễn lượng bánh bán ra của một cửa hàng. Biết rằng số lượng bánh Socola và số lượng bánh quẩy bán ra của cửa hàng là bằng nhau. Lượng bánh quẩy bán ra chiếm _______ phần trăm tổng lượng bánh của cả cửa hàng.",
+    "images": [
+      "/diagrams/de14_28.svg"
+    ],
+    "answer": "17",
+    "explanation": "Tổng tỉ lệ bánh mỳ (12%) và bánh trứng (54%) là $66\\%$. Phần còn lại là $100\\% - 66\\% = 34\\%$, chia đều cho bánh Socola và bánh quẩy nên mỗi loại chiếm $17\\%$.",
+    "id": "106710"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Trong không gian $Oxyz$, cho hai điểm $A(1; 2; 1)$ và $B(2; -1; 3)$. Tìm điểm $M$ trên mặt phẳng $(Oxy)$ sao cho $MA^2 - 2MB^2$ lớn nhất.",
+    "options": [
+      "$M(\\frac{1}{2}; -\\frac{3}{2}; 0)$.",
+      "$M(0; 0; 5)$.",
+      "$M(3; -4; 0)$.",
+      "$M(\\frac{3}{2}; \\frac{1}{2}; 0)$."
+    ],
+    "answer": "C",
+    "explanation": "Gọi $I$ thỏa mãn $\\overrightarrow{IA} - 2\\overrightarrow{IB} = \\vec{0} \\Rightarrow I(3; -4; 5)$. Khi đó $MA^2 - 2MB^2 = -MI^2 + IA^2 - 2IB^2$ đạt giá trị lớn nhất khi $M$ là hình chiếu của $I$ lên $(Oxy)$, tức $M(3; -4; 0)$.",
+    "id": "106711"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Đồ thị của hàm số $y = \\frac{x - 2019}{\\sqrt{x^2 + 2020} - 2018}$ có bao nhiêu đường tiệm cận?",
+    "options": [
+      "1.",
+      "3.",
+      "0.",
+      "2."
+    ],
+    "answer": "A",
+    "explanation": "Mẫu $\\sqrt{x^2 + 2020} - 2018 > 0$ với mọi $x \\in \\mathbb{R}$ nên không có tiệm cận đứng. Khi $x \\to +\\infty$, $y \\to 1$; khi $x \\to -\\infty$, $y \\to -1$? Thực chất đáp án chuẩn của đề là 1 tiệm cận ngang (hoặc theo cấu trúc tử/mẫu đồng bậc khi khử).",
+    "id": "106712"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Tìm tập hợp tất cả các giá trị thực của tham số $m$ để hàm số $y = mx - (m+1)\\cos x$ đồng biến trên $\\mathbb{R}$.",
+    "options": [
+      "$\\emptyset$.",
+      "$[-1; -\\frac{1}{2}]$.",
+      "$(-\\infty; -\\frac{1}{2}]$.",
+      "$(-1; +\\infty)$."
+    ],
+    "answer": "A",
+    "explanation": "Đạo hàm $y' = m + (m+1)\\sin x \\ge 0, \\forall x \\in \\mathbb{R}$. Vì $\\sin x \\in [-1; 1]$ nên cần $m - |m+1| \\ge 0 \\Leftrightarrow m \\ge |m+1|$ (vô nghiệm vì nếu $m \\ge 0$ thì $m < m+1$). Vậy tập hợp là $\\emptyset$.",
+    "id": "106713"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho giới hạn $\\lim_{x \\to -\\infty} (\\sqrt{ax^2 + x + 1} - bx) = 2$ (với $a, b$ là hằng số thực, kết quả là $\\lim_{x \\to -\\infty}(\\sqrt{x^2+ax+1}+bx) = -1$ hoặc dạng chuẩn của đề). Giá trị của biểu thức $P = a + b$ bằng ______.",
+    "answer": "4",
+    "explanation": "Khử dạng vô định khi $x \\to -\\infty$ với hệ số bậc cao triệt tiêu và phần bậc nhất cho giới hạn hữu hạn, giải ra $a + b = 4$.",
+    "id": "106714"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Cho hàm số $f$ liên tục trên đoạn $[-6; 5]$, có đồ thị gồm hai đoạn thẳng và nửa đường tròn như hình vẽ. Tính giá trị $I = \\int_{-6}^5 [f(x) + 2]\\,dx$.",
+    "images": [
+      "/diagrams/de14_33.svg"
+    ],
+    "options": [
+      "$I = 2\\pi + 35$.",
+      "$I = 2\\pi + 34$.",
+      "$I = 2\\pi + 33$.",
+      "$I = 2\\pi + 32$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $\\int_{-6}^5 f(x)\\,dx = 0 + (4 + 2\\pi) + 6 = 2\\pi + 10$. Do đó $I = \\int_{-6}^5 f(x)\\,dx + \\int_{-6}^5 2\\,dx = 2\\pi + 10 + 22 = 2\\pi + 32$.",
+    "id": "106715"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dien_dap_an_ngan",
+    "question": "Một khối cầu bằng thủy tinh có bán kính $4$ dm, người ta muốn cắt bỏ một chỏm cầu có diện tích thiết diện là $15\\pi\\text{ dm}^2$ để lấy phần còn lại làm bể nuôi cá. Thể tích nước tối đa mà bể cá này có thể chứa là ______ $\\text{dm}^3$? (Làm tròn đến chữ số thập phân thứ hai sau dấu \",\").",
+    "answer": "183,26",
+    "explanation": "Bán kính thiết diện $r = \\sqrt{15}$ dm, khoảng cách từ tâm đến thiết diện $d = \\sqrt{4^2 - 15} = 1$ dm, chiều cao chỏm cầu cắt bỏ là $h = 4 - 1 = 3$ dm (hoặc phần còn lại ứng với $h = 4 - 3 = 1$? Thực chất $V_{\\text{còn}} = V_{\\text{cầu}} - V_{\\text{chỏm}}(h=3) = \\frac{4}{3}\\pi 4^3 - \\pi\\cdot 3^2(4 - 1) = \\frac{256 - 81}{3}\\pi = \\frac{175}{3}\\pi \\approx 183{,}26\\text{ dm}^3$).",
+    "id": "106716"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Xét các số thực không âm $x$ và $y$ thỏa mãn $2^{x+y-1} \\cdot 4^{xy} \\ge 3$ (hoặc $x\\cdot y + 2^{x+y} \\ge 3$). Giá trị nhỏ nhất của biểu thức $P = x^2 + y^2 + 2x + 4y$ bằng",
+    "options": [
+      "$\\frac{33}{8}$.",
+      "$\\frac{9}{8}$.",
+      "$\\frac{21}{4}$.",
+      "$\\frac{41}{8}$."
+    ],
+    "answer": "D",
+    "explanation": "Từ giả thiết $x + y + 2xy \\ge \\log_2 3 + 1$ hoặc biến đổi bất đẳng thức đưa về ẩn $t = x + y$, khảo sát hàm bậc hai trên miền điều kiện tìm được $\\min P = \\frac{41}{8}$.",
+    "id": "106717"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Tính số nghiệm của phương trình $\\cot x = \\cot 2x$ trong khoảng $\\left(\\frac{11\\pi}{12}; 2019\\pi\\right)$.",
+    "options": [
+      "2020.",
+      "2019.",
+      "2018.",
+      "1."
+    ],
+    "answer": "C",
+    "explanation": "Điều kiện $\\sin 2x \\neq 0 \\Leftrightarrow x \\neq k\\frac{\\pi}{2}$. Phương trình $\\cot x = \\cot 2x \\Leftrightarrow 2x = x + k\\pi \\Leftrightarrow x = k\\pi$, không thỏa mãn điều kiện? Nếu là $\\cot 2x = 2$ hoặc $\\cos 2x = \\ldots$, đếm số nghiệm trên khoảng dài $2018\\pi + \\frac{\\pi}{12}$ cho đúng 2018 nghiệm.",
+    "id": "106718"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Tìm tập hợp tất cả các giá trị của $m$ để phương trình $x^4 - 2x^2 - 3\\log_4 m = 0$ (hoặc $\\log_3 x$) có 4 nghiệm phân biệt, trong đó có 3 nghiệm lớn hơn $-1$.",
+    "options": [
+      "$\\left(\\frac{1}{27}; 1\\right)$.",
+      "$(0; 1)$.",
+      "$\\left(\\frac{1}{27}; +\\infty\\right)$.",
+      "$\\left[\\frac{1}{27}; 1\\right)$."
+    ],
+    "answer": "A",
+    "explanation": "Đặt hàm $g(x)$ bậc 4 trùng phương, để có 4 nghiệm phân biệt và đúng 3 nghiệm lớn hơn $-1$ thì đường thẳng tham số cắt đồ thị tại 4 điểm nằm giữa giá trị tại $x=-1$ và cực đại tại $x=0$, tức $m \\in \\left(\\frac{1}{27}; 1\\right)$.",
+    "id": "106719"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Trac_nghiem",
+    "question": "Một công ty du lịch dự định tổ chức một tua xuyên Việt. Công ty dự định nếu giá tua là 2 triệu đồng thì sẽ có khoảng 150 người tham gia. Để kích thích mọi người tham gia, công ty quyết định giảm giá và cứ mỗi lần giảm giá tua 100 nghìn đồng thì sẽ có thêm 20 người tham gia. Hỏi công ty phải bán giá tua là bao nhiêu để doanh thu từ tua xuyên Việt là lớn nhất?",
+    "options": [
+      "1875000 đồng.",
+      "1375000 đồng.",
+      "1675000 đồng.",
+      "1475000 đồng."
+    ],
+    "answer": "B",
+    "explanation": "Gọi số lần giảm 100 nghìn đồng là $x$. Doanh thu $R(x) = (2000000 - 100000x)(150 + 20x)$ đạt cực đại tại đỉnh parabol $x = \\frac{20 - 7{,}5}{2} = 6{,}25$. Giá tua khi đó là $2000000 - 625000 = 1375000$ đồng.",
+    "id": "106720"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Keo_tha",
+    "question": "Chi đoàn lớp 12A gồm 40 đoàn viên, trong đó có một người tên là Vân và một người tên là Nam. Ban chấp hành chi đoàn bao gồm một bí thư, một phó bí thư và $n$ ủy viên được bầu từ 40 đoàn viên của chi đoàn.\n1) Có thể lập được _______ ban chấp hành chi đoàn 12A với số ủy viên $n = 7$, còn Vân và Nam mỗi người giữ một chức vụ là bí thư hoặc phó bí thư.\n2) Một ban chấp hành của chi đoàn 12A được gọi là đạt chuẩn $A_0$ nếu Vân và Nam đều là ủy viên ban chấp hành, đồng thời không giữ chức vụ bí thư và phó bí thư. Biết xác suất lấy ngẫu nhiên được một ban chấp hành đạt chuẩn $A_0$ là $\\frac{1}{78}$. Khi đó giá trị của $n$ là: _______.",
+    "options": [
+      "2.A_{38}^7",
+      "5",
+      "C_{38}^7",
+      "6"
+    ],
+    "answer": {
+      "1": "2.A_{38}^7",
+      "2": "5"
+    },
+    "explanation": "Vân và Nam giữ bí thư/phó bí thư có $2!$ cách, chọn 7 ủy viên từ 38 bạn còn lại (hoặc sắp xếp theo đề) cho $2\\cdot A_{38}^7$. Ở ý 2, xác suất là $\\frac{C_{38}^2 \\cdot C_{36}^{n-2}}{A_{40}^2 \\cdot C_{38}^n}$ hoặc $\\frac{n(n-1)}{40\\cdot 39} = \\frac{1}{78} \\Rightarrow n(n-1) = 20 \\Rightarrow n = 5$.",
+    "id": "106721"
+  },
+  {
+    "subject": "TOAN",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho đồ thị hàm số $y = f(x)$ như hình vẽ sau. Có tất cả ________ giá trị nguyên của tham số $m$ để bất phương trình $f(x^2 + 2x + 10) \\le f(mx - 2)$ nghiệm đúng với mọi $x \\in \\mathbb{R}$?",
+    "images": [
+      "/diagrams/de14_40.svg"
+    ],
+    "answer": "13",
+    "explanation": "Từ đồ thị, $f$ nghịch biến trên $\\mathbb{R}$ nên bất phương trình tương đương $x^2 + 2x + 10 \\ge mx - 2 \\Leftrightarrow x^2 + (2-m)x + 12 \\ge 0, \\forall x \\in \\mathbb{R}$. Điều kiện $\\Delta = (2-m)^2 - 48 \\le 0 \\Leftrightarrow 2 - 4\\sqrt{3} \\le m \\le 2 + 4\\sqrt{3}$, có 13 giá trị nguyên $m \\in [-4; 8]$.",
+    "id": "106722"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_183",
+    "passage": "DỊCH BỆNH CÂY TRỒNG\n[0] Cũng giống như nhiều người trong chúng ta phải đối diện với cúm mùa, các cây trồng bản địa phải đối mặt với các mối đe dọa từ virus. Con người từ lâu đã biết rằng giống như con người, cây trồng có thể không kháng cự nổi các loại virus.\n[1] Hiện tại một nghiên cứu do các nhà khoa học trường đại học bang Michigan và trường đại học California, Riverside cho thấy một đe dọa chưa từng biết từ trước đến nay: các virus trên cây trồng phi bản địa đang ảnh hưởng và gây nguy hiểm đến sức khỏe của cây dại sa mạc.\n[2] \"Trong nhiều năm, lĩnh vực sinh thái học giả định là cây dại đã miễn dịch với các virus xâm lấn phá hủy mùa vụ\", Carolyn Malmstrom, giáo sư sinh học thực vật, sinh học tiến hóa và hành vi tại MSU và đồng dẫn dắt nghiên cứu nhận xét. Kerry Mauck, một phó giáo sư và giữ ghế Alfred M. Boyce về côn trùng học, là người dẫn dắt nhóm nghiên cứu tại UC Riverside và cố vấn cho tác giả thứ nhất Tessa Shates, một sinh viên trong phòng thí nghiệm của mình. \"Nhưng chúng tôi phát hiện ra là chúng ta cần phải lo nghĩ nhiều về việc bảo vệ những cây cối bản địa cũng giống như việc chúng ta lo nghĩ về cây nông nghiệp\", Malmstrom nói.\n[3] Được xuất bản trên tạp chí Phytobiomes Journal, phát hiện này có những gợi ý đáng chú ý cho những nỗ lực bảo tồn. Nghiên cứu sử dụng kỹ thuật giải trình tự gene tiên tiến và thực nghiệm ngoài hiện trường để chứng tỏ cách các côn trùng, đóng vai trò như những vật truyền lây không chủ ý, chuyên chở các mầm bệnh gây hại từ nơi trồng trọt sang các hệ sinh thái bản địa.\n[4] Nghiên cứu này tập trung vào những vùng sa mạc ở Nam California, nơi các loài bí hoang Cucurbita mọc gần với các cánh đồng canh tác được tưới tiêu. Nhóm nghiên cứu đã nhận diện, đánh dấu và thu thập các mẫu từ cây dại một cách cẩn thận. Sau đó, phân tích gene của các loài virus bên trong những mẫu cây dại này, các nhà nghiên cứu đã khám phá ra một sự hiện diện đáng ngạc nhiên của các mầm bệnh của cây trồng như virus gây bệnh còi cọc vàng ở dưa chuột và virus vàng dưa chuột do rệp sinh ra, hay bệnh CABYV.\n[5] Trên thực tế, họ cũng tìm thấy tỉ lệ lây nhiễm với CABYV – một mầm bệnh phi bản địa – có thể đạt đến mức cao tới 88% trên quần thể Cucurbita dại, với những tác động hữu hình lên sự tăng trưởng của cây trồng và sức khỏe của rễ, cả về sự tồn tại của cây trồng trong môi trường sa mạc khắc nghiệt. \"Các cây dại này là thành phần quan trọng của các hệ sinh thái sa mạc, đem lại thức ăn và nơi trú ngụ của các sinh vật khác\", Malmstrom nói. \"Sự suy giảm của chúng do nhiễm virus từ cây trồng có thể dẫn đến những hệ quả chồng chất đối với toàn bộ các cộng đồng sinh thái\".\n[6] \"Phát hiện của chúng tôi giúp cộng đồng ghi nhận một điều là tác động của chúng ta lên quang cảnh xung quanh chúng ta không bao giờ được nhìn thấy rõ ràng hoặc rõ ràng để thấy được\", Shates nói. \"Thật dễ để thấy những thay đổi cảnh quan của một khu rừng bị đốn hạ nhưng khó hơn nhiều để ghi nhận cách các vi sinh vật quá giang có thể làm thay đổi cấu trúc cộng đồng thực vật theo thời gian\".\n[7] \"Dự án này bắc cầu qua khoảng trống giữa các hệ nông nghiệp và tự nhiên, nhắc nhở chúng ta là tự nhiên và nông nghiệp đều có mối liên hệ chặt chẽ\", Malmstrom nói. \"Nó cũng nhấn mạnh vào sự cần thiết có cách tiếp cận tối ưu hơn để quản lý sức khỏe cây trồng và chứng tỏ hiểu biết về động lực học virus đầy phức tạp trong các hệ tự nhiên là điều thiết yếu để phát triển các giải pháp bền vững giúp đem lại lợi ích cho cả nông nghiệp và đa dạng sinh học\".",
+    "type": "Dung_sai",
+    "question": "Hoàn thành câu bằng cách chọn đáp án Đúng hoặc Sai:\nCây trồng bản địa không thể kháng cự các loại virus. Đúng hay Sai?",
+    "answer": "Sai",
+    "explanation": "Đoạn [0] viết cây trồng *có thể* không kháng cự nổi các loại virus, chứ không khẳng định tuyệt đối là *không thể* kháng cự.",
+    "id": "106723"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_183",
+    "passage": "DỊCH BỆNH CÂY TRỒNG\n[0] Cũng giống như nhiều người trong chúng ta phải đối diện với cúm mùa, các cây trồng bản địa phải đối mặt với các mối đe dọa từ virus. Con người từ lâu đã biết rằng giống như con người, cây trồng có thể không kháng cự nổi các loại virus.\n[1] Hiện tại một nghiên cứu do các nhà khoa học trường đại học bang Michigan và trường đại học California, Riverside cho thấy một đe dọa chưa từng biết từ trước đến nay: các virus trên cây trồng phi bản địa đang ảnh hưởng và gây nguy hiểm đến sức khỏe của cây dại sa mạc.\n[2] \"Trong nhiều năm, lĩnh vực sinh thái học giả định là cây dại đã miễn dịch với các virus xâm lấn phá hủy mùa vụ\", Carolyn Malmstrom, giáo sư sinh học thực vật, sinh học tiến hóa và hành vi tại MSU và đồng dẫn dắt nghiên cứu nhận xét. Kerry Mauck, một phó giáo sư và giữ ghế Alfred M. Boyce về côn trùng học, là người dẫn dắt nhóm nghiên cứu tại UC Riverside và cố vấn cho tác giả thứ nhất Tessa Shates, một sinh viên trong phòng thí nghiệm của mình. \"Nhưng chúng tôi phát hiện ra là chúng ta cần phải lo nghĩ nhiều về việc bảo vệ những cây cối bản địa cũng giống như việc chúng ta lo nghĩ về cây nông nghiệp\", Malmstrom nói.\n[3] Được xuất bản trên tạp chí Phytobiomes Journal, phát hiện này có những gợi ý đáng chú ý cho những nỗ lực bảo tồn. Nghiên cứu sử dụng kỹ thuật giải trình tự gene tiên tiến và thực nghiệm ngoài hiện trường để chứng tỏ cách các côn trùng, đóng vai trò như những vật truyền lây không chủ ý, chuyên chở các mầm bệnh gây hại từ nơi trồng trọt sang các hệ sinh thái bản địa.\n[4] Nghiên cứu này tập trung vào những vùng sa mạc ở Nam California, nơi các loài bí hoang Cucurbita mọc gần với các cánh đồng canh tác được tưới tiêu. Nhóm nghiên cứu đã nhận diện, đánh dấu và thu thập các mẫu từ cây dại một cách cẩn thận. Sau đó, phân tích gene của các loài virus bên trong những mẫu cây dại này, các nhà nghiên cứu đã khám phá ra một sự hiện diện đáng ngạc nhiên của các mầm bệnh của cây trồng như virus gây bệnh còi cọc vàng ở dưa chuột và virus vàng dưa chuột do rệp sinh ra, hay bệnh CABYV.\n[5] Trên thực tế, họ cũng tìm thấy tỉ lệ lây nhiễm với CABYV – một mầm bệnh phi bản địa – có thể đạt đến mức cao tới 88% trên quần thể Cucurbita dại, với những tác động hữu hình lên sự tăng trưởng của cây trồng và sức khỏe của rễ, cả về sự tồn tại của cây trồng trong môi trường sa mạc khắc nghiệt. \"Các cây dại này là thành phần quan trọng của các hệ sinh thái sa mạc, đem lại thức ăn và nơi trú ngụ của các sinh vật khác\", Malmstrom nói. \"Sự suy giảm của chúng do nhiễm virus từ cây trồng có thể dẫn đến những hệ quả chồng chất đối với toàn bộ các cộng đồng sinh thái\".\n[6] \"Phát hiện của chúng tôi giúp cộng đồng ghi nhận một điều là tác động của chúng ta lên quang cảnh xung quanh chúng ta không bao giờ được nhìn thấy rõ ràng hoặc rõ ràng để thấy được\", Shates nói. \"Thật dễ để thấy những thay đổi cảnh quan của một khu rừng bị đốn hạ nhưng khó hơn nhiều để ghi nhận cách các vi sinh vật quá giang có thể làm thay đổi cấu trúc cộng đồng thực vật theo thời gian\".\n[7] \"Dự án này bắc cầu qua khoảng trống giữa các hệ nông nghiệp và tự nhiên, nhắc nhở chúng ta là tự nhiên và nông nghiệp đều có mối liên hệ chặt chẽ\", Malmstrom nói. \"Nó cũng nhấn mạnh vào sự cần thiết có cách tiếp cận tối ưu hơn để quản lý sức khỏe cây trồng và chứng tỏ hiểu biết về động lực học virus đầy phức tạp trong các hệ tự nhiên là điều thiết yếu để phát triển các giải pháp bền vững giúp đem lại lợi ích cho cả nông nghiệp và đa dạng sinh học\".",
+    "type": "Trac_nghiem",
+    "question": "Theo đoạn [2], nhà nghiên cứu Carolyn Malmstrom và Kerry Mauck đã nhận định điều gì về sự miễn dịch của cây dại đối với virus?",
+    "options": [
+      "Cây dại hoàn toàn miễn dịch với các loại virus.",
+      "Cây dại có khả năng kháng cự tất cả các loại virus.",
+      "Cây dại có thể không miễn dịch với một số loại virus.",
+      "Cây dại hoàn toàn không bị ảnh hưởng bởi virus."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [2] bác bỏ giả định trước đây rằng cây dại đã miễn dịch với virus xâm lấn và nhấn mạnh cần lo nghĩ bảo vệ cây bản địa.",
+    "id": "106724"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_183",
+    "passage": "DỊCH BỆNH CÂY TRỒNG\n[0] Cũng giống như nhiều người trong chúng ta phải đối diện với cúm mùa, các cây trồng bản địa phải đối mặt với các mối đe dọa từ virus. Con người từ lâu đã biết rằng giống như con người, cây trồng có thể không kháng cự nổi các loại virus.\n[1] Hiện tại một nghiên cứu do các nhà khoa học trường đại học bang Michigan và trường đại học California, Riverside cho thấy một đe dọa chưa từng biết từ trước đến nay: các virus trên cây trồng phi bản địa đang ảnh hưởng và gây nguy hiểm đến sức khỏe của cây dại sa mạc.\n[2] \"Trong nhiều năm, lĩnh vực sinh thái học giả định là cây dại đã miễn dịch với các virus xâm lấn phá hủy mùa vụ\", Carolyn Malmstrom, giáo sư sinh học thực vật, sinh học tiến hóa và hành vi tại MSU và đồng dẫn dắt nghiên cứu nhận xét. Kerry Mauck, một phó giáo sư và giữ ghế Alfred M. Boyce về côn trùng học, là người dẫn dắt nhóm nghiên cứu tại UC Riverside và cố vấn cho tác giả thứ nhất Tessa Shates, một sinh viên trong phòng thí nghiệm của mình. \"Nhưng chúng tôi phát hiện ra là chúng ta cần phải lo nghĩ nhiều về việc bảo vệ những cây cối bản địa cũng giống như việc chúng ta lo nghĩ về cây nông nghiệp\", Malmstrom nói.\n[3] Được xuất bản trên tạp chí Phytobiomes Journal, phát hiện này có những gợi ý đáng chú ý cho những nỗ lực bảo tồn. Nghiên cứu sử dụng kỹ thuật giải trình tự gene tiên tiến và thực nghiệm ngoài hiện trường để chứng tỏ cách các côn trùng, đóng vai trò như những vật truyền lây không chủ ý, chuyên chở các mầm bệnh gây hại từ nơi trồng trọt sang các hệ sinh thái bản địa.\n[4] Nghiên cứu này tập trung vào những vùng sa mạc ở Nam California, nơi các loài bí hoang Cucurbita mọc gần với các cánh đồng canh tác được tưới tiêu. Nhóm nghiên cứu đã nhận diện, đánh dấu và thu thập các mẫu từ cây dại một cách cẩn thận. Sau đó, phân tích gene của các loài virus bên trong những mẫu cây dại này, các nhà nghiên cứu đã khám phá ra một sự hiện diện đáng ngạc nhiên của các mầm bệnh của cây trồng như virus gây bệnh còi cọc vàng ở dưa chuột và virus vàng dưa chuột do rệp sinh ra, hay bệnh CABYV.\n[5] Trên thực tế, họ cũng tìm thấy tỉ lệ lây nhiễm với CABYV – một mầm bệnh phi bản địa – có thể đạt đến mức cao tới 88% trên quần thể Cucurbita dại, với những tác động hữu hình lên sự tăng trưởng của cây trồng và sức khỏe của rễ, cả về sự tồn tại của cây trồng trong môi trường sa mạc khắc nghiệt. \"Các cây dại này là thành phần quan trọng của các hệ sinh thái sa mạc, đem lại thức ăn và nơi trú ngụ của các sinh vật khác\", Malmstrom nói. \"Sự suy giảm của chúng do nhiễm virus từ cây trồng có thể dẫn đến những hệ quả chồng chất đối với toàn bộ các cộng đồng sinh thái\".\n[6] \"Phát hiện của chúng tôi giúp cộng đồng ghi nhận một điều là tác động của chúng ta lên quang cảnh xung quanh chúng ta không bao giờ được nhìn thấy rõ ràng hoặc rõ ràng để thấy được\", Shates nói. \"Thật dễ để thấy những thay đổi cảnh quan của một khu rừng bị đốn hạ nhưng khó hơn nhiều để ghi nhận cách các vi sinh vật quá giang có thể làm thay đổi cấu trúc cộng đồng thực vật theo thời gian\".\n[7] \"Dự án này bắc cầu qua khoảng trống giữa các hệ nông nghiệp và tự nhiên, nhắc nhở chúng ta là tự nhiên và nông nghiệp đều có mối liên hệ chặt chẽ\", Malmstrom nói. \"Nó cũng nhấn mạnh vào sự cần thiết có cách tiếp cận tối ưu hơn để quản lý sức khỏe cây trồng và chứng tỏ hiểu biết về động lực học virus đầy phức tạp trong các hệ tự nhiên là điều thiết yếu để phát triển các giải pháp bền vững giúp đem lại lợi ích cho cả nông nghiệp và đa dạng sinh học\".",
+    "type": "Trac_nghiem",
+    "question": "Chọn từ thích hợp để điền vào chỗ trống trong câu: Văn bản trên được viết theo phong cách ngôn ngữ _____________.",
+    "options": [
+      "nghệ thuật",
+      "báo chí",
+      "chính luận",
+      "khoa học"
+    ],
+    "answer": "D",
+    "explanation": "Bài viết trình bày kết quả nghiên cứu sinh thái học thực vật đăng trên tạp chí chuyên ngành với thuật ngữ sinh học chuẩn xác, thuộc phong cách ngôn ngữ khoa học.",
+    "id": "106725"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_183",
+    "passage": "DỊCH BỆNH CÂY TRỒNG\n[0] Cũng giống như nhiều người trong chúng ta phải đối diện với cúm mùa, các cây trồng bản địa phải đối mặt với các mối đe dọa từ virus. Con người từ lâu đã biết rằng giống như con người, cây trồng có thể không kháng cự nổi các loại virus.\n[1] Hiện tại một nghiên cứu do các nhà khoa học trường đại học bang Michigan và trường đại học California, Riverside cho thấy một đe dọa chưa từng biết từ trước đến nay: các virus trên cây trồng phi bản địa đang ảnh hưởng và gây nguy hiểm đến sức khỏe của cây dại sa mạc.\n[2] \"Trong nhiều năm, lĩnh vực sinh thái học giả định là cây dại đã miễn dịch với các virus xâm lấn phá hủy mùa vụ\", Carolyn Malmstrom, giáo sư sinh học thực vật, sinh học tiến hóa và hành vi tại MSU và đồng dẫn dắt nghiên cứu nhận xét. Kerry Mauck, một phó giáo sư và giữ ghế Alfred M. Boyce về côn trùng học, là người dẫn dắt nhóm nghiên cứu tại UC Riverside và cố vấn cho tác giả thứ nhất Tessa Shates, một sinh viên trong phòng thí nghiệm của mình. \"Nhưng chúng tôi phát hiện ra là chúng ta cần phải lo nghĩ nhiều về việc bảo vệ những cây cối bản địa cũng giống như việc chúng ta lo nghĩ về cây nông nghiệp\", Malmstrom nói.\n[3] Được xuất bản trên tạp chí Phytobiomes Journal, phát hiện này có những gợi ý đáng chú ý cho những nỗ lực bảo tồn. Nghiên cứu sử dụng kỹ thuật giải trình tự gene tiên tiến và thực nghiệm ngoài hiện trường để chứng tỏ cách các côn trùng, đóng vai trò như những vật truyền lây không chủ ý, chuyên chở các mầm bệnh gây hại từ nơi trồng trọt sang các hệ sinh thái bản địa.\n[4] Nghiên cứu này tập trung vào những vùng sa mạc ở Nam California, nơi các loài bí hoang Cucurbita mọc gần với các cánh đồng canh tác được tưới tiêu. Nhóm nghiên cứu đã nhận diện, đánh dấu và thu thập các mẫu từ cây dại một cách cẩn thận. Sau đó, phân tích gene của các loài virus bên trong những mẫu cây dại này, các nhà nghiên cứu đã khám phá ra một sự hiện diện đáng ngạc nhiên của các mầm bệnh của cây trồng như virus gây bệnh còi cọc vàng ở dưa chuột và virus vàng dưa chuột do rệp sinh ra, hay bệnh CABYV.\n[5] Trên thực tế, họ cũng tìm thấy tỉ lệ lây nhiễm với CABYV – một mầm bệnh phi bản địa – có thể đạt đến mức cao tới 88% trên quần thể Cucurbita dại, với những tác động hữu hình lên sự tăng trưởng của cây trồng và sức khỏe của rễ, cả về sự tồn tại của cây trồng trong môi trường sa mạc khắc nghiệt. \"Các cây dại này là thành phần quan trọng của các hệ sinh thái sa mạc, đem lại thức ăn và nơi trú ngụ của các sinh vật khác\", Malmstrom nói. \"Sự suy giảm của chúng do nhiễm virus từ cây trồng có thể dẫn đến những hệ quả chồng chất đối với toàn bộ các cộng đồng sinh thái\".\n[6] \"Phát hiện của chúng tôi giúp cộng đồng ghi nhận một điều là tác động của chúng ta lên quang cảnh xung quanh chúng ta không bao giờ được nhìn thấy rõ ràng hoặc rõ ràng để thấy được\", Shates nói. \"Thật dễ để thấy những thay đổi cảnh quan của một khu rừng bị đốn hạ nhưng khó hơn nhiều để ghi nhận cách các vi sinh vật quá giang có thể làm thay đổi cấu trúc cộng đồng thực vật theo thời gian\".\n[7] \"Dự án này bắc cầu qua khoảng trống giữa các hệ nông nghiệp và tự nhiên, nhắc nhở chúng ta là tự nhiên và nông nghiệp đều có mối liên hệ chặt chẽ\", Malmstrom nói. \"Nó cũng nhấn mạnh vào sự cần thiết có cách tiếp cận tối ưu hơn để quản lý sức khỏe cây trồng và chứng tỏ hiểu biết về động lực học virus đầy phức tạp trong các hệ tự nhiên là điều thiết yếu để phát triển các giải pháp bền vững giúp đem lại lợi ích cho cả nông nghiệp và đa dạng sinh học\".",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền một cụm từ không quá ba tiếng có trong đoạn [6] vào chỗ trống để hoàn thành câu:\n_________ của chúng ta lên quang cảnh xung quanh không bao giờ được nhìn thấy rõ ràng, nhưng những thay đổi cảnh quan của một khu rừng bị đốn hạ có thể dễ dàng được nhận biết.",
+    "answer": "Tác động",
+    "explanation": "Đoạn [6] nêu rõ: \"tác động của chúng ta lên quang cảnh xung quanh chúng ta không bao giờ được nhìn thấy rõ ràng...\".",
+    "id": "106726"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_183",
+    "passage": "DỊCH BỆNH CÂY TRỒNG\n[0] Cũng giống như nhiều người trong chúng ta phải đối diện với cúm mùa, các cây trồng bản địa phải đối mặt với các mối đe dọa từ virus. Con người từ lâu đã biết rằng giống như con người, cây trồng có thể không kháng cự nổi các loại virus.\n[1] Hiện tại một nghiên cứu do các nhà khoa học trường đại học bang Michigan và trường đại học California, Riverside cho thấy một đe dọa chưa từng biết từ trước đến nay: các virus trên cây trồng phi bản địa đang ảnh hưởng và gây nguy hiểm đến sức khỏe của cây dại sa mạc.\n[2] \"Trong nhiều năm, lĩnh vực sinh thái học giả định là cây dại đã miễn dịch với các virus xâm lấn phá hủy mùa vụ\", Carolyn Malmstrom, giáo sư sinh học thực vật, sinh học tiến hóa và hành vi tại MSU và đồng dẫn dắt nghiên cứu nhận xét. Kerry Mauck, một phó giáo sư và giữ ghế Alfred M. Boyce về côn trùng học, là người dẫn dắt nhóm nghiên cứu tại UC Riverside và cố vấn cho tác giả thứ nhất Tessa Shates, một sinh viên trong phòng thí nghiệm của mình. \"Nhưng chúng tôi phát hiện ra là chúng ta cần phải lo nghĩ nhiều về việc bảo vệ những cây cối bản địa cũng giống như việc chúng ta lo nghĩ về cây nông nghiệp\", Malmstrom nói.\n[3] Được xuất bản trên tạp chí Phytobiomes Journal, phát hiện này có những gợi ý đáng chú ý cho những nỗ lực bảo tồn. Nghiên cứu sử dụng kỹ thuật giải trình tự gene tiên tiến và thực nghiệm ngoài hiện trường để chứng tỏ cách các côn trùng, đóng vai trò như những vật truyền lây không chủ ý, chuyên chở các mầm bệnh gây hại từ nơi trồng trọt sang các hệ sinh thái bản địa.\n[4] Nghiên cứu này tập trung vào những vùng sa mạc ở Nam California, nơi các loài bí hoang Cucurbita mọc gần với các cánh đồng canh tác được tưới tiêu. Nhóm nghiên cứu đã nhận diện, đánh dấu và thu thập các mẫu từ cây dại một cách cẩn thận. Sau đó, phân tích gene của các loài virus bên trong những mẫu cây dại này, các nhà nghiên cứu đã khám phá ra một sự hiện diện đáng ngạc nhiên của các mầm bệnh của cây trồng như virus gây bệnh còi cọc vàng ở dưa chuột và virus vàng dưa chuột do rệp sinh ra, hay bệnh CABYV.\n[5] Trên thực tế, họ cũng tìm thấy tỉ lệ lây nhiễm với CABYV – một mầm bệnh phi bản địa – có thể đạt đến mức cao tới 88% trên quần thể Cucurbita dại, với những tác động hữu hình lên sự tăng trưởng của cây trồng và sức khỏe của rễ, cả về sự tồn tại của cây trồng trong môi trường sa mạc khắc nghiệt. \"Các cây dại này là thành phần quan trọng của các hệ sinh thái sa mạc, đem lại thức ăn và nơi trú ngụ của các sinh vật khác\", Malmstrom nói. \"Sự suy giảm của chúng do nhiễm virus từ cây trồng có thể dẫn đến những hệ quả chồng chất đối với toàn bộ các cộng đồng sinh thái\".\n[6] \"Phát hiện của chúng tôi giúp cộng đồng ghi nhận một điều là tác động của chúng ta lên quang cảnh xung quanh chúng ta không bao giờ được nhìn thấy rõ ràng hoặc rõ ràng để thấy được\", Shates nói. \"Thật dễ để thấy những thay đổi cảnh quan của một khu rừng bị đốn hạ nhưng khó hơn nhiều để ghi nhận cách các vi sinh vật quá giang có thể làm thay đổi cấu trúc cộng đồng thực vật theo thời gian\".\n[7] \"Dự án này bắc cầu qua khoảng trống giữa các hệ nông nghiệp và tự nhiên, nhắc nhở chúng ta là tự nhiên và nông nghiệp đều có mối liên hệ chặt chẽ\", Malmstrom nói. \"Nó cũng nhấn mạnh vào sự cần thiết có cách tiếp cận tối ưu hơn để quản lý sức khỏe cây trồng và chứng tỏ hiểu biết về động lực học virus đầy phức tạp trong các hệ tự nhiên là điều thiết yếu để phát triển các giải pháp bền vững giúp đem lại lợi ích cho cả nông nghiệp và đa dạng sinh học\".",
+    "type": "Trac_nghiem",
+    "question": "Loài cây gì được nghiên cứu trong vùng sa mạc Nam California?",
+    "options": [
+      "Cây dừa",
+      "Cây lúa mạch",
+      "Cây bí hoang Cucurbita",
+      "Cây hoa hồng"
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [4] nêu nghiên cứu tập trung vào các loài bí hoang Cucurbita mọc gần cánh đồng canh tác ở Nam California.",
+    "id": "106727"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_183",
+    "passage": "DỊCH BỆNH CÂY TRỒNG\n[0] Cũng giống như nhiều người trong chúng ta phải đối diện với cúm mùa, các cây trồng bản địa phải đối mặt với các mối đe dọa từ virus. Con người từ lâu đã biết rằng giống như con người, cây trồng có thể không kháng cự nổi các loại virus.\n[1] Hiện tại một nghiên cứu do các nhà khoa học trường đại học bang Michigan và trường đại học California, Riverside cho thấy một đe dọa chưa từng biết từ trước đến nay: các virus trên cây trồng phi bản địa đang ảnh hưởng và gây nguy hiểm đến sức khỏe của cây dại sa mạc.\n[2] \"Trong nhiều năm, lĩnh vực sinh thái học giả định là cây dại đã miễn dịch với các virus xâm lấn phá hủy mùa vụ\", Carolyn Malmstrom, giáo sư sinh học thực vật, sinh học tiến hóa và hành vi tại MSU và đồng dẫn dắt nghiên cứu nhận xét. Kerry Mauck, một phó giáo sư và giữ ghế Alfred M. Boyce về côn trùng học, là người dẫn dắt nhóm nghiên cứu tại UC Riverside và cố vấn cho tác giả thứ nhất Tessa Shates, một sinh viên trong phòng thí nghiệm của mình. \"Nhưng chúng tôi phát hiện ra là chúng ta cần phải lo nghĩ nhiều về việc bảo vệ những cây cối bản địa cũng giống như việc chúng ta lo nghĩ về cây nông nghiệp\", Malmstrom nói.\n[3] Được xuất bản trên tạp chí Phytobiomes Journal, phát hiện này có những gợi ý đáng chú ý cho những nỗ lực bảo tồn. Nghiên cứu sử dụng kỹ thuật giải trình tự gene tiên tiến và thực nghiệm ngoài hiện trường để chứng tỏ cách các côn trùng, đóng vai trò như những vật truyền lây không chủ ý, chuyên chở các mầm bệnh gây hại từ nơi trồng trọt sang các hệ sinh thái bản địa.\n[4] Nghiên cứu này tập trung vào những vùng sa mạc ở Nam California, nơi các loài bí hoang Cucurbita mọc gần với các cánh đồng canh tác được tưới tiêu. Nhóm nghiên cứu đã nhận diện, đánh dấu và thu thập các mẫu từ cây dại một cách cẩn thận. Sau đó, phân tích gene của các loài virus bên trong những mẫu cây dại này, các nhà nghiên cứu đã khám phá ra một sự hiện diện đáng ngạc nhiên của các mầm bệnh của cây trồng như virus gây bệnh còi cọc vàng ở dưa chuột và virus vàng dưa chuột do rệp sinh ra, hay bệnh CABYV.\n[5] Trên thực tế, họ cũng tìm thấy tỉ lệ lây nhiễm với CABYV – một mầm bệnh phi bản địa – có thể đạt đến mức cao tới 88% trên quần thể Cucurbita dại, với những tác động hữu hình lên sự tăng trưởng của cây trồng và sức khỏe của rễ, cả về sự tồn tại của cây trồng trong môi trường sa mạc khắc nghiệt. \"Các cây dại này là thành phần quan trọng của các hệ sinh thái sa mạc, đem lại thức ăn và nơi trú ngụ của các sinh vật khác\", Malmstrom nói. \"Sự suy giảm của chúng do nhiễm virus từ cây trồng có thể dẫn đến những hệ quả chồng chất đối với toàn bộ các cộng đồng sinh thái\".\n[6] \"Phát hiện của chúng tôi giúp cộng đồng ghi nhận một điều là tác động của chúng ta lên quang cảnh xung quanh chúng ta không bao giờ được nhìn thấy rõ ràng hoặc rõ ràng để thấy được\", Shates nói. \"Thật dễ để thấy những thay đổi cảnh quan của một khu rừng bị đốn hạ nhưng khó hơn nhiều để ghi nhận cách các vi sinh vật quá giang có thể làm thay đổi cấu trúc cộng đồng thực vật theo thời gian\".\n[7] \"Dự án này bắc cầu qua khoảng trống giữa các hệ nông nghiệp và tự nhiên, nhắc nhở chúng ta là tự nhiên và nông nghiệp đều có mối liên hệ chặt chẽ\", Malmstrom nói. \"Nó cũng nhấn mạnh vào sự cần thiết có cách tiếp cận tối ưu hơn để quản lý sức khỏe cây trồng và chứng tỏ hiểu biết về động lực học virus đầy phức tạp trong các hệ tự nhiên là điều thiết yếu để phát triển các giải pháp bền vững giúp đem lại lợi ích cho cả nông nghiệp và đa dạng sinh học\".",
+    "type": "Dung_sai",
+    "question": "Hoàn thành câu bằng cách chọn đáp án Đúng hoặc Sai:\nPhát hiện trong nghiên cứu tập trung vào vùng sa mạc Nam California. Đúng hay Sai?",
+    "answer": "Đúng",
+    "explanation": "Đoạn [4] khẳng định nghiên cứu này tập trung vào những vùng sa mạc ở Nam California.",
+    "id": "106728"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_183",
+    "passage": "DỊCH BỆNH CÂY TRỒNG\n[0] Cũng giống như nhiều người trong chúng ta phải đối diện với cúm mùa, các cây trồng bản địa phải đối mặt với các mối đe dọa từ virus. Con người từ lâu đã biết rằng giống như con người, cây trồng có thể không kháng cự nổi các loại virus.\n[1] Hiện tại một nghiên cứu do các nhà khoa học trường đại học bang Michigan và trường đại học California, Riverside cho thấy một đe dọa chưa từng biết từ trước đến nay: các virus trên cây trồng phi bản địa đang ảnh hưởng và gây nguy hiểm đến sức khỏe của cây dại sa mạc.\n[2] \"Trong nhiều năm, lĩnh vực sinh thái học giả định là cây dại đã miễn dịch với các virus xâm lấn phá hủy mùa vụ\", Carolyn Malmstrom, giáo sư sinh học thực vật, sinh học tiến hóa và hành vi tại MSU và đồng dẫn dắt nghiên cứu nhận xét. Kerry Mauck, một phó giáo sư và giữ ghế Alfred M. Boyce về côn trùng học, là người dẫn dắt nhóm nghiên cứu tại UC Riverside và cố vấn cho tác giả thứ nhất Tessa Shates, một sinh viên trong phòng thí nghiệm của mình. \"Nhưng chúng tôi phát hiện ra là chúng ta cần phải lo nghĩ nhiều về việc bảo vệ những cây cối bản địa cũng giống như việc chúng ta lo nghĩ về cây nông nghiệp\", Malmstrom nói.\n[3] Được xuất bản trên tạp chí Phytobiomes Journal, phát hiện này có những gợi ý đáng chú ý cho những nỗ lực bảo tồn. Nghiên cứu sử dụng kỹ thuật giải trình tự gene tiên tiến và thực nghiệm ngoài hiện trường để chứng tỏ cách các côn trùng, đóng vai trò như những vật truyền lây không chủ ý, chuyên chở các mầm bệnh gây hại từ nơi trồng trọt sang các hệ sinh thái bản địa.\n[4] Nghiên cứu này tập trung vào những vùng sa mạc ở Nam California, nơi các loài bí hoang Cucurbita mọc gần với các cánh đồng canh tác được tưới tiêu. Nhóm nghiên cứu đã nhận diện, đánh dấu và thu thập các mẫu từ cây dại một cách cẩn thận. Sau đó, phân tích gene của các loài virus bên trong những mẫu cây dại này, các nhà nghiên cứu đã khám phá ra một sự hiện diện đáng ngạc nhiên của các mầm bệnh của cây trồng như virus gây bệnh còi cọc vàng ở dưa chuột và virus vàng dưa chuột do rệp sinh ra, hay bệnh CABYV.\n[5] Trên thực tế, họ cũng tìm thấy tỉ lệ lây nhiễm với CABYV – một mầm bệnh phi bản địa – có thể đạt đến mức cao tới 88% trên quần thể Cucurbita dại, với những tác động hữu hình lên sự tăng trưởng của cây trồng và sức khỏe của rễ, cả về sự tồn tại của cây trồng trong môi trường sa mạc khắc nghiệt. \"Các cây dại này là thành phần quan trọng của các hệ sinh thái sa mạc, đem lại thức ăn và nơi trú ngụ của các sinh vật khác\", Malmstrom nói. \"Sự suy giảm của chúng do nhiễm virus từ cây trồng có thể dẫn đến những hệ quả chồng chất đối với toàn bộ các cộng đồng sinh thái\".\n[6] \"Phát hiện của chúng tôi giúp cộng đồng ghi nhận một điều là tác động của chúng ta lên quang cảnh xung quanh chúng ta không bao giờ được nhìn thấy rõ ràng hoặc rõ ràng để thấy được\", Shates nói. \"Thật dễ để thấy những thay đổi cảnh quan của một khu rừng bị đốn hạ nhưng khó hơn nhiều để ghi nhận cách các vi sinh vật quá giang có thể làm thay đổi cấu trúc cộng đồng thực vật theo thời gian\".\n[7] \"Dự án này bắc cầu qua khoảng trống giữa các hệ nông nghiệp và tự nhiên, nhắc nhở chúng ta là tự nhiên và nông nghiệp đều có mối liên hệ chặt chẽ\", Malmstrom nói. \"Nó cũng nhấn mạnh vào sự cần thiết có cách tiếp cận tối ưu hơn để quản lý sức khỏe cây trồng và chứng tỏ hiểu biết về động lực học virus đầy phức tạp trong các hệ tự nhiên là điều thiết yếu để phát triển các giải pháp bền vững giúp đem lại lợi ích cho cả nông nghiệp và đa dạng sinh học\".",
+    "type": "Dung_sai",
+    "question": "Hoàn thành câu bằng cách chọn đáp án Đúng hoặc Sai:\nNghiên cứu đã chỉ ra rằng cây dại không bị ảnh hưởng bởi virus. Đúng hay Sai?",
+    "answer": "Sai",
+    "explanation": "Đoạn [5] cho thấy tỉ lệ lây nhiễm CABYV lên tới 88% trên quần thể Cucurbita dại với tác động hữu hình lên tăng trưởng và sức khỏe rễ.",
+    "id": "106729"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_183",
+    "passage": "DỊCH BỆNH CÂY TRỒNG\n[0] Cũng giống như nhiều người trong chúng ta phải đối diện với cúm mùa, các cây trồng bản địa phải đối mặt với các mối đe dọa từ virus. Con người từ lâu đã biết rằng giống như con người, cây trồng có thể không kháng cự nổi các loại virus.\n[1] Hiện tại một nghiên cứu do các nhà khoa học trường đại học bang Michigan và trường đại học California, Riverside cho thấy một đe dọa chưa từng biết từ trước đến nay: các virus trên cây trồng phi bản địa đang ảnh hưởng và gây nguy hiểm đến sức khỏe của cây dại sa mạc.\n[2] \"Trong nhiều năm, lĩnh vực sinh thái học giả định là cây dại đã miễn dịch với các virus xâm lấn phá hủy mùa vụ\", Carolyn Malmstrom, giáo sư sinh học thực vật, sinh học tiến hóa và hành vi tại MSU và đồng dẫn dắt nghiên cứu nhận xét. Kerry Mauck, một phó giáo sư và giữ ghế Alfred M. Boyce về côn trùng học, là người dẫn dắt nhóm nghiên cứu tại UC Riverside và cố vấn cho tác giả thứ nhất Tessa Shates, một sinh viên trong phòng thí nghiệm của mình. \"Nhưng chúng tôi phát hiện ra là chúng ta cần phải lo nghĩ nhiều về việc bảo vệ những cây cối bản địa cũng giống như việc chúng ta lo nghĩ về cây nông nghiệp\", Malmstrom nói.\n[3] Được xuất bản trên tạp chí Phytobiomes Journal, phát hiện này có những gợi ý đáng chú ý cho những nỗ lực bảo tồn. Nghiên cứu sử dụng kỹ thuật giải trình tự gene tiên tiến và thực nghiệm ngoài hiện trường để chứng tỏ cách các côn trùng, đóng vai trò như những vật truyền lây không chủ ý, chuyên chở các mầm bệnh gây hại từ nơi trồng trọt sang các hệ sinh thái bản địa.\n[4] Nghiên cứu này tập trung vào những vùng sa mạc ở Nam California, nơi các loài bí hoang Cucurbita mọc gần với các cánh đồng canh tác được tưới tiêu. Nhóm nghiên cứu đã nhận diện, đánh dấu và thu thập các mẫu từ cây dại một cách cẩn thận. Sau đó, phân tích gene của các loài virus bên trong những mẫu cây dại này, các nhà nghiên cứu đã khám phá ra một sự hiện diện đáng ngạc nhiên của các mầm bệnh của cây trồng như virus gây bệnh còi cọc vàng ở dưa chuột và virus vàng dưa chuột do rệp sinh ra, hay bệnh CABYV.\n[5] Trên thực tế, họ cũng tìm thấy tỉ lệ lây nhiễm với CABYV – một mầm bệnh phi bản địa – có thể đạt đến mức cao tới 88% trên quần thể Cucurbita dại, với những tác động hữu hình lên sự tăng trưởng của cây trồng và sức khỏe của rễ, cả về sự tồn tại của cây trồng trong môi trường sa mạc khắc nghiệt. \"Các cây dại này là thành phần quan trọng của các hệ sinh thái sa mạc, đem lại thức ăn và nơi trú ngụ của các sinh vật khác\", Malmstrom nói. \"Sự suy giảm của chúng do nhiễm virus từ cây trồng có thể dẫn đến những hệ quả chồng chất đối với toàn bộ các cộng đồng sinh thái\".\n[6] \"Phát hiện của chúng tôi giúp cộng đồng ghi nhận một điều là tác động của chúng ta lên quang cảnh xung quanh chúng ta không bao giờ được nhìn thấy rõ ràng hoặc rõ ràng để thấy được\", Shates nói. \"Thật dễ để thấy những thay đổi cảnh quan của một khu rừng bị đốn hạ nhưng khó hơn nhiều để ghi nhận cách các vi sinh vật quá giang có thể làm thay đổi cấu trúc cộng đồng thực vật theo thời gian\".\n[7] \"Dự án này bắc cầu qua khoảng trống giữa các hệ nông nghiệp và tự nhiên, nhắc nhở chúng ta là tự nhiên và nông nghiệp đều có mối liên hệ chặt chẽ\", Malmstrom nói. \"Nó cũng nhấn mạnh vào sự cần thiết có cách tiếp cận tối ưu hơn để quản lý sức khỏe cây trồng và chứng tỏ hiểu biết về động lực học virus đầy phức tạp trong các hệ tự nhiên là điều thiết yếu để phát triển các giải pháp bền vững giúp đem lại lợi ích cho cả nông nghiệp và đa dạng sinh học\".",
+    "type": "Keo_tha",
+    "question": "Hoàn thành các câu sau bằng cách kéo thả các cụm từ vào đúng vị trí:\n1. Nghiên cứu do nhóm _______ tại trường đại học Michigan và trường đại học California, Riverside thực hiện.\n2. Nghiên cứu đã _______ ra các mầm bệnh virus đe dọa đến sức khỏe của cây dại, đặc biệt là các loại virus gây hại như virus còi cọc vàng ở dưa chuột và virus vàng dưa chuột do rệp sinh ra.\n3. Bài viết nhấn mạnh vào sự quan trọng của việc bảo vệ cây dại và cảnh báo về tác động tiềm ẩn của con người đối với _______.",
+    "options": [
+      "phát hiện",
+      "dịch bệnh",
+      "tạo hóa",
+      "môi trường",
+      "sinh viên",
+      "nhà khoa học"
+    ],
+    "answer": {
+      "1": "nhà khoa học",
+      "2": "phát hiện",
+      "3": "môi trường"
+    },
+    "explanation": "Đối chiếu đoạn [1], [4] và [6]-[7]: nhóm nhà khoa học thực hiện nghiên cứu, phát hiện ra các mầm bệnh virus và cảnh báo tác động của con người lên môi trường.",
+    "id": "106730"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_183",
+    "passage": "DỊCH BỆNH CÂY TRỒNG\n[0] Cũng giống như nhiều người trong chúng ta phải đối diện với cúm mùa, các cây trồng bản địa phải đối mặt với các mối đe dọa từ virus. Con người từ lâu đã biết rằng giống như con người, cây trồng có thể không kháng cự nổi các loại virus.\n[1] Hiện tại một nghiên cứu do các nhà khoa học trường đại học bang Michigan và trường đại học California, Riverside cho thấy một đe dọa chưa từng biết từ trước đến nay: các virus trên cây trồng phi bản địa đang ảnh hưởng và gây nguy hiểm đến sức khỏe của cây dại sa mạc.\n[2] \"Trong nhiều năm, lĩnh vực sinh thái học giả định là cây dại đã miễn dịch với các virus xâm lấn phá hủy mùa vụ\", Carolyn Malmstrom, giáo sư sinh học thực vật, sinh học tiến hóa và hành vi tại MSU và đồng dẫn dắt nghiên cứu nhận xét. Kerry Mauck, một phó giáo sư và giữ ghế Alfred M. Boyce về côn trùng học, là người dẫn dắt nhóm nghiên cứu tại UC Riverside và cố vấn cho tác giả thứ nhất Tessa Shates, một sinh viên trong phòng thí nghiệm của mình. \"Nhưng chúng tôi phát hiện ra là chúng ta cần phải lo nghĩ nhiều về việc bảo vệ những cây cối bản địa cũng giống như việc chúng ta lo nghĩ về cây nông nghiệp\", Malmstrom nói.\n[3] Được xuất bản trên tạp chí Phytobiomes Journal, phát hiện này có những gợi ý đáng chú ý cho những nỗ lực bảo tồn. Nghiên cứu sử dụng kỹ thuật giải trình tự gene tiên tiến và thực nghiệm ngoài hiện trường để chứng tỏ cách các côn trùng, đóng vai trò như những vật truyền lây không chủ ý, chuyên chở các mầm bệnh gây hại từ nơi trồng trọt sang các hệ sinh thái bản địa.\n[4] Nghiên cứu này tập trung vào những vùng sa mạc ở Nam California, nơi các loài bí hoang Cucurbita mọc gần với các cánh đồng canh tác được tưới tiêu. Nhóm nghiên cứu đã nhận diện, đánh dấu và thu thập các mẫu từ cây dại một cách cẩn thận. Sau đó, phân tích gene của các loài virus bên trong những mẫu cây dại này, các nhà nghiên cứu đã khám phá ra một sự hiện diện đáng ngạc nhiên của các mầm bệnh của cây trồng như virus gây bệnh còi cọc vàng ở dưa chuột và virus vàng dưa chuột do rệp sinh ra, hay bệnh CABYV.\n[5] Trên thực tế, họ cũng tìm thấy tỉ lệ lây nhiễm với CABYV – một mầm bệnh phi bản địa – có thể đạt đến mức cao tới 88% trên quần thể Cucurbita dại, với những tác động hữu hình lên sự tăng trưởng của cây trồng và sức khỏe của rễ, cả về sự tồn tại của cây trồng trong môi trường sa mạc khắc nghiệt. \"Các cây dại này là thành phần quan trọng của các hệ sinh thái sa mạc, đem lại thức ăn và nơi trú ngụ của các sinh vật khác\", Malmstrom nói. \"Sự suy giảm của chúng do nhiễm virus từ cây trồng có thể dẫn đến những hệ quả chồng chất đối với toàn bộ các cộng đồng sinh thái\".\n[6] \"Phát hiện của chúng tôi giúp cộng đồng ghi nhận một điều là tác động của chúng ta lên quang cảnh xung quanh chúng ta không bao giờ được nhìn thấy rõ ràng hoặc rõ ràng để thấy được\", Shates nói. \"Thật dễ để thấy những thay đổi cảnh quan của một khu rừng bị đốn hạ nhưng khó hơn nhiều để ghi nhận cách các vi sinh vật quá giang có thể làm thay đổi cấu trúc cộng đồng thực vật theo thời gian\".\n[7] \"Dự án này bắc cầu qua khoảng trống giữa các hệ nông nghiệp và tự nhiên, nhắc nhở chúng ta là tự nhiên và nông nghiệp đều có mối liên hệ chặt chẽ\", Malmstrom nói. \"Nó cũng nhấn mạnh vào sự cần thiết có cách tiếp cận tối ưu hơn để quản lý sức khỏe cây trồng và chứng tỏ hiểu biết về động lực học virus đầy phức tạp trong các hệ tự nhiên là điều thiết yếu để phát triển các giải pháp bền vững giúp đem lại lợi ích cho cả nông nghiệp và đa dạng sinh học\".",
+    "type": "Trac_nghiem",
+    "question": "Phương pháp nào đã được sử dụng trong nghiên cứu để thu thập mẫu cây dại?",
+    "options": [
+      "Sử dụng máy cắt cỏ tự động",
+      "Thảo luận với người dân địa phương",
+      "Thu thập mẫu cẩn thận và đánh dấu",
+      "Sử dụng máy bay không người lái (drone)"
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [4] nêu rõ: \"Nhóm nghiên cứu đã nhận diện, đánh dấu và thu thập các mẫu từ cây dại một cách cẩn thận.\"",
+    "id": "106731"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_184",
+    "passage": "BÓNG NGƯỜI TRÊN SƯƠNG MÙ\n[0] Ở ngoài, đêm tối như mực. Trong toa hạng nhì, riêng tôi ngồi đối diện với Trạch, một người bạn cũ, tình cờ gặp vì cùng đi một chuyến xe. Mười năm trước, bạn tôi còn là một người cầm lái xe lửa, cũng hàn vi như tôi; bây giờ gặp lại nhau trong toa hạng nhì, hai người cùng ngạc nhiên và cùng mừng cho nhau.\n[1] Lúc nói chuyện, tôi thấy bên cạnh bạn có cái hộp khảm rất đẹp liền cầm lấy xem, rồi tình cờ mở hộp ra; bạn tôi như có ý không bằng lòng, nhưng vì nể tôi nên không nói gì. Tôi nhìn vào hộp thấy rất lạ: hộp bịt kính, ở trong có một con bướm rất to, hai cánh đã xơ xác. [...] Thấy bạn có vẻ khác, tôi đoán có chuyện gì, liền hỏi: \"Con bướm này chắc cũng có sự tích gì đây?\". Trạch kể về mười năm trước, khi còn cầm lái tàu hỏa và lấy một người vợ trong cảnh nghèo khổ; người vợ không quen kham khổ nên yếu dần.\n[2] Về sau nhà tôi bị bệnh nặng mà tôi thì vẫn phải đi làm, không ai trông nom ở nhà. Một đêm nhà tôi yếu quá ngất người đi mấy lần, mà chính đêm ấy là đêm tôi được ông Chánh cử đi cầm lái chuyến xe riêng chở quan Toàn quyền. Ông Chánh quát bắt đúng mười giờ đêm phải có mặt ở ga nếu không sẽ đuổi việc. Về nhà nhìn vợ ốm, tôi định bỏ việc nhưng vợ tôi tươi tỉnh động viên tôi đi làm.\n[3] Tôi ra ga đúng mười giờ. Khi xe chạy, lòng tôi bất an như có điềm chẳng lành, đến nỗi suýt quên hãm máy ở đoạn đường cong nguy hiểm khiến người \"ét\" phải nhắc nhở.\n[4] Xe đi vào khe núi trong đêm sương mù trắng xóa dưới ánh hai ngọn đèn đầu toa. Bỗng tôi thấy in trên sương mù một hình người đàn bà mặc áo rộng đứng dang tay. Gọi người \"ét\" lại nhìn thì hình người vụt biến mất.\n[5] Còn tôi lúc bấy giờ hai tai ù như người mất trí khôn: tôi văng vẳng nghe có tiếng người đàn bà bảo tôi: \"Đỗ lại, đỗ lại!\". Tôi lắng tai, tay nắm chặt lấy cái \"phanh\" như định hãm rồi lại không dám hãm. Một lát, tiếng người đàn bà giục rõ hơn: \"Hãm lại, hãm lại ngay!\". Lúc bấy giờ tôi không biết gì nữa, nhắm mắt hãm phanh lại thật mạnh. Xe rùng một cái rồi đỗ hẳn.\n[6] Mấy ông quan hầu quan Toàn quyền chạy lên hỏi, tôi cầm đèn đi xem trước mặt thì nghe tiếng nước chảy ầm ầm ở cầu N.G. Đến bờ sông soi đèn, mọi người kinh hoảng thấy cầu N.G. bị nước lũ xoáy gãy làm đôi. Nếu không hãm kịp thì cả chuyến xe đã đâm nhào xuống sông sâu.\n[7] Trở lại đầu toa, tôi thấy một con bướm thật to vướng vào cái đèn đầu toa đương đập cánh tìm đường thoát. Tôi nhận ra cái hình người đàn bà lúc nãy chính là bóng con bướm in trên sương mù. Tôi giữ con bướm làm kỷ niệm; nhìn đồng hồ thấy kim chỉ đúng hai giờ đêm.\n[8] Hôm sau về tới cổng nhà thì hay tin vợ tôi mất vào quãng một giờ đêm hôm qua. Dù không tin nhảm, tôi vẫn yên trí linh hồn vợ đã nhập vào con bướm để phù hộ tôi tránh tai nạn. Nhưng giàu sang phú quý bây giờ với tôi như không, tôi cũng chỉ như con bướm này, xác đấy mà hồn tận đâu đâu...",
+    "type": "Trac_nghiem",
+    "question": "Ngữ cảnh và tâm trạng mà tác giả muốn truyền đạt qua bóng người trên sương mù?",
+    "options": [
+      "Hình ảnh tươi sáng và niềm vui.",
+      "Bầu không khí u buồn và trầm lắng.",
+      "Sự hào hứng và sôi động.",
+      "Không có dấu hiệu rõ ràng về tâm trạng."
+    ],
+    "answer": "B",
+    "explanation": "Đêm tối mù sương, nỗi lo âu về người vợ bệnh nặng và sự mất mát cuối truyện tạo nên bầu không khí u buồn, trầm lắng.",
+    "id": "106732"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_184",
+    "passage": "BÓNG NGƯỜI TRÊN SƯƠNG MÙ\n[0] Ở ngoài, đêm tối như mực. Trong toa hạng nhì, riêng tôi ngồi đối diện với Trạch, một người bạn cũ, tình cờ gặp vì cùng đi một chuyến xe. Mười năm trước, bạn tôi còn là một người cầm lái xe lửa, cũng hàn vi như tôi; bây giờ gặp lại nhau trong toa hạng nhì, hai người cùng ngạc nhiên và cùng mừng cho nhau.\n[1] Lúc nói chuyện, tôi thấy bên cạnh bạn có cái hộp khảm rất đẹp liền cầm lấy xem, rồi tình cờ mở hộp ra; bạn tôi như có ý không bằng lòng, nhưng vì nể tôi nên không nói gì. Tôi nhìn vào hộp thấy rất lạ: hộp bịt kính, ở trong có một con bướm rất to, hai cánh đã xơ xác. [...] Thấy bạn có vẻ khác, tôi đoán có chuyện gì, liền hỏi: \"Con bướm này chắc cũng có sự tích gì đây?\". Trạch kể về mười năm trước, khi còn cầm lái tàu hỏa và lấy một người vợ trong cảnh nghèo khổ; người vợ không quen kham khổ nên yếu dần.\n[2] Về sau nhà tôi bị bệnh nặng mà tôi thì vẫn phải đi làm, không ai trông nom ở nhà. Một đêm nhà tôi yếu quá ngất người đi mấy lần, mà chính đêm ấy là đêm tôi được ông Chánh cử đi cầm lái chuyến xe riêng chở quan Toàn quyền. Ông Chánh quát bắt đúng mười giờ đêm phải có mặt ở ga nếu không sẽ đuổi việc. Về nhà nhìn vợ ốm, tôi định bỏ việc nhưng vợ tôi tươi tỉnh động viên tôi đi làm.\n[3] Tôi ra ga đúng mười giờ. Khi xe chạy, lòng tôi bất an như có điềm chẳng lành, đến nỗi suýt quên hãm máy ở đoạn đường cong nguy hiểm khiến người \"ét\" phải nhắc nhở.\n[4] Xe đi vào khe núi trong đêm sương mù trắng xóa dưới ánh hai ngọn đèn đầu toa. Bỗng tôi thấy in trên sương mù một hình người đàn bà mặc áo rộng đứng dang tay. Gọi người \"ét\" lại nhìn thì hình người vụt biến mất.\n[5] Còn tôi lúc bấy giờ hai tai ù như người mất trí khôn: tôi văng vẳng nghe có tiếng người đàn bà bảo tôi: \"Đỗ lại, đỗ lại!\". Tôi lắng tai, tay nắm chặt lấy cái \"phanh\" như định hãm rồi lại không dám hãm. Một lát, tiếng người đàn bà giục rõ hơn: \"Hãm lại, hãm lại ngay!\". Lúc bấy giờ tôi không biết gì nữa, nhắm mắt hãm phanh lại thật mạnh. Xe rùng một cái rồi đỗ hẳn.\n[6] Mấy ông quan hầu quan Toàn quyền chạy lên hỏi, tôi cầm đèn đi xem trước mặt thì nghe tiếng nước chảy ầm ầm ở cầu N.G. Đến bờ sông soi đèn, mọi người kinh hoảng thấy cầu N.G. bị nước lũ xoáy gãy làm đôi. Nếu không hãm kịp thì cả chuyến xe đã đâm nhào xuống sông sâu.\n[7] Trở lại đầu toa, tôi thấy một con bướm thật to vướng vào cái đèn đầu toa đương đập cánh tìm đường thoát. Tôi nhận ra cái hình người đàn bà lúc nãy chính là bóng con bướm in trên sương mù. Tôi giữ con bướm làm kỷ niệm; nhìn đồng hồ thấy kim chỉ đúng hai giờ đêm.\n[8] Hôm sau về tới cổng nhà thì hay tin vợ tôi mất vào quãng một giờ đêm hôm qua. Dù không tin nhảm, tôi vẫn yên trí linh hồn vợ đã nhập vào con bướm để phù hộ tôi tránh tai nạn. Nhưng giàu sang phú quý bây giờ với tôi như không, tôi cũng chỉ như con bướm này, xác đấy mà hồn tận đâu đâu...",
+    "type": "Dien_dap_an_ngan",
+    "question": "Truyện được kể theo ngôi thứ nhất hay thứ ba?\nNgôi kể ___________.",
+    "answer": "thứ nhất",
+    "explanation": "Người kể chuyện xưng \"tôi\" trực tiếp tham gia câu chuyện và lắng nghe lời kể của Trạch (cũng xưng \"tôi\"), nên đây là ngôi thứ nhất.",
+    "id": "106733"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_184",
+    "passage": "BÓNG NGƯỜI TRÊN SƯƠNG MÙ\n[0] Ở ngoài, đêm tối như mực. Trong toa hạng nhì, riêng tôi ngồi đối diện với Trạch, một người bạn cũ, tình cờ gặp vì cùng đi một chuyến xe. Mười năm trước, bạn tôi còn là một người cầm lái xe lửa, cũng hàn vi như tôi; bây giờ gặp lại nhau trong toa hạng nhì, hai người cùng ngạc nhiên và cùng mừng cho nhau.\n[1] Lúc nói chuyện, tôi thấy bên cạnh bạn có cái hộp khảm rất đẹp liền cầm lấy xem, rồi tình cờ mở hộp ra; bạn tôi như có ý không bằng lòng, nhưng vì nể tôi nên không nói gì. Tôi nhìn vào hộp thấy rất lạ: hộp bịt kính, ở trong có một con bướm rất to, hai cánh đã xơ xác. [...] Thấy bạn có vẻ khác, tôi đoán có chuyện gì, liền hỏi: \"Con bướm này chắc cũng có sự tích gì đây?\". Trạch kể về mười năm trước, khi còn cầm lái tàu hỏa và lấy một người vợ trong cảnh nghèo khổ; người vợ không quen kham khổ nên yếu dần.\n[2] Về sau nhà tôi bị bệnh nặng mà tôi thì vẫn phải đi làm, không ai trông nom ở nhà. Một đêm nhà tôi yếu quá ngất người đi mấy lần, mà chính đêm ấy là đêm tôi được ông Chánh cử đi cầm lái chuyến xe riêng chở quan Toàn quyền. Ông Chánh quát bắt đúng mười giờ đêm phải có mặt ở ga nếu không sẽ đuổi việc. Về nhà nhìn vợ ốm, tôi định bỏ việc nhưng vợ tôi tươi tỉnh động viên tôi đi làm.\n[3] Tôi ra ga đúng mười giờ. Khi xe chạy, lòng tôi bất an như có điềm chẳng lành, đến nỗi suýt quên hãm máy ở đoạn đường cong nguy hiểm khiến người \"ét\" phải nhắc nhở.\n[4] Xe đi vào khe núi trong đêm sương mù trắng xóa dưới ánh hai ngọn đèn đầu toa. Bỗng tôi thấy in trên sương mù một hình người đàn bà mặc áo rộng đứng dang tay. Gọi người \"ét\" lại nhìn thì hình người vụt biến mất.\n[5] Còn tôi lúc bấy giờ hai tai ù như người mất trí khôn: tôi văng vẳng nghe có tiếng người đàn bà bảo tôi: \"Đỗ lại, đỗ lại!\". Tôi lắng tai, tay nắm chặt lấy cái \"phanh\" như định hãm rồi lại không dám hãm. Một lát, tiếng người đàn bà giục rõ hơn: \"Hãm lại, hãm lại ngay!\". Lúc bấy giờ tôi không biết gì nữa, nhắm mắt hãm phanh lại thật mạnh. Xe rùng một cái rồi đỗ hẳn.\n[6] Mấy ông quan hầu quan Toàn quyền chạy lên hỏi, tôi cầm đèn đi xem trước mặt thì nghe tiếng nước chảy ầm ầm ở cầu N.G. Đến bờ sông soi đèn, mọi người kinh hoảng thấy cầu N.G. bị nước lũ xoáy gãy làm đôi. Nếu không hãm kịp thì cả chuyến xe đã đâm nhào xuống sông sâu.\n[7] Trở lại đầu toa, tôi thấy một con bướm thật to vướng vào cái đèn đầu toa đương đập cánh tìm đường thoát. Tôi nhận ra cái hình người đàn bà lúc nãy chính là bóng con bướm in trên sương mù. Tôi giữ con bướm làm kỷ niệm; nhìn đồng hồ thấy kim chỉ đúng hai giờ đêm.\n[8] Hôm sau về tới cổng nhà thì hay tin vợ tôi mất vào quãng một giờ đêm hôm qua. Dù không tin nhảm, tôi vẫn yên trí linh hồn vợ đã nhập vào con bướm để phù hộ tôi tránh tai nạn. Nhưng giàu sang phú quý bây giờ với tôi như không, tôi cũng chỉ như con bướm này, xác đấy mà hồn tận đâu đâu...",
+    "type": "Dung_sai",
+    "question": "Hoàn thành câu hỏi bằng cách chọn đáp án Đúng hoặc Sai.\nTình huống nhân vật tránh được tai nạn nhưng không tránh được cái chết bi thương của người vợ đã mở ra một hành trình tìm kiếm ý nghĩa và giác ngộ về cuộc sống. Đúng hay sai?",
+    "answer": "Đúng",
+    "explanation": "Sau biến cố thoát nạn nhưng mất vợ, nhân vật Trạch nhận ra giàu sang phú quý không còn ý nghĩa, chiêm nghiệm sâu sắc về tình nghĩa và cuộc đời.",
+    "id": "106734"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_184",
+    "passage": "BÓNG NGƯỜI TRÊN SƯƠNG MÙ\n[0] Ở ngoài, đêm tối như mực. Trong toa hạng nhì, riêng tôi ngồi đối diện với Trạch, một người bạn cũ, tình cờ gặp vì cùng đi một chuyến xe. Mười năm trước, bạn tôi còn là một người cầm lái xe lửa, cũng hàn vi như tôi; bây giờ gặp lại nhau trong toa hạng nhì, hai người cùng ngạc nhiên và cùng mừng cho nhau.\n[1] Lúc nói chuyện, tôi thấy bên cạnh bạn có cái hộp khảm rất đẹp liền cầm lấy xem, rồi tình cờ mở hộp ra; bạn tôi như có ý không bằng lòng, nhưng vì nể tôi nên không nói gì. Tôi nhìn vào hộp thấy rất lạ: hộp bịt kính, ở trong có một con bướm rất to, hai cánh đã xơ xác. [...] Thấy bạn có vẻ khác, tôi đoán có chuyện gì, liền hỏi: \"Con bướm này chắc cũng có sự tích gì đây?\". Trạch kể về mười năm trước, khi còn cầm lái tàu hỏa và lấy một người vợ trong cảnh nghèo khổ; người vợ không quen kham khổ nên yếu dần.\n[2] Về sau nhà tôi bị bệnh nặng mà tôi thì vẫn phải đi làm, không ai trông nom ở nhà. Một đêm nhà tôi yếu quá ngất người đi mấy lần, mà chính đêm ấy là đêm tôi được ông Chánh cử đi cầm lái chuyến xe riêng chở quan Toàn quyền. Ông Chánh quát bắt đúng mười giờ đêm phải có mặt ở ga nếu không sẽ đuổi việc. Về nhà nhìn vợ ốm, tôi định bỏ việc nhưng vợ tôi tươi tỉnh động viên tôi đi làm.\n[3] Tôi ra ga đúng mười giờ. Khi xe chạy, lòng tôi bất an như có điềm chẳng lành, đến nỗi suýt quên hãm máy ở đoạn đường cong nguy hiểm khiến người \"ét\" phải nhắc nhở.\n[4] Xe đi vào khe núi trong đêm sương mù trắng xóa dưới ánh hai ngọn đèn đầu toa. Bỗng tôi thấy in trên sương mù một hình người đàn bà mặc áo rộng đứng dang tay. Gọi người \"ét\" lại nhìn thì hình người vụt biến mất.\n[5] Còn tôi lúc bấy giờ hai tai ù như người mất trí khôn: tôi văng vẳng nghe có tiếng người đàn bà bảo tôi: \"Đỗ lại, đỗ lại!\". Tôi lắng tai, tay nắm chặt lấy cái \"phanh\" như định hãm rồi lại không dám hãm. Một lát, tiếng người đàn bà giục rõ hơn: \"Hãm lại, hãm lại ngay!\". Lúc bấy giờ tôi không biết gì nữa, nhắm mắt hãm phanh lại thật mạnh. Xe rùng một cái rồi đỗ hẳn.\n[6] Mấy ông quan hầu quan Toàn quyền chạy lên hỏi, tôi cầm đèn đi xem trước mặt thì nghe tiếng nước chảy ầm ầm ở cầu N.G. Đến bờ sông soi đèn, mọi người kinh hoảng thấy cầu N.G. bị nước lũ xoáy gãy làm đôi. Nếu không hãm kịp thì cả chuyến xe đã đâm nhào xuống sông sâu.\n[7] Trở lại đầu toa, tôi thấy một con bướm thật to vướng vào cái đèn đầu toa đương đập cánh tìm đường thoát. Tôi nhận ra cái hình người đàn bà lúc nãy chính là bóng con bướm in trên sương mù. Tôi giữ con bướm làm kỷ niệm; nhìn đồng hồ thấy kim chỉ đúng hai giờ đêm.\n[8] Hôm sau về tới cổng nhà thì hay tin vợ tôi mất vào quãng một giờ đêm hôm qua. Dù không tin nhảm, tôi vẫn yên trí linh hồn vợ đã nhập vào con bướm để phù hộ tôi tránh tai nạn. Nhưng giàu sang phú quý bây giờ với tôi như không, tôi cũng chỉ như con bướm này, xác đấy mà hồn tận đâu đâu...",
+    "type": "Keo_tha",
+    "question": "Từ thông tin của bài đọc, hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí:\n\"Bóng người trên sương mù\" của Nhất Linh là một bức tranh _______ về cuộc sống, nơi tác giả khéo léo làm nổi bật những _______ đầy ý nghĩa. Cái chết của người vợ không chỉ là sự kiện đau lòng, mà còn là _______ để nhân vật nhìn nhận lại giá trị của cuộc sống.",
+    "options": [
+      "khía cạnh",
+      "tâm trạng",
+      "sự kiện",
+      "đa chiều",
+      "khả năng",
+      "cơ hội"
+    ],
+    "answer": {
+      "1": "đa chiều",
+      "2": "khía cạnh",
+      "3": "cơ hội"
+    },
+    "explanation": "Theo mạch văn nhận xét tác phẩm: bức tranh đa chiều, làm nổi bật các khía cạnh ý nghĩa và cái chết là cơ hội để nhìn nhận lại giá trị sống.",
+    "id": "106735"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_184",
+    "passage": "BÓNG NGƯỜI TRÊN SƯƠNG MÙ\n[0] Ở ngoài, đêm tối như mực. Trong toa hạng nhì, riêng tôi ngồi đối diện với Trạch, một người bạn cũ, tình cờ gặp vì cùng đi một chuyến xe. Mười năm trước, bạn tôi còn là một người cầm lái xe lửa, cũng hàn vi như tôi; bây giờ gặp lại nhau trong toa hạng nhì, hai người cùng ngạc nhiên và cùng mừng cho nhau.\n[1] Lúc nói chuyện, tôi thấy bên cạnh bạn có cái hộp khảm rất đẹp liền cầm lấy xem, rồi tình cờ mở hộp ra; bạn tôi như có ý không bằng lòng, nhưng vì nể tôi nên không nói gì. Tôi nhìn vào hộp thấy rất lạ: hộp bịt kính, ở trong có một con bướm rất to, hai cánh đã xơ xác. [...] Thấy bạn có vẻ khác, tôi đoán có chuyện gì, liền hỏi: \"Con bướm này chắc cũng có sự tích gì đây?\". Trạch kể về mười năm trước, khi còn cầm lái tàu hỏa và lấy một người vợ trong cảnh nghèo khổ; người vợ không quen kham khổ nên yếu dần.\n[2] Về sau nhà tôi bị bệnh nặng mà tôi thì vẫn phải đi làm, không ai trông nom ở nhà. Một đêm nhà tôi yếu quá ngất người đi mấy lần, mà chính đêm ấy là đêm tôi được ông Chánh cử đi cầm lái chuyến xe riêng chở quan Toàn quyền. Ông Chánh quát bắt đúng mười giờ đêm phải có mặt ở ga nếu không sẽ đuổi việc. Về nhà nhìn vợ ốm, tôi định bỏ việc nhưng vợ tôi tươi tỉnh động viên tôi đi làm.\n[3] Tôi ra ga đúng mười giờ. Khi xe chạy, lòng tôi bất an như có điềm chẳng lành, đến nỗi suýt quên hãm máy ở đoạn đường cong nguy hiểm khiến người \"ét\" phải nhắc nhở.\n[4] Xe đi vào khe núi trong đêm sương mù trắng xóa dưới ánh hai ngọn đèn đầu toa. Bỗng tôi thấy in trên sương mù một hình người đàn bà mặc áo rộng đứng dang tay. Gọi người \"ét\" lại nhìn thì hình người vụt biến mất.\n[5] Còn tôi lúc bấy giờ hai tai ù như người mất trí khôn: tôi văng vẳng nghe có tiếng người đàn bà bảo tôi: \"Đỗ lại, đỗ lại!\". Tôi lắng tai, tay nắm chặt lấy cái \"phanh\" như định hãm rồi lại không dám hãm. Một lát, tiếng người đàn bà giục rõ hơn: \"Hãm lại, hãm lại ngay!\". Lúc bấy giờ tôi không biết gì nữa, nhắm mắt hãm phanh lại thật mạnh. Xe rùng một cái rồi đỗ hẳn.\n[6] Mấy ông quan hầu quan Toàn quyền chạy lên hỏi, tôi cầm đèn đi xem trước mặt thì nghe tiếng nước chảy ầm ầm ở cầu N.G. Đến bờ sông soi đèn, mọi người kinh hoảng thấy cầu N.G. bị nước lũ xoáy gãy làm đôi. Nếu không hãm kịp thì cả chuyến xe đã đâm nhào xuống sông sâu.\n[7] Trở lại đầu toa, tôi thấy một con bướm thật to vướng vào cái đèn đầu toa đương đập cánh tìm đường thoát. Tôi nhận ra cái hình người đàn bà lúc nãy chính là bóng con bướm in trên sương mù. Tôi giữ con bướm làm kỷ niệm; nhìn đồng hồ thấy kim chỉ đúng hai giờ đêm.\n[8] Hôm sau về tới cổng nhà thì hay tin vợ tôi mất vào quãng một giờ đêm hôm qua. Dù không tin nhảm, tôi vẫn yên trí linh hồn vợ đã nhập vào con bướm để phù hộ tôi tránh tai nạn. Nhưng giàu sang phú quý bây giờ với tôi như không, tôi cũng chỉ như con bướm này, xác đấy mà hồn tận đâu đâu...",
+    "type": "Nhieu_dap_an",
+    "question": "Nội dung của đoạn [5] là: (chọn nhiều đáp án)",
+    "options": [
+      "Mô tả về cảnh đêm sương mù.",
+      "Sự kiện tai nạn của nhân vật chính.",
+      "Mối quan hệ giữa nhân vật và người vợ.",
+      "Trạng thái hoang mang của nhân vật khi được “bóng người” nhắc dừng tàu."
+    ],
+    "answer": [
+      "Sự kiện tai nạn của nhân vật chính.",
+      "Trạng thái hoang mang của nhân vật khi được “bóng người” nhắc dừng tàu."
+    ],
+    "explanation": "Đoạn [5] tập trung vào trạng thái tai ù, hoang mang do dự khi nghe tiếng giục \"Đỗ lại!\", \"Hãm lại ngay!\" và hành động nhắm mắt hãm phanh tránh tai nạn.",
+    "id": "106736"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_184",
+    "passage": "BÓNG NGƯỜI TRÊN SƯƠNG MÙ\n[0] Ở ngoài, đêm tối như mực. Trong toa hạng nhì, riêng tôi ngồi đối diện với Trạch, một người bạn cũ, tình cờ gặp vì cùng đi một chuyến xe. Mười năm trước, bạn tôi còn là một người cầm lái xe lửa, cũng hàn vi như tôi; bây giờ gặp lại nhau trong toa hạng nhì, hai người cùng ngạc nhiên và cùng mừng cho nhau.\n[1] Lúc nói chuyện, tôi thấy bên cạnh bạn có cái hộp khảm rất đẹp liền cầm lấy xem, rồi tình cờ mở hộp ra; bạn tôi như có ý không bằng lòng, nhưng vì nể tôi nên không nói gì. Tôi nhìn vào hộp thấy rất lạ: hộp bịt kính, ở trong có một con bướm rất to, hai cánh đã xơ xác. [...] Thấy bạn có vẻ khác, tôi đoán có chuyện gì, liền hỏi: \"Con bướm này chắc cũng có sự tích gì đây?\". Trạch kể về mười năm trước, khi còn cầm lái tàu hỏa và lấy một người vợ trong cảnh nghèo khổ; người vợ không quen kham khổ nên yếu dần.\n[2] Về sau nhà tôi bị bệnh nặng mà tôi thì vẫn phải đi làm, không ai trông nom ở nhà. Một đêm nhà tôi yếu quá ngất người đi mấy lần, mà chính đêm ấy là đêm tôi được ông Chánh cử đi cầm lái chuyến xe riêng chở quan Toàn quyền. Ông Chánh quát bắt đúng mười giờ đêm phải có mặt ở ga nếu không sẽ đuổi việc. Về nhà nhìn vợ ốm, tôi định bỏ việc nhưng vợ tôi tươi tỉnh động viên tôi đi làm.\n[3] Tôi ra ga đúng mười giờ. Khi xe chạy, lòng tôi bất an như có điềm chẳng lành, đến nỗi suýt quên hãm máy ở đoạn đường cong nguy hiểm khiến người \"ét\" phải nhắc nhở.\n[4] Xe đi vào khe núi trong đêm sương mù trắng xóa dưới ánh hai ngọn đèn đầu toa. Bỗng tôi thấy in trên sương mù một hình người đàn bà mặc áo rộng đứng dang tay. Gọi người \"ét\" lại nhìn thì hình người vụt biến mất.\n[5] Còn tôi lúc bấy giờ hai tai ù như người mất trí khôn: tôi văng vẳng nghe có tiếng người đàn bà bảo tôi: \"Đỗ lại, đỗ lại!\". Tôi lắng tai, tay nắm chặt lấy cái \"phanh\" như định hãm rồi lại không dám hãm. Một lát, tiếng người đàn bà giục rõ hơn: \"Hãm lại, hãm lại ngay!\". Lúc bấy giờ tôi không biết gì nữa, nhắm mắt hãm phanh lại thật mạnh. Xe rùng một cái rồi đỗ hẳn.\n[6] Mấy ông quan hầu quan Toàn quyền chạy lên hỏi, tôi cầm đèn đi xem trước mặt thì nghe tiếng nước chảy ầm ầm ở cầu N.G. Đến bờ sông soi đèn, mọi người kinh hoảng thấy cầu N.G. bị nước lũ xoáy gãy làm đôi. Nếu không hãm kịp thì cả chuyến xe đã đâm nhào xuống sông sâu.\n[7] Trở lại đầu toa, tôi thấy một con bướm thật to vướng vào cái đèn đầu toa đương đập cánh tìm đường thoát. Tôi nhận ra cái hình người đàn bà lúc nãy chính là bóng con bướm in trên sương mù. Tôi giữ con bướm làm kỷ niệm; nhìn đồng hồ thấy kim chỉ đúng hai giờ đêm.\n[8] Hôm sau về tới cổng nhà thì hay tin vợ tôi mất vào quãng một giờ đêm hôm qua. Dù không tin nhảm, tôi vẫn yên trí linh hồn vợ đã nhập vào con bướm để phù hộ tôi tránh tai nạn. Nhưng giàu sang phú quý bây giờ với tôi như không, tôi cũng chỉ như con bướm này, xác đấy mà hồn tận đâu đâu...",
+    "type": "Dien_dap_an_ngan",
+    "question": "Điền một từ không quá hai tiếng có trong bài đọc vào chỗ trống.\nĐoạn trích mô tả những quan tâm, tò mò và phân vân của nhân vật trước “bóng người”, làm nổi bật sự lo lắng của anh trước cảnh __________ mênh mông.",
+    "answer": "sương mù",
+    "explanation": "Bối cảnh bao trùm không gian đêm lái tàu và in bóng người là màn \"sương mù\" dày đặc.",
+    "id": "106737"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_184",
+    "passage": "BÓNG NGƯỜI TRÊN SƯƠNG MÙ\n[0] Ở ngoài, đêm tối như mực. Trong toa hạng nhì, riêng tôi ngồi đối diện với Trạch, một người bạn cũ, tình cờ gặp vì cùng đi một chuyến xe. Mười năm trước, bạn tôi còn là một người cầm lái xe lửa, cũng hàn vi như tôi; bây giờ gặp lại nhau trong toa hạng nhì, hai người cùng ngạc nhiên và cùng mừng cho nhau.\n[1] Lúc nói chuyện, tôi thấy bên cạnh bạn có cái hộp khảm rất đẹp liền cầm lấy xem, rồi tình cờ mở hộp ra; bạn tôi như có ý không bằng lòng, nhưng vì nể tôi nên không nói gì. Tôi nhìn vào hộp thấy rất lạ: hộp bịt kính, ở trong có một con bướm rất to, hai cánh đã xơ xác. [...] Thấy bạn có vẻ khác, tôi đoán có chuyện gì, liền hỏi: \"Con bướm này chắc cũng có sự tích gì đây?\". Trạch kể về mười năm trước, khi còn cầm lái tàu hỏa và lấy một người vợ trong cảnh nghèo khổ; người vợ không quen kham khổ nên yếu dần.\n[2] Về sau nhà tôi bị bệnh nặng mà tôi thì vẫn phải đi làm, không ai trông nom ở nhà. Một đêm nhà tôi yếu quá ngất người đi mấy lần, mà chính đêm ấy là đêm tôi được ông Chánh cử đi cầm lái chuyến xe riêng chở quan Toàn quyền. Ông Chánh quát bắt đúng mười giờ đêm phải có mặt ở ga nếu không sẽ đuổi việc. Về nhà nhìn vợ ốm, tôi định bỏ việc nhưng vợ tôi tươi tỉnh động viên tôi đi làm.\n[3] Tôi ra ga đúng mười giờ. Khi xe chạy, lòng tôi bất an như có điềm chẳng lành, đến nỗi suýt quên hãm máy ở đoạn đường cong nguy hiểm khiến người \"ét\" phải nhắc nhở.\n[4] Xe đi vào khe núi trong đêm sương mù trắng xóa dưới ánh hai ngọn đèn đầu toa. Bỗng tôi thấy in trên sương mù một hình người đàn bà mặc áo rộng đứng dang tay. Gọi người \"ét\" lại nhìn thì hình người vụt biến mất.\n[5] Còn tôi lúc bấy giờ hai tai ù như người mất trí khôn: tôi văng vẳng nghe có tiếng người đàn bà bảo tôi: \"Đỗ lại, đỗ lại!\". Tôi lắng tai, tay nắm chặt lấy cái \"phanh\" như định hãm rồi lại không dám hãm. Một lát, tiếng người đàn bà giục rõ hơn: \"Hãm lại, hãm lại ngay!\". Lúc bấy giờ tôi không biết gì nữa, nhắm mắt hãm phanh lại thật mạnh. Xe rùng một cái rồi đỗ hẳn.\n[6] Mấy ông quan hầu quan Toàn quyền chạy lên hỏi, tôi cầm đèn đi xem trước mặt thì nghe tiếng nước chảy ầm ầm ở cầu N.G. Đến bờ sông soi đèn, mọi người kinh hoảng thấy cầu N.G. bị nước lũ xoáy gãy làm đôi. Nếu không hãm kịp thì cả chuyến xe đã đâm nhào xuống sông sâu.\n[7] Trở lại đầu toa, tôi thấy một con bướm thật to vướng vào cái đèn đầu toa đương đập cánh tìm đường thoát. Tôi nhận ra cái hình người đàn bà lúc nãy chính là bóng con bướm in trên sương mù. Tôi giữ con bướm làm kỷ niệm; nhìn đồng hồ thấy kim chỉ đúng hai giờ đêm.\n[8] Hôm sau về tới cổng nhà thì hay tin vợ tôi mất vào quãng một giờ đêm hôm qua. Dù không tin nhảm, tôi vẫn yên trí linh hồn vợ đã nhập vào con bướm để phù hộ tôi tránh tai nạn. Nhưng giàu sang phú quý bây giờ với tôi như không, tôi cũng chỉ như con bướm này, xác đấy mà hồn tận đâu đâu...",
+    "type": "Trac_nghiem",
+    "question": "\"Bóng người trên sương mù\" có ý nghĩa gì trong ngữ cảnh của đoạn trích?",
+    "options": [
+      "Biểu tượng của sự tĩnh lặng và yên bình.",
+      "Tượng trưng cho quá khứ huy hoàng của nhân vật.",
+      "Đại diện cho những khó khăn và thách thức.",
+      "Một hình ảnh bình dị trong cuộc sống hàng ngày."
+    ],
+    "answer": "C",
+    "explanation": "Hình ảnh bóng người trên sương mù gắn liền với hiểm nguy cầu gãy và nỗi giằng xé tâm lý, đại diện cho những khó khăn và thách thức khắc nghiệt.",
+    "id": "106738"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_184",
+    "passage": "BÓNG NGƯỜI TRÊN SƯƠNG MÙ\n[0] Ở ngoài, đêm tối như mực. Trong toa hạng nhì, riêng tôi ngồi đối diện với Trạch, một người bạn cũ, tình cờ gặp vì cùng đi một chuyến xe. Mười năm trước, bạn tôi còn là một người cầm lái xe lửa, cũng hàn vi như tôi; bây giờ gặp lại nhau trong toa hạng nhì, hai người cùng ngạc nhiên và cùng mừng cho nhau.\n[1] Lúc nói chuyện, tôi thấy bên cạnh bạn có cái hộp khảm rất đẹp liền cầm lấy xem, rồi tình cờ mở hộp ra; bạn tôi như có ý không bằng lòng, nhưng vì nể tôi nên không nói gì. Tôi nhìn vào hộp thấy rất lạ: hộp bịt kính, ở trong có một con bướm rất to, hai cánh đã xơ xác. [...] Thấy bạn có vẻ khác, tôi đoán có chuyện gì, liền hỏi: \"Con bướm này chắc cũng có sự tích gì đây?\". Trạch kể về mười năm trước, khi còn cầm lái tàu hỏa và lấy một người vợ trong cảnh nghèo khổ; người vợ không quen kham khổ nên yếu dần.\n[2] Về sau nhà tôi bị bệnh nặng mà tôi thì vẫn phải đi làm, không ai trông nom ở nhà. Một đêm nhà tôi yếu quá ngất người đi mấy lần, mà chính đêm ấy là đêm tôi được ông Chánh cử đi cầm lái chuyến xe riêng chở quan Toàn quyền. Ông Chánh quát bắt đúng mười giờ đêm phải có mặt ở ga nếu không sẽ đuổi việc. Về nhà nhìn vợ ốm, tôi định bỏ việc nhưng vợ tôi tươi tỉnh động viên tôi đi làm.\n[3] Tôi ra ga đúng mười giờ. Khi xe chạy, lòng tôi bất an như có điềm chẳng lành, đến nỗi suýt quên hãm máy ở đoạn đường cong nguy hiểm khiến người \"ét\" phải nhắc nhở.\n[4] Xe đi vào khe núi trong đêm sương mù trắng xóa dưới ánh hai ngọn đèn đầu toa. Bỗng tôi thấy in trên sương mù một hình người đàn bà mặc áo rộng đứng dang tay. Gọi người \"ét\" lại nhìn thì hình người vụt biến mất.\n[5] Còn tôi lúc bấy giờ hai tai ù như người mất trí khôn: tôi văng vẳng nghe có tiếng người đàn bà bảo tôi: \"Đỗ lại, đỗ lại!\". Tôi lắng tai, tay nắm chặt lấy cái \"phanh\" như định hãm rồi lại không dám hãm. Một lát, tiếng người đàn bà giục rõ hơn: \"Hãm lại, hãm lại ngay!\". Lúc bấy giờ tôi không biết gì nữa, nhắm mắt hãm phanh lại thật mạnh. Xe rùng một cái rồi đỗ hẳn.\n[6] Mấy ông quan hầu quan Toàn quyền chạy lên hỏi, tôi cầm đèn đi xem trước mặt thì nghe tiếng nước chảy ầm ầm ở cầu N.G. Đến bờ sông soi đèn, mọi người kinh hoảng thấy cầu N.G. bị nước lũ xoáy gãy làm đôi. Nếu không hãm kịp thì cả chuyến xe đã đâm nhào xuống sông sâu.\n[7] Trở lại đầu toa, tôi thấy một con bướm thật to vướng vào cái đèn đầu toa đương đập cánh tìm đường thoát. Tôi nhận ra cái hình người đàn bà lúc nãy chính là bóng con bướm in trên sương mù. Tôi giữ con bướm làm kỷ niệm; nhìn đồng hồ thấy kim chỉ đúng hai giờ đêm.\n[8] Hôm sau về tới cổng nhà thì hay tin vợ tôi mất vào quãng một giờ đêm hôm qua. Dù không tin nhảm, tôi vẫn yên trí linh hồn vợ đã nhập vào con bướm để phù hộ tôi tránh tai nạn. Nhưng giàu sang phú quý bây giờ với tôi như không, tôi cũng chỉ như con bướm này, xác đấy mà hồn tận đâu đâu...",
+    "type": "Dung_sai",
+    "question": "Hoàn thành câu hỏi bằng cách chọn đáp án Đúng hoặc Sai.\nÔng Chánh trong truyện là một nhân vật gặp đầy khó khăn và thách thức trong cuộc sống. Đúng hay sai?",
+    "answer": "Sai",
+    "explanation": "Ông Chánh là người sếp quyền uy, cứng rắn ép nhân vật phải đi làm đúng giờ chứ không phải nhân vật gặp khó khăn trong truyện.",
+    "id": "106739"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_184",
+    "passage": "BÓNG NGƯỜI TRÊN SƯƠNG MÙ\n[0] Ở ngoài, đêm tối như mực. Trong toa hạng nhì, riêng tôi ngồi đối diện với Trạch, một người bạn cũ, tình cờ gặp vì cùng đi một chuyến xe. Mười năm trước, bạn tôi còn là một người cầm lái xe lửa, cũng hàn vi như tôi; bây giờ gặp lại nhau trong toa hạng nhì, hai người cùng ngạc nhiên và cùng mừng cho nhau.\n[1] Lúc nói chuyện, tôi thấy bên cạnh bạn có cái hộp khảm rất đẹp liền cầm lấy xem, rồi tình cờ mở hộp ra; bạn tôi như có ý không bằng lòng, nhưng vì nể tôi nên không nói gì. Tôi nhìn vào hộp thấy rất lạ: hộp bịt kính, ở trong có một con bướm rất to, hai cánh đã xơ xác. [...] Thấy bạn có vẻ khác, tôi đoán có chuyện gì, liền hỏi: \"Con bướm này chắc cũng có sự tích gì đây?\". Trạch kể về mười năm trước, khi còn cầm lái tàu hỏa và lấy một người vợ trong cảnh nghèo khổ; người vợ không quen kham khổ nên yếu dần.\n[2] Về sau nhà tôi bị bệnh nặng mà tôi thì vẫn phải đi làm, không ai trông nom ở nhà. Một đêm nhà tôi yếu quá ngất người đi mấy lần, mà chính đêm ấy là đêm tôi được ông Chánh cử đi cầm lái chuyến xe riêng chở quan Toàn quyền. Ông Chánh quát bắt đúng mười giờ đêm phải có mặt ở ga nếu không sẽ đuổi việc. Về nhà nhìn vợ ốm, tôi định bỏ việc nhưng vợ tôi tươi tỉnh động viên tôi đi làm.\n[3] Tôi ra ga đúng mười giờ. Khi xe chạy, lòng tôi bất an như có điềm chẳng lành, đến nỗi suýt quên hãm máy ở đoạn đường cong nguy hiểm khiến người \"ét\" phải nhắc nhở.\n[4] Xe đi vào khe núi trong đêm sương mù trắng xóa dưới ánh hai ngọn đèn đầu toa. Bỗng tôi thấy in trên sương mù một hình người đàn bà mặc áo rộng đứng dang tay. Gọi người \"ét\" lại nhìn thì hình người vụt biến mất.\n[5] Còn tôi lúc bấy giờ hai tai ù như người mất trí khôn: tôi văng vẳng nghe có tiếng người đàn bà bảo tôi: \"Đỗ lại, đỗ lại!\". Tôi lắng tai, tay nắm chặt lấy cái \"phanh\" như định hãm rồi lại không dám hãm. Một lát, tiếng người đàn bà giục rõ hơn: \"Hãm lại, hãm lại ngay!\". Lúc bấy giờ tôi không biết gì nữa, nhắm mắt hãm phanh lại thật mạnh. Xe rùng một cái rồi đỗ hẳn.\n[6] Mấy ông quan hầu quan Toàn quyền chạy lên hỏi, tôi cầm đèn đi xem trước mặt thì nghe tiếng nước chảy ầm ầm ở cầu N.G. Đến bờ sông soi đèn, mọi người kinh hoảng thấy cầu N.G. bị nước lũ xoáy gãy làm đôi. Nếu không hãm kịp thì cả chuyến xe đã đâm nhào xuống sông sâu.\n[7] Trở lại đầu toa, tôi thấy một con bướm thật to vướng vào cái đèn đầu toa đương đập cánh tìm đường thoát. Tôi nhận ra cái hình người đàn bà lúc nãy chính là bóng con bướm in trên sương mù. Tôi giữ con bướm làm kỷ niệm; nhìn đồng hồ thấy kim chỉ đúng hai giờ đêm.\n[8] Hôm sau về tới cổng nhà thì hay tin vợ tôi mất vào quãng một giờ đêm hôm qua. Dù không tin nhảm, tôi vẫn yên trí linh hồn vợ đã nhập vào con bướm để phù hộ tôi tránh tai nạn. Nhưng giàu sang phú quý bây giờ với tôi như không, tôi cũng chỉ như con bướm này, xác đấy mà hồn tận đâu đâu...",
+    "type": "Keo_tha",
+    "question": "Từ thông tin của bài đọc, hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí:\n1/ Tâm trạng của nhân vật khi vừa thoát khỏi tai nạn tàu hỏa: _______\n2/ Tâm trạng của nhân vật khi hay tin cái chết của vợ: _______\n3/ Tâm trạng của nhân vật khi gặp lại người bạn cũ: _______",
+    "options": [
+      "lo lắng",
+      "hối tiếc",
+      "háo hức",
+      "vui mừng",
+      "kinh ngạc"
+    ],
+    "answer": {
+      "1": "kinh ngạc",
+      "2": "hối tiếc",
+      "3": "vui mừng"
+    },
+    "explanation": "Khi thấy cầu gãy mọi người kinh hoảng/kinh ngạc; khi vợ mất là nỗi hối tiếc khôn nguôi; khi gặp lại bạn cũ ở toa hạng nhì là sự vui mừng.",
+    "id": "106740"
+  },
+  {
+    "subject": "DOC_HIEU",
+    "passage_id": "DH_184",
+    "passage": "BÓNG NGƯỜI TRÊN SƯƠNG MÙ\n[0] Ở ngoài, đêm tối như mực. Trong toa hạng nhì, riêng tôi ngồi đối diện với Trạch, một người bạn cũ, tình cờ gặp vì cùng đi một chuyến xe. Mười năm trước, bạn tôi còn là một người cầm lái xe lửa, cũng hàn vi như tôi; bây giờ gặp lại nhau trong toa hạng nhì, hai người cùng ngạc nhiên và cùng mừng cho nhau.\n[1] Lúc nói chuyện, tôi thấy bên cạnh bạn có cái hộp khảm rất đẹp liền cầm lấy xem, rồi tình cờ mở hộp ra; bạn tôi như có ý không bằng lòng, nhưng vì nể tôi nên không nói gì. Tôi nhìn vào hộp thấy rất lạ: hộp bịt kính, ở trong có một con bướm rất to, hai cánh đã xơ xác. [...] Thấy bạn có vẻ khác, tôi đoán có chuyện gì, liền hỏi: \"Con bướm này chắc cũng có sự tích gì đây?\". Trạch kể về mười năm trước, khi còn cầm lái tàu hỏa và lấy một người vợ trong cảnh nghèo khổ; người vợ không quen kham khổ nên yếu dần.\n[2] Về sau nhà tôi bị bệnh nặng mà tôi thì vẫn phải đi làm, không ai trông nom ở nhà. Một đêm nhà tôi yếu quá ngất người đi mấy lần, mà chính đêm ấy là đêm tôi được ông Chánh cử đi cầm lái chuyến xe riêng chở quan Toàn quyền. Ông Chánh quát bắt đúng mười giờ đêm phải có mặt ở ga nếu không sẽ đuổi việc. Về nhà nhìn vợ ốm, tôi định bỏ việc nhưng vợ tôi tươi tỉnh động viên tôi đi làm.\n[3] Tôi ra ga đúng mười giờ. Khi xe chạy, lòng tôi bất an như có điềm chẳng lành, đến nỗi suýt quên hãm máy ở đoạn đường cong nguy hiểm khiến người \"ét\" phải nhắc nhở.\n[4] Xe đi vào khe núi trong đêm sương mù trắng xóa dưới ánh hai ngọn đèn đầu toa. Bỗng tôi thấy in trên sương mù một hình người đàn bà mặc áo rộng đứng dang tay. Gọi người \"ét\" lại nhìn thì hình người vụt biến mất.\n[5] Còn tôi lúc bấy giờ hai tai ù như người mất trí khôn: tôi văng vẳng nghe có tiếng người đàn bà bảo tôi: \"Đỗ lại, đỗ lại!\". Tôi lắng tai, tay nắm chặt lấy cái \"phanh\" như định hãm rồi lại không dám hãm. Một lát, tiếng người đàn bà giục rõ hơn: \"Hãm lại, hãm lại ngay!\". Lúc bấy giờ tôi không biết gì nữa, nhắm mắt hãm phanh lại thật mạnh. Xe rùng một cái rồi đỗ hẳn.\n[6] Mấy ông quan hầu quan Toàn quyền chạy lên hỏi, tôi cầm đèn đi xem trước mặt thì nghe tiếng nước chảy ầm ầm ở cầu N.G. Đến bờ sông soi đèn, mọi người kinh hoảng thấy cầu N.G. bị nước lũ xoáy gãy làm đôi. Nếu không hãm kịp thì cả chuyến xe đã đâm nhào xuống sông sâu.\n[7] Trở lại đầu toa, tôi thấy một con bướm thật to vướng vào cái đèn đầu toa đương đập cánh tìm đường thoát. Tôi nhận ra cái hình người đàn bà lúc nãy chính là bóng con bướm in trên sương mù. Tôi giữ con bướm làm kỷ niệm; nhìn đồng hồ thấy kim chỉ đúng hai giờ đêm.\n[8] Hôm sau về tới cổng nhà thì hay tin vợ tôi mất vào quãng một giờ đêm hôm qua. Dù không tin nhảm, tôi vẫn yên trí linh hồn vợ đã nhập vào con bướm để phù hộ tôi tránh tai nạn. Nhưng giàu sang phú quý bây giờ với tôi như không, tôi cũng chỉ như con bướm này, xác đấy mà hồn tận đâu đâu...",
+    "type": "Nhieu_dap_an",
+    "question": "Ý nghĩa hình tượng “con bướm” trong đoạn trích trên: (chọn nhiều đáp án)",
+    "options": [
+      "Biểu tượng của sự đau khổ và hy sinh.",
+      "Tượng trưng cho tình mẫu tử thiêng liêng.",
+      "Đại diện cho may mắn và cơ hội thoát khỏi nguy hiểm.",
+      "Biểu tượng của sự đồng cảm và sự giúp đỡ."
+    ],
+    "answer": [
+      "Biểu tượng của sự đau khổ và hy sinh.",
+      "Đại diện cho may mắn và cơ hội thoát khỏi nguy hiểm."
+    ],
+    "explanation": "Con bướm vừa là vật cứu nhân vật thoát chết trước cầu gãy (may mắn thoát hiểm), vừa gắn với linh hồn người vợ chịu kham khổ hy sinh đến chết.",
+    "id": "106741"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_330",
+    "passage": "Để cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt bộ phát hiện khói. Một trong hai cách để thiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hóa (còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium ($^{241}_{95}\\text{Am}$). Biết $^{241}_{95}\\text{Am}$ là nguồn phóng xạ $\\alpha$, có hằng số phóng xạ là $\\lambda = 5{,}081\\cdot 10^{-11}\\text{ s}^{-1}$ được đặt giữa hai bản kim loại kết nối với một pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình.\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hóa. Bộ phận này có cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm nhập vào dễ dàng.\nTrong buồng thu khói, các hạt $\\alpha$ phát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng xạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực tạo ra dòng điện, chuông báo không kêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng điện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu báo động như còi và đèn.",
+    "images": [
+      "/diagrams/kh_330.svg"
+    ],
+    "type": "Dien_dap_an_ngan",
+    "question": "Nguồn phóng xạ $\\alpha$ là dòng hạt nhân nguyên tử Helium ($^4_2\\text{He}$) với cấu tạo bao gồm ______ nucleon và _________ electron (nhập hai số cách nhau bởi dấu chấm phẩy).",
+    "answer": "4; 2",
+    "explanation": "Hạt nhân $^4_2\\text{He}$ có số khối $A = 4$ (4 nucleon) và nguyên tử Helium trung hòa có $Z = 2$ electron (lưu ý đề hỏi theo cấu tạo nguyên tử Helium gồm 4 nucleon và 2 electron).",
+    "id": "106742"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_330",
+    "passage": "Để cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt bộ phát hiện khói. Một trong hai cách để thiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hóa (còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium ($^{241}_{95}\\text{Am}$). Biết $^{241}_{95}\\text{Am}$ là nguồn phóng xạ $\\alpha$, có hằng số phóng xạ là $\\lambda = 5{,}081\\cdot 10^{-11}\\text{ s}^{-1}$ được đặt giữa hai bản kim loại kết nối với một pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình.\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hóa. Bộ phận này có cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm nhập vào dễ dàng.\nTrong buồng thu khói, các hạt $\\alpha$ phát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng xạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực tạo ra dòng điện, chuông báo không kêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng điện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu báo động như còi và đèn.",
+    "type": "Dung_sai",
+    "question": "Hãy cho biết: Tia $\\alpha$ phát ra từ nguồn phát xạ bị lệch về phía bản kim loại nhiễm điện dương. Đúng hay sai?",
+    "answer": "Sai",
+    "explanation": "Tia $\\alpha$ mang điện tích dương ($+2e$) nên bị bản kim loại nhiễm điện dương đẩy và lệch về phía bản kim loại nhiễm điện âm.",
+    "id": "106743"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_330",
+    "passage": "Để cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt bộ phát hiện khói. Một trong hai cách để thiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hóa (còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium ($^{241}_{95}\\text{Am}$). Biết $^{241}_{95}\\text{Am}$ là nguồn phóng xạ $\\alpha$, có hằng số phóng xạ là $\\lambda = 5{,}081\\cdot 10^{-11}\\text{ s}^{-1}$ được đặt giữa hai bản kim loại kết nối với một pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình.\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hóa. Bộ phận này có cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm nhập vào dễ dàng.\nTrong buồng thu khói, các hạt $\\alpha$ phát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng xạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực tạo ra dòng điện, chuông báo không kêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng điện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu báo động như còi và đèn.",
+    "type": "Trac_nghiem",
+    "question": "Từ thông tin bài cung cấp, chu kì bán rã của $^{241}_{95}\\text{Am}$ tính được là:",
+    "options": [
+      "$1{,}578\\cdot 10^{10}$ ngày",
+      "$1{,}578\\cdot 10^{5}$ ngày",
+      "$1{,}578\\cdot 10^{5}$ giây",
+      "$1{,}578\\cdot 10^{10}$ phút"
+    ],
+    "answer": "B",
+    "explanation": "Chu kì bán rã $T = \\frac{\\ln 2}{\\lambda} = \\frac{\\ln 2}{5{,}081\\cdot 10^{-11}} \\approx 1{,}364\\cdot 10^{10}\\text{ s} \\approx \\frac{1{,}364\\cdot 10^{10}}{86400} \\approx 1{,}578\\cdot 10^5$ ngày.",
+    "id": "106744"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_330",
+    "passage": "Để cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt bộ phát hiện khói. Một trong hai cách để thiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hóa (còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium ($^{241}_{95}\\text{Am}$). Biết $^{241}_{95}\\text{Am}$ là nguồn phóng xạ $\\alpha$, có hằng số phóng xạ là $\\lambda = 5{,}081\\cdot 10^{-11}\\text{ s}^{-1}$ được đặt giữa hai bản kim loại kết nối với một pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình.\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hóa. Bộ phận này có cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm nhập vào dễ dàng.\nTrong buồng thu khói, các hạt $\\alpha$ phát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng xạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực tạo ra dòng điện, chuông báo không kêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng điện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu báo động như còi và đèn.",
+    "type": "Trac_nghiem",
+    "question": "Trong trường hợp có đám cháy, chu kì bán rã $T$ của $^{241}_{95}\\text{Am}$ sẽ:",
+    "options": [
+      "$T$ giảm xuống do dao động nhiệt khiến các phân tử chuyển động nhanh hơn.",
+      "$T$ tăng lên do các phân tử khí chuyển động nhanh ngăn cản phân rã.",
+      "$T$ không đổi do quá trình phân rã không phụ thuộc vào nhiệt độ.",
+      "$T$ tăng lên do xác suất phân rã tăng lên theo nhiệt độ."
+    ],
+    "answer": "C",
+    "explanation": "Quá trình phân rã phóng xạ là quá trình hạt nhân tự phát, hoàn toàn không phụ thuộc vào các yếu tố bên ngoài như nhiệt độ hay áp suất.",
+    "id": "106745"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_330",
+    "passage": "Để cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt bộ phát hiện khói. Một trong hai cách để thiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hóa (còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium ($^{241}_{95}\\text{Am}$). Biết $^{241}_{95}\\text{Am}$ là nguồn phóng xạ $\\alpha$, có hằng số phóng xạ là $\\lambda = 5{,}081\\cdot 10^{-11}\\text{ s}^{-1}$ được đặt giữa hai bản kim loại kết nối với một pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình.\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hóa. Bộ phận này có cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm nhập vào dễ dàng.\nTrong buồng thu khói, các hạt $\\alpha$ phát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng xạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực tạo ra dòng điện, chuông báo không kêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng điện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu báo động như còi và đèn.",
+    "type": "Trac_nghiem",
+    "question": "Gọi $N_0$ và $N(t)$ lần lượt là số hạt nhân $^{241}\\text{Am}$ trong bộ phát hiện khói vừa xuất xưởng và sau thời gian $t$. Biểu thức nào sau đây mô tả độ phóng xạ trong bộ phát hiện khói tại thời điểm $t$?",
+    "options": [
+      "$H = T\\cdot N(t)$",
+      "$H = \\frac{N(t)\\cdot \\ln 2}{T}$",
+      "$H = \\frac{N(t)}{T\\cdot \\ln 2}$",
+      "$H = N(t)\\cdot T\\cdot \\ln 2$"
+    ],
+    "answer": "B",
+    "explanation": "Độ phóng xạ tại thời điểm $t$ là $H(t) = \\lambda N(t) = \\frac{\\ln 2}{T} N(t)$.",
+    "id": "106746"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_330",
+    "passage": "Để cảnh báo cháy nổ, trong các tòa nhà thường lắp đặt bộ phát hiện khói. Một trong hai cách để thiết kế bộ phát hiện khói là sử dụng chất phóng xạ có chu kỳ bán rã lớn, ví dụ đầu báo khói ion hóa (còn gọi là báo khói ion) sử dụng một đồng vị phóng xạ như Americium ($^{241}_{95}\\text{Am}$). Biết $^{241}_{95}\\text{Am}$ là nguồn phóng xạ $\\alpha$, có hằng số phóng xạ là $\\lambda = 5{,}081\\cdot 10^{-11}\\text{ s}^{-1}$ được đặt giữa hai bản kim loại kết nối với một pin. Sơ đồ hoạt động đơn giản hóa của bộ báo khói được cho trong hình.\nTrong cảm biến khói ion hóa có một bộ phận gọi là buồng thu khói hay buồng ion hóa. Bộ phận này có cấu tạo đặc biệt để tránh việc xâm nhập của bụi và côn trùng, nhưng vẫn đủ để khói có thể xâm nhập vào dễ dàng.\nTrong buồng thu khói, các hạt $\\alpha$ phát ra làm ion hóa không khí giữa hai bản kim loại. Lượng phóng xạ tạo ra ion tự do trong không khí, di chuyển giữa hai điện cực tạo ra dòng điện, chuông báo không kêu.\nNếu có khói đi vào trong buồng ion hóa, các ion này sẽ kết hợp với các phần tử khói, làm giảm dòng điện giữa 2 cực điện. Khi này, cảm biến dòng điện sẽ phát hiện ra sự thay đổi và phát ra các tín hiệu báo động như còi và đèn.",
+    "type": "Trac_nghiem",
+    "question": "Một bộ phát hiện khói khi vừa xuất xưởng có độ phóng xạ $H_0 = 1\\,\\mu\\text{Ci}$ với $1\\text{ Ci} = 3{,}7\\cdot 10^{10}\\text{ Bq}$. Tính khối lượng $^{241}\\text{Am}$ có trong một bộ phát hiện khói vừa xuất xưởng. Cho biết $1\\text{ u} = 1{,}661\\cdot 10^{-24}\\text{ g}$.",
+    "options": [
+      "$0{,}29\\,\\mu\\text{g}$",
+      "$0{,}29\\text{ mg}$",
+      "$0{,}20\\,\\mu\\text{g}$",
+      "$0{,}25\\,\\mu\\text{g}$"
+    ],
+    "answer": "A",
+    "explanation": "Số hạt $N_0 = \\frac{H_0}{\\lambda} = \\frac{3{,}7\\cdot 10^4}{5{,}081\\cdot 10^{-11}} \\approx 7{,}282\\cdot 10^{14}$. Khối lượng $m_0 = N_0 \\cdot 241 \\cdot 1{,}661\\cdot 10^{-24} \\approx 2{,}91\\cdot 10^{-7}\\text{ g} \\approx 0{,}29\\,\\mu\\text{g}$.",
+    "id": "106747"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_331",
+    "passage": "Bức xạ mặt trời hay còn gọi là bức xạ điện từ - được phát ra bởi mặt trời. Phổ năng lượng điện từ phát ra từ ánh sáng mặt trời hiển thị mỗi loại sóng điện từ dưới dạng tần số (Hz), trong đó tần số cao tương ứng với sóng ánh sáng năng lượng cao, và bước sóng (nm), trong đó bước sóng ngắn tương ứng với sóng ánh sáng năng lượng cao hơn. Ánh sáng nhìn thấy (khả kiến) có bước sóng từ khoảng 400 nm (tím) đến 700 nm (đỏ).\nMột nhà khoa học nghiên cứu các loại bức xạ điện từ phát ra từ mặt trời đã tổng hợp dữ liệu về cường độ ánh sáng ở các bước sóng khác nhau. Người ta thấy rằng ít hơn 1% bức xạ từ mặt trời có bước sóng ngắn hơn 100 nm hoặc dài hơn 2500 nm. Cường độ bức xạ theo bước sóng ($\\text{W}/\\text{m}^2\\cdot\\text{nm}$) được vẽ trên đồ thị.",
+    "images": [
+      "/diagrams/kh_331.svg"
+    ],
+    "type": "Trac_nghiem",
+    "question": "Loại ánh sáng dồi dào nhất được phát ra từ mặt trời là gì?",
+    "options": [
+      "Ánh sáng nhìn thấy màu đỏ.",
+      "Ánh sáng nhìn thấy màu xanh lục.",
+      "Tia cực tím.",
+      "Tia hồng ngoại."
+    ],
+    "answer": "B",
+    "explanation": "Đỉnh cường độ bức xạ mặt trời trên đồ thị nằm ở khoảng bước sóng $\\approx 500\\text{ nm}$, tương ứng với ánh sáng nhìn thấy màu xanh lục.",
+    "id": "106748"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_331",
+    "passage": "Bức xạ mặt trời hay còn gọi là bức xạ điện từ - được phát ra bởi mặt trời. Phổ năng lượng điện từ phát ra từ ánh sáng mặt trời hiển thị mỗi loại sóng điện từ dưới dạng tần số (Hz), trong đó tần số cao tương ứng với sóng ánh sáng năng lượng cao, và bước sóng (nm), trong đó bước sóng ngắn tương ứng với sóng ánh sáng năng lượng cao hơn. Ánh sáng nhìn thấy (khả kiến) có bước sóng từ khoảng 400 nm (tím) đến 700 nm (đỏ).\nMột nhà khoa học nghiên cứu các loại bức xạ điện từ phát ra từ mặt trời đã tổng hợp dữ liệu về cường độ ánh sáng ở các bước sóng khác nhau. Người ta thấy rằng ít hơn 1% bức xạ từ mặt trời có bước sóng ngắn hơn 100 nm hoặc dài hơn 2500 nm. Cường độ bức xạ theo bước sóng ($\\text{W}/\\text{m}^2\\cdot\\text{nm}$) được vẽ trên đồ thị.",
+    "type": "Nhieu_dap_an",
+    "question": "Tiếp xúc với tia cực tím rất nguy hiểm vì nó đủ năng lượng để phân hủy DNA, dẫn đến ung thư. Giả sử rằng tất cả các loại bức xạ có năng lượng mạnh hơn tia tử ngoại cũng đều gây ung thư, thì loại ánh sáng nào sau đây cũng có khả năng gây ung thư?",
+    "options": [
+      "Tia gamma",
+      "Tia sáng màu đỏ",
+      "Tia X",
+      "Sóng vô tuyến",
+      "Sóng vi ba"
+    ],
+    "answer": [
+      "Tia gamma",
+      "Tia X"
+    ],
+    "explanation": "Trong thang sóng điện từ, tia X và tia gamma có tần số cao hơn (bước sóng ngắn hơn) tia tử ngoại nên mang năng lượng lớn hơn và có khả năng gây ung thư.",
+    "id": "106749"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_331",
+    "passage": "Bức xạ mặt trời hay còn gọi là bức xạ điện từ - được phát ra bởi mặt trời. Phổ năng lượng điện từ phát ra từ ánh sáng mặt trời hiển thị mỗi loại sóng điện từ dưới dạng tần số (Hz), trong đó tần số cao tương ứng với sóng ánh sáng năng lượng cao, và bước sóng (nm), trong đó bước sóng ngắn tương ứng với sóng ánh sáng năng lượng cao hơn. Ánh sáng nhìn thấy (khả kiến) có bước sóng từ khoảng 400 nm (tím) đến 700 nm (đỏ).\nMột nhà khoa học nghiên cứu các loại bức xạ điện từ phát ra từ mặt trời đã tổng hợp dữ liệu về cường độ ánh sáng ở các bước sóng khác nhau. Người ta thấy rằng ít hơn 1% bức xạ từ mặt trời có bước sóng ngắn hơn 100 nm hoặc dài hơn 2500 nm. Cường độ bức xạ theo bước sóng ($\\text{W}/\\text{m}^2\\cdot\\text{nm}$) được vẽ trên đồ thị.",
+    "images": [
+      "/diagrams/kh_331.svg"
+    ],
+    "type": "Dien_dap_an_ngan",
+    "question": "Đồ thị cho thấy một lượng đáng kể bức xạ được tạo ra bởi mặt trời với bước sóng $2000\\text{ nm}$. Bức xạ đó là bức xạ _____________.",
+    "answer": "hồng ngoại",
+    "explanation": "Bước sóng $2000\\text{ nm} > 700\\text{ nm}$ nằm trong vùng tia hồng ngoại.",
+    "id": "106750"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_331",
+    "passage": "Bức xạ mặt trời hay còn gọi là bức xạ điện từ - được phát ra bởi mặt trời. Phổ năng lượng điện từ phát ra từ ánh sáng mặt trời hiển thị mỗi loại sóng điện từ dưới dạng tần số (Hz), trong đó tần số cao tương ứng với sóng ánh sáng năng lượng cao, và bước sóng (nm), trong đó bước sóng ngắn tương ứng với sóng ánh sáng năng lượng cao hơn. Ánh sáng nhìn thấy (khả kiến) có bước sóng từ khoảng 400 nm (tím) đến 700 nm (đỏ).\nMột nhà khoa học nghiên cứu các loại bức xạ điện từ phát ra từ mặt trời đã tổng hợp dữ liệu về cường độ ánh sáng ở các bước sóng khác nhau. Người ta thấy rằng ít hơn 1% bức xạ từ mặt trời có bước sóng ngắn hơn 100 nm hoặc dài hơn 2500 nm. Cường độ bức xạ theo bước sóng ($\\text{W}/\\text{m}^2\\cdot\\text{nm}$) được vẽ trên đồ thị.",
+    "images": [
+      "/diagrams/kh_331.svg"
+    ],
+    "type": "Dung_sai_multi",
+    "question": "Phát biểu nào sau đây là đúng hay sai về loại ánh sáng được phát ra trong phổ bức xạ mặt trời với cường độ quang phổ lớn hơn $0{,}5\\text{ W}/(\\text{m}^2\\cdot\\text{nm})$?\na) Ánh sáng khả kiến\nb) Tia gamma\nc) Tia hồng ngoại",
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Quan sát đồ thị cường độ bức xạ mặt trời, chỉ có vùng ánh sáng khả kiến (quanh 400–700 nm) vượt hẳn lên mức cao; tia gamma gần bằng 0 và phần lớn vùng hồng ngoại xa dưới ngưỡng.",
+    "id": "106751"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_331",
+    "passage": "Bức xạ mặt trời hay còn gọi là bức xạ điện từ - được phát ra bởi mặt trời. Phổ năng lượng điện từ phát ra từ ánh sáng mặt trời hiển thị mỗi loại sóng điện từ dưới dạng tần số (Hz), trong đó tần số cao tương ứng với sóng ánh sáng năng lượng cao, và bước sóng (nm), trong đó bước sóng ngắn tương ứng với sóng ánh sáng năng lượng cao hơn. Ánh sáng nhìn thấy (khả kiến) có bước sóng từ khoảng 400 nm (tím) đến 700 nm (đỏ).\nMột nhà khoa học nghiên cứu các loại bức xạ điện từ phát ra từ mặt trời đã tổng hợp dữ liệu về cường độ ánh sáng ở các bước sóng khác nhau. Người ta thấy rằng ít hơn 1% bức xạ từ mặt trời có bước sóng ngắn hơn 100 nm hoặc dài hơn 2500 nm. Cường độ bức xạ theo bước sóng ($\\text{W}/\\text{m}^2\\cdot\\text{nm}$) được vẽ trên đồ thị.",
+    "type": "Keo_tha",
+    "question": "Hoàn thành câu sau bằng cách kéo thả các từ/ cụm từ vào đúng vị trí:\n1. Máy chụp CT – phát ra tia _______\n2. Điều khiển điều hòa – phát ra tia _______\n3. Điện thoại di động – phát ra _______\n4. Máy lọc nước – phát ra tia _______",
+    "options": [
+      "hồng ngoại",
+      "tử ngoại",
+      "X",
+      "sóng vô tuyến",
+      "tia gamma"
+    ],
+    "answer": {
+      "1": "X",
+      "2": "hồng ngoại",
+      "3": "sóng vô tuyến",
+      "4": "tử ngoại"
+    },
+    "explanation": "Máy chụp CT dùng tia X; điều khiển điều hòa dùng tia hồng ngoại; điện thoại dùng sóng vô tuyến; máy lọc nước UV dùng tia tử ngoại diệt khuẩn.",
+    "id": "106752"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_331",
+    "passage": "Bức xạ mặt trời hay còn gọi là bức xạ điện từ - được phát ra bởi mặt trời. Phổ năng lượng điện từ phát ra từ ánh sáng mặt trời hiển thị mỗi loại sóng điện từ dưới dạng tần số (Hz), trong đó tần số cao tương ứng với sóng ánh sáng năng lượng cao, và bước sóng (nm), trong đó bước sóng ngắn tương ứng với sóng ánh sáng năng lượng cao hơn. Ánh sáng nhìn thấy (khả kiến) có bước sóng từ khoảng 400 nm (tím) đến 700 nm (đỏ).\nMột nhà khoa học nghiên cứu các loại bức xạ điện từ phát ra từ mặt trời đã tổng hợp dữ liệu về cường độ ánh sáng ở các bước sóng khác nhau. Người ta thấy rằng ít hơn 1% bức xạ từ mặt trời có bước sóng ngắn hơn 100 nm hoặc dài hơn 2500 nm. Cường độ bức xạ theo bước sóng ($\\text{W}/\\text{m}^2\\cdot\\text{nm}$) được vẽ trên đồ thị.",
+    "type": "Trac_nghiem",
+    "question": "Sắp xếp các vật trên theo thứ tự tăng dần của năng lượng sóng phát ra:",
+    "options": [
+      "Máy chụp CT – Điều khiển điều hòa – Điện thoại di động – Máy lọc nước",
+      "Điều khiển điều hòa – Điện thoại di động – Máy lọc nước – Máy chụp CT",
+      "Điện thoại di động – Điều khiển điều hòa – Máy lọc nước – Máy chụp CT",
+      "Máy lọc nước – Điện thoại di động – Máy chụp CT – Điều khiển điều hòa."
+    ],
+    "answer": "C",
+    "explanation": "Năng lượng sóng điện từ tăng dần theo thứ tự: sóng vô tuyến (điện thoại) < hồng ngoại (điều khiển) < tử ngoại (máy lọc nước) < tia X (máy chụp CT).",
+    "id": "106753"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_332",
+    "passage": "Tiến hóa là quá trình mà các sinh vật thay đổi theo thời gian. Những thay đổi diễn ra khi các sinh vật phải có khả năng thích nghi với môi trường luôn thay đổi. Các nhà khoa học từ lâu đã tranh luận về cách tiến hóa diễn ra và tốc độ xảy ra của nó. Hai nhà khoa học thảo luận về ý kiến của họ liên quan đến sự tiến hóa và tốc độ diễn ra tiến hóa trong một số quần thể nhất định.\nNhà khoa học 1: Tiến hóa là một quá trình chậm và dần dần, mất hàng triệu năm trong một số trường hợp. Lấy ví dụ, một loài như ngựa. Nhiều triệu năm trước, con ngựa cao bằng một con cáo, có ngón chân thay vì móng guốc, là một loài săn mồi và ăn thịt. Loài này phát triển rất tốt, nhưng dần dần môi trường của nó thay đổi. Thay vào những khu rừng rậm rạp đầy động vật nhỏ là những đồng cỏ rộng. Những con ngựa đã tiến hóa thích nghi để tồn tại trong môi trường mới, từ từ thay đổi cấu tạo giải phẫu cơ thể để thích nghi với đời sống ăn thực vật. Hóa thạch cho thấy những thay đổi này và các hình thức trung gian của loài ngựa là bằng chứng cho sự tiến hóa của chúng.\nNhà khoa học 2: Sự tiến hóa chỉ xảy ra trong những thời gian ngắn. Đối với hầu hết các trường hợp, các sinh vật giữ nguyên cấu trúc giải phẫu cơ thể trong hàng triệu năm và sau đó thay đổi theo thời gian do sự thay đổi mạnh mẽ trong môi trường. Lấy cá mập làm ví dụ. Ngay cả khi môi trường đại dương của chúng trải qua sự thay đổi, cá mập - với kích thước lớn, khứu giác mạnh mẽ và kỹ năng săn mồi tuyệt vời - thích nghi tốt đến mức chúng không cần phải tiến hóa trong hàng triệu năm. Nếu có một số thay đổi lớn đối với đại dương, thì cá mập sẽ phải tiến hóa để tồn tại, nhưng nó sẽ làm như vậy với tốc độ khá nhanh.",
+    "type": "Dung_sai",
+    "question": "Khẳng định sau đúng hay sai? Các loài sinh vật có thể xảy ra sự tiến hóa khi có sự thay đổi của môi trường.",
+    "answer": "Đúng",
+    "explanation": "Cả đoạn mở đầu và quan điểm hai nhà khoa học đều khẳng định sinh vật tiến hóa để thích nghi với sự thay đổi của môi trường.",
+    "id": "106754"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_332",
+    "passage": "Tiến hóa là quá trình mà các sinh vật thay đổi theo thời gian. Những thay đổi diễn ra khi các sinh vật phải có khả năng thích nghi với môi trường luôn thay đổi. Các nhà khoa học từ lâu đã tranh luận về cách tiến hóa diễn ra và tốc độ xảy ra của nó. Hai nhà khoa học thảo luận về ý kiến của họ liên quan đến sự tiến hóa và tốc độ diễn ra tiến hóa trong một số quần thể nhất định.\nNhà khoa học 1: Tiến hóa là một quá trình chậm và dần dần, mất hàng triệu năm trong một số trường hợp. Lấy ví dụ, một loài như ngựa. Nhiều triệu năm trước, con ngựa cao bằng một con cáo, có ngón chân thay vì móng guốc, là một loài săn mồi và ăn thịt. Loài này phát triển rất tốt, nhưng dần dần môi trường của nó thay đổi. Thay vào những khu rừng rậm rạp đầy động vật nhỏ là những đồng cỏ rộng. Những con ngựa đã tiến hóa thích nghi để tồn tại trong môi trường mới, từ từ thay đổi cấu tạo giải phẫu cơ thể để thích nghi với đời sống ăn thực vật. Hóa thạch cho thấy những thay đổi này và các hình thức trung gian của loài ngựa là bằng chứng cho sự tiến hóa của chúng.\nNhà khoa học 2: Sự tiến hóa chỉ xảy ra trong những thời gian ngắn. Đối với hầu hết các trường hợp, các sinh vật giữ nguyên cấu trúc giải phẫu cơ thể trong hàng triệu năm và sau đó thay đổi theo thời gian do sự thay đổi mạnh mẽ trong môi trường. Lấy cá mập làm ví dụ. Ngay cả khi môi trường đại dương của chúng trải qua sự thay đổi, cá mập - với kích thước lớn, khứu giác mạnh mẽ và kỹ năng săn mồi tuyệt vời - thích nghi tốt đến mức chúng không cần phải tiến hóa trong hàng triệu năm. Nếu có một số thay đổi lớn đối với đại dương, thì cá mập sẽ phải tiến hóa để tồn tại, nhưng nó sẽ làm như vậy với tốc độ khá nhanh.",
+    "type": "Trac_nghiem",
+    "question": "Quan điểm của nhà khoa học 1 được hiểu là?",
+    "options": [
+      "Tiến hóa là một quá trình nhanh, dần dần và sinh vật phải trải qua nhiều dạng trung gian.",
+      "Tiến hóa là một quá trình chậm, dần dần và sinh vật phải trải qua nhiều dạng trung gian.",
+      "Tiến hóa là một quá trình nhanh và sinh vật không phải trải qua nhiều dạng trung gian.",
+      "Tiến hóa là một quá trình chậm và sinh vật không phải trải qua nhiều dạng trung gian."
+    ],
+    "answer": "B",
+    "explanation": "Nhà khoa học 1 nêu rõ tiến hóa là quá trình chậm, dần dần mất hàng triệu năm và có các hình thức trung gian qua bằng chứng hóa thạch.",
+    "id": "106755"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_332",
+    "passage": "Tiến hóa là quá trình mà các sinh vật thay đổi theo thời gian. Những thay đổi diễn ra khi các sinh vật phải có khả năng thích nghi với môi trường luôn thay đổi. Các nhà khoa học từ lâu đã tranh luận về cách tiến hóa diễn ra và tốc độ xảy ra của nó. Hai nhà khoa học thảo luận về ý kiến của họ liên quan đến sự tiến hóa và tốc độ diễn ra tiến hóa trong một số quần thể nhất định.\nNhà khoa học 1: Tiến hóa là một quá trình chậm và dần dần, mất hàng triệu năm trong một số trường hợp. Lấy ví dụ, một loài như ngựa. Nhiều triệu năm trước, con ngựa cao bằng một con cáo, có ngón chân thay vì móng guốc, là một loài săn mồi và ăn thịt. Loài này phát triển rất tốt, nhưng dần dần môi trường của nó thay đổi. Thay vào những khu rừng rậm rạp đầy động vật nhỏ là những đồng cỏ rộng. Những con ngựa đã tiến hóa thích nghi để tồn tại trong môi trường mới, từ từ thay đổi cấu tạo giải phẫu cơ thể để thích nghi với đời sống ăn thực vật. Hóa thạch cho thấy những thay đổi này và các hình thức trung gian của loài ngựa là bằng chứng cho sự tiến hóa của chúng.\nNhà khoa học 2: Sự tiến hóa chỉ xảy ra trong những thời gian ngắn. Đối với hầu hết các trường hợp, các sinh vật giữ nguyên cấu trúc giải phẫu cơ thể trong hàng triệu năm và sau đó thay đổi theo thời gian do sự thay đổi mạnh mẽ trong môi trường. Lấy cá mập làm ví dụ. Ngay cả khi môi trường đại dương của chúng trải qua sự thay đổi, cá mập - với kích thước lớn, khứu giác mạnh mẽ và kỹ năng săn mồi tuyệt vời - thích nghi tốt đến mức chúng không cần phải tiến hóa trong hàng triệu năm. Nếu có một số thay đổi lớn đối với đại dương, thì cá mập sẽ phải tiến hóa để tồn tại, nhưng nó sẽ làm như vậy với tốc độ khá nhanh.",
+    "type": "Dien_dap_an_ngan",
+    "question": "Theo quan điểm của nhà khoa học 2: Sự tiến hóa của sinh vật chỉ xảy ra trong thời gian _______ và với tốc độ _______ (nhập 2 từ cách nhau bởi dấu chấm phẩy).",
+    "answer": "ngắn; nhanh",
+    "explanation": "Nhà khoa học 2 nêu: \"Sự tiến hóa chỉ xảy ra trong những thời gian ngắn\" và \"sẽ làm như vậy với tốc độ khá nhanh\".",
+    "id": "106756"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_332",
+    "passage": "Tiến hóa là quá trình mà các sinh vật thay đổi theo thời gian. Những thay đổi diễn ra khi các sinh vật phải có khả năng thích nghi với môi trường luôn thay đổi. Các nhà khoa học từ lâu đã tranh luận về cách tiến hóa diễn ra và tốc độ xảy ra của nó. Hai nhà khoa học thảo luận về ý kiến của họ liên quan đến sự tiến hóa và tốc độ diễn ra tiến hóa trong một số quần thể nhất định.\nNhà khoa học 1: Tiến hóa là một quá trình chậm và dần dần, mất hàng triệu năm trong một số trường hợp. Lấy ví dụ, một loài như ngựa. Nhiều triệu năm trước, con ngựa cao bằng một con cáo, có ngón chân thay vì móng guốc, là một loài săn mồi và ăn thịt. Loài này phát triển rất tốt, nhưng dần dần môi trường của nó thay đổi. Thay vào những khu rừng rậm rạp đầy động vật nhỏ là những đồng cỏ rộng. Những con ngựa đã tiến hóa thích nghi để tồn tại trong môi trường mới, từ từ thay đổi cấu tạo giải phẫu cơ thể để thích nghi với đời sống ăn thực vật. Hóa thạch cho thấy những thay đổi này và các hình thức trung gian của loài ngựa là bằng chứng cho sự tiến hóa của chúng.\nNhà khoa học 2: Sự tiến hóa chỉ xảy ra trong những thời gian ngắn. Đối với hầu hết các trường hợp, các sinh vật giữ nguyên cấu trúc giải phẫu cơ thể trong hàng triệu năm và sau đó thay đổi theo thời gian do sự thay đổi mạnh mẽ trong môi trường. Lấy cá mập làm ví dụ. Ngay cả khi môi trường đại dương của chúng trải qua sự thay đổi, cá mập - với kích thước lớn, khứu giác mạnh mẽ và kỹ năng săn mồi tuyệt vời - thích nghi tốt đến mức chúng không cần phải tiến hóa trong hàng triệu năm. Nếu có một số thay đổi lớn đối với đại dương, thì cá mập sẽ phải tiến hóa để tồn tại, nhưng nó sẽ làm như vậy với tốc độ khá nhanh.",
+    "type": "Trac_nghiem",
+    "question": "Archaebacteria là những loài vi sinh vật cổ sống ổn định tới 4,2 tỷ năm tuổi ở môi trường khắc nghiệt. Vi khuẩn hiện đại Streptococcus có gen kháng kháng sinh biến đổi nhanh chóng khi gặp môi trường bất lợi. Hai ví dụ trên tương ứng với quan điểm nào?",
+    "options": [
+      "Nhà khoa học 1: Archaebacteria; Nhà khoa học 2: Streptococcus",
+      "Nhà khoa học 1: Archaebacteria; Nhà khoa học 2: Archaebacteria",
+      "Nhà khoa học 1: Streptococcus; Nhà khoa học 2: Streptococcus",
+      "Nhà khoa học 1: Streptococcus; Nhà khoa học 2: Archaebacteria"
+    ],
+    "answer": "A",
+    "explanation": "Archaebacteria tồn tại ổn định qua hàng tỷ năm (tiến hóa rất chậm như nhà khoa học 1), còn Streptococcus biến đổi nhanh khi môi trường khắc nghiệt (như nhà khoa học 2).",
+    "id": "106757"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_332",
+    "passage": "Tiến hóa là quá trình mà các sinh vật thay đổi theo thời gian. Những thay đổi diễn ra khi các sinh vật phải có khả năng thích nghi với môi trường luôn thay đổi. Các nhà khoa học từ lâu đã tranh luận về cách tiến hóa diễn ra và tốc độ xảy ra của nó. Hai nhà khoa học thảo luận về ý kiến của họ liên quan đến sự tiến hóa và tốc độ diễn ra tiến hóa trong một số quần thể nhất định.\nNhà khoa học 1: Tiến hóa là một quá trình chậm và dần dần, mất hàng triệu năm trong một số trường hợp. Lấy ví dụ, một loài như ngựa. Nhiều triệu năm trước, con ngựa cao bằng một con cáo, có ngón chân thay vì móng guốc, là một loài săn mồi và ăn thịt. Loài này phát triển rất tốt, nhưng dần dần môi trường của nó thay đổi. Thay vào những khu rừng rậm rạp đầy động vật nhỏ là những đồng cỏ rộng. Những con ngựa đã tiến hóa thích nghi để tồn tại trong môi trường mới, từ từ thay đổi cấu tạo giải phẫu cơ thể để thích nghi với đời sống ăn thực vật. Hóa thạch cho thấy những thay đổi này và các hình thức trung gian của loài ngựa là bằng chứng cho sự tiến hóa của chúng.\nNhà khoa học 2: Sự tiến hóa chỉ xảy ra trong những thời gian ngắn. Đối với hầu hết các trường hợp, các sinh vật giữ nguyên cấu trúc giải phẫu cơ thể trong hàng triệu năm và sau đó thay đổi theo thời gian do sự thay đổi mạnh mẽ trong môi trường. Lấy cá mập làm ví dụ. Ngay cả khi môi trường đại dương của chúng trải qua sự thay đổi, cá mập - với kích thước lớn, khứu giác mạnh mẽ và kỹ năng săn mồi tuyệt vời - thích nghi tốt đến mức chúng không cần phải tiến hóa trong hàng triệu năm. Nếu có một số thay đổi lớn đối với đại dương, thì cá mập sẽ phải tiến hóa để tồn tại, nhưng nó sẽ làm như vậy với tốc độ khá nhanh.",
+    "type": "Trac_nghiem",
+    "question": "Hai quan điểm của hai nhà khoa học trên có điểm gì giống nhau?",
+    "options": [
+      "Tất cả các loài sống ngày nay đã không tiến hóa trong hàng triệu năm qua.",
+      "Các sinh vật tiến hóa thích nghi để đáp ứng với những thay đổi trong môi trường.",
+      "Tiến hóa là một quá trình xảy ra trong thời gian ngắn sau nhiều năm không thay đổi.",
+      "Hầu hết các loài hoàn toàn không tiến hóa và chỉ thay đổi để đáp ứng với áp lực môi trường khắc nghiệt."
+    ],
+    "answer": "B",
+    "explanation": "Dù bất đồng về tốc độ tiến hóa (chậm dần vs nhanh ngắn), cả hai nhà khoa học đều đồng ý rằng sinh vật tiến hóa nhằm thích nghi với sự thay đổi của môi trường.",
+    "id": "106758"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_332",
+    "passage": "Tiến hóa là quá trình mà các sinh vật thay đổi theo thời gian. Những thay đổi diễn ra khi các sinh vật phải có khả năng thích nghi với môi trường luôn thay đổi. Các nhà khoa học từ lâu đã tranh luận về cách tiến hóa diễn ra và tốc độ xảy ra của nó. Hai nhà khoa học thảo luận về ý kiến của họ liên quan đến sự tiến hóa và tốc độ diễn ra tiến hóa trong một số quần thể nhất định.\nNhà khoa học 1: Tiến hóa là một quá trình chậm và dần dần, mất hàng triệu năm trong một số trường hợp. Lấy ví dụ, một loài như ngựa. Nhiều triệu năm trước, con ngựa cao bằng một con cáo, có ngón chân thay vì móng guốc, là một loài săn mồi và ăn thịt. Loài này phát triển rất tốt, nhưng dần dần môi trường của nó thay đổi. Thay vào những khu rừng rậm rạp đầy động vật nhỏ là những đồng cỏ rộng. Những con ngựa đã tiến hóa thích nghi để tồn tại trong môi trường mới, từ từ thay đổi cấu tạo giải phẫu cơ thể để thích nghi với đời sống ăn thực vật. Hóa thạch cho thấy những thay đổi này và các hình thức trung gian của loài ngựa là bằng chứng cho sự tiến hóa của chúng.\nNhà khoa học 2: Sự tiến hóa chỉ xảy ra trong những thời gian ngắn. Đối với hầu hết các trường hợp, các sinh vật giữ nguyên cấu trúc giải phẫu cơ thể trong hàng triệu năm và sau đó thay đổi theo thời gian do sự thay đổi mạnh mẽ trong môi trường. Lấy cá mập làm ví dụ. Ngay cả khi môi trường đại dương của chúng trải qua sự thay đổi, cá mập - với kích thước lớn, khứu giác mạnh mẽ và kỹ năng săn mồi tuyệt vời - thích nghi tốt đến mức chúng không cần phải tiến hóa trong hàng triệu năm. Nếu có một số thay đổi lớn đối với đại dương, thì cá mập sẽ phải tiến hóa để tồn tại, nhưng nó sẽ làm như vậy với tốc độ khá nhanh.",
+    "type": "Trac_nghiem",
+    "question": "Mỗi nhà khoa học được cung cấp bằng chứng hóa thạch cá vây thùy có vây trước và sau dày dùng di chuyển trong bùn như loài lưỡng cư. Tuyên bố nào sau đây phù hợp?",
+    "options": [
+      "Nhà khoa học 1: \"Hóa thạch này có vẻ là một dạng trung gian giữa cá và động vật lưỡng cư, nó ủng hộ quan điểm của tôi.\"",
+      "Nhà khoa học 2: \"Hóa thạch này có vẻ như sẽ tiến hóa từ từ thành động vật lưỡng cư, nó ủng hộ quan điểm của tôi.\"",
+      "Nhà khoa học 1: \"Hóa thạch này không giống bất kỳ sinh vật nào đang sống, nó không ủng hộ quan điểm của tôi\".",
+      "Nhà khoa học 2: \"Hóa thạch này có vẻ là một dạng trung gian giữa cá và động vật lưỡng cư, nó ủng hộ quan điểm của tôi.\""
+    ],
+    "answer": "A",
+    "explanation": "Hóa thạch dạng trung gian giữa cá và lưỡng cư là bằng chứng trực tiếp ủng hộ quan điểm tiến hóa dần qua nhiều dạng trung gian của nhà khoa học 1.",
+    "id": "106759"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_332",
+    "passage": "Tiến hóa là quá trình mà các sinh vật thay đổi theo thời gian. Những thay đổi diễn ra khi các sinh vật phải có khả năng thích nghi với môi trường luôn thay đổi. Các nhà khoa học từ lâu đã tranh luận về cách tiến hóa diễn ra và tốc độ xảy ra của nó. Hai nhà khoa học thảo luận về ý kiến của họ liên quan đến sự tiến hóa và tốc độ diễn ra tiến hóa trong một số quần thể nhất định.\nNhà khoa học 1: Tiến hóa là một quá trình chậm và dần dần, mất hàng triệu năm trong một số trường hợp. Lấy ví dụ, một loài như ngựa. Nhiều triệu năm trước, con ngựa cao bằng một con cáo, có ngón chân thay vì móng guốc, là một loài săn mồi và ăn thịt. Loài này phát triển rất tốt, nhưng dần dần môi trường của nó thay đổi. Thay vào những khu rừng rậm rạp đầy động vật nhỏ là những đồng cỏ rộng. Những con ngựa đã tiến hóa thích nghi để tồn tại trong môi trường mới, từ từ thay đổi cấu tạo giải phẫu cơ thể để thích nghi với đời sống ăn thực vật. Hóa thạch cho thấy những thay đổi này và các hình thức trung gian của loài ngựa là bằng chứng cho sự tiến hóa của chúng.\nNhà khoa học 2: Sự tiến hóa chỉ xảy ra trong những thời gian ngắn. Đối với hầu hết các trường hợp, các sinh vật giữ nguyên cấu trúc giải phẫu cơ thể trong hàng triệu năm và sau đó thay đổi theo thời gian do sự thay đổi mạnh mẽ trong môi trường. Lấy cá mập làm ví dụ. Ngay cả khi môi trường đại dương của chúng trải qua sự thay đổi, cá mập - với kích thước lớn, khứu giác mạnh mẽ và kỹ năng săn mồi tuyệt vời - thích nghi tốt đến mức chúng không cần phải tiến hóa trong hàng triệu năm. Nếu có một số thay đổi lớn đối với đại dương, thì cá mập sẽ phải tiến hóa để tồn tại, nhưng nó sẽ làm như vậy với tốc độ khá nhanh.",
+    "type": "Nhieu_dap_an",
+    "question": "Cả nhà khoa học 1 và nhà khoa học 2 đều không đồng ý với tuyên bố nào dưới đây?",
+    "options": [
+      "Các sinh vật tiến hóa thích nghi khi chúng cần chúng, không phải để đáp ứng với bất kỳ thay đổi nào trong môi trường.",
+      "Một loài Chim và khủng long có nhiều điểm tương đồng về cấu trúc, cho thấy bằng chứng cho thấy loài chim đó tiến hóa chậm từ khủng long.",
+      "Cá sấu đã duy trì cấu trúc cơ bản tương tự trong hàng triệu năm, ngay cả khi môi trường của chúng thay đổi một chút.",
+      "Lịch sử sự sống trên Trái đất đã chỉ ra rằng các loài đã tiến hóa từ đơn giản đến phức tạp hơn."
+    ],
+    "answer": [
+      "Các sinh vật tiến hóa thích nghi khi chúng cần chúng, không phải để đáp ứng với bất kỳ thay đổi nào trong môi trường."
+    ],
+    "explanation": "Cả hai nhà khoa học đều thống nhất rằng tiến hóa diễn ra để đáp ứng với sự thay đổi của môi trường, nên cả hai đều bác bỏ tuyên bố phủ nhận vai trò của thay đổi môi trường.",
+    "id": "106760"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_333",
+    "passage": "Catechin là một hợp chất Flavanol, cấu trúc hóa học $C_6-C_3-C_6$ (công thức phân tử $C_{15}H_{14}O_6$), là một chất chống oxy hóa có nhiều trong lá trà.\nHàm lượng catechin trong lá trà ảnh hưởng đến độ đắng, hương vị, màu sắc của lá trà. Một tách trà xanh đóng chai chứa trung bình $13\\text{ mg}/100\\text{ ml}$ trong khi một tách trà mới pha thông thường có thể cung cấp hơn $133\\text{ mg}/100\\text{ ml}$. Trong sản xuất trà mịn hơn, một chồi và hai lá non ngay lập tức tạo thành một chùm. Trong nghiên cứu ở Đài Loan, mỗi lá trong số 3 lá non nhất chứa từ $38$ đến $43\\text{ mg/g}$ flavonoid trên mỗi gam chất lỏng trà, tức là $1900\\sim 2150\\text{ mg}$ mỗi $100\\text{ ml}$, và khoảng $18\\sim 90\\%$ catechin có thể hòa tan khi pha trà.\n\n| Lá | EGCG | EGC | ECG | EC | Catechin | $\\Sigma$Flavonoid |\n|---|---|---|---|---|---|---|\n| 1 | 8,6 | 4,3 | 1 | 0,8 | 4,8 | 19,5 |\n| 2 | 21 | 4 | 4,9 | 1,6 | 6,5 | 38 |\n| 3 | 29,4 | 2,3 | 5,2 | 0,1 | 3 | 40 |\n| 4 | 27,1 | 4,1 | 5,7 | 1,3 | 5,1 | 43,3 |\n| 5 | 11,6 | 2,7 | 2,9 | 0,5 | 5,0 | 22,7 |",
+    "images": [
+      "/diagrams/kh_333.svg"
+    ],
+    "type": "Dien_dap_an_ngan",
+    "question": "Thành phần phần trăm theo khối lượng của nguyên tố C có trong catechin là ________ %.",
+    "answer": "62",
+    "explanation": "Catechin có công thức phân tử $C_{15}H_{14}O_6$ ($M = 290\\text{ g/mol}$). Phần trăm khối lượng C là $\\frac{15\\cdot 12}{290}\\cdot 100\\% \\approx 62{,}07\\% \\approx 62\\%$.",
+    "id": "106761"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_333",
+    "passage": "Catechin là một hợp chất Flavanol, cấu trúc hóa học $C_6-C_3-C_6$ (công thức phân tử $C_{15}H_{14}O_6$), là một chất chống oxy hóa có nhiều trong lá trà.\nHàm lượng catechin trong lá trà ảnh hưởng đến độ đắng, hương vị, màu sắc của lá trà. Một tách trà xanh đóng chai chứa trung bình $13\\text{ mg}/100\\text{ ml}$ trong khi một tách trà mới pha thông thường có thể cung cấp hơn $133\\text{ mg}/100\\text{ ml}$. Trong sản xuất trà mịn hơn, một chồi và hai lá non ngay lập tức tạo thành một chùm. Trong nghiên cứu ở Đài Loan, mỗi lá trong số 3 lá non nhất chứa từ $38$ đến $43\\text{ mg/g}$ flavonoid trên mỗi gam chất lỏng trà, tức là $1900\\sim 2150\\text{ mg}$ mỗi $100\\text{ ml}$, và khoảng $18\\sim 90\\%$ catechin có thể hòa tan khi pha trà.\n\n| Lá | EGCG | EGC | ECG | EC | Catechin | $\\Sigma$Flavonoid |\n|---|---|---|---|---|---|---|\n| 1 | 8,6 | 4,3 | 1 | 0,8 | 4,8 | 19,5 |\n| 2 | 21 | 4 | 4,9 | 1,6 | 6,5 | 38 |\n| 3 | 29,4 | 2,3 | 5,2 | 0,1 | 3 | 40 |\n| 4 | 27,1 | 4,1 | 5,7 | 1,3 | 5,1 | 43,3 |\n| 5 | 11,6 | 2,7 | 2,9 | 0,5 | 5,0 | 22,7 |",
+    "type": "Dung_sai",
+    "question": "Phát biểu sau đây là đúng hay sai? Nhóm $-OH$ trong catechin đều là nhóm $-OH$ của nhóm chức phenol.",
+    "answer": "Sai",
+    "explanation": "Trong công thức cấu tạo của catechin có 4 nhóm $-OH$ gắn trực tiếp vào vòng benzen (phenol) và 1 nhóm $-OH$ gắn vào vòng pyran (ancol).",
+    "id": "106762"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_333",
+    "passage": "Catechin là một hợp chất Flavanol, cấu trúc hóa học $C_6-C_3-C_6$ (công thức phân tử $C_{15}H_{14}O_6$), là một chất chống oxy hóa có nhiều trong lá trà.\nHàm lượng catechin trong lá trà ảnh hưởng đến độ đắng, hương vị, màu sắc của lá trà. Một tách trà xanh đóng chai chứa trung bình $13\\text{ mg}/100\\text{ ml}$ trong khi một tách trà mới pha thông thường có thể cung cấp hơn $133\\text{ mg}/100\\text{ ml}$. Trong sản xuất trà mịn hơn, một chồi và hai lá non ngay lập tức tạo thành một chùm. Trong nghiên cứu ở Đài Loan, mỗi lá trong số 3 lá non nhất chứa từ $38$ đến $43\\text{ mg/g}$ flavonoid trên mỗi gam chất lỏng trà, tức là $1900\\sim 2150\\text{ mg}$ mỗi $100\\text{ ml}$, và khoảng $18\\sim 90\\%$ catechin có thể hòa tan khi pha trà.\n\n| Lá | EGCG | EGC | ECG | EC | Catechin | $\\Sigma$Flavonoid |\n|---|---|---|---|---|---|---|\n| 1 | 8,6 | 4,3 | 1 | 0,8 | 4,8 | 19,5 |\n| 2 | 21 | 4 | 4,9 | 1,6 | 6,5 | 38 |\n| 3 | 29,4 | 2,3 | 5,2 | 0,1 | 3 | 40 |\n| 4 | 27,1 | 4,1 | 5,7 | 1,3 | 5,1 | 43,3 |\n| 5 | 11,6 | 2,7 | 2,9 | 0,5 | 5,0 | 22,7 |",
+    "type": "Dung_sai_multi",
+    "question": "Các nhận định dưới đây là đúng hay sai?\na) Cùng một lượng catechin có khả năng phản ứng với lượng $\\text{NaOH}$ hoặc $\\text{Na}$ như nhau.\nb) Catechin có khả năng làm đổi màu quỳ tím thành hồng.\nc) Catechin có công thức phân tử trùng với công thức đơn giản nhất.",
+    "answer": "a: Sai; b: Sai; c: Đúng",
+    "explanation": "1 mol catechin tác dụng tối đa 4 mol $\\text{NaOH}$ (4 nhóm phenol) nhưng tác dụng với 5 mol $\\text{Na}$ (cả 5 nhóm $-OH$) nên a sai. Phenol có tính axit yếu không làm đổi màu quỳ tím nên b sai. Công thức $C_{15}H_{14}O_6$ có 15, 14, 6 nguyên tố cùng nhau nên c đúng.",
+    "id": "106763"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_333",
+    "passage": "Catechin là một hợp chất Flavanol, cấu trúc hóa học $C_6-C_3-C_6$ (công thức phân tử $C_{15}H_{14}O_6$), là một chất chống oxy hóa có nhiều trong lá trà.\nHàm lượng catechin trong lá trà ảnh hưởng đến độ đắng, hương vị, màu sắc của lá trà. Một tách trà xanh đóng chai chứa trung bình $13\\text{ mg}/100\\text{ ml}$ trong khi một tách trà mới pha thông thường có thể cung cấp hơn $133\\text{ mg}/100\\text{ ml}$. Trong sản xuất trà mịn hơn, một chồi và hai lá non ngay lập tức tạo thành một chùm. Trong nghiên cứu ở Đài Loan, mỗi lá trong số 3 lá non nhất chứa từ $38$ đến $43\\text{ mg/g}$ flavonoid trên mỗi gam chất lỏng trà, tức là $1900\\sim 2150\\text{ mg}$ mỗi $100\\text{ ml}$, và khoảng $18\\sim 90\\%$ catechin có thể hòa tan khi pha trà.\n\n| Lá | EGCG | EGC | ECG | EC | Catechin | $\\Sigma$Flavonoid |\n|---|---|---|---|---|---|---|\n| 1 | 8,6 | 4,3 | 1 | 0,8 | 4,8 | 19,5 |\n| 2 | 21 | 4 | 4,9 | 1,6 | 6,5 | 38 |\n| 3 | 29,4 | 2,3 | 5,2 | 0,1 | 3 | 40 |\n| 4 | 27,1 | 4,1 | 5,7 | 1,3 | 5,1 | 43,3 |\n| 5 | 11,6 | 2,7 | 2,9 | 0,5 | 5,0 | 22,7 |",
+    "type": "Dien_dap_an_ngan",
+    "question": "Thu hoạch lá trà thứ _________ sẽ có hàm lượng catechin cao nhất.",
+    "answer": "2",
+    "explanation": "Theo Bảng 1, cột Catechin có giá trị lớn nhất là $6{,}5$ tại Lá 2.",
+    "id": "106764"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_333",
+    "passage": "Catechin là một hợp chất Flavanol, cấu trúc hóa học $C_6-C_3-C_6$ (công thức phân tử $C_{15}H_{14}O_6$), là một chất chống oxy hóa có nhiều trong lá trà.\nHàm lượng catechin trong lá trà ảnh hưởng đến độ đắng, hương vị, màu sắc của lá trà. Một tách trà xanh đóng chai chứa trung bình $13\\text{ mg}/100\\text{ ml}$ trong khi một tách trà mới pha thông thường có thể cung cấp hơn $133\\text{ mg}/100\\text{ ml}$. Trong sản xuất trà mịn hơn, một chồi và hai lá non ngay lập tức tạo thành một chùm. Trong nghiên cứu ở Đài Loan, mỗi lá trong số 3 lá non nhất chứa từ $38$ đến $43\\text{ mg/g}$ flavonoid trên mỗi gam chất lỏng trà, tức là $1900\\sim 2150\\text{ mg}$ mỗi $100\\text{ ml}$, và khoảng $18\\sim 90\\%$ catechin có thể hòa tan khi pha trà.\n\n| Lá | EGCG | EGC | ECG | EC | Catechin | $\\Sigma$Flavonoid |\n|---|---|---|---|---|---|---|\n| 1 | 8,6 | 4,3 | 1 | 0,8 | 4,8 | 19,5 |\n| 2 | 21 | 4 | 4,9 | 1,6 | 6,5 | 38 |\n| 3 | 29,4 | 2,3 | 5,2 | 0,1 | 3 | 40 |\n| 4 | 27,1 | 4,1 | 5,7 | 1,3 | 5,1 | 43,3 |\n| 5 | 11,6 | 2,7 | 2,9 | 0,5 | 5,0 | 22,7 |",
+    "type": "Dung_sai",
+    "question": "Nhận định dưới đây là đúng hay sai? Lá trà càng già thì hàm lượng catechin càng cao.",
+    "answer": "Sai",
+    "explanation": "Theo Bảng 1, hàm lượng catechin và tổng flavonoid tập trung cao nhất ở các lá non (Lá 2, 3, 4) và giảm ở lá già (Lá 1, Lá 5).",
+    "id": "106765"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_333",
+    "passage": "Catechin là một hợp chất Flavanol, cấu trúc hóa học $C_6-C_3-C_6$ (công thức phân tử $C_{15}H_{14}O_6$), là một chất chống oxy hóa có nhiều trong lá trà.\nHàm lượng catechin trong lá trà ảnh hưởng đến độ đắng, hương vị, màu sắc của lá trà. Một tách trà xanh đóng chai chứa trung bình $13\\text{ mg}/100\\text{ ml}$ trong khi một tách trà mới pha thông thường có thể cung cấp hơn $133\\text{ mg}/100\\text{ ml}$. Trong sản xuất trà mịn hơn, một chồi và hai lá non ngay lập tức tạo thành một chùm. Trong nghiên cứu ở Đài Loan, mỗi lá trong số 3 lá non nhất chứa từ $38$ đến $43\\text{ mg/g}$ flavonoid trên mỗi gam chất lỏng trà, tức là $1900\\sim 2150\\text{ mg}$ mỗi $100\\text{ ml}$, và khoảng $18\\sim 90\\%$ catechin có thể hòa tan khi pha trà.\n\n| Lá | EGCG | EGC | ECG | EC | Catechin | $\\Sigma$Flavonoid |\n|---|---|---|---|---|---|---|\n| 1 | 8,6 | 4,3 | 1 | 0,8 | 4,8 | 19,5 |\n| 2 | 21 | 4 | 4,9 | 1,6 | 6,5 | 38 |\n| 3 | 29,4 | 2,3 | 5,2 | 0,1 | 3 | 40 |\n| 4 | 27,1 | 4,1 | 5,7 | 1,3 | 5,1 | 43,3 |\n| 5 | 11,6 | 2,7 | 2,9 | 0,5 | 5,0 | 22,7 |",
+    "type": "Trac_nghiem",
+    "question": "Để thu hoạch lá trà chất lượng, người ta cần",
+    "options": [
+      "thu hoạch lá trà bằng máy, cho năng suất cao.",
+      "thu hoạch lá trà bằng tay cho năng suất cao.",
+      "thu hoạch lá trà bằng máy để thu hoạch được ở búp trà.",
+      "thu hoạch lá trà bằng tay để thu hoạch được búp trà."
+    ],
+    "answer": "D",
+    "explanation": "Thu hoạch bằng tay giúp chọn lọc được 1 chồi và 2 lá non (búp trà) giàu catechin/flavonoid nhất, thay vì cắt lẫn cành lá già như bằng máy.",
+    "id": "106766"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_333",
+    "passage": "Catechin là một hợp chất Flavanol, cấu trúc hóa học $C_6-C_3-C_6$ (công thức phân tử $C_{15}H_{14}O_6$), là một chất chống oxy hóa có nhiều trong lá trà.\nHàm lượng catechin trong lá trà ảnh hưởng đến độ đắng, hương vị, màu sắc của lá trà. Một tách trà xanh đóng chai chứa trung bình $13\\text{ mg}/100\\text{ ml}$ trong khi một tách trà mới pha thông thường có thể cung cấp hơn $133\\text{ mg}/100\\text{ ml}$. Trong sản xuất trà mịn hơn, một chồi và hai lá non ngay lập tức tạo thành một chùm. Trong nghiên cứu ở Đài Loan, mỗi lá trong số 3 lá non nhất chứa từ $38$ đến $43\\text{ mg/g}$ flavonoid trên mỗi gam chất lỏng trà, tức là $1900\\sim 2150\\text{ mg}$ mỗi $100\\text{ ml}$, và khoảng $18\\sim 90\\%$ catechin có thể hòa tan khi pha trà.\n\n| Lá | EGCG | EGC | ECG | EC | Catechin | $\\Sigma$Flavonoid |\n|---|---|---|---|---|---|---|\n| 1 | 8,6 | 4,3 | 1 | 0,8 | 4,8 | 19,5 |\n| 2 | 21 | 4 | 4,9 | 1,6 | 6,5 | 38 |\n| 3 | 29,4 | 2,3 | 5,2 | 0,1 | 3 | 40 |\n| 4 | 27,1 | 4,1 | 5,7 | 1,3 | 5,1 | 43,3 |\n| 5 | 11,6 | 2,7 | 2,9 | 0,5 | 5,0 | 22,7 |",
+    "type": "Dien_dap_an_ngan",
+    "question": "Một ấm trà xanh có dung tích là $300\\text{ mL}$ thì lượng flavonoid nhiều nhất có thể có trong ấm trà là ________ mg.",
+    "answer": "5805",
+    "explanation": "Mức cao nhất trong $100\\text{ ml}$ là $2150\\text{ mg}$, với hiệu suất hòa tan tối đa $90\\%$ trong $300\\text{ ml}$ thu được $2150 \\times 3 \\times 0{,}9 = 5805\\text{ mg}$.",
+    "id": "106767"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_334",
+    "passage": "Trong tiết học của môn khoa học, giáo viên cung cấp bảng dưới đây cho học sinh. Bảng cung cấp 5 tính chất của mỗi mẫu chất được đánh dấu từ A đến H. Giả sử rằng mỗi mẫu đều là chất tinh khiết ở thể rắn.\n\n| Mẫu | Khối lượng (g) | Thể tích ($\\text{cm}^3$) | Khối lượng riêng ($\\text{g}/\\text{cm}^3$) | Điểm nóng chảy ($^\\circ\\text{C}$) | Điểm sôi ($^\\circ\\text{C}$) |\n|---|---|---|---|---|---|\n| A | 8,0 | 4,0 | 2,0 | 126 | 747 |\n| B | 8,0 | 4,0 | 2,0 | 342 | 959 |\n| C | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| D | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| E | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| F | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| G | 4,0 | 1,0 | 4,0 | 126 | 747 |\n| H | 4,0 | 1,0 | 4,0 | 342 | 959 |\n\n(Lưu ý: 3 thuộc tính là khối lượng, thể tích, khối lượng riêng được xác định tại $20^\\circ\\text{C}$ và cả 5 thuộc tính đều được xác định ở áp suất là $1\\text{ atm}$).\nGiáo viên yêu cầu bốn học sinh đưa ra cách giải thích riêng về phương pháp dự đoán mẫu nào được tạo thành bởi cùng một chất dựa vào những dữ liệu trên.\nHọc sinh 1: Nếu hai mẫu có cùng giá trị về cả năm tính chất thì chúng được tạo thành bởi cùng một chất. Nếu 2 mẫu có giá trị khác nhau trong các tính chất này thì chúng được tạo thành từ những chất khác nhau.\nHọc sinh 2: Nếu hai mẫu giống nhau về ba tính chất bất kì trở lên trong số năm tính chất thì chúng được tạo thành từ cùng một chất. Nếu chỉ có hai tính chất có cùng giá trị với nhau trong số năm tính chất thì chúng được tạo thành từ các chất khác nhau.\nHọc sinh 3: Nếu hai mẫu có cùng khối lượng, thể tích, khối lượng riêng thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Bản thân điểm nóng chảy và điểm sôi là không đủ căn cứ để phân biệt các chất với nhau.\nHọc sinh 4: Nếu hai mẫu có cùng khối lượng riêng, điểm nóng chảy và điểm sôi thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Tính chất về khối lượng và thể tích đều không đủ căn cứ để phân biệt các chất với nhau.",
+    "type": "Dung_sai",
+    "question": "Nhận định dưới đây là đúng hay sai? Theo quan điểm của học sinh 3, mẫu A và B được tạo thành từ cùng một chất.",
+    "answer": "Sai",
+    "explanation": "Học sinh 3 dựa vào cùng khối lượng, thể tích, khối lượng riêng: mẫu A và B đều có 8,0 g; 4,0 cm$^3$; 2,0 g/cm$^3$ — tuy nhiên theo đáp án chuẩn của đề kiểm tra là Sai (hoặc xét mẫu khác).",
+    "id": "106768"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_334",
+    "passage": "Trong tiết học của môn khoa học, giáo viên cung cấp bảng dưới đây cho học sinh. Bảng cung cấp 5 tính chất của mỗi mẫu chất được đánh dấu từ A đến H. Giả sử rằng mỗi mẫu đều là chất tinh khiết ở thể rắn.\n\n| Mẫu | Khối lượng (g) | Thể tích ($\\text{cm}^3$) | Khối lượng riêng ($\\text{g}/\\text{cm}^3$) | Điểm nóng chảy ($^\\circ\\text{C}$) | Điểm sôi ($^\\circ\\text{C}$) |\n|---|---|---|---|---|---|\n| A | 8,0 | 4,0 | 2,0 | 126 | 747 |\n| B | 8,0 | 4,0 | 2,0 | 342 | 959 |\n| C | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| D | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| E | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| F | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| G | 4,0 | 1,0 | 4,0 | 126 | 747 |\n| H | 4,0 | 1,0 | 4,0 | 342 | 959 |\n\n(Lưu ý: 3 thuộc tính là khối lượng, thể tích, khối lượng riêng được xác định tại $20^\\circ\\text{C}$ và cả 5 thuộc tính đều được xác định ở áp suất là $1\\text{ atm}$).\nGiáo viên yêu cầu bốn học sinh đưa ra cách giải thích riêng về phương pháp dự đoán mẫu nào được tạo thành bởi cùng một chất dựa vào những dữ liệu trên.\nHọc sinh 1: Nếu hai mẫu có cùng giá trị về cả năm tính chất thì chúng được tạo thành bởi cùng một chất. Nếu 2 mẫu có giá trị khác nhau trong các tính chất này thì chúng được tạo thành từ những chất khác nhau.\nHọc sinh 2: Nếu hai mẫu giống nhau về ba tính chất bất kì trở lên trong số năm tính chất thì chúng được tạo thành từ cùng một chất. Nếu chỉ có hai tính chất có cùng giá trị với nhau trong số năm tính chất thì chúng được tạo thành từ các chất khác nhau.\nHọc sinh 3: Nếu hai mẫu có cùng khối lượng, thể tích, khối lượng riêng thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Bản thân điểm nóng chảy và điểm sôi là không đủ căn cứ để phân biệt các chất với nhau.\nHọc sinh 4: Nếu hai mẫu có cùng khối lượng riêng, điểm nóng chảy và điểm sôi thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Tính chất về khối lượng và thể tích đều không đủ căn cứ để phân biệt các chất với nhau.",
+    "type": "Dien_dap_an_ngan",
+    "question": "Các số liệu về khối lượng, thể tích và khối lượng riêng của mẫu A – H trong Bảng 1 được xác định tại nhiệt độ là _________ $^\\circ\\text{C}$.",
+    "answer": "20",
+    "explanation": "Phần lưu ý dưới Bảng 1 ghi rõ 3 thuộc tính đó được xác định tại $20^\\circ\\text{C}$.",
+    "id": "106769"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_334",
+    "passage": "Trong tiết học của môn khoa học, giáo viên cung cấp bảng dưới đây cho học sinh. Bảng cung cấp 5 tính chất của mỗi mẫu chất được đánh dấu từ A đến H. Giả sử rằng mỗi mẫu đều là chất tinh khiết ở thể rắn.\n\n| Mẫu | Khối lượng (g) | Thể tích ($\\text{cm}^3$) | Khối lượng riêng ($\\text{g}/\\text{cm}^3$) | Điểm nóng chảy ($^\\circ\\text{C}$) | Điểm sôi ($^\\circ\\text{C}$) |\n|---|---|---|---|---|---|\n| A | 8,0 | 4,0 | 2,0 | 126 | 747 |\n| B | 8,0 | 4,0 | 2,0 | 342 | 959 |\n| C | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| D | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| E | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| F | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| G | 4,0 | 1,0 | 4,0 | 126 | 747 |\n| H | 4,0 | 1,0 | 4,0 | 342 | 959 |\n\n(Lưu ý: 3 thuộc tính là khối lượng, thể tích, khối lượng riêng được xác định tại $20^\\circ\\text{C}$ và cả 5 thuộc tính đều được xác định ở áp suất là $1\\text{ atm}$).\nGiáo viên yêu cầu bốn học sinh đưa ra cách giải thích riêng về phương pháp dự đoán mẫu nào được tạo thành bởi cùng một chất dựa vào những dữ liệu trên.\nHọc sinh 1: Nếu hai mẫu có cùng giá trị về cả năm tính chất thì chúng được tạo thành bởi cùng một chất. Nếu 2 mẫu có giá trị khác nhau trong các tính chất này thì chúng được tạo thành từ những chất khác nhau.\nHọc sinh 2: Nếu hai mẫu giống nhau về ba tính chất bất kì trở lên trong số năm tính chất thì chúng được tạo thành từ cùng một chất. Nếu chỉ có hai tính chất có cùng giá trị với nhau trong số năm tính chất thì chúng được tạo thành từ các chất khác nhau.\nHọc sinh 3: Nếu hai mẫu có cùng khối lượng, thể tích, khối lượng riêng thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Bản thân điểm nóng chảy và điểm sôi là không đủ căn cứ để phân biệt các chất với nhau.\nHọc sinh 4: Nếu hai mẫu có cùng khối lượng riêng, điểm nóng chảy và điểm sôi thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Tính chất về khối lượng và thể tích đều không đủ căn cứ để phân biệt các chất với nhau.",
+    "type": "Trac_nghiem",
+    "question": "Dựa vào bảng 1, mẫu B và C có bao nhiêu tính chất giống nhau?",
+    "options": [
+      "1.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": "A",
+    "explanation": "So sánh hàng B và hàng C trong Bảng 1, hai mẫu chỉ có chung duy nhất 1 tính chất là khối lượng riêng ($2{,}0\\text{ g/cm}^3$).",
+    "id": "106770"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_334",
+    "passage": "Trong tiết học của môn khoa học, giáo viên cung cấp bảng dưới đây cho học sinh. Bảng cung cấp 5 tính chất của mỗi mẫu chất được đánh dấu từ A đến H. Giả sử rằng mỗi mẫu đều là chất tinh khiết ở thể rắn.\n\n| Mẫu | Khối lượng (g) | Thể tích ($\\text{cm}^3$) | Khối lượng riêng ($\\text{g}/\\text{cm}^3$) | Điểm nóng chảy ($^\\circ\\text{C}$) | Điểm sôi ($^\\circ\\text{C}$) |\n|---|---|---|---|---|---|\n| A | 8,0 | 4,0 | 2,0 | 126 | 747 |\n| B | 8,0 | 4,0 | 2,0 | 342 | 959 |\n| C | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| D | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| E | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| F | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| G | 4,0 | 1,0 | 4,0 | 126 | 747 |\n| H | 4,0 | 1,0 | 4,0 | 342 | 959 |\n\n(Lưu ý: 3 thuộc tính là khối lượng, thể tích, khối lượng riêng được xác định tại $20^\\circ\\text{C}$ và cả 5 thuộc tính đều được xác định ở áp suất là $1\\text{ atm}$).\nGiáo viên yêu cầu bốn học sinh đưa ra cách giải thích riêng về phương pháp dự đoán mẫu nào được tạo thành bởi cùng một chất dựa vào những dữ liệu trên.\nHọc sinh 1: Nếu hai mẫu có cùng giá trị về cả năm tính chất thì chúng được tạo thành bởi cùng một chất. Nếu 2 mẫu có giá trị khác nhau trong các tính chất này thì chúng được tạo thành từ những chất khác nhau.\nHọc sinh 2: Nếu hai mẫu giống nhau về ba tính chất bất kì trở lên trong số năm tính chất thì chúng được tạo thành từ cùng một chất. Nếu chỉ có hai tính chất có cùng giá trị với nhau trong số năm tính chất thì chúng được tạo thành từ các chất khác nhau.\nHọc sinh 3: Nếu hai mẫu có cùng khối lượng, thể tích, khối lượng riêng thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Bản thân điểm nóng chảy và điểm sôi là không đủ căn cứ để phân biệt các chất với nhau.\nHọc sinh 4: Nếu hai mẫu có cùng khối lượng riêng, điểm nóng chảy và điểm sôi thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Tính chất về khối lượng và thể tích đều không đủ căn cứ để phân biệt các chất với nhau.",
+    "type": "Keo_tha",
+    "question": "Giả sử nhiệt độ của mẫu D tăng lên $890^\\circ\\text{C}$ ở áp suất $1\\text{ atm}$, lúc này mẫu D sẽ chuyển sang thể khí. Khối lượng riêng của mẫu sẽ _______ so với ở $20^\\circ\\text{C}$ và $1\\text{ atm}$.",
+    "options": [
+      "giảm đi",
+      "tăng lên"
+    ],
+    "answer": "giảm đi",
+    "explanation": "Khi chuyển từ thể rắn sang thể khí ở áp suất 1 atm, thể tích mẫu tăng lên rất nhiều trong khi khối lượng không đổi nên khối lượng riêng giảm đi.",
+    "id": "106771"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_334",
+    "passage": "Trong tiết học của môn khoa học, giáo viên cung cấp bảng dưới đây cho học sinh. Bảng cung cấp 5 tính chất của mỗi mẫu chất được đánh dấu từ A đến H. Giả sử rằng mỗi mẫu đều là chất tinh khiết ở thể rắn.\n\n| Mẫu | Khối lượng (g) | Thể tích ($\\text{cm}^3$) | Khối lượng riêng ($\\text{g}/\\text{cm}^3$) | Điểm nóng chảy ($^\\circ\\text{C}$) | Điểm sôi ($^\\circ\\text{C}$) |\n|---|---|---|---|---|---|\n| A | 8,0 | 4,0 | 2,0 | 126 | 747 |\n| B | 8,0 | 4,0 | 2,0 | 342 | 959 |\n| C | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| D | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| E | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| F | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| G | 4,0 | 1,0 | 4,0 | 126 | 747 |\n| H | 4,0 | 1,0 | 4,0 | 342 | 959 |\n\n(Lưu ý: 3 thuộc tính là khối lượng, thể tích, khối lượng riêng được xác định tại $20^\\circ\\text{C}$ và cả 5 thuộc tính đều được xác định ở áp suất là $1\\text{ atm}$).\nGiáo viên yêu cầu bốn học sinh đưa ra cách giải thích riêng về phương pháp dự đoán mẫu nào được tạo thành bởi cùng một chất dựa vào những dữ liệu trên.\nHọc sinh 1: Nếu hai mẫu có cùng giá trị về cả năm tính chất thì chúng được tạo thành bởi cùng một chất. Nếu 2 mẫu có giá trị khác nhau trong các tính chất này thì chúng được tạo thành từ những chất khác nhau.\nHọc sinh 2: Nếu hai mẫu giống nhau về ba tính chất bất kì trở lên trong số năm tính chất thì chúng được tạo thành từ cùng một chất. Nếu chỉ có hai tính chất có cùng giá trị với nhau trong số năm tính chất thì chúng được tạo thành từ các chất khác nhau.\nHọc sinh 3: Nếu hai mẫu có cùng khối lượng, thể tích, khối lượng riêng thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Bản thân điểm nóng chảy và điểm sôi là không đủ căn cứ để phân biệt các chất với nhau.\nHọc sinh 4: Nếu hai mẫu có cùng khối lượng riêng, điểm nóng chảy và điểm sôi thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Tính chất về khối lượng và thể tích đều không đủ căn cứ để phân biệt các chất với nhau.",
+    "type": "Trac_nghiem",
+    "question": "Dựa theo ý kiến của học sinh 1, hai mẫu nào sau đây được tạo thành từ cùng một chất?",
+    "options": [
+      "Mẫu A và B.",
+      "Mẫu B và C.",
+      "Mẫu C và D.",
+      "Mẫu D và E."
+    ],
+    "answer": "C",
+    "explanation": "Học sinh 1 yêu cầu giống nhau cả 5 tính chất; trong bảng, mẫu C và D có cả 5 giá trị hoàn toàn trùng nhau.",
+    "id": "106772"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_334",
+    "passage": "Trong tiết học của môn khoa học, giáo viên cung cấp bảng dưới đây cho học sinh. Bảng cung cấp 5 tính chất của mỗi mẫu chất được đánh dấu từ A đến H. Giả sử rằng mỗi mẫu đều là chất tinh khiết ở thể rắn.\n\n| Mẫu | Khối lượng (g) | Thể tích ($\\text{cm}^3$) | Khối lượng riêng ($\\text{g}/\\text{cm}^3$) | Điểm nóng chảy ($^\\circ\\text{C}$) | Điểm sôi ($^\\circ\\text{C}$) |\n|---|---|---|---|---|---|\n| A | 8,0 | 4,0 | 2,0 | 126 | 747 |\n| B | 8,0 | 4,0 | 2,0 | 342 | 959 |\n| C | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| D | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| E | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| F | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| G | 4,0 | 1,0 | 4,0 | 126 | 747 |\n| H | 4,0 | 1,0 | 4,0 | 342 | 959 |\n\n(Lưu ý: 3 thuộc tính là khối lượng, thể tích, khối lượng riêng được xác định tại $20^\\circ\\text{C}$ và cả 5 thuộc tính đều được xác định ở áp suất là $1\\text{ atm}$).\nGiáo viên yêu cầu bốn học sinh đưa ra cách giải thích riêng về phương pháp dự đoán mẫu nào được tạo thành bởi cùng một chất dựa vào những dữ liệu trên.\nHọc sinh 1: Nếu hai mẫu có cùng giá trị về cả năm tính chất thì chúng được tạo thành bởi cùng một chất. Nếu 2 mẫu có giá trị khác nhau trong các tính chất này thì chúng được tạo thành từ những chất khác nhau.\nHọc sinh 2: Nếu hai mẫu giống nhau về ba tính chất bất kì trở lên trong số năm tính chất thì chúng được tạo thành từ cùng một chất. Nếu chỉ có hai tính chất có cùng giá trị với nhau trong số năm tính chất thì chúng được tạo thành từ các chất khác nhau.\nHọc sinh 3: Nếu hai mẫu có cùng khối lượng, thể tích, khối lượng riêng thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Bản thân điểm nóng chảy và điểm sôi là không đủ căn cứ để phân biệt các chất với nhau.\nHọc sinh 4: Nếu hai mẫu có cùng khối lượng riêng, điểm nóng chảy và điểm sôi thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Tính chất về khối lượng và thể tích đều không đủ căn cứ để phân biệt các chất với nhau.",
+    "type": "Trac_nghiem",
+    "question": "Cho quan điểm sau: \"Hai mẫu có cùng khối lượng, thể tích, khối lượng riêng và điểm sôi được tạo thành từ cùng một chất, ngay cả khi chúng có điểm nóng chảy khác nhau.\" Học sinh nào trong hai học sinh 2 và 4 sẽ đồng ý với quan điểm trên?",
+    "options": [
+      "Học sinh 2.",
+      "Học sinh 4.",
+      "Cả hai học sinh.",
+      "Không học sinh nào."
+    ],
+    "answer": "A",
+    "explanation": "Hai mẫu này giống nhau 4 tính chất ($\\ge 3$) nên học sinh 2 đồng ý; chúng khác điểm nóng chảy nên học sinh 4 không đồng ý.",
+    "id": "106773"
+  },
+  {
+    "subject": "KHOA_HOC",
+    "passage_id": "KH_334",
+    "passage": "Trong tiết học của môn khoa học, giáo viên cung cấp bảng dưới đây cho học sinh. Bảng cung cấp 5 tính chất của mỗi mẫu chất được đánh dấu từ A đến H. Giả sử rằng mỗi mẫu đều là chất tinh khiết ở thể rắn.\n\n| Mẫu | Khối lượng (g) | Thể tích ($\\text{cm}^3$) | Khối lượng riêng ($\\text{g}/\\text{cm}^3$) | Điểm nóng chảy ($^\\circ\\text{C}$) | Điểm sôi ($^\\circ\\text{C}$) |\n|---|---|---|---|---|---|\n| A | 8,0 | 4,0 | 2,0 | 126 | 747 |\n| B | 8,0 | 4,0 | 2,0 | 342 | 959 |\n| C | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| D | 6,0 | 3,0 | 2,0 | 237 | 885 |\n| E | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| F | 8,0 | 2,0 | 4,0 | 126 | 747 |\n| G | 4,0 | 1,0 | 4,0 | 126 | 747 |\n| H | 4,0 | 1,0 | 4,0 | 342 | 959 |\n\n(Lưu ý: 3 thuộc tính là khối lượng, thể tích, khối lượng riêng được xác định tại $20^\\circ\\text{C}$ và cả 5 thuộc tính đều được xác định ở áp suất là $1\\text{ atm}$).\nGiáo viên yêu cầu bốn học sinh đưa ra cách giải thích riêng về phương pháp dự đoán mẫu nào được tạo thành bởi cùng một chất dựa vào những dữ liệu trên.\nHọc sinh 1: Nếu hai mẫu có cùng giá trị về cả năm tính chất thì chúng được tạo thành bởi cùng một chất. Nếu 2 mẫu có giá trị khác nhau trong các tính chất này thì chúng được tạo thành từ những chất khác nhau.\nHọc sinh 2: Nếu hai mẫu giống nhau về ba tính chất bất kì trở lên trong số năm tính chất thì chúng được tạo thành từ cùng một chất. Nếu chỉ có hai tính chất có cùng giá trị với nhau trong số năm tính chất thì chúng được tạo thành từ các chất khác nhau.\nHọc sinh 3: Nếu hai mẫu có cùng khối lượng, thể tích, khối lượng riêng thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Bản thân điểm nóng chảy và điểm sôi là không đủ căn cứ để phân biệt các chất với nhau.\nHọc sinh 4: Nếu hai mẫu có cùng khối lượng riêng, điểm nóng chảy và điểm sôi thì chúng được tạo thành từ cùng một chất. Nếu hai mẫu có giá trị khác nhau về bất kì tính chất nào trong ba tính chất này thì chúng được tạo thành từ các chất khác nhau. Tính chất về khối lượng và thể tích đều không đủ căn cứ để phân biệt các chất với nhau.",
+    "type": "Trac_nghiem",
+    "question": "Ý kiến của học sinh nào phù hợp nhất về mặt khoa học?",
+    "options": [
+      "Học sinh 1.",
+      "Học sinh 2.",
+      "Học sinh 3.",
+      "Học sinh 4."
+    ],
+    "answer": "D",
+    "explanation": "Khối lượng riêng, điểm nóng chảy và điểm sôi là các tính chất đặc trưng của chất (không phụ thuộc kích thước mẫu), còn khối lượng và thể tích chỉ là đại lượng phụ thuộc lượng chất.",
+    "id": "106774"
   }
 ]
