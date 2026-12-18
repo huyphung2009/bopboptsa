@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" font-family="Arial, sans-serif" font-size="10">
+  <rect width="320" height="240" fill="#ffffff"/>
+  <line x1="65" y1="190" x2="275" y2="190" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="65" y1="190" x2="65" y2="25" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Y ticks: 0..35 (4.5px per unit -> y = 190 - v*4.5) -->
+  <g text-anchor="end">
+    <text x="58" y="193">0</text><text x="58" y="171">5</text><text x="58" y="148">10</text>
+    <text x="58" y="126">15</text><text x="58" y="103">20</text><text x="58" y="81">25</text>
+    <text x="58" y="58">30</text><text x="58" y="36">35</text>
+  </g>
+  <text x="20" y="108" text-anchor="middle" transform="rotate(-90 20 108)" font-weight="bold">Số ca ung thư vú / 1000 phụ nữ</text>
+  <!-- X ticks: 0..6 (32px per yr) -->
+  <g text-anchor="middle">
+    <text x="65" y="205">0</text><text x="97" y="205">1</text><text x="129" y="205">2</text>
+    <text x="161" y="205">3</text><text x="193" y="205">4</text><text x="225" y="205">5</text><text x="257" y="205">6</text>
+    <text x="165" y="222" font-weight="bold">Thời gian (năm)</text>
+  </g>
+  <!-- Giả dược: (0,0), (1,4.5), (2,12), (3,20), (4,27), (5,33) -->
+  <polyline points="65,190 97,170 129,136 161,100 193,68 225,41.5" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <text x="228" y="65" font-weight="bold">Giả dược</text>
+  <!-- Tamoxifen: (0,0), (1,2.2), (2,6), (3,11), (4,15), (5,19) -->
+  <polyline points="65,190 97,180 129,163 161,140.5 193,122.5 225,104.5" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="228" y="118" font-weight="bold" fill="#2563eb">Tamoxifen</text>
+</svg>
