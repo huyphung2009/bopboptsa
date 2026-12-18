@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 190" width="420" height="190">
+  <rect width="420" height="190" fill="#ffffff"/>
+  <defs>
+    <marker id="arK" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <!-- Support & hanging magnet -->
+  <line x1="65" y1="20" x2="95" y2="20" stroke="#475569" stroke-width="3"/>
+  <line x1="80" y1="20" x2="80" y2="95" stroke="#475569" stroke-width="1.5"/>
+  <g transform="translate(80,103) rotate(-14)">
+    <rect x="-32" y="-10" width="64" height="20" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="0" y1="-10" x2="0" y2="10" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="-16" y="5" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">N</text>
+    <text x="16" y="5" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">S</text>
+  </g>
+  <!-- Solenoid cylinder -->
+  <ellipse cx="165" cy="95" rx="18" ry="38" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+  <path d="M165,57 L295,57 A18,38 0 0,1 295,133 L165,133" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Coils -->
+  <g fill="none" stroke="#334155" stroke-width="2">
+    <path d="M190,57 C202,57 202,133 190,133"/>
+    <path d="M210,57 C222,57 222,133 210,133"/>
+    <path d="M230,57 C242,57 242,133 230,133"/>
+    <path d="M250,57 C262,57 262,133 250,133"/>
+    <path d="M270,57 C282,57 282,133 270,133"/>
+  </g>
+  <!-- Arrow 1 (down on coil) and Arrow 2 (up on coil) -->
+  <line x1="218" y1="80" x2="218" y2="112" stroke="#dc2626" stroke-width="2" marker-end="url(#arK)"/>
+  <text x="206" y="102" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#dc2626">1</text>
+  <line x1="258" y1="112" x2="258" y2="80" stroke="#2563eb" stroke-width="2" marker-end="url(#arK)"/>
+  <text x="264" y="88" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#2563eb">2</text>
+  <!-- Arrow 3 (left out of A) and Arrow 4 (right out of B) -->
+  <line x1="172" y1="95" x2="142" y2="95" stroke="#0f172a" stroke-width="2" marker-end="url(#arK)"/>
+  <text x="150" y="114" font-family="Arial,sans-serif" font-size="13" font-weight="bold">3</text>
+  <line x1="295" y1="95" x2="332" y2="95" stroke="#0f172a" stroke-width="2" marker-end="url(#arK)"/>
+  <text x="322" y="86" font-family="Arial,sans-serif" font-size="13" font-weight="bold">4</text>
+  <!-- Labels A and B -->
+  <text x="165" y="47" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle">A</text>
+  <text x="295" y="47" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle">B</text>
+  <!-- Power box -->
+  <rect x="345" y="120" width="55" height="45" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.5"/>
+  <path d="M270,133 L345,138" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <path d="M295,133 L345,152" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+</svg>

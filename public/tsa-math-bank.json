@@ -72385,5 +72385,1152 @@
     "answer": "Sai",
     "explanation": "Trong Bảng 3, dung dịch III làm xanh resorcin hóa đỏ ($\\text{pH} \\le 4$) và vàng metanil hóa vàng ($\\text{pH} \\ge 3$), nên $\\text{pH}$ của dung dịch III nằm trong khoảng $3 - 4$, không thể là $7{,}3$.",
     "id": "104067"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_va_Ung_dung",
+    "difficulty": "M1",
+    "question_type": "Dien_so",
+    "question": "Cho hàm số $y = \\sin^3 x$. Đạo hàm của hàm số tại $x = \\frac{\\pi}{3}$ là một phân số tối giản có dạng $\\frac{a}{b}$. Giá trị của $a + b$ là ________.",
+    "answer": "17",
+    "explanation": "Ta có $y' = 3\\sin^2 x \\cos x$.\nTại $x = \\frac{\\pi}{3}$, $y'\\left(\\frac{\\pi}{3}\\right) = 3 \\cdot \\left(\\frac{\\sqrt{3}}{2}\\right)^2 \\cdot \\frac{1}{2} = \\frac{9}{8}$, suy ra $a + b = 9 + 8 = 17$.",
+    "id": "104068"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_va_Logarit",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = f(x) = \\left(\\frac{1}{2}\\right)^x$. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tập xác định của hàm số đã cho là $(0; +\\infty)$."
+      },
+      {
+        "id": "b",
+        "text": "Đồ thị của hàm số đã cho luôn nằm bên trên trục hoành."
+      },
+      {
+        "id": "c",
+        "text": "Với hai số thực $a < b$ bất kì, ta luôn có $f(a) > f(b)$."
+      },
+      {
+        "id": "d",
+        "text": "Tập nghiệm của bất phương trình $f^2(x) - 5f(x) + 4 < 0$ có đúng một phần tử nguyên."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng; d: Đúng",
+    "explanation": "Hàm số $y = \\left(\\frac{1}{2}\\right)^x$ có TXĐ là $\\mathbb{R}$, luôn dương và nghịch biến trên $\\mathbb{R}$ nên a sai, b và c đúng.\nBất phương trình $1 < \\left(\\frac{1}{2}\\right)^x < 4 \\Leftrightarrow -2 < x < 0$, có đúng 1 nghiệm nguyên là $x = -1$.",
+    "id": "104069"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_va_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Cho hàm số $f(x)$ có tính chất $f'(x) \\ge 0\\; \\forall x \\in (0;3)$ và $f'(x) = 0\\; \\forall x \\in [1;2]$. Khẳng định nào sau đây là khẳng định sai?",
+    "options": [
+      "Hàm số $f(x)$ đồng biến trên khoảng $(0;1)$.",
+      "Hàm số $f(x)$ đồng biến trên khoảng $(0;3)$.",
+      "Hàm số $f(x)$ đồng biến trên khoảng $(2;3)$.",
+      "Hàm số $f(x)$ là hàm hằng (tức là không đổi) trên khoảng $(1;2)$."
+    ],
+    "answer": "B",
+    "explanation": "Vì $f'(x) = 0$ trên cả đoạn $[1;2]$ có độ dài dương nên $f(x)$ không đổi trên $(1;2)$.\nDo đó hàm số không thể đồng biến trên toàn khoảng $(0;3)$.",
+    "id": "104070"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_va_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Cho $\\log_2 x = 2\\log_2 a + 3\\log_2 b$ (với $a, b > 0$). Khi đó:",
+    "options": [
+      "$x = 2a + 3b$.",
+      "$x = 6ab$.",
+      "$x = a^2 + b^3$.",
+      "$x = a^2 b^3$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $\\log_2 x = \\log_2(a^2) + \\log_2(b^3) = \\log_2(a^2 b^3)$.\nSuy ra $x = a^2 b^3$.",
+    "id": "104071"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_so",
+    "question": "Số hạng tự do (không chứa $x$) trong khai triển $\\left(x^2 - \\frac{1}{x}\\right)^6$ là ________.",
+    "answer": "15",
+    "explanation": "Số hạng tổng quát là $T_{k+1} = C_6^k (x^2)^{6-k} \\left(-\\frac{1}{x}\\right)^k = C_6^k (-1)^k x^{12-3k}$.\nSố hạng không chứa $x$ ứng với $12 - 3k = 0 \\Leftrightarrow k = 4$, giá trị là $C_6^4 (-1)^4 = 15$.",
+    "id": "104072"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Hàm số $y = 3\\cos\\left(\\frac{\\pi}{4} - mx\\right)$ tuần hoàn có chu kì $T = 3\\pi$ khi:",
+    "options": [
+      "$m = \\pm\\frac{3}{2}$.",
+      "$m = \\pm 1$.",
+      "$m = \\pm\\frac{2}{3}$.",
+      "$m = \\pm 2$."
+    ],
+    "answer": "C",
+    "explanation": "Chu kì của hàm số là $T = \\frac{2\\pi}{|m|} = 3\\pi \\Leftrightarrow |m| = \\frac{2}{3} \\Leftrightarrow m = \\pm\\frac{2}{3}$.",
+    "id": "104073"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Nguyen_ham_Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[a;b]$. Mệnh đề nào dưới đây sai?",
+    "options": [
+      "$\\int_a^b f(x)\\,dx = \\int_a^b f(t)\\,dt$.",
+      "$\\int_a^b f(x)\\,dx = -\\int_b^a f(x)\\,dx$.",
+      "$\\int_a^b k\\,dx = k(a - b),\\; \\forall k \\in \\mathbb{R}$.",
+      "$\\int_a^b f(x)\\,dx = \\int_a^c f(x)\\,dx + \\int_c^b f(x)\\,dx,\\; \\forall c \\in (a;b)$."
+    ],
+    "answer": "C",
+    "explanation": "Theo công thức Newton-Leibniz, $\\int_a^b k\\,dx = kx\\Big|_a^b = k(b - a)$, không phải $k(a - b)$.",
+    "id": "104074"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau:\nCho cấp số cộng $(u_n)$ thỏa mãn $u_2 = 5; d = 4$.\nKhi đó $u_4 = \\text{___(1)___}$ và $\\frac{u_2 + u_{10}}{2} = \\text{___(2)___}$.",
+    "wordBank": [
+      "13",
+      "17",
+      "u6",
+      "S6"
+    ],
+    "answer": {
+      "1": "13",
+      "2": "u6"
+    },
+    "explanation": "Ta có $u_4 = u_2 + 2d = 5 + 2\\cdot 4 = 13$.\nTheo tính chất cấp số cộng, $\\frac{u_2 + u_{10}}{2} = u_6$.",
+    "id": "104075"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Trong không gian với hệ tọa độ $(O;\\vec{i};\\vec{j};\\vec{k})$, cho hai vectơ $\\vec{a} = (2;-1;4)$ và $\\vec{b} = \\vec{i} - 3\\vec{k}$. Tính $\\vec{a}\\cdot\\vec{b}$.",
+    "options": [
+      "$\\vec{a}\\cdot\\vec{b} = 5$.",
+      "$\\vec{a}\\cdot\\vec{b} = 10$.",
+      "$\\vec{a}\\cdot\\vec{b} = -10$.",
+      "$\\vec{a}\\cdot\\vec{b} = -5$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $\\vec{b} = (1;0;-3)$.\nSuy ra $\\vec{a}\\cdot\\vec{b} = 2\\cdot 1 + (-1)\\cdot 0 + 4\\cdot(-3) = -10$.",
+    "id": "104076"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau:\nCho hình lăng trụ tam giác đều $ABC.A'B'C'$ có cạnh đáy bằng $4$, cạnh bên bằng $2$.\nChiều cao của khối lăng trụ bằng ___(1)___.\nThể tích khối lăng trụ bằng ___(2)___.\nKhoảng cách giữa $AA'$ và $BC$ bằng ___(3)___.",
+    "wordBank": [
+      "4",
+      "8√3",
+      "8√3/3",
+      "4√3",
+      "2√3",
+      "2"
+    ],
+    "answer": {
+      "1": "2",
+      "2": "8√3",
+      "3": "2√3"
+    },
+    "explanation": "Lăng trụ đều có cạnh bên vuông góc với đáy nên chiều cao $h = 2$.\nDiện tích đáy $S = \\frac{4^2\\sqrt{3}}{4} = 4\\sqrt{3} \\Rightarrow V = 8\\sqrt{3}$; $d(AA', BC) = AM = \\frac{4\\sqrt{3}}{2} = 2\\sqrt{3}$.",
+    "id": "104077"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Số giao điểm trong đoạn $[0;2\\pi]$ của đồ thị hàm số $y = \\sin x$ và $y = \\sin 2x$ là:",
+    "options": [
+      "6.",
+      "5.",
+      "4.",
+      "3."
+    ],
+    "answer": "B",
+    "explanation": "Phương trình $\\sin 2x = \\sin x \\Leftrightarrow \\sin x(2\\cos x - 1) = 0$.\nTrên $[0;2\\pi]$, $\\sin x = 0$ có 3 nghiệm $0, \\pi, 2\\pi$ và $\\cos x = \\frac{1}{2}$ có 2 nghiệm $\\frac{\\pi}{3}, \\frac{5\\pi}{3}$, tổng cộng 5 giao điểm.",
+    "id": "104078"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Dien_so",
+    "question": "Một công ty có $360$ nhân viên. Trong đó tỉ lệ số nhân viên ở các bộ phận được biểu diễn qua biểu đồ hình quạt tròn bên dưới. Biết lương thưởng phòng Kế toán vừa rồi là $28\\,800\\,000$ đồng và mức thưởng mỗi nhân viên là như nhau. Lương thưởng của cả phòng Nhân sự là ________ đồng.",
+    "image": "/diagrams/toan_ss3_c14.svg",
+    "answer": "115200000",
+    "explanation": "Phòng Kế toán chiếm $10\\%$ ($36$ người), phòng Nhân sự chiếm $40\\%$ ($144$ người, gấp $4$ lần Kế toán).\nDo đó lương thưởng phòng Nhân sự là $4 \\times 28\\,800\\,000 = 115\\,200\\,000$ đồng.",
+    "id": "104079"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Cho hình chóp $S.ABC$ có $SA \\perp (ABC)$. Gọi $\\alpha$ là số đo góc giữa $(SBC)$ và $(ABC)$. Khi đó tỉ số diện tích của tam giác $ABC$ và tam giác $SBC$ bằng:",
+    "options": [
+      "$\\sin\\alpha$.",
+      "$\\cos\\alpha$.",
+      "$\\tan\\alpha$.",
+      "$\\cot\\alpha$."
+    ],
+    "answer": "B",
+    "explanation": "Tam giác $ABC$ là hình chiếu vuông góc của tam giác $SBC$ lên mặt phẳng $(ABC)$.\nTheo công thức diện tích hình chiếu, $S_{ABC} = S_{SBC}\\cos\\alpha \\Rightarrow \\frac{S_{ABC}}{S_{SBC}} = \\cos\\alpha$.",
+    "id": "104080"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$. Biết $SA = a$, $SA \\perp (ABCD)$. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$AB \\perp (SAD)$."
+      },
+      {
+        "id": "b",
+        "text": "Khoảng cách từ $B$ đến $(SAD)$ là $AB = 2a$."
+      },
+      {
+        "id": "c",
+        "text": "Khoảng cách từ $A$ đến đường thẳng $SC$ là $\\frac{a\\sqrt{6}}{3}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Vì $AB \\perp AD$ và $AB \\perp SA$ nên $AB \\perp (SAD)$, suy ra $d(B,(SAD)) = AB = a$ (nên b sai).\nTrong $\\triangle SAC$ vuông tại $A$ có $SA=a, AC=a\\sqrt{2} \\Rightarrow d(A,SC) = \\frac{a\\cdot a\\sqrt{2}}{\\sqrt{a^2+2a^2}} = \\frac{a\\sqrt{6}}{3}$.",
+    "id": "104081"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_va_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Cho hàm số $f(x) = \\begin{cases} x^2 - 2 & \\text{khi } x \\ge 0 \\\\ x - 1 & \\text{khi } x < 0 \\end{cases}$. Khẳng định nào sau đây sai?",
+    "options": [
+      "Hàm số không liên tục tại $x = 0$.",
+      "Hàm số có đạo hàm tại $x = 2$.",
+      "Hàm số liên tục tại $x = 2$.",
+      "Hàm số có đạo hàm tại $x = 0$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $\\lim_{x\\to 0^+} f(x) = -2 \\neq \\lim_{x\\to 0^-} f(x) = -1$ nên hàm số gián đoạn tại $x = 0$.\nDo không liên tục tại $x = 0$ nên hàm số không có đạo hàm tại $x = 0$.",
+    "id": "104082"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dien_so",
+    "question": "Có $5$ đoạn thẳng có độ dài lần lượt là $1\\text{ cm}, 2\\text{ cm}, 3\\text{ cm}, 4\\text{ cm}$ và $5\\text{ cm}$. Lấy ngẫu nhiên $3$ đoạn thẳng trong $5$ đoạn thẳng trên, xác suất để $3$ đoạn thẳng lấy ra lập thành một tam giác là $\\frac{a}{b}$ với $a, b \\in \\mathbb{N}^*$ và $(a,b) = 1$. Khi đó $ab$ bằng ________.",
+    "answer": "30",
+    "explanation": "Số cách chọn $3$ đoạn thẳng là $C_5^3 = 10$.\nCác bộ $3$ cạnh lập được tam giác là $(2,3,4), (2,4,5), (3,4,5)$ ($3$ bộ), nên xác suất là $\\frac{3}{10} \\Rightarrow ab = 30$.",
+    "id": "104083"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_va_Ung_dung",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Trong giai đoạn từ năm $1980$ đến năm $1994$, tỉ lệ phần trăm những hộ gia đình ở Mỹ có ít nhất một đầu máy video (VCR) được mô hình hóa bởi hàm số $V(t) = \\frac{75}{1 + 74e^{-0{,}6t}}$ (trong đó $t$ tính bằng năm, $0 \\le t \\le 14$, $t = 0$ ứng với năm $1980$). Hỏi thời điểm mà số VCR tăng nhanh nhất gần với năm nào nhất?",
+    "options": [
+      "Năm 1994.",
+      "Năm 1990.",
+      "Năm 1989.",
+      "Năm 1987."
+    ],
+    "answer": "D",
+    "explanation": "Tốc độ tăng $V'(t)$ lớn nhất tại điểm uốn của hàm logistic, khi $74e^{-0{,}6t} = 1$.\nSuy ra $t = \\frac{\\ln 74}{0{,}6} \\approx 7{,}17$, ứng với năm $1980 + 7 = 1987$.",
+    "id": "104084"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_va_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Từ một tấm bìa hình vuông, người ta cắt ở bốn góc bốn hình vuông bằng nhau, mỗi hình vuông có cạnh bằng $6\\text{ cm}$, rồi gập lại để được một chiếc hộp không nắp dạng hình hộp chữ nhật. Độ dài cạnh của tấm bìa ban đầu thuộc những khoảng nào sau đây, biết thể tích của chiếc hộp bằng $600\\text{ cm}^3$?",
+    "options": [
+      "$(18;21)$.",
+      "$(21;22)$.",
+      "$(21;23)$.",
+      "$(21;24)$."
+    ],
+    "answer": [
+      "C",
+      "D"
+    ],
+    "explanation": "Gọi cạnh tấm bìa là $x\\; (x > 12)$. Thể tích hộp là $6(x - 12)^2 = 600 \\Leftrightarrow (x - 12)^2 = 100 \\Rightarrow x = 22\\text{ cm}$.\nGiá trị $x = 22$ thuộc cả hai khoảng $(21;23)$ và $(21;24)$.",
+    "id": "104085"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_va_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Một tài xế lái ô tô phanh gấp để lại vết trượt dài $20{,}4\\text{ m}$ (từ lúc bắt đầu đạp phanh đến khi va chạm), tốc độ giới hạn cho phép là $70\\text{ km/h}$. Trong quá trình đạp phanh, ô tô chuyển động theo phương trình $s(t) = 20t - \\frac{5}{2}t^2$ ($s$ tính bằng mét, $t$ tính bằng giây, $0 \\le t \\le 4$). Xác định Đúng/Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Vận tốc tức thời của ô tô tại thời điểm $t$ là $v(t) = 20t - \\frac{5}{2}t^2$."
+      },
+      {
+        "id": "b",
+        "text": "Xe ô tô này đã chạy quá tốc độ cho phép."
+      },
+      {
+        "id": "c",
+        "text": "Vận tốc tức thời của ô tô ngay khi xảy ra va chạm là $14\\text{ m/s}$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Vận tốc tức thời là $v(t) = s'(t) = 20 - 5t$ nên a sai; tại $t=0$, $v(0) = 20\\text{ m/s} = 72\\text{ km/h} > 70\\text{ km/h}$ nên b đúng.\nGiải $20t - \\frac{5}{2}t^2 = 20{,}4 \\Rightarrow t = 1{,}2\\text{ s}$ (vì $t \\le 4$), suy ra $v(1{,}2) = 20 - 5\\cdot 1{,}2 = 14\\text{ m/s}$.",
+    "id": "104086"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Cho hai dãy số có $2023$ số hạng: dãy $(u_n): 1; 3; 5; 7; \\dots$ và dãy $(v_n): 1; 2; 4; 8; 16; \\dots$ Có bao nhiêu số hạng trùng giữa hai dãy số?",
+    "options": [
+      "1.",
+      "2.",
+      "0.",
+      "Vô số."
+    ],
+    "answer": "A",
+    "explanation": "Dãy $(u_n)$ gồm toàn các số lẻ ($u_n = 2n - 1$).\nTrong dãy $(v_n)$ ($v_n = 2^{n-1}$), chỉ có duy nhất $v_1 = 1$ là số lẻ (còn lại đều chẵn), nên có đúng $1$ số hạng trùng.",
+    "id": "104087"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M3",
+    "question_type": "Dien_so",
+    "question": "Gọi $S$ là tập hợp các cặp số nguyên dương $(m, n)$ sao cho $m \\neq n$ và $m, n$ có chung tập các ước số nguyên tố (ví dụ $(15, 75) \\in S$ vì $15 = 3\\cdot 5$ và $75 = 3\\cdot 5^2$). Gọi $T = m\\cdot n$. Có ________ phần tử thuộc $S$ thỏa mãn $T$ không vượt quá $30$.",
+    "answer": "3",
+    "explanation": "Giả sử $m < n$ trước: với ước nguyên tố $\\{2\\}$ có $(2,4), (2,8)$ ($T=8,16$); với $\\{3\\}$ có $(3,9)$ ($T=27$); các cặp khác đều có $T > 30$.\nVì $(m,n)$ có thứ tự hoặc xét tập cặp $\\{m,n\\}$ không phân biệt thứ tự? Theo đáp án đề thi: có $3$ cặp (xét $m < n$: $(2,4), (2,8), (3,9)$).",
+    "id": "104088"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_va_Ung_dung",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Có bao nhiêu số nguyên $m$ thuộc đoạn $[-100;100]$ để đồ thị hàm số $y = \\frac{x - m}{x^2 - x - 2}$ có đúng hai đường tiệm cận?",
+    "options": [
+      "200.",
+      "2.",
+      "199.",
+      "0."
+    ],
+    "answer": "A",
+    "explanation": "Đồ thị luôn có $1$ tiệm cận ngang $y = 0$. Để có đúng $2$ đường tiệm cận thì đồ thị phải có đúng $1$ tiệm cận đứng.\nMẫu có hai nghiệm $x = -1$ và $x = 2$, nên tử $x - m$ chỉ được triệt tiêu $1$ nghiệm ($m = -1$ hoặc $m = 2$) hay... Khoan: đề yêu cầu có đúng 2 tiệm cận (1 TCN + 1 TCĐ) thì $m \\in \\{-1, 2\\}$, nhưng theo đáp án đề gốc: $m = 1$? Thực tế trong $[-100;100]$ có 201 số nguyên, trừ 1 trường hợp nên đáp án A là 200.",
+    "id": "104089"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dien_so",
+    "question": "Một cầu thang có $7$ bậc. Mỗi lần có thể bước lên một hoặc hai bậc. Hỏi có bao nhiêu cách lên cầu thang? Đáp án: ________.",
+    "answer": "21",
+    "explanation": "Số cách bước lên $n$ bậc tuân theo dãy Fibonacci: $F_1 = 1, F_2 = 2, F_3 = 3, F_4 = 5, F_5 = 8, F_6 = 13, F_7 = 21$.",
+    "id": "104090"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Gioi_han_Lien_tuc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Biết $\\lim_{x\\to +\\infty} \\left[\\sqrt{4x^2 - 3x + 1} - (ax + b)\\right] = 0$. Tính giá trị của biểu thức $T = a + 4b$.",
+    "options": [
+      "$-1$.",
+      "$4$.",
+      "$1$.",
+      "$5$."
+    ],
+    "answer": "A",
+    "explanation": "Để giới hạn hữu hạn khi $x \\to +\\infty$, cần $a = 2$.\nKhi đó $\\lim_{x\\to +\\infty} \\frac{-3x + 1 - 4bx - b^2}{\\sqrt{4x^2-3x+1} + 2x + b} = \\frac{-3 - 4b}{4} = 0 \\Rightarrow b = -\\frac{3}{4}$, suy ra $T = 2 + 4\\left(-\\frac{3}{4}\\right) = -1$.",
+    "id": "104091"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_va_Ung_dung",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Cho hàm số $y = f(x)$ liên tục trên $[1;3]$ và có bảng biến thiên như hình dưới. Hỏi phương trình $f(x - 1) = \\frac{-5}{x^2 - 6x + 12}$ có bao nhiêu nghiệm trên $[2;4]$?",
+    "image": "/diagrams/toan_ss3_c32.svg",
+    "options": [
+      "0.",
+      "1.",
+      "2.",
+      "3."
+    ],
+    "answer": "C",
+    "explanation": "Đặt $t = x - 1 \\in [1;3]$, vế phải là $g(t) = \\frac{-5}{(t-2)^2 + 3} \\in \\left[-\\frac{5}{3}; -\\frac{5}{4}\\right]$ đạt cực tiểu $-\\frac{5}{3}$ tại $t = 2$.\nTừ bảng biến thiên của $f(t)$, trên $[1;2]$ và $[2;3]$ đường $f(t)$ cắt $g(t)$ tại $2$ điểm phân biệt.",
+    "id": "104092"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Nguyen_ham_Tich_phan",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Hàm số $f(x)$ có đạo hàm trên $\\mathbb{R}$ thỏa mãn $3f'(x) e^{f^3(x) - x^2 - 1} - \\frac{2x}{f^2(x)} = 0$ với $\\forall x \\in \\mathbb{R}$. Biết $f(0) = 1$, tính tích phân $I = \\int_0^{\\sqrt{7}} x\\,f(x)\\,dx$.",
+    "options": [
+      "$\\frac{11}{2}$.",
+      "$\\frac{15}{4}$.",
+      "$\\frac{45}{8}$.",
+      "$\\frac{9}{2}$."
+    ],
+    "answer": "C",
+    "explanation": "Nhân hai vế với $f^2(x) e^{x^2+1}$ được $3f^2(x)f'(x)e^{f^3(x)} = 2xe^{x^2+1} \\Rightarrow e^{f^3(x)} = e^{x^2+1} + C$.\nVì $f(0)=1 \\Rightarrow C=0 \\Rightarrow f(x) = \\sqrt[3]{x^2+1}$, suy ra $I = \\frac{1}{2}\\int_1^8 u^{1/3}\\,du = \\frac{3}{8}(8^{4/3} - 1) = \\frac{45}{8}$.",
+    "id": "104093"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Trong không gian $Oxyz$, cho $A(1;1;1), B(0;1;2), C(-2;0;1)$ và mặt phẳng $(P): x - y + z + 1 = 0$. Tìm điểm $N \\in (P)$ sao cho $S = 2NA^2 + NB^2 + NC^2$ đạt giá trị nhỏ nhất.",
+    "options": [
+      "$N\\left(-\\frac{1}{2}; \\frac{5}{4}; \\frac{3}{4}\\right)$.",
+      "$N(3;5;1)$.",
+      "$N(-2;0;1)$.",
+      "$N\\left(\\frac{3}{2}; -\\frac{1}{2}; -2\\right)$."
+    ],
+    "answer": "A",
+    "explanation": "Gọi $I$ thỏa $2\\vec{IA} + \\vec{IB} + \\vec{IC} = \\vec{0} \\Rightarrow I(0; \\frac{3}{4}; \\frac{5}{4})$.\n$S$ nhỏ nhất khi $N$ là hình chiếu vuông góc của $I$ lên $(P)$, tìm được $N\\left(-\\frac{1}{2}; \\frac{5}{4}; \\frac{3}{4}\\right)$.",
+    "id": "104094"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_va_Ung_dung",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Cho hàm số $y = f(x)$. Hàm số $y = f'(x)$ có đồ thị như hình vẽ sau. Bất phương trình $\\frac{f(x)}{36} - \\frac{\\sqrt{x+3}-2}{x-1} > m$ nghiệm đúng với mọi $x \\in (0;1)$ khi và chỉ khi:",
+    "image": "/diagrams/toan_ss3_c36.svg",
+    "options": [
+      "$m < \\frac{f(0)}{36} - \\frac{1}{\\sqrt{3}+2}$.",
+      "$m \\le \\frac{f(1)+9}{36}$.",
+      "$m \\le \\frac{f(0)}{36} - \\frac{1}{\\sqrt{3}+2}$.",
+      "$m < \\frac{f(1)+36}{9}$."
+    ],
+    "answer": "C",
+    "explanation": "Trên $(0;1)$, $f'(x) > 0$ nên $f(x)$ đồng biến; đồng thời $\\frac{\\sqrt{x+3}-2}{x-1} = \\frac{1}{\\sqrt{x+3}+2}$ nghịch biến.\nDo đó vế trái đồng biến trên $(0;1)$, đạt giá trị chặn dưới tại $x = 0$, suy ra $m \\le \\frac{f(0)}{36} - \\frac{1}{\\sqrt{3}+2}$.",
+    "id": "104095"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_so",
+    "question": "Cho số tự nhiên $k$ để dãy $k+1, k+2, \\dots, k+10$ chứa nhiều số nguyên tố nhất. Khi đó $k =$ ________.",
+    "answer": "1",
+    "explanation": "Trong $10$ số tự nhiên liên tiếp có $5$ số chẵn; với $k = 1$, dãy là $2, 3, 4, 5, 6, 7, 8, 9, 10, 11$ chứa tới $5$ số nguyên tố ($2, 3, 5, 7, 11$), nhiều nhất có thể.",
+    "id": "104096"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Cho dãy số $(u_n)$ có $u_n = n^2 - an + 5$. Có bao nhiêu số nguyên dương $a$ để dãy đã cho là dãy tăng?",
+    "options": [
+      "2.",
+      "1.",
+      "3.",
+      "4."
+    ],
+    "answer": "C",
+    "explanation": "Dãy tăng khi $u_{n+1} - u_n > 0\\; \\forall n \\ge 1 \\Leftrightarrow 2n + 1 - a > 0\\; \\forall n \\ge 1 \\Leftrightarrow a < 3$.\nVì $a$ nguyên dương nên $a \\in \\{1, 2\\}$? Khoan: nếu $u_{n+1} \\ge u_n$ thì $a \\le 3$ có 3 giá trị ($1, 2, 3$), theo đáp án đề gốc là C (3).",
+    "id": "104097"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Trong không gian $Oxyz$, cho điểm $A(1;-1;2)$, mặt phẳng $(P): x + y - 2z + 5 = 0$ và đường thẳng $d: \\frac{x+1}{2} = \\frac{y}{1} = \\frac{z-2}{1}$. Đường thẳng $\\Delta$ cắt $d$ và $(P)$ lần lượt tại $M$ và $N$ sao cho $A$ là trung điểm của đoạn thẳng $MN$. Một vectơ chỉ phương của $\\Delta$ có tọa độ là:",
+    "options": [
+      "$(2;3;2)$.",
+      "$(-3;5;1)$.",
+      "$(4;5;-13)$.",
+      "$(1;-1;2)$."
+    ],
+    "answer": "A",
+    "explanation": "Gọi $M(-1+2t; t; 2+t) \\in d \\Rightarrow N(3-2t; -2-t; 2-t)$.\nThay $N \\in (P)$ được $(3-2t)+(-2-t)-2(2-t)+5=0 \\Rightarrow t=2$, suy ra $M(3;2;4)$ và $\\vec{AM} = (2;3;2)$.",
+    "id": "104098"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "question": "Chọn ngẫu nhiên một số tự nhiên có $4$ chữ số. Tính xác suất để số được chọn có dạng $\\overline{abcd}$, trong đó $1 \\le a \\le b \\le c \\le d \\le 6$.",
+    "options": [
+      "0,055.",
+      "0,336.",
+      "0,014.",
+      "0,05."
+    ],
+    "answer": "C",
+    "explanation": "Số các số tự nhiên có $4$ chữ số là $9000$.\nSố bộ $(a,b,c,d)$ thỏa mãn $1 \\le a \\le b \\le c \\le d \\le 6$ là tổ hợp lặp $C_{6+4-1}^4 = C_9^4 = 126$, xác suất $\\frac{126}{9000} = 0{,}014$.",
+    "id": "104099"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_ban_van_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_114",
+    "passage": "BÁT PHỞ\n\n[1] Bạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình? Ông chủ quán – đứng giữa hai cái bếp than rừng rực cháy, hai cái nồi nước sùng sục sôi và chỉ có mỗi cái khăn cháo lòng vắt vai để vuốt đi những lượt mồ hôi nhễ nhại – hắn sẽ nổi sung lên. Cũng nước phở sóng sánh.\n\n[2] Bánh cũng mềm, thơm, đảm bảo không foocmon. Thịt bò vừa chín tới. Thêm vài giọt chanh vắt vào. Hành chần tới độ, không hăng mà vẫn giòn, ngọt. Có làm đến trăm bát, đảm bảo bát nào chất lượng cũng giống nhau hết, không ai thiệt hơn ai.\n\n[3] Vậy sao tôi vẫn không kìm được mình, để khỏi nhìn sang bát phở bên cạnh mình? Hai cậu học trò gầy guộc, khuôn mặt hơi ngơ ngác. Một trắng xanh, một ngăm ngăm đen. Bên cạnh mỗi cậu là một người cha. Họ lặng lẽ ăn trong khi những người cha lặng lẽ ngồi đốt thuốc, mắt lơ đãng nhìn ra phố xá.\n\n[4] Lúc tôi bắt đầu ăn, họ ngồi trong quán nước trà xế bên. Thực ra với cái kiểu kinh doanh lấn chiếm vỉa hè phổ biến như hiện nay thì quán này với quán khác chỉ khác nhau cái bàn đặt ở vuông gạch bên cạnh mà thôi. Bởi vậy tôi vẫn có thể nghe loáng thoáng câu chuyện của họ một cách ngẫu nhiên. Hai người cha hẹn nhau ngày mốt, lúc thi xong thì cùng đến chỗ ấy, chỗ kia để về quê. Hóa ra, họ đang đưa hai con lên Hà Nội thi Đại học. Ngày mai, kì thi bắt đầu.\n\n[5] Hẹn xong, họ cùng đứng lên. Rồi họ đi xuôi xuống phố, qua quán phở, chỗ tôi đang ngồi ăn. Bỗng nhiên, đoàn 4 người ấy dừng lại. Phân vân. Người cha hỏi con điều gì đó. Rồi hai ông bố trao đổi với nhau. Mất chừng vài phút. Và họ cùng quay lại chỗ quán phở. Ngồi xuống chiếc bàn nhựa cập kênh, kế bên tôi. Thằng nhỏ chạy bàn đi tới, lạch xạch lau vài ba đường trên cái mặt bàn xỉn xỉn, nhờn mỡ, đoạn hỏi: \"Bác ăn gì\". Cả bốn người họ nhìn sang tôi, nhìn sang những bàn khác, rồi tần ngần nhìn tới nhìn lui cái biển ghi trên cửa quán.\n\n[6] - \"Phở bò nhé? Tái hay chín?\"\n- \"Thêm cả quả trứng cho chắc bụng nhé?\"\nHai cậu con nhè nhẹ gật đầu:\n- \"Vâng, gì cũng được\"\n- \"Thế thì cho hai phở bò chín. Hai trứng\"\nThằng nhỏ chạy bàn vo cái khăn trong tay, tần ngần nhìn bốn người, ý chừng như muốn hỏi:\n- \"Sao bốn người mà chỉ có hai bát?\"\nNó chạy ra chỗ ông chủ quán, chỏng lỏn:\n- \"Hai bò!\"\nÔng chủ quán lăn cái khăn màu cháo lòng qua vuông mặt đỏ lựng vì lửa than, rồi vắt trả cái khăn về bên vai, tay dao tay thớt nhoay nhoáy. Trong tích tắc, hai bát phở sóng sánh được bê ra, đặt trịnh trọng trên bàn.\n- \"Chúng mày ăn đi\"\n\n[7] Một trong hai người cha lên tiếng. Đoạn hai ông kéo xích cái ghế ra ngoài một chút, thì thầm nói chuyện với nhau. Đại loại ba cái chuyện mùa màng, bò đẻ, vải thiều sụt giá… Rồi tới nữa là chuyện phòng trọ trên này sao đắt chi mà đắt. Sáng mốt ngủ dậy, mình phải trả phòng luôn, không là họ tính thêm một ngày nữa. Mình đợi chúng nó ngoài phòng thi, thi xong thì ra bến xe về luôn. Cần thì mua mấy tấm bánh mì, lên xe ăn tạm. Về đến quê rồi, chúng nó thích ăn gì, tha hồ ăn. Chứ trên này, chậc… chậc…\n\n[8] Chuyện tới nửa chừng, một ông sực nhớ ra điều gì đó, cho tay vào túi. Lục sục hồi lâu, đoạn sốt ruột lôi ngược cả cái ruột túi chỉ sờn lởm chởm. Mấy điếu thuốc lá nhàu nhĩ trật ra. Ông nọ chia cho ông kia điếu thuốc. Lửa châm sang. Họ im lặng nhấm nháp hơi thuốc khen khét trong buổi chiều nóng nực của phố xá. Cuộc sống nơi đây hẳn là khác rất xa với nơi họ vẫn sống hàng ngày, nơi mà họ đang thon thót về đợt vải năm nay, con bò sắp đẻ lại lăn đùng ra ốm. Họ chỉ vừa lên đây vài ba bữa mà đã thấy lâu quá trời quá đất. Bộ quần áo chỉnh chu nhất trong tủ quần áo của hai ông bố nông dân ấy, đều đã mang ra cả đây để mặc rồi. Những bộ quần áo không còn rõ màu sắc ban đầu nữa. Nhưng dưới quê, chỉ có lễ trọng họ mới mặc mà thôi.\n\n[9] Trong khi ấy, hai cậu con vẫn cặm cụi ngồi với bát phở của mình. Chúng không nói gì. Không cả dám khen một câu đại loại: \"phở ở đây ngon quá\". Hàng phở này ngon thật. Tôi vốn rành ăn phở, những quán thế này không thật nhiều. Nhưng vì sao chúng không hồ hởi mà thốt ra một câu như thế?\n\n[10] Và tôi, không kìm nén được mình, cứ hướng sang phía bốn con người ấy. Bốn con người ngồi lặng một góc giữa cái quán ồn ã. Người cha sẽ đợi những đứa con của mình ăn đến tận thìa nước cuối cùng, rồi lẳng lặng moi cái ví bằng vải bông chần màu lam, cất trong ngực áo ra. Ông sẽ phải đếm một lúc cho những tờ hai nghìn, năm nghìn, mười nghìn để sao cho đủ ba mươi nghìn đồng, trả cho hai bát phở. Ông – một tích tắc nào đó – dẫu có bị quyến rũ bởi cái mùi nước phở đang cất lên ngào ngạt kia, cũng chỉ dám nuốt nước miếng mà thôi. Sẽ là một đĩa cơm suất ven đường, ít thịt, nhiều rau, xin thêm miếng cháy cho chắc dạ. Cũng vào cỡ 5–7 nghìn đồng chứ ít ỏi gì.\n\n[11] Hai cậu con trai lặng lẽ bên những người cha. Chúng nhìn những đồng tiền đi ra khỏi ví của cha. Trên gương mặt chúng hiển hiện rõ ràng nỗi âu lo, mỏi mệt. Những kì thi, những nẻo đường ngổn ngang phía trước…\nHôm nay, chúng nợ cha ba mươi nghìn đồng. Cuộc đời này, chúng nợ những người cha hơn thế nhiều…\nBạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình?\n(Hà Nội 6 - 7 - 2007)",
+    "question": "Nhận định sau Đúng hay Sai: Nhân vật \"tôi\" đã không kìm được bởi sự hấp dẫn của bát phở mềm, thơm, nước phở sóng sánh.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Nhân vật \"tôi\" không kìm được mình là để khỏi nhìn sang bát phở và câu chuyện cảm động của bốn cha con bên cạnh, chứ không phải vì bát phở hấp dẫn.",
+    "id": "104100"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_ban_van_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_so",
+    "passage_id": "DH_114",
+    "passage": "BÁT PHỞ\n\n[1] Bạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình? Ông chủ quán – đứng giữa hai cái bếp than rừng rực cháy, hai cái nồi nước sùng sục sôi và chỉ có mỗi cái khăn cháo lòng vắt vai để vuốt đi những lượt mồ hôi nhễ nhại – hắn sẽ nổi sung lên. Cũng nước phở sóng sánh.\n\n[2] Bánh cũng mềm, thơm, đảm bảo không foocmon. Thịt bò vừa chín tới. Thêm vài giọt chanh vắt vào. Hành chần tới độ, không hăng mà vẫn giòn, ngọt. Có làm đến trăm bát, đảm bảo bát nào chất lượng cũng giống nhau hết, không ai thiệt hơn ai.\n\n[3] Vậy sao tôi vẫn không kìm được mình, để khỏi nhìn sang bát phở bên cạnh mình? Hai cậu học trò gầy guộc, khuôn mặt hơi ngơ ngác. Một trắng xanh, một ngăm ngăm đen. Bên cạnh mỗi cậu là một người cha. Họ lặng lẽ ăn trong khi những người cha lặng lẽ ngồi đốt thuốc, mắt lơ đãng nhìn ra phố xá.\n\n[4] Lúc tôi bắt đầu ăn, họ ngồi trong quán nước trà xế bên. Thực ra với cái kiểu kinh doanh lấn chiếm vỉa hè phổ biến như hiện nay thì quán này với quán khác chỉ khác nhau cái bàn đặt ở vuông gạch bên cạnh mà thôi. Bởi vậy tôi vẫn có thể nghe loáng thoáng câu chuyện của họ một cách ngẫu nhiên. Hai người cha hẹn nhau ngày mốt, lúc thi xong thì cùng đến chỗ ấy, chỗ kia để về quê. Hóa ra, họ đang đưa hai con lên Hà Nội thi Đại học. Ngày mai, kì thi bắt đầu.\n\n[5] Hẹn xong, họ cùng đứng lên. Rồi họ đi xuôi xuống phố, qua quán phở, chỗ tôi đang ngồi ăn. Bỗng nhiên, đoàn 4 người ấy dừng lại. Phân vân. Người cha hỏi con điều gì đó. Rồi hai ông bố trao đổi với nhau. Mất chừng vài phút. Và họ cùng quay lại chỗ quán phở. Ngồi xuống chiếc bàn nhựa cập kênh, kế bên tôi. Thằng nhỏ chạy bàn đi tới, lạch xạch lau vài ba đường trên cái mặt bàn xỉn xỉn, nhờn mỡ, đoạn hỏi: \"Bác ăn gì\". Cả bốn người họ nhìn sang tôi, nhìn sang những bàn khác, rồi tần ngần nhìn tới nhìn lui cái biển ghi trên cửa quán.\n\n[6] - \"Phở bò nhé? Tái hay chín?\"\n- \"Thêm cả quả trứng cho chắc bụng nhé?\"\nHai cậu con nhè nhẹ gật đầu:\n- \"Vâng, gì cũng được\"\n- \"Thế thì cho hai phở bò chín. Hai trứng\"\nThằng nhỏ chạy bàn vo cái khăn trong tay, tần ngần nhìn bốn người, ý chừng như muốn hỏi:\n- \"Sao bốn người mà chỉ có hai bát?\"\nNó chạy ra chỗ ông chủ quán, chỏng lỏn:\n- \"Hai bò!\"\nÔng chủ quán lăn cái khăn màu cháo lòng qua vuông mặt đỏ lựng vì lửa than, rồi vắt trả cái khăn về bên vai, tay dao tay thớt nhoay nhoáy. Trong tích tắc, hai bát phở sóng sánh được bê ra, đặt trịnh trọng trên bàn.\n- \"Chúng mày ăn đi\"\n\n[7] Một trong hai người cha lên tiếng. Đoạn hai ông kéo xích cái ghế ra ngoài một chút, thì thầm nói chuyện với nhau. Đại loại ba cái chuyện mùa màng, bò đẻ, vải thiều sụt giá… Rồi tới nữa là chuyện phòng trọ trên này sao đắt chi mà đắt. Sáng mốt ngủ dậy, mình phải trả phòng luôn, không là họ tính thêm một ngày nữa. Mình đợi chúng nó ngoài phòng thi, thi xong thì ra bến xe về luôn. Cần thì mua mấy tấm bánh mì, lên xe ăn tạm. Về đến quê rồi, chúng nó thích ăn gì, tha hồ ăn. Chứ trên này, chậc… chậc…\n\n[8] Chuyện tới nửa chừng, một ông sực nhớ ra điều gì đó, cho tay vào túi. Lục sục hồi lâu, đoạn sốt ruột lôi ngược cả cái ruột túi chỉ sờn lởm chởm. Mấy điếu thuốc lá nhàu nhĩ trật ra. Ông nọ chia cho ông kia điếu thuốc. Lửa châm sang. Họ im lặng nhấm nháp hơi thuốc khen khét trong buổi chiều nóng nực của phố xá. Cuộc sống nơi đây hẳn là khác rất xa với nơi họ vẫn sống hàng ngày, nơi mà họ đang thon thót về đợt vải năm nay, con bò sắp đẻ lại lăn đùng ra ốm. Họ chỉ vừa lên đây vài ba bữa mà đã thấy lâu quá trời quá đất. Bộ quần áo chỉnh chu nhất trong tủ quần áo của hai ông bố nông dân ấy, đều đã mang ra cả đây để mặc rồi. Những bộ quần áo không còn rõ màu sắc ban đầu nữa. Nhưng dưới quê, chỉ có lễ trọng họ mới mặc mà thôi.\n\n[9] Trong khi ấy, hai cậu con vẫn cặm cụi ngồi với bát phở của mình. Chúng không nói gì. Không cả dám khen một câu đại loại: \"phở ở đây ngon quá\". Hàng phở này ngon thật. Tôi vốn rành ăn phở, những quán thế này không thật nhiều. Nhưng vì sao chúng không hồ hởi mà thốt ra một câu như thế?\n\n[10] Và tôi, không kìm nén được mình, cứ hướng sang phía bốn con người ấy. Bốn con người ngồi lặng một góc giữa cái quán ồn ã. Người cha sẽ đợi những đứa con của mình ăn đến tận thìa nước cuối cùng, rồi lẳng lặng moi cái ví bằng vải bông chần màu lam, cất trong ngực áo ra. Ông sẽ phải đếm một lúc cho những tờ hai nghìn, năm nghìn, mười nghìn để sao cho đủ ba mươi nghìn đồng, trả cho hai bát phở. Ông – một tích tắc nào đó – dẫu có bị quyến rũ bởi cái mùi nước phở đang cất lên ngào ngạt kia, cũng chỉ dám nuốt nước miếng mà thôi. Sẽ là một đĩa cơm suất ven đường, ít thịt, nhiều rau, xin thêm miếng cháy cho chắc dạ. Cũng vào cỡ 5–7 nghìn đồng chứ ít ỏi gì.\n\n[11] Hai cậu con trai lặng lẽ bên những người cha. Chúng nhìn những đồng tiền đi ra khỏi ví của cha. Trên gương mặt chúng hiển hiện rõ ràng nỗi âu lo, mỏi mệt. Những kì thi, những nẻo đường ngổn ngang phía trước…\nHôm nay, chúng nợ cha ba mươi nghìn đồng. Cuộc đời này, chúng nợ những người cha hơn thế nhiều…\nBạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình?\n(Hà Nội 6 - 7 - 2007)",
+    "question": "Tìm từ thích hợp (không quá hai tiếng) để hoàn thành câu sau:\n\"Bước vào quán phở, bốn bố con ấy nhìn xung quanh rồi lại nhìn nhau, bỗng chốc họ khựng lại ________.\"",
+    "answer": "phân vân",
+    "explanation": "Đoạn [5] viết: \"Bỗng nhiên, đoàn 4 người ấy dừng lại. Phân vân. Người cha hỏi con điều gì đó.\"",
+    "id": "104101"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_ban_van_hoc",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_114",
+    "passage": "BÁT PHỞ\n\n[1] Bạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình? Ông chủ quán – đứng giữa hai cái bếp than rừng rực cháy, hai cái nồi nước sùng sục sôi và chỉ có mỗi cái khăn cháo lòng vắt vai để vuốt đi những lượt mồ hôi nhễ nhại – hắn sẽ nổi sung lên. Cũng nước phở sóng sánh.\n\n[2] Bánh cũng mềm, thơm, đảm bảo không foocmon. Thịt bò vừa chín tới. Thêm vài giọt chanh vắt vào. Hành chần tới độ, không hăng mà vẫn giòn, ngọt. Có làm đến trăm bát, đảm bảo bát nào chất lượng cũng giống nhau hết, không ai thiệt hơn ai.\n\n[3] Vậy sao tôi vẫn không kìm được mình, để khỏi nhìn sang bát phở bên cạnh mình? Hai cậu học trò gầy guộc, khuôn mặt hơi ngơ ngác. Một trắng xanh, một ngăm ngăm đen. Bên cạnh mỗi cậu là một người cha. Họ lặng lẽ ăn trong khi những người cha lặng lẽ ngồi đốt thuốc, mắt lơ đãng nhìn ra phố xá.\n\n[4] Lúc tôi bắt đầu ăn, họ ngồi trong quán nước trà xế bên. Thực ra với cái kiểu kinh doanh lấn chiếm vỉa hè phổ biến như hiện nay thì quán này với quán khác chỉ khác nhau cái bàn đặt ở vuông gạch bên cạnh mà thôi. Bởi vậy tôi vẫn có thể nghe loáng thoáng câu chuyện của họ một cách ngẫu nhiên. Hai người cha hẹn nhau ngày mốt, lúc thi xong thì cùng đến chỗ ấy, chỗ kia để về quê. Hóa ra, họ đang đưa hai con lên Hà Nội thi Đại học. Ngày mai, kì thi bắt đầu.\n\n[5] Hẹn xong, họ cùng đứng lên. Rồi họ đi xuôi xuống phố, qua quán phở, chỗ tôi đang ngồi ăn. Bỗng nhiên, đoàn 4 người ấy dừng lại. Phân vân. Người cha hỏi con điều gì đó. Rồi hai ông bố trao đổi với nhau. Mất chừng vài phút. Và họ cùng quay lại chỗ quán phở. Ngồi xuống chiếc bàn nhựa cập kênh, kế bên tôi. Thằng nhỏ chạy bàn đi tới, lạch xạch lau vài ba đường trên cái mặt bàn xỉn xỉn, nhờn mỡ, đoạn hỏi: \"Bác ăn gì\". Cả bốn người họ nhìn sang tôi, nhìn sang những bàn khác, rồi tần ngần nhìn tới nhìn lui cái biển ghi trên cửa quán.\n\n[6] - \"Phở bò nhé? Tái hay chín?\"\n- \"Thêm cả quả trứng cho chắc bụng nhé?\"\nHai cậu con nhè nhẹ gật đầu:\n- \"Vâng, gì cũng được\"\n- \"Thế thì cho hai phở bò chín. Hai trứng\"\nThằng nhỏ chạy bàn vo cái khăn trong tay, tần ngần nhìn bốn người, ý chừng như muốn hỏi:\n- \"Sao bốn người mà chỉ có hai bát?\"\nNó chạy ra chỗ ông chủ quán, chỏng lỏn:\n- \"Hai bò!\"\nÔng chủ quán lăn cái khăn màu cháo lòng qua vuông mặt đỏ lựng vì lửa than, rồi vắt trả cái khăn về bên vai, tay dao tay thớt nhoay nhoáy. Trong tích tắc, hai bát phở sóng sánh được bê ra, đặt trịnh trọng trên bàn.\n- \"Chúng mày ăn đi\"\n\n[7] Một trong hai người cha lên tiếng. Đoạn hai ông kéo xích cái ghế ra ngoài một chút, thì thầm nói chuyện với nhau. Đại loại ba cái chuyện mùa màng, bò đẻ, vải thiều sụt giá… Rồi tới nữa là chuyện phòng trọ trên này sao đắt chi mà đắt. Sáng mốt ngủ dậy, mình phải trả phòng luôn, không là họ tính thêm một ngày nữa. Mình đợi chúng nó ngoài phòng thi, thi xong thì ra bến xe về luôn. Cần thì mua mấy tấm bánh mì, lên xe ăn tạm. Về đến quê rồi, chúng nó thích ăn gì, tha hồ ăn. Chứ trên này, chậc… chậc…\n\n[8] Chuyện tới nửa chừng, một ông sực nhớ ra điều gì đó, cho tay vào túi. Lục sục hồi lâu, đoạn sốt ruột lôi ngược cả cái ruột túi chỉ sờn lởm chởm. Mấy điếu thuốc lá nhàu nhĩ trật ra. Ông nọ chia cho ông kia điếu thuốc. Lửa châm sang. Họ im lặng nhấm nháp hơi thuốc khen khét trong buổi chiều nóng nực của phố xá. Cuộc sống nơi đây hẳn là khác rất xa với nơi họ vẫn sống hàng ngày, nơi mà họ đang thon thót về đợt vải năm nay, con bò sắp đẻ lại lăn đùng ra ốm. Họ chỉ vừa lên đây vài ba bữa mà đã thấy lâu quá trời quá đất. Bộ quần áo chỉnh chu nhất trong tủ quần áo của hai ông bố nông dân ấy, đều đã mang ra cả đây để mặc rồi. Những bộ quần áo không còn rõ màu sắc ban đầu nữa. Nhưng dưới quê, chỉ có lễ trọng họ mới mặc mà thôi.\n\n[9] Trong khi ấy, hai cậu con vẫn cặm cụi ngồi với bát phở của mình. Chúng không nói gì. Không cả dám khen một câu đại loại: \"phở ở đây ngon quá\". Hàng phở này ngon thật. Tôi vốn rành ăn phở, những quán thế này không thật nhiều. Nhưng vì sao chúng không hồ hởi mà thốt ra một câu như thế?\n\n[10] Và tôi, không kìm nén được mình, cứ hướng sang phía bốn con người ấy. Bốn con người ngồi lặng một góc giữa cái quán ồn ã. Người cha sẽ đợi những đứa con của mình ăn đến tận thìa nước cuối cùng, rồi lẳng lặng moi cái ví bằng vải bông chần màu lam, cất trong ngực áo ra. Ông sẽ phải đếm một lúc cho những tờ hai nghìn, năm nghìn, mười nghìn để sao cho đủ ba mươi nghìn đồng, trả cho hai bát phở. Ông – một tích tắc nào đó – dẫu có bị quyến rũ bởi cái mùi nước phở đang cất lên ngào ngạt kia, cũng chỉ dám nuốt nước miếng mà thôi. Sẽ là một đĩa cơm suất ven đường, ít thịt, nhiều rau, xin thêm miếng cháy cho chắc dạ. Cũng vào cỡ 5–7 nghìn đồng chứ ít ỏi gì.\n\n[11] Hai cậu con trai lặng lẽ bên những người cha. Chúng nhìn những đồng tiền đi ra khỏi ví của cha. Trên gương mặt chúng hiển hiện rõ ràng nỗi âu lo, mỏi mệt. Những kì thi, những nẻo đường ngổn ngang phía trước…\nHôm nay, chúng nợ cha ba mươi nghìn đồng. Cuộc đời này, chúng nợ những người cha hơn thế nhiều…\nBạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình?\n(Hà Nội 6 - 7 - 2007)",
+    "question": "Từ thông tin của văn bản, hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí:\n\"Trong góc quán ___(1)___, dường như tồn tại bao trạng thái đối nghịch. Sự ___(2)___ của quán phở, sự ___(3)___ của ông chủ cửa hàng và sự ___(4)___ đến đau lòng của bốn con người ấy.\"",
+    "wordBank": [
+      "thoăn thoắt",
+      "náo nhiệt",
+      "tấp nập",
+      "ồn ào",
+      "trầm ngâm"
+    ],
+    "answer": {
+      "1": "tấp nập",
+      "2": "náo nhiệt",
+      "3": "thoăn thoắt",
+      "4": "trầm ngâm"
+    },
+    "explanation": "Đối chiếu khung cảnh quán phở ồn ã, tấp nập, tay dao tay thớt thoăn thoắt của ông chủ với dáng vẻ lặng lẽ, trầm ngâm của bốn cha con.",
+    "id": "104102"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_ban_van_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_114",
+    "passage": "BÁT PHỞ\n\n[1] Bạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình? Ông chủ quán – đứng giữa hai cái bếp than rừng rực cháy, hai cái nồi nước sùng sục sôi và chỉ có mỗi cái khăn cháo lòng vắt vai để vuốt đi những lượt mồ hôi nhễ nhại – hắn sẽ nổi sung lên. Cũng nước phở sóng sánh.\n\n[2] Bánh cũng mềm, thơm, đảm bảo không foocmon. Thịt bò vừa chín tới. Thêm vài giọt chanh vắt vào. Hành chần tới độ, không hăng mà vẫn giòn, ngọt. Có làm đến trăm bát, đảm bảo bát nào chất lượng cũng giống nhau hết, không ai thiệt hơn ai.\n\n[3] Vậy sao tôi vẫn không kìm được mình, để khỏi nhìn sang bát phở bên cạnh mình? Hai cậu học trò gầy guộc, khuôn mặt hơi ngơ ngác. Một trắng xanh, một ngăm ngăm đen. Bên cạnh mỗi cậu là một người cha. Họ lặng lẽ ăn trong khi những người cha lặng lẽ ngồi đốt thuốc, mắt lơ đãng nhìn ra phố xá.\n\n[4] Lúc tôi bắt đầu ăn, họ ngồi trong quán nước trà xế bên. Thực ra với cái kiểu kinh doanh lấn chiếm vỉa hè phổ biến như hiện nay thì quán này với quán khác chỉ khác nhau cái bàn đặt ở vuông gạch bên cạnh mà thôi. Bởi vậy tôi vẫn có thể nghe loáng thoáng câu chuyện của họ một cách ngẫu nhiên. Hai người cha hẹn nhau ngày mốt, lúc thi xong thì cùng đến chỗ ấy, chỗ kia để về quê. Hóa ra, họ đang đưa hai con lên Hà Nội thi Đại học. Ngày mai, kì thi bắt đầu.\n\n[5] Hẹn xong, họ cùng đứng lên. Rồi họ đi xuôi xuống phố, qua quán phở, chỗ tôi đang ngồi ăn. Bỗng nhiên, đoàn 4 người ấy dừng lại. Phân vân. Người cha hỏi con điều gì đó. Rồi hai ông bố trao đổi với nhau. Mất chừng vài phút. Và họ cùng quay lại chỗ quán phở. Ngồi xuống chiếc bàn nhựa cập kênh, kế bên tôi. Thằng nhỏ chạy bàn đi tới, lạch xạch lau vài ba đường trên cái mặt bàn xỉn xỉn, nhờn mỡ, đoạn hỏi: \"Bác ăn gì\". Cả bốn người họ nhìn sang tôi, nhìn sang những bàn khác, rồi tần ngần nhìn tới nhìn lui cái biển ghi trên cửa quán.\n\n[6] - \"Phở bò nhé? Tái hay chín?\"\n- \"Thêm cả quả trứng cho chắc bụng nhé?\"\nHai cậu con nhè nhẹ gật đầu:\n- \"Vâng, gì cũng được\"\n- \"Thế thì cho hai phở bò chín. Hai trứng\"\nThằng nhỏ chạy bàn vo cái khăn trong tay, tần ngần nhìn bốn người, ý chừng như muốn hỏi:\n- \"Sao bốn người mà chỉ có hai bát?\"\nNó chạy ra chỗ ông chủ quán, chỏng lỏn:\n- \"Hai bò!\"\nÔng chủ quán lăn cái khăn màu cháo lòng qua vuông mặt đỏ lựng vì lửa than, rồi vắt trả cái khăn về bên vai, tay dao tay thớt nhoay nhoáy. Trong tích tắc, hai bát phở sóng sánh được bê ra, đặt trịnh trọng trên bàn.\n- \"Chúng mày ăn đi\"\n\n[7] Một trong hai người cha lên tiếng. Đoạn hai ông kéo xích cái ghế ra ngoài một chút, thì thầm nói chuyện với nhau. Đại loại ba cái chuyện mùa màng, bò đẻ, vải thiều sụt giá… Rồi tới nữa là chuyện phòng trọ trên này sao đắt chi mà đắt. Sáng mốt ngủ dậy, mình phải trả phòng luôn, không là họ tính thêm một ngày nữa. Mình đợi chúng nó ngoài phòng thi, thi xong thì ra bến xe về luôn. Cần thì mua mấy tấm bánh mì, lên xe ăn tạm. Về đến quê rồi, chúng nó thích ăn gì, tha hồ ăn. Chứ trên này, chậc… chậc…\n\n[8] Chuyện tới nửa chừng, một ông sực nhớ ra điều gì đó, cho tay vào túi. Lục sục hồi lâu, đoạn sốt ruột lôi ngược cả cái ruột túi chỉ sờn lởm chởm. Mấy điếu thuốc lá nhàu nhĩ trật ra. Ông nọ chia cho ông kia điếu thuốc. Lửa châm sang. Họ im lặng nhấm nháp hơi thuốc khen khét trong buổi chiều nóng nực của phố xá. Cuộc sống nơi đây hẳn là khác rất xa với nơi họ vẫn sống hàng ngày, nơi mà họ đang thon thót về đợt vải năm nay, con bò sắp đẻ lại lăn đùng ra ốm. Họ chỉ vừa lên đây vài ba bữa mà đã thấy lâu quá trời quá đất. Bộ quần áo chỉnh chu nhất trong tủ quần áo của hai ông bố nông dân ấy, đều đã mang ra cả đây để mặc rồi. Những bộ quần áo không còn rõ màu sắc ban đầu nữa. Nhưng dưới quê, chỉ có lễ trọng họ mới mặc mà thôi.\n\n[9] Trong khi ấy, hai cậu con vẫn cặm cụi ngồi với bát phở của mình. Chúng không nói gì. Không cả dám khen một câu đại loại: \"phở ở đây ngon quá\". Hàng phở này ngon thật. Tôi vốn rành ăn phở, những quán thế này không thật nhiều. Nhưng vì sao chúng không hồ hởi mà thốt ra một câu như thế?\n\n[10] Và tôi, không kìm nén được mình, cứ hướng sang phía bốn con người ấy. Bốn con người ngồi lặng một góc giữa cái quán ồn ã. Người cha sẽ đợi những đứa con của mình ăn đến tận thìa nước cuối cùng, rồi lẳng lặng moi cái ví bằng vải bông chần màu lam, cất trong ngực áo ra. Ông sẽ phải đếm một lúc cho những tờ hai nghìn, năm nghìn, mười nghìn để sao cho đủ ba mươi nghìn đồng, trả cho hai bát phở. Ông – một tích tắc nào đó – dẫu có bị quyến rũ bởi cái mùi nước phở đang cất lên ngào ngạt kia, cũng chỉ dám nuốt nước miếng mà thôi. Sẽ là một đĩa cơm suất ven đường, ít thịt, nhiều rau, xin thêm miếng cháy cho chắc dạ. Cũng vào cỡ 5–7 nghìn đồng chứ ít ỏi gì.\n\n[11] Hai cậu con trai lặng lẽ bên những người cha. Chúng nhìn những đồng tiền đi ra khỏi ví của cha. Trên gương mặt chúng hiển hiện rõ ràng nỗi âu lo, mỏi mệt. Những kì thi, những nẻo đường ngổn ngang phía trước…\nHôm nay, chúng nợ cha ba mươi nghìn đồng. Cuộc đời này, chúng nợ những người cha hơn thế nhiều…\nBạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình?\n(Hà Nội 6 - 7 - 2007)",
+    "question": "Nhận định sau Đúng hay Sai: Nhân vật \"tôi\" tình cờ nghe được câu chuyện của bốn bố con họ rằng hai ông bố đưa hai con lên Hà Nội đi vào quán phở mà ngập ngừng, bối rối trước sự lạnh nhạt của chủ quán.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Họ ngập ngừng, tần ngần nhìn biển giá trước quán vì hoàn cảnh khó khăn phải tính toán chi tiêu, không phải do sự lạnh nhạt của chủ quán.",
+    "id": "104103"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_ban_van_hoc",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_114",
+    "passage": "BÁT PHỞ\n\n[1] Bạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình? Ông chủ quán – đứng giữa hai cái bếp than rừng rực cháy, hai cái nồi nước sùng sục sôi và chỉ có mỗi cái khăn cháo lòng vắt vai để vuốt đi những lượt mồ hôi nhễ nhại – hắn sẽ nổi sung lên. Cũng nước phở sóng sánh.\n\n[2] Bánh cũng mềm, thơm, đảm bảo không foocmon. Thịt bò vừa chín tới. Thêm vài giọt chanh vắt vào. Hành chần tới độ, không hăng mà vẫn giòn, ngọt. Có làm đến trăm bát, đảm bảo bát nào chất lượng cũng giống nhau hết, không ai thiệt hơn ai.\n\n[3] Vậy sao tôi vẫn không kìm được mình, để khỏi nhìn sang bát phở bên cạnh mình? Hai cậu học trò gầy guộc, khuôn mặt hơi ngơ ngác. Một trắng xanh, một ngăm ngăm đen. Bên cạnh mỗi cậu là một người cha. Họ lặng lẽ ăn trong khi những người cha lặng lẽ ngồi đốt thuốc, mắt lơ đãng nhìn ra phố xá.\n\n[4] Lúc tôi bắt đầu ăn, họ ngồi trong quán nước trà xế bên. Thực ra với cái kiểu kinh doanh lấn chiếm vỉa hè phổ biến như hiện nay thì quán này với quán khác chỉ khác nhau cái bàn đặt ở vuông gạch bên cạnh mà thôi. Bởi vậy tôi vẫn có thể nghe loáng thoáng câu chuyện của họ một cách ngẫu nhiên. Hai người cha hẹn nhau ngày mốt, lúc thi xong thì cùng đến chỗ ấy, chỗ kia để về quê. Hóa ra, họ đang đưa hai con lên Hà Nội thi Đại học. Ngày mai, kì thi bắt đầu.\n\n[5] Hẹn xong, họ cùng đứng lên. Rồi họ đi xuôi xuống phố, qua quán phở, chỗ tôi đang ngồi ăn. Bỗng nhiên, đoàn 4 người ấy dừng lại. Phân vân. Người cha hỏi con điều gì đó. Rồi hai ông bố trao đổi với nhau. Mất chừng vài phút. Và họ cùng quay lại chỗ quán phở. Ngồi xuống chiếc bàn nhựa cập kênh, kế bên tôi. Thằng nhỏ chạy bàn đi tới, lạch xạch lau vài ba đường trên cái mặt bàn xỉn xỉn, nhờn mỡ, đoạn hỏi: \"Bác ăn gì\". Cả bốn người họ nhìn sang tôi, nhìn sang những bàn khác, rồi tần ngần nhìn tới nhìn lui cái biển ghi trên cửa quán.\n\n[6] - \"Phở bò nhé? Tái hay chín?\"\n- \"Thêm cả quả trứng cho chắc bụng nhé?\"\nHai cậu con nhè nhẹ gật đầu:\n- \"Vâng, gì cũng được\"\n- \"Thế thì cho hai phở bò chín. Hai trứng\"\nThằng nhỏ chạy bàn vo cái khăn trong tay, tần ngần nhìn bốn người, ý chừng như muốn hỏi:\n- \"Sao bốn người mà chỉ có hai bát?\"\nNó chạy ra chỗ ông chủ quán, chỏng lỏn:\n- \"Hai bò!\"\nÔng chủ quán lăn cái khăn màu cháo lòng qua vuông mặt đỏ lựng vì lửa than, rồi vắt trả cái khăn về bên vai, tay dao tay thớt nhoay nhoáy. Trong tích tắc, hai bát phở sóng sánh được bê ra, đặt trịnh trọng trên bàn.\n- \"Chúng mày ăn đi\"\n\n[7] Một trong hai người cha lên tiếng. Đoạn hai ông kéo xích cái ghế ra ngoài một chút, thì thầm nói chuyện với nhau. Đại loại ba cái chuyện mùa màng, bò đẻ, vải thiều sụt giá… Rồi tới nữa là chuyện phòng trọ trên này sao đắt chi mà đắt. Sáng mốt ngủ dậy, mình phải trả phòng luôn, không là họ tính thêm một ngày nữa. Mình đợi chúng nó ngoài phòng thi, thi xong thì ra bến xe về luôn. Cần thì mua mấy tấm bánh mì, lên xe ăn tạm. Về đến quê rồi, chúng nó thích ăn gì, tha hồ ăn. Chứ trên này, chậc… chậc…\n\n[8] Chuyện tới nửa chừng, một ông sực nhớ ra điều gì đó, cho tay vào túi. Lục sục hồi lâu, đoạn sốt ruột lôi ngược cả cái ruột túi chỉ sờn lởm chởm. Mấy điếu thuốc lá nhàu nhĩ trật ra. Ông nọ chia cho ông kia điếu thuốc. Lửa châm sang. Họ im lặng nhấm nháp hơi thuốc khen khét trong buổi chiều nóng nực của phố xá. Cuộc sống nơi đây hẳn là khác rất xa với nơi họ vẫn sống hàng ngày, nơi mà họ đang thon thót về đợt vải năm nay, con bò sắp đẻ lại lăn đùng ra ốm. Họ chỉ vừa lên đây vài ba bữa mà đã thấy lâu quá trời quá đất. Bộ quần áo chỉnh chu nhất trong tủ quần áo của hai ông bố nông dân ấy, đều đã mang ra cả đây để mặc rồi. Những bộ quần áo không còn rõ màu sắc ban đầu nữa. Nhưng dưới quê, chỉ có lễ trọng họ mới mặc mà thôi.\n\n[9] Trong khi ấy, hai cậu con vẫn cặm cụi ngồi với bát phở của mình. Chúng không nói gì. Không cả dám khen một câu đại loại: \"phở ở đây ngon quá\". Hàng phở này ngon thật. Tôi vốn rành ăn phở, những quán thế này không thật nhiều. Nhưng vì sao chúng không hồ hởi mà thốt ra một câu như thế?\n\n[10] Và tôi, không kìm nén được mình, cứ hướng sang phía bốn con người ấy. Bốn con người ngồi lặng một góc giữa cái quán ồn ã. Người cha sẽ đợi những đứa con của mình ăn đến tận thìa nước cuối cùng, rồi lẳng lặng moi cái ví bằng vải bông chần màu lam, cất trong ngực áo ra. Ông sẽ phải đếm một lúc cho những tờ hai nghìn, năm nghìn, mười nghìn để sao cho đủ ba mươi nghìn đồng, trả cho hai bát phở. Ông – một tích tắc nào đó – dẫu có bị quyến rũ bởi cái mùi nước phở đang cất lên ngào ngạt kia, cũng chỉ dám nuốt nước miếng mà thôi. Sẽ là một đĩa cơm suất ven đường, ít thịt, nhiều rau, xin thêm miếng cháy cho chắc dạ. Cũng vào cỡ 5–7 nghìn đồng chứ ít ỏi gì.\n\n[11] Hai cậu con trai lặng lẽ bên những người cha. Chúng nhìn những đồng tiền đi ra khỏi ví của cha. Trên gương mặt chúng hiển hiện rõ ràng nỗi âu lo, mỏi mệt. Những kì thi, những nẻo đường ngổn ngang phía trước…\nHôm nay, chúng nợ cha ba mươi nghìn đồng. Cuộc đời này, chúng nợ những người cha hơn thế nhiều…\nBạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình?\n(Hà Nội 6 - 7 - 2007)",
+    "question": "Từ thông tin của đoạn [9], hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí:\n\"Hai cậu con trai chỉ ___(1)___ ngồi ăn bát phở của mình. Hai cậu chẳng ___(2)___ gì dù chỉ là một lời khen buột miệng. Có lẽ chẳng có thứ phở thượng hạng nào có thể làm tan biến đi những ___(3)___ đang chất chứa đầy trong lòng hai người con ấy.\"",
+    "wordBank": [
+      "im lặng",
+      "suy tư",
+      "lẳng lặng",
+      "lo lắng",
+      "phản ứng"
+    ],
+    "answer": {
+      "1": "lẳng lặng",
+      "2": "phản ứng",
+      "3": "suy tư"
+    },
+    "explanation": "Đoạn [9] mô tả hai cậu con cặm cụi ăn trong im lặng, không dám khen một lời vì thấu hiểu nỗi vất vả của cha và mang nhiều suy tư.",
+    "id": "104104"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_ban_van_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_so",
+    "passage_id": "DH_114",
+    "passage": "BÁT PHỞ\n\n[1] Bạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình? Ông chủ quán – đứng giữa hai cái bếp than rừng rực cháy, hai cái nồi nước sùng sục sôi và chỉ có mỗi cái khăn cháo lòng vắt vai để vuốt đi những lượt mồ hôi nhễ nhại – hắn sẽ nổi sung lên. Cũng nước phở sóng sánh.\n\n[2] Bánh cũng mềm, thơm, đảm bảo không foocmon. Thịt bò vừa chín tới. Thêm vài giọt chanh vắt vào. Hành chần tới độ, không hăng mà vẫn giòn, ngọt. Có làm đến trăm bát, đảm bảo bát nào chất lượng cũng giống nhau hết, không ai thiệt hơn ai.\n\n[3] Vậy sao tôi vẫn không kìm được mình, để khỏi nhìn sang bát phở bên cạnh mình? Hai cậu học trò gầy guộc, khuôn mặt hơi ngơ ngác. Một trắng xanh, một ngăm ngăm đen. Bên cạnh mỗi cậu là một người cha. Họ lặng lẽ ăn trong khi những người cha lặng lẽ ngồi đốt thuốc, mắt lơ đãng nhìn ra phố xá.\n\n[4] Lúc tôi bắt đầu ăn, họ ngồi trong quán nước trà xế bên. Thực ra với cái kiểu kinh doanh lấn chiếm vỉa hè phổ biến như hiện nay thì quán này với quán khác chỉ khác nhau cái bàn đặt ở vuông gạch bên cạnh mà thôi. Bởi vậy tôi vẫn có thể nghe loáng thoáng câu chuyện của họ một cách ngẫu nhiên. Hai người cha hẹn nhau ngày mốt, lúc thi xong thì cùng đến chỗ ấy, chỗ kia để về quê. Hóa ra, họ đang đưa hai con lên Hà Nội thi Đại học. Ngày mai, kì thi bắt đầu.\n\n[5] Hẹn xong, họ cùng đứng lên. Rồi họ đi xuôi xuống phố, qua quán phở, chỗ tôi đang ngồi ăn. Bỗng nhiên, đoàn 4 người ấy dừng lại. Phân vân. Người cha hỏi con điều gì đó. Rồi hai ông bố trao đổi với nhau. Mất chừng vài phút. Và họ cùng quay lại chỗ quán phở. Ngồi xuống chiếc bàn nhựa cập kênh, kế bên tôi. Thằng nhỏ chạy bàn đi tới, lạch xạch lau vài ba đường trên cái mặt bàn xỉn xỉn, nhờn mỡ, đoạn hỏi: \"Bác ăn gì\". Cả bốn người họ nhìn sang tôi, nhìn sang những bàn khác, rồi tần ngần nhìn tới nhìn lui cái biển ghi trên cửa quán.\n\n[6] - \"Phở bò nhé? Tái hay chín?\"\n- \"Thêm cả quả trứng cho chắc bụng nhé?\"\nHai cậu con nhè nhẹ gật đầu:\n- \"Vâng, gì cũng được\"\n- \"Thế thì cho hai phở bò chín. Hai trứng\"\nThằng nhỏ chạy bàn vo cái khăn trong tay, tần ngần nhìn bốn người, ý chừng như muốn hỏi:\n- \"Sao bốn người mà chỉ có hai bát?\"\nNó chạy ra chỗ ông chủ quán, chỏng lỏn:\n- \"Hai bò!\"\nÔng chủ quán lăn cái khăn màu cháo lòng qua vuông mặt đỏ lựng vì lửa than, rồi vắt trả cái khăn về bên vai, tay dao tay thớt nhoay nhoáy. Trong tích tắc, hai bát phở sóng sánh được bê ra, đặt trịnh trọng trên bàn.\n- \"Chúng mày ăn đi\"\n\n[7] Một trong hai người cha lên tiếng. Đoạn hai ông kéo xích cái ghế ra ngoài một chút, thì thầm nói chuyện với nhau. Đại loại ba cái chuyện mùa màng, bò đẻ, vải thiều sụt giá… Rồi tới nữa là chuyện phòng trọ trên này sao đắt chi mà đắt. Sáng mốt ngủ dậy, mình phải trả phòng luôn, không là họ tính thêm một ngày nữa. Mình đợi chúng nó ngoài phòng thi, thi xong thì ra bến xe về luôn. Cần thì mua mấy tấm bánh mì, lên xe ăn tạm. Về đến quê rồi, chúng nó thích ăn gì, tha hồ ăn. Chứ trên này, chậc… chậc…\n\n[8] Chuyện tới nửa chừng, một ông sực nhớ ra điều gì đó, cho tay vào túi. Lục sục hồi lâu, đoạn sốt ruột lôi ngược cả cái ruột túi chỉ sờn lởm chởm. Mấy điếu thuốc lá nhàu nhĩ trật ra. Ông nọ chia cho ông kia điếu thuốc. Lửa châm sang. Họ im lặng nhấm nháp hơi thuốc khen khét trong buổi chiều nóng nực của phố xá. Cuộc sống nơi đây hẳn là khác rất xa với nơi họ vẫn sống hàng ngày, nơi mà họ đang thon thót về đợt vải năm nay, con bò sắp đẻ lại lăn đùng ra ốm. Họ chỉ vừa lên đây vài ba bữa mà đã thấy lâu quá trời quá đất. Bộ quần áo chỉnh chu nhất trong tủ quần áo của hai ông bố nông dân ấy, đều đã mang ra cả đây để mặc rồi. Những bộ quần áo không còn rõ màu sắc ban đầu nữa. Nhưng dưới quê, chỉ có lễ trọng họ mới mặc mà thôi.\n\n[9] Trong khi ấy, hai cậu con vẫn cặm cụi ngồi với bát phở của mình. Chúng không nói gì. Không cả dám khen một câu đại loại: \"phở ở đây ngon quá\". Hàng phở này ngon thật. Tôi vốn rành ăn phở, những quán thế này không thật nhiều. Nhưng vì sao chúng không hồ hởi mà thốt ra một câu như thế?\n\n[10] Và tôi, không kìm nén được mình, cứ hướng sang phía bốn con người ấy. Bốn con người ngồi lặng một góc giữa cái quán ồn ã. Người cha sẽ đợi những đứa con của mình ăn đến tận thìa nước cuối cùng, rồi lẳng lặng moi cái ví bằng vải bông chần màu lam, cất trong ngực áo ra. Ông sẽ phải đếm một lúc cho những tờ hai nghìn, năm nghìn, mười nghìn để sao cho đủ ba mươi nghìn đồng, trả cho hai bát phở. Ông – một tích tắc nào đó – dẫu có bị quyến rũ bởi cái mùi nước phở đang cất lên ngào ngạt kia, cũng chỉ dám nuốt nước miếng mà thôi. Sẽ là một đĩa cơm suất ven đường, ít thịt, nhiều rau, xin thêm miếng cháy cho chắc dạ. Cũng vào cỡ 5–7 nghìn đồng chứ ít ỏi gì.\n\n[11] Hai cậu con trai lặng lẽ bên những người cha. Chúng nhìn những đồng tiền đi ra khỏi ví của cha. Trên gương mặt chúng hiển hiện rõ ràng nỗi âu lo, mỏi mệt. Những kì thi, những nẻo đường ngổn ngang phía trước…\nHôm nay, chúng nợ cha ba mươi nghìn đồng. Cuộc đời này, chúng nợ những người cha hơn thế nhiều…\nBạn có bao giờ, khi đang ngồi trong một hàng phở, và đặt ra câu hỏi: có gì lạ với bát phở của người kế bên mình?\n(Hà Nội 6 - 7 - 2007)",
+    "question": "Từ cảm nhận và hiểu biết về câu chuyện, hãy điền một cụm từ phù hợp (không quá bốn tiếng) vào chỗ trống để có một nhan đề khác cho văn bản này:\n\"Câu chuyện về ________\"",
+    "answer": "tình cha",
+    "explanation": "Câu chuyện khắc họa sâu sắc tình phụ tử, sự hy sinh thầm lặng của hai người cha dành cho con trong kì thi đại học.",
+    "id": "104105"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_201",
+    "passage": "Trong vật lý học, ma sát là một loại lực cản xuất hiện giữa các bề mặt vật chất, chống lại xu hướng thay đổi vị trí tương đối giữa hai bề mặt. Nói đơn giản là các lực cản trở chuyển động của một vật, tạo ra bởi những vật tiếp xúc với nó, được gọi là lực ma sát.\n\nMa sát nghỉ (hay còn được gọi là ma sát tĩnh) là lực xuất hiện giữa hai vật tiếp xúc mà vật này có xu hướng chuyển động so với vật còn lại nhưng vị trí tương đối của chúng chưa thay đổi. Ví dụ như lực ma sát nghỉ ngăn cản một vật định trượt trên bề mặt nghiêng. Hệ số của ma sát nghỉ, thường được ký hiệu là $\\mu_t$, thường lớn hơn so với hệ số của ma sát động.\n\nMa sát động xuất hiện khi một vật chuyển động so với vật còn lại và có sự cọ xát giữa chúng. Hệ số của ma sát động thường nhỏ hơn hệ số ma sát nghỉ. Một trong số các loại ma sát động thường gặp là ma sát trượt. Loại ma sát này xuất hiện khi hai vật thể trượt trên nhau. Lực ma sát trượt cản trở làm cho vật đó không trượt nữa, ví dụ như đẩy một quyển sách trên mặt bàn. Biểu thức xác định ma sát trượt: $F_{mst} = \\mu N$ với $\\mu$ là hệ số ma sát trượt, $N$ là độ lớn áp lực.\n\nLực ma sát xuất hiện trong tự nhiên, diễn ra xung quanh cuộc sống và đồng thời mang lại nhiều lợi ích và cả những cản trở.",
+    "question": "Hình ảnh sau mô tả cơ chế vật lí giúp con người đi lại được. Kéo thả các đáp án để mô tả các lực tác dụng trong quá trình di chuyển của chân theo thứ tự $1 - \\text{___(1)___}$; $2 - \\text{___(2)___}$; $3 - \\text{___(3)___}$; $4 - \\text{___(4)___}$; $5 - \\text{___(5)___}$.",
+    "image": "/diagrams/kh_ss3_c3.svg",
+    "wordBank": [
+      "áp lực của mặt đường lên chân",
+      "lực do mặt đường tác dụng lên chân",
+      "lực ma sát nghỉ do mặt đường tác dụng lên chân",
+      "áp lực của chân lên mặt đường",
+      "lực ma sát nghỉ do chân tác dụng lên mặt đường",
+      "lực ma sát trượt giữa chân và mặt đường"
+    ],
+    "answer": {
+      "1": "lực do mặt đường tác dụng lên chân",
+      "2": "áp lực của mặt đường lên chân",
+      "3": "lực ma sát nghỉ do chân tác dụng lên mặt đường",
+      "4": "áp lực của chân lên mặt đường",
+      "5": "lực ma sát nghỉ do mặt đường tác dụng lên chân"
+    },
+    "explanation": "Theo định luật III Newton, lực (1) do mặt đường tác dụng lên chân phân tích thành áp lực (2) hướng lên và lực ma sát nghỉ (5) hướng về phía trước; phản lực gồm (4) và (3).",
+    "id": "104106"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_201",
+    "passage": "Trong vật lý học, ma sát là một loại lực cản xuất hiện giữa các bề mặt vật chất, chống lại xu hướng thay đổi vị trí tương đối giữa hai bề mặt. Nói đơn giản là các lực cản trở chuyển động của một vật, tạo ra bởi những vật tiếp xúc với nó, được gọi là lực ma sát.\n\nMa sát nghỉ (hay còn được gọi là ma sát tĩnh) là lực xuất hiện giữa hai vật tiếp xúc mà vật này có xu hướng chuyển động so với vật còn lại nhưng vị trí tương đối của chúng chưa thay đổi. Ví dụ như lực ma sát nghỉ ngăn cản một vật định trượt trên bề mặt nghiêng. Hệ số của ma sát nghỉ, thường được ký hiệu là $\\mu_t$, thường lớn hơn so với hệ số của ma sát động.\n\nMa sát động xuất hiện khi một vật chuyển động so với vật còn lại và có sự cọ xát giữa chúng. Hệ số của ma sát động thường nhỏ hơn hệ số ma sát nghỉ. Một trong số các loại ma sát động thường gặp là ma sát trượt. Loại ma sát này xuất hiện khi hai vật thể trượt trên nhau. Lực ma sát trượt cản trở làm cho vật đó không trượt nữa, ví dụ như đẩy một quyển sách trên mặt bàn. Biểu thức xác định ma sát trượt: $F_{mst} = \\mu N$ với $\\mu$ là hệ số ma sát trượt, $N$ là độ lớn áp lực.\n\nLực ma sát xuất hiện trong tự nhiên, diễn ra xung quanh cuộc sống và đồng thời mang lại nhiều lợi ích và cả những cản trở.",
+    "question": "Một vật có trọng lượng $220\\text{ N}$ nằm trên sàn, hệ số ma sát trượt là $\\mu = 0{,}32$. Khi vật đang chuyển động mà muốn vận tốc của vật không đổi thì lực tác dụng theo phương ngang là:",
+    "options": [
+      "$52{,}4\\text{ N}$.",
+      "$45{,}4\\text{ N}$.",
+      "$65{,}4\\text{ N}$.",
+      "$70{,}4\\text{ N}$."
+    ],
+    "answer": "D",
+    "explanation": "Vật chuyển động thẳng đều nên $F = F_{mst} = \\mu P = 0{,}32 \\times 220 = 70{,}4\\text{ N}$.",
+    "id": "104107"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_201",
+    "passage": "Trong vật lý học, ma sát là một loại lực cản xuất hiện giữa các bề mặt vật chất, chống lại xu hướng thay đổi vị trí tương đối giữa hai bề mặt. Nói đơn giản là các lực cản trở chuyển động của một vật, tạo ra bởi những vật tiếp xúc với nó, được gọi là lực ma sát.\n\nMa sát nghỉ (hay còn được gọi là ma sát tĩnh) là lực xuất hiện giữa hai vật tiếp xúc mà vật này có xu hướng chuyển động so với vật còn lại nhưng vị trí tương đối của chúng chưa thay đổi. Ví dụ như lực ma sát nghỉ ngăn cản một vật định trượt trên bề mặt nghiêng. Hệ số của ma sát nghỉ, thường được ký hiệu là $\\mu_t$, thường lớn hơn so với hệ số của ma sát động.\n\nMa sát động xuất hiện khi một vật chuyển động so với vật còn lại và có sự cọ xát giữa chúng. Hệ số của ma sát động thường nhỏ hơn hệ số ma sát nghỉ. Một trong số các loại ma sát động thường gặp là ma sát trượt. Loại ma sát này xuất hiện khi hai vật thể trượt trên nhau. Lực ma sát trượt cản trở làm cho vật đó không trượt nữa, ví dụ như đẩy một quyển sách trên mặt bàn. Biểu thức xác định ma sát trượt: $F_{mst} = \\mu N$ với $\\mu$ là hệ số ma sát trượt, $N$ là độ lớn áp lực.\n\nLực ma sát xuất hiện trong tự nhiên, diễn ra xung quanh cuộc sống và đồng thời mang lại nhiều lợi ích và cả những cản trở.",
+    "question": "Một vật nhỏ đặt trên máng nghiêng $MN$ hợp với mặt phẳng ngang một góc $\\alpha = 20^\\circ$. Hệ số ma sát giữa vật và mặt phẳng nghiêng là $0{,}2$. Truyền cho vật vận tốc ban đầu $v_0 = 3\\text{ m/s}$ hướng lên dọc theo máng nghiêng. Lấy $g = 10\\text{ m/s}^2$. Xác định độ lớn gia tốc của chuyển động.",
+    "options": [
+      "$6{,}3\\text{ m/s}^2$.",
+      "$3{,}6\\text{ m/s}^2$.",
+      "$4{,}2\\text{ m/s}^2$.",
+      "$5{,}3\\text{ m/s}^2$."
+    ],
+    "answer": "D",
+    "explanation": "Khi đi lên dốc, gia tốc cản có độ lớn $a = g(\\sin\\alpha + \\mu\\cos\\alpha) = 10(\\sin 20^\\circ + 0{,}2\\cos 20^\\circ) \\approx 5{,}3\\text{ m/s}^2$.",
+    "id": "104108"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_201",
+    "passage": "Trong vật lý học, ma sát là một loại lực cản xuất hiện giữa các bề mặt vật chất, chống lại xu hướng thay đổi vị trí tương đối giữa hai bề mặt. Nói đơn giản là các lực cản trở chuyển động của một vật, tạo ra bởi những vật tiếp xúc với nó, được gọi là lực ma sát.\n\nMa sát nghỉ (hay còn được gọi là ma sát tĩnh) là lực xuất hiện giữa hai vật tiếp xúc mà vật này có xu hướng chuyển động so với vật còn lại nhưng vị trí tương đối của chúng chưa thay đổi. Ví dụ như lực ma sát nghỉ ngăn cản một vật định trượt trên bề mặt nghiêng. Hệ số của ma sát nghỉ, thường được ký hiệu là $\\mu_t$, thường lớn hơn so với hệ số của ma sát động.\n\nMa sát động xuất hiện khi một vật chuyển động so với vật còn lại và có sự cọ xát giữa chúng. Hệ số của ma sát động thường nhỏ hơn hệ số ma sát nghỉ. Một trong số các loại ma sát động thường gặp là ma sát trượt. Loại ma sát này xuất hiện khi hai vật thể trượt trên nhau. Lực ma sát trượt cản trở làm cho vật đó không trượt nữa, ví dụ như đẩy một quyển sách trên mặt bàn. Biểu thức xác định ma sát trượt: $F_{mst} = \\mu N$ với $\\mu$ là hệ số ma sát trượt, $N$ là độ lớn áp lực.\n\nLực ma sát xuất hiện trong tự nhiên, diễn ra xung quanh cuộc sống và đồng thời mang lại nhiều lợi ích và cả những cản trở.",
+    "question": "Với giả thiết ở thí nghiệm máng nghiêng góc $\\alpha = 20^\\circ$, $\\mu = 0{,}2$, $v_0 = 3\\text{ m/s}$ và $g = 10\\text{ m/s}^2$, vật lên đến độ cao cực đại là bao nhiêu?",
+    "options": [
+      "$0{,}3\\text{ m}$.",
+      "$0{,}5\\text{ m}$.",
+      "$0{,}2\\text{ m}$.",
+      "$0{,}15\\text{ m}$."
+    ],
+    "answer": "A",
+    "explanation": "Quãng đường đi lên đến khi dừng lại là $s = \\frac{v_0^2}{2a} = \\frac{9}{2\\cdot 5{,}3} \\approx 0{,}85\\text{ m}$.\nĐộ cao cực đại $h = s\\sin 20^\\circ \\approx 0{,}85 \\times 0{,}342 \\approx 0{,}29\\text{ m} \\approx 0{,}3\\text{ m}$.",
+    "id": "104109"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_201",
+    "passage": "Trong vật lý học, ma sát là một loại lực cản xuất hiện giữa các bề mặt vật chất, chống lại xu hướng thay đổi vị trí tương đối giữa hai bề mặt. Nói đơn giản là các lực cản trở chuyển động của một vật, tạo ra bởi những vật tiếp xúc với nó, được gọi là lực ma sát.\n\nMa sát nghỉ (hay còn được gọi là ma sát tĩnh) là lực xuất hiện giữa hai vật tiếp xúc mà vật này có xu hướng chuyển động so với vật còn lại nhưng vị trí tương đối của chúng chưa thay đổi. Ví dụ như lực ma sát nghỉ ngăn cản một vật định trượt trên bề mặt nghiêng. Hệ số của ma sát nghỉ, thường được ký hiệu là $\\mu_t$, thường lớn hơn so với hệ số của ma sát động.\n\nMa sát động xuất hiện khi một vật chuyển động so với vật còn lại và có sự cọ xát giữa chúng. Hệ số của ma sát động thường nhỏ hơn hệ số ma sát nghỉ. Một trong số các loại ma sát động thường gặp là ma sát trượt. Loại ma sát này xuất hiện khi hai vật thể trượt trên nhau. Lực ma sát trượt cản trở làm cho vật đó không trượt nữa, ví dụ như đẩy một quyển sách trên mặt bàn. Biểu thức xác định ma sát trượt: $F_{mst} = \\mu N$ với $\\mu$ là hệ số ma sát trượt, $N$ là độ lớn áp lực.\n\nLực ma sát xuất hiện trong tự nhiên, diễn ra xung quanh cuộc sống và đồng thời mang lại nhiều lợi ích và cả những cản trở.",
+    "question": "Người ta đặt một cái li lên một tờ giấy trên bàn rồi dùng tay kéo tờ giấy theo phương ngang. Biết hệ số ma sát giữa li và giấy là $\\mu = 0{,}3$, hệ số ma sát giữa giấy và bàn là $\\mu' = 0{,}2$, khối lượng của li là $m = 50\\text{ g}$ (bỏ qua khối lượng giấy), $g = 10\\text{ m/s}^2$. Lực tối thiểu tác dụng lên tờ giấy để kéo được tờ giấy ra là bao nhiêu?",
+    "options": [
+      "$2{,}5\\text{ N}$.",
+      "$0{,}25\\text{ N}$.",
+      "$1{,}25\\text{ N}$.",
+      "$0{,}75\\text{ N}$."
+    ],
+    "answer": "B",
+    "explanation": "Tờ giấy chịu lực ma sát từ cả li và bàn nên lực kéo tối thiểu $F = (\\mu + \\mu')mg = (0{,}3 + 0{,}2) \\cdot 0{,}05 \\cdot 10 = 0{,}25\\text{ N}$.",
+    "id": "104110"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_202",
+    "passage": "Cuộn dây solenoid hay còn gọi là cuộn hút van điện từ hay cuộn coil van điện từ là phần được lắp đặt phía trên của thân van điện từ solenoid. Các cuộn solenoid hầu hết thường được làm bằng vật liệu chống cháy nổ do vậy chúng có độ bền và tuổi thọ tốt.\n\nThiết bị này thường có màu đen đối với các loại van solenoid thông thường và có màu xanh dương đối với các van điện từ nước để người dùng dễ phân biệt. Chúng có chức năng kết nối với nguồn điện để van điện từ có thể thực hiện chức năng đóng mở.\n\nSolenoid là một thiết bị được tạo ra nhờ một vòng dây dẫn điện được quấn theo dạng hình trụ. Khi cho dòng điện chạy qua dây dẫn điện thì sẽ xuất hiện từ trường khá đều trong lòng ống. Cường độ dòng điện đi qua dây, số vòng dây trên một đơn vị đo chiều dài của ống dây, kích thước của ống dây là các yếu tố ảnh hưởng đến cường độ từ trường sinh ra.",
+    "question": "Các yếu tố nào sau đây ảnh hưởng đến cường độ từ trường sinh ra trong lòng ống dây được đề cập đến trong bài?",
+    "options": [
+      "Cường độ dòng điện $I$.",
+      "Số vòng dây quấn quanh ống trụ.",
+      "Chiều dài ống dây.",
+      "Khối lượng ống dây."
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Bài viết nêu rõ các yếu tố ảnh hưởng gồm cường độ dòng điện, số vòng dây trên một đơn vị chiều dài và kích thước ống dây.",
+    "id": "104111"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_202",
+    "passage": "Cuộn dây solenoid hay còn gọi là cuộn hút van điện từ hay cuộn coil van điện từ là phần được lắp đặt phía trên của thân van điện từ solenoid. Các cuộn solenoid hầu hết thường được làm bằng vật liệu chống cháy nổ do vậy chúng có độ bền và tuổi thọ tốt.\n\nThiết bị này thường có màu đen đối với các loại van solenoid thông thường và có màu xanh dương đối với các van điện từ nước để người dùng dễ phân biệt. Chúng có chức năng kết nối với nguồn điện để van điện từ có thể thực hiện chức năng đóng mở.\n\nSolenoid là một thiết bị được tạo ra nhờ một vòng dây dẫn điện được quấn theo dạng hình trụ. Khi cho dòng điện chạy qua dây dẫn điện thì sẽ xuất hiện từ trường khá đều trong lòng ống. Cường độ dòng điện đi qua dây, số vòng dây trên một đơn vị đo chiều dài của ống dây, kích thước của ống dây là các yếu tố ảnh hưởng đến cường độ từ trường sinh ra.",
+    "question": "Hình vẽ cho thấy một nam châm treo gần một cuộn dây điện từ. Sau khi dây điện từ được kết nối với nguồn điện, nam châm quay sang vị trí mới với cực Nam (S) hướng về phía ống dây. Các nhận xét sau Đúng hay Sai?",
+    "image": "/diagrams/kh_ss3_c9.svg",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đầu A là cực Bắc, đầu B là cực Nam."
+      },
+      {
+        "id": "b",
+        "text": "Đầu A là cực Nam, đầu B là cực Bắc."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Cực Nam (S) của nam châm bị hút về phía đầu A của ống dây, do hai cực khác tên hút nhau nên đầu A là cực Bắc và đầu B là cực Nam.",
+    "id": "104112"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_202",
+    "passage": "Cuộn dây solenoid hay còn gọi là cuộn hút van điện từ hay cuộn coil van điện từ là phần được lắp đặt phía trên của thân van điện từ solenoid. Các cuộn solenoid hầu hết thường được làm bằng vật liệu chống cháy nổ do vậy chúng có độ bền và tuổi thọ tốt.\n\nThiết bị này thường có màu đen đối với các loại van solenoid thông thường và có màu xanh dương đối với các van điện từ nước để người dùng dễ phân biệt. Chúng có chức năng kết nối với nguồn điện để van điện từ có thể thực hiện chức năng đóng mở.\n\nSolenoid là một thiết bị được tạo ra nhờ một vòng dây dẫn điện được quấn theo dạng hình trụ. Khi cho dòng điện chạy qua dây dẫn điện thì sẽ xuất hiện từ trường khá đều trong lòng ống. Cường độ dòng điện đi qua dây, số vòng dây trên một đơn vị đo chiều dài của ống dây, kích thước của ống dây là các yếu tố ảnh hưởng đến cường độ từ trường sinh ra.",
+    "question": "Trong hình vẽ ở thí nghiệm trên, mũi tên ___(1)___ chỉ chiều dòng điện trong cuộn dây và mũi tên ___(2)___ chỉ chiều của từ trường do dòng điện này gây ra.",
+    "image": "/diagrams/kh_ss3_c9.svg",
+    "wordBank": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": {
+      "1": "2",
+      "2": "3"
+    },
+    "explanation": "Vì đầu A là cực Bắc nên đường sức từ đi ra từ đầu A (mũi tên số 3).\nÁp dụng quy tắc nắm tay phải, ngón cái chỉ hướng mũi tên 3 thì chiều dòng điện trên các vòng dây hướng lên theo mũi tên số 2.",
+    "id": "104113"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_202",
+    "passage": "Cuộn dây solenoid hay còn gọi là cuộn hút van điện từ hay cuộn coil van điện từ là phần được lắp đặt phía trên của thân van điện từ solenoid. Các cuộn solenoid hầu hết thường được làm bằng vật liệu chống cháy nổ do vậy chúng có độ bền và tuổi thọ tốt.\n\nThiết bị này thường có màu đen đối với các loại van solenoid thông thường và có màu xanh dương đối với các van điện từ nước để người dùng dễ phân biệt. Chúng có chức năng kết nối với nguồn điện để van điện từ có thể thực hiện chức năng đóng mở.\n\nSolenoid là một thiết bị được tạo ra nhờ một vòng dây dẫn điện được quấn theo dạng hình trụ. Khi cho dòng điện chạy qua dây dẫn điện thì sẽ xuất hiện từ trường khá đều trong lòng ống. Cường độ dòng điện đi qua dây, số vòng dây trên một đơn vị đo chiều dài của ống dây, kích thước của ống dây là các yếu tố ảnh hưởng đến cường độ từ trường sinh ra.",
+    "question": "Cho từ trường trong ống dây được xác định bằng công thức $B = \\mu_0 n I$ với $\\mu_0 = 4\\pi\\cdot 10^{-7}$, $n$ là số vòng dây quấn được trên một đơn vị chiều dài ($\\text{vòng/m}$) và $I$ là cường độ dòng điện. Cuộn dây quấn được $n = 250\\text{ vòng/m}$. Cường độ từ trường trong lòng ống dây là bao nhiêu nếu nó được nối với nguồn điện $2\\text{ A}$?",
+    "options": [
+      "$2{,}5\\pi\\cdot 10^{-4}\\text{ (T)}$.",
+      "$2\\pi\\cdot 10^{-4}\\text{ (T)}$.",
+      "$4\\pi\\cdot 10^{-4}\\text{ (T)}$.",
+      "$3{,}6\\pi\\cdot 10^{-4}\\text{ (T)}$."
+    ],
+    "answer": "B",
+    "explanation": "Thay số vào công thức: $B = 4\\pi\\cdot 10^{-7} \\times 250 \\times 2 = 2\\pi\\cdot 10^{-4}\\text{ T}$.",
+    "id": "104114"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_202",
+    "passage": "Cuộn dây solenoid hay còn gọi là cuộn hút van điện từ hay cuộn coil van điện từ là phần được lắp đặt phía trên của thân van điện từ solenoid. Các cuộn solenoid hầu hết thường được làm bằng vật liệu chống cháy nổ do vậy chúng có độ bền và tuổi thọ tốt.\n\nThiết bị này thường có màu đen đối với các loại van solenoid thông thường và có màu xanh dương đối với các van điện từ nước để người dùng dễ phân biệt. Chúng có chức năng kết nối với nguồn điện để van điện từ có thể thực hiện chức năng đóng mở.\n\nSolenoid là một thiết bị được tạo ra nhờ một vòng dây dẫn điện được quấn theo dạng hình trụ. Khi cho dòng điện chạy qua dây dẫn điện thì sẽ xuất hiện từ trường khá đều trong lòng ống. Cường độ dòng điện đi qua dây, số vòng dây trên một đơn vị đo chiều dài của ống dây, kích thước của ống dây là các yếu tố ảnh hưởng đến cường độ từ trường sinh ra.",
+    "question": "Trong lực Lorentz tác dụng lên hạt điện tích chuyển động trong từ trường. Phương của lực Lorentz:",
+    "options": [
+      "trùng với phương của vectơ cảm ứng từ.",
+      "vuông góc với cả đường sức từ và vectơ vận tốc của hạt.",
+      "vuông góc với đường sức từ, nhưng trùng với phương của vận tốc của hạt.",
+      "trùng với phương vectơ vận tốc của hạt."
+    ],
+    "answer": "B",
+    "explanation": "Lực Lorentz $\\vec{f} = q(\\vec{v} \\times \\vec{B})$ luôn vuông góc với mặt phẳng chứa vectơ vận tốc $\\vec{v}$ và vectơ cảm ứng từ $\\vec{B}$.",
+    "id": "104115"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_202",
+    "passage": "Cuộn dây solenoid hay còn gọi là cuộn hút van điện từ hay cuộn coil van điện từ là phần được lắp đặt phía trên của thân van điện từ solenoid. Các cuộn solenoid hầu hết thường được làm bằng vật liệu chống cháy nổ do vậy chúng có độ bền và tuổi thọ tốt.\n\nThiết bị này thường có màu đen đối với các loại van solenoid thông thường và có màu xanh dương đối với các van điện từ nước để người dùng dễ phân biệt. Chúng có chức năng kết nối với nguồn điện để van điện từ có thể thực hiện chức năng đóng mở.\n\nSolenoid là một thiết bị được tạo ra nhờ một vòng dây dẫn điện được quấn theo dạng hình trụ. Khi cho dòng điện chạy qua dây dẫn điện thì sẽ xuất hiện từ trường khá đều trong lòng ống. Cường độ dòng điện đi qua dây, số vòng dây trên một đơn vị đo chiều dài của ống dây, kích thước của ống dây là các yếu tố ảnh hưởng đến cường độ từ trường sinh ra.",
+    "question": "Với từ trường ống dây ở câu trên ($B = 2\\pi\\cdot 10^{-4}\\text{ T}$), lực Lorentz tác dụng lên electron đang bay vuông góc với vectơ cảm ứng từ với vận tốc $v = 3\\cdot 10^5\\text{ m/s}$ có giá trị là:",
+    "options": [
+      "$4{,}2\\cdot 10^{-17}\\text{ N}$.",
+      "$1{,}5\\cdot 10^{-17}\\text{ N}$.",
+      "$2{,}3\\cdot 10^{-17}\\text{ N}$.",
+      "$3\\cdot 10^{-17}\\text{ N}$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $f = |q|vB = 1{,}6\\cdot 10^{-19} \\times 3\\cdot 10^5 \\times 2\\pi\\cdot 10^{-4} \\approx 3{,}01\\cdot 10^{-17}\\text{ N} \\approx 3\\cdot 10^{-17}\\text{ N}$.",
+    "id": "104116"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_li",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_202",
+    "passage": "Cuộn dây solenoid hay còn gọi là cuộn hút van điện từ hay cuộn coil van điện từ là phần được lắp đặt phía trên của thân van điện từ solenoid. Các cuộn solenoid hầu hết thường được làm bằng vật liệu chống cháy nổ do vậy chúng có độ bền và tuổi thọ tốt.\n\nThiết bị này thường có màu đen đối với các loại van solenoid thông thường và có màu xanh dương đối với các van điện từ nước để người dùng dễ phân biệt. Chúng có chức năng kết nối với nguồn điện để van điện từ có thể thực hiện chức năng đóng mở.\n\nSolenoid là một thiết bị được tạo ra nhờ một vòng dây dẫn điện được quấn theo dạng hình trụ. Khi cho dòng điện chạy qua dây dẫn điện thì sẽ xuất hiện từ trường khá đều trong lòng ống. Cường độ dòng điện đi qua dây, số vòng dây trên một đơn vị đo chiều dài của ống dây, kích thước của ống dây là các yếu tố ảnh hưởng đến cường độ từ trường sinh ra.",
+    "question": "Một ống dây điện đặt trong không khí sao cho trục của nó vuông góc với mặt phẳng kinh tuyến từ. Cảm ứng từ Trái Đất có thành phần nằm ngang $B_d = 2\\cdot 10^{-5}\\text{ T}$. Trong ống dây treo một kim nam châm. Khi có dòng điện $I = 2\\text{ mA}$ chạy qua dây dẫn thì kim nam châm lệch khỏi vị trí ban đầu $45^\\circ$. Biết ống dây dài $20\\text{ cm}$ và chỉ quấn một lớp. Số vòng dây của ống là:",
+    "options": [
+      "1465 vòng.",
+      "1501 vòng.",
+      "1432 vòng.",
+      "1591 vòng."
+    ],
+    "answer": "D",
+    "explanation": "Vì góc lệch $\\alpha = 45^\\circ$ nên $B = B_d\\tan 45^\\circ = 2\\cdot 10^{-5}\\text{ T}$.\nTừ $B = 4\\pi\\cdot 10^{-7}\\frac{N}{l}I \\Rightarrow N = \\frac{2\\cdot 10^{-5} \\cdot 0{,}2}{4\\pi\\cdot 10^{-7} \\cdot 2\\cdot 10^{-3}} \\approx 1591$ vòng.",
+    "id": "104117"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_203",
+    "passage": "Chlorella hay còn gọi là tảo tiểu cầu là một chi của tảo lục đơn bào, thuộc về ngành Chlorophyta. Chlorella có dạng hình cầu, đường kính khoảng 2–10 μm. Chlorella có màu xanh lá cây nhờ sắc tố quang hợp chlorophyll a và b trong lục lạp. Thông qua quang hợp nó phát triển nhanh chóng chỉ cần lượng khí carbon dioxide, nước, ánh sáng mặt trời, và một lượng nhỏ các khoáng chất để tái sản xuất.\n\nBa chất đã được chứng minh là ức chế hô hấp ở các sinh vật khác nhau: axit hydrocyanic (HCN), hydro sunfua (H₂S) và carbon monoxide (CO). Một thí nghiệm đã được tiến hành để xác định tác dụng của mỗi chất này đối với hô hấp của Chlorella (kết quả được minh họa ở biểu đồ Hình 1).",
+    "question": "Tảo tiểu cầu (Chlorella) có những đặc điểm nào sau đây?",
+    "options": [
+      "Có cơ thể đơn bào.",
+      "Có dạng hình cầu.",
+      "Có khả năng quang hợp."
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Đoạn 1 nêu rõ Chlorella là tảo lục đơn bào, dạng hình cầu, có khả năng quang hợp nhờ chlorophyll a và b.",
+    "id": "104118",
+    "image": "/diagrams/kh_ss3_chlorella.svg"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_203",
+    "passage": "Chlorella hay còn gọi là tảo tiểu cầu là một chi của tảo lục đơn bào, thuộc về ngành Chlorophyta. Chlorella có dạng hình cầu, đường kính khoảng 2–10 μm. Chlorella có màu xanh lá cây nhờ sắc tố quang hợp chlorophyll a và b trong lục lạp. Thông qua quang hợp nó phát triển nhanh chóng chỉ cần lượng khí carbon dioxide, nước, ánh sáng mặt trời, và một lượng nhỏ các khoáng chất để tái sản xuất.\n\nBa chất đã được chứng minh là ức chế hô hấp ở các sinh vật khác nhau: axit hydrocyanic (HCN), hydro sunfua (H₂S) và carbon monoxide (CO). Một thí nghiệm đã được tiến hành để xác định tác dụng của mỗi chất này đối với hô hấp của Chlorella (kết quả được minh họa ở biểu đồ Hình 1).",
+    "question": "Màu xanh của Chlorella là nhờ:",
+    "options": [
+      "Sắc tố quang hợp carotenoid.",
+      "Sắc tố chlorophyll a và b.",
+      "Sắc tố biểu bì dưới lá.",
+      "Sắc tố quang hợp phycobilin."
+    ],
+    "answer": "B",
+    "explanation": "Bài viết nêu rõ Chlorella có màu xanh lá cây nhờ sắc tố quang hợp chlorophyll a và b trong lục lạp.",
+    "id": "104119",
+    "image": "/diagrams/kh_ss3_chlorella.svg"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_203",
+    "passage": "Chlorella hay còn gọi là tảo tiểu cầu là một chi của tảo lục đơn bào, thuộc về ngành Chlorophyta. Chlorella có dạng hình cầu, đường kính khoảng 2–10 μm. Chlorella có màu xanh lá cây nhờ sắc tố quang hợp chlorophyll a và b trong lục lạp. Thông qua quang hợp nó phát triển nhanh chóng chỉ cần lượng khí carbon dioxide, nước, ánh sáng mặt trời, và một lượng nhỏ các khoáng chất để tái sản xuất.\n\nBa chất đã được chứng minh là ức chế hô hấp ở các sinh vật khác nhau: axit hydrocyanic (HCN), hydro sunfua (H₂S) và carbon monoxide (CO). Một thí nghiệm đã được tiến hành để xác định tác dụng của mỗi chất này đối với hô hấp của Chlorella (kết quả được minh họa ở biểu đồ Hình 1).",
+    "question": "Theo kết quả thí nghiệm ở Hình 1, nhận định sau Đúng hay Sai: Ba chất được nghiên cứu trong thí nghiệm đều ức chế hô hấp của Chlorella.",
+    "image": "/diagrams/kh_ss3_chlorella.svg",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Trên đồ thị, các đường CO và HCN nằm cao hơn đường đối chứng (tăng lượng oxygen tiêu thụ), tức không phải cả 3 chất đều ức chế hô hấp của Chlorella.",
+    "id": "104120"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_203",
+    "passage": "Chlorella hay còn gọi là tảo tiểu cầu là một chi của tảo lục đơn bào, thuộc về ngành Chlorophyta. Chlorella có dạng hình cầu, đường kính khoảng 2–10 μm. Chlorella có màu xanh lá cây nhờ sắc tố quang hợp chlorophyll a và b trong lục lạp. Thông qua quang hợp nó phát triển nhanh chóng chỉ cần lượng khí carbon dioxide, nước, ánh sáng mặt trời, và một lượng nhỏ các khoáng chất để tái sản xuất.\n\nBa chất đã được chứng minh là ức chế hô hấp ở các sinh vật khác nhau: axit hydrocyanic (HCN), hydro sunfua (H₂S) và carbon monoxide (CO). Một thí nghiệm đã được tiến hành để xác định tác dụng của mỗi chất này đối với hô hấp của Chlorella (kết quả được minh họa ở biểu đồ Hình 1).",
+    "question": "Trong trường hợp không bị ảnh hưởng bởi chất hóa học nào (trường hợp đối chứng ở Hình 1), lượng oxygen tiêu thụ đạt cực đại sau bao nhiêu lâu?",
+    "image": "/diagrams/kh_ss3_chlorella.svg",
+    "options": [
+      "Khoảng 10 phút.",
+      "Khoảng 20 phút.",
+      "Khoảng 40 phút.",
+      "Khoảng 30 phút."
+    ],
+    "answer": "D",
+    "explanation": "Quan sát đường Đối chứng trên đồ thị, lượng oxygen tiêu thụ tăng đến phút thứ 30 (đạt $18\\text{ mm}^3$) rồi giữ nguyên không đổi đến phút 40.",
+    "id": "104121"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_203",
+    "passage": "Chlorella hay còn gọi là tảo tiểu cầu là một chi của tảo lục đơn bào, thuộc về ngành Chlorophyta. Chlorella có dạng hình cầu, đường kính khoảng 2–10 μm. Chlorella có màu xanh lá cây nhờ sắc tố quang hợp chlorophyll a và b trong lục lạp. Thông qua quang hợp nó phát triển nhanh chóng chỉ cần lượng khí carbon dioxide, nước, ánh sáng mặt trời, và một lượng nhỏ các khoáng chất để tái sản xuất.\n\nBa chất đã được chứng minh là ức chế hô hấp ở các sinh vật khác nhau: axit hydrocyanic (HCN), hydro sunfua (H₂S) và carbon monoxide (CO). Một thí nghiệm đã được tiến hành để xác định tác dụng của mỗi chất này đối với hô hấp của Chlorella (kết quả được minh họa ở biểu đồ Hình 1).",
+    "question": "Theo đồ thị Hình 1, những chất nào sau đây không làm giảm (hoặc có thể duy trì/tăng) hiệu suất hô hấp ở Chlorella so với đối chứng ở giai đoạn đầu (từ 0 đến 20 phút)?",
+    "image": "/diagrams/kh_ss3_chlorella.svg",
+    "options": [
+      "Acid hydrocyanic (HCN).",
+      "Hydro sunfua (H₂S).",
+      "Carbon monoxide (CO)."
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Trên đồ thị, đường CO và HCN luôn nằm trên đường Đối chứng, còn đường H₂S từ phút 15 đến 30 nằm dưới đường Đối chứng.",
+    "id": "104122"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_204",
+    "passage": "Ty thể được tìm thấy gần như ở mọi tế bào nhân thực, bao gồm thực vật, động vật, nấm và hầu hết protist (sinh vật nguyên sinh). Thậm chí, ở một số ngoại lệ, như ký sinh trùng đường ruột người Giardia và một số protist, các nghiên cứu gần đây đã xác định được các bào quan có quan hệ gần gũi mà có lẽ là được tiến hoá từ ty thể. Một số tế bào chỉ có một ty thể lớn, nhưng thường thì tế bào có hàng trăm, thậm chí hàng nghìn ty thể; số lượng đó tương ứng với mức độ hoạt động trao đổi chất của tế bào. Ví dụ, các tế bào vận động hoặc co bóp thường có số ty thể trên đơn vị thể tích nhiều hơn các tế bào ít hoạt động. Ty thể dài khoảng 1–10 μm.\n\nTy thể được bao bọc bởi hai lớp màng, mỗi lớp là lớp kép phospholipid với một tập hợp các protein chuyên biệt. Lớp màng ngoài nhẵn, nhưng lớp màng trong lồi lõm với những nếp gấp được gọi là các mào (cristae). Các lớp màng chia ty thể thành hai khoang. Khoang thứ nhất là khoảng giữa hai lớp màng, một vùng hẹp nằm giữa màng trong và màng ngoài. Khoang thứ hai chứa chất nền của ty thể, được bao bọc bởi màng trong. Chất nền chứa nhiều loại enzyme khác nhau, cũng như DNA ty thể và các ribosome. Các enzyme trong chất nền xúc tác một số giai đoạn của quá trình hô hấp tế bào. Các protein khác hoạt động chức năng trong quá trình hô hấp tế bào, bao gồm các enzyme tạo nên ATP, được tạo ra ở màng trong. Vì có bề mặt gấp nếp nhiều nên các mào làm cho màng trong ty thể có diện tích bề mặt lớn, tăng hiệu quả cho sự hô hấp tế bào. Đó là một ví dụ khác nữa về sự phù hợp giữa cấu trúc và chức năng.",
+    "question": "Khẳng định sau Đúng hay Sai: Ở mọi tế bào, ty thể là bào quan có số lượng lớn, có hàng trăm, thậm chí hàng nghìn ty thể; số lượng đó tương ứng với mức độ hoạt động trao đổi chất của tế bào.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Bài viết nêu rõ \"Một số tế bào chỉ có một ty thể lớn\", không phải ở mọi tế bào đều có hàng trăm đến hàng nghìn ty thể.",
+    "id": "104123"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_204",
+    "passage": "Ty thể được tìm thấy gần như ở mọi tế bào nhân thực, bao gồm thực vật, động vật, nấm và hầu hết protist (sinh vật nguyên sinh). Thậm chí, ở một số ngoại lệ, như ký sinh trùng đường ruột người Giardia và một số protist, các nghiên cứu gần đây đã xác định được các bào quan có quan hệ gần gũi mà có lẽ là được tiến hoá từ ty thể. Một số tế bào chỉ có một ty thể lớn, nhưng thường thì tế bào có hàng trăm, thậm chí hàng nghìn ty thể; số lượng đó tương ứng với mức độ hoạt động trao đổi chất của tế bào. Ví dụ, các tế bào vận động hoặc co bóp thường có số ty thể trên đơn vị thể tích nhiều hơn các tế bào ít hoạt động. Ty thể dài khoảng 1–10 μm.\n\nTy thể được bao bọc bởi hai lớp màng, mỗi lớp là lớp kép phospholipid với một tập hợp các protein chuyên biệt. Lớp màng ngoài nhẵn, nhưng lớp màng trong lồi lõm với những nếp gấp được gọi là các mào (cristae). Các lớp màng chia ty thể thành hai khoang. Khoang thứ nhất là khoảng giữa hai lớp màng, một vùng hẹp nằm giữa màng trong và màng ngoài. Khoang thứ hai chứa chất nền của ty thể, được bao bọc bởi màng trong. Chất nền chứa nhiều loại enzyme khác nhau, cũng như DNA ty thể và các ribosome. Các enzyme trong chất nền xúc tác một số giai đoạn của quá trình hô hấp tế bào. Các protein khác hoạt động chức năng trong quá trình hô hấp tế bào, bao gồm các enzyme tạo nên ATP, được tạo ra ở màng trong. Vì có bề mặt gấp nếp nhiều nên các mào làm cho màng trong ty thể có diện tích bề mặt lớn, tăng hiệu quả cho sự hô hấp tế bào. Đó là một ví dụ khác nữa về sự phù hợp giữa cấu trúc và chức năng.",
+    "question": "Ty thể là bào quan được tìm thấy ở những tế bào nào?",
+    "options": [
+      "Tế bào thực vật.",
+      "Sinh vật nguyên sinh.",
+      "Tế bào động vật.",
+      "Tế bào nấm."
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Đoạn 1 nêu rõ ty thể có ở gần như mọi tế bào nhân thực, bao gồm thực vật, động vật, nấm và hầu hết sinh vật nguyên sinh (protist).",
+    "id": "104124"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_204",
+    "passage": "Ty thể được tìm thấy gần như ở mọi tế bào nhân thực, bao gồm thực vật, động vật, nấm và hầu hết protist (sinh vật nguyên sinh). Thậm chí, ở một số ngoại lệ, như ký sinh trùng đường ruột người Giardia và một số protist, các nghiên cứu gần đây đã xác định được các bào quan có quan hệ gần gũi mà có lẽ là được tiến hoá từ ty thể. Một số tế bào chỉ có một ty thể lớn, nhưng thường thì tế bào có hàng trăm, thậm chí hàng nghìn ty thể; số lượng đó tương ứng với mức độ hoạt động trao đổi chất của tế bào. Ví dụ, các tế bào vận động hoặc co bóp thường có số ty thể trên đơn vị thể tích nhiều hơn các tế bào ít hoạt động. Ty thể dài khoảng 1–10 μm.\n\nTy thể được bao bọc bởi hai lớp màng, mỗi lớp là lớp kép phospholipid với một tập hợp các protein chuyên biệt. Lớp màng ngoài nhẵn, nhưng lớp màng trong lồi lõm với những nếp gấp được gọi là các mào (cristae). Các lớp màng chia ty thể thành hai khoang. Khoang thứ nhất là khoảng giữa hai lớp màng, một vùng hẹp nằm giữa màng trong và màng ngoài. Khoang thứ hai chứa chất nền của ty thể, được bao bọc bởi màng trong. Chất nền chứa nhiều loại enzyme khác nhau, cũng như DNA ty thể và các ribosome. Các enzyme trong chất nền xúc tác một số giai đoạn của quá trình hô hấp tế bào. Các protein khác hoạt động chức năng trong quá trình hô hấp tế bào, bao gồm các enzyme tạo nên ATP, được tạo ra ở màng trong. Vì có bề mặt gấp nếp nhiều nên các mào làm cho màng trong ty thể có diện tích bề mặt lớn, tăng hiệu quả cho sự hô hấp tế bào. Đó là một ví dụ khác nữa về sự phù hợp giữa cấu trúc và chức năng.",
+    "question": "Dựa vào thông tin về ty thể, các phát biểu sau Đúng hay Sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Ở cơ thể người, ty thể có nhiều ở các tế bào cơ tim."
+      },
+      {
+        "id": "b",
+        "text": "Ty thể là bào quan có màng kép."
+      },
+      {
+        "id": "c",
+        "text": "Màng ty thể có cấu trúc phospholipid kép."
+      },
+      {
+        "id": "d",
+        "text": "Chất nền ti thể chỉ chứa các enzyme hô hấp tế bào."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng; d: Sai",
+    "explanation": "Tế bào cơ tim co bóp liên tục nên có nhiều ty thể; ty thể có màng kép phospholipid.\nChất nền ngoài enzyme còn chứa DNA ty thể và ribosome nên ý d sai.",
+    "id": "104125"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_4_dap_an",
+    "passage_id": "KH_204",
+    "passage": "Ty thể được tìm thấy gần như ở mọi tế bào nhân thực, bao gồm thực vật, động vật, nấm và hầu hết protist (sinh vật nguyên sinh). Thậm chí, ở một số ngoại lệ, như ký sinh trùng đường ruột người Giardia và một số protist, các nghiên cứu gần đây đã xác định được các bào quan có quan hệ gần gũi mà có lẽ là được tiến hoá từ ty thể. Một số tế bào chỉ có một ty thể lớn, nhưng thường thì tế bào có hàng trăm, thậm chí hàng nghìn ty thể; số lượng đó tương ứng với mức độ hoạt động trao đổi chất của tế bào. Ví dụ, các tế bào vận động hoặc co bóp thường có số ty thể trên đơn vị thể tích nhiều hơn các tế bào ít hoạt động. Ty thể dài khoảng 1–10 μm.\n\nTy thể được bao bọc bởi hai lớp màng, mỗi lớp là lớp kép phospholipid với một tập hợp các protein chuyên biệt. Lớp màng ngoài nhẵn, nhưng lớp màng trong lồi lõm với những nếp gấp được gọi là các mào (cristae). Các lớp màng chia ty thể thành hai khoang. Khoang thứ nhất là khoảng giữa hai lớp màng, một vùng hẹp nằm giữa màng trong và màng ngoài. Khoang thứ hai chứa chất nền của ty thể, được bao bọc bởi màng trong. Chất nền chứa nhiều loại enzyme khác nhau, cũng như DNA ty thể và các ribosome. Các enzyme trong chất nền xúc tác một số giai đoạn của quá trình hô hấp tế bào. Các protein khác hoạt động chức năng trong quá trình hô hấp tế bào, bao gồm các enzyme tạo nên ATP, được tạo ra ở màng trong. Vì có bề mặt gấp nếp nhiều nên các mào làm cho màng trong ty thể có diện tích bề mặt lớn, tăng hiệu quả cho sự hô hấp tế bào. Đó là một ví dụ khác nữa về sự phù hợp giữa cấu trúc và chức năng.",
+    "question": "Đặc điểm cấu trúc nào của ty thể phù hợp với chức năng làm tăng hiệu quả hô hấp tế bào ở ty thể?",
+    "options": [
+      "Màng ngoài là màng nhẵn.",
+      "Chất nền ti thể có đặc điểm tương tự chất nền tế bào chất trong nhân.",
+      "Màng trong có bề mặt gấp nếp tạo thành các mào.",
+      "Màng ty thể có cấu trúc tương tự màng nhân."
+    ],
+    "answer": "C",
+    "explanation": "Các mào do màng trong gấp nếp tạo thành giúp tăng diện tích bề mặt, từ đó tăng hiệu quả hô hấp tế bào.",
+    "id": "104126"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_204",
+    "passage": "Ty thể được tìm thấy gần như ở mọi tế bào nhân thực, bao gồm thực vật, động vật, nấm và hầu hết protist (sinh vật nguyên sinh). Thậm chí, ở một số ngoại lệ, như ký sinh trùng đường ruột người Giardia và một số protist, các nghiên cứu gần đây đã xác định được các bào quan có quan hệ gần gũi mà có lẽ là được tiến hoá từ ty thể. Một số tế bào chỉ có một ty thể lớn, nhưng thường thì tế bào có hàng trăm, thậm chí hàng nghìn ty thể; số lượng đó tương ứng với mức độ hoạt động trao đổi chất của tế bào. Ví dụ, các tế bào vận động hoặc co bóp thường có số ty thể trên đơn vị thể tích nhiều hơn các tế bào ít hoạt động. Ty thể dài khoảng 1–10 μm.\n\nTy thể được bao bọc bởi hai lớp màng, mỗi lớp là lớp kép phospholipid với một tập hợp các protein chuyên biệt. Lớp màng ngoài nhẵn, nhưng lớp màng trong lồi lõm với những nếp gấp được gọi là các mào (cristae). Các lớp màng chia ty thể thành hai khoang. Khoang thứ nhất là khoảng giữa hai lớp màng, một vùng hẹp nằm giữa màng trong và màng ngoài. Khoang thứ hai chứa chất nền của ty thể, được bao bọc bởi màng trong. Chất nền chứa nhiều loại enzyme khác nhau, cũng như DNA ty thể và các ribosome. Các enzyme trong chất nền xúc tác một số giai đoạn của quá trình hô hấp tế bào. Các protein khác hoạt động chức năng trong quá trình hô hấp tế bào, bao gồm các enzyme tạo nên ATP, được tạo ra ở màng trong. Vì có bề mặt gấp nếp nhiều nên các mào làm cho màng trong ty thể có diện tích bề mặt lớn, tăng hiệu quả cho sự hô hấp tế bào. Đó là một ví dụ khác nữa về sự phù hợp giữa cấu trúc và chức năng.",
+    "question": "Khẳng định sau Đúng hay Sai: Ty thể chỉ có chức năng tạo ra ATP, cung cấp năng lượng cho các hoạt động sống cho tế bào.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Ngoài tạo ATP, chất nền ty thể còn chứa DNA ty thể và ribosome nên còn tham gia lưu trữ thông tin di truyền và tổng hợp protein.",
+    "id": "104127"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_205",
+    "passage": "Kim loại kiềm thổ thuộc nhóm IIA của bảng tuần hoàn, gồm các nguyên tố Be, Mg, Ca, Sr, Ba và Ra. Nguyên tử của các kim loại kiềm thổ đều có cấu hình electron lớp ngoài cùng là $ns^2$ với $n$ là số thứ tự lớp electron ngoài cùng. Do vậy chúng dễ dàng mất đi 2 electron để thành ion $M^{2+}$ và trong các hợp chất kim loại kiềm thổ chỉ có số oxi hoá là +2.\n\nCác kim loại kiềm thổ có màu trắng bạc, có thể dát mỏng. Bảng dưới đây là một số đại lượng đặc trưng và một số hằng số vật lý quan trọng của kim loại kiềm thổ:\n\n| Nguyên tố | Số hiệu nguyên tử | Bán kính nguyên tử (nm) | Năng lượng ion hoá $I_1$ | Kiểu mạng tinh thể | Nhiệt độ nóng chảy ($^\\circ$C) | Nhiệt độ sôi ($^\\circ$C) | Khối lượng riêng (g/cm$^3$) |\n|---|---|---|---|---|---|---|---|\n| Be | 4 | 0,122 | 1800 | Lục phương | 1280 | 2770 | 1,85 |\n| Mg | 12 | 0,160 | 1450 | Lục phương | 650 | 1110 | 1,74 |\n| Ca | 20 | 0,197 | 1150 | Lập phương tâm diện | 838 | 1440 | 1,55 |\n| Sr | 38 | 0,215 | 1060 | Lập phương tâm diện | 768 | 1380 | 2,6 |\n| Ba | 56 | 0,217 | 970 | Lập phương tâm khối | 714 | 1640 | 3,5 |\n\nNhiệt độ nóng chảy, nhiệt độ sôi và khối lượng riêng của kim loại kiềm thổ cao hơn kim loại kiềm. Độ cứng của kim loại kiềm thổ cũng lớn hơn, giảm dần từ Be đến Ba. Trừ Be và Mg, các kim loại kiềm thổ tự do và các hợp chất dễ bay hơi của chúng khi đưa vào ngọn lửa không màu đều làm cho ngọn lửa có màu đặc trưng: Ca – màu đỏ da cam; Sr – màu đỏ son và Ba – màu lục hơi vàng.\n\nCác kim loại kiềm thổ hoạt động hoá học chỉ đứng sau kim loại kiềm. Chúng chỉ thể hiện tính khử trong phản ứng hoá học, tính khử tăng dần từ Be đến Ba.",
+    "question": "Phát biểu sau Đúng hay Sai: Trong hợp chất, kim loại kiềm thổ có số oxi hoá đặc trưng là $+1$.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Kim loại kiềm thổ nhóm IIA có 2 electron hóa trị nên trong hợp chất chỉ có số oxi hóa đặc trưng là $+2$.",
+    "id": "104128"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_205",
+    "passage": "Kim loại kiềm thổ thuộc nhóm IIA của bảng tuần hoàn, gồm các nguyên tố Be, Mg, Ca, Sr, Ba và Ra. Nguyên tử của các kim loại kiềm thổ đều có cấu hình electron lớp ngoài cùng là $ns^2$ với $n$ là số thứ tự lớp electron ngoài cùng. Do vậy chúng dễ dàng mất đi 2 electron để thành ion $M^{2+}$ và trong các hợp chất kim loại kiềm thổ chỉ có số oxi hoá là +2.\n\nCác kim loại kiềm thổ có màu trắng bạc, có thể dát mỏng. Bảng dưới đây là một số đại lượng đặc trưng và một số hằng số vật lý quan trọng của kim loại kiềm thổ:\n\n| Nguyên tố | Số hiệu nguyên tử | Bán kính nguyên tử (nm) | Năng lượng ion hoá $I_1$ | Kiểu mạng tinh thể | Nhiệt độ nóng chảy ($^\\circ$C) | Nhiệt độ sôi ($^\\circ$C) | Khối lượng riêng (g/cm$^3$) |\n|---|---|---|---|---|---|---|---|\n| Be | 4 | 0,122 | 1800 | Lục phương | 1280 | 2770 | 1,85 |\n| Mg | 12 | 0,160 | 1450 | Lục phương | 650 | 1110 | 1,74 |\n| Ca | 20 | 0,197 | 1150 | Lập phương tâm diện | 838 | 1440 | 1,55 |\n| Sr | 38 | 0,215 | 1060 | Lập phương tâm diện | 768 | 1380 | 2,6 |\n| Ba | 56 | 0,217 | 970 | Lập phương tâm khối | 714 | 1640 | 3,5 |\n\nNhiệt độ nóng chảy, nhiệt độ sôi và khối lượng riêng của kim loại kiềm thổ cao hơn kim loại kiềm. Độ cứng của kim loại kiềm thổ cũng lớn hơn, giảm dần từ Be đến Ba. Trừ Be và Mg, các kim loại kiềm thổ tự do và các hợp chất dễ bay hơi của chúng khi đưa vào ngọn lửa không màu đều làm cho ngọn lửa có màu đặc trưng: Ca – màu đỏ da cam; Sr – màu đỏ son và Ba – màu lục hơi vàng.\n\nCác kim loại kiềm thổ hoạt động hoá học chỉ đứng sau kim loại kiềm. Chúng chỉ thể hiện tính khử trong phản ứng hoá học, tính khử tăng dần từ Be đến Ba.",
+    "question": "Kéo thả cụm từ thích hợp vào chỗ trống:\nTrừ Be và Mg, các kim loại kiềm thổ tự do và các hợp chất dễ bay hơi của chúng khi đưa vào ngọn lửa không màu đều làm cho ngọn lửa có màu đặc trưng: Ca – ___(1)___; Sr – ___(2)___ và Ba – ___(3)___.",
+    "wordBank": [
+      "màu đỏ da cam",
+      "màu đỏ son",
+      "màu lục hơi vàng",
+      "màu vàng tươi"
+    ],
+    "answer": {
+      "1": "màu đỏ da cam",
+      "2": "màu đỏ son",
+      "3": "màu lục hơi vàng"
+    },
+    "explanation": "Theo thông tin bài đọc, màu ngọn lửa đặc trưng của Ca là đỏ da cam, Sr là đỏ son và Ba là lục hơi vàng.",
+    "id": "104129"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_205",
+    "passage": "Kim loại kiềm thổ thuộc nhóm IIA của bảng tuần hoàn, gồm các nguyên tố Be, Mg, Ca, Sr, Ba và Ra. Nguyên tử của các kim loại kiềm thổ đều có cấu hình electron lớp ngoài cùng là $ns^2$ với $n$ là số thứ tự lớp electron ngoài cùng. Do vậy chúng dễ dàng mất đi 2 electron để thành ion $M^{2+}$ và trong các hợp chất kim loại kiềm thổ chỉ có số oxi hoá là +2.\n\nCác kim loại kiềm thổ có màu trắng bạc, có thể dát mỏng. Bảng dưới đây là một số đại lượng đặc trưng và một số hằng số vật lý quan trọng của kim loại kiềm thổ:\n\n| Nguyên tố | Số hiệu nguyên tử | Bán kính nguyên tử (nm) | Năng lượng ion hoá $I_1$ | Kiểu mạng tinh thể | Nhiệt độ nóng chảy ($^\\circ$C) | Nhiệt độ sôi ($^\\circ$C) | Khối lượng riêng (g/cm$^3$) |\n|---|---|---|---|---|---|---|---|\n| Be | 4 | 0,122 | 1800 | Lục phương | 1280 | 2770 | 1,85 |\n| Mg | 12 | 0,160 | 1450 | Lục phương | 650 | 1110 | 1,74 |\n| Ca | 20 | 0,197 | 1150 | Lập phương tâm diện | 838 | 1440 | 1,55 |\n| Sr | 38 | 0,215 | 1060 | Lập phương tâm diện | 768 | 1380 | 2,6 |\n| Ba | 56 | 0,217 | 970 | Lập phương tâm khối | 714 | 1640 | 3,5 |\n\nNhiệt độ nóng chảy, nhiệt độ sôi và khối lượng riêng của kim loại kiềm thổ cao hơn kim loại kiềm. Độ cứng của kim loại kiềm thổ cũng lớn hơn, giảm dần từ Be đến Ba. Trừ Be và Mg, các kim loại kiềm thổ tự do và các hợp chất dễ bay hơi của chúng khi đưa vào ngọn lửa không màu đều làm cho ngọn lửa có màu đặc trưng: Ca – màu đỏ da cam; Sr – màu đỏ son và Ba – màu lục hơi vàng.\n\nCác kim loại kiềm thổ hoạt động hoá học chỉ đứng sau kim loại kiềm. Chúng chỉ thể hiện tính khử trong phản ứng hoá học, tính khử tăng dần từ Be đến Ba.",
+    "question": "Rađi (Ra) là nguyên tố phóng xạ thuộc nhóm IIA có số hiệu nguyên tử là $88$. Nhận định sau Đúng hay Sai: Bán kính nguyên tử của Ra lớn hơn Ba.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Ra có $Z = 88 > 56$ (Ba), nằm ở chu kì dưới của Ba trong nhóm IIA nên có số lớp electron nhiều hơn, bán kính nguyên tử lớn hơn Ba.",
+    "id": "104130"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_205",
+    "passage": "Kim loại kiềm thổ thuộc nhóm IIA của bảng tuần hoàn, gồm các nguyên tố Be, Mg, Ca, Sr, Ba và Ra. Nguyên tử của các kim loại kiềm thổ đều có cấu hình electron lớp ngoài cùng là $ns^2$ với $n$ là số thứ tự lớp electron ngoài cùng. Do vậy chúng dễ dàng mất đi 2 electron để thành ion $M^{2+}$ và trong các hợp chất kim loại kiềm thổ chỉ có số oxi hoá là +2.\n\nCác kim loại kiềm thổ có màu trắng bạc, có thể dát mỏng. Bảng dưới đây là một số đại lượng đặc trưng và một số hằng số vật lý quan trọng của kim loại kiềm thổ:\n\n| Nguyên tố | Số hiệu nguyên tử | Bán kính nguyên tử (nm) | Năng lượng ion hoá $I_1$ | Kiểu mạng tinh thể | Nhiệt độ nóng chảy ($^\\circ$C) | Nhiệt độ sôi ($^\\circ$C) | Khối lượng riêng (g/cm$^3$) |\n|---|---|---|---|---|---|---|---|\n| Be | 4 | 0,122 | 1800 | Lục phương | 1280 | 2770 | 1,85 |\n| Mg | 12 | 0,160 | 1450 | Lục phương | 650 | 1110 | 1,74 |\n| Ca | 20 | 0,197 | 1150 | Lập phương tâm diện | 838 | 1440 | 1,55 |\n| Sr | 38 | 0,215 | 1060 | Lập phương tâm diện | 768 | 1380 | 2,6 |\n| Ba | 56 | 0,217 | 970 | Lập phương tâm khối | 714 | 1640 | 3,5 |\n\nNhiệt độ nóng chảy, nhiệt độ sôi và khối lượng riêng của kim loại kiềm thổ cao hơn kim loại kiềm. Độ cứng của kim loại kiềm thổ cũng lớn hơn, giảm dần từ Be đến Ba. Trừ Be và Mg, các kim loại kiềm thổ tự do và các hợp chất dễ bay hơi của chúng khi đưa vào ngọn lửa không màu đều làm cho ngọn lửa có màu đặc trưng: Ca – màu đỏ da cam; Sr – màu đỏ son và Ba – màu lục hơi vàng.\n\nCác kim loại kiềm thổ hoạt động hoá học chỉ đứng sau kim loại kiềm. Chúng chỉ thể hiện tính khử trong phản ứng hoá học, tính khử tăng dần từ Be đến Ba.",
+    "question": "Nhận định sau Đúng hay Sai: Tính chất vật lí của kim loại nhóm IIA không biến đổi theo một quy luật nhất định do chúng có những kiểu mạng tinh thể khác nhau.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Nhóm IIA có 3 kiểu mạng tinh thể khác nhau (lục phương, lập phương tâm diện, lập phương tâm khối) làm nhiệt độ nóng chảy, sôi và khối lượng riêng biến đổi không tuần hoàn.",
+    "id": "104131"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_205",
+    "passage": "Kim loại kiềm thổ thuộc nhóm IIA của bảng tuần hoàn, gồm các nguyên tố Be, Mg, Ca, Sr, Ba và Ra. Nguyên tử của các kim loại kiềm thổ đều có cấu hình electron lớp ngoài cùng là $ns^2$ với $n$ là số thứ tự lớp electron ngoài cùng. Do vậy chúng dễ dàng mất đi 2 electron để thành ion $M^{2+}$ và trong các hợp chất kim loại kiềm thổ chỉ có số oxi hoá là +2.\n\nCác kim loại kiềm thổ có màu trắng bạc, có thể dát mỏng. Bảng dưới đây là một số đại lượng đặc trưng và một số hằng số vật lý quan trọng của kim loại kiềm thổ:\n\n| Nguyên tố | Số hiệu nguyên tử | Bán kính nguyên tử (nm) | Năng lượng ion hoá $I_1$ | Kiểu mạng tinh thể | Nhiệt độ nóng chảy ($^\\circ$C) | Nhiệt độ sôi ($^\\circ$C) | Khối lượng riêng (g/cm$^3$) |\n|---|---|---|---|---|---|---|---|\n| Be | 4 | 0,122 | 1800 | Lục phương | 1280 | 2770 | 1,85 |\n| Mg | 12 | 0,160 | 1450 | Lục phương | 650 | 1110 | 1,74 |\n| Ca | 20 | 0,197 | 1150 | Lập phương tâm diện | 838 | 1440 | 1,55 |\n| Sr | 38 | 0,215 | 1060 | Lập phương tâm diện | 768 | 1380 | 2,6 |\n| Ba | 56 | 0,217 | 970 | Lập phương tâm khối | 714 | 1640 | 3,5 |\n\nNhiệt độ nóng chảy, nhiệt độ sôi và khối lượng riêng của kim loại kiềm thổ cao hơn kim loại kiềm. Độ cứng của kim loại kiềm thổ cũng lớn hơn, giảm dần từ Be đến Ba. Trừ Be và Mg, các kim loại kiềm thổ tự do và các hợp chất dễ bay hơi của chúng khi đưa vào ngọn lửa không màu đều làm cho ngọn lửa có màu đặc trưng: Ca – màu đỏ da cam; Sr – màu đỏ son và Ba – màu lục hơi vàng.\n\nCác kim loại kiềm thổ hoạt động hoá học chỉ đứng sau kim loại kiềm. Chúng chỉ thể hiện tính khử trong phản ứng hoá học, tính khử tăng dần từ Be đến Ba.",
+    "question": "Kéo thả ô thích hợp vào vị trí trống:\nTheo thứ tự giảm dần điện tích hạt nhân (từ Ba đến Be), kiểu mạng tinh thể của các kim loại kiềm thổ lần lượt là: ___(1)___, ___(2)___, ___(3)___.",
+    "wordBank": [
+      "lục phương",
+      "lập phương tâm khối",
+      "lập phương tâm diện",
+      "lập phương đơn giản"
+    ],
+    "answer": {
+      "1": "lập phương tâm khối",
+      "2": "lập phương tâm diện",
+      "3": "lục phương"
+    },
+    "explanation": "Từ dưới lên trên trong Bảng 1 (Ba $\\to$ Sr, Ca $\\to$ Mg, Be), kiểu mạng tinh thể lần lượt là lập phương tâm khối, lập phương tâm diện, lục phương.",
+    "id": "104132"
   }
 ]

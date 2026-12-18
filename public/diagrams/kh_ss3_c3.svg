@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230">
+  <rect width="380" height="230" fill="#ffffff"/>
+  <defs>
+    <marker id="arR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <!-- Ground -->
+  <line x1="30" y1="145" x2="350" y2="145" stroke="#64748b" stroke-width="4"/>
+  <!-- Stylized Foot -->
+  <path d="M185,20 L215,20 L235,85 C245,105 265,112 260,126 C255,138 220,142 180,142 C155,142 145,132 152,120 L185,80 Z" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+  <!-- Dashed force rectangles -->
+  <rect x="130" y="75" width="45" height="70" fill="none" stroke="#9333ea" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <rect x="175" y="145" width="45" height="70" fill="none" stroke="#9333ea" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Reaction vectors (red): 1 (diag), 2 (up), 5 (left) -->
+  <line x1="175" y1="145" x2="132" y2="78" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arR)"/>
+  <line x1="175" y1="145" x2="175" y2="78" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arR)"/>
+  <line x1="175" y1="145" x2="133" y2="145" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arR)"/>
+  <!-- Action vectors (blue): diag (foot on ground), 4 (down), 3 (right) -->
+  <line x1="175" y1="145" x2="218" y2="212" stroke="#1d4ed8" stroke-width="2.2" marker-end="url(#arB)"/>
+  <line x1="175" y1="145" x2="175" y2="212" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arB)"/>
+  <line x1="175" y1="145" x2="217" y2="145" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="4,2" marker-end="url(#arB)"/>
+  <!-- Labels 1..5 -->
+  <g font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#0f172a">
+    <text x="115" y="102">1</text>
+    <text x="172" y="68">2</text>
+    <text x="235" y="136">3</text>
+    <text x="160" y="218">4</text>
+    <text x="116" y="156">5</text>
+  </g>
+  <text x="230" y="205" font-family="Arial,sans-serif" font-size="11" fill="#1e293b">Lực do chân tác dụng</text>
+  <text x="230" y="219" font-family="Arial,sans-serif" font-size="11" fill="#1e293b">lên mặt đường</text>
+</svg>
