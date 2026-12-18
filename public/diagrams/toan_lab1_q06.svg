@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260">
+  <rect width="260" height="260" fill="#ffffff"/>
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#16a34a" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <!-- Square ABCD from (40,40) to (220,220), center (130,130), size 180 (80cm => 2.25px/cm, R=10cm => r=22.5) -->
+  <!-- 4 parabolas tangent to circle of radius 22.5: vertex at distance 22.5 from center -->
+  <path d="M 40,40 Q 130,175 220,40 L 220,220 Q 85,130 220,40 Z" fill="none"/>
+  <path d="M 40,40 Q 130,175 220,40 Q 85,130 220,220 Q 130,85 40,220 Q 175,130 40,40 Z" fill="url(#hatch)" stroke="#16a34a" stroke-width="2"/>
+  <rect x="40" y="40" width="180" height="180" fill="none" stroke="#15803d" stroke-width="2.5"/>
+  <circle cx="130" cy="130" r="22.5" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <text x="28" y="36" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#1e293b">A</text>
+  <text x="224" y="36" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#1e293b">B</text>
+  <text x="224" y="235" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#1e293b">C</text>
+  <text x="26" y="235" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#1e293b">D</text>
+</svg>

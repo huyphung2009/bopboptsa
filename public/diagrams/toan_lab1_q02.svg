@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260">
+  <rect width="280" height="260" fill="#ffffff"/>
+  <!-- Square 10x10 mapped to (50,210) -> (230,30), scale 18px/unit -->
+  <rect x="50" y="30" width="180" height="180" fill="#ecfdf5" stroke="#1e293b" stroke-width="2"/>
+  <!-- Original corner dashed -->
+  <polyline points="122,30 230,30 230,138" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,4"/>
+  <!-- Folded triangle B(122,30) - A(86,102) - F(230,138) -->
+  <!-- Wait: O=(0,0) at (50,210), A(2,6) => x=50+36=86, y=210-108=102. B=(4,10) => (122,30), F=(10,4) => (230,138) -->
+  <polygon points="122,30 86,102 230,138" fill="#86efac" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="86" cy="102" r="3.5" fill="#1e293b"/>
+  <circle cx="122" cy="30" r="3" fill="#1e293b"/>
+  <circle cx="230" cy="138" r="3" fill="#1e293b"/>
+  <circle cx="50" cy="210" r="3" fill="#1e293b"/>
+  <text x="36" y="226" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#1e293b">O</text>
+  <text x="122" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#1e293b">B</text>
+  <text x="238" y="143" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#1e293b">F</text>
+  <text x="86" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-style="italic" fill="#1e293b">A(2; 6)</text>
+</svg>
