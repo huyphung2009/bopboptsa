@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" width="460" height="360" font-family="Arial, sans-serif">
+  <rect width="460" height="360" fill="#ffffff"/>
+  <!-- Hinh 2: Seismogram (1 tick = 1 min; start at tick 1, P at tick 7 (6 min), S at tick 12 (11 min)) -->
+  <text x="230" y="20" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Hình 2. Tín hiệu máy đo địa chấn (1 khoảng chia = 1 phút)</text>
+  <line x1="35" y1="70" x2="425" y2="70" stroke="#0f172a" stroke-width="1.4"/>
+  <!-- Ticks: 16 ticks from x=45 step 24 -->
+  <g stroke="#0f172a" stroke-width="1.2">
+    <line x1="45" y1="70" x2="45" y2="78"/><line x1="69" y1="70" x2="69" y2="78"/><line x1="93" y1="70" x2="93" y2="78"/>
+    <line x1="117" y1="70" x2="117" y2="78"/><line x1="141" y1="70" x2="141" y2="78"/><line x1="165" y1="70" x2="165" y2="78"/>
+    <line x1="189" y1="70" x2="189" y2="78"/><line x1="213" y1="70" x2="213" y2="78"/><line x1="237" y1="70" x2="237" y2="78"/>
+    <line x1="261" y1="70" x2="261" y2="78"/><line x1="285" y1="70" x2="285" y2="78"/><line x1="309" y1="70" x2="309" y2="78"/>
+    <line x1="333" y1="70" x2="333" y2="78"/><line x1="357" y1="70" x2="357" y2="78"/><line x1="381" y1="70" x2="381" y2="78"/>
+  </g>
+  <polyline points="45,50 185,50 189,36 195,64 201,34 207,62 213,42 219,50 280,50 285,26 292,70 299,24 306,68 313,34 320,60 327,48 405,50" fill="none" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="69" y="94" font-size="11" text-anchor="middle" fill="#0f172a">Bắt đầu (0')</text>
+  <text x="189" y="94" font-size="11" text-anchor="middle" fill="#2563eb">Sóng P (~6')</text>
+  <text x="285" y="94" font-size="11" text-anchor="middle" fill="#dc2626">Sóng S (~11')</text>
+  <!-- Hinh 3: Travel time curves -->
+  <text x="230" y="125" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Hình 3. Thời gian truyền sóng theo khoảng cách</text>
+  <line x1="85" y1="145" x2="85" y2="315" stroke="#0f172a" stroke-width="1.6"/>
+  <line x1="85" y1="315" x2="405" y2="315" stroke="#0f172a" stroke-width="1.6"/>
+  <g stroke="#cbd5e1" stroke-width="0.8">
+    <line x1="85" y1="280" x2="405" y2="280"/><line x1="85" y1="245" x2="405" y2="245"/><line x1="85" y1="210" x2="405" y2="210"/><line x1="85" y1="175" x2="405" y2="175"/>
+    <line x1="149" y1="145" x2="149" y2="315"/><line x1="213" y1="145" x2="213" y2="315"/><line x1="277" y1="145" x2="277" y2="315"/><line x1="341" y1="145" x2="341" y2="315"/><line x1="405" y1="145" x2="405" y2="315"/>
+  </g>
+  <!-- S wave: (0,0)->(10000, 23) -->
+  <path d="M 85 315 Q 210 215 405 145" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <!-- P wave: (0,0)->(10000, 13) -->
+  <path d="M 85 315 Q 220 245 405 215" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="275" y="182" font-size="12" font-weight="bold" fill="#dc2626">Sóng S</text>
+  <text x="285" y="255" font-size="12" font-weight="bold" fill="#2563eb">Sóng P</text>
+  <text x="78" y="318" font-size="11" text-anchor="end">0</text><text x="78" y="283" font-size="11" text-anchor="end">5</text><text x="78" y="248" font-size="11" text-anchor="end">10</text><text x="78" y="213" font-size="11" text-anchor="end">15</text><text x="78" y="178" font-size="11" text-anchor="end">20</text>
+  <text x="149" y="332" font-size="10" text-anchor="middle">2000</text><text x="213" y="332" font-size="10" text-anchor="middle">4000</text><text x="277" y="332" font-size="10" text-anchor="middle">6000</text><text x="341" y="332" font-size="10" text-anchor="middle">8000</text><text x="405" y="332" font-size="10" text-anchor="middle">10000</text>
+  <text x="245" y="350" font-size="12" text-anchor="middle" fill="#0f172a">Khoảng cách (km)</text>
+</svg>

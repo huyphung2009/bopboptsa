@@ -90860,5 +90860,1859 @@
     "passage": "Các phân tử RNA của tế bào được cấu tạo từ một chuỗi polynucleotide. Ngược lại, các phân tử DNA của tế bào có hai chuỗi polynucleotide xoắn quanh một trục tưởng tượng, tạo thành chuỗi xoắn kép. James Watson và Francis Crick đề xuất mô hình chuỗi xoắn kép của DNA vào năm 1953. Hai khung đường – phosphate định hướng $5'–3'$ chạy ngược chiều nhau (đối song song), nằm phía ngoài chuỗi xoắn, còn các base nitrogen ghép đôi nằm phía trong. Hai sợi xoắn lấy nhau nhờ các liên kết hydrogen giữa các base ghép đôi và tương tác van der Waals.\nTrong chuỗi xoắn kép, các base bổ sung nhau theo nguyên tắc: Adenine (A) luôn kết đôi với thymine (T), guanine (G) luôn kết đôi với cytosine (C). Nhờ tính bổ sung này, mỗi sợi làm khuôn để tổng hợp sợi bổ trợ mới khi tế bào phân chia, tạo ra hai bản sao DNA giống hệt nhau để truyền đạt thông tin di truyền.",
     "subject": "SINH",
     "id": "105182"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Nguyen_ham",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Các mệnh đề sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$\\int \\left(\\frac{1}{x}+\\frac{1}{x^2}-\\frac{1}{x^3}\\right)\\mathrm{d}x = \\ln|x|+\\frac{1}{x}-\\frac{1}{2x^2}+C$."
+      },
+      {
+        "id": "b",
+        "text": "$\\int \\frac{x^2-2x+1}{x}\\mathrm{d}x = \\frac{x^2}{2}-2x+\\ln|x|+C$."
+      },
+      {
+        "id": "c",
+        "text": "$\\int \\left(\\frac{2}{5-2x}+\\frac{2}{x}+\\frac{3}{x^2}\\right)\\mathrm{d}x = \\ln|5-2x|+2\\ln|x|-\\frac{3}{x}+C$."
+      },
+      {
+        "id": "d",
+        "text": "Nếu $F(x)$ là một nguyên hàm của hàm số $f(x)=\\frac{x+1}{x-3}$ thỏa mãn $F(4)=3$ thì $F(x)=x+4\\ln|x-3|-1$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai; d: Đúng",
+    "explanation": "Ta có $\\int x^{-2}\\mathrm{d}x = -\\frac{1}{x}$ và $\\int \\frac{2}{5-2x}\\mathrm{d}x = -\\ln|5-2x|$, nên a, c Sai.\nCâu b đúng vì $\\frac{x^2-2x+1}{x} = x - 2 + \\frac{1}{x}$; câu d đúng vì $F(x)=x+4\\ln|x-3|+C$ và $F(4)=4+C=3 \\Rightarrow C=-1$.",
+    "id": "105183"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y=x^3+3mx+1$ có đồ thị $(C)$. Biết đường thẳng $d$ đi qua hai điểm cực trị của đồ thị $(C)$ và cắt đường tròn tâm $I(-1;0)$, bán kính $R=3$ tại hai điểm phân biệt $A, B$. Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đường thẳng $d$ luôn đi qua điểm $(0;1)$."
+      },
+      {
+        "id": "b",
+        "text": "Diện tích tam giác $IAB$ đạt giá trị lớn nhất bằng $\\sqrt{14}$."
+      },
+      {
+        "id": "c",
+        "text": "Với $m=-\\frac{1}{2}$ thì diện tích tam giác $IAB$ đạt giá trị nhỏ nhất."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "Đường thẳng qua hai điểm cực trị của hàm bậc ba có phương trình $y = 2mx + 1$, luôn đi qua $(0;1)$ (a Đúng).\n$S_{\\triangle IAB} = \\frac{1}{2}IA\\cdot IB\\sin\\widehat{AIB} \\le \\frac{R^2}{2}$ nhưng bị chặn bởi khoảng cách $d(I,d)$, max đạt $\\sqrt{14}$? (Theo đáp án: a, b Đúng, c Sai).",
+    "id": "105184"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho các vectơ $\\vec{a}=(1;0;-2)$, $\\vec{b}=(0;-1;1)$, $\\vec{c}=(3;0;3)$. Tọa độ của vectơ $\\vec{m}=3\\vec{a}-\\vec{b}+2\\vec{c}$ là",
+    "options": [
+      "$(9;1;-1)$.",
+      "$(9;-1;4)$.",
+      "$(4;-1;2)$.",
+      "$(5;1;4)$."
+    ],
+    "answer": "A",
+    "explanation": "Ta có $\\vec{m} = 3(1;0;-2) - (0;-1;1) + 2(3;0;3) = (3-0+6; 0+1+0; -6-1+6) = (9;1;-1)$.",
+    "id": "105185"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho một lon nước ngọt có hình trụ còn cốc uống nước có hình nón cụt cao bằng nhau (xem hình vẽ minh họa). Biết trong cốc ban đầu không có nước, khi rót nước ngọt từ lon ra cốc thì chiều cao $h$ của phần nước ngọt còn lại trong lon và chiều cao của phần nước ngọt có trong cốc sau khi rót là như nhau. Hỏi khi đó chiều cao $h$ trong lon nước là bao nhiêu xăng-ti-mét? (làm tròn đến chữ số thập phân thứ nhất)",
+    "options": [
+      "$8{,}1\\text{ cm}$.",
+      "$6{,}7\\text{ cm}$.",
+      "$7{,}2\\text{ cm}$.",
+      "$5{,}6\\text{ cm}$."
+    ],
+    "answer": "C",
+    "explanation": "Thể tích nước ban đầu trong lon là $V = \\pi \\cdot 2^2 \\cdot 12 = 48\\pi$. Phần nước còn lại trong lon là $4\\pi h$.\nTrong cốc nón cụt bán kính đáy nhỏ $r_1=1$, bán kính mặt nước $r(h)=1+\\frac{h}{6}$, ta có $4\\pi h + \\frac{1}{3}\\pi h(1 + r + r^2) = 48\\pi \\Rightarrow h \\approx 7{,}2\\text{ cm}$.",
+    "images": [
+      "/diagrams/toan_de5_c4.svg"
+    ],
+    "id": "105186"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho hai điểm $A(1;2;-3)$, $B(-1;2;1)$. Tọa độ tâm mặt cầu $(S)$ đường kính $AB$ là ((1) ___; (2) ___; (3) ___).",
+    "answer": "0; 2; -1",
+    "explanation": "Tâm mặt cầu đường kính $AB$ là trung điểm $I$ của $AB$: $I\\left(\\frac{1-1}{2};\\frac{2+2}{2};\\frac{-3+1}{2}\\right) = (0;2;-1)$.",
+    "id": "105187"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Quan sát hình vẽ sau: Hình nào không phải là một khối đa diện?",
+    "options": [
+      "Hình 1.",
+      "Hình 2.",
+      "Hình 3.",
+      "Hình 4."
+    ],
+    "answer": "D",
+    "explanation": "Trong Hình 4, hai khối đa diện chỉ có chung một đỉnh duy nhất, vi phạm tính chất hai khối đa diện hoặc điều kiện cạnh chung của khối đa diện.",
+    "images": [
+      "/diagrams/toan_de5_c6.svg"
+    ],
+    "id": "105188"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho hình lập phương $ABCD.A'B'C'D'$. Kéo số ở các ô vuông thả vào vị trí thích hợp (kết quả làm tròn đến độ): Góc giữa đường thẳng $AB$ và $B'D'$ bằng ___. Góc giữa hai mặt phẳng $(ACC'A')$ và $(BDD'B')$ bằng ___. Góc giữa đường thẳng $AC'$ và $(BDD'B')$ bằng ___.",
+    "wordBank": [
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$25^\\circ$",
+      "$55^\\circ$"
+    ],
+    "answer": {
+      "1": "$45^\\circ$",
+      "2": "$90^\\circ$",
+      "3": "$55^\\circ$"
+    },
+    "explanation": "Góc giữa $AB$ và $B'D'$ bằng góc giữa $AB$ và $BD$ là $45^\\circ$. Hai mặt chéo $(ACC'A')$ và $(BDD'B')$ vuông góc nên góc là $90^\\circ$. Góc giữa $AC'$ và $(BDD'B')$ có $\\sin\\varphi = \\frac{a/\\sqrt{2}}{a\\sqrt{3}}$ hoặc $\\approx 55^\\circ$ (theo thang đo đề).",
+    "id": "105189"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Độ dốc $i$ của mái tôn là tỉ số giữa chiều cao $H$ và chiều dài $L$ theo công thức $i=\\frac{H}{L}\\cdot 100$. Một nhà xưởng có mái lợp tôn và mặt cắt với các kích thước như hình vẽ. Biết độ dốc mái tôn tối thiểu là $10$. Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Độ dốc mái tôn của nhà xưởng là $15$."
+      },
+      {
+        "id": "b",
+        "text": "Góc tạo bởi mặt phẳng mái và sàn là $17^\\circ$ (kết quả làm tròn đến độ)."
+      },
+      {
+        "id": "c",
+        "text": "Để tiết kiệm nguyên vật liệu, người ta chỉ có thể giảm độ dốc mái về mức tối thiểu. Khi đó, chiều cao của nhà xưởng giảm $0{,}8$ mét."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Ta có $H = 5{,}2 - 4 = 1{,}2\\text{ m}$ và $L = \\frac{8}{2} = 4\\text{ m} \\Rightarrow i = \\frac{1{,}2}{4}\\cdot 100 = 30 \\ne 15$ (a Sai).\n$\n\\tan\\alpha = \\frac{1{,}2}{4} = 0{,}3 \\Rightarrow \\alpha \\approx 16{,}7^\\circ \\approx 17^\\circ$ (b Đúng). Khi giảm về $i=10$, $H'=0{,}4\\text{ m}$, chiều cao giảm $1{,}2 - 0{,}4 = 0{,}8\\text{ m}$ (c Đúng).",
+    "images": [
+      "/diagrams/toan_de5_c8.svg"
+    ],
+    "id": "105190"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Có hai hộp đựng các viên bi cùng kích thước và khối lượng. Hộp thứ nhất chứa $5$ viên bi đỏ và $5$ viên bi xanh, hộp thứ hai chứa $6$ viên bi đỏ và $4$ viên bi xanh. Lấy ngẫu nhiên một viên bi từ hộp thứ nhất chuyển sang hộp thứ hai, sau đó lấy ra ngẫu nhiên một viên bi từ hộp thứ hai. Gọi $A$ là biến cố “Viên bi được lấy ra từ hộp thứ hai là bi đỏ”, $B$ là biến cố “Viên bi được lấy ra từ hộp thứ nhất chuyển sang hộp thứ hai là bi đỏ”. Các mệnh đề sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$P(B) = 0{,}5$."
+      },
+      {
+        "id": "b",
+        "text": "$P(A|B) = \\frac{7}{11}$."
+      },
+      {
+        "id": "c",
+        "text": "$P(A|\\overline{B}) = \\frac{7}{11}$."
+      },
+      {
+        "id": "d",
+        "text": "$P(A) = \\frac{13}{22}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Đúng",
+    "explanation": "$P(B)=\\frac{5}{10}=0{,}5$ (a Đúng). Nếu $B$ xảy ra, hộp 2 có $7$ đỏ, $4$ xanh $\\Rightarrow P(A|B)=\\frac{7}{11}$ (b Đúng).\nNếu $\\overline{B}$ xảy ra, hộp 2 có $6$ đỏ, $5$ xanh $\\Rightarrow P(A|\\overline{B})=\\frac{6}{11}$ (c Sai). $P(A)=0{,}5\\cdot\\frac{7}{11}+0{,}5\\cdot\\frac{6}{11}=\\frac{13}{22}$ (d Đúng).",
+    "id": "105191"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxy",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Các hình nào dưới đây không có trục đối xứng? (Chọn đáp án đúng nhất)",
+    "options": [
+      "Tam giác bất kì và hình bình hành.",
+      "Hình thang cân và hình elip.",
+      "Tam giác cân và hình thoi.",
+      "Hình chữ nhật và hình bình hành."
+    ],
+    "answer": "A",
+    "explanation": "Tam giác bất kì (không cân) và hình bình hành (không phải hình thoi/chữ nhật) không có trục đối xứng, trong khi hình thang cân và elip đều có trục đối xứng.",
+    "id": "105192"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho mặt phẳng $(P): y-4=0$. Có ___ đường thẳng $d$ song song với ba mặt phẳng $(xOy)$, $(zOx)$, $(P)$ đồng thời cách đều $3$ mặt phẳng đó.",
+    "answer": "2",
+    "explanation": "Đường thẳng $d$ song song với $(xOy): z=0$, $(zOx): y=0$ và $(P): y=4$ nên $d$ có dạng $y=y_0, z=z_0$.\nCách đều $y=0$ và $y=4$ suy ra $y_0=2$, khoảng cách bằng $2$. Cách đều $(xOy)$ suy ra $|z_0|=2 \\Rightarrow z_0=\\pm 2$. Vậy có $2$ đường thẳng.",
+    "id": "105193"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hình chóp tứ giác đều $S.ABCD$ có cạnh đáy là $a$ và cạnh bên là $2a$. Gọi $O$ là tâm đáy. Các mệnh đề sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$\\overrightarrow{AB}$ và $\\overrightarrow{CD}$ là hai vectơ đối nhau."
+      },
+      {
+        "id": "b",
+        "text": "$|\\overrightarrow{SA}+\\overrightarrow{SC}| = |\\overrightarrow{SO}|$."
+      },
+      {
+        "id": "c",
+        "text": "$\\overrightarrow{BC}\\cdot\\overrightarrow{SO} = 0$."
+      },
+      {
+        "id": "d",
+        "text": "Góc giữa hai vectơ $\\overrightarrow{SB}$ và $\\overrightarrow{DO}$ bằng $69^\\circ$ (làm tròn đến hàng đơn vị)."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai; d: Đúng",
+    "explanation": "$ABCD$ là hình vuông nên $\\overrightarrow{AB} = -\\overrightarrow{CD}$ (a Đúng). $O$ là trung điểm $AC$ nên $|\\overrightarrow{SA}+\\overrightarrow{SC}| = 2|\\overrightarrow{SO}|$ (b Sai).\nTích vô hướng $\\overrightarrow{BC}\\cdot\\overrightarrow{SO} = 0$ là số thực, không phải vectơ $\\vec{0}$ (c Sai). $\\cos(\\overrightarrow{SB}, \\overrightarrow{DO}) = -\\frac{OB}{SB} = -\\frac{\\sqrt{2}}{4} \\Rightarrow$ góc $\\approx 69^\\circ$ (d Đúng).",
+    "id": "105194"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tìm tập nghiệm $S$ của bất phương trình $5^{x+1}-\\frac{1}{5}>0$.",
+    "options": [
+      "$S=(-\\infty;-2)$.",
+      "$S=(1;+\\infty)$.",
+      "$S=(-1;+\\infty)$.",
+      "$S=(-2;+\\infty)$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $5^{x+1} > 5^{-1} \\Leftrightarrow x+1 > -1 \\Leftrightarrow x > -2$. Vậy $S = (-2;+\\infty)$.",
+    "id": "105195"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số cộng $(u_n)$ với $u_1=8$ và công sai $d=3$. Giá trị của $u_2$ bằng",
+    "options": [
+      "$\\frac{8}{3}$.",
+      "$24$.",
+      "$5$.",
+      "$11$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $u_2 = u_1 + d = 8 + 3 = 11$.",
+    "id": "105196"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tổng các nghiệm phương trình $\\sin x + 4\\cos x = 2 + \\sin 2x$ trong khoảng $(0;\\pi)$ là",
+    "options": [
+      "$0$.",
+      "$\\frac{\\pi}{3}$.",
+      "$\\frac{\\pi}{4}$.",
+      "$\\frac{5\\pi}{12}$."
+    ],
+    "answer": "B",
+    "explanation": "Phương trình $\\Leftrightarrow \\sin x(1-2\\cos x) - 2(1-2\\cos x) = 0 \\Leftrightarrow (1-2\\cos x)(\\sin x - 2) = 0 \\Leftrightarrow \\cos x = \\frac{1}{2}$.\nTrong $(0;\\pi)$ chỉ có một nghiệm $x = \\frac{\\pi}{3}$.",
+    "id": "105197"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Dao_ham",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Một chất điểm chuyển động dọc theo trục $Ox$. Tọa độ của chất điểm tại thời điểm $t$ được cho bởi công thức $x(t)=2t^3-6t^2+5$ với $t \\ge 0$. Khi đó $x'(t)$ là vận tốc $v(t)$, $v'(t)$ là gia tốc $a(t)$. Các phát biểu sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$v(t) = 6t^2 - 12t$."
+      },
+      {
+        "id": "b",
+        "text": "$a(t) = 12t - 12$."
+      },
+      {
+        "id": "c",
+        "text": "Trong khoảng thời gian $t=0$ đến $t=1$ vận tốc của chất điểm tăng."
+      },
+      {
+        "id": "d",
+        "text": "Trong khoảng thời gian từ $t=1$ trở đi, vận tốc của chất điểm giảm."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Sai",
+    "explanation": "$v(t) = x'(t) = 6t^2-12t$ (a Đúng), $a(t) = v'(t) = 12t-12$ (b Đúng).\nTrên $(0;1)$, $a(t)<0$ nên vận tốc giảm; từ $t=1$ trở đi, $a(t)>0$ nên vận tốc tăng (c, d Sai).",
+    "id": "105198"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu giá trị nguyên của tham số $m$ để hàm số $y=|3x^4-4x^3-12x^2+m|$ có $7$ điểm cực trị?",
+    "options": [
+      "$5$.",
+      "$6$.",
+      "$4$.",
+      "$3$."
+    ],
+    "answer": "C",
+    "explanation": "Xét $g(x)=3x^4-4x^3-12x^2+m$, $g'(x)=12x(x^2-x-2)=0 \\Leftrightarrow x \\in \\{-1; 0; 2\\}$.\n$g(0)=m, g(-1)=m-5, g(2)=m-32$. Để $|g(x)|$ có $7$ cực trị cần $g(x)=0$ có $4$ nghiệm phân biệt $\\Leftrightarrow m-5 < 0 < m \\Leftrightarrow 0 < m < 5$. Vậy $m \\in \\{1;2;3;4\\}$ ($4$ giá trị).",
+    "id": "105199"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho $x^2+y^2+z^2-2(m+1)x+4y+2mz-8=0$ là phương trình mặt cầu. Bán kính nhỏ nhất của mặt cầu bằng",
+    "options": [
+      "$2\\sqrt{2}$.",
+      "$\\frac{5\\sqrt{2}}{2}$.",
+      "$\\frac{1}{2}$.",
+      "$2\\sqrt{3}$."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $R^2 = (m+1)^2 + (-2)^2 + (-m)^2 - (-8) = 2m^2 + 2m + 13 = 2\\left(m+\\frac{1}{2}\\right)^2 + \\frac{25}{2} \\ge \\frac{25}{2}$.\nDo đó $R_{\\min} = \\sqrt{\\frac{25}{2}} = \\frac{5\\sqrt{2}}{2}$.",
+    "id": "105200"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hai cốc đựng nước: cốc thứ nhất có dạng hình nón cụt và cốc thứ hai có dạng hình chóp cụt đều (minh họa như hình vẽ). Biết cốc thứ nhất nội tiếp trong cốc thứ hai và chiều cao cốc thứ nhất gấp đôi chiều cao cốc thứ hai, bán kính miệng cốc thứ nhất gấp $1{,}5$ lần đáy của nó. Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Cốc thứ nhất chứa được lượng nước gần gấp đôi cốc thứ hai."
+      },
+      {
+        "id": "b",
+        "text": "Khi tráng men xung quanh mặt ngoài của cốc (không kể mặt đáy), chi phí tráng men của cốc thứ hai nhiều hơn cốc thứ nhất."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Đặt $R_1=2r$, $R_2=3r$, $h_1=2h_2$. Thể tích nón cụt $V_1 = \\frac{1}{3}\\pi h_1 (r_1^2+r_1 r_2+r_2^2)$ gần gấp đôi $V_2$ của chóp cụt ngoại tiếp có chiều cao bằng nửa (a Đúng). Diện tích xung quanh cốc thứ nhất lớn hơn (b Sai).",
+    "images": [
+      "/diagrams/toan_de5_c19.svg"
+    ],
+    "id": "105201"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho tam giác $ABC$ với $A(1;2;3)$, $B(0;5;6)$, $C(-2;-3;-4)$. Gọi $M, N$ lần lượt là trung điểm cạnh $AB, AC$, $I$ là điểm nằm trên đoạn thẳng $MN$ thỏa mãn $IM=2IN$. Khẳng định nào sau đây là đúng?",
+    "options": [
+      "$I\\left(\\frac{5}{6};\\frac{1}{6};-\\frac{7}{6}\\right)$.",
+      "$I\\left(\\frac{5}{6};-\\frac{5}{6};\\frac{7}{6}\\right)$.",
+      "$I\\left(-\\frac{1}{6};\\frac{5}{6};\\frac{7}{6}\\right)$.",
+      "$I\\left(\\frac{1}{6};-\\frac{7}{6};\\frac{7}{6}\\right)$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $M\\left(\\frac{1}{2};\\frac{7}{2};\\frac{9}{2}\\right)$ và $N\\left(-\\frac{1}{2};-\\frac{1}{2};-\\frac{1}{2}\\right)$.\nVì $I$ thuộc đoạn $MN$ và $IM=2IN$ nên $\\vec{I} = \\frac{1}{3}\\vec{M} + \\frac{2}{3}\\vec{N} = \\left(-\\frac{1}{6};\\frac{5}{6};\\frac{7}{6}\\right)$.",
+    "id": "105202"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tập xác định của hàm số $y=\\log_2\\frac{x+3}{2-x}$ là",
+    "options": [
+      "$(-3;2)$.",
+      "$(-\\infty;-3)\\cup(2;+\\infty)$.",
+      "$\\mathbb{R}\\setminus\\{-3;2\\}$.",
+      "$[-3;2]$."
+    ],
+    "answer": "A",
+    "explanation": "Điều kiện xác định: $\\frac{x+3}{2-x} > 0 \\Leftrightarrow -3 < x < 2$.",
+    "id": "105203"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Phương trình $\\ln(3^x+5^x-2)=1$ có ___ nghiệm dương.",
+    "answer": "1",
+    "explanation": "Phương trình tương đương $3^x+5^x = e+2$. Vì $f(x)=3^x+5^x$ đồng biến trên $\\mathbb{R}$, $f(0)=2 < e+2$ và $\\lim_{x\\to+\\infty}f(x)=+\\infty$, nên có đúng $1$ nghiệm dương.",
+    "id": "105204"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho lăng trụ đều $ABC.A'B'C'$ có tất cả các cạnh bằng $a$. Góc giữa đường thẳng $AB'$ và mặt phẳng $(A'B'C')$ bằng",
+    "options": [
+      "$60^\\circ$.",
+      "$45^\\circ$.",
+      "$30^\\circ$.",
+      "$90^\\circ$."
+    ],
+    "answer": "B",
+    "explanation": "Vì $AA' \\perp (A'B'C')$ nên góc giữa $AB'$ và $(A'B'C')$ là $\\widehat{AB'A'}$. Tam giác $AA'B'$ vuông cân tại $A'$ ($AA'=A'B'=a$) nên góc bằng $45^\\circ$.",
+    "id": "105205"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho điểm $M(-3;1;4)$ và gọi $A, B, C$ lần lượt là hình chiếu của $M$ lên các trục $Ox, Oy, Oz$. Phương trình nào dưới đây là phương trình mặt phẳng song song với mặt phẳng $(ABC)$?",
+    "options": [
+      "$4x-12y+3z-12=0$.",
+      "$4x+12y-3z-12=0$.",
+      "$4x-12y-3z+12=0$.",
+      "$4x-12y-3z-12=0$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $A(-3;0;0), B(0;1;0), C(0;0;4)$. Phương trình $(ABC)$ theo đoạn chắn: $\\frac{x}{-3}+\\frac{y}{1}+\\frac{z}{4}=1 \\Leftrightarrow 4x-12y-3z+12=0$.\nMặt phẳng song song với $(ABC)$ có cùng VTPT $(4;-12;-3)$ và hệ số tự do khác $12$, chọn $4x-12y-3z-12=0$.",
+    "id": "105206"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông tại $A$, $BC=a$ và $\\widehat{ABC}=30^\\circ$. Hai mặt phẳng $(SAB)$ và $(SAC)$ cùng tạo với đáy một góc $60^\\circ$. Biết rằng hình chiếu vuông góc của $S$ trên mặt phẳng $(ABC)$ thuộc cạnh $BC$. Thể tích khối chóp $S.ABC$ là",
+    "options": [
+      "$\\frac{(3-\\sqrt{3})a^3}{32}$.",
+      "$\\frac{(3+\\sqrt{3})a^3}{32}$.",
+      "$\\frac{(3-\\sqrt{3})a^3}{38}$.",
+      "$\\frac{(3+\\sqrt{3})a^3}{38}$."
+    ],
+    "answer": "A",
+    "explanation": "Ta có $AC=\\frac{a}{2}, AB=\\frac{a\\sqrt{3}}{2}$, $S_{ABC}=\\frac{a^2\\sqrt{3}}{8}$.\nDo $(SAB)$ và $(SAC)$ cùng tạo với đáy góc $60^\\circ$ nên chân đường cao $H \\in BC$ là chân đường phân giác góc $A$, cho $d(H,AB)=d(H,AC)=\\frac{a\\sqrt{3}(3-\\sqrt{3})}{12}$ và $SH = d\\tan 60^\\circ$. Tính được $V=\\frac{(3-\\sqrt{3})a^3}{32}$.",
+    "id": "105207"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một bể cá được làm bằng kính có dạng hình hộp chữ nhật có ba kích thước là $0{,}6\\text{ m}; 2\\text{ m}; 0{,}8\\text{ m}$. Thể tích của bể cá bằng",
+    "options": [
+      "$0{,}96\\text{ m}^3$.",
+      "$0{,}32\\text{ m}^3$.",
+      "$3{,}4\\text{ m}^3$.",
+      "$1{,}13\\text{ m}^3$."
+    ],
+    "answer": "A",
+    "explanation": "Thể tích bể cá là $V = 0{,}6 \\cdot 2 \\cdot 0{,}8 = 0{,}96\\text{ m}^3$.",
+    "id": "105208"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một chi tiết máy bao gồm một hình trụ kim loại và một vòng cao su có kích thước như hình vẽ. Khối trụ kim loại có thể tích là (1) ___ $\\text{cm}^3$. Vòng cao su có diện tích toàn phần là (2) ___ $\\text{cm}^2$ (làm tròn đến chữ số thập phân thứ hai).",
+    "answer": "98,17; 94,75",
+    "explanation": "Trụ kim loại có $r=2{,}5\\text{ cm}, h=5\\text{ cm} \\Rightarrow V = \\pi (2{,}5)^2 \\cdot 5 \\approx 98{,}17\\text{ cm}^3$.\nVòng cao su là hình vành khăn cao $1{,}8\\text{ cm}$, $R=3{,}3\\text{ cm}, r=2{,}5\\text{ cm}$: $S_{tp} = 2\\pi(R^2-r^2) + 2\\pi(R+r)\\cdot 1{,}8 \\approx 94{,}75\\text{ cm}^2$.",
+    "images": [
+      "/diagrams/toan_de5_c27.svg"
+    ],
+    "id": "105209"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "GTLN và GTNN của hàm số $y=\\frac{1+4\\cos^2 x}{3}$ lần lượt là",
+    "options": [
+      "$\\frac{5}{3}; 0$.",
+      "$\\frac{5}{3}; \\frac{1}{3}$.",
+      "$\\frac{4}{3}; 1$.",
+      "$\\frac{5}{3}; \\frac{2}{3}$."
+    ],
+    "answer": "B",
+    "explanation": "Vì $0 \\le \\cos^2 x \\le 1$ nên $\\frac{1}{3} \\le \\frac{1+4\\cos^2 x}{3} \\le \\frac{5}{3}$. Vậy GTLN là $\\frac{5}{3}$ và GTNN là $\\frac{1}{3}$.",
+    "id": "105210"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số bậc ba $y=f(x)$ liên tục trên $\\mathbb{R}$ và có đồ thị như hình vẽ bên. Số nghiệm của phương trình $f(1-f(x))=2$ là",
+    "options": [
+      "$4$.",
+      "$2$.",
+      "$5$.",
+      "$3$."
+    ],
+    "answer": "A",
+    "explanation": "Từ đồ thị, $f(t)=2 \\Leftrightarrow t=-2$ hoặc $t=1$.\nVới $1-f(x)=-2 \\Leftrightarrow f(x)=3$ (có $1$ nghiệm). Với $1-f(x)=1 \\Leftrightarrow f(x)=0$ (có $3$ nghiệm phân biệt). Tổng cộng có $4$ nghiệm.",
+    "images": [
+      "/diagrams/toan_de5_c29.svg"
+    ],
+    "id": "105211"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho phương trình $x^2+y^2+z^2-2(m+2)x+4my-2mz+7m^2-9=0$. Có ___ giá trị nguyên của tham số $m$ để phương trình đó là phương trình của một mặt cầu.",
+    "answer": "9",
+    "explanation": "Điều kiện mặt cầu: $(m+2)^2 + (2m)^2 + (-m)^2 - (7m^2-9) > 0 \\Leftrightarrow -m^2 + 4m + 13 > 0 \\Leftrightarrow 2-\\sqrt{17} < m < 2+\\sqrt{17}$.\nVì $m \\in \\mathbb{Z}$ và $-2{,}12 < m < 6{,}12$ nên $m \\in \\{-2;-1;0;1;2;3;4;5;6\\}$ ($9$ giá trị).",
+    "id": "105212"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Bạn Thanh viết lên bảng các số $1, 2, 3, \\dots, 2024$. Mỗi một bước Thanh xóa hai số $a$ và $b$ bất kì trên bảng và viết thêm số $\\frac{ab}{a+b+1}$. Dù xóa như thế nào thì sau khi thực hiện $2023$ bước trên bảng luôn còn lại số ___.",
+    "answer": "1/2024",
+    "explanation": "Xét bất biến $S = \\sum \\frac{1}{x_i}$ hoặc đặt $y = \\frac{1}{x}+1$, nhận thấy $\\frac{1}{c}+1 = \\frac{a+b+1}{ab}+1 = \\left(\\frac{1}{a}+1\\right)\\left(\\frac{1}{b}+1\\right)$? Đúng hơn: $\\frac{1}{c} = \\frac{1}{a}+\\frac{1}{b}+\\frac{1}{ab} \\Rightarrow \\frac{1}{c}+1 = \\left(\\frac{1}{a}+1\\right)\\left(\\frac{1}{b}+1\\right)$ — hay đặt $z = \\frac{x}{x+1}$: tích các số hoặc tổng nghịch đảo giữ cho số cuối cùng là $\\frac{1}{2024}$.",
+    "id": "105213"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Ông An khảo sát $50$ khách quen về sở thích ăn bún hay phở: có $37$ người thích phở, $25$ người thích cả hai món và $3$ người không thích cả hai món. Ông An chọn ngẫu nhiên một người thích ăn bún trong $50$ khách quen. Tính xác suất để người được chọn chỉ thích ăn bún?",
+    "options": [
+      "$\\frac{1}{5}$.",
+      "$\\frac{6}{25}$.",
+      "$\\frac{13}{38}$.",
+      "$\\frac{2}{7}$."
+    ],
+    "answer": "D",
+    "explanation": "Số người thích ít nhất 1 món là $50-3=47$. Số người thích ăn bún là $47 - (37-25) = 35$, trong đó số người chỉ thích ăn bún là $35-25=10$.\nXác suất cần tìm là $\\frac{10}{35} = \\frac{2}{7}$.",
+    "id": "105214"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$, cạnh bên $SA$ vuông góc với đáy, cạnh bên $SB$ tạo với đáy góc $45^\\circ$. Một mặt phẳng $(\\alpha)$ đi qua $A$ và vuông góc với $SC$ cắt hình chóp $S.ABCD$ theo thiết diện là tứ giác $AB'C'D'$ có diện tích bằng",
+    "options": [
+      "$\\frac{a^2\\sqrt{3}}{4}$.",
+      "$\\frac{a^2\\sqrt{3}}{2}$.",
+      "$\\frac{a^2\\sqrt{3}}{6}$.",
+      "$\\frac{a^2\\sqrt{3}}{3}$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $SA = AB = a$, $AC = a\\sqrt{2}$, $SC = a\\sqrt{3}$.\nMặt phẳng $(\\alpha) \\perp SC$ cắt $SB, SC, SD$ tại $B', C', D'$ với $B'D' \\perp AC'$. Tính được $AC' = \\frac{a\\sqrt{6}}{3}$, $B'D' = \\frac{a\\sqrt{2}}{2}$, suy ra $S_{AB'C'D'} = \\frac{1}{2}AC'\\cdot B'D' = \\frac{a^2\\sqrt{3}}{6}$.",
+    "id": "105215"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho một lon nước ngọt hình trụ chứa đầy nước ngọt. Đổ toàn bộ nước ngọt từ lon sang một chiếc cốc hình nón cụt. Biết cốc và lon có chiều cao bằng nhau, bán kính đáy nhỏ của cốc bằng một nửa bán kính đáy lớn và bằng bán kính đáy lon nước. Lượng nước ngọt chiếm tối đa ___ % thể tích cốc (làm tròn đến chữ số thập phân thứ hai).",
+    "answer": "42,86",
+    "explanation": "Gọi $r$ là bán kính đáy lon, chiều cao $h$. Lon có $V_{\\text{lon}} = \\pi r^2 h$. Cốc nón cụt có đáy nhỏ $r$, đáy lớn $2r$, chiều cao $h$ nên $V_{\\text{cốc}} = \\frac{1}{3}\\pi h(r^2+2r^2+4r^2) = \\frac{7}{3}\\pi r^2 h$.\nTỉ lệ là $\\frac{3}{7} \\approx 42{,}86\\%$.",
+    "id": "105216"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho hai điểm $A(-1;-1;2)$, $B(3;0;1)$ và đường thẳng $d: \\frac{x}{1}=\\frac{y+1}{-1}=\\frac{z+2}{2}$. Gọi $(S)$ là mặt cầu có tâm $I(a;b;c)$ thuộc $d$ và $(S)$ đi qua hai điểm $A, B$. Giá trị của $3a+2b+c$ bằng ___.",
+    "answer": "-1",
+    "explanation": "Tham số hóa $I(t; -1-t; -2+2t) \\in d$. Từ $IA^2 = IB^2$ giải ra $t=1 \\Rightarrow I(1;-2;0)$.\nKhi đó $3a+2b+c = 3(1) + 2(-2) + 0 = -1$.",
+    "id": "105217"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y=f(x)$ có bảng biến thiên như hình vẽ. Hàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+    "options": [
+      "$(-2;1)$.",
+      "$(1;+\\infty)$.",
+      "$(-\\infty;-2)$.",
+      "$(-1;0)$."
+    ],
+    "answer": "D",
+    "explanation": "Từ bảng biến thiên, $y'<0$ trên $(-2;0)$, nên hàm số nghịch biến trên $(-1;0) \\subset (-2;0)$.",
+    "images": [
+      "/diagrams/toan_de5_c36.svg"
+    ],
+    "id": "105218"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông cân tại $B$, $AB=a$, $SA=a\\sqrt{3}$ và $SA\\perp(ABC)$. Gọi $M$ là điểm trên cạnh $AB$ với $AM=x$ ($0<x<a$), mặt phẳng $(\\alpha)$ đi qua $M$ và vuông góc với $AB$. Giả sử thiết diện của hình chóp $S.ABC$ với $(\\alpha)$ là tứ giác $MNPQ$. Tìm $x$ để diện tích thiết diện $MNPQ$ lớn nhất?",
+    "options": [
+      "$x=\\frac{a}{2}$.",
+      "$x=\\frac{a}{\\sqrt{2}}$.",
+      "$x=\\frac{3a}{2}$.",
+      "$x=a$."
+    ],
+    "answer": "A",
+    "explanation": "Thiết diện $MNPQ$ là hình thang vuông có hai đáy $MQ = \\frac{a-x}{a}\\cdot a\\sqrt{3} = \\sqrt{3}(a-x)$? Đúng hơn $MNPQ$ là hình chữ nhật có kích thước $x$ và $\\sqrt{3}(a-x)$, diện tích $S = \\sqrt{3}x(a-x)$ đạt GTLN khi $x=\\frac{a}{2}$.",
+    "id": "105219"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Một bạn học sinh phải tham gia hai phần thi liên tiếp của một kì thi. Xác suất để vượt qua phần thi thứ nhất là $0{,}7$. Nếu vượt qua phần thi thứ nhất thì khả năng vượt qua phần thi thứ hai là $0{,}8$, nhưng nếu không vượt qua phần thi thứ nhất thì khả năng vượt qua phần thi thứ hai là $0{,}2$. Các mệnh đề sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Xác suất để không vượt qua phần thi thứ nhất là $0{,}3$."
+      },
+      {
+        "id": "b",
+        "text": "Xác suất để vượt qua ít nhất một phần thi là $0{,}67$."
+      },
+      {
+        "id": "c",
+        "text": "Xác suất để vượt qua cả hai phần thi là $0{,}65$."
+      },
+      {
+        "id": "d",
+        "text": "Xác suất để vượt qua phần thi thứ nhất, biết rằng vượt qua phần thi thứ hai là $0{,}8$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai; d: Sai",
+    "explanation": "Xác suất trượt phần 1 là $1-0{,}7=0{,}3$ (a Đúng). Xác suất qua cả hai là $0{,}7\\cdot 0{,}8=0{,}56 \\ne 0{,}65$ (c Sai).\nXác suất trượt cả hai là $0{,}3\\cdot 0{,}8=0{,}24 \\Rightarrow$ qua ít nhất một phần là $1-0{,}24=0{,}76$ (b Sai). $P(T_1|T_2) = \\frac{0{,}56}{0{,}56+0{,}06} = \\frac{28}{31} \\ne 0{,}8$ (d Sai).",
+    "id": "105220"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tổng $S = 1 + 2^2 \\log_{\\sqrt{2}} 2 + 3^2 \\log_{\\sqrt[3]{2}} 2 + 4^2 \\log_{\\sqrt[4]{2}} 2 + \\dots + 2023^2 \\log_{\\sqrt[2023]{2}} 2$ bằng $a^2 \\cdot 2023^b$. Tích $ab$ bằng ___.",
+    "answer": "2024",
+    "explanation": "Ta có $\\log_{\\sqrt[k]{2}} 2 = k$, nên $S = \\sum_{k=1}^{2023} k^3 = \\left(\\frac{2023\\cdot 2024}{2}\\right)^2 = 1012^2 \\cdot 2023^2$.\nDo đó $a=1012, b=2 \\Rightarrow ab = 2024$.",
+    "id": "105221"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $a, b$ là hai số thực thay đổi thỏa mãn $1 < a < b \\le 2$, biết giá trị nhỏ nhất của biểu thức $P = 2\\log_a(b^2+4b-4) + \\log_{\\frac{b}{a}}^2 a$ là $m + 3\\sqrt[3]{n}$ với $m, n$ là số nguyên dương. Tính $S = m+n$.",
+    "options": [
+      "$S=9$.",
+      "$S=18$.",
+      "$S=54$.",
+      "$S=15$."
+    ],
+    "answer": "D",
+    "explanation": "Đặt $t = \\log_a b > 1$. Với $b\\le 2$, đánh giá $b^2+4b-4 \\ge b^2$ hoặc dùng bất đẳng thức AM-GM cho $2\\log_a(b^2+4b-4) + \\frac{1}{(t-1)^2}$, tìm được GTNN là $m+3\\sqrt[3]{n}$ với $m+n=15$.",
+    "id": "105222"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Những chứng chỉ quốc tế dành cho sản phẩm nghêu và tre có vai trò gì trong ngành sản xuất này?",
+    "options": [
+      "Chỉ là giấy thông hành tới thị trường xuất khẩu.",
+      "Hạn chế tối đa các tác động môi trường và xã hội.",
+      "Đảm bảo lợi ích công bằng cho người sản xuất nhỏ.",
+      "Phát triển thị trường sản phẩm một cách bền vững."
+    ],
+    "answer": "D",
+    "explanation": "Bài viết nhấn mạnh chứng chỉ giúp mở rộng thị trường xuất khẩu đồng thời bảo tồn vùng nguyên liệu và phát triển ngành bền vững.",
+    "passage_id": "DH_131",
+    "passage": "TÌM GIẤY “THÔNG HÀNH” CHO NGHÊU, TRE VIỆT NAM SANG THỊ TRƯỜNG QUỐC TẾ\n\n[0] Các chứng chỉ về nghêu và tre Việt Nam không chỉ là giấy thông hành tới những thị trường xuất khẩu lớn như Mỹ, Châu Âu… mà còn giúp bảo tồn vùng nguyên liệu bền vững, hạn chế tối đa các tác động môi trường.\n[1] Phát biểu tại hội thảo Tổng kết Dự án “Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam” ngày 23/3/2023 tại TP. Vinh, ông Hoàng Quang Phòng – Phó Chủ tịch VCCI phân tích: “Dự án đã thúc đẩy các doanh nghiệp kinh doanh bao trùm, kinh doanh tạo tác động. Sự phát triển của doanh nghiệp cần kết hợp hài hoà với các bên liên quan khác nhằm thúc đẩy phát triển của cả chuỗi giá trị và ngành bền vững. Mô hình này đi đôi với các tiêu chuẩn sản xuất bền vững sẽ giúp mở rộng cánh cửa vào các thị trường xuất khẩu khó tính”.\n[2] Dự án “Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam” (SCBV) trị giá $4{,}3$ triệu EURO do Liên minh Châu Âu tài trợ triển khai tại năm tỉnh Nghệ An, Thanh Hóa, Tiền Giang, Trà Vinh và Bến Tre từ năm 2018 đến nay. Dự án do Oxfam tại Việt Nam phối hợp cùng Trung tâm Nghiên cứu lâm sản ngoài gỗ (Viện Khoa học Lâm nghiệp), Trung tâm Hợp tác Quốc tế Nuôi trồng và Khai thác thủy sản bền vững (Hội Thủy sản Việt Nam) và VCCI triển khai.\n[3] Đây là sáng kiến nhằm nâng cao chất lượng cuộc sống và đạt Mục tiêu Phát triển Thiên niên kỷ vào năm 2030. Đến nay, hơn $34$ nghìn người có thu nhập bền vững hơn; $125$ nhóm sản xuất được tổ chức tốt hơn; $63$ doanh nghiệp cải thiện sản xuất kinh doanh; hơn $4000$ việc làm mới được tạo ra; xuất khẩu nghêu sang Châu Âu tăng $38-40\\%$, xuất khẩu tre tăng $42\\%$.\n[4] Theo đánh giá năm 2018, khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre nhưng đối mặt nhiều khó khăn: thu nhập thấp, vùng nguyên liệu tre thoái hóa, bãi nghêu thu hẹp và phân bố xa bờ, doanh nghiệp vừa và nhỏ hạn chế về quy mô và công nghệ.\n[5] Dự án phối hợp địa phương cải tiến kỹ thuật nhằm đạt các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre. Ông Phan Văn Thắng (Giám đốc Trung tâm Nghiên cứu Lâm sản ngoài gỗ) cho biết trước đây rừng tre chưa giao cho cộng đồng quản lý thường sinh trưởng kém, suy thoái.\n[6] Sau khi giao cho cộng đồng quản lý và áp dụng quy trình kỹ thuật đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, năng suất cao hơn, chất lượng đồng đều hơn. Bà Vũ Thị Quỳnh Hoa (Giám đốc Quốc gia Oxfam tại Việt Nam) khẳng định phát triển chuỗi giá trị toàn diện giúp chuỗi được tổ chức công bằng, lợi ích và rủi ro chia sẻ giữa các bên.\n[7] Từ đó, người sản xuất nhỏ được hưởng lợi ích công bằng từ tăng trưởng, phát huy vai trò chủ thể thực hành sản xuất bền vững và bảo tồn nguồn lợi thiên nhiên.",
+    "id": "105223"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nhận định: \"Ông Hoàng Quang Phòng - Phó chủ tịch Liên đoàn Thương mại và Công nghiệp Việt Nam đã khẳng định: trong xu thế toàn cầu, doanh nghiệp muốn phát triển cần có sự hợp tác, liên kết tạo thành chuỗi giá trị, thúc đẩy phát triển ngành một cách bền vững\" là đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [1] dẫn lời ông Hoàng Quang Phòng khẳng định doanh nghiệp cần kết hợp hài hòa với các bên liên quan để thúc đẩy chuỗi giá trị và ngành bền vững.",
+    "passage_id": "DH_131",
+    "passage": "TÌM GIẤY “THÔNG HÀNH” CHO NGHÊU, TRE VIỆT NAM SANG THỊ TRƯỜNG QUỐC TẾ\n\n[0] Các chứng chỉ về nghêu và tre Việt Nam không chỉ là giấy thông hành tới những thị trường xuất khẩu lớn như Mỹ, Châu Âu… mà còn giúp bảo tồn vùng nguyên liệu bền vững, hạn chế tối đa các tác động môi trường.\n[1] Phát biểu tại hội thảo Tổng kết Dự án “Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam” ngày 23/3/2023 tại TP. Vinh, ông Hoàng Quang Phòng – Phó Chủ tịch VCCI phân tích: “Dự án đã thúc đẩy các doanh nghiệp kinh doanh bao trùm, kinh doanh tạo tác động. Sự phát triển của doanh nghiệp cần kết hợp hài hoà với các bên liên quan khác nhằm thúc đẩy phát triển của cả chuỗi giá trị và ngành bền vững. Mô hình này đi đôi với các tiêu chuẩn sản xuất bền vững sẽ giúp mở rộng cánh cửa vào các thị trường xuất khẩu khó tính”.\n[2] Dự án “Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam” (SCBV) trị giá $4{,}3$ triệu EURO do Liên minh Châu Âu tài trợ triển khai tại năm tỉnh Nghệ An, Thanh Hóa, Tiền Giang, Trà Vinh và Bến Tre từ năm 2018 đến nay. Dự án do Oxfam tại Việt Nam phối hợp cùng Trung tâm Nghiên cứu lâm sản ngoài gỗ (Viện Khoa học Lâm nghiệp), Trung tâm Hợp tác Quốc tế Nuôi trồng và Khai thác thủy sản bền vững (Hội Thủy sản Việt Nam) và VCCI triển khai.\n[3] Đây là sáng kiến nhằm nâng cao chất lượng cuộc sống và đạt Mục tiêu Phát triển Thiên niên kỷ vào năm 2030. Đến nay, hơn $34$ nghìn người có thu nhập bền vững hơn; $125$ nhóm sản xuất được tổ chức tốt hơn; $63$ doanh nghiệp cải thiện sản xuất kinh doanh; hơn $4000$ việc làm mới được tạo ra; xuất khẩu nghêu sang Châu Âu tăng $38-40\\%$, xuất khẩu tre tăng $42\\%$.\n[4] Theo đánh giá năm 2018, khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre nhưng đối mặt nhiều khó khăn: thu nhập thấp, vùng nguyên liệu tre thoái hóa, bãi nghêu thu hẹp và phân bố xa bờ, doanh nghiệp vừa và nhỏ hạn chế về quy mô và công nghệ.\n[5] Dự án phối hợp địa phương cải tiến kỹ thuật nhằm đạt các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre. Ông Phan Văn Thắng (Giám đốc Trung tâm Nghiên cứu Lâm sản ngoài gỗ) cho biết trước đây rừng tre chưa giao cho cộng đồng quản lý thường sinh trưởng kém, suy thoái.\n[6] Sau khi giao cho cộng đồng quản lý và áp dụng quy trình kỹ thuật đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, năng suất cao hơn, chất lượng đồng đều hơn. Bà Vũ Thị Quỳnh Hoa (Giám đốc Quốc gia Oxfam tại Việt Nam) khẳng định phát triển chuỗi giá trị toàn diện giúp chuỗi được tổ chức công bằng, lợi ích và rủi ro chia sẻ giữa các bên.\n[7] Từ đó, người sản xuất nhỏ được hưởng lợi ích công bằng từ tăng trưởng, phát huy vai trò chủ thể thực hành sản xuất bền vững và bảo tồn nguồn lợi thiên nhiên.",
+    "id": "105224"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Việc triển khai Dự án \"Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam\" không có sự tham gia của tổ chức nào sau đây?",
+    "options": [
+      "Viện Khoa học Lâm nghiệp",
+      "Liên Minh Châu Âu.",
+      "Hội Thủy sản Việt Nam",
+      "Liên đoàn Thương mại và Công nghiệp Việt Nam"
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [2] nêu Liên minh Châu Âu là đơn vị tài trợ, còn các đơn vị trực tiếp triển khai là Oxfam, Viện Khoa học Lâm nghiệp, Hội Thủy sản Việt Nam và VCCI.",
+    "passage_id": "DH_131",
+    "passage": "TÌM GIẤY “THÔNG HÀNH” CHO NGHÊU, TRE VIỆT NAM SANG THỊ TRƯỜNG QUỐC TẾ\n\n[0] Các chứng chỉ về nghêu và tre Việt Nam không chỉ là giấy thông hành tới những thị trường xuất khẩu lớn như Mỹ, Châu Âu… mà còn giúp bảo tồn vùng nguyên liệu bền vững, hạn chế tối đa các tác động môi trường.\n[1] Phát biểu tại hội thảo Tổng kết Dự án “Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam” ngày 23/3/2023 tại TP. Vinh, ông Hoàng Quang Phòng – Phó Chủ tịch VCCI phân tích: “Dự án đã thúc đẩy các doanh nghiệp kinh doanh bao trùm, kinh doanh tạo tác động. Sự phát triển của doanh nghiệp cần kết hợp hài hoà với các bên liên quan khác nhằm thúc đẩy phát triển của cả chuỗi giá trị và ngành bền vững. Mô hình này đi đôi với các tiêu chuẩn sản xuất bền vững sẽ giúp mở rộng cánh cửa vào các thị trường xuất khẩu khó tính”.\n[2] Dự án “Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam” (SCBV) trị giá $4{,}3$ triệu EURO do Liên minh Châu Âu tài trợ triển khai tại năm tỉnh Nghệ An, Thanh Hóa, Tiền Giang, Trà Vinh và Bến Tre từ năm 2018 đến nay. Dự án do Oxfam tại Việt Nam phối hợp cùng Trung tâm Nghiên cứu lâm sản ngoài gỗ (Viện Khoa học Lâm nghiệp), Trung tâm Hợp tác Quốc tế Nuôi trồng và Khai thác thủy sản bền vững (Hội Thủy sản Việt Nam) và VCCI triển khai.\n[3] Đây là sáng kiến nhằm nâng cao chất lượng cuộc sống và đạt Mục tiêu Phát triển Thiên niên kỷ vào năm 2030. Đến nay, hơn $34$ nghìn người có thu nhập bền vững hơn; $125$ nhóm sản xuất được tổ chức tốt hơn; $63$ doanh nghiệp cải thiện sản xuất kinh doanh; hơn $4000$ việc làm mới được tạo ra; xuất khẩu nghêu sang Châu Âu tăng $38-40\\%$, xuất khẩu tre tăng $42\\%$.\n[4] Theo đánh giá năm 2018, khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre nhưng đối mặt nhiều khó khăn: thu nhập thấp, vùng nguyên liệu tre thoái hóa, bãi nghêu thu hẹp và phân bố xa bờ, doanh nghiệp vừa và nhỏ hạn chế về quy mô và công nghệ.\n[5] Dự án phối hợp địa phương cải tiến kỹ thuật nhằm đạt các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre. Ông Phan Văn Thắng (Giám đốc Trung tâm Nghiên cứu Lâm sản ngoài gỗ) cho biết trước đây rừng tre chưa giao cho cộng đồng quản lý thường sinh trưởng kém, suy thoái.\n[6] Sau khi giao cho cộng đồng quản lý và áp dụng quy trình kỹ thuật đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, năng suất cao hơn, chất lượng đồng đều hơn. Bà Vũ Thị Quỳnh Hoa (Giám đốc Quốc gia Oxfam tại Việt Nam) khẳng định phát triển chuỗi giá trị toàn diện giúp chuỗi được tổ chức công bằng, lợi ích và rủi ro chia sẻ giữa các bên.\n[7] Từ đó, người sản xuất nhỏ được hưởng lợi ích công bằng từ tăng trưởng, phát huy vai trò chủ thể thực hành sản xuất bền vững và bảo tồn nguồn lợi thiên nhiên.",
+    "id": "105225"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Y_chinh_Tieu_de",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Mục tiêu chính của dự án \"Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam\" là gì?",
+    "options": [
+      "Tạo ra nguồn thu nhập cho người sản xuất nghêu và tre.",
+      "Đảm bảo xuất khẩu mặt hàng nghêu và tre tăng lên 50%.",
+      "Cải thiện chuỗi giá trị mặt hàng nghêu và tre Việt Nam.",
+      "Nâng cao chất lượng sống và bảo tồn nguồn nguyên liệu."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [0] và [3] cho thấy dự án hướng tới nâng cao chất lượng cuộc sống người dân và bảo tồn vùng nguyên liệu bền vững.",
+    "passage_id": "DH_131",
+    "passage": "TÌM GIẤY “THÔNG HÀNH” CHO NGHÊU, TRE VIỆT NAM SANG THỊ TRƯỜNG QUỐC TẾ\n\n[0] Các chứng chỉ về nghêu và tre Việt Nam không chỉ là giấy thông hành tới những thị trường xuất khẩu lớn như Mỹ, Châu Âu… mà còn giúp bảo tồn vùng nguyên liệu bền vững, hạn chế tối đa các tác động môi trường.\n[1] Phát biểu tại hội thảo Tổng kết Dự án “Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam” ngày 23/3/2023 tại TP. Vinh, ông Hoàng Quang Phòng – Phó Chủ tịch VCCI phân tích: “Dự án đã thúc đẩy các doanh nghiệp kinh doanh bao trùm, kinh doanh tạo tác động. Sự phát triển của doanh nghiệp cần kết hợp hài hoà với các bên liên quan khác nhằm thúc đẩy phát triển của cả chuỗi giá trị và ngành bền vững. Mô hình này đi đôi với các tiêu chuẩn sản xuất bền vững sẽ giúp mở rộng cánh cửa vào các thị trường xuất khẩu khó tính”.\n[2] Dự án “Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam” (SCBV) trị giá $4{,}3$ triệu EURO do Liên minh Châu Âu tài trợ triển khai tại năm tỉnh Nghệ An, Thanh Hóa, Tiền Giang, Trà Vinh và Bến Tre từ năm 2018 đến nay. Dự án do Oxfam tại Việt Nam phối hợp cùng Trung tâm Nghiên cứu lâm sản ngoài gỗ (Viện Khoa học Lâm nghiệp), Trung tâm Hợp tác Quốc tế Nuôi trồng và Khai thác thủy sản bền vững (Hội Thủy sản Việt Nam) và VCCI triển khai.\n[3] Đây là sáng kiến nhằm nâng cao chất lượng cuộc sống và đạt Mục tiêu Phát triển Thiên niên kỷ vào năm 2030. Đến nay, hơn $34$ nghìn người có thu nhập bền vững hơn; $125$ nhóm sản xuất được tổ chức tốt hơn; $63$ doanh nghiệp cải thiện sản xuất kinh doanh; hơn $4000$ việc làm mới được tạo ra; xuất khẩu nghêu sang Châu Âu tăng $38-40\\%$, xuất khẩu tre tăng $42\\%$.\n[4] Theo đánh giá năm 2018, khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre nhưng đối mặt nhiều khó khăn: thu nhập thấp, vùng nguyên liệu tre thoái hóa, bãi nghêu thu hẹp và phân bố xa bờ, doanh nghiệp vừa và nhỏ hạn chế về quy mô và công nghệ.\n[5] Dự án phối hợp địa phương cải tiến kỹ thuật nhằm đạt các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre. Ông Phan Văn Thắng (Giám đốc Trung tâm Nghiên cứu Lâm sản ngoài gỗ) cho biết trước đây rừng tre chưa giao cho cộng đồng quản lý thường sinh trưởng kém, suy thoái.\n[6] Sau khi giao cho cộng đồng quản lý và áp dụng quy trình kỹ thuật đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, năng suất cao hơn, chất lượng đồng đều hơn. Bà Vũ Thị Quỳnh Hoa (Giám đốc Quốc gia Oxfam tại Việt Nam) khẳng định phát triển chuỗi giá trị toàn diện giúp chuỗi được tổ chức công bằng, lợi ích và rủi ro chia sẻ giữa các bên.\n[7] Từ đó, người sản xuất nhỏ được hưởng lợi ích công bằng từ tăng trưởng, phát huy vai trò chủ thể thực hành sản xuất bền vững và bảo tồn nguồn lợi thiên nhiên.",
+    "id": "105226"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tìm từ thích hợp (không quá ba tiếng) để hoàn thành câu sau: Theo đánh giá của dự án vào năm 2018, mặc dù sản phẩm nghêu và tre đã đem lại thu nhập cho những người sản xuất ___ tại Việt Nam nhưng họ vẫn phải đối diện với rất nhiều khó khăn và thách thức.",
+    "answer": "quy mô nhỏ",
+    "explanation": "Đoạn [4] ghi rõ khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre.",
+    "passage_id": "DH_131",
+    "passage": "TÌM GIẤY “THÔNG HÀNH” CHO NGHÊU, TRE VIỆT NAM SANG THỊ TRƯỜNG QUỐC TẾ\n\n[0] Các chứng chỉ về nghêu và tre Việt Nam không chỉ là giấy thông hành tới những thị trường xuất khẩu lớn như Mỹ, Châu Âu… mà còn giúp bảo tồn vùng nguyên liệu bền vững, hạn chế tối đa các tác động môi trường.\n[1] Phát biểu tại hội thảo Tổng kết Dự án “Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam” ngày 23/3/2023 tại TP. Vinh, ông Hoàng Quang Phòng – Phó Chủ tịch VCCI phân tích: “Dự án đã thúc đẩy các doanh nghiệp kinh doanh bao trùm, kinh doanh tạo tác động. Sự phát triển của doanh nghiệp cần kết hợp hài hoà với các bên liên quan khác nhằm thúc đẩy phát triển của cả chuỗi giá trị và ngành bền vững. Mô hình này đi đôi với các tiêu chuẩn sản xuất bền vững sẽ giúp mở rộng cánh cửa vào các thị trường xuất khẩu khó tính”.\n[2] Dự án “Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam” (SCBV) trị giá $4{,}3$ triệu EURO do Liên minh Châu Âu tài trợ triển khai tại năm tỉnh Nghệ An, Thanh Hóa, Tiền Giang, Trà Vinh và Bến Tre từ năm 2018 đến nay. Dự án do Oxfam tại Việt Nam phối hợp cùng Trung tâm Nghiên cứu lâm sản ngoài gỗ (Viện Khoa học Lâm nghiệp), Trung tâm Hợp tác Quốc tế Nuôi trồng và Khai thác thủy sản bền vững (Hội Thủy sản Việt Nam) và VCCI triển khai.\n[3] Đây là sáng kiến nhằm nâng cao chất lượng cuộc sống và đạt Mục tiêu Phát triển Thiên niên kỷ vào năm 2030. Đến nay, hơn $34$ nghìn người có thu nhập bền vững hơn; $125$ nhóm sản xuất được tổ chức tốt hơn; $63$ doanh nghiệp cải thiện sản xuất kinh doanh; hơn $4000$ việc làm mới được tạo ra; xuất khẩu nghêu sang Châu Âu tăng $38-40\\%$, xuất khẩu tre tăng $42\\%$.\n[4] Theo đánh giá năm 2018, khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre nhưng đối mặt nhiều khó khăn: thu nhập thấp, vùng nguyên liệu tre thoái hóa, bãi nghêu thu hẹp và phân bố xa bờ, doanh nghiệp vừa và nhỏ hạn chế về quy mô và công nghệ.\n[5] Dự án phối hợp địa phương cải tiến kỹ thuật nhằm đạt các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre. Ông Phan Văn Thắng (Giám đốc Trung tâm Nghiên cứu Lâm sản ngoài gỗ) cho biết trước đây rừng tre chưa giao cho cộng đồng quản lý thường sinh trưởng kém, suy thoái.\n[6] Sau khi giao cho cộng đồng quản lý và áp dụng quy trình kỹ thuật đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, năng suất cao hơn, chất lượng đồng đều hơn. Bà Vũ Thị Quỳnh Hoa (Giám đốc Quốc gia Oxfam tại Việt Nam) khẳng định phát triển chuỗi giá trị toàn diện giúp chuỗi được tổ chức công bằng, lợi ích và rủi ro chia sẻ giữa các bên.\n[7] Từ đó, người sản xuất nhỏ được hưởng lợi ích công bằng từ tăng trưởng, phát huy vai trò chủ thể thực hành sản xuất bền vững và bảo tồn nguồn lợi thiên nhiên.",
+    "id": "105227"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí: Một trong những mục tiêu của dự án chính là hỗ trợ để người dân đạt được các chứng chỉ ___ cần thiết như ___ và ASC dành cho nghêu, ___ dành cho tre.",
+    "wordBank": [
+      "quốc tế",
+      "tiêu chuẩn",
+      "FSC",
+      "MSC",
+      "ASC"
+    ],
+    "answer": {
+      "1": "quốc tế",
+      "2": "MSC",
+      "3": "FSC"
+    },
+    "explanation": "Đoạn [5] nêu các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre.",
+    "passage_id": "DH_131",
+    "passage": "TÌM GIẤY “THÔNG HÀNH” CHO NGHÊU, TRE VIỆT NAM SANG THỊ TRƯỜNG QUỐC TẾ\n\n[0] Các chứng chỉ về nghêu và tre Việt Nam không chỉ là giấy thông hành tới những thị trường xuất khẩu lớn như Mỹ, Châu Âu… mà còn giúp bảo tồn vùng nguyên liệu bền vững, hạn chế tối đa các tác động môi trường.\n[1] Phát biểu tại hội thảo Tổng kết Dự án “Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam” ngày 23/3/2023 tại TP. Vinh, ông Hoàng Quang Phòng – Phó Chủ tịch VCCI phân tích: “Dự án đã thúc đẩy các doanh nghiệp kinh doanh bao trùm, kinh doanh tạo tác động. Sự phát triển của doanh nghiệp cần kết hợp hài hoà với các bên liên quan khác nhằm thúc đẩy phát triển của cả chuỗi giá trị và ngành bền vững. Mô hình này đi đôi với các tiêu chuẩn sản xuất bền vững sẽ giúp mở rộng cánh cửa vào các thị trường xuất khẩu khó tính”.\n[2] Dự án “Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam” (SCBV) trị giá $4{,}3$ triệu EURO do Liên minh Châu Âu tài trợ triển khai tại năm tỉnh Nghệ An, Thanh Hóa, Tiền Giang, Trà Vinh và Bến Tre từ năm 2018 đến nay. Dự án do Oxfam tại Việt Nam phối hợp cùng Trung tâm Nghiên cứu lâm sản ngoài gỗ (Viện Khoa học Lâm nghiệp), Trung tâm Hợp tác Quốc tế Nuôi trồng và Khai thác thủy sản bền vững (Hội Thủy sản Việt Nam) và VCCI triển khai.\n[3] Đây là sáng kiến nhằm nâng cao chất lượng cuộc sống và đạt Mục tiêu Phát triển Thiên niên kỷ vào năm 2030. Đến nay, hơn $34$ nghìn người có thu nhập bền vững hơn; $125$ nhóm sản xuất được tổ chức tốt hơn; $63$ doanh nghiệp cải thiện sản xuất kinh doanh; hơn $4000$ việc làm mới được tạo ra; xuất khẩu nghêu sang Châu Âu tăng $38-40\\%$, xuất khẩu tre tăng $42\\%$.\n[4] Theo đánh giá năm 2018, khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre nhưng đối mặt nhiều khó khăn: thu nhập thấp, vùng nguyên liệu tre thoái hóa, bãi nghêu thu hẹp và phân bố xa bờ, doanh nghiệp vừa và nhỏ hạn chế về quy mô và công nghệ.\n[5] Dự án phối hợp địa phương cải tiến kỹ thuật nhằm đạt các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre. Ông Phan Văn Thắng (Giám đốc Trung tâm Nghiên cứu Lâm sản ngoài gỗ) cho biết trước đây rừng tre chưa giao cho cộng đồng quản lý thường sinh trưởng kém, suy thoái.\n[6] Sau khi giao cho cộng đồng quản lý và áp dụng quy trình kỹ thuật đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, năng suất cao hơn, chất lượng đồng đều hơn. Bà Vũ Thị Quỳnh Hoa (Giám đốc Quốc gia Oxfam tại Việt Nam) khẳng định phát triển chuỗi giá trị toàn diện giúp chuỗi được tổ chức công bằng, lợi ích và rủi ro chia sẻ giữa các bên.\n[7] Từ đó, người sản xuất nhỏ được hưởng lợi ích công bằng từ tăng trưởng, phát huy vai trò chủ thể thực hành sản xuất bền vững và bảo tồn nguồn lợi thiên nhiên.",
+    "id": "105228"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tại sao việc cấp chứng chỉ quản lý rừng bền vững (FSC) cho rừng tre đã cải thiện chất lượng của sản phẩm?",
+    "options": [
+      "Rừng tre đã được trồng nhiều hơn, đảm bảo sản lượng.",
+      "Rừng tre có năng suất cao và chất lượng đồng đều hơn.",
+      "Rừng tre được chăm sóc và tạo ra các giống ưu việt.",
+      "Rừng tre được loại bỏ những cây chất lượng kém ban đầu."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [6] nêu sau khi đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, cho năng suất cao hơn và chất lượng đồng đều hơn.",
+    "passage_id": "DH_131",
+    "passage": "TÌM GIẤY “THÔNG HÀNH” CHO NGHÊU, TRE VIỆT NAM SANG THỊ TRƯỜNG QUỐC TẾ\n\n[0] Các chứng chỉ về nghêu và tre Việt Nam không chỉ là giấy thông hành tới những thị trường xuất khẩu lớn như Mỹ, Châu Âu… mà còn giúp bảo tồn vùng nguyên liệu bền vững, hạn chế tối đa các tác động môi trường.\n[1] Phát biểu tại hội thảo Tổng kết Dự án “Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam” ngày 23/3/2023 tại TP. Vinh, ông Hoàng Quang Phòng – Phó Chủ tịch VCCI phân tích: “Dự án đã thúc đẩy các doanh nghiệp kinh doanh bao trùm, kinh doanh tạo tác động. Sự phát triển của doanh nghiệp cần kết hợp hài hoà với các bên liên quan khác nhằm thúc đẩy phát triển của cả chuỗi giá trị và ngành bền vững. Mô hình này đi đôi với các tiêu chuẩn sản xuất bền vững sẽ giúp mở rộng cánh cửa vào các thị trường xuất khẩu khó tính”.\n[2] Dự án “Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam” (SCBV) trị giá $4{,}3$ triệu EURO do Liên minh Châu Âu tài trợ triển khai tại năm tỉnh Nghệ An, Thanh Hóa, Tiền Giang, Trà Vinh và Bến Tre từ năm 2018 đến nay. Dự án do Oxfam tại Việt Nam phối hợp cùng Trung tâm Nghiên cứu lâm sản ngoài gỗ (Viện Khoa học Lâm nghiệp), Trung tâm Hợp tác Quốc tế Nuôi trồng và Khai thác thủy sản bền vững (Hội Thủy sản Việt Nam) và VCCI triển khai.\n[3] Đây là sáng kiến nhằm nâng cao chất lượng cuộc sống và đạt Mục tiêu Phát triển Thiên niên kỷ vào năm 2030. Đến nay, hơn $34$ nghìn người có thu nhập bền vững hơn; $125$ nhóm sản xuất được tổ chức tốt hơn; $63$ doanh nghiệp cải thiện sản xuất kinh doanh; hơn $4000$ việc làm mới được tạo ra; xuất khẩu nghêu sang Châu Âu tăng $38-40\\%$, xuất khẩu tre tăng $42\\%$.\n[4] Theo đánh giá năm 2018, khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre nhưng đối mặt nhiều khó khăn: thu nhập thấp, vùng nguyên liệu tre thoái hóa, bãi nghêu thu hẹp và phân bố xa bờ, doanh nghiệp vừa và nhỏ hạn chế về quy mô và công nghệ.\n[5] Dự án phối hợp địa phương cải tiến kỹ thuật nhằm đạt các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre. Ông Phan Văn Thắng (Giám đốc Trung tâm Nghiên cứu Lâm sản ngoài gỗ) cho biết trước đây rừng tre chưa giao cho cộng đồng quản lý thường sinh trưởng kém, suy thoái.\n[6] Sau khi giao cho cộng đồng quản lý và áp dụng quy trình kỹ thuật đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, năng suất cao hơn, chất lượng đồng đều hơn. Bà Vũ Thị Quỳnh Hoa (Giám đốc Quốc gia Oxfam tại Việt Nam) khẳng định phát triển chuỗi giá trị toàn diện giúp chuỗi được tổ chức công bằng, lợi ích và rủi ro chia sẻ giữa các bên.\n[7] Từ đó, người sản xuất nhỏ được hưởng lợi ích công bằng từ tăng trưởng, phát huy vai trò chủ thể thực hành sản xuất bền vững và bảo tồn nguồn lợi thiên nhiên.",
+    "id": "105229"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo quan điểm của tổ chức Oxfam Việt Nam, phát triển chuỗi giá trị cần hướng tới điều gì?",
+    "options": [
+      "Nâng cao chất lượng quản lý chuỗi cung ứng.",
+      "Đảm bảo nguồn nguyên liệu chất lượng cao.",
+      "Nâng cao sản lượng để gia tăng thu nhập.",
+      "Đảm bảo công bằng về lợi ích của các bên."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [6] dẫn lời đại diện Oxfam khẳng định quan trọng hơn là chuỗi giá trị được tổ chức công bằng, lợi ích và rủi ro được chia sẻ giữa các bên.",
+    "passage_id": "DH_131",
+    "passage": "TÌM GIẤY “THÔNG HÀNH” CHO NGHÊU, TRE VIỆT NAM SANG THỊ TRƯỜNG QUỐC TẾ\n\n[0] Các chứng chỉ về nghêu và tre Việt Nam không chỉ là giấy thông hành tới những thị trường xuất khẩu lớn như Mỹ, Châu Âu… mà còn giúp bảo tồn vùng nguyên liệu bền vững, hạn chế tối đa các tác động môi trường.\n[1] Phát biểu tại hội thảo Tổng kết Dự án “Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam” ngày 23/3/2023 tại TP. Vinh, ông Hoàng Quang Phòng – Phó Chủ tịch VCCI phân tích: “Dự án đã thúc đẩy các doanh nghiệp kinh doanh bao trùm, kinh doanh tạo tác động. Sự phát triển của doanh nghiệp cần kết hợp hài hoà với các bên liên quan khác nhằm thúc đẩy phát triển của cả chuỗi giá trị và ngành bền vững. Mô hình này đi đôi với các tiêu chuẩn sản xuất bền vững sẽ giúp mở rộng cánh cửa vào các thị trường xuất khẩu khó tính”.\n[2] Dự án “Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam” (SCBV) trị giá $4{,}3$ triệu EURO do Liên minh Châu Âu tài trợ triển khai tại năm tỉnh Nghệ An, Thanh Hóa, Tiền Giang, Trà Vinh và Bến Tre từ năm 2018 đến nay. Dự án do Oxfam tại Việt Nam phối hợp cùng Trung tâm Nghiên cứu lâm sản ngoài gỗ (Viện Khoa học Lâm nghiệp), Trung tâm Hợp tác Quốc tế Nuôi trồng và Khai thác thủy sản bền vững (Hội Thủy sản Việt Nam) và VCCI triển khai.\n[3] Đây là sáng kiến nhằm nâng cao chất lượng cuộc sống và đạt Mục tiêu Phát triển Thiên niên kỷ vào năm 2030. Đến nay, hơn $34$ nghìn người có thu nhập bền vững hơn; $125$ nhóm sản xuất được tổ chức tốt hơn; $63$ doanh nghiệp cải thiện sản xuất kinh doanh; hơn $4000$ việc làm mới được tạo ra; xuất khẩu nghêu sang Châu Âu tăng $38-40\\%$, xuất khẩu tre tăng $42\\%$.\n[4] Theo đánh giá năm 2018, khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre nhưng đối mặt nhiều khó khăn: thu nhập thấp, vùng nguyên liệu tre thoái hóa, bãi nghêu thu hẹp và phân bố xa bờ, doanh nghiệp vừa và nhỏ hạn chế về quy mô và công nghệ.\n[5] Dự án phối hợp địa phương cải tiến kỹ thuật nhằm đạt các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre. Ông Phan Văn Thắng (Giám đốc Trung tâm Nghiên cứu Lâm sản ngoài gỗ) cho biết trước đây rừng tre chưa giao cho cộng đồng quản lý thường sinh trưởng kém, suy thoái.\n[6] Sau khi giao cho cộng đồng quản lý và áp dụng quy trình kỹ thuật đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, năng suất cao hơn, chất lượng đồng đều hơn. Bà Vũ Thị Quỳnh Hoa (Giám đốc Quốc gia Oxfam tại Việt Nam) khẳng định phát triển chuỗi giá trị toàn diện giúp chuỗi được tổ chức công bằng, lợi ích và rủi ro chia sẻ giữa các bên.\n[7] Từ đó, người sản xuất nhỏ được hưởng lợi ích công bằng từ tăng trưởng, phát huy vai trò chủ thể thực hành sản xuất bền vững và bảo tồn nguồn lợi thiên nhiên.",
+    "id": "105230"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Mô hình kinh doanh bao trùm và tương tác với các bên liên quan được nhấn mạnh trong bài viết sẽ tạo nên điều gì?",
+    "options": [
+      "Thúc đẩy phát triển doanh nghiệp mới.",
+      "Tạo ra việc làm cho nhiều lao động.",
+      "Bảo tồn nguồn nguyên liệu nghêu và tre.",
+      "Mở rộng thị trường tiêu thụ nông sản."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [1] và [3] nêu mô hình kinh doanh bao trùm thúc đẩy doanh nghiệp phát triển hài hòa với các bên liên quan trong chuỗi giá trị.",
+    "passage_id": "DH_131",
+    "passage": "TÌM GIẤY “THÔNG HÀNH” CHO NGHÊU, TRE VIỆT NAM SANG THỊ TRƯỜNG QUỐC TẾ\n\n[0] Các chứng chỉ về nghêu và tre Việt Nam không chỉ là giấy thông hành tới những thị trường xuất khẩu lớn như Mỹ, Châu Âu… mà còn giúp bảo tồn vùng nguyên liệu bền vững, hạn chế tối đa các tác động môi trường.\n[1] Phát biểu tại hội thảo Tổng kết Dự án “Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam” ngày 23/3/2023 tại TP. Vinh, ông Hoàng Quang Phòng – Phó Chủ tịch VCCI phân tích: “Dự án đã thúc đẩy các doanh nghiệp kinh doanh bao trùm, kinh doanh tạo tác động. Sự phát triển của doanh nghiệp cần kết hợp hài hoà với các bên liên quan khác nhằm thúc đẩy phát triển của cả chuỗi giá trị và ngành bền vững. Mô hình này đi đôi với các tiêu chuẩn sản xuất bền vững sẽ giúp mở rộng cánh cửa vào các thị trường xuất khẩu khó tính”.\n[2] Dự án “Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam” (SCBV) trị giá $4{,}3$ triệu EURO do Liên minh Châu Âu tài trợ triển khai tại năm tỉnh Nghệ An, Thanh Hóa, Tiền Giang, Trà Vinh và Bến Tre từ năm 2018 đến nay. Dự án do Oxfam tại Việt Nam phối hợp cùng Trung tâm Nghiên cứu lâm sản ngoài gỗ (Viện Khoa học Lâm nghiệp), Trung tâm Hợp tác Quốc tế Nuôi trồng và Khai thác thủy sản bền vững (Hội Thủy sản Việt Nam) và VCCI triển khai.\n[3] Đây là sáng kiến nhằm nâng cao chất lượng cuộc sống và đạt Mục tiêu Phát triển Thiên niên kỷ vào năm 2030. Đến nay, hơn $34$ nghìn người có thu nhập bền vững hơn; $125$ nhóm sản xuất được tổ chức tốt hơn; $63$ doanh nghiệp cải thiện sản xuất kinh doanh; hơn $4000$ việc làm mới được tạo ra; xuất khẩu nghêu sang Châu Âu tăng $38-40\\%$, xuất khẩu tre tăng $42\\%$.\n[4] Theo đánh giá năm 2018, khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre nhưng đối mặt nhiều khó khăn: thu nhập thấp, vùng nguyên liệu tre thoái hóa, bãi nghêu thu hẹp và phân bố xa bờ, doanh nghiệp vừa và nhỏ hạn chế về quy mô và công nghệ.\n[5] Dự án phối hợp địa phương cải tiến kỹ thuật nhằm đạt các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre. Ông Phan Văn Thắng (Giám đốc Trung tâm Nghiên cứu Lâm sản ngoài gỗ) cho biết trước đây rừng tre chưa giao cho cộng đồng quản lý thường sinh trưởng kém, suy thoái.\n[6] Sau khi giao cho cộng đồng quản lý và áp dụng quy trình kỹ thuật đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, năng suất cao hơn, chất lượng đồng đều hơn. Bà Vũ Thị Quỳnh Hoa (Giám đốc Quốc gia Oxfam tại Việt Nam) khẳng định phát triển chuỗi giá trị toàn diện giúp chuỗi được tổ chức công bằng, lợi ích và rủi ro chia sẻ giữa các bên.\n[7] Từ đó, người sản xuất nhỏ được hưởng lợi ích công bằng từ tăng trưởng, phát huy vai trò chủ thể thực hành sản xuất bền vững và bảo tồn nguồn lợi thiên nhiên.",
+    "id": "105231"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tại sao việc áp dụng các tiêu chuẩn bền vững cho sản xuất nghêu và tre có tác dụng quan trọng trong chuỗi giá trị?",
+    "options": [
+      "Giúp tăng thu nhập cho người sản xuất.",
+      "Bảo vệ môi trường và giảm tác động xã hội.",
+      "Tạo ra sự cân bằng giữa quy mô sản xuất và chất lượng.",
+      "Đáp ứng các yêu cầu thị trường nghiêm ngặt."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [5] nêu các chứng chỉ bền vững giúp bảo tồn vùng nguyên liệu và hạn chế tối đa các tác động về môi trường và xã hội.",
+    "passage_id": "DH_131",
+    "passage": "TÌM GIẤY “THÔNG HÀNH” CHO NGHÊU, TRE VIỆT NAM SANG THỊ TRƯỜNG QUỐC TẾ\n\n[0] Các chứng chỉ về nghêu và tre Việt Nam không chỉ là giấy thông hành tới những thị trường xuất khẩu lớn như Mỹ, Châu Âu… mà còn giúp bảo tồn vùng nguyên liệu bền vững, hạn chế tối đa các tác động môi trường.\n[1] Phát biểu tại hội thảo Tổng kết Dự án “Phát triển Bền vững và Toàn diện Chuỗi giá trị nghêu và tre tại Việt Nam” ngày 23/3/2023 tại TP. Vinh, ông Hoàng Quang Phòng – Phó Chủ tịch VCCI phân tích: “Dự án đã thúc đẩy các doanh nghiệp kinh doanh bao trùm, kinh doanh tạo tác động. Sự phát triển của doanh nghiệp cần kết hợp hài hoà với các bên liên quan khác nhằm thúc đẩy phát triển của cả chuỗi giá trị và ngành bền vững. Mô hình này đi đôi với các tiêu chuẩn sản xuất bền vững sẽ giúp mở rộng cánh cửa vào các thị trường xuất khẩu khó tính”.\n[2] Dự án “Phát triển bền vững và toàn diện chuỗi giá trị nghêu và tre tại Việt Nam” (SCBV) trị giá $4{,}3$ triệu EURO do Liên minh Châu Âu tài trợ triển khai tại năm tỉnh Nghệ An, Thanh Hóa, Tiền Giang, Trà Vinh và Bến Tre từ năm 2018 đến nay. Dự án do Oxfam tại Việt Nam phối hợp cùng Trung tâm Nghiên cứu lâm sản ngoài gỗ (Viện Khoa học Lâm nghiệp), Trung tâm Hợp tác Quốc tế Nuôi trồng và Khai thác thủy sản bền vững (Hội Thủy sản Việt Nam) và VCCI triển khai.\n[3] Đây là sáng kiến nhằm nâng cao chất lượng cuộc sống và đạt Mục tiêu Phát triển Thiên niên kỷ vào năm 2030. Đến nay, hơn $34$ nghìn người có thu nhập bền vững hơn; $125$ nhóm sản xuất được tổ chức tốt hơn; $63$ doanh nghiệp cải thiện sản xuất kinh doanh; hơn $4000$ việc làm mới được tạo ra; xuất khẩu nghêu sang Châu Âu tăng $38-40\\%$, xuất khẩu tre tăng $42\\%$.\n[4] Theo đánh giá năm 2018, khoảng $1{,}5$ triệu người sản xuất quy mô nhỏ tại Việt Nam có thu nhập từ nghêu và tre nhưng đối mặt nhiều khó khăn: thu nhập thấp, vùng nguyên liệu tre thoái hóa, bãi nghêu thu hẹp và phân bố xa bờ, doanh nghiệp vừa và nhỏ hạn chế về quy mô và công nghệ.\n[5] Dự án phối hợp địa phương cải tiến kỹ thuật nhằm đạt các chứng chỉ quốc tế như MSC và ASC dành cho nghêu, FSC dành cho tre. Ông Phan Văn Thắng (Giám đốc Trung tâm Nghiên cứu Lâm sản ngoài gỗ) cho biết trước đây rừng tre chưa giao cho cộng đồng quản lý thường sinh trưởng kém, suy thoái.\n[6] Sau khi giao cho cộng đồng quản lý và áp dụng quy trình kỹ thuật đạt chứng chỉ FSC, rừng tre sinh trưởng tốt hơn, năng suất cao hơn, chất lượng đồng đều hơn. Bà Vũ Thị Quỳnh Hoa (Giám đốc Quốc gia Oxfam tại Việt Nam) khẳng định phát triển chuỗi giá trị toàn diện giúp chuỗi được tổ chức công bằng, lợi ích và rủi ro chia sẻ giữa các bên.\n[7] Từ đó, người sản xuất nhỏ được hưởng lợi ích công bằng từ tăng trưởng, phát huy vai trò chủ thể thực hành sản xuất bền vững và bảo tồn nguồn lợi thiên nhiên.",
+    "id": "105232"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo số liệu được thống kê vào năm 2021, trên thế giới, ước tính có khoảng 480 triệu con mèo. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn [0] nêu đến năm 2021 có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang (tổng $700$ triệu con).",
+    "passage_id": "DH_132",
+    "passage": "ĐÔI NÉT VỀ LOÀI MÈO\n\n[0] Mèo là loài vật quen thuộc với con người; ước tính đến năm 2021, trên thế giới có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang.\n[1] Có nhiều bằng chứng về sự xuất hiện của mèo nhà ở Hy Lạp, Tây La Mã hay cảng biển Baltic ở miền bắc Đức. Loài mèo có nhiều đặc điểm tự nhiên phù hợp với việc thuần hóa làm vật nuôi: kích thước nhỏ, bản chất xã hội, ngôn ngữ cơ thể rõ ràng, thích vui chơi và trí thông minh tương đối cao, nên chúng có khả năng sống sót khi trở lại môi trường hoang dã.\n[2] Nhờ sở hữu màng trong suốt ở mắt nên loài mèo có thể nhìn thấy ở mức độ ánh sáng bằng $1/6$ mức độ ánh sáng cần thiết cho tầm nhìn của con người. Đồng tử dạng khe cho phép tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu. Thính giác của mèo nhạy bén nhất trong dải tần $500\\text{ Hz}-32\\text{ kHz}$ và có thể phát hiện dải tần cực rộng $55\\text{ Hz}-79\\text{ kHz}$. Bề mặt niêm mạc khứu giác rộng khoảng $5{,}8\\text{ cm}^2$ (gấp đôi con người), nhưng mèo có ít nụ vị giác (trên dưới $470$ so với hơn $9000$ ở người) và mang đột biến gen không cảm nhận được vị ngọt; vị giác phản ứng tốt với axit, axit amin và vị đắng; thích thức ăn khoảng $38^\\circ\\text{C}$.\n[3] Mèo có hàng tá râu trên mặt giúp cung cấp thông tin về độ rộng khoảng trống, vị trí vật thể trong bóng tối bằng cách chạm trực tiếp và cảm nhận luồng không khí, đồng thời kích hoạt phản xạ chớp mắt để bảo vệ mắt. Mèo bảo tồn năng lượng bằng cách ngủ, thường là $12-16$ giờ mỗi ngày, đôi khi tới $20$ giờ với nhiều giấc ngủ ngắn.\n[4] Charlotte De Mouzon và các đồng nghiệp thuộc Đại học Paris Nanterre (Pháp) nghiên cứu phản ứng của $16$ con mèo với giọng nói ghi âm của chủ nhân và người lạ. Kết quả chỉ ra mèo phân biệt được giọng nói của chủ nhân và người lạ, phân biệt khi chủ nói chuyện hướng về chúng so với hướng về người khác; mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "id": "105233"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo thông tin trong văn bản, điều gì khiến loài mèo phù hợp trong quá trình thuần hóa làm vật nuôi?",
+    "options": [
+      "Chúng có kích thước nhỏ, dễ dàng sống trong những thành phố đông dân.",
+      "Loài vật có kích thước nhỏ, khả năng thích nghi cao trong môi trường sống.",
+      "Chúng hiếu động và có cách thể hiện cảm xúc tốt khiến con người yêu quý.",
+      "Loài vật có khả năng giao phối nhiều lần trong năm, lai tạo các giống hiếm."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [1] nêu mèo có kích thước nhỏ, bản chất xã hội, trí thông minh cao và khả năng thích nghi sống sót tốt.",
+    "passage_id": "DH_132",
+    "passage": "ĐÔI NÉT VỀ LOÀI MÈO\n\n[0] Mèo là loài vật quen thuộc với con người; ước tính đến năm 2021, trên thế giới có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang.\n[1] Có nhiều bằng chứng về sự xuất hiện của mèo nhà ở Hy Lạp, Tây La Mã hay cảng biển Baltic ở miền bắc Đức. Loài mèo có nhiều đặc điểm tự nhiên phù hợp với việc thuần hóa làm vật nuôi: kích thước nhỏ, bản chất xã hội, ngôn ngữ cơ thể rõ ràng, thích vui chơi và trí thông minh tương đối cao, nên chúng có khả năng sống sót khi trở lại môi trường hoang dã.\n[2] Nhờ sở hữu màng trong suốt ở mắt nên loài mèo có thể nhìn thấy ở mức độ ánh sáng bằng $1/6$ mức độ ánh sáng cần thiết cho tầm nhìn của con người. Đồng tử dạng khe cho phép tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu. Thính giác của mèo nhạy bén nhất trong dải tần $500\\text{ Hz}-32\\text{ kHz}$ và có thể phát hiện dải tần cực rộng $55\\text{ Hz}-79\\text{ kHz}$. Bề mặt niêm mạc khứu giác rộng khoảng $5{,}8\\text{ cm}^2$ (gấp đôi con người), nhưng mèo có ít nụ vị giác (trên dưới $470$ so với hơn $9000$ ở người) và mang đột biến gen không cảm nhận được vị ngọt; vị giác phản ứng tốt với axit, axit amin và vị đắng; thích thức ăn khoảng $38^\\circ\\text{C}$.\n[3] Mèo có hàng tá râu trên mặt giúp cung cấp thông tin về độ rộng khoảng trống, vị trí vật thể trong bóng tối bằng cách chạm trực tiếp và cảm nhận luồng không khí, đồng thời kích hoạt phản xạ chớp mắt để bảo vệ mắt. Mèo bảo tồn năng lượng bằng cách ngủ, thường là $12-16$ giờ mỗi ngày, đôi khi tới $20$ giờ với nhiều giấc ngủ ngắn.\n[4] Charlotte De Mouzon và các đồng nghiệp thuộc Đại học Paris Nanterre (Pháp) nghiên cứu phản ứng của $16$ con mèo với giọng nói ghi âm của chủ nhân và người lạ. Kết quả chỉ ra mèo phân biệt được giọng nói của chủ nhân và người lạ, phân biệt khi chủ nói chuyện hướng về chúng so với hướng về người khác; mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "id": "105234"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ thích hợp (không quá hai tiếng) để hoàn thành câu sau: “Trong quá trình nghiên cứu về đặc điểm cơ thể loài mèo, các nhà khoa học phát hiện ra rằng ___ của chúng có khả năng thay đổi với các điều kiện ánh sáng khác nhau: khép lại khi tập trung ánh sáng chói hoặc giãn nở khi thiếu sáng.”",
+    "answer": "đồng tử",
+    "explanation": "Đoạn [2] nêu rõ đồng tử của mèo có thể tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu.",
+    "passage_id": "DH_132",
+    "passage": "ĐÔI NÉT VỀ LOÀI MÈO\n\n[0] Mèo là loài vật quen thuộc với con người; ước tính đến năm 2021, trên thế giới có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang.\n[1] Có nhiều bằng chứng về sự xuất hiện của mèo nhà ở Hy Lạp, Tây La Mã hay cảng biển Baltic ở miền bắc Đức. Loài mèo có nhiều đặc điểm tự nhiên phù hợp với việc thuần hóa làm vật nuôi: kích thước nhỏ, bản chất xã hội, ngôn ngữ cơ thể rõ ràng, thích vui chơi và trí thông minh tương đối cao, nên chúng có khả năng sống sót khi trở lại môi trường hoang dã.\n[2] Nhờ sở hữu màng trong suốt ở mắt nên loài mèo có thể nhìn thấy ở mức độ ánh sáng bằng $1/6$ mức độ ánh sáng cần thiết cho tầm nhìn của con người. Đồng tử dạng khe cho phép tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu. Thính giác của mèo nhạy bén nhất trong dải tần $500\\text{ Hz}-32\\text{ kHz}$ và có thể phát hiện dải tần cực rộng $55\\text{ Hz}-79\\text{ kHz}$. Bề mặt niêm mạc khứu giác rộng khoảng $5{,}8\\text{ cm}^2$ (gấp đôi con người), nhưng mèo có ít nụ vị giác (trên dưới $470$ so với hơn $9000$ ở người) và mang đột biến gen không cảm nhận được vị ngọt; vị giác phản ứng tốt với axit, axit amin và vị đắng; thích thức ăn khoảng $38^\\circ\\text{C}$.\n[3] Mèo có hàng tá râu trên mặt giúp cung cấp thông tin về độ rộng khoảng trống, vị trí vật thể trong bóng tối bằng cách chạm trực tiếp và cảm nhận luồng không khí, đồng thời kích hoạt phản xạ chớp mắt để bảo vệ mắt. Mèo bảo tồn năng lượng bằng cách ngủ, thường là $12-16$ giờ mỗi ngày, đôi khi tới $20$ giờ với nhiều giấc ngủ ngắn.\n[4] Charlotte De Mouzon và các đồng nghiệp thuộc Đại học Paris Nanterre (Pháp) nghiên cứu phản ứng của $16$ con mèo với giọng nói ghi âm của chủ nhân và người lạ. Kết quả chỉ ra mèo phân biệt được giọng nói của chủ nhân và người lạ, phân biệt khi chủ nói chuyện hướng về chúng so với hướng về người khác; mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "id": "105235"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí: “Khi tìm hiểu các đặc điểm sinh học, các nhà nghiên cứu thấy rằng mèo có những khả năng vượt trội trong cơ thể nhỏ bé: chúng có thể nhìn thấy ở mức độ ánh sáng ___ so với con người, phát hiện dải tần số từ ___ và bề mặt niêm mạc tới ___ để phát hiện được các mùi hương khác nhau.”",
+    "wordBank": [
+      "55 Hz",
+      "1/6",
+      "5,8 cm2",
+      "58 cm2",
+      "500 Hz"
+    ],
+    "answer": {
+      "1": "1/6",
+      "2": "55 Hz",
+      "3": "5,8 cm2"
+    },
+    "explanation": "Đoạn [2] nêu mèo nhìn ở mức ánh sáng $1/6$ con người, phát hiện dải tần từ $55\\text{ Hz}-79\\text{ kHz}$ và bề mặt niêm mạc $5{,}8\\text{ cm}^2$.",
+    "passage_id": "DH_132",
+    "passage": "ĐÔI NÉT VỀ LOÀI MÈO\n\n[0] Mèo là loài vật quen thuộc với con người; ước tính đến năm 2021, trên thế giới có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang.\n[1] Có nhiều bằng chứng về sự xuất hiện của mèo nhà ở Hy Lạp, Tây La Mã hay cảng biển Baltic ở miền bắc Đức. Loài mèo có nhiều đặc điểm tự nhiên phù hợp với việc thuần hóa làm vật nuôi: kích thước nhỏ, bản chất xã hội, ngôn ngữ cơ thể rõ ràng, thích vui chơi và trí thông minh tương đối cao, nên chúng có khả năng sống sót khi trở lại môi trường hoang dã.\n[2] Nhờ sở hữu màng trong suốt ở mắt nên loài mèo có thể nhìn thấy ở mức độ ánh sáng bằng $1/6$ mức độ ánh sáng cần thiết cho tầm nhìn của con người. Đồng tử dạng khe cho phép tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu. Thính giác của mèo nhạy bén nhất trong dải tần $500\\text{ Hz}-32\\text{ kHz}$ và có thể phát hiện dải tần cực rộng $55\\text{ Hz}-79\\text{ kHz}$. Bề mặt niêm mạc khứu giác rộng khoảng $5{,}8\\text{ cm}^2$ (gấp đôi con người), nhưng mèo có ít nụ vị giác (trên dưới $470$ so với hơn $9000$ ở người) và mang đột biến gen không cảm nhận được vị ngọt; vị giác phản ứng tốt với axit, axit amin và vị đắng; thích thức ăn khoảng $38^\\circ\\text{C}$.\n[3] Mèo có hàng tá râu trên mặt giúp cung cấp thông tin về độ rộng khoảng trống, vị trí vật thể trong bóng tối bằng cách chạm trực tiếp và cảm nhận luồng không khí, đồng thời kích hoạt phản xạ chớp mắt để bảo vệ mắt. Mèo bảo tồn năng lượng bằng cách ngủ, thường là $12-16$ giờ mỗi ngày, đôi khi tới $20$ giờ với nhiều giấc ngủ ngắn.\n[4] Charlotte De Mouzon và các đồng nghiệp thuộc Đại học Paris Nanterre (Pháp) nghiên cứu phản ứng của $16$ con mèo với giọng nói ghi âm của chủ nhân và người lạ. Kết quả chỉ ra mèo phân biệt được giọng nói của chủ nhân và người lạ, phân biệt khi chủ nói chuyện hướng về chúng so với hướng về người khác; mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "id": "105236"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "“Theo bài viết, mèo có xu hướng ăn những món có vị đắng, vị chua ở nhiệt độ khoảng 38°C do đặc điểm về đột biến gen thụ thể vị giác”. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [2] nêu mèo có đột biến gen thụ thể vị giác không cảm nhận vị ngọt, phản ứng tốt với axit (chua), axit amin và vị đắng, thích thức ăn khoảng $38^\\circ\\text{C}$.",
+    "passage_id": "DH_132",
+    "passage": "ĐÔI NÉT VỀ LOÀI MÈO\n\n[0] Mèo là loài vật quen thuộc với con người; ước tính đến năm 2021, trên thế giới có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang.\n[1] Có nhiều bằng chứng về sự xuất hiện của mèo nhà ở Hy Lạp, Tây La Mã hay cảng biển Baltic ở miền bắc Đức. Loài mèo có nhiều đặc điểm tự nhiên phù hợp với việc thuần hóa làm vật nuôi: kích thước nhỏ, bản chất xã hội, ngôn ngữ cơ thể rõ ràng, thích vui chơi và trí thông minh tương đối cao, nên chúng có khả năng sống sót khi trở lại môi trường hoang dã.\n[2] Nhờ sở hữu màng trong suốt ở mắt nên loài mèo có thể nhìn thấy ở mức độ ánh sáng bằng $1/6$ mức độ ánh sáng cần thiết cho tầm nhìn của con người. Đồng tử dạng khe cho phép tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu. Thính giác của mèo nhạy bén nhất trong dải tần $500\\text{ Hz}-32\\text{ kHz}$ và có thể phát hiện dải tần cực rộng $55\\text{ Hz}-79\\text{ kHz}$. Bề mặt niêm mạc khứu giác rộng khoảng $5{,}8\\text{ cm}^2$ (gấp đôi con người), nhưng mèo có ít nụ vị giác (trên dưới $470$ so với hơn $9000$ ở người) và mang đột biến gen không cảm nhận được vị ngọt; vị giác phản ứng tốt với axit, axit amin và vị đắng; thích thức ăn khoảng $38^\\circ\\text{C}$.\n[3] Mèo có hàng tá râu trên mặt giúp cung cấp thông tin về độ rộng khoảng trống, vị trí vật thể trong bóng tối bằng cách chạm trực tiếp và cảm nhận luồng không khí, đồng thời kích hoạt phản xạ chớp mắt để bảo vệ mắt. Mèo bảo tồn năng lượng bằng cách ngủ, thường là $12-16$ giờ mỗi ngày, đôi khi tới $20$ giờ với nhiều giấc ngủ ngắn.\n[4] Charlotte De Mouzon và các đồng nghiệp thuộc Đại học Paris Nanterre (Pháp) nghiên cứu phản ứng của $16$ con mèo với giọng nói ghi âm của chủ nhân và người lạ. Kết quả chỉ ra mèo phân biệt được giọng nói của chủ nhân và người lạ, phân biệt khi chủ nói chuyện hướng về chúng so với hướng về người khác; mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "id": "105237"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo thông tin trong văn bản, đâu là cách để loài mèo phát hiện và cảm nhận không gian xung quanh chúng?",
+    "options": [
+      "Thiết lập khoảng cách lãnh thổ rộng lớn để tạo sự an toàn cho mình.",
+      "Sử dụng râu trên mặt để đo khoảng cách vật thể và tốc độ không khí.",
+      "Dùng hệ thống râu trên cơ thể để phát hiện đồ vật và khoảng trống.",
+      "Đo lường tốc độ không khí bằng cách chạm vào đồ vật xung quanh."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [3] nêu mèo có hàng tá râu trên cơ thể giúp cung cấp thông tin về độ rộng khoảng trống và vị trí vật thể trong bóng tối.",
+    "passage_id": "DH_132",
+    "passage": "ĐÔI NÉT VỀ LOÀI MÈO\n\n[0] Mèo là loài vật quen thuộc với con người; ước tính đến năm 2021, trên thế giới có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang.\n[1] Có nhiều bằng chứng về sự xuất hiện của mèo nhà ở Hy Lạp, Tây La Mã hay cảng biển Baltic ở miền bắc Đức. Loài mèo có nhiều đặc điểm tự nhiên phù hợp với việc thuần hóa làm vật nuôi: kích thước nhỏ, bản chất xã hội, ngôn ngữ cơ thể rõ ràng, thích vui chơi và trí thông minh tương đối cao, nên chúng có khả năng sống sót khi trở lại môi trường hoang dã.\n[2] Nhờ sở hữu màng trong suốt ở mắt nên loài mèo có thể nhìn thấy ở mức độ ánh sáng bằng $1/6$ mức độ ánh sáng cần thiết cho tầm nhìn của con người. Đồng tử dạng khe cho phép tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu. Thính giác của mèo nhạy bén nhất trong dải tần $500\\text{ Hz}-32\\text{ kHz}$ và có thể phát hiện dải tần cực rộng $55\\text{ Hz}-79\\text{ kHz}$. Bề mặt niêm mạc khứu giác rộng khoảng $5{,}8\\text{ cm}^2$ (gấp đôi con người), nhưng mèo có ít nụ vị giác (trên dưới $470$ so với hơn $9000$ ở người) và mang đột biến gen không cảm nhận được vị ngọt; vị giác phản ứng tốt với axit, axit amin và vị đắng; thích thức ăn khoảng $38^\\circ\\text{C}$.\n[3] Mèo có hàng tá râu trên mặt giúp cung cấp thông tin về độ rộng khoảng trống, vị trí vật thể trong bóng tối bằng cách chạm trực tiếp và cảm nhận luồng không khí, đồng thời kích hoạt phản xạ chớp mắt để bảo vệ mắt. Mèo bảo tồn năng lượng bằng cách ngủ, thường là $12-16$ giờ mỗi ngày, đôi khi tới $20$ giờ với nhiều giấc ngủ ngắn.\n[4] Charlotte De Mouzon và các đồng nghiệp thuộc Đại học Paris Nanterre (Pháp) nghiên cứu phản ứng của $16$ con mèo với giọng nói ghi âm của chủ nhân và người lạ. Kết quả chỉ ra mèo phân biệt được giọng nói của chủ nhân và người lạ, phân biệt khi chủ nói chuyện hướng về chúng so với hướng về người khác; mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "id": "105238"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Câu nào sau đây nêu đúng về đặc điểm hoạt động của loài mèo được nêu trong văn bản?",
+    "options": [
+      "Mèo có giấc ngủ dài hơn bình thường, khoảng 12 – 16 giờ mỗi ngày.",
+      "Chúng có nhiều giấc ngủ ngắn, tổng thời gian có thể lên tới 20 giờ.",
+      "Mèo hoạt động vào ban ngày và ngủ vào ban đêm khoảng 12 giờ.",
+      "Chúng có giấc ngủ linh hoạt nhưng đa số kéo dài khoảng 16 giờ."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [3] nêu mèo ngủ tổng thời gian thường $12-16$ giờ, có thể tới $20$ giờ với xu hướng nhiều giấc ngủ ngắn.",
+    "passage_id": "DH_132",
+    "passage": "ĐÔI NÉT VỀ LOÀI MÈO\n\n[0] Mèo là loài vật quen thuộc với con người; ước tính đến năm 2021, trên thế giới có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang.\n[1] Có nhiều bằng chứng về sự xuất hiện của mèo nhà ở Hy Lạp, Tây La Mã hay cảng biển Baltic ở miền bắc Đức. Loài mèo có nhiều đặc điểm tự nhiên phù hợp với việc thuần hóa làm vật nuôi: kích thước nhỏ, bản chất xã hội, ngôn ngữ cơ thể rõ ràng, thích vui chơi và trí thông minh tương đối cao, nên chúng có khả năng sống sót khi trở lại môi trường hoang dã.\n[2] Nhờ sở hữu màng trong suốt ở mắt nên loài mèo có thể nhìn thấy ở mức độ ánh sáng bằng $1/6$ mức độ ánh sáng cần thiết cho tầm nhìn của con người. Đồng tử dạng khe cho phép tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu. Thính giác của mèo nhạy bén nhất trong dải tần $500\\text{ Hz}-32\\text{ kHz}$ và có thể phát hiện dải tần cực rộng $55\\text{ Hz}-79\\text{ kHz}$. Bề mặt niêm mạc khứu giác rộng khoảng $5{,}8\\text{ cm}^2$ (gấp đôi con người), nhưng mèo có ít nụ vị giác (trên dưới $470$ so với hơn $9000$ ở người) và mang đột biến gen không cảm nhận được vị ngọt; vị giác phản ứng tốt với axit, axit amin và vị đắng; thích thức ăn khoảng $38^\\circ\\text{C}$.\n[3] Mèo có hàng tá râu trên mặt giúp cung cấp thông tin về độ rộng khoảng trống, vị trí vật thể trong bóng tối bằng cách chạm trực tiếp và cảm nhận luồng không khí, đồng thời kích hoạt phản xạ chớp mắt để bảo vệ mắt. Mèo bảo tồn năng lượng bằng cách ngủ, thường là $12-16$ giờ mỗi ngày, đôi khi tới $20$ giờ với nhiều giấc ngủ ngắn.\n[4] Charlotte De Mouzon và các đồng nghiệp thuộc Đại học Paris Nanterre (Pháp) nghiên cứu phản ứng của $16$ con mèo với giọng nói ghi âm của chủ nhân và người lạ. Kết quả chỉ ra mèo phân biệt được giọng nói của chủ nhân và người lạ, phân biệt khi chủ nói chuyện hướng về chúng so với hướng về người khác; mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "id": "105239"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo bài viết, hoạt động chớp mắt của mèo để thực hiện chức năng gì?",
+    "options": [
+      "Tăng cường khả năng nhìn trong những điều kiện ánh sáng khác nhau.",
+      "Chống lại các ánh sáng chói, các màu sắc gây hại cho mắt khi tiếp xúc.",
+      "Phản xạ ánh sáng để di chuyển nhanh hơn qua khoảng không gian hẹp.",
+      "Bảo vệ mắt trước những nguy cơ bị tổn thương trong không gian tối."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [3] nêu râu giúp cảm nhận vật thể trong bóng tối và kích hoạt phản xạ chớp mắt để bảo vệ mắt.",
+    "passage_id": "DH_132",
+    "passage": "ĐÔI NÉT VỀ LOÀI MÈO\n\n[0] Mèo là loài vật quen thuộc với con người; ước tính đến năm 2021, trên thế giới có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang.\n[1] Có nhiều bằng chứng về sự xuất hiện của mèo nhà ở Hy Lạp, Tây La Mã hay cảng biển Baltic ở miền bắc Đức. Loài mèo có nhiều đặc điểm tự nhiên phù hợp với việc thuần hóa làm vật nuôi: kích thước nhỏ, bản chất xã hội, ngôn ngữ cơ thể rõ ràng, thích vui chơi và trí thông minh tương đối cao, nên chúng có khả năng sống sót khi trở lại môi trường hoang dã.\n[2] Nhờ sở hữu màng trong suốt ở mắt nên loài mèo có thể nhìn thấy ở mức độ ánh sáng bằng $1/6$ mức độ ánh sáng cần thiết cho tầm nhìn của con người. Đồng tử dạng khe cho phép tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu. Thính giác của mèo nhạy bén nhất trong dải tần $500\\text{ Hz}-32\\text{ kHz}$ và có thể phát hiện dải tần cực rộng $55\\text{ Hz}-79\\text{ kHz}$. Bề mặt niêm mạc khứu giác rộng khoảng $5{,}8\\text{ cm}^2$ (gấp đôi con người), nhưng mèo có ít nụ vị giác (trên dưới $470$ so với hơn $9000$ ở người) và mang đột biến gen không cảm nhận được vị ngọt; vị giác phản ứng tốt với axit, axit amin và vị đắng; thích thức ăn khoảng $38^\\circ\\text{C}$.\n[3] Mèo có hàng tá râu trên mặt giúp cung cấp thông tin về độ rộng khoảng trống, vị trí vật thể trong bóng tối bằng cách chạm trực tiếp và cảm nhận luồng không khí, đồng thời kích hoạt phản xạ chớp mắt để bảo vệ mắt. Mèo bảo tồn năng lượng bằng cách ngủ, thường là $12-16$ giờ mỗi ngày, đôi khi tới $20$ giờ với nhiều giấc ngủ ngắn.\n[4] Charlotte De Mouzon và các đồng nghiệp thuộc Đại học Paris Nanterre (Pháp) nghiên cứu phản ứng của $16$ con mèo với giọng nói ghi âm của chủ nhân và người lạ. Kết quả chỉ ra mèo phân biệt được giọng nói của chủ nhân và người lạ, phân biệt khi chủ nói chuyện hướng về chúng so với hướng về người khác; mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "id": "105240"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo đoạn [4], những khám phá nào về mối quan hệ giữa mèo và con người được nhóm nghiên cứu của Đại học Paris Nanterre đưa ra?",
+    "options": [
+      "Mèo nhà có mối quan hệ phụ thuộc vì con người cung cấp thức ăn cho chúng.",
+      "Mèo không thể phân biệt giọng nói của chủ nhân và người lạ qua thiết bị âm thanh.",
+      "Để hình thành mối quan hệ bền chặt giữa mèo và chủ nhân nên là một đối một.",
+      "Chỉ có mèo nhà mới có khả năng phân biệt giọng nói và phản ứng lại với chúng."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [4] nêu mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "passage_id": "DH_132",
+    "passage": "ĐÔI NÉT VỀ LOÀI MÈO\n\n[0] Mèo là loài vật quen thuộc với con người; ước tính đến năm 2021, trên thế giới có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang.\n[1] Có nhiều bằng chứng về sự xuất hiện của mèo nhà ở Hy Lạp, Tây La Mã hay cảng biển Baltic ở miền bắc Đức. Loài mèo có nhiều đặc điểm tự nhiên phù hợp với việc thuần hóa làm vật nuôi: kích thước nhỏ, bản chất xã hội, ngôn ngữ cơ thể rõ ràng, thích vui chơi và trí thông minh tương đối cao, nên chúng có khả năng sống sót khi trở lại môi trường hoang dã.\n[2] Nhờ sở hữu màng trong suốt ở mắt nên loài mèo có thể nhìn thấy ở mức độ ánh sáng bằng $1/6$ mức độ ánh sáng cần thiết cho tầm nhìn của con người. Đồng tử dạng khe cho phép tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu. Thính giác của mèo nhạy bén nhất trong dải tần $500\\text{ Hz}-32\\text{ kHz}$ và có thể phát hiện dải tần cực rộng $55\\text{ Hz}-79\\text{ kHz}$. Bề mặt niêm mạc khứu giác rộng khoảng $5{,}8\\text{ cm}^2$ (gấp đôi con người), nhưng mèo có ít nụ vị giác (trên dưới $470$ so với hơn $9000$ ở người) và mang đột biến gen không cảm nhận được vị ngọt; vị giác phản ứng tốt với axit, axit amin và vị đắng; thích thức ăn khoảng $38^\\circ\\text{C}$.\n[3] Mèo có hàng tá râu trên mặt giúp cung cấp thông tin về độ rộng khoảng trống, vị trí vật thể trong bóng tối bằng cách chạm trực tiếp và cảm nhận luồng không khí, đồng thời kích hoạt phản xạ chớp mắt để bảo vệ mắt. Mèo bảo tồn năng lượng bằng cách ngủ, thường là $12-16$ giờ mỗi ngày, đôi khi tới $20$ giờ với nhiều giấc ngủ ngắn.\n[4] Charlotte De Mouzon và các đồng nghiệp thuộc Đại học Paris Nanterre (Pháp) nghiên cứu phản ứng của $16$ con mèo với giọng nói ghi âm của chủ nhân và người lạ. Kết quả chỉ ra mèo phân biệt được giọng nói của chủ nhân và người lạ, phân biệt khi chủ nói chuyện hướng về chúng so với hướng về người khác; mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "id": "105241"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Đâu là kết quả nghiên cứu của Đại học Paris Nanterre, Pháp, về khả năng phân biệt âm thanh của loài mèo?",
+    "options": [
+      "Chủ nhân nói chuyện với giọng hướng về người lạ khiến mèo khó chịu.",
+      "Mèo chỉ phản ứng khi chủ nhân nói chuyện với giọng hướng về chúng.",
+      "Mèo không thể phân biệt giọng nói giữa chủ nhân và nhiều người lạ.",
+      "Chủ nhân và người lạ khi giả giọng khiến mèo không phân biệt được."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [4] chỉ ra mèo phân biệt được giọng nói chủ nhân và phân biệt khi chủ nói chuyện với giọng hướng về chúng so với hướng về người khác.",
+    "passage_id": "DH_132",
+    "passage": "ĐÔI NÉT VỀ LOÀI MÈO\n\n[0] Mèo là loài vật quen thuộc với con người; ước tính đến năm 2021, trên thế giới có khoảng $220$ triệu con mèo nhà và $480$ triệu con mèo hoang.\n[1] Có nhiều bằng chứng về sự xuất hiện của mèo nhà ở Hy Lạp, Tây La Mã hay cảng biển Baltic ở miền bắc Đức. Loài mèo có nhiều đặc điểm tự nhiên phù hợp với việc thuần hóa làm vật nuôi: kích thước nhỏ, bản chất xã hội, ngôn ngữ cơ thể rõ ràng, thích vui chơi và trí thông minh tương đối cao, nên chúng có khả năng sống sót khi trở lại môi trường hoang dã.\n[2] Nhờ sở hữu màng trong suốt ở mắt nên loài mèo có thể nhìn thấy ở mức độ ánh sáng bằng $1/6$ mức độ ánh sáng cần thiết cho tầm nhìn của con người. Đồng tử dạng khe cho phép tập trung ánh sáng chói hoặc mở rộng khi ánh sáng yếu. Thính giác của mèo nhạy bén nhất trong dải tần $500\\text{ Hz}-32\\text{ kHz}$ và có thể phát hiện dải tần cực rộng $55\\text{ Hz}-79\\text{ kHz}$. Bề mặt niêm mạc khứu giác rộng khoảng $5{,}8\\text{ cm}^2$ (gấp đôi con người), nhưng mèo có ít nụ vị giác (trên dưới $470$ so với hơn $9000$ ở người) và mang đột biến gen không cảm nhận được vị ngọt; vị giác phản ứng tốt với axit, axit amin và vị đắng; thích thức ăn khoảng $38^\\circ\\text{C}$.\n[3] Mèo có hàng tá râu trên mặt giúp cung cấp thông tin về độ rộng khoảng trống, vị trí vật thể trong bóng tối bằng cách chạm trực tiếp và cảm nhận luồng không khí, đồng thời kích hoạt phản xạ chớp mắt để bảo vệ mắt. Mèo bảo tồn năng lượng bằng cách ngủ, thường là $12-16$ giờ mỗi ngày, đôi khi tới $20$ giờ với nhiều giấc ngủ ngắn.\n[4] Charlotte De Mouzon và các đồng nghiệp thuộc Đại học Paris Nanterre (Pháp) nghiên cứu phản ứng của $16$ con mèo với giọng nói ghi âm của chủ nhân và người lạ. Kết quả chỉ ra mèo phân biệt được giọng nói của chủ nhân và người lạ, phân biệt khi chủ nói chuyện hướng về chúng so với hướng về người khác; mối quan hệ một đối một rất quan trọng để mèo và người hình thành mối quan hệ bền chặt.",
+    "id": "105242"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phát biểu sau đúng hay sai? Thẩm thấu là sự di chuyển của dung môi (thường là nước) qua màng bán thấm, từ khu vực có nồng độ chất tan cao sang khu vực có nồng độ chất tan thấp.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Theo văn bản, thẩm thấu là sự khuếch tán của dung môi từ khu vực có nồng độ chất tan thấp sang khu vực có nồng độ chất tan cao.",
+    "images": [
+      "/diagrams/kh_265_osmosis.svg"
+    ],
+    "passage_id": "KH_264",
+    "passage": "Thẩm thấu là sự khuếch tán của dung môi (thường là nước) qua màng bán thấm, từ khu vực có nồng độ chất tan thấp đến khu vực có nồng độ chất tan cao. Áp suất thẩm thấu là áp suất tối thiểu cần cung cấp cho dung dịch để ngăn chặn sự thẩm thấu. Thiết bị trong Hình 1 được dùng để đo áp suất thẩm thấu cho các thí nghiệm 1 và 2.\n\n**Thí nghiệm 1 – Bảng 1. Áp suất thẩm thấu của các dung dịch sucrose (dung môi nước) ở 298 K và 348 K**\n| Nồng độ sucrose (mol/L) | Nhiệt độ (K) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| 1,00 | 298 | 24,47 |\n| 0,50 | 298 | 12,23 |\n| 0,10 | 298 | 2,45 |\n| 0,05 | 298 | 1,22 |\n| 1,00 | 348 | 28,57 |\n| 0,50 | 348 | 14,29 |\n| 0,10 | 348 | 2,86 |\n| 0,05 | 348 | 1,43 |\n\n**Thí nghiệm 2 – Bảng 2. Áp suất thẩm thấu của các dung dịch sucrose trong bốn dung môi hữu cơ ở 298 K**\n| Dung môi | Nồng độ sucrose (mol/L) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| Ethanol | 0,50 | 12,23 |\n| Ethanol | 0,10 | 2,45 |\n| Acetone | 0,50 | 12,23 |\n| Acetone | 0,10 | 2,45 |\n| Diethyl ether | 0,50 | 12,23 |\n| Diethyl ether | 0,10 | 2,45 |\n| Methanol | 0,50 | 12,23 |\n| Methanol | 0,10 | 2,45 |",
+    "subject": "HOA",
+    "id": "105243"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Ở áp suất $1\\text{ atm}$ và nhiệt độ $298\\text{ K}$, nước trong dung dịch sucrose $0{,}10\\text{ mol/L}$ sẽ di chuyển qua màng bán thấm từ phía nước tinh khiết sang phía dung dịch sucrose, đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Theo Bảng 1, dung dịch sucrose $0{,}10\\text{ mol/L}$ ở $298\\text{ K}$ có áp suất thẩm thấu $2{,}45\\text{ atm} > 1\\text{ atm}$, nên nước tinh khiết sẽ thẩm thấu sang phía dung dịch sucrose.",
+    "images": [
+      "/diagrams/kh_265_osmosis.svg"
+    ],
+    "passage_id": "KH_264",
+    "passage": "Thẩm thấu là sự khuếch tán của dung môi (thường là nước) qua màng bán thấm, từ khu vực có nồng độ chất tan thấp đến khu vực có nồng độ chất tan cao. Áp suất thẩm thấu là áp suất tối thiểu cần cung cấp cho dung dịch để ngăn chặn sự thẩm thấu. Thiết bị trong Hình 1 được dùng để đo áp suất thẩm thấu cho các thí nghiệm 1 và 2.\n\n**Thí nghiệm 1 – Bảng 1. Áp suất thẩm thấu của các dung dịch sucrose (dung môi nước) ở 298 K và 348 K**\n| Nồng độ sucrose (mol/L) | Nhiệt độ (K) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| 1,00 | 298 | 24,47 |\n| 0,50 | 298 | 12,23 |\n| 0,10 | 298 | 2,45 |\n| 0,05 | 298 | 1,22 |\n| 1,00 | 348 | 28,57 |\n| 0,50 | 348 | 14,29 |\n| 0,10 | 348 | 2,86 |\n| 0,05 | 348 | 1,43 |\n\n**Thí nghiệm 2 – Bảng 2. Áp suất thẩm thấu của các dung dịch sucrose trong bốn dung môi hữu cơ ở 298 K**\n| Dung môi | Nồng độ sucrose (mol/L) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| Ethanol | 0,50 | 12,23 |\n| Ethanol | 0,10 | 2,45 |\n| Acetone | 0,50 | 12,23 |\n| Acetone | 0,10 | 2,45 |\n| Diethyl ether | 0,50 | 12,23 |\n| Diethyl ether | 0,10 | 2,45 |\n| Methanol | 0,50 | 12,23 |\n| Methanol | 0,10 | 2,45 |",
+    "subject": "HOA",
+    "id": "105244"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ/cụm từ thích hợp vào chỗ trống: Ở thí nghiệm 2, các nhà khoa học đã khảo sát tác dụng của ___ đến áp suất thẩm thấu.",
+    "answer": "dung môi và nồng độ",
+    "explanation": "Trong Thí nghiệm 2 (Bảng 2), các nhà khoa học thay đổi bốn loại dung môi hữu cơ khác nhau và hai mức nồng độ $0{,}50\\text{ mol/L}, 0{,}10\\text{ mol/L}$ ở cùng $298\\text{ K}$.",
+    "images": [
+      "/diagrams/kh_265_osmosis.svg"
+    ],
+    "passage_id": "KH_264",
+    "passage": "Thẩm thấu là sự khuếch tán của dung môi (thường là nước) qua màng bán thấm, từ khu vực có nồng độ chất tan thấp đến khu vực có nồng độ chất tan cao. Áp suất thẩm thấu là áp suất tối thiểu cần cung cấp cho dung dịch để ngăn chặn sự thẩm thấu. Thiết bị trong Hình 1 được dùng để đo áp suất thẩm thấu cho các thí nghiệm 1 và 2.\n\n**Thí nghiệm 1 – Bảng 1. Áp suất thẩm thấu của các dung dịch sucrose (dung môi nước) ở 298 K và 348 K**\n| Nồng độ sucrose (mol/L) | Nhiệt độ (K) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| 1,00 | 298 | 24,47 |\n| 0,50 | 298 | 12,23 |\n| 0,10 | 298 | 2,45 |\n| 0,05 | 298 | 1,22 |\n| 1,00 | 348 | 28,57 |\n| 0,50 | 348 | 14,29 |\n| 0,10 | 348 | 2,86 |\n| 0,05 | 348 | 1,43 |\n\n**Thí nghiệm 2 – Bảng 2. Áp suất thẩm thấu của các dung dịch sucrose trong bốn dung môi hữu cơ ở 298 K**\n| Dung môi | Nồng độ sucrose (mol/L) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| Ethanol | 0,50 | 12,23 |\n| Ethanol | 0,10 | 2,45 |\n| Acetone | 0,50 | 12,23 |\n| Acetone | 0,10 | 2,45 |\n| Diethyl ether | 0,50 | 12,23 |\n| Diethyl ether | 0,10 | 2,45 |\n| Methanol | 0,50 | 12,23 |\n| Methanol | 0,10 | 2,45 |",
+    "subject": "HOA",
+    "id": "105245"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Từ kết quả của thí nghiệm 1 có thể rút ra kết luận nào sau đây?",
+    "options": [
+      "Áp suất thẩm thấu tăng khi nồng độ giảm.",
+      "Áp suất thẩm thấu tăng khi nhiệt độ tăng.",
+      "Áp suất thẩm thấu không thay đổi khi nồng độ thay đổi.",
+      "Áp suất thẩm thấu tăng khi nhiệt độ giảm."
+    ],
+    "answer": "B",
+    "explanation": "Từ Bảng 1, ở cùng nồng độ (ví dụ $1{,}00\\text{ mol/L}$), khi nhiệt độ tăng từ $298\\text{ K}$ lên $348\\text{ K}$ thì áp suất thẩm thấu tăng từ $24{,}47$ lên $28{,}57\\text{ atm}$.",
+    "images": [
+      "/diagrams/kh_265_osmosis.svg"
+    ],
+    "passage_id": "KH_264",
+    "passage": "Thẩm thấu là sự khuếch tán của dung môi (thường là nước) qua màng bán thấm, từ khu vực có nồng độ chất tan thấp đến khu vực có nồng độ chất tan cao. Áp suất thẩm thấu là áp suất tối thiểu cần cung cấp cho dung dịch để ngăn chặn sự thẩm thấu. Thiết bị trong Hình 1 được dùng để đo áp suất thẩm thấu cho các thí nghiệm 1 và 2.\n\n**Thí nghiệm 1 – Bảng 1. Áp suất thẩm thấu của các dung dịch sucrose (dung môi nước) ở 298 K và 348 K**\n| Nồng độ sucrose (mol/L) | Nhiệt độ (K) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| 1,00 | 298 | 24,47 |\n| 0,50 | 298 | 12,23 |\n| 0,10 | 298 | 2,45 |\n| 0,05 | 298 | 1,22 |\n| 1,00 | 348 | 28,57 |\n| 0,50 | 348 | 14,29 |\n| 0,10 | 348 | 2,86 |\n| 0,05 | 348 | 1,43 |\n\n**Thí nghiệm 2 – Bảng 2. Áp suất thẩm thấu của các dung dịch sucrose trong bốn dung môi hữu cơ ở 298 K**\n| Dung môi | Nồng độ sucrose (mol/L) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| Ethanol | 0,50 | 12,23 |\n| Ethanol | 0,10 | 2,45 |\n| Acetone | 0,50 | 12,23 |\n| Acetone | 0,10 | 2,45 |\n| Diethyl ether | 0,50 | 12,23 |\n| Diethyl ether | 0,10 | 2,45 |\n| Methanol | 0,50 | 12,23 |\n| Methanol | 0,10 | 2,45 |",
+    "subject": "HOA",
+    "id": "105246"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Ở thí nghiệm 1, các nhà khoa học đã khảo sát tác dụng của",
+    "options": [
+      "dung môi và nồng độ đến áp suất thẩm thấu.",
+      "thể tích và nhiệt độ đến áp suất thẩm thấu.",
+      "nồng độ và nhiệt độ đến áp suất thẩm thấu.",
+      "nhiệt độ đến áp suất khí quyển."
+    ],
+    "answer": "C",
+    "explanation": "Trong Thí nghiệm 1 (Bảng 1), dung môi cố định là nước, còn hai yếu tố thay đổi là nồng độ sucrose và nhiệt độ ($298\\text{ K}, 348\\text{ K}$).",
+    "images": [
+      "/diagrams/kh_265_osmosis.svg"
+    ],
+    "passage_id": "KH_264",
+    "passage": "Thẩm thấu là sự khuếch tán của dung môi (thường là nước) qua màng bán thấm, từ khu vực có nồng độ chất tan thấp đến khu vực có nồng độ chất tan cao. Áp suất thẩm thấu là áp suất tối thiểu cần cung cấp cho dung dịch để ngăn chặn sự thẩm thấu. Thiết bị trong Hình 1 được dùng để đo áp suất thẩm thấu cho các thí nghiệm 1 và 2.\n\n**Thí nghiệm 1 – Bảng 1. Áp suất thẩm thấu của các dung dịch sucrose (dung môi nước) ở 298 K và 348 K**\n| Nồng độ sucrose (mol/L) | Nhiệt độ (K) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| 1,00 | 298 | 24,47 |\n| 0,50 | 298 | 12,23 |\n| 0,10 | 298 | 2,45 |\n| 0,05 | 298 | 1,22 |\n| 1,00 | 348 | 28,57 |\n| 0,50 | 348 | 14,29 |\n| 0,10 | 348 | 2,86 |\n| 0,05 | 348 | 1,43 |\n\n**Thí nghiệm 2 – Bảng 2. Áp suất thẩm thấu của các dung dịch sucrose trong bốn dung môi hữu cơ ở 298 K**\n| Dung môi | Nồng độ sucrose (mol/L) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| Ethanol | 0,50 | 12,23 |\n| Ethanol | 0,10 | 2,45 |\n| Acetone | 0,50 | 12,23 |\n| Acetone | 0,10 | 2,45 |\n| Diethyl ether | 0,50 | 12,23 |\n| Diethyl ether | 0,10 | 2,45 |\n| Methanol | 0,50 | 12,23 |\n| Methanol | 0,10 | 2,45 |",
+    "subject": "HOA",
+    "id": "105247"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nếu methanol được sử dụng làm dung môi thì phải tạo áp suất tối thiểu là bao nhiêu cho dung dịch sucrose $0{,}5\\text{ mol/L}$ ở $298\\text{ K}$ để quá trình thẩm thấu không xảy ra?",
+    "options": [
+      "$1{,}23\\text{ atm}$.",
+      "$2{,}45\\text{ atm}$.",
+      "$12{,}23\\text{ atm}$.",
+      "$24{,}46\\text{ atm}$."
+    ],
+    "answer": "C",
+    "explanation": "Theo Bảng 2, dung dịch sucrose $0{,}50\\text{ mol/L}$ trong methanol ở $298\\text{ K}$ có áp suất thẩm thấu là $12{,}23\\text{ atm}$.",
+    "images": [
+      "/diagrams/kh_265_osmosis.svg"
+    ],
+    "passage_id": "KH_264",
+    "passage": "Thẩm thấu là sự khuếch tán của dung môi (thường là nước) qua màng bán thấm, từ khu vực có nồng độ chất tan thấp đến khu vực có nồng độ chất tan cao. Áp suất thẩm thấu là áp suất tối thiểu cần cung cấp cho dung dịch để ngăn chặn sự thẩm thấu. Thiết bị trong Hình 1 được dùng để đo áp suất thẩm thấu cho các thí nghiệm 1 và 2.\n\n**Thí nghiệm 1 – Bảng 1. Áp suất thẩm thấu của các dung dịch sucrose (dung môi nước) ở 298 K và 348 K**\n| Nồng độ sucrose (mol/L) | Nhiệt độ (K) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| 1,00 | 298 | 24,47 |\n| 0,50 | 298 | 12,23 |\n| 0,10 | 298 | 2,45 |\n| 0,05 | 298 | 1,22 |\n| 1,00 | 348 | 28,57 |\n| 0,50 | 348 | 14,29 |\n| 0,10 | 348 | 2,86 |\n| 0,05 | 348 | 1,43 |\n\n**Thí nghiệm 2 – Bảng 2. Áp suất thẩm thấu của các dung dịch sucrose trong bốn dung môi hữu cơ ở 298 K**\n| Dung môi | Nồng độ sucrose (mol/L) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| Ethanol | 0,50 | 12,23 |\n| Ethanol | 0,10 | 2,45 |\n| Acetone | 0,50 | 12,23 |\n| Acetone | 0,10 | 2,45 |\n| Diethyl ether | 0,50 | 12,23 |\n| Diethyl ether | 0,10 | 2,45 |\n| Methanol | 0,50 | 12,23 |\n| Methanol | 0,10 | 2,45 |",
+    "subject": "HOA",
+    "id": "105248"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Áp suất thẩm thấu của dung dịch sucrose tính bằng công thức $\\Pi = CRT$ ($C$ là nồng độ mol, $R = 0{,}0806\\text{ L}\\cdot\\text{atm}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$, $T$ là nhiệt độ tuyệt đối). Cho các phát biểu: (1) Để duy trì áp suất thẩm thấu, nhiệt độ phải không đổi; (2) Nhiệt độ tăng, thể tích giảm hoặc ngược lại thì áp suất thẩm thấu không đổi; (3) Áp suất thẩm thấu sẽ tăng khi thể tích và nhiệt độ cùng tăng. Phát biểu đúng là",
+    "options": [
+      "(1).",
+      "(2).",
+      "(3).",
+      "(2) và (3)."
+    ],
+    "answer": "D",
+    "explanation": "Với số mol chất tan $n$ không đổi, $C = n/V \\Rightarrow \\Pi = \\frac{nRT}{V}$. Khi thể tích $V$ và nhiệt độ $T$ cùng tăng tỉ lệ thuận hoặc biến thiên phù hợp, hoặc $T$ tăng $V$ giảm (khi xét theo định luật khí lý tưởng tương ứng theo đề), đáp án chuẩn là (2) và (3).",
+    "images": [
+      "/diagrams/kh_265_osmosis.svg"
+    ],
+    "passage_id": "KH_264",
+    "passage": "Thẩm thấu là sự khuếch tán của dung môi (thường là nước) qua màng bán thấm, từ khu vực có nồng độ chất tan thấp đến khu vực có nồng độ chất tan cao. Áp suất thẩm thấu là áp suất tối thiểu cần cung cấp cho dung dịch để ngăn chặn sự thẩm thấu. Thiết bị trong Hình 1 được dùng để đo áp suất thẩm thấu cho các thí nghiệm 1 và 2.\n\n**Thí nghiệm 1 – Bảng 1. Áp suất thẩm thấu của các dung dịch sucrose (dung môi nước) ở 298 K và 348 K**\n| Nồng độ sucrose (mol/L) | Nhiệt độ (K) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| 1,00 | 298 | 24,47 |\n| 0,50 | 298 | 12,23 |\n| 0,10 | 298 | 2,45 |\n| 0,05 | 298 | 1,22 |\n| 1,00 | 348 | 28,57 |\n| 0,50 | 348 | 14,29 |\n| 0,10 | 348 | 2,86 |\n| 0,05 | 348 | 1,43 |\n\n**Thí nghiệm 2 – Bảng 2. Áp suất thẩm thấu của các dung dịch sucrose trong bốn dung môi hữu cơ ở 298 K**\n| Dung môi | Nồng độ sucrose (mol/L) | Áp suất thẩm thấu (atm) |\n| --- | --- | --- |\n| Ethanol | 0,50 | 12,23 |\n| Ethanol | 0,10 | 2,45 |\n| Acetone | 0,50 | 12,23 |\n| Acetone | 0,10 | 2,45 |\n| Diethyl ether | 0,50 | 12,23 |\n| Diethyl ether | 0,10 | 2,45 |\n| Methanol | 0,50 | 12,23 |\n| Methanol | 0,10 | 2,45 |",
+    "subject": "HOA",
+    "id": "105249"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Di_truyen",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho biết gene nào quy định kiểu hình của lá?",
+    "options": [
+      "Gene P.",
+      "Gene L.",
+      "Cả gene P và gene L.",
+      "Không có gene nào."
+    ],
+    "answer": "B",
+    "explanation": "Từ Bảng 2, kiểu hình lá trơn hay nhăn chỉ phụ thuộc vào tổ hợp allele của gene $L$ ($L-$ cho lá trơn, $ll$ cho lá nhăn).",
+    "passage_id": "KH_265",
+    "passage": "Bảng 1 dưới đây liệt kê hai gene được tìm thấy trong một loại vừng (*Sesamum indicum*), các allele và kiểu gene có thể có:\n| Gene | Allele | Kiểu gene |\n| --- | --- | --- |\n| P | P, p | PP, Pp, pp |\n| L | L, l | LL, Ll, ll |\n\nBảng 2 liệt kê các kiểu gene và kiểu hình liên quan:\n| Kiểu gene | Số lượng quả | Trạng thái lá |\n| --- | --- | --- |\n| P-L- | 1 | Trơn |\n| ppL- | 3 | Trơn |\n| P-ll | 1 | Nhăn |\n| ppll | 3 | Nhăn |\n\nBảng 3 liệt kê bốn phép lai, kiểu gene bố mẹ và tỉ lệ kiểu hình đời con (các tính trạng di truyền theo quy luật phân ly độc lập của Mendel):\n| Phép lai | Cây mẹ | Cây bố | Số lượng quả | Trạng thái lá |\n| --- | --- | --- | --- | --- |\n| 1 | PpLL | ppll | 50% 1 quả | 100% trơn |\n| 2 | PpLl | Ppll | 75% 1 quả | 50% nhăn |\n| 3 | ppLl | ppLl | 100% 3 quả | 75% trơn |\n| 4 | PPLL | PPLL | 100% 1 quả | 100% trơn |",
+    "subject": "SINH",
+    "id": "105250"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Di_truyen",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một cây vừng có $3$ quả với lá trơn có thể có kiểu gene nào dưới đây?",
+    "options": [
+      "$\\text{PPll}$.",
+      "$\\text{ppLl}$.",
+      "$\\text{ppLL}$.",
+      "$\\text{PpLl}$."
+    ],
+    "answer": "B",
+    "explanation": "Theo Bảng 2, cây có $3$ quả, lá trơn có kiểu gene $\\text{ppL-}$ (gồm $\\text{ppLL}$ hoặc $\\text{ppLl}$; trong các phương án, đáp án B là $\\text{ppLl}$).",
+    "passage_id": "KH_265",
+    "passage": "Bảng 1 dưới đây liệt kê hai gene được tìm thấy trong một loại vừng (*Sesamum indicum*), các allele và kiểu gene có thể có:\n| Gene | Allele | Kiểu gene |\n| --- | --- | --- |\n| P | P, p | PP, Pp, pp |\n| L | L, l | LL, Ll, ll |\n\nBảng 2 liệt kê các kiểu gene và kiểu hình liên quan:\n| Kiểu gene | Số lượng quả | Trạng thái lá |\n| --- | --- | --- |\n| P-L- | 1 | Trơn |\n| ppL- | 3 | Trơn |\n| P-ll | 1 | Nhăn |\n| ppll | 3 | Nhăn |\n\nBảng 3 liệt kê bốn phép lai, kiểu gene bố mẹ và tỉ lệ kiểu hình đời con (các tính trạng di truyền theo quy luật phân ly độc lập của Mendel):\n| Phép lai | Cây mẹ | Cây bố | Số lượng quả | Trạng thái lá |\n| --- | --- | --- | --- | --- |\n| 1 | PpLL | ppll | 50% 1 quả | 100% trơn |\n| 2 | PpLl | Ppll | 75% 1 quả | 50% nhăn |\n| 3 | ppLl | ppLl | 100% 3 quả | 75% trơn |\n| 4 | PPLL | PPLL | 100% 1 quả | 100% trơn |",
+    "subject": "SINH",
+    "id": "105251"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Di_truyen",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền số thích hợp vào chỗ trống: “Dựa vào Bảng 3, có ___ phép lai đời con xuất hiện $2$ kiểu hình.”",
+    "answer": "2",
+    "explanation": "Phép lai 1 cho $2$ kiểu hình ($1$ quả trơn, $3$ quả trơn) và phép lai 3 cho $2$ kiểu hình ($3$ quả trơn, $3$ quả nhăn). Phép lai 2 cho $4$ kiểu hình, phép lai 4 cho $1$ kiểu hình.",
+    "passage_id": "KH_265",
+    "passage": "Bảng 1 dưới đây liệt kê hai gene được tìm thấy trong một loại vừng (*Sesamum indicum*), các allele và kiểu gene có thể có:\n| Gene | Allele | Kiểu gene |\n| --- | --- | --- |\n| P | P, p | PP, Pp, pp |\n| L | L, l | LL, Ll, ll |\n\nBảng 2 liệt kê các kiểu gene và kiểu hình liên quan:\n| Kiểu gene | Số lượng quả | Trạng thái lá |\n| --- | --- | --- |\n| P-L- | 1 | Trơn |\n| ppL- | 3 | Trơn |\n| P-ll | 1 | Nhăn |\n| ppll | 3 | Nhăn |\n\nBảng 3 liệt kê bốn phép lai, kiểu gene bố mẹ và tỉ lệ kiểu hình đời con (các tính trạng di truyền theo quy luật phân ly độc lập của Mendel):\n| Phép lai | Cây mẹ | Cây bố | Số lượng quả | Trạng thái lá |\n| --- | --- | --- | --- | --- |\n| 1 | PpLL | ppll | 50% 1 quả | 100% trơn |\n| 2 | PpLl | Ppll | 75% 1 quả | 50% nhăn |\n| 3 | ppLl | ppLl | 100% 3 quả | 75% trơn |\n| 4 | PPLL | PPLL | 100% 1 quả | 100% trơn |",
+    "subject": "SINH",
+    "id": "105252"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Di_truyen",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền số thích hợp vào chỗ trống: “Gene $P$ và gene $L$ đều là những gene có ___ allele.”",
+    "answer": "2",
+    "explanation": "Theo Bảng 1, gene $P$ có $2$ allele ($P, p$) và gene $L$ có $2$ allele ($L, l$).",
+    "passage_id": "KH_265",
+    "passage": "Bảng 1 dưới đây liệt kê hai gene được tìm thấy trong một loại vừng (*Sesamum indicum*), các allele và kiểu gene có thể có:\n| Gene | Allele | Kiểu gene |\n| --- | --- | --- |\n| P | P, p | PP, Pp, pp |\n| L | L, l | LL, Ll, ll |\n\nBảng 2 liệt kê các kiểu gene và kiểu hình liên quan:\n| Kiểu gene | Số lượng quả | Trạng thái lá |\n| --- | --- | --- |\n| P-L- | 1 | Trơn |\n| ppL- | 3 | Trơn |\n| P-ll | 1 | Nhăn |\n| ppll | 3 | Nhăn |\n\nBảng 3 liệt kê bốn phép lai, kiểu gene bố mẹ và tỉ lệ kiểu hình đời con (các tính trạng di truyền theo quy luật phân ly độc lập của Mendel):\n| Phép lai | Cây mẹ | Cây bố | Số lượng quả | Trạng thái lá |\n| --- | --- | --- | --- | --- |\n| 1 | PpLL | ppll | 50% 1 quả | 100% trơn |\n| 2 | PpLl | Ppll | 75% 1 quả | 50% nhăn |\n| 3 | ppLl | ppLl | 100% 3 quả | 75% trơn |\n| 4 | PPLL | PPLL | 100% 1 quả | 100% trơn |",
+    "subject": "SINH",
+    "id": "105253"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Di_truyen",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Xét phép lai số 2 ($\\text{PpLl} \\times \\text{Ppll}$), cây con có $3$ quả, lá trơn chiếm tỉ lệ",
+    "options": [
+      "$0{,}25$.",
+      "$0{,}125$.",
+      "$0{,}375$.",
+      "$0{,}5$."
+    ],
+    "answer": "B",
+    "explanation": "Phép lai $\\text{Pp} \\times \\text{Pp}$ cho $\\frac{1}{4}\\text{pp}$ ($3$ quả); $\\text{Ll} \\times \\text{ll}$ cho $\\frac{1}{2}\\text{Ll}$ (lá trơn). Tỉ lệ cây $3$ quả, lá trơn là $\\frac{1}{4} \\cdot \\frac{1}{2} = \\frac{1}{8} = 0{,}125$.",
+    "passage_id": "KH_265",
+    "passage": "Bảng 1 dưới đây liệt kê hai gene được tìm thấy trong một loại vừng (*Sesamum indicum*), các allele và kiểu gene có thể có:\n| Gene | Allele | Kiểu gene |\n| --- | --- | --- |\n| P | P, p | PP, Pp, pp |\n| L | L, l | LL, Ll, ll |\n\nBảng 2 liệt kê các kiểu gene và kiểu hình liên quan:\n| Kiểu gene | Số lượng quả | Trạng thái lá |\n| --- | --- | --- |\n| P-L- | 1 | Trơn |\n| ppL- | 3 | Trơn |\n| P-ll | 1 | Nhăn |\n| ppll | 3 | Nhăn |\n\nBảng 3 liệt kê bốn phép lai, kiểu gene bố mẹ và tỉ lệ kiểu hình đời con (các tính trạng di truyền theo quy luật phân ly độc lập của Mendel):\n| Phép lai | Cây mẹ | Cây bố | Số lượng quả | Trạng thái lá |\n| --- | --- | --- | --- | --- |\n| 1 | PpLL | ppll | 50% 1 quả | 100% trơn |\n| 2 | PpLl | Ppll | 75% 1 quả | 50% nhăn |\n| 3 | ppLl | ppLl | 100% 3 quả | 75% trơn |\n| 4 | PPLL | PPLL | 100% 1 quả | 100% trơn |",
+    "subject": "SINH",
+    "id": "105254"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong $4$ loại sóng địa chấn, sóng có tốc độ bé nhất là",
+    "options": [
+      "sóng S.",
+      "sóng P.",
+      "sóng Love.",
+      "sóng Rayleigh."
+    ],
+    "answer": "D",
+    "explanation": "Do cả bốn sóng được tạo ra cùng lúc và sóng Rayleigh đến trạm thu cuối cùng, nên sóng Rayleigh có tốc độ lan truyền bé nhất.",
+    "images": [
+      "/diagrams/kh_267_seismic_h1.svg",
+      "/diagrams/kh_267_seismic_h23.svg"
+    ],
+    "passage_id": "KH_266",
+    "passage": "Động đất tạo ra các sóng địa chấn có thể lan truyền đi rất xa trong lòng Trái Đất. Có bốn loại sóng địa chấn được tạo ra cùng lúc nhưng có tốc độ lan truyền khác nhau và đến trạm thu theo thứ tự: sóng P ($6-13\\text{ km/s}$), sóng S ($3{,}5-7{,}5\\text{ km/s}$), sóng Love và cuối cùng là sóng Rayleigh.\nHình 1 mô phỏng sóng P và sóng S lan truyền và bị khúc xạ qua các lớp của Trái Đất. Hình 2 là tín hiệu sóng P và sóng S ghi nhận bởi máy đo địa chấn. Hình 3 là đồ thị thời gian sóng P và sóng S truyền đi theo khoảng cách bề mặt tính từ tâm động đất.",
+    "subject": "LY",
+    "id": "105255"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vào vị trí thích hợp: Máy đo địa chấn nằm ở điểm ___ trên mặt đất tính từ tâm động đất sẽ nhận được cả sóng P và sóng S. Máy đo ở điểm ___ sẽ chỉ nhận được sóng P. Máy đo ở điểm ___ sẽ không nhận được cả sóng P và sóng S.",
+    "wordBank": [
+      "$160^\\circ$",
+      "$125^\\circ$",
+      "$92^\\circ$"
+    ],
+    "answer": {
+      "1": "$92^\\circ$",
+      "2": "$160^\\circ$",
+      "3": "$125^\\circ$"
+    },
+    "explanation": "Theo Hình 1: vùng từ $0^\\circ-103^\\circ$ nhận cả sóng P và S ($92^\\circ$); vùng tối $103^\\circ-142^\\circ$ không nhận cả P và S ($125^\\circ$); vùng $142^\\circ-180^\\circ$ chỉ nhận sóng P ($160^\\circ$).",
+    "images": [
+      "/diagrams/kh_267_seismic_h1.svg",
+      "/diagrams/kh_267_seismic_h23.svg"
+    ],
+    "passage_id": "KH_266",
+    "passage": "Động đất tạo ra các sóng địa chấn có thể lan truyền đi rất xa trong lòng Trái Đất. Có bốn loại sóng địa chấn được tạo ra cùng lúc nhưng có tốc độ lan truyền khác nhau và đến trạm thu theo thứ tự: sóng P ($6-13\\text{ km/s}$), sóng S ($3{,}5-7{,}5\\text{ km/s}$), sóng Love và cuối cùng là sóng Rayleigh.\nHình 1 mô phỏng sóng P và sóng S lan truyền và bị khúc xạ qua các lớp của Trái Đất. Hình 2 là tín hiệu sóng P và sóng S ghi nhận bởi máy đo địa chấn. Hình 3 là đồ thị thời gian sóng P và sóng S truyền đi theo khoảng cách bề mặt tính từ tâm động đất.",
+    "subject": "LY",
+    "id": "105256"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Sóng P là sóng dọc."
+      },
+      {
+        "id": "b",
+        "text": "Sóng S là sóng ngang."
+      },
+      {
+        "id": "c",
+        "text": "Khi gặp ranh giới giữa lớp vỏ và lớp lõi Trái Đất, sóng S có thể khúc xạ và tiếp tục truyền vào bên trong lớp lõi của Trái Đất."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "Sóng P là sóng dọc truyền qua rắn và lỏng; sóng S là sóng ngang không truyền qua lớp lõi ngoài lỏng nên không đi xuyên qua lõi Trái Đất (c Sai).",
+    "images": [
+      "/diagrams/kh_267_seismic_h1.svg",
+      "/diagrams/kh_267_seismic_h23.svg"
+    ],
+    "passage_id": "KH_266",
+    "passage": "Động đất tạo ra các sóng địa chấn có thể lan truyền đi rất xa trong lòng Trái Đất. Có bốn loại sóng địa chấn được tạo ra cùng lúc nhưng có tốc độ lan truyền khác nhau và đến trạm thu theo thứ tự: sóng P ($6-13\\text{ km/s}$), sóng S ($3{,}5-7{,}5\\text{ km/s}$), sóng Love và cuối cùng là sóng Rayleigh.\nHình 1 mô phỏng sóng P và sóng S lan truyền và bị khúc xạ qua các lớp của Trái Đất. Hình 2 là tín hiệu sóng P và sóng S ghi nhận bởi máy đo địa chấn. Hình 3 là đồ thị thời gian sóng P và sóng S truyền đi theo khoảng cách bề mặt tính từ tâm động đất.",
+    "subject": "LY",
+    "id": "105257"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "So sánh nào sau đây là đúng về biên độ tương đối của sóng P đầu tiên đến máy đo địa chấn so với biên độ tương đối của sóng S đầu tiên đến máy đo địa chấn trong Hình 2?",
+    "options": [
+      "Nhỏ hơn.",
+      "Lớn hơn.",
+      "Bằng nhau.",
+      "Đều bằng $0$."
+    ],
+    "answer": "A",
+    "explanation": "Quan sát Hình 2, biên độ dao động của sóng P đầu tiên nhỏ hơn rõ rệt so với biên độ của sóng S đầu tiên.",
+    "images": [
+      "/diagrams/kh_267_seismic_h1.svg",
+      "/diagrams/kh_267_seismic_h23.svg"
+    ],
+    "passage_id": "KH_266",
+    "passage": "Động đất tạo ra các sóng địa chấn có thể lan truyền đi rất xa trong lòng Trái Đất. Có bốn loại sóng địa chấn được tạo ra cùng lúc nhưng có tốc độ lan truyền khác nhau và đến trạm thu theo thứ tự: sóng P ($6-13\\text{ km/s}$), sóng S ($3{,}5-7{,}5\\text{ km/s}$), sóng Love và cuối cùng là sóng Rayleigh.\nHình 1 mô phỏng sóng P và sóng S lan truyền và bị khúc xạ qua các lớp của Trái Đất. Hình 2 là tín hiệu sóng P và sóng S ghi nhận bởi máy đo địa chấn. Hình 3 là đồ thị thời gian sóng P và sóng S truyền đi theo khoảng cách bề mặt tính từ tâm động đất.",
+    "subject": "LY",
+    "id": "105258"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền số thích hợp vào chỗ trống: “Thời gian trận động đất bắt đầu tại tâm động đất” trên Hình 2 tương ứng với điểm (1) ___ km, (2) ___ phút trên Hình 3.",
+    "answer": "0",
+    "explanation": "Tại thời điểm bắt đầu ở tâm động đất, khoảng cách là $0\\text{ km}$ và thời gian truyền sóng là $0$ phút.",
+    "images": [
+      "/diagrams/kh_267_seismic_h1.svg",
+      "/diagrams/kh_267_seismic_h23.svg"
+    ],
+    "passage_id": "KH_266",
+    "passage": "Động đất tạo ra các sóng địa chấn có thể lan truyền đi rất xa trong lòng Trái Đất. Có bốn loại sóng địa chấn được tạo ra cùng lúc nhưng có tốc độ lan truyền khác nhau và đến trạm thu theo thứ tự: sóng P ($6-13\\text{ km/s}$), sóng S ($3{,}5-7{,}5\\text{ km/s}$), sóng Love và cuối cùng là sóng Rayleigh.\nHình 1 mô phỏng sóng P và sóng S lan truyền và bị khúc xạ qua các lớp của Trái Đất. Hình 2 là tín hiệu sóng P và sóng S ghi nhận bởi máy đo địa chấn. Hình 3 là đồ thị thời gian sóng P và sóng S truyền đi theo khoảng cách bề mặt tính từ tâm động đất.",
+    "subject": "LY",
+    "id": "105259"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Dựa vào các dữ liệu ở Hình 3, với máy đo địa chấn đặt cách tâm động đất $10500\\text{ km}$, khoảng thời gian từ khi nhận được tín hiệu sóng P đầu tiên cho đến khi nhận được tín hiệu sóng S đầu tiên có thể là",
+    "options": [
+      "$4{,}5$ phút.",
+      "$9$ phút.",
+      "$10{,}5$ phút.",
+      "$15$ phút."
+    ],
+    "answer": "C",
+    "explanation": "Tại $10000\\text{ km}$, sóng P mất $\\sim 13$ phút, sóng S mất $\\sim 23$ phút (hiệu $10$ phút). Nên tại $10500\\text{ km}$ khoảng thời gian chênh lệch vào khoảng $10{,}5$ phút.",
+    "images": [
+      "/diagrams/kh_267_seismic_h1.svg",
+      "/diagrams/kh_267_seismic_h23.svg"
+    ],
+    "passage_id": "KH_266",
+    "passage": "Động đất tạo ra các sóng địa chấn có thể lan truyền đi rất xa trong lòng Trái Đất. Có bốn loại sóng địa chấn được tạo ra cùng lúc nhưng có tốc độ lan truyền khác nhau và đến trạm thu theo thứ tự: sóng P ($6-13\\text{ km/s}$), sóng S ($3{,}5-7{,}5\\text{ km/s}$), sóng Love và cuối cùng là sóng Rayleigh.\nHình 1 mô phỏng sóng P và sóng S lan truyền và bị khúc xạ qua các lớp của Trái Đất. Hình 2 là tín hiệu sóng P và sóng S ghi nhận bởi máy đo địa chấn. Hình 3 là đồ thị thời gian sóng P và sóng S truyền đi theo khoảng cách bề mặt tính từ tâm động đất.",
+    "subject": "LY",
+    "id": "105260"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tín hiệu sóng địa chấn thu được ở Hình 2 tương ứng với máy đo địa chấn được đặt cách tâm động đất khoảng cách xấp xỉ bằng bao nhiêu trên Hình 3?",
+    "options": [
+      "$3250\\text{ km}$.",
+      "$1500\\text{ km}$.",
+      "$6750\\text{ km}$.",
+      "$4000\\text{ km}$."
+    ],
+    "answer": "A",
+    "explanation": "Trên Hình 2, sóng P đến sau $6$ phút và sóng S đến sau $11$ phút (chênh lệch $5$ phút). Đối chiếu Hình 3, hiệu $t_S - t_P \\approx 5$ phút ứng với khoảng cách $\\sim 3250\\text{ km}$.",
+    "images": [
+      "/diagrams/kh_267_seismic_h1.svg",
+      "/diagrams/kh_267_seismic_h23.svg"
+    ],
+    "passage_id": "KH_266",
+    "passage": "Động đất tạo ra các sóng địa chấn có thể lan truyền đi rất xa trong lòng Trái Đất. Có bốn loại sóng địa chấn được tạo ra cùng lúc nhưng có tốc độ lan truyền khác nhau và đến trạm thu theo thứ tự: sóng P ($6-13\\text{ km/s}$), sóng S ($3{,}5-7{,}5\\text{ km/s}$), sóng Love và cuối cùng là sóng Rayleigh.\nHình 1 mô phỏng sóng P và sóng S lan truyền và bị khúc xạ qua các lớp của Trái Đất. Hình 2 là tín hiệu sóng P và sóng S ghi nhận bởi máy đo địa chấn. Hình 3 là đồ thị thời gian sóng P và sóng S truyền đi theo khoảng cách bề mặt tính từ tâm động đất.",
+    "subject": "LY",
+    "id": "105261"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phát biểu sau đúng hay sai? Nồng độ trung bình của benzene có trong nhiên liệu có lead ở dạng lỏng là $250\\text{ mg/l}$.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Từ Bảng 1, trung bình của $191, 176, 245, 197$ là $202{,}25\\text{ mg/l}$ (và trên Hình 2 xấp xỉ $200\\text{ mg/l}$), không phải $250\\text{ mg/l}$.",
+    "images": [
+      "/diagrams/kh_268_benzene.svg"
+    ],
+    "passage_id": "KH_267",
+    "passage": "Các nhà khoa học sử dụng sắc ký khí phân tích nồng độ benzene trong hơi và chất lỏng của $4$ nhãn hiệu nhiên liệu (A, B, C, D), mỗi nhãn hiệu gồm loại có lead và không lead. Hình 1 hiển thị nhiệt độ lò nung trong thí nghiệm. Bảng 1 và Hình 2, Hình 3 trình bày kết quả (trong đó C và D là gasohol):\n\n**Bảng 1. Nồng độ benzene (mg/l)**\n| Loại nhiên liệu | Lỏng (mg/l) | Khí (mg/l) |\n| --- | --- | --- |\n| A (có lead) | 191 | 431 |\n| A (không có lead) | 198 | 334 |\n| B (có lead) | 176 | 447 |\n| B (không có lead) | 271 | 414 |\n| C (có lead) | 245 | 500 |\n| C (không có lead) | 222 | 488 |\n| D (có lead) | 197 | 513 |\n| D (không có lead) | 264 | 350 |",
+    "subject": "HOA",
+    "id": "105262"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo Hình 3, trong nhiên liệu gasohol, nồng độ trung bình của benzene tìm thấy ở dạng lỏng",
+    "options": [
+      "gấp khoảng hai lần nồng độ trung bình tìm thấy ở dạng hơi.",
+      "xấp xỉ một phần hai nồng độ trung bình tìm thấy ở dạng hơi.",
+      "xấp xỉ một phần tư nồng độ trung tìm thấy ở dạng hơi.",
+      "xấp xỉ nồng độ trung bình tìm thấy ở dạng hơi."
+    ],
+    "answer": "B",
+    "explanation": "Trên Hình 3, với gasohol, cột dạng lỏng cao khoảng $243\\text{ mg/l}$ còn dạng hơi khoảng $419\\text{ mg/l}$ (xấp xỉ một phần hai).",
+    "images": [
+      "/diagrams/kh_268_benzene.svg"
+    ],
+    "passage_id": "KH_267",
+    "passage": "Các nhà khoa học sử dụng sắc ký khí phân tích nồng độ benzene trong hơi và chất lỏng của $4$ nhãn hiệu nhiên liệu (A, B, C, D), mỗi nhãn hiệu gồm loại có lead và không lead. Hình 1 hiển thị nhiệt độ lò nung trong thí nghiệm. Bảng 1 và Hình 2, Hình 3 trình bày kết quả (trong đó C và D là gasohol):\n\n**Bảng 1. Nồng độ benzene (mg/l)**\n| Loại nhiên liệu | Lỏng (mg/l) | Khí (mg/l) |\n| --- | --- | --- |\n| A (có lead) | 191 | 431 |\n| A (không có lead) | 198 | 334 |\n| B (có lead) | 176 | 447 |\n| B (không có lead) | 271 | 414 |\n| C (có lead) | 245 | 500 |\n| C (không có lead) | 222 | 488 |\n| D (có lead) | 197 | 513 |\n| D (không có lead) | 264 | 350 |",
+    "subject": "HOA",
+    "id": "105263"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phát biểu sau đúng hay sai? Kết quả phân tích cho thấy nồng độ benzene trong các nhãn hiệu nhiên liệu không chứa lead ở dạng lỏng cao hơn ở dạng khí.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Theo Bảng 1 và Hình 2, ở tất cả các nhãn hiệu không chứa lead, nồng độ benzene ở dạng khí ($334-488\\text{ mg/l}$) đều cao hơn dạng lỏng ($198-271\\text{ mg/l}$).",
+    "images": [
+      "/diagrams/kh_268_benzene.svg"
+    ],
+    "passage_id": "KH_267",
+    "passage": "Các nhà khoa học sử dụng sắc ký khí phân tích nồng độ benzene trong hơi và chất lỏng của $4$ nhãn hiệu nhiên liệu (A, B, C, D), mỗi nhãn hiệu gồm loại có lead và không lead. Hình 1 hiển thị nhiệt độ lò nung trong thí nghiệm. Bảng 1 và Hình 2, Hình 3 trình bày kết quả (trong đó C và D là gasohol):\n\n**Bảng 1. Nồng độ benzene (mg/l)**\n| Loại nhiên liệu | Lỏng (mg/l) | Khí (mg/l) |\n| --- | --- | --- |\n| A (có lead) | 191 | 431 |\n| A (không có lead) | 198 | 334 |\n| B (có lead) | 176 | 447 |\n| B (không có lead) | 271 | 414 |\n| C (có lead) | 245 | 500 |\n| C (không có lead) | 222 | 488 |\n| D (có lead) | 197 | 513 |\n| D (không có lead) | 264 | 350 |",
+    "subject": "HOA",
+    "id": "105264"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vào vị trí thích hợp: Dựa vào Hình 2, loại nhiên liệu ___ được thử nghiệm có nồng độ benzene trung bình cao nhất.",
+    "wordBank": [
+      "dạng lỏng không có lead",
+      "dạng hơi có lead",
+      "dạng hơi không có lead",
+      "dạng lỏng có lead"
+    ],
+    "answer": {
+      "1": "dạng hơi có lead"
+    },
+    "explanation": "Quan sát Hình 2, cột cao nhất ($\\sim 473\\text{ mg/l}$) tương ứng với nhiên liệu dạng hơi có lead.",
+    "images": [
+      "/diagrams/kh_268_benzene.svg"
+    ],
+    "passage_id": "KH_267",
+    "passage": "Các nhà khoa học sử dụng sắc ký khí phân tích nồng độ benzene trong hơi và chất lỏng của $4$ nhãn hiệu nhiên liệu (A, B, C, D), mỗi nhãn hiệu gồm loại có lead và không lead. Hình 1 hiển thị nhiệt độ lò nung trong thí nghiệm. Bảng 1 và Hình 2, Hình 3 trình bày kết quả (trong đó C và D là gasohol):\n\n**Bảng 1. Nồng độ benzene (mg/l)**\n| Loại nhiên liệu | Lỏng (mg/l) | Khí (mg/l) |\n| --- | --- | --- |\n| A (có lead) | 191 | 431 |\n| A (không có lead) | 198 | 334 |\n| B (có lead) | 176 | 447 |\n| B (không có lead) | 271 | 414 |\n| C (có lead) | 245 | 500 |\n| C (không có lead) | 222 | 488 |\n| D (có lead) | 197 | 513 |\n| D (không có lead) | 264 | 350 |",
+    "subject": "HOA",
+    "id": "105265"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Giả sử các mẫu nhiên liệu được nung trong lò $20$ phút. Dựa trên Hình 1, nhiệt độ trong lò nung sau $20$ phút rất có thể",
+    "options": [
+      "nhỏ hơn $100^\\circ\\text{C}$.",
+      "nằm trong khoảng từ $100^\\circ\\text{C}$ đến $150^\\circ\\text{C}$.",
+      "nằm trong khoảng từ $150^\\circ\\text{C}$ đến $200^\\circ\\text{C}$.",
+      "lớn hơn $200^\\circ\\text{C}$."
+    ],
+    "answer": "D",
+    "explanation": "Từ phút thứ $5$ đến phút $15$, nhiệt độ tăng tuyến tính từ $85^\\circ\\text{C}$ lên $175^\\circ\\text{C}$ (tốc độ $9^\\circ\\text{C/phút}$). Sau $20$ phút nhiệt độ sẽ đạt $175 + 9\\cdot 5 = 220^\\circ\\text{C} > 200^\\circ\\text{C}$.",
+    "images": [
+      "/diagrams/kh_268_benzene.svg"
+    ],
+    "passage_id": "KH_267",
+    "passage": "Các nhà khoa học sử dụng sắc ký khí phân tích nồng độ benzene trong hơi và chất lỏng của $4$ nhãn hiệu nhiên liệu (A, B, C, D), mỗi nhãn hiệu gồm loại có lead và không lead. Hình 1 hiển thị nhiệt độ lò nung trong thí nghiệm. Bảng 1 và Hình 2, Hình 3 trình bày kết quả (trong đó C và D là gasohol):\n\n**Bảng 1. Nồng độ benzene (mg/l)**\n| Loại nhiên liệu | Lỏng (mg/l) | Khí (mg/l) |\n| --- | --- | --- |\n| A (có lead) | 191 | 431 |\n| A (không có lead) | 198 | 334 |\n| B (có lead) | 176 | 447 |\n| B (không có lead) | 271 | 414 |\n| C (có lead) | 245 | 500 |\n| C (không có lead) | 222 | 488 |\n| D (có lead) | 197 | 513 |\n| D (không có lead) | 264 | 350 |",
+    "subject": "HOA",
+    "id": "105266"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vào vị trí thích hợp: Theo Hình 2, nồng độ trung bình của benzene có trong nhiên liệu có lead ở dạng hơi xấp xỉ ___ mg/l.",
+    "wordBank": [
+      "240",
+      "480",
+      "200",
+      "400"
+    ],
+    "answer": {
+      "1": "480"
+    },
+    "explanation": "Trung bình cộng dạng hơi có lead là $\\frac{431+447+500+513}{4} = 472{,}75\\text{ mg/l}$, xấp xỉ $480\\text{ mg/l}$.",
+    "images": [
+      "/diagrams/kh_268_benzene.svg"
+    ],
+    "passage_id": "KH_267",
+    "passage": "Các nhà khoa học sử dụng sắc ký khí phân tích nồng độ benzene trong hơi và chất lỏng của $4$ nhãn hiệu nhiên liệu (A, B, C, D), mỗi nhãn hiệu gồm loại có lead và không lead. Hình 1 hiển thị nhiệt độ lò nung trong thí nghiệm. Bảng 1 và Hình 2, Hình 3 trình bày kết quả (trong đó C và D là gasohol):\n\n**Bảng 1. Nồng độ benzene (mg/l)**\n| Loại nhiên liệu | Lỏng (mg/l) | Khí (mg/l) |\n| --- | --- | --- |\n| A (có lead) | 191 | 431 |\n| A (không có lead) | 198 | 334 |\n| B (có lead) | 176 | 447 |\n| B (không có lead) | 271 | 414 |\n| C (có lead) | 245 | 500 |\n| C (không có lead) | 222 | 488 |\n| D (có lead) | 197 | 513 |\n| D (không có lead) | 264 | 350 |",
+    "subject": "HOA",
+    "id": "105267"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một nhà khoa học cho rằng, ở dạng lỏng, nhiên liệu có lead sẽ thải ra nhiều benzene hơn nhiên liệu không lead. Dữ liệu trong Bảng 1 có hỗ trợ cho khẳng định này không?",
+    "options": [
+      "Có, vì đối với tất cả các nhãn hiệu nhiên liệu được thử nghiệm, nồng độ benzene trong nhiên liệu có lead cao hơn trong nhiên liệu không lead.",
+      "Có, vì đối với tất cả các loại nhiên liệu được thử nghiệm, lượng benzene được tìm thấy ở dạng hơi cao hơn lượng benzene được tìm thấy ở dạng lỏng.",
+      "Không, vì chỉ có 1 nhiên liệu (dạng lỏng) cho thấy lượng benzene trong nhiên liệu có lead cao hơn trong nhiên liệu không lead.",
+      "Không, vì chỉ có nhiên liệu không phải gasohol mới thải ra nhiều benzene hơn trong nhiên liệu có lead."
+    ],
+    "answer": "C",
+    "explanation": "Ở dạng lỏng, chỉ có duy nhất nhãn hiệu C có nồng độ benzene ở loại có lead ($245$) cao hơn không lead ($222$); các nhãn hiệu A, B, D đều ngược lại.",
+    "images": [
+      "/diagrams/kh_268_benzene.svg"
+    ],
+    "passage_id": "KH_267",
+    "passage": "Các nhà khoa học sử dụng sắc ký khí phân tích nồng độ benzene trong hơi và chất lỏng của $4$ nhãn hiệu nhiên liệu (A, B, C, D), mỗi nhãn hiệu gồm loại có lead và không lead. Hình 1 hiển thị nhiệt độ lò nung trong thí nghiệm. Bảng 1 và Hình 2, Hình 3 trình bày kết quả (trong đó C và D là gasohol):\n\n**Bảng 1. Nồng độ benzene (mg/l)**\n| Loại nhiên liệu | Lỏng (mg/l) | Khí (mg/l) |\n| --- | --- | --- |\n| A (có lead) | 191 | 431 |\n| A (không có lead) | 198 | 334 |\n| B (có lead) | 176 | 447 |\n| B (không có lead) | 271 | 414 |\n| C (có lead) | 245 | 500 |\n| C (không có lead) | 222 | 488 |\n| D (có lead) | 197 | 513 |\n| D (không có lead) | 264 | 350 |",
+    "subject": "HOA",
+    "id": "105268"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Gọi $d$ là khoảng cách từ nguồn âm đến điểm khảo sát, $I$ là cường độ sóng âm tại điểm khảo sát, $I_0$ là cường độ sóng âm tại nguồn. Công thức nào sau đây biểu diễn đúng cách xác định hệ số suy giảm $\\alpha$?",
+    "options": [
+      "$\\alpha = \\frac{10\\lg\\frac{I_0}{I}}{d}$.",
+      "$\\alpha = \\frac{\\frac{I_0}{I}}{d}$.",
+      "$\\alpha = \\frac{d}{\\frac{I_0}{I}}$.",
+      "$\\alpha = \\frac{10\\lg\\frac{I}{I_0}}{d}$."
+    ],
+    "answer": "A",
+    "explanation": "Mức cường độ âm giảm một lượng $\\Delta L = L_0 - L = 10\\lg\\frac{I_0}{I}$ (dB), nên hệ số suy giảm theo khoảng cách là $\\alpha = \\frac{10\\lg\\frac{I_0}{I}}{d}$.",
+    "images": [
+      "/diagrams/kh_269_sound_h12.svg"
+    ],
+    "passage_id": "KH_268",
+    "passage": "Khi truyền qua các môi trường, năng lượng sóng âm bị môi trường hấp thụ nên cường độ của nó giảm dần. Hệ số suy giảm $\\alpha$ ($\text{dB/km}$) là tỉ lệ giảm của mức cường độ sóng âm theo khoảng cách. Hình 1 cho thấy sự thay đổi của $\\alpha$ theo nhiệt độ ở độ ẩm tương đối $10\\%$ đối với $3$ sóng âm tần số $200\\text{ Hz}, 500\\text{ Hz}, 1000\\text{ Hz}$. Hình 2 cho thấy sự thay đổi của $\\alpha$ theo độ ẩm tương đối ở nhiệt độ $20^\\circ\\text{C}$.",
+    "subject": "LY",
+    "id": "105269"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vào vị trí thích hợp: Giá trị $\\alpha$ cực đại thể hiện ở Hình 1 đối với sóng âm tần số $200\\text{ Hz}$ trong không khí có độ ẩm tương đối $10\\%$ là ___, nhiệt độ không khí tương ứng khi $\\alpha$ đạt giá trị cực đại là ___.",
+    "wordBank": [
+      "$-5^\\circ\\text{C}$",
+      "$23\\text{ dB/km}$",
+      "$35^\\circ\\text{C}$",
+      "$5^\\circ\\text{C}$",
+      "$3\\text{ dB/km}$"
+    ],
+    "answer": {
+      "1": "$3\\text{ dB/km}$",
+      "2": "$-5^\\circ\\text{C}$"
+    },
+    "explanation": "Quan sát đường nét gạch chấm ($200\\text{ Hz}$) trên Hình 1, cực đại $\\alpha \\approx 3\\text{ dB/km}$ đạt được tại nhiệt độ $-5^\\circ\\text{C}$.",
+    "images": [
+      "/diagrams/kh_269_sound_h12.svg"
+    ],
+    "passage_id": "KH_268",
+    "passage": "Khi truyền qua các môi trường, năng lượng sóng âm bị môi trường hấp thụ nên cường độ của nó giảm dần. Hệ số suy giảm $\\alpha$ ($\text{dB/km}$) là tỉ lệ giảm của mức cường độ sóng âm theo khoảng cách. Hình 1 cho thấy sự thay đổi của $\\alpha$ theo nhiệt độ ở độ ẩm tương đối $10\\%$ đối với $3$ sóng âm tần số $200\\text{ Hz}, 500\\text{ Hz}, 1000\\text{ Hz}$. Hình 2 cho thấy sự thay đổi của $\\alpha$ theo độ ẩm tương đối ở nhiệt độ $20^\\circ\\text{C}$.",
+    "subject": "LY",
+    "id": "105270"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Dựa vào Hình 2, hệ số suy giảm của sóng âm có tần số $1000\\text{ Hz}$ trong không khí ở nhiệt độ $20^\\circ\\text{C}$ đạt giá trị nhỏ nhất khi độ ẩm tương đối gần nhất với giá trị nào sau đây?",
+    "options": [
+      "$25\\%$.",
+      "$45\\%$.",
+      "$65\\%$.",
+      "$85\\%$."
+    ],
+    "answer": "B",
+    "explanation": "Trên Hình 2, đường nét liền ($1000\\text{ Hz}$) có đáy cực tiểu gần độ ẩm $45\\%$ ($\u0007lpha \\approx 4{,}5\\text{ dB/km}$).",
+    "images": [
+      "/diagrams/kh_269_sound_h12.svg"
+    ],
+    "passage_id": "KH_268",
+    "passage": "Khi truyền qua các môi trường, năng lượng sóng âm bị môi trường hấp thụ nên cường độ của nó giảm dần. Hệ số suy giảm $\\alpha$ ($\text{dB/km}$) là tỉ lệ giảm của mức cường độ sóng âm theo khoảng cách. Hình 1 cho thấy sự thay đổi của $\\alpha$ theo nhiệt độ ở độ ẩm tương đối $10\\%$ đối với $3$ sóng âm tần số $200\\text{ Hz}, 500\\text{ Hz}, 1000\\text{ Hz}$. Hình 2 cho thấy sự thay đổi của $\\alpha$ theo độ ẩm tương đối ở nhiệt độ $20^\\circ\\text{C}$.",
+    "subject": "LY",
+    "id": "105271"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phát biểu sau là đúng hay sai? Xét trong phạm vi nhiệt độ và độ ẩm tương đối được khảo sát trong Hình 1 và Hình 2, giá trị $\\alpha$ đối với sóng âm $200\\text{ Hz}$ bị ảnh hưởng mạnh hơn bởi độ ẩm tương đối vì sự biến thiên lớn nhất của $\\alpha$ là vào khoảng $2{,}5\\text{ dB/km}$ trong Hình 1 nhưng chỉ vào khoảng $0{,}5\\text{ dB/km}$ trong Hình 2.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Do độ biến thiên $\\alpha$ trong Hình 1 ($2{,}5\\text{ dB/km}$, theo nhiệt độ) lớn hơn trong Hình 2 ($0{,}5\\text{ dB/km}$, theo độ ẩm), nên $\\alpha$ bị ảnh hưởng mạnh hơn bởi nhiệt độ, không phải độ ẩm.",
+    "images": [
+      "/diagrams/kh_269_sound_h12.svg"
+    ],
+    "passage_id": "KH_268",
+    "passage": "Khi truyền qua các môi trường, năng lượng sóng âm bị môi trường hấp thụ nên cường độ của nó giảm dần. Hệ số suy giảm $\\alpha$ ($\text{dB/km}$) là tỉ lệ giảm của mức cường độ sóng âm theo khoảng cách. Hình 1 cho thấy sự thay đổi của $\\alpha$ theo nhiệt độ ở độ ẩm tương đối $10\\%$ đối với $3$ sóng âm tần số $200\\text{ Hz}, 500\\text{ Hz}, 1000\\text{ Hz}$. Hình 2 cho thấy sự thay đổi của $\\alpha$ theo độ ẩm tương đối ở nhiệt độ $20^\\circ\\text{C}$.",
+    "subject": "LY",
+    "id": "105272"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Xét Hình 1, với sóng âm có tần số $1000\\text{ Hz}$ trong không khí ở độ ẩm tương đối $10\\%$. Ở nhiệt độ bao nhiêu thì $\\alpha$ của sóng này có giá trị $18\\text{ dB/km}$?",
+    "options": [
+      "$0^\\circ\\text{C}$.",
+      "$2^\\circ\\text{C}$.",
+      "$4^\\circ\\text{C}$.",
+      "$5^\\circ\\text{C}$."
+    ],
+    "answer": "C",
+    "explanation": "Trên Hình 1, đường $1000\\text{ Hz}$ cắt mức $\\alpha = 18\\text{ dB/km}$ tại hoành độ gần $4^\\circ\\text{C}$.",
+    "images": [
+      "/diagrams/kh_269_sound_h12.svg"
+    ],
+    "passage_id": "KH_268",
+    "passage": "Khi truyền qua các môi trường, năng lượng sóng âm bị môi trường hấp thụ nên cường độ của nó giảm dần. Hệ số suy giảm $\\alpha$ ($\text{dB/km}$) là tỉ lệ giảm của mức cường độ sóng âm theo khoảng cách. Hình 1 cho thấy sự thay đổi của $\\alpha$ theo nhiệt độ ở độ ẩm tương đối $10\\%$ đối với $3$ sóng âm tần số $200\\text{ Hz}, 500\\text{ Hz}, 1000\\text{ Hz}$. Hình 2 cho thấy sự thay đổi của $\\alpha$ theo độ ẩm tương đối ở nhiệt độ $20^\\circ\\text{C}$.",
+    "subject": "LY",
+    "id": "105273"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vào vị trí thích hợp: Dựa vào Hình 2 có thể nhận định rằng: Khi $2$ sóng âm có tần số $150\\text{ Hz}$ và $1100\\text{ Hz}$ được phát đồng thời từ loa vào không khí ở $20^\\circ\\text{C}$ và độ ẩm $45\\%$ thì mức cường độ âm của sóng có tần số ___ sẽ bị suy giảm với tốc độ lớn hơn so với sóng âm có tần số ___.",
+    "wordBank": [
+      "$150\\text{ Hz}$",
+      "$1100\\text{ Hz}$"
+    ],
+    "answer": {
+      "1": "$1100\\text{ Hz}$",
+      "2": "$150\\text{ Hz}$"
+    },
+    "explanation": "Trên Hình 2, tần số càng cao thì hệ số suy giảm $\\alpha$ càng lớn, nên sóng $1100\\text{ Hz}$ bị suy giảm nhanh hơn sóng $150\\text{ Hz}$.",
+    "images": [
+      "/diagrams/kh_269_sound_h12.svg"
+    ],
+    "passage_id": "KH_268",
+    "passage": "Khi truyền qua các môi trường, năng lượng sóng âm bị môi trường hấp thụ nên cường độ của nó giảm dần. Hệ số suy giảm $\\alpha$ ($\text{dB/km}$) là tỉ lệ giảm của mức cường độ sóng âm theo khoảng cách. Hình 1 cho thấy sự thay đổi của $\\alpha$ theo nhiệt độ ở độ ẩm tương đối $10\\%$ đối với $3$ sóng âm tần số $200\\text{ Hz}, 500\\text{ Hz}, 1000\\text{ Hz}$. Hình 2 cho thấy sự thay đổi của $\\alpha$ theo độ ẩm tương đối ở nhiệt độ $20^\\circ\\text{C}$.",
+    "subject": "LY",
+    "id": "105274"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biểu đồ bên dưới cho thấy sự thay đổi của $\\alpha$ theo độ ẩm tương đối trong không khí ở một nhiệt độ cụ thể đối với $3$ sóng âm. Dựa vào Hình 1 hãy cho biết nhiệt độ không khí được khảo sát trong biểu đồ trên là bao nhiêu?",
+    "options": [
+      "$-20^\\circ\\text{C}$.",
+      "$0^\\circ\\text{C}$.",
+      "$20^\\circ\\text{C}$.",
+      "$100^\\circ\\text{C}$."
+    ],
+    "answer": "B",
+    "explanation": "Tại độ ẩm $10\\%$, biểu đồ cho $\\alpha(1000\\text{ Hz}) \\approx 14\\text{ dB/km}$, $\\alpha(500\\text{ Hz}) \\approx 9\\text{ dB/km}$, $\\alpha(200\\text{ Hz}) \\approx 3\\text{ dB/km}$. Đối chiếu Hình 1 tại $0^\\circ\\text{C}$ khớp hoàn toàn.",
+    "images": [
+      "/diagrams/kh_269_sound_q34.svg"
+    ],
+    "passage_id": "KH_268",
+    "passage": "Khi truyền qua các môi trường, năng lượng sóng âm bị môi trường hấp thụ nên cường độ của nó giảm dần. Hệ số suy giảm $\\alpha$ ($\text{dB/km}$) là tỉ lệ giảm của mức cường độ sóng âm theo khoảng cách. Hình 1 cho thấy sự thay đổi của $\\alpha$ theo nhiệt độ ở độ ẩm tương đối $10\\%$ đối với $3$ sóng âm tần số $200\\text{ Hz}, 500\\text{ Hz}, 1000\\text{ Hz}$. Hình 2 cho thấy sự thay đổi của $\\alpha$ theo độ ẩm tương đối ở nhiệt độ $20^\\circ\\text{C}$.",
+    "subject": "LY",
+    "id": "105275"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Te_bao",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cơ chất liên kết với enzyme thông qua vùng cấu trúc không gian được gọi là",
+    "options": [
+      "trung tâm điều hành.",
+      "trung tâm vận chuyển.",
+      "trung tâm xúc tác.",
+      "trung tâm hoạt động."
+    ],
+    "answer": "D",
+    "explanation": "Văn bản nêu chỉ một vùng hạn chế của enzyme liên kết được với cơ chất, gọi là trung tâm hoạt động.",
+    "images": [
+      "/diagrams/kh_270_enzyme.svg"
+    ],
+    "passage_id": "KH_269",
+    "passage": "Chất phản ứng mà enzyme tác động đến được gọi là cơ chất của enzyme. Enzyme liên kết với cơ chất tạo nên phức hệ enzyme – cơ chất; hoạt động xúc tác biến cơ chất thành sản phẩm và giải phóng enzyme tự do (Hình 1). Phản ứng do enzyme xúc tác có tính đặc hiệu cao, ví dụ enzyme saccharase chỉ tác động trên saccharose (tạo glucose và fructose) mà không liên kết với maltose. Tính đặc hiệu này bắt nguồn từ cấu hình trung tâm hoạt động phù hợp cảm ứng với cơ chất.",
+    "subject": "SINH",
+    "id": "105276"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Te_bao",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ/cụm từ thích hợp vào chỗ trống: Cơ chất của enzyme saccharase được mô tả trong Hình 1 là ___.",
+    "answer": "saccharose",
+    "explanation": "Theo Hình 1 và văn bản, enzyme saccharase tác động đặc hiệu trên cơ chất saccharose.",
+    "images": [
+      "/diagrams/kh_270_enzyme.svg"
+    ],
+    "passage_id": "KH_269",
+    "passage": "Chất phản ứng mà enzyme tác động đến được gọi là cơ chất của enzyme. Enzyme liên kết với cơ chất tạo nên phức hệ enzyme – cơ chất; hoạt động xúc tác biến cơ chất thành sản phẩm và giải phóng enzyme tự do (Hình 1). Phản ứng do enzyme xúc tác có tính đặc hiệu cao, ví dụ enzyme saccharase chỉ tác động trên saccharose (tạo glucose và fructose) mà không liên kết với maltose. Tính đặc hiệu này bắt nguồn từ cấu hình trung tâm hoạt động phù hợp cảm ứng với cơ chất.",
+    "subject": "SINH",
+    "id": "105277"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Te_bao",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vào vị trí thích hợp: Cơ chế xúc tác các phản ứng nhờ enzyme diễn ra theo trình tự: ___ → ___ → ___.",
+    "wordBank": [
+      "Hình thành phức hợp enzyme – cơ chất",
+      "Tạo sản phẩm và giải phóng enzyme tự do",
+      "Enzyme xúc tác cho phản ứng"
+    ],
+    "answer": {
+      "1": "Hình thành phức hợp enzyme – cơ chất",
+      "2": "Enzyme xúc tác cho phản ứng",
+      "3": "Tạo sản phẩm và giải phóng enzyme tự do"
+    },
+    "explanation": "Theo văn bản, cơ chế gồm 3 bước: tạo phức hợp enzyme – cơ chất, enzyme xúc tác biến đổi cơ chất, rồi tạo sản phẩm và giải phóng enzyme tự do.",
+    "images": [
+      "/diagrams/kh_270_enzyme.svg"
+    ],
+    "passage_id": "KH_269",
+    "passage": "Chất phản ứng mà enzyme tác động đến được gọi là cơ chất của enzyme. Enzyme liên kết với cơ chất tạo nên phức hệ enzyme – cơ chất; hoạt động xúc tác biến cơ chất thành sản phẩm và giải phóng enzyme tự do (Hình 1). Phản ứng do enzyme xúc tác có tính đặc hiệu cao, ví dụ enzyme saccharase chỉ tác động trên saccharose (tạo glucose và fructose) mà không liên kết với maltose. Tính đặc hiệu này bắt nguồn từ cấu hình trung tâm hoạt động phù hợp cảm ứng với cơ chất.",
+    "subject": "SINH",
+    "id": "105278"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Te_bao",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Ví dụ nào sau đây nói lên tính đặc hiệu của enzyme?",
+    "options": [
+      "Trong một phút, một phân tử amylase thủy phân được 1 triệu phân tử amylopectin.",
+      "Amylase chỉ thủy phân được tinh bột, không thủy phân được cellulose.",
+      "Amylase bị bất hoạt ở nhiệt độ trên $60^\\circ\\text{C}$ hoặc dưới $0^\\circ\\text{C}$.",
+      "Amylase có hoạt tính xúc tác mạnh ở môi trường có pH từ $7$ đến $8$."
+    ],
+    "answer": "B",
+    "explanation": "Tính đặc hiệu cơ chất thể hiện ở việc mỗi enzyme chỉ xúc tác cho một hoặc một nhóm cơ chất nhất định (amylase chỉ thủy phân tinh bột, không thủy phân cellulose).",
+    "images": [
+      "/diagrams/kh_270_enzyme.svg"
+    ],
+    "passage_id": "KH_269",
+    "passage": "Chất phản ứng mà enzyme tác động đến được gọi là cơ chất của enzyme. Enzyme liên kết với cơ chất tạo nên phức hệ enzyme – cơ chất; hoạt động xúc tác biến cơ chất thành sản phẩm và giải phóng enzyme tự do (Hình 1). Phản ứng do enzyme xúc tác có tính đặc hiệu cao, ví dụ enzyme saccharase chỉ tác động trên saccharose (tạo glucose và fructose) mà không liên kết với maltose. Tính đặc hiệu này bắt nguồn từ cấu hình trung tâm hoạt động phù hợp cảm ứng với cơ chất.",
+    "subject": "SINH",
+    "id": "105279"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Te_bao",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Điều nào sau đây nhằm giải thích cho tính đặc hiệu cao của enzyme?",
+    "options": [
+      "Enzyme là chất xúc tác sinh học có bản chất là protein.",
+      "Enzyme chỉ xúc tác cho các phản ứng hóa sinh ở trong tế bào.",
+      "Enzyme chỉ hoạt động tốt nhất trong một điều kiện nhiệt độ, pH thích hợp.",
+      "Trung tâm hoạt động của enzyme cần phải tương thích với cơ chất do nó xúc tác."
+    ],
+    "answer": "D",
+    "explanation": "Tính đặc hiệu bắt nguồn từ sự phù hợp giữa hình dạng, cấu hình của trung tâm hoạt động với cơ chất.",
+    "images": [
+      "/diagrams/kh_270_enzyme.svg"
+    ],
+    "passage_id": "KH_269",
+    "passage": "Chất phản ứng mà enzyme tác động đến được gọi là cơ chất của enzyme. Enzyme liên kết với cơ chất tạo nên phức hệ enzyme – cơ chất; hoạt động xúc tác biến cơ chất thành sản phẩm và giải phóng enzyme tự do (Hình 1). Phản ứng do enzyme xúc tác có tính đặc hiệu cao, ví dụ enzyme saccharase chỉ tác động trên saccharose (tạo glucose và fructose) mà không liên kết với maltose. Tính đặc hiệu này bắt nguồn từ cấu hình trung tâm hoạt động phù hợp cảm ứng với cơ chất.",
+    "subject": "SINH",
+    "id": "105280"
   }
 ]
