@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="480" height="220" font-family="Arial, sans-serif" font-size="11">
+  <rect width="480" height="220" fill="#ffffff"/>
+  <!-- Ground / Rail -->
+  <line x1="20" y1="185" x2="460" y2="185" stroke="#1e293b" stroke-width="3"/>
+  <!-- Poles -->
+  <rect x="40" y="30" width="8" height="155" fill="#64748b"/>
+  <rect x="432" y="30" width="8" height="155" fill="#64748b"/>
+  <!-- Overhead catenary (dây treo) & contact wire (dây điện) -->
+  <path d="M 44,35 Q 240,68 436,35" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+  <line x1="44" y1="78" x2="436" y2="78" stroke="#dc2626" stroke-width="2"/>
+  <!-- Droppers (dây thả) -->
+  <line x1="120" y1="47" x2="120" y2="78" stroke="#475569" stroke-width="1.2"/>
+  <line x1="240" y1="52" x2="240" y2="78" stroke="#475569" stroke-width="1.2"/>
+  <line x1="360" y1="47" x2="360" y2="78" stroke="#475569" stroke-width="1.2"/>
+  <!-- Pantograph (cần tiếp điện) -->
+  <polyline points="210,122 195,100 225,79 255,79" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+  <rect x="220" y="75" width="38" height="5" fill="#dc2626"/>
+  <!-- Train body -->
+  <path d="M 90,122 L 365,122 Q 395,122 405,155 L 405,172 L 90,172 Z" fill="#e2e8f0" stroke="#1e293b" stroke-width="2"/>
+  <rect x="110" y="132" width="32" height="20" rx="2" fill="#93c5fd" stroke="#334155"/>
+  <rect x="155" y="132" width="32" height="20" rx="2" fill="#93c5fd" stroke="#334155"/>
+  <rect x="200" y="132" width="32" height="20" rx="2" fill="#93c5fd" stroke="#334155"/>
+  <rect x="245" y="132" width="32" height="20" rx="2" fill="#93c5fd" stroke="#334155"/>
+  <rect x="290" y="132" width="32" height="20" rx="2" fill="#93c5fd" stroke="#334155"/>
+  <!-- Wheels -->
+  <circle cx="130" cy="178" r="7" fill="#334155"/>
+  <circle cx="165" cy="178" r="7" fill="#334155"/>
+  <circle cx="315" cy="178" r="7" fill="#334155"/>
+  <circle cx="350" cy="178" r="7" fill="#334155"/>
+  <!-- Labels -->
+  <text x="240" y="20" text-anchor="middle" font-weight="bold">Hệ cấp điện trên cao (25 kV)</text>
+  <text x="305" y="42" font-weight="bold">Dây treo</text>
+  <text x="370" y="68" font-weight="bold">Dây thả</text>
+  <text x="80" y="96" font-weight="bold" fill="#dc2626">Dây điện</text>
+  <text x="265" y="102" font-weight="bold">Cần tiếp điện</text>
+  <text x="240" y="204" text-anchor="middle" font-weight="bold">Đường ray (nối đất)</text>
+</svg>
