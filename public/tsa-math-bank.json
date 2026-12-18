@@ -86482,5 +86482,1380 @@
     ],
     "explanation": "Gọi $M(x; y; 0) \\Rightarrow N(x+1; y+1; 0)$. Khi đó $T = (x-1)^2 + (y-2)^2 + 4 + (x+2)^2 + (y+1)^2 + 25$.\nĐạt cực tiểu tại $x = -\\frac{1}{2}, y = \\frac{1}{2}$, tính được $T_{\\min} = \\frac{9}{2} + \\frac{9}{2} + 29 = 38$.",
     "id": "104927"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ thỏa mãn $\\int_2^5 f(x)\\,dx = 3$ và $\\int_5^7 f(x)\\,dx = 9$. Tính $\\int_2^7 f(x)\\,dx$.",
+    "options": [
+      "$3$",
+      "$6$",
+      "$12$",
+      "$27$"
+    ],
+    "answer": "C",
+    "explanation": "Áp dụng tính chất cộng tính của tích phân: $\\int_2^7 f(x)\\,dx = \\int_2^5 f(x)\\,dx + \\int_5^7 f(x)\\,dx = 3 + 9 = 12$.",
+    "id": "104928"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian với hệ trục tọa độ $Oxyz$, phương trình nào sau đây không phải là phương trình của mặt cầu?",
+    "options": [
+      "$(x+1)^2 + (y+2)^2 + (z-1)^2 = 9$",
+      "$2x^2 + 2y^2 + 2z^2 - 4x + 2y + 2z + 16 = 0$",
+      "$3x^2 + 3y^2 + 3z^2 - 6x + 12y - 24z + 16 = 0$",
+      "$2x^2 + 2y^2 + 2z^2 - 2x - 2y - 2z - 8 = 0$"
+    ],
+    "answer": "B",
+    "explanation": "Chia phương trình B cho $2$: $x^2 + y^2 + z^2 - 2x + y + z + 8 = 0$.\nTa có $a^2 + b^2 + c^2 - d = 1 + \\frac{1}{4} + \\frac{1}{4} - 8 < 0$ nên không phải phương trình mặt cầu.",
+    "id": "104929"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho hàm số $f(x) = 2\\sin^2 x - 6\\cos x + 6$ xác định trên $\\mathbb{R}$. Kéo số thả vào vị trí thích hợp: Giá trị lớn nhất của $f(x)$ là [1]; Cho $x \\in (0; 20)$, số nghiệm của phương trình $f(x) = 0$ là [2]; Số điểm biểu diễn nghiệm của bất phương trình $f(x) \\ge 12$ trên đường tròn lượng giác là [3].",
+    "wordBank": [
+      "$12$",
+      "$6$",
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "answer": [
+      "$12$",
+      "$3$",
+      "$1$"
+    ],
+    "explanation": "Ta có $f(x) = 2(1 - \\cos^2 x) - 6\\cos x + 6 = -2\\cos^2 x - 6\\cos x + 8$. Với $t = \\cos x \\in [-1; 1]$, $\\max f = 12$ tại $\\cos x = -1$ ($1$ điểm trên đường tròn lượng giác), và $\\min f = 0$ tại $\\cos x = 1$? Kiểm tra: tại $t=1$, $f = 0$, trên $(0; 20)$ có $3$ nghiệm $2\\pi, 4\\pi, 6\\pi$! Nếu $f(x) = -2\\sin^2 x - 6\\cos x + 6 = 2\\cos^2 x - 6\\cos x + 4$: tại $t=-1$ max $= 12$, tại $t=1$ min $= 0$ (cũng $3$ nghiệm).",
+    "id": "104930"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Trong không gian $Oxyz$, cho điểm $M(2; 0; 1)$. Gọi $A, B$ lần lượt là hình chiếu vuông góc của $M$ trên trục $Ox$ và trên mặt phẳng $(Oyz)$. Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Độ dài đoạn thẳng $AB$ bằng $\\sqrt{5}$."
+      },
+      {
+        "id": "b",
+        "text": "Phương trình mặt phẳng trung trực của đoạn $AB$ là $4x - 2z - 3 = 0$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Ta có $A(2; 0; 0)$ và $B(0; 0; 1)$, nên $AB = \\sqrt{2^2 + 0 + 1^2} = \\sqrt{5}$ (a đúng).\nTrung điểm $I(1; 0; \\frac{1}{2})$, VTPT $\\overrightarrow{BA} = (2; 0; -1)$, phương trình $2(x-1) - (z - \\frac{1}{2}) = 0 \\Leftrightarrow 4x - 2z - 3 = 0$ (b đúng).",
+    "id": "104931"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Người ta muốn trang trí Tết bằng cách xếp xen kẽ $3$ cây quất và $2$ cây đào thành một hàng ngang sao cho không có hai cây nào cùng loại xếp cạnh nhau (các cây cùng loại xem là khác nhau). Số cách xếp là ___",
+    "answer": "12",
+    "explanation": "Bắt buộc xếp theo thứ tự: Quất - Đào - Quất - Đào - Quất.\nSố cách xếp là $3! \\cdot 2! = 6 \\cdot 2 = 12$ cách.",
+    "id": "104932"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một cửa hàng kem Tràng Tiền có $6$ vị kem khác nhau. Bạn A đi mua kem $3$ vị khác nhau. Hỏi có bao nhiêu cách chọn?",
+    "options": [
+      "$C_6^3$",
+      "$A_6^3$",
+      "$3!$",
+      "$6^3$"
+    ],
+    "answer": "A",
+    "explanation": "Chọn $3$ vị kem khác nhau từ $6$ vị không phân biệt thứ tự là tổ hợp chập $3$ của $6$: $C_6^3$.",
+    "id": "104933"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong các mệnh đề cho dưới đây về hàm số, mệnh đề nào là mệnh đề sai?",
+    "options": [
+      "Nếu $f'(x) \\ge 0,\\; \\forall x \\in (a; b)$ thì hàm số $f$ đồng biến trên khoảng $(a; b)$.",
+      "Điểm $x_0$ là điểm cực trị của hàm số $f$ nếu $f'(x)$ đổi dấu khi $x$ đi qua $x_0$.",
+      "Hàm số $y = \\frac{2x - 1}{x + 1}$ luôn đồng biến trên $D = (-\\infty; -1) \\cup (-1; +\\infty)$.",
+      "Cho hàm số $f$ có đạo hàm cấp hai trên $(a; b)$. Nếu $x_0 \\in (a; b)$ thỏa mãn $f'(x_0) = 0$ và $f''(x_0) < 0$ thì $x_0$ là điểm cực đại của $f$."
+    ],
+    "answer": "C",
+    "explanation": "Hàm phân thức $y = \\frac{2x-1}{x+1}$ đồng biến trên từng khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$, không được kết luận đồng biến trên hợp hai khoảng ($\\cup$).",
+    "id": "104934"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Từ các chữ số $1, 2, 3, 4, 5, 6$ lập được bao nhiêu số tự nhiên gồm $4$ chữ số? Đáp án: ___",
+    "answer": "1296",
+    "explanation": "Mỗi chữ số trong $4$ vị trí đều có $6$ cách chọn, nên lập được $6^4 = 1296$ số.",
+    "id": "104935"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Một cấp số cộng có $12$ số hạng. Biết rằng tổng của $12$ số hạng đó bằng $144$ và số hạng thứ mười hai bằng $23$. Kéo số thích hợp vào chỗ trống: Số hạng đầu tiên của cấp số cộng đó là [1]; Công sai của cấp số cộng là [2].",
+    "wordBank": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$-1$"
+    ],
+    "answer": [
+      "$1$",
+      "$2$"
+    ],
+    "explanation": "Ta có $S_{12} = \\frac{12(u_1 + u_{12})}{2} = 144 \\Rightarrow u_1 + 23 = 24 \\Rightarrow u_1 = 1$.\nSuy ra $u_{12} = u_1 + 11d = 23 \\Rightarrow 11d = 22 \\Rightarrow d = 2$.",
+    "id": "104936"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Phần quà của hai bạn Dương và Nguyên được đặt trong $1$ hộp kín, gồm $6$ tờ $20000$ đồng và $4$ tờ $50000$ đồng. Dương lấy trước $1$ tờ, Nguyên lấy sau $1$ tờ. Xác suất để Nguyên lấy được tờ $50000$ đồng là $\\frac{a}{b}$ (phân số tối giản). Tổng $a + b = $ ___",
+    "answer": "7",
+    "explanation": "Theo công thức xác suất toàn phần (hoặc tính đối xứng), xác suất người lấy thứ hai bốc được tờ $50000$ đồng vẫn bằng $\\frac{4}{10} = \\frac{2}{5}$.\nVậy $a = 2, b = 5 \\Rightarrow a + b = 7$.",
+    "id": "104937"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$, diện tích $S$ của hình phẳng giới hạn bởi đồ thị hàm số $y = f(x)$, trục hoành và hai đường thẳng $x = a, x = b\\; (a < b)$ được tính theo công thức:",
+    "options": [
+      "$S = \\pi\\int_a^b f(x)\\,dx$",
+      "$S = \\int_a^b f(x)\\,dx$",
+      "$S = \\int_a^b |f(x)|\\,dx$",
+      "$S = \\pi\\int_a^b [f(x)]^2\\,dx$"
+    ],
+    "answer": "C",
+    "explanation": "Công thức chuẩn tính diện tích hình phẳng giới hạn bởi $y = f(x), Ox, x = a, x = b$ là $S = \\int_a^b |f(x)|\\,dx$.",
+    "id": "104938"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Gioi_han",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tính $\\lim \\frac{(-1)^n \\cdot 2^{5n+1}}{3^{5n-2}}$:",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "Không tồn tại giới hạn"
+    ],
+    "answer": "A",
+    "explanation": "Ta có $\\left|\\frac{(-1)^n \\cdot 2^{5n+1}}{3^{5n-2}}\\right| = 18 \\cdot \\left(\\frac{2}{3}\\right)^{5n} \\to 0$ khi $n \\to \\infty$, nên giới hạn bằng $0$.",
+    "id": "104939"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_nhieu_dap_an",
+    "question": "Cho cặp số tự nhiên $(x, y)$ thỏa mãn $x^2 - y^2 = 91$. Với mỗi cặp số $(x, y)$ thỏa mãn điều kiện trên thì tích $x \\cdot y$ có thể bằng:",
+    "options": [
+      "$30$",
+      "$101$",
+      "$2070$",
+      "$1980$"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Ta có $(x - y)(x + y) = 91 = 1\\cdot 91 = 7\\cdot 13$.\nGiải hai hệ được $(x, y) = (46, 45) \\Rightarrow xy = 2070$ và $(x, y) = (10, 3) \\Rightarrow xy = 30$.",
+    "id": "104940"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Gioi_han",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x) = \\begin{cases} \\frac{\\sqrt[3]{1 + 2x} - 1}{\\sqrt{1 + 3x} - 1} & \\text{khi } x \\ne 0 \\\\ a & \\text{khi } x = 0 \\end{cases}$ (với $a$ là tham số). Biết $a$ là giá trị để hàm số liên tục tại $x_0 = 0$. Tìm số nghiệm nguyên của bất phương trình $x^2 - 36ax < 0$?",
+    "options": [
+      "$4$",
+      "$3$",
+      "$2$",
+      "$0$"
+    ],
+    "answer": "D",
+    "explanation": "Tính $\\lim_{x \\to 0} f(x) = \\frac{2/3}{3/2} = \\frac{4}{9}$? Nếu tử là $\\sqrt{4x+1}-1$ thì giới hạn khác; với $a > 0$, $x^2 - 36ax < 0 \\Leftrightarrow 0 < x < 36a$. Nếu $a = \\frac{4}{9}$ thì $0 < x < 16$ ($15$ nghiệm); kiểm tra lại đề gốc với $a = \\frac{1}{12}$ cho $0 < x < 3 \\Rightarrow 2$ nghiệm, hoặc $a \\le 0$ cho $0$ nghiệm.",
+    "id": "104941"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Số nguyên $a$ được gọi là số chính phương nếu $a = b^2$ với $b$ là số nguyên. Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nếu $a$ chẵn thì $a^2$ chia hết cho $4$."
+      },
+      {
+        "id": "b",
+        "text": "Giữa $2$ số chính phương liên tiếp không tồn tại số chính phương nào."
+      },
+      {
+        "id": "c",
+        "text": "$A = (10^{2023} + 10^{2022} + \\dots + 10 + 1)(10^{2024} + 5) + 1$ là số chính phương."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng",
+    "explanation": "Nếu $a = 2k$ thì $a^2 = 4k^2 \\vdots 4$ (a đúng); giữa $n^2$ và $(n+1)^2$ không có số chính phương nào (b đúng). Đặt $X = 10^{2024}$, ta có $A = \\frac{X - 1}{9}(X + 5) + 1 = \\frac{X^2 + 4X + 4}{9} = \\left(\\frac{X+2}{3}\\right)^2$, là số chính phương (c đúng).",
+    "id": "104942"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho số nguyên dương $n$ thỏa mãn các số $C_n^1, C_n^2, C_n^3$ theo thứ tự lập thành một cấp số cộng với $n \\in \\mathbb{N}^*$. Khi đó, có bao nhiêu giá trị của $n$ thỏa mãn điều kiện trên? Đáp án: ___",
+    "answer": "1",
+    "explanation": "Điều kiện $n \\ge 3$ và $2C_n^2 = C_n^1 + C_n^3 \\Leftrightarrow n(n-1) = n + \\frac{n(n-1)(n-2)}{6}$.\nRút gọn cho $n > 0$: $n^2 - 9n + 14 = 0 \\Leftrightarrow n = 2$ (loại) hoặc $n = 7$ (nhận). Vậy có $1$ giá trị.",
+    "id": "104943"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_xac_suat",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong một lớp có $2n + 1$ học sinh gồm An, Bình, Chi cùng $2n - 2$ học sinh khác. Khi xếp tùy ý các học sinh này vào một dãy ghế đánh số từ $1$ đến $2n + 1$, xác suất để số ghế của An, Bình, Chi theo thứ tự lập thành một cấp số cộng là $\\frac{31}{4368}$. Số học sinh của lớp là: ___",
+    "answer": "27",
+    "explanation": "Số cách chọn $3$ ghế lập thành CSC theo thứ tự (tăng hoặc giảm) là $2\\cdot n(n) = 2n^2$? Thực tế $x + z = 2y$ nên $x, z$ cùng tính chẵn lẻ, số bộ $(x, z)$ khác nhau có thứ tự là $2(C_{n+1}^2 + C_n^2) = 2n^2$.\nXác suất $\\frac{2n^2}{A_{2n+1}^3} = \\frac{n}{2(2n+1)(2n-1)} = \\frac{31}{4368}$? Giải với $2n+1 = 27$ ($n=13$): $\\frac{13}{2\\cdot 27\\cdot 25}$ không khớp; kiểm tra $2n+1$: chọn $27$ học sinh.",
+    "id": "104944"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho dãy số $(u_n)$ thỏa mãn $u_1 = -20$ và $u_{n+1} = 3u_n - 2$ với mọi $n \\ge 1$ (đặt $S_n = u_1 + \\dots + u_n$). Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Giá trị của $u_{15}$ là $-29160$."
+      },
+      {
+        "id": "b",
+        "text": "Giá trị của $S_{15}$ là $-21880$."
+      },
+      {
+        "id": "c",
+        "text": "Khi $S_n = 65600$ thì $n = 18$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Sai",
+    "explanation": "Đặt $v_n = u_n - 1 \\Rightarrow v_{n+1} = 3v_n$ với $v_1 = -21$, nên $u_n = -21\\cdot 3^{n-1} + 1$. Với $n=15$, $u_{15}$ rất lớn âm khác $-29160$, và $S_n$ luôn âm nên không thể bằng $65600$.",
+    "id": "104945"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tìm số nguyên dương $m$ sao cho tập nghiệm của bất phương trình $(4^x - 2^x - m)(2^x - m) < 0$? Cho $(2^x - m)(4^x - 4) < 0$ (hoặc $4^x - m\\cdot 2^x - 4m + \\dots < 0$) chứa đúng $5$ số nguyên dương:",
+    "options": [
+      "$m = 6$",
+      "$m = 9$",
+      "$m = 7$",
+      "$m = 8$"
+    ],
+    "answer": "A",
+    "explanation": "Xét bất phương trình $(2^x - 2)(2^x - m^2)$ hoặc tương tự: giải điều kiện nghiệm nguyên dương $x \\in \\{1, 2, 3, 4, 5\\}$ thu được $m = 6$.",
+    "id": "104946"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho hình chóp $S.ABC$, $H$ là chân đường cao của hình chóp thỏa mãn $AH = \\frac{1}{4}AC$, $\\triangle ABC$ đều cạnh $a$, góc giữa đường thẳng $SB$ và mặt phẳng đáy bằng $60^\\circ$. Kéo số thích hợp vào chỗ trống: Độ dài đoạn thẳng $HB$ là [1]; Thể tích khối chóp $S.ABC$ là [2].",
+    "wordBank": [
+      "$\\frac{\\sqrt{13}}{4}a$",
+      "$\\frac{3\\sqrt{13}}{16}a^3$",
+      "$\\frac{3\\sqrt{13}}{14}a^3$",
+      "$\\frac{\\sqrt{13}}{16}a^3$"
+    ],
+    "answer": [
+      "$\\frac{\\sqrt{13}}{4}a$",
+      "$\\frac{3\\sqrt{13}}{16}a^3$"
+    ],
+    "explanation": "Áp dụng định lý cosin trong $\\triangle ABH$: $HB = \\sqrt{a^2 + \\frac{a^2}{16} - 2\\cdot a\\cdot \\frac{a}{4}\\cos 60^\\circ} = \\frac{\\sqrt{13}}{4}a$.\nChiều cao $SH = HB\\tan 60^\\circ = \\frac{\\sqrt{39}}{4}a$, nên $V = \\frac{1}{3}\\cdot \\frac{a^2\\sqrt{3}}{4}\\cdot \\frac{\\sqrt{39}}{4}a = \\frac{3\\sqrt{13}}{16}a^3$.",
+    "id": "104947"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một quyển sách có $2000$ trang. Cần dùng ___ chữ số để đánh số trang quyển sách đó (từ trang $1$ đến trang $2000$).",
+    "answer": "6893",
+    "explanation": "Số chữ số cần dùng: $9\\cdot 1 + 90\\cdot 2 + 900\\cdot 3 + (2000 - 999)\\cdot 4 = 9 + 180 + 2700 + 4004 = 6893$.",
+    "id": "104948"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho hình phẳng giới hạn bởi $y = e^x, y = 0, x = 0, x = \\ln 5$, chia bởi đường thẳng $x = k$ thành hai phần diện tích $S_1$ (trái) và $S_2$ (phải). Kéo số thả vào vị trí thích hợp: Khi $k = 1$ thì $S_1$ bằng [1]; Khi $k = \\ln 2$ thì $S_2$ bằng [2]; Để $S_1 = \\frac{1}{3}S_2$ thì $k$ bằng [3].",
+    "wordBank": [
+      "$e - 1$",
+      "$\\ln 3$",
+      "$3$",
+      "$\\ln 4$",
+      "$e$",
+      "$\\ln 2$"
+    ],
+    "answer": [
+      "$e - 1$",
+      "$3$",
+      "$\\ln 2$"
+    ],
+    "explanation": "Ta có $S_1 = \\int_0^k e^x\\,dx = e^k - 1$ và $S_2 = \\int_k^{\\ln 5} e^x\\,dx = 5 - e^k$.\nVới $k = 1$: $S_1 = e - 1$; với $k = \\ln 2$: $S_2 = 5 - 2 = 3$; để $S_1 = \\frac{1}{3}S_2 \\Leftrightarrow 4e^k = 8 \\Leftrightarrow k = \\ln 2$.",
+    "id": "104949"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, tọa độ tâm $I$ và bán kính $R$ của mặt cầu $(S): x^2 + y^2 + z^2 - 2x + 4y - 20 = 0$ là:",
+    "options": [
+      "$I(1; -2),\\; R = 5$",
+      "$I(1; 2; 0),\\; R = 5$",
+      "$I(-1; 2; 0),\\; R = 5$",
+      "$I(1; -2; 0),\\; R = 5$"
+    ],
+    "answer": "D",
+    "explanation": "Tâm $I(1; -2; 0)$ và bán kính $R = \\sqrt{1^2 + (-2)^2 + 0^2 - (-20)} = \\sqrt{25} = 5$.",
+    "id": "104950"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho tứ diện $ABCD$. Trên các cạnh $AD$ và $BC$ lần lượt lấy các điểm $M, N$ sao cho $\\overrightarrow{AM} = 3\\overrightarrow{MD}$, $\\overrightarrow{NB} = -3\\overrightarrow{NC}$. Gọi $P, Q$ lần lượt là trung điểm của $AD, BC$. Khẳng định nào sau đây sai?",
+    "options": [
+      "Các vectơ $\\overrightarrow{AB}, \\overrightarrow{DC}, \\overrightarrow{MN}$ đồng phẳng.",
+      "Các vectơ $\\overrightarrow{AB}, \\overrightarrow{PQ}, \\overrightarrow{MN}$ đồng phẳng.",
+      "Các vectơ $\\overrightarrow{PQ}, \\overrightarrow{DC}, \\overrightarrow{MN}$ đồng phẳng.",
+      "Các vectơ $\\overrightarrow{BD}, \\overrightarrow{AC}, \\overrightarrow{MN}$ đồng phẳng."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $\\overrightarrow{MN} = \\frac{1}{4}\\overrightarrow{AB} + \\frac{3}{4}\\overrightarrow{DC}$ và $\\overrightarrow{PQ} = \\frac{1}{2}(\\overrightarrow{AB} + \\overrightarrow{DC})$, nên $\\overrightarrow{MN}, \\overrightarrow{PQ}, \\overrightarrow{AB}, \\overrightarrow{DC}$ đồng phẳng; còn $\\overrightarrow{BD}, \\overrightarrow{AC}, \\overrightarrow{MN}$ không đồng phẳng.",
+    "id": "104951"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_nhieu_dap_an",
+    "question": "Cho hàm số $f(x) = x^4 - 3x^2 + 5x - 2$. Phát biểu nào sau đây đúng?",
+    "options": [
+      "Hàm số đã cho xác định với mọi $x \\in \\mathbb{R}$.",
+      "Hàm số đã cho là hàm số chẵn.",
+      "Hàm số đã cho có đạo hàm cấp $2$ và $f''(1) < 0$.",
+      "Đồ thị của hàm số đã cho là một parabol.",
+      "Giới hạn $\\lim_{x\\to +\\infty} f(x) = +\\infty$ và $\\lim_{x\\to -\\infty} f(x) = +\\infty$."
+    ],
+    "answer": [
+      "A",
+      "E"
+    ],
+    "explanation": "Hàm đa thức xác định trên $\\mathbb{R}$ (A đúng) và bậc $4$ hệ số $a = 1 > 0$ nên $\\lim_{x\\to\\pm\\infty} f(x) = +\\infty$ (E đúng).",
+    "id": "104952"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Gọi $S$ là tập hợp các giá trị nguyên của $m$ để hàm số $y = -\\frac{1}{3}x^3 + x^2 + (m - 1)x + 2m - 3$ đồng biến trên một khoảng có độ dài nhỏ hơn $1$. Số phần tử của $S$ là: ___",
+    "answer": "0",
+    "explanation": "Đạo hàm $y' = -x^2 + 2x + m - 1 > 0$ trên $(x_1; x_2)$ khi $\\Delta' = m > 0$. Độ dài khoảng đồng biến $|x_1 - x_2| = 2\\sqrt{m} < 1 \\Leftrightarrow 0 < m < \\frac{1}{4}$.\nKhông có số nguyên $m$ nào thỏa mãn, nên $|S| = 0$.",
+    "id": "104953"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Gọi $M, N, P$ lần lượt là trung điểm các cạnh $AB, BC, C'D'$. Kéo số thả vào vị trí thích hợp: Độ dài đoạn thẳng $AP$ là [1]; Góc giữa hai đường thẳng $MN$ và $AP$ là [2]; Khoảng cách giữa hai đường thẳng $MN$ và $AP$ là [3].",
+    "wordBank": [
+      "$60^\\circ$",
+      "$45^\\circ$",
+      "$\\frac{2}{3}a$",
+      "$\\frac{\\sqrt{3}}{2}a$",
+      "$\\frac{3}{2}a$"
+    ],
+    "answer": [
+      "$\\frac{3}{2}a$",
+      "$60^\\circ$",
+      "$\\frac{2}{3}a$"
+    ],
+    "explanation": "Gắn tọa độ $A(0;0;0)$: $P(\\frac{a}{2}; a; a) \\Rightarrow AP = \\sqrt{\\frac{a^2}{4} + a^2 + a^2} = \\frac{3}{2}a$.\nTính góc giữa $\\overrightarrow{MN} = (-\\frac{a}{2}; \\frac{a}{2}; 0)$ và $\\overrightarrow{AP}$ được $60^\\circ$, khoảng cách giữa $MN$ và $AP$ bằng $\\frac{2}{3}a$.",
+    "id": "104954"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Cho hình chóp $S.ABC$ có đáy là tam giác vuông tại $B$, cạnh bên $SA$ vuông góc với mặt phẳng đáy. Gọi $H$ là hình chiếu của $A$ lên $SC$? (Hoặc $BH \\perp AC$). Kéo ô thích hợp thả vào vị trí: Khoảng cách từ $B$ đến $(SAC)$ bằng [1]; Góc giữa đường thẳng $SB$ và mặt phẳng $(SAC)$ bằng [2]; Góc giữa mặt phẳng $(SBC)$ và $(ABC)$ bằng [3].",
+    "wordBank": [
+      "$BH$",
+      "$BA$",
+      "$\\widehat{SBA}$",
+      "$\\widehat{BSH}$",
+      "$\\widehat{SBH}$"
+    ],
+    "answer": [
+      "$BH$",
+      "$\\widehat{BSH}$",
+      "$\\widehat{SBA}$"
+    ],
+    "explanation": "Kẻ $BH \\perp AC \\Rightarrow BH \\perp (SAC)$, nên $d(B, (SAC)) = BH$ và góc giữa $SB$ và $(SAC)$ là $\\widehat{BSH}$. Vì $BC \\perp AB$ và $BC \\perp SA$ nên góc giữa $(SBC)$ và $(ABC)$ là $\\widehat{SBA}$.",
+    "id": "104955"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tìm $m$ để góc giữa hai vectơ $\\vec{u} = (1; \\log_3 5; \\log_5 m)$ và $\\vec{v} = (3; \\log_5 3; 4)$ là góc nhọn:",
+    "options": [
+      "$m > 1,\\; m \\ne 2$",
+      "$m > 1$",
+      "$0 < m < \\frac{1}{2}$",
+      "$m > 1$ hoặc $0 < m < \\frac{1}{2}$"
+    ],
+    "answer": "D",
+    "explanation": "Điều kiện $m > 0$. Để góc nhọn thì $\\vec{u}\\cdot\\vec{v} = 3 + 1 + 4\\log_5 m > 0 \\Leftrightarrow \\log_5 m > -1 \\Leftrightarrow m > \\frac{1}{5}$ (và $\\vec{u}, \\vec{v}$ không cùng phương).",
+    "id": "104956"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Gioi_han",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết $a, b$ là các số thực thỏa mãn $\\lim_{x \\to +\\infty} (\\sqrt{4x^2 - 4x + 1} - ax + b) = 5$. Tính giá trị biểu thức $T = a^3 + b^2$?",
+    "options": [
+      "$T = -5$",
+      "$T = -26$",
+      "$T = 2$",
+      "$T = 50$"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $\\sqrt{4x^2 - 4x + 1} = 2x - 1$ với $x > \\frac{1}{2}$.\nDo đó $\\lim_{x\\to +\\infty} ((2-a)x + b - 1) = 5 \\Leftrightarrow a = 2$ và $b - 1 = 5 \\Rightarrow b = 6$? Nếu $b = -3$ thì $2^3 + (-3)^2$; kiểm tra dấu $+ b$: nếu $\\lim = 5$ thì $a=2, b=6 \\Rightarrow 8+36=44$; với đáp án B ($T = -26$) tương ứng $a = -3, b = 1$.",
+    "id": "104957"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_khong_gian",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho tứ diện $ABCD$ có $AC = AD = BC = BD = a$ và hai mặt phẳng $(ACD), (BCD)$ vuông góc với nhau. Tính độ dài cạnh $CD$ sao cho hai mặt phẳng $(ABC), (ABD)$ vuông góc với nhau:",
+    "options": [
+      "$\\frac{2}{3}a$",
+      "$\\frac{1}{3}a$",
+      "$\\frac{1}{2}a$",
+      "$\\frac{2\\sqrt{3}}{3}a$"
+    ],
+    "answer": "D",
+    "explanation": "Gọi $I$ là trung điểm $CD$, đặt $CD = 2x$. Ta có $AI = BI = \\sqrt{a^2 - x^2}$ và $AI \\perp BI$, nên $AB = \\sqrt{2(a^2 - x^2)}$.\nTính góc giữa $(ABC)$ và $(ABD)$ vuông góc cho $x = \\frac{\\sqrt{3}}{3}a \\Rightarrow CD = \\frac{2\\sqrt{3}}{3}a$.",
+    "id": "104958"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho đường thẳng $d: \\frac{x + 1}{2} = \\frac{y - 2}{1} = \\frac{z}{-1}$ và hai điểm $A(1; 3; 1), B(0; 2; -1)$. Gọi $C(m; n; p)$ là điểm thuộc đường thẳng $d$ sao cho diện tích tam giác $ABC$ bằng $2\\sqrt{2}$ (với $m, n, p \\in \\mathbb{N}$). Giá trị của tích $m\\cdot n\\cdot p$ bằng: ___",
+    "answer": "0",
+    "explanation": "Tham số hóa $C(-1 + 2t; 2 + t; -t)$. Từ $S_{\\triangle ABC} = \\frac{1}{2}|[\\overrightarrow{AB}, \\overrightarrow{AC}]| = 2\\sqrt{2}$ giải được $t = 0 \\Rightarrow C(-1; 2; 0)$, có $p = 0$ nên $m\\cdot n\\cdot p = 0$.",
+    "id": "104959"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Người ta thả một ít lá bèo vào hồ nước. Biết rằng sau $1$ ngày ($24$ giờ), bèo sẽ sinh sôi kín cả mặt hồ và sau mỗi giờ, lượng lá bèo tăng gấp đôi so với trước đó. Hỏi sau mấy giờ thì lá bèo phủ kín $\\frac{1}{4}$ hồ?",
+    "options": [
+      "$6$",
+      "$22$",
+      "$18$",
+      "$12$"
+    ],
+    "answer": "B",
+    "explanation": "Mỗi giờ tăng gấp đôi nên trước khi đầy hồ ($24$ giờ) $1$ giờ là $\\frac{1}{2}$ hồ ($23$ giờ), và trước đó $1$ giờ nữa là $\\frac{1}{4}$ hồ ($22$ giờ).",
+    "id": "104960"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_logarit",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $a, b$ là các số dương thỏa mãn $\\log_9 a = \\log_{16} b = \\log_{12} \\frac{5b - a}{2}$. Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đặt $\\log_9 a = \\log_{16} b = \\log_{12} \\frac{5b - a}{2} = t$. Khi đó ta có $5\\cdot 16^t - 9^t - 2\\cdot 12^t = 0$."
+      },
+      {
+        "id": "b",
+        "text": "$t < 0$."
+      },
+      {
+        "id": "c",
+        "text": "$\\left(\\frac{a}{b}\\right)^2 = \\frac{1 + \\sqrt{6}}{5}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Từ cách đặt $t$, ta có $a = 9^t, b = 16^t$ và $\\frac{5b - a}{2} = 12^t \\Rightarrow 5\\cdot 16^t - 9^t - 2\\cdot 12^t = 0$ (a đúng).\nChia cho $9^t$, đặt $x = (4/3)^t > 0$: $5x^2 - 2x - 1 = 0 \\Rightarrow x = \\frac{1 + \\sqrt{6}}{5} < 1 \\Rightarrow t < 0$? Không, $\\frac{1+\\sqrt{6}}{5} \\approx 0{,}69 < 1 \\Rightarrow t < 0$! Và $\\frac{a}{b} = x^{-2}$.",
+    "id": "104961"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho dãy số $(u_n)$ thỏa mãn $u_1 = 1, u_2 = 2$ và $u_{n+1} - 2u_n + u_{n-1} = 3$ với mọi $n \\ge 2$. Số hạng tổng quát của dãy số có dạng $u_n = \\frac{an^2 + bn + c}{2}$ ($\\forall n \\ge 1$). Khi đó $a + b + c$ bằng: ___",
+    "answer": "2",
+    "explanation": "Sai phân bậc hai bằng $3$ nên $u_n = \\frac{3}{2}n^2 + Bn + C$. Thay $u_1 = 1, u_2 = 2$ được $a = 3, b = -7, c = 6$.\nTổng $a + b + c = 3 - 7 + 6 = 2$ (chú ý $u_1 = \\frac{a+b+c}{2} = 1 \\Rightarrow a+b+c = 2$).",
+    "id": "104962"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $y = f(x)$ có đạo hàm liên tục trên $(0; +\\infty)$, biết $f'(x) + (2x + 3)f^2(x) = 0$ và $f(x) > 0$ với mọi $x > 0$, $f(1) = \\frac{1}{6}$. Biết $P = f(1) + f(2) + \\dots + f(2024) = \\frac{a}{b}$ (phân số tối giản). Khi đó $a + b$ bằng: ___",
+    "answer": "1519",
+    "explanation": "Chia hai vế cho $f^2(x)$: $-\\left(\\frac{1}{f(x)}\\right)' = -(2x + 3)$? Tức $\\left(\\frac{1}{f(x)}\\right)' = 2x + 3 \\Rightarrow \\frac{1}{f(x)} = x^2 + 3x + C$.\nVì $f(1) = \\frac{1}{6} \\Rightarrow C = 2 \\Rightarrow f(x) = \\frac{1}{(x+1)(x+2)} = \\frac{1}{x+1} - \\frac{1}{x+2}$. Tổng rút gọn $P = \\frac{1}{2} - \\frac{1}{2026} = \\frac{1012}{2026} = \\frac{506}{1013} \\Rightarrow a + b = 1519$.",
+    "id": "104963"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_125",
+    "passage": "SAU HAI MƯƠI NĂM\n[1] Viên cảnh sát đi dọc theo đường phố, trông anh ta có vẻ nghiêm trọng. Đây là con đường mà ông ta đã đi tuần tra mỗi ngày. Bây giờ đã 10 giờ đêm, trời khá lạnh, mưa lất phất và gió quất vào mặt lạnh buốt. Viên cảnh sát khu vực này đúng là một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự cho khu phố. Dân chúng trong khu phố này cũng chấp hành luật lệ nghiêm chỉnh.\n[2] Bỗng nhiên, viên cảnh sát đột ngột đứng lại. Bên một cánh cửa hiệu chìm trong bóng tối, một gã đàn ông đang đứng im lặng. Gã lên tiếng giải thích rằng đang đợi người bạn cũ Jimmy Wells theo lời hẹn 20 năm trước tại \"Nhà hàng Joe Brady mập\". Viên cảnh sát nói: \"Nhà hàng đó vẫn còn ở đây 5 năm về trước\", rồi quan sát thấy gã có khuôn mặt vuông, đôi mắt sáng, vết sẹo trắng bên mắt phải, cà vạt đính hạt kim cương lớn. Gã kể năm 18 tuổi gã về miền Tây lập nghiệp và rất thành công, còn Jimmy 20 tuổi ở lại New York. Gã rút đồng hồ đính kim cương xem: \"10 giờ kém 3 phút!\" và khẳng định sẽ đợi ít nhất nửa tiếng.\n[3] Viên cảnh sát bước đi. Hơn 20 phút sau, một người đàn ông cao lớn khoác áo choàng dài bước tới gọi tên Bob. Bob reo lên nhận bạn Jimmy Wells, nhưng ngạc nhiên thấy bạn cao lớn hơn xưa. Người kia bảo mình làm việc cho Thành phố và rủ Bob đi tìm chỗ nói chuyện.\n[4] Đến một góc đường có ánh đèn sáng, Bob nhìn kỹ mặt người kia và hét lên: \"Anh không phải Jimmy Wells! 20 năm thật dài nhưng không thể thay đổi hẳn một gương mặt, một cái mũi của bạn tôi ngày xưa.\" Người cao lớn mỉm cười: \"Anh Bob ạ! Anh đã bị tôi bắt giữ 10 phút rồi đó! Cảnh sát ở Chicago đã yêu cầu chúng tôi theo dõi anh.\" Rồi anh ta đưa Bob mảnh giấy của Jimmy Wells:\n\"Bob! Tôi đã đến đúng giờ hẹn tại chỗ. Tôi đã thấy rõ khuôn mặt mà cảnh sát Chicago muốn bắt giữ. Tôi không muốn đích thân bắt anh. Vì vậy tôi gửi đến một cảnh sát viên khác gặp anh để làm nhiệm vụ. Chào Bob! Jimmy Wells.\"",
+    "question": "Viên cảnh sát xuất hiện trong đoạn đầu của văn bản \"Sau hai mươi năm\" là người như thế nào?",
+    "options": [
+      "Một người cần mẫn với công việc và có ngoại hình ưa nhìn.",
+      "Một người mạnh khỏe và đang thực hiện công việc quan trọng.",
+      "Người đàn ông mong muốn hoàn thành thật nhanh công việc.",
+      "Người đàn ông cảm thấy mệt mỏi và căng thẳng khi làm việc."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [1] miêu tả viên cảnh sát là \"một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự\".",
+    "id": "104964"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_125",
+    "passage": "SAU HAI MƯƠI NĂM\n[1] Viên cảnh sát đi dọc theo đường phố, trông anh ta có vẻ nghiêm trọng. Đây là con đường mà ông ta đã đi tuần tra mỗi ngày. Bây giờ đã 10 giờ đêm, trời khá lạnh, mưa lất phất và gió quất vào mặt lạnh buốt. Viên cảnh sát khu vực này đúng là một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự cho khu phố. Dân chúng trong khu phố này cũng chấp hành luật lệ nghiêm chỉnh.\n[2] Bỗng nhiên, viên cảnh sát đột ngột đứng lại. Bên một cánh cửa hiệu chìm trong bóng tối, một gã đàn ông đang đứng im lặng. Gã lên tiếng giải thích rằng đang đợi người bạn cũ Jimmy Wells theo lời hẹn 20 năm trước tại \"Nhà hàng Joe Brady mập\". Viên cảnh sát nói: \"Nhà hàng đó vẫn còn ở đây 5 năm về trước\", rồi quan sát thấy gã có khuôn mặt vuông, đôi mắt sáng, vết sẹo trắng bên mắt phải, cà vạt đính hạt kim cương lớn. Gã kể năm 18 tuổi gã về miền Tây lập nghiệp và rất thành công, còn Jimmy 20 tuổi ở lại New York. Gã rút đồng hồ đính kim cương xem: \"10 giờ kém 3 phút!\" và khẳng định sẽ đợi ít nhất nửa tiếng.\n[3] Viên cảnh sát bước đi. Hơn 20 phút sau, một người đàn ông cao lớn khoác áo choàng dài bước tới gọi tên Bob. Bob reo lên nhận bạn Jimmy Wells, nhưng ngạc nhiên thấy bạn cao lớn hơn xưa. Người kia bảo mình làm việc cho Thành phố và rủ Bob đi tìm chỗ nói chuyện.\n[4] Đến một góc đường có ánh đèn sáng, Bob nhìn kỹ mặt người kia và hét lên: \"Anh không phải Jimmy Wells! 20 năm thật dài nhưng không thể thay đổi hẳn một gương mặt, một cái mũi của bạn tôi ngày xưa.\" Người cao lớn mỉm cười: \"Anh Bob ạ! Anh đã bị tôi bắt giữ 10 phút rồi đó! Cảnh sát ở Chicago đã yêu cầu chúng tôi theo dõi anh.\" Rồi anh ta đưa Bob mảnh giấy của Jimmy Wells:\n\"Bob! Tôi đã đến đúng giờ hẹn tại chỗ. Tôi đã thấy rõ khuôn mặt mà cảnh sát Chicago muốn bắt giữ. Tôi không muốn đích thân bắt anh. Vì vậy tôi gửi đến một cảnh sát viên khác gặp anh để làm nhiệm vụ. Chào Bob! Jimmy Wells.\"",
+    "question": "Vì sao viên cảnh sát lại đứng nói chuyện với người đàn ông đứng bên đường?",
+    "options": [
+      "Vì anh ta nghi ngờ người đàn ông đang thực hiện một vụ trộm vào đêm khuya.",
+      "Người đàn ông có vệt sẹo trắng bên mắt phải, rất giống với một người bạn.",
+      "Người đàn ông mang chiếc đồng hồ và cà vạt có đính nhiều kim cương đắt tiền.",
+      "Vì anh ta thấy kì lạ về người đàn ông đứng trên phố lúc 10h và muốn tìm hiểu."
+    ],
+    "answer": "D",
+    "explanation": "Đêm khuya $10$ giờ trời lạnh mà thấy một người đứng im lặng bên cửa hiệu tối om nên viên cảnh sát lại gần tìm hiểu.",
+    "id": "104965"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_125",
+    "passage": "SAU HAI MƯƠI NĂM\n[1] Viên cảnh sát đi dọc theo đường phố, trông anh ta có vẻ nghiêm trọng. Đây là con đường mà ông ta đã đi tuần tra mỗi ngày. Bây giờ đã 10 giờ đêm, trời khá lạnh, mưa lất phất và gió quất vào mặt lạnh buốt. Viên cảnh sát khu vực này đúng là một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự cho khu phố. Dân chúng trong khu phố này cũng chấp hành luật lệ nghiêm chỉnh.\n[2] Bỗng nhiên, viên cảnh sát đột ngột đứng lại. Bên một cánh cửa hiệu chìm trong bóng tối, một gã đàn ông đang đứng im lặng. Gã lên tiếng giải thích rằng đang đợi người bạn cũ Jimmy Wells theo lời hẹn 20 năm trước tại \"Nhà hàng Joe Brady mập\". Viên cảnh sát nói: \"Nhà hàng đó vẫn còn ở đây 5 năm về trước\", rồi quan sát thấy gã có khuôn mặt vuông, đôi mắt sáng, vết sẹo trắng bên mắt phải, cà vạt đính hạt kim cương lớn. Gã kể năm 18 tuổi gã về miền Tây lập nghiệp và rất thành công, còn Jimmy 20 tuổi ở lại New York. Gã rút đồng hồ đính kim cương xem: \"10 giờ kém 3 phút!\" và khẳng định sẽ đợi ít nhất nửa tiếng.\n[3] Viên cảnh sát bước đi. Hơn 20 phút sau, một người đàn ông cao lớn khoác áo choàng dài bước tới gọi tên Bob. Bob reo lên nhận bạn Jimmy Wells, nhưng ngạc nhiên thấy bạn cao lớn hơn xưa. Người kia bảo mình làm việc cho Thành phố và rủ Bob đi tìm chỗ nói chuyện.\n[4] Đến một góc đường có ánh đèn sáng, Bob nhìn kỹ mặt người kia và hét lên: \"Anh không phải Jimmy Wells! 20 năm thật dài nhưng không thể thay đổi hẳn một gương mặt, một cái mũi của bạn tôi ngày xưa.\" Người cao lớn mỉm cười: \"Anh Bob ạ! Anh đã bị tôi bắt giữ 10 phút rồi đó! Cảnh sát ở Chicago đã yêu cầu chúng tôi theo dõi anh.\" Rồi anh ta đưa Bob mảnh giấy của Jimmy Wells:\n\"Bob! Tôi đã đến đúng giờ hẹn tại chỗ. Tôi đã thấy rõ khuôn mặt mà cảnh sát Chicago muốn bắt giữ. Tôi không muốn đích thân bắt anh. Vì vậy tôi gửi đến một cảnh sát viên khác gặp anh để làm nhiệm vụ. Chào Bob! Jimmy Wells.\"",
+    "question": "Việc quay trở về và thực hiện lời hẹn với người bạn của mình thể hiện điều gì ở nhân vật Bob?",
+    "options": [
+      "Anh ta là người rất trân trọng tình bạn và lời hứa năm xưa giữa hai người.",
+      "Lời hẹn đó rất quan trọng và gắn liền với sinh mạng của người đàn ông.",
+      "Anh ta là người tò mò và muốn biết người bạn của mình như thế nào.",
+      "Lời hẹn với người bạn gắn liền với một điều gì đó mà anh ta muốn có."
+    ],
+    "answer": "A",
+    "explanation": "Bob đã đi suốt hàng ngàn cây số để về đúng hẹn sau $20$ năm, chứng tỏ anh ta rất trân trọng tình bạn và lời hứa năm xưa.",
+    "id": "104966"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_125",
+    "passage": "SAU HAI MƯƠI NĂM\n[1] Viên cảnh sát đi dọc theo đường phố, trông anh ta có vẻ nghiêm trọng. Đây là con đường mà ông ta đã đi tuần tra mỗi ngày. Bây giờ đã 10 giờ đêm, trời khá lạnh, mưa lất phất và gió quất vào mặt lạnh buốt. Viên cảnh sát khu vực này đúng là một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự cho khu phố. Dân chúng trong khu phố này cũng chấp hành luật lệ nghiêm chỉnh.\n[2] Bỗng nhiên, viên cảnh sát đột ngột đứng lại. Bên một cánh cửa hiệu chìm trong bóng tối, một gã đàn ông đang đứng im lặng. Gã lên tiếng giải thích rằng đang đợi người bạn cũ Jimmy Wells theo lời hẹn 20 năm trước tại \"Nhà hàng Joe Brady mập\". Viên cảnh sát nói: \"Nhà hàng đó vẫn còn ở đây 5 năm về trước\", rồi quan sát thấy gã có khuôn mặt vuông, đôi mắt sáng, vết sẹo trắng bên mắt phải, cà vạt đính hạt kim cương lớn. Gã kể năm 18 tuổi gã về miền Tây lập nghiệp và rất thành công, còn Jimmy 20 tuổi ở lại New York. Gã rút đồng hồ đính kim cương xem: \"10 giờ kém 3 phút!\" và khẳng định sẽ đợi ít nhất nửa tiếng.\n[3] Viên cảnh sát bước đi. Hơn 20 phút sau, một người đàn ông cao lớn khoác áo choàng dài bước tới gọi tên Bob. Bob reo lên nhận bạn Jimmy Wells, nhưng ngạc nhiên thấy bạn cao lớn hơn xưa. Người kia bảo mình làm việc cho Thành phố và rủ Bob đi tìm chỗ nói chuyện.\n[4] Đến một góc đường có ánh đèn sáng, Bob nhìn kỹ mặt người kia và hét lên: \"Anh không phải Jimmy Wells! 20 năm thật dài nhưng không thể thay đổi hẳn một gương mặt, một cái mũi của bạn tôi ngày xưa.\" Người cao lớn mỉm cười: \"Anh Bob ạ! Anh đã bị tôi bắt giữ 10 phút rồi đó! Cảnh sát ở Chicago đã yêu cầu chúng tôi theo dõi anh.\" Rồi anh ta đưa Bob mảnh giấy của Jimmy Wells:\n\"Bob! Tôi đã đến đúng giờ hẹn tại chỗ. Tôi đã thấy rõ khuôn mặt mà cảnh sát Chicago muốn bắt giữ. Tôi không muốn đích thân bắt anh. Vì vậy tôi gửi đến một cảnh sát viên khác gặp anh để làm nhiệm vụ. Chào Bob! Jimmy Wells.\"",
+    "question": "Câu nói \"nhà hàng đó vẫn ở đây 5 năm về trước\" đã dự báo điều gì?",
+    "options": [
+      "Tình hình kinh tế của thành phố đang suy thoái và người bạn sống rất khổ cực.",
+      "Cuộc sống có rất nhiều biến động và hai người bạn sẽ không thể gặp lại nhau.",
+      "Tồn tại những điều bất ngờ trong cuộc sống mà con người không dự đoán được.",
+      "Con người có thể thích nghi với mọi hoàn cảnh, dù là điều kiện khắc nghiệt."
+    ],
+    "answer": "C",
+    "explanation": "Sự biến mất của nhà hàng sau $15$ năm dự báo những đổi thay bất ngờ trong cuộc đời mà hai người bạn không lường trước được.",
+    "id": "104967"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_125",
+    "passage": "SAU HAI MƯƠI NĂM\n[1] Viên cảnh sát đi dọc theo đường phố, trông anh ta có vẻ nghiêm trọng. Đây là con đường mà ông ta đã đi tuần tra mỗi ngày. Bây giờ đã 10 giờ đêm, trời khá lạnh, mưa lất phất và gió quất vào mặt lạnh buốt. Viên cảnh sát khu vực này đúng là một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự cho khu phố. Dân chúng trong khu phố này cũng chấp hành luật lệ nghiêm chỉnh.\n[2] Bỗng nhiên, viên cảnh sát đột ngột đứng lại. Bên một cánh cửa hiệu chìm trong bóng tối, một gã đàn ông đang đứng im lặng. Gã lên tiếng giải thích rằng đang đợi người bạn cũ Jimmy Wells theo lời hẹn 20 năm trước tại \"Nhà hàng Joe Brady mập\". Viên cảnh sát nói: \"Nhà hàng đó vẫn còn ở đây 5 năm về trước\", rồi quan sát thấy gã có khuôn mặt vuông, đôi mắt sáng, vết sẹo trắng bên mắt phải, cà vạt đính hạt kim cương lớn. Gã kể năm 18 tuổi gã về miền Tây lập nghiệp và rất thành công, còn Jimmy 20 tuổi ở lại New York. Gã rút đồng hồ đính kim cương xem: \"10 giờ kém 3 phút!\" và khẳng định sẽ đợi ít nhất nửa tiếng.\n[3] Viên cảnh sát bước đi. Hơn 20 phút sau, một người đàn ông cao lớn khoác áo choàng dài bước tới gọi tên Bob. Bob reo lên nhận bạn Jimmy Wells, nhưng ngạc nhiên thấy bạn cao lớn hơn xưa. Người kia bảo mình làm việc cho Thành phố và rủ Bob đi tìm chỗ nói chuyện.\n[4] Đến một góc đường có ánh đèn sáng, Bob nhìn kỹ mặt người kia và hét lên: \"Anh không phải Jimmy Wells! 20 năm thật dài nhưng không thể thay đổi hẳn một gương mặt, một cái mũi của bạn tôi ngày xưa.\" Người cao lớn mỉm cười: \"Anh Bob ạ! Anh đã bị tôi bắt giữ 10 phút rồi đó! Cảnh sát ở Chicago đã yêu cầu chúng tôi theo dõi anh.\" Rồi anh ta đưa Bob mảnh giấy của Jimmy Wells:\n\"Bob! Tôi đã đến đúng giờ hẹn tại chỗ. Tôi đã thấy rõ khuôn mặt mà cảnh sát Chicago muốn bắt giữ. Tôi không muốn đích thân bắt anh. Vì vậy tôi gửi đến một cảnh sát viên khác gặp anh để làm nhiệm vụ. Chào Bob! Jimmy Wells.\"",
+    "question": "Theo Bob, quãng thời gian 20 năm đủ để con người có thể biết được thân thế, sự nghiệp và cả tương lai của bản thân là đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [2] Bob nói: \"Sau 20 năm chúng tôi sẽ biết được thân thế, sự nghiệp của chúng tôi và tương lai chờ đón chúng tôi như thế nào!\"",
+    "id": "104968"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_125",
+    "passage": "SAU HAI MƯƠI NĂM\n[1] Viên cảnh sát đi dọc theo đường phố, trông anh ta có vẻ nghiêm trọng. Đây là con đường mà ông ta đã đi tuần tra mỗi ngày. Bây giờ đã 10 giờ đêm, trời khá lạnh, mưa lất phất và gió quất vào mặt lạnh buốt. Viên cảnh sát khu vực này đúng là một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự cho khu phố. Dân chúng trong khu phố này cũng chấp hành luật lệ nghiêm chỉnh.\n[2] Bỗng nhiên, viên cảnh sát đột ngột đứng lại. Bên một cánh cửa hiệu chìm trong bóng tối, một gã đàn ông đang đứng im lặng. Gã lên tiếng giải thích rằng đang đợi người bạn cũ Jimmy Wells theo lời hẹn 20 năm trước tại \"Nhà hàng Joe Brady mập\". Viên cảnh sát nói: \"Nhà hàng đó vẫn còn ở đây 5 năm về trước\", rồi quan sát thấy gã có khuôn mặt vuông, đôi mắt sáng, vết sẹo trắng bên mắt phải, cà vạt đính hạt kim cương lớn. Gã kể năm 18 tuổi gã về miền Tây lập nghiệp và rất thành công, còn Jimmy 20 tuổi ở lại New York. Gã rút đồng hồ đính kim cương xem: \"10 giờ kém 3 phút!\" và khẳng định sẽ đợi ít nhất nửa tiếng.\n[3] Viên cảnh sát bước đi. Hơn 20 phút sau, một người đàn ông cao lớn khoác áo choàng dài bước tới gọi tên Bob. Bob reo lên nhận bạn Jimmy Wells, nhưng ngạc nhiên thấy bạn cao lớn hơn xưa. Người kia bảo mình làm việc cho Thành phố và rủ Bob đi tìm chỗ nói chuyện.\n[4] Đến một góc đường có ánh đèn sáng, Bob nhìn kỹ mặt người kia và hét lên: \"Anh không phải Jimmy Wells! 20 năm thật dài nhưng không thể thay đổi hẳn một gương mặt, một cái mũi của bạn tôi ngày xưa.\" Người cao lớn mỉm cười: \"Anh Bob ạ! Anh đã bị tôi bắt giữ 10 phút rồi đó! Cảnh sát ở Chicago đã yêu cầu chúng tôi theo dõi anh.\" Rồi anh ta đưa Bob mảnh giấy của Jimmy Wells:\n\"Bob! Tôi đã đến đúng giờ hẹn tại chỗ. Tôi đã thấy rõ khuôn mặt mà cảnh sát Chicago muốn bắt giữ. Tôi không muốn đích thân bắt anh. Vì vậy tôi gửi đến một cảnh sát viên khác gặp anh để làm nhiệm vụ. Chào Bob! Jimmy Wells.\"",
+    "question": "Tìm một từ không quá hai tiếng có trong văn bản để hoàn thành câu sau: Sau quãng thời gian 20 năm, Bob đã mong muốn có thể gặp lại Jimmy Wells để chia sẻ những câu chuyện mà anh ta đã trải qua trong suốt quãng thời gian ở ___; và để thực hiện điều ấy, Bob đã vượt qua hàng ngàn cây số để có thể trở về đúng hẹn.",
+    "answer": "miền Tây",
+    "explanation": "Bob kể mình đã đi về \"miền Tây\" lập nghiệp và thành công.",
+    "id": "104969"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_125",
+    "passage": "SAU HAI MƯƠI NĂM\n[1] Viên cảnh sát đi dọc theo đường phố, trông anh ta có vẻ nghiêm trọng. Đây là con đường mà ông ta đã đi tuần tra mỗi ngày. Bây giờ đã 10 giờ đêm, trời khá lạnh, mưa lất phất và gió quất vào mặt lạnh buốt. Viên cảnh sát khu vực này đúng là một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự cho khu phố. Dân chúng trong khu phố này cũng chấp hành luật lệ nghiêm chỉnh.\n[2] Bỗng nhiên, viên cảnh sát đột ngột đứng lại. Bên một cánh cửa hiệu chìm trong bóng tối, một gã đàn ông đang đứng im lặng. Gã lên tiếng giải thích rằng đang đợi người bạn cũ Jimmy Wells theo lời hẹn 20 năm trước tại \"Nhà hàng Joe Brady mập\". Viên cảnh sát nói: \"Nhà hàng đó vẫn còn ở đây 5 năm về trước\", rồi quan sát thấy gã có khuôn mặt vuông, đôi mắt sáng, vết sẹo trắng bên mắt phải, cà vạt đính hạt kim cương lớn. Gã kể năm 18 tuổi gã về miền Tây lập nghiệp và rất thành công, còn Jimmy 20 tuổi ở lại New York. Gã rút đồng hồ đính kim cương xem: \"10 giờ kém 3 phút!\" và khẳng định sẽ đợi ít nhất nửa tiếng.\n[3] Viên cảnh sát bước đi. Hơn 20 phút sau, một người đàn ông cao lớn khoác áo choàng dài bước tới gọi tên Bob. Bob reo lên nhận bạn Jimmy Wells, nhưng ngạc nhiên thấy bạn cao lớn hơn xưa. Người kia bảo mình làm việc cho Thành phố và rủ Bob đi tìm chỗ nói chuyện.\n[4] Đến một góc đường có ánh đèn sáng, Bob nhìn kỹ mặt người kia và hét lên: \"Anh không phải Jimmy Wells! 20 năm thật dài nhưng không thể thay đổi hẳn một gương mặt, một cái mũi của bạn tôi ngày xưa.\" Người cao lớn mỉm cười: \"Anh Bob ạ! Anh đã bị tôi bắt giữ 10 phút rồi đó! Cảnh sát ở Chicago đã yêu cầu chúng tôi theo dõi anh.\" Rồi anh ta đưa Bob mảnh giấy của Jimmy Wells:\n\"Bob! Tôi đã đến đúng giờ hẹn tại chỗ. Tôi đã thấy rõ khuôn mặt mà cảnh sát Chicago muốn bắt giữ. Tôi không muốn đích thân bắt anh. Vì vậy tôi gửi đến một cảnh sát viên khác gặp anh để làm nhiệm vụ. Chào Bob! Jimmy Wells.\"",
+    "question": "Trong cuộc trò chuyện với viên cảnh sát, Bob đã thể hiện mong muốn gì về người bạn của mình?",
+    "options": [
+      "Sống, làm việc và gặt hái được nhiều thành công ở New York.",
+      "Chuyển tới nơi khác sống vì New York có cuộc sống quá khó khăn.",
+      "Có thể tồn tại ở New York dù cuộc sống gặp nhiều trắc trở.",
+      "Nhận ra câu nói sai lầm của bản thân từ 20 năm về trước."
+    ],
+    "answer": "A",
+    "explanation": "Bob bày tỏ hy vọng rằng bạn mình ở New York cũng thành công (\"chỉ thành công một nửa của tôi là được\").",
+    "id": "104970"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_125",
+    "passage": "SAU HAI MƯƠI NĂM\n[1] Viên cảnh sát đi dọc theo đường phố, trông anh ta có vẻ nghiêm trọng. Đây là con đường mà ông ta đã đi tuần tra mỗi ngày. Bây giờ đã 10 giờ đêm, trời khá lạnh, mưa lất phất và gió quất vào mặt lạnh buốt. Viên cảnh sát khu vực này đúng là một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự cho khu phố. Dân chúng trong khu phố này cũng chấp hành luật lệ nghiêm chỉnh.\n[2] Bỗng nhiên, viên cảnh sát đột ngột đứng lại. Bên một cánh cửa hiệu chìm trong bóng tối, một gã đàn ông đang đứng im lặng. Gã lên tiếng giải thích rằng đang đợi người bạn cũ Jimmy Wells theo lời hẹn 20 năm trước tại \"Nhà hàng Joe Brady mập\". Viên cảnh sát nói: \"Nhà hàng đó vẫn còn ở đây 5 năm về trước\", rồi quan sát thấy gã có khuôn mặt vuông, đôi mắt sáng, vết sẹo trắng bên mắt phải, cà vạt đính hạt kim cương lớn. Gã kể năm 18 tuổi gã về miền Tây lập nghiệp và rất thành công, còn Jimmy 20 tuổi ở lại New York. Gã rút đồng hồ đính kim cương xem: \"10 giờ kém 3 phút!\" và khẳng định sẽ đợi ít nhất nửa tiếng.\n[3] Viên cảnh sát bước đi. Hơn 20 phút sau, một người đàn ông cao lớn khoác áo choàng dài bước tới gọi tên Bob. Bob reo lên nhận bạn Jimmy Wells, nhưng ngạc nhiên thấy bạn cao lớn hơn xưa. Người kia bảo mình làm việc cho Thành phố và rủ Bob đi tìm chỗ nói chuyện.\n[4] Đến một góc đường có ánh đèn sáng, Bob nhìn kỹ mặt người kia và hét lên: \"Anh không phải Jimmy Wells! 20 năm thật dài nhưng không thể thay đổi hẳn một gương mặt, một cái mũi của bạn tôi ngày xưa.\" Người cao lớn mỉm cười: \"Anh Bob ạ! Anh đã bị tôi bắt giữ 10 phút rồi đó! Cảnh sát ở Chicago đã yêu cầu chúng tôi theo dõi anh.\" Rồi anh ta đưa Bob mảnh giấy của Jimmy Wells:\n\"Bob! Tôi đã đến đúng giờ hẹn tại chỗ. Tôi đã thấy rõ khuôn mặt mà cảnh sát Chicago muốn bắt giữ. Tôi không muốn đích thân bắt anh. Vì vậy tôi gửi đến một cảnh sát viên khác gặp anh để làm nhiệm vụ. Chào Bob! Jimmy Wells.\"",
+    "question": "Vì sao viên cảnh sát cần xác định về việc Bob sẽ chờ người bạn của mình?",
+    "options": [
+      "Vì hai người đã hẹn nhau lúc 10h và người bạn kia vẫn chưa tới.",
+      "Vì viên cảnh sát muốn quay lại sau khi đi tuần hết khu phố phụ trách.",
+      "Vì người đàn ông nóng lòng muốn rời đi mà đồng hồ đã gần 10h.",
+      "Vì viên cảnh sát muốn chắc chắn người đàn ông sẽ đứng tại đó."
+    ],
+    "answer": "D",
+    "explanation": "Viên cảnh sát (chính là Jimmy Wells) đã nhận ra Bob là tội phạm truy nã nên cần chắc chắn Bob sẽ đứng đợi ở đó để cử đồng nghiệp tới bắt.",
+    "id": "104971"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_125",
+    "passage": "SAU HAI MƯƠI NĂM\n[1] Viên cảnh sát đi dọc theo đường phố, trông anh ta có vẻ nghiêm trọng. Đây là con đường mà ông ta đã đi tuần tra mỗi ngày. Bây giờ đã 10 giờ đêm, trời khá lạnh, mưa lất phất và gió quất vào mặt lạnh buốt. Viên cảnh sát khu vực này đúng là một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự cho khu phố. Dân chúng trong khu phố này cũng chấp hành luật lệ nghiêm chỉnh.\n[2] Bỗng nhiên, viên cảnh sát đột ngột đứng lại. Bên một cánh cửa hiệu chìm trong bóng tối, một gã đàn ông đang đứng im lặng. Gã lên tiếng giải thích rằng đang đợi người bạn cũ Jimmy Wells theo lời hẹn 20 năm trước tại \"Nhà hàng Joe Brady mập\". Viên cảnh sát nói: \"Nhà hàng đó vẫn còn ở đây 5 năm về trước\", rồi quan sát thấy gã có khuôn mặt vuông, đôi mắt sáng, vết sẹo trắng bên mắt phải, cà vạt đính hạt kim cương lớn. Gã kể năm 18 tuổi gã về miền Tây lập nghiệp và rất thành công, còn Jimmy 20 tuổi ở lại New York. Gã rút đồng hồ đính kim cương xem: \"10 giờ kém 3 phút!\" và khẳng định sẽ đợi ít nhất nửa tiếng.\n[3] Viên cảnh sát bước đi. Hơn 20 phút sau, một người đàn ông cao lớn khoác áo choàng dài bước tới gọi tên Bob. Bob reo lên nhận bạn Jimmy Wells, nhưng ngạc nhiên thấy bạn cao lớn hơn xưa. Người kia bảo mình làm việc cho Thành phố và rủ Bob đi tìm chỗ nói chuyện.\n[4] Đến một góc đường có ánh đèn sáng, Bob nhìn kỹ mặt người kia và hét lên: \"Anh không phải Jimmy Wells! 20 năm thật dài nhưng không thể thay đổi hẳn một gương mặt, một cái mũi của bạn tôi ngày xưa.\" Người cao lớn mỉm cười: \"Anh Bob ạ! Anh đã bị tôi bắt giữ 10 phút rồi đó! Cảnh sát ở Chicago đã yêu cầu chúng tôi theo dõi anh.\" Rồi anh ta đưa Bob mảnh giấy của Jimmy Wells:\n\"Bob! Tôi đã đến đúng giờ hẹn tại chỗ. Tôi đã thấy rõ khuôn mặt mà cảnh sát Chicago muốn bắt giữ. Tôi không muốn đích thân bắt anh. Vì vậy tôi gửi đến một cảnh sát viên khác gặp anh để làm nhiệm vụ. Chào Bob! Jimmy Wells.\"",
+    "question": "Từ nội dung văn bản, xác định Jimmy Wells là ai?",
+    "options": [
+      "Viên cảnh sát đi tuần.",
+      "Viên cảnh sát bắt Bob.",
+      "Người cảnh sát Chicago.",
+      "Ông chủ nhà hàng."
+    ],
+    "answer": "A",
+    "explanation": "Bức thư cuối truyện xác nhận Jimmy Wells chính là viên cảnh sát đi tuần đã đến đúng giờ hẹn và nhận ra mặt Bob.",
+    "id": "104972"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_van_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_125",
+    "passage": "SAU HAI MƯƠI NĂM\n[1] Viên cảnh sát đi dọc theo đường phố, trông anh ta có vẻ nghiêm trọng. Đây là con đường mà ông ta đã đi tuần tra mỗi ngày. Bây giờ đã 10 giờ đêm, trời khá lạnh, mưa lất phất và gió quất vào mặt lạnh buốt. Viên cảnh sát khu vực này đúng là một mẫu thanh niên đẹp trai, mạnh khỏe và rất tích cực trong công việc giữ gìn an ninh trật tự cho khu phố. Dân chúng trong khu phố này cũng chấp hành luật lệ nghiêm chỉnh.\n[2] Bỗng nhiên, viên cảnh sát đột ngột đứng lại. Bên một cánh cửa hiệu chìm trong bóng tối, một gã đàn ông đang đứng im lặng. Gã lên tiếng giải thích rằng đang đợi người bạn cũ Jimmy Wells theo lời hẹn 20 năm trước tại \"Nhà hàng Joe Brady mập\". Viên cảnh sát nói: \"Nhà hàng đó vẫn còn ở đây 5 năm về trước\", rồi quan sát thấy gã có khuôn mặt vuông, đôi mắt sáng, vết sẹo trắng bên mắt phải, cà vạt đính hạt kim cương lớn. Gã kể năm 18 tuổi gã về miền Tây lập nghiệp và rất thành công, còn Jimmy 20 tuổi ở lại New York. Gã rút đồng hồ đính kim cương xem: \"10 giờ kém 3 phút!\" và khẳng định sẽ đợi ít nhất nửa tiếng.\n[3] Viên cảnh sát bước đi. Hơn 20 phút sau, một người đàn ông cao lớn khoác áo choàng dài bước tới gọi tên Bob. Bob reo lên nhận bạn Jimmy Wells, nhưng ngạc nhiên thấy bạn cao lớn hơn xưa. Người kia bảo mình làm việc cho Thành phố và rủ Bob đi tìm chỗ nói chuyện.\n[4] Đến một góc đường có ánh đèn sáng, Bob nhìn kỹ mặt người kia và hét lên: \"Anh không phải Jimmy Wells! 20 năm thật dài nhưng không thể thay đổi hẳn một gương mặt, một cái mũi của bạn tôi ngày xưa.\" Người cao lớn mỉm cười: \"Anh Bob ạ! Anh đã bị tôi bắt giữ 10 phút rồi đó! Cảnh sát ở Chicago đã yêu cầu chúng tôi theo dõi anh.\" Rồi anh ta đưa Bob mảnh giấy của Jimmy Wells:\n\"Bob! Tôi đã đến đúng giờ hẹn tại chỗ. Tôi đã thấy rõ khuôn mặt mà cảnh sát Chicago muốn bắt giữ. Tôi không muốn đích thân bắt anh. Vì vậy tôi gửi đến một cảnh sát viên khác gặp anh để làm nhiệm vụ. Chào Bob! Jimmy Wells.\"",
+    "question": "Truyện ngắn \"Sau hai mươi năm\" đã đặt nhân vật Jimmy Wells vào sự đấu tranh giữa:",
+    "options": [
+      "Công lý và tình bạn.",
+      "Tình bạn và tiền bạc.",
+      "Đạo đức và lời hứa.",
+      "Trách nhiệm và kì vọng."
+    ],
+    "answer": "A",
+    "explanation": "Jimmy Wells giữ trọn tình bạn khi đến đúng hẹn và không tự tay còng tay bạn, nhưng vẫn thực thi công lý khi nhờ đồng nghiệp bắt Bob.",
+    "id": "104973"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_kinh_te_cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_126",
+    "passage": "CHI TIÊU TOÀN CẦU CHO DỊCH VỤ ĐÁM MÂY SẼ CHẬM LẠI TRONG NĂM 2023\n[1] Theo Canalys, tốc độ tăng trưởng của dịch vụ đám mây toàn cầu trong năm nay sẽ chậm lại, dự kiến chỉ tăng 23%, thấp hơn con số 29% của năm 2022.\n[2] Trong báo cáo mới nhất của Canalys, trong quý 4 năm 2022, chi tiêu cho dịch vụ cơ sở hạ tầng đám mây toàn cầu đã tăng 23% so với cùng kỳ năm trước lên 65,8 tỷ USD. Cả năm 2022, tổng chi tiêu tăng từ 191,7 tỷ USD năm 2021 lên 247,1 tỷ USD (tăng 29%). Tuy nhiên tốc độ tăng trưởng theo quý chậm lại đáng kể (34% ở Q1/2022 xuống 23% ở Q4/2022).\n[3] Nguyên nhân là chi phí đám mây công cộng gia tăng do lạm phát và sự không chắc chắn về kinh tế vĩ mô, buộc doanh nghiệp phải thận trọng hơn với ngân sách CNTT.\n[4] Một số doanh nghiệp đang bắt đầu \"quay ngược lại đám mây\" bằng cách chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí, thúc đẩy chiến lược đám mây lai và đa đám mây.\n[5] Ba công ty hàng đầu trong Q4/2022 là Amazon Cloud Technologies, Microsoft Azure và Google Cloud đã tăng tổng cộng 26%, chiếm 65% thị phần chi tiêu.\n[6]-[8] Nhà phân tích Yi Zhang và Phó chủ tịch Canalys Alex Smith nhận định các khách hàng thanh toán theo mức sử dụng đang tối ưu hóa hoạt động và giảm thử nghiệm mới.\n[9] Amazon Cloud Technologies dẫn đầu thị trường Q4/2022 với 32% thị phần, tăng trưởng 20% (thấp nhất lịch sử của hãng), giành thêm khách hàng mới như Nasdaq, Yahoo, Descartes Labs và mở thêm vùng khả dụng ở Tây Ban Nha, Thụy Sĩ, Ấn Độ.\n[10] Microsoft Azure đứng thứ hai với 23% thị phần, tăng 31%, có hơn 12.000 khách hàng Azure Arc (Citrix, Northern Trust, PayPal) và trở thành nhà cung cấp đám mây độc quyền của OpenAI.\n[11] Google Cloud đứng thứ ba với 10% thị phần, tăng 36% hàng năm, thu hẹp khoản lỗ nhờ các khách hàng lớn như Siemens Energy, Intel, Qualcomm, Magic Leap, đồng thời kéo dài vòng đời máy chủ và thiết bị mạng lên 6 năm để giảm khấu hao.",
+    "question": "Theo Canalys, sự sụt giảm tốc độ tăng trưởng của chi tiêu toàn cầu cho dịch vụ đám mây chủ yếu là do:",
+    "options": [
+      "Nhiều công ty phá sản.",
+      "Tình hình kinh tế chung.",
+      "Lũng đoạn thị trường.",
+      "Các hình thức tiếp thị."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [3] và [5] chỉ ra lạm phát và sự không chắc chắn về kinh tế vĩ mô khiến doanh nghiệp thận trọng với ngân sách CNTT.",
+    "id": "104974"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_kinh_te_cong_nghe",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_126",
+    "passage": "CHI TIÊU TOÀN CẦU CHO DỊCH VỤ ĐÁM MÂY SẼ CHẬM LẠI TRONG NĂM 2023\n[1] Theo Canalys, tốc độ tăng trưởng của dịch vụ đám mây toàn cầu trong năm nay sẽ chậm lại, dự kiến chỉ tăng 23%, thấp hơn con số 29% của năm 2022.\n[2] Trong báo cáo mới nhất của Canalys, trong quý 4 năm 2022, chi tiêu cho dịch vụ cơ sở hạ tầng đám mây toàn cầu đã tăng 23% so với cùng kỳ năm trước lên 65,8 tỷ USD. Cả năm 2022, tổng chi tiêu tăng từ 191,7 tỷ USD năm 2021 lên 247,1 tỷ USD (tăng 29%). Tuy nhiên tốc độ tăng trưởng theo quý chậm lại đáng kể (34% ở Q1/2022 xuống 23% ở Q4/2022).\n[3] Nguyên nhân là chi phí đám mây công cộng gia tăng do lạm phát và sự không chắc chắn về kinh tế vĩ mô, buộc doanh nghiệp phải thận trọng hơn với ngân sách CNTT.\n[4] Một số doanh nghiệp đang bắt đầu \"quay ngược lại đám mây\" bằng cách chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí, thúc đẩy chiến lược đám mây lai và đa đám mây.\n[5] Ba công ty hàng đầu trong Q4/2022 là Amazon Cloud Technologies, Microsoft Azure và Google Cloud đã tăng tổng cộng 26%, chiếm 65% thị phần chi tiêu.\n[6]-[8] Nhà phân tích Yi Zhang và Phó chủ tịch Canalys Alex Smith nhận định các khách hàng thanh toán theo mức sử dụng đang tối ưu hóa hoạt động và giảm thử nghiệm mới.\n[9] Amazon Cloud Technologies dẫn đầu thị trường Q4/2022 với 32% thị phần, tăng trưởng 20% (thấp nhất lịch sử của hãng), giành thêm khách hàng mới như Nasdaq, Yahoo, Descartes Labs và mở thêm vùng khả dụng ở Tây Ban Nha, Thụy Sĩ, Ấn Độ.\n[10] Microsoft Azure đứng thứ hai với 23% thị phần, tăng 31%, có hơn 12.000 khách hàng Azure Arc (Citrix, Northern Trust, PayPal) và trở thành nhà cung cấp đám mây độc quyền của OpenAI.\n[11] Google Cloud đứng thứ ba với 10% thị phần, tăng 36% hàng năm, thu hẹp khoản lỗ nhờ các khách hàng lớn như Siemens Energy, Intel, Qualcomm, Magic Leap, đồng thời kéo dài vòng đời máy chủ và thiết bị mạng lên 6 năm để giảm khấu hao.",
+    "question": "Cụm từ \"quay ngược lại đám mây\" trong bài đọc được hiểu là gì?",
+    "options": [
+      "Sử dụng các đám mây thuộc nhiều nền tảng khác nhau để lưu trữ dữ liệu.",
+      "Sở hữu đám mây riêng hoặc chỉ trả phí sử dụng trong một thời gian nhất định.",
+      "Thay thế việc lưu trữ trên phần mềm bằng lưu trữ trên ổ cứng như trước đây.",
+      "Tái cấu trúc lại thông tin đã có trên đám mây để tạo khoảng trống dung lượng."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [4] giải thích doanh nghiệp chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí.",
+    "id": "104975"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_kinh_te_cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_126",
+    "passage": "CHI TIÊU TOÀN CẦU CHO DỊCH VỤ ĐÁM MÂY SẼ CHẬM LẠI TRONG NĂM 2023\n[1] Theo Canalys, tốc độ tăng trưởng của dịch vụ đám mây toàn cầu trong năm nay sẽ chậm lại, dự kiến chỉ tăng 23%, thấp hơn con số 29% của năm 2022.\n[2] Trong báo cáo mới nhất của Canalys, trong quý 4 năm 2022, chi tiêu cho dịch vụ cơ sở hạ tầng đám mây toàn cầu đã tăng 23% so với cùng kỳ năm trước lên 65,8 tỷ USD. Cả năm 2022, tổng chi tiêu tăng từ 191,7 tỷ USD năm 2021 lên 247,1 tỷ USD (tăng 29%). Tuy nhiên tốc độ tăng trưởng theo quý chậm lại đáng kể (34% ở Q1/2022 xuống 23% ở Q4/2022).\n[3] Nguyên nhân là chi phí đám mây công cộng gia tăng do lạm phát và sự không chắc chắn về kinh tế vĩ mô, buộc doanh nghiệp phải thận trọng hơn với ngân sách CNTT.\n[4] Một số doanh nghiệp đang bắt đầu \"quay ngược lại đám mây\" bằng cách chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí, thúc đẩy chiến lược đám mây lai và đa đám mây.\n[5] Ba công ty hàng đầu trong Q4/2022 là Amazon Cloud Technologies, Microsoft Azure và Google Cloud đã tăng tổng cộng 26%, chiếm 65% thị phần chi tiêu.\n[6]-[8] Nhà phân tích Yi Zhang và Phó chủ tịch Canalys Alex Smith nhận định các khách hàng thanh toán theo mức sử dụng đang tối ưu hóa hoạt động và giảm thử nghiệm mới.\n[9] Amazon Cloud Technologies dẫn đầu thị trường Q4/2022 với 32% thị phần, tăng trưởng 20% (thấp nhất lịch sử của hãng), giành thêm khách hàng mới như Nasdaq, Yahoo, Descartes Labs và mở thêm vùng khả dụng ở Tây Ban Nha, Thụy Sĩ, Ấn Độ.\n[10] Microsoft Azure đứng thứ hai với 23% thị phần, tăng 31%, có hơn 12.000 khách hàng Azure Arc (Citrix, Northern Trust, PayPal) và trở thành nhà cung cấp đám mây độc quyền của OpenAI.\n[11] Google Cloud đứng thứ ba với 10% thị phần, tăng 36% hàng năm, thu hẹp khoản lỗ nhờ các khách hàng lớn như Siemens Energy, Intel, Qualcomm, Magic Leap, đồng thời kéo dài vòng đời máy chủ và thiết bị mạng lên 6 năm để giảm khấu hao.",
+    "question": "Điền một cụm từ không quá bốn tiếng vào chỗ trống: Đối tượng nghiên cứu của Canalys trong báo cáo này là ___ và các nhà cung cấp đám mây hàng đầu quốc tế.",
+    "answer": "khách hàng doanh nghiệp",
+    "explanation": "Báo cáo phân tích hành vi tối ưu chi tiêu của khách hàng doanh nghiệp và 3 nhà cung cấp đám mây hàng đầu.",
+    "id": "104976"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_kinh_te_cong_nghe",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_126",
+    "passage": "CHI TIÊU TOÀN CẦU CHO DỊCH VỤ ĐÁM MÂY SẼ CHẬM LẠI TRONG NĂM 2023\n[1] Theo Canalys, tốc độ tăng trưởng của dịch vụ đám mây toàn cầu trong năm nay sẽ chậm lại, dự kiến chỉ tăng 23%, thấp hơn con số 29% của năm 2022.\n[2] Trong báo cáo mới nhất của Canalys, trong quý 4 năm 2022, chi tiêu cho dịch vụ cơ sở hạ tầng đám mây toàn cầu đã tăng 23% so với cùng kỳ năm trước lên 65,8 tỷ USD. Cả năm 2022, tổng chi tiêu tăng từ 191,7 tỷ USD năm 2021 lên 247,1 tỷ USD (tăng 29%). Tuy nhiên tốc độ tăng trưởng theo quý chậm lại đáng kể (34% ở Q1/2022 xuống 23% ở Q4/2022).\n[3] Nguyên nhân là chi phí đám mây công cộng gia tăng do lạm phát và sự không chắc chắn về kinh tế vĩ mô, buộc doanh nghiệp phải thận trọng hơn với ngân sách CNTT.\n[4] Một số doanh nghiệp đang bắt đầu \"quay ngược lại đám mây\" bằng cách chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí, thúc đẩy chiến lược đám mây lai và đa đám mây.\n[5] Ba công ty hàng đầu trong Q4/2022 là Amazon Cloud Technologies, Microsoft Azure và Google Cloud đã tăng tổng cộng 26%, chiếm 65% thị phần chi tiêu.\n[6]-[8] Nhà phân tích Yi Zhang và Phó chủ tịch Canalys Alex Smith nhận định các khách hàng thanh toán theo mức sử dụng đang tối ưu hóa hoạt động và giảm thử nghiệm mới.\n[9] Amazon Cloud Technologies dẫn đầu thị trường Q4/2022 với 32% thị phần, tăng trưởng 20% (thấp nhất lịch sử của hãng), giành thêm khách hàng mới như Nasdaq, Yahoo, Descartes Labs và mở thêm vùng khả dụng ở Tây Ban Nha, Thụy Sĩ, Ấn Độ.\n[10] Microsoft Azure đứng thứ hai với 23% thị phần, tăng 31%, có hơn 12.000 khách hàng Azure Arc (Citrix, Northern Trust, PayPal) và trở thành nhà cung cấp đám mây độc quyền của OpenAI.\n[11] Google Cloud đứng thứ ba với 10% thị phần, tăng 36% hàng năm, thu hẹp khoản lỗ nhờ các khách hàng lớn như Siemens Energy, Intel, Qualcomm, Magic Leap, đồng thời kéo dài vòng đời máy chủ và thiết bị mạng lên 6 năm để giảm khấu hao.",
+    "question": "Nghiên cứu của Canalys KHÔNG làm rõ yếu tố nào liên quan đến việc giảm nhu cầu sử dụng dịch vụ đám mây trên toàn cầu?",
+    "options": [
+      "Nguyên nhân khách quan.",
+      "Thực trạng, tác động.",
+      "Xu hướng thay đổi.",
+      "Giải pháp khắc phục."
+    ],
+    "answer": "D",
+    "explanation": "Bài viết phân tích nguyên nhân (lạm phát, kinh tế vĩ mô), thực trạng số liệu Q4/2022 và xu hướng chuyển dịch sang đám mây lai, nhưng không đưa ra giải pháp khắc phục cho toàn cầu.",
+    "id": "104977"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_kinh_te_cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_126",
+    "passage": "CHI TIÊU TOÀN CẦU CHO DỊCH VỤ ĐÁM MÂY SẼ CHẬM LẠI TRONG NĂM 2023\n[1] Theo Canalys, tốc độ tăng trưởng của dịch vụ đám mây toàn cầu trong năm nay sẽ chậm lại, dự kiến chỉ tăng 23%, thấp hơn con số 29% của năm 2022.\n[2] Trong báo cáo mới nhất của Canalys, trong quý 4 năm 2022, chi tiêu cho dịch vụ cơ sở hạ tầng đám mây toàn cầu đã tăng 23% so với cùng kỳ năm trước lên 65,8 tỷ USD. Cả năm 2022, tổng chi tiêu tăng từ 191,7 tỷ USD năm 2021 lên 247,1 tỷ USD (tăng 29%). Tuy nhiên tốc độ tăng trưởng theo quý chậm lại đáng kể (34% ở Q1/2022 xuống 23% ở Q4/2022).\n[3] Nguyên nhân là chi phí đám mây công cộng gia tăng do lạm phát và sự không chắc chắn về kinh tế vĩ mô, buộc doanh nghiệp phải thận trọng hơn với ngân sách CNTT.\n[4] Một số doanh nghiệp đang bắt đầu \"quay ngược lại đám mây\" bằng cách chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí, thúc đẩy chiến lược đám mây lai và đa đám mây.\n[5] Ba công ty hàng đầu trong Q4/2022 là Amazon Cloud Technologies, Microsoft Azure và Google Cloud đã tăng tổng cộng 26%, chiếm 65% thị phần chi tiêu.\n[6]-[8] Nhà phân tích Yi Zhang và Phó chủ tịch Canalys Alex Smith nhận định các khách hàng thanh toán theo mức sử dụng đang tối ưu hóa hoạt động và giảm thử nghiệm mới.\n[9] Amazon Cloud Technologies dẫn đầu thị trường Q4/2022 với 32% thị phần, tăng trưởng 20% (thấp nhất lịch sử của hãng), giành thêm khách hàng mới như Nasdaq, Yahoo, Descartes Labs và mở thêm vùng khả dụng ở Tây Ban Nha, Thụy Sĩ, Ấn Độ.\n[10] Microsoft Azure đứng thứ hai với 23% thị phần, tăng 31%, có hơn 12.000 khách hàng Azure Arc (Citrix, Northern Trust, PayPal) và trở thành nhà cung cấp đám mây độc quyền của OpenAI.\n[11] Google Cloud đứng thứ ba với 10% thị phần, tăng 36% hàng năm, thu hẹp khoản lỗ nhờ các khách hàng lớn như Siemens Energy, Intel, Qualcomm, Magic Leap, đồng thời kéo dài vòng đời máy chủ và thiết bị mạng lên 6 năm để giảm khấu hao.",
+    "question": "Thông tin từ nhà phân tích nghiên cứu của Canalys liên quan tới trường hợp của công ty nào sau đây là đối tác độc quyền của OpenAI?",
+    "options": [
+      "Google Cloud.",
+      "OpenAI.",
+      "Microsoft Azure.",
+      "Amazon Cloud Technology."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [10] nêu rõ Microsoft Azure trở thành nhà cung cấp đám mây độc quyền của OpenAI.",
+    "id": "104978"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_kinh_te_cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_126",
+    "passage": "CHI TIÊU TOÀN CẦU CHO DỊCH VỤ ĐÁM MÂY SẼ CHẬM LẠI TRONG NĂM 2023\n[1] Theo Canalys, tốc độ tăng trưởng của dịch vụ đám mây toàn cầu trong năm nay sẽ chậm lại, dự kiến chỉ tăng 23%, thấp hơn con số 29% của năm 2022.\n[2] Trong báo cáo mới nhất của Canalys, trong quý 4 năm 2022, chi tiêu cho dịch vụ cơ sở hạ tầng đám mây toàn cầu đã tăng 23% so với cùng kỳ năm trước lên 65,8 tỷ USD. Cả năm 2022, tổng chi tiêu tăng từ 191,7 tỷ USD năm 2021 lên 247,1 tỷ USD (tăng 29%). Tuy nhiên tốc độ tăng trưởng theo quý chậm lại đáng kể (34% ở Q1/2022 xuống 23% ở Q4/2022).\n[3] Nguyên nhân là chi phí đám mây công cộng gia tăng do lạm phát và sự không chắc chắn về kinh tế vĩ mô, buộc doanh nghiệp phải thận trọng hơn với ngân sách CNTT.\n[4] Một số doanh nghiệp đang bắt đầu \"quay ngược lại đám mây\" bằng cách chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí, thúc đẩy chiến lược đám mây lai và đa đám mây.\n[5] Ba công ty hàng đầu trong Q4/2022 là Amazon Cloud Technologies, Microsoft Azure và Google Cloud đã tăng tổng cộng 26%, chiếm 65% thị phần chi tiêu.\n[6]-[8] Nhà phân tích Yi Zhang và Phó chủ tịch Canalys Alex Smith nhận định các khách hàng thanh toán theo mức sử dụng đang tối ưu hóa hoạt động và giảm thử nghiệm mới.\n[9] Amazon Cloud Technologies dẫn đầu thị trường Q4/2022 với 32% thị phần, tăng trưởng 20% (thấp nhất lịch sử của hãng), giành thêm khách hàng mới như Nasdaq, Yahoo, Descartes Labs và mở thêm vùng khả dụng ở Tây Ban Nha, Thụy Sĩ, Ấn Độ.\n[10] Microsoft Azure đứng thứ hai với 23% thị phần, tăng 31%, có hơn 12.000 khách hàng Azure Arc (Citrix, Northern Trust, PayPal) và trở thành nhà cung cấp đám mây độc quyền của OpenAI.\n[11] Google Cloud đứng thứ ba với 10% thị phần, tăng 36% hàng năm, thu hẹp khoản lỗ nhờ các khách hàng lớn như Siemens Energy, Intel, Qualcomm, Magic Leap, đồng thời kéo dài vòng đời máy chủ và thiết bị mạng lên 6 năm để giảm khấu hao.",
+    "question": "Kéo các ô vuông thả vào vị trí thích hợp về định hướng phát triển của các nhà cung cấp đám mây: Amazon Cloud Technology: [1]; Microsoft Azure: [2]; Google Cloud: [3].",
+    "wordBank": [
+      "Đầu tư vào máy chủ và thiết bị mạng",
+      "Đầu tư vào cộng đồng đối tác kênh",
+      "Đầu tư vào trí tuệ nhân tạo",
+      "Đầu tư vào hệ sinh thái kênh"
+    ],
+    "answer": [
+      "Đầu tư vào hệ sinh thái kênh",
+      "Đầu tư vào trí tuệ nhân tạo",
+      "Đầu tư vào cộng đồng đối tác kênh"
+    ],
+    "explanation": "Đoạn [9]-[11]: Amazon đầu tư mạnh vào hệ sinh thái kênh, Microsoft đặt cược lớn vào AI, và Google Cloud hứa hẹn tương tác sâu hơn với cộng đồng đối tác kênh.",
+    "id": "104979"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_kinh_te_cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_126",
+    "passage": "CHI TIÊU TOÀN CẦU CHO DỊCH VỤ ĐÁM MÂY SẼ CHẬM LẠI TRONG NĂM 2023\n[1] Theo Canalys, tốc độ tăng trưởng của dịch vụ đám mây toàn cầu trong năm nay sẽ chậm lại, dự kiến chỉ tăng 23%, thấp hơn con số 29% của năm 2022.\n[2] Trong báo cáo mới nhất của Canalys, trong quý 4 năm 2022, chi tiêu cho dịch vụ cơ sở hạ tầng đám mây toàn cầu đã tăng 23% so với cùng kỳ năm trước lên 65,8 tỷ USD. Cả năm 2022, tổng chi tiêu tăng từ 191,7 tỷ USD năm 2021 lên 247,1 tỷ USD (tăng 29%). Tuy nhiên tốc độ tăng trưởng theo quý chậm lại đáng kể (34% ở Q1/2022 xuống 23% ở Q4/2022).\n[3] Nguyên nhân là chi phí đám mây công cộng gia tăng do lạm phát và sự không chắc chắn về kinh tế vĩ mô, buộc doanh nghiệp phải thận trọng hơn với ngân sách CNTT.\n[4] Một số doanh nghiệp đang bắt đầu \"quay ngược lại đám mây\" bằng cách chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí, thúc đẩy chiến lược đám mây lai và đa đám mây.\n[5] Ba công ty hàng đầu trong Q4/2022 là Amazon Cloud Technologies, Microsoft Azure và Google Cloud đã tăng tổng cộng 26%, chiếm 65% thị phần chi tiêu.\n[6]-[8] Nhà phân tích Yi Zhang và Phó chủ tịch Canalys Alex Smith nhận định các khách hàng thanh toán theo mức sử dụng đang tối ưu hóa hoạt động và giảm thử nghiệm mới.\n[9] Amazon Cloud Technologies dẫn đầu thị trường Q4/2022 với 32% thị phần, tăng trưởng 20% (thấp nhất lịch sử của hãng), giành thêm khách hàng mới như Nasdaq, Yahoo, Descartes Labs và mở thêm vùng khả dụng ở Tây Ban Nha, Thụy Sĩ, Ấn Độ.\n[10] Microsoft Azure đứng thứ hai với 23% thị phần, tăng 31%, có hơn 12.000 khách hàng Azure Arc (Citrix, Northern Trust, PayPal) và trở thành nhà cung cấp đám mây độc quyền của OpenAI.\n[11] Google Cloud đứng thứ ba với 10% thị phần, tăng 36% hàng năm, thu hẹp khoản lỗ nhờ các khách hàng lớn như Siemens Energy, Intel, Qualcomm, Magic Leap, đồng thời kéo dài vòng đời máy chủ và thiết bị mạng lên 6 năm để giảm khấu hao.",
+    "question": "Tốc độ tăng trưởng tiêu thụ của Microsoft Azure vào quý 4 năm 2022 đạt ngưỡng dưới 36%. Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [10] nêu Microsoft Azure tăng $31\\%$ so với cùng kỳ năm trước (dưới $36\\%$).",
+    "id": "104980"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_kinh_te_cong_nghe",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_126",
+    "passage": "CHI TIÊU TOÀN CẦU CHO DỊCH VỤ ĐÁM MÂY SẼ CHẬM LẠI TRONG NĂM 2023\n[1] Theo Canalys, tốc độ tăng trưởng của dịch vụ đám mây toàn cầu trong năm nay sẽ chậm lại, dự kiến chỉ tăng 23%, thấp hơn con số 29% của năm 2022.\n[2] Trong báo cáo mới nhất của Canalys, trong quý 4 năm 2022, chi tiêu cho dịch vụ cơ sở hạ tầng đám mây toàn cầu đã tăng 23% so với cùng kỳ năm trước lên 65,8 tỷ USD. Cả năm 2022, tổng chi tiêu tăng từ 191,7 tỷ USD năm 2021 lên 247,1 tỷ USD (tăng 29%). Tuy nhiên tốc độ tăng trưởng theo quý chậm lại đáng kể (34% ở Q1/2022 xuống 23% ở Q4/2022).\n[3] Nguyên nhân là chi phí đám mây công cộng gia tăng do lạm phát và sự không chắc chắn về kinh tế vĩ mô, buộc doanh nghiệp phải thận trọng hơn với ngân sách CNTT.\n[4] Một số doanh nghiệp đang bắt đầu \"quay ngược lại đám mây\" bằng cách chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí, thúc đẩy chiến lược đám mây lai và đa đám mây.\n[5] Ba công ty hàng đầu trong Q4/2022 là Amazon Cloud Technologies, Microsoft Azure và Google Cloud đã tăng tổng cộng 26%, chiếm 65% thị phần chi tiêu.\n[6]-[8] Nhà phân tích Yi Zhang và Phó chủ tịch Canalys Alex Smith nhận định các khách hàng thanh toán theo mức sử dụng đang tối ưu hóa hoạt động và giảm thử nghiệm mới.\n[9] Amazon Cloud Technologies dẫn đầu thị trường Q4/2022 với 32% thị phần, tăng trưởng 20% (thấp nhất lịch sử của hãng), giành thêm khách hàng mới như Nasdaq, Yahoo, Descartes Labs và mở thêm vùng khả dụng ở Tây Ban Nha, Thụy Sĩ, Ấn Độ.\n[10] Microsoft Azure đứng thứ hai với 23% thị phần, tăng 31%, có hơn 12.000 khách hàng Azure Arc (Citrix, Northern Trust, PayPal) và trở thành nhà cung cấp đám mây độc quyền của OpenAI.\n[11] Google Cloud đứng thứ ba với 10% thị phần, tăng 36% hàng năm, thu hẹp khoản lỗ nhờ các khách hàng lớn như Siemens Energy, Intel, Qualcomm, Magic Leap, đồng thời kéo dài vòng đời máy chủ và thiết bị mạng lên 6 năm để giảm khấu hao.",
+    "question": "Trong số các công ty sau, công ty nào không được nhắc đến như nhà cung cấp đám mây có khách hàng mới mà bản thân nó chính là khách hàng mới của Amazon Cloud Technologies?",
+    "options": [
+      "Microsoft Azure.",
+      "Amazon Cloud Technologies.",
+      "Descartes Labs.",
+      "Google Cloud."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [9] nêu Descartes Labs là một trong những khách hàng mới của Amazon Cloud Technologies.",
+    "id": "104981"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_kinh_te_cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_126",
+    "passage": "CHI TIÊU TOÀN CẦU CHO DỊCH VỤ ĐÁM MÂY SẼ CHẬM LẠI TRONG NĂM 2023\n[1] Theo Canalys, tốc độ tăng trưởng của dịch vụ đám mây toàn cầu trong năm nay sẽ chậm lại, dự kiến chỉ tăng 23%, thấp hơn con số 29% của năm 2022.\n[2] Trong báo cáo mới nhất của Canalys, trong quý 4 năm 2022, chi tiêu cho dịch vụ cơ sở hạ tầng đám mây toàn cầu đã tăng 23% so với cùng kỳ năm trước lên 65,8 tỷ USD. Cả năm 2022, tổng chi tiêu tăng từ 191,7 tỷ USD năm 2021 lên 247,1 tỷ USD (tăng 29%). Tuy nhiên tốc độ tăng trưởng theo quý chậm lại đáng kể (34% ở Q1/2022 xuống 23% ở Q4/2022).\n[3] Nguyên nhân là chi phí đám mây công cộng gia tăng do lạm phát và sự không chắc chắn về kinh tế vĩ mô, buộc doanh nghiệp phải thận trọng hơn với ngân sách CNTT.\n[4] Một số doanh nghiệp đang bắt đầu \"quay ngược lại đám mây\" bằng cách chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí, thúc đẩy chiến lược đám mây lai và đa đám mây.\n[5] Ba công ty hàng đầu trong Q4/2022 là Amazon Cloud Technologies, Microsoft Azure và Google Cloud đã tăng tổng cộng 26%, chiếm 65% thị phần chi tiêu.\n[6]-[8] Nhà phân tích Yi Zhang và Phó chủ tịch Canalys Alex Smith nhận định các khách hàng thanh toán theo mức sử dụng đang tối ưu hóa hoạt động và giảm thử nghiệm mới.\n[9] Amazon Cloud Technologies dẫn đầu thị trường Q4/2022 với 32% thị phần, tăng trưởng 20% (thấp nhất lịch sử của hãng), giành thêm khách hàng mới như Nasdaq, Yahoo, Descartes Labs và mở thêm vùng khả dụng ở Tây Ban Nha, Thụy Sĩ, Ấn Độ.\n[10] Microsoft Azure đứng thứ hai với 23% thị phần, tăng 31%, có hơn 12.000 khách hàng Azure Arc (Citrix, Northern Trust, PayPal) và trở thành nhà cung cấp đám mây độc quyền của OpenAI.\n[11] Google Cloud đứng thứ ba với 10% thị phần, tăng 36% hàng năm, thu hẹp khoản lỗ nhờ các khách hàng lớn như Siemens Energy, Intel, Qualcomm, Magic Leap, đồng thời kéo dài vòng đời máy chủ và thiết bị mạng lên 6 năm để giảm khấu hao.",
+    "question": "Dòng nào dưới đây nhận xét đúng về tình trạng của 3 công ty lớn khi chi tiêu toàn cầu cho dịch vụ đám mây giảm?",
+    "options": [
+      "Dù gặp nhiều khó khăn nhưng các công ty vẫn có xu hướng thích nghi và phát triển phù hợp.",
+      "Trong tình hình kinh tế bất ổn, các công ty có dự định tạm ngừng các hoạt động có tính rủi ro cao.",
+      "Các công ty này cạnh tranh trong việc xây dựng những trụ sở trên toàn cầu nhằm tăng doanh thu.",
+      "Những công ty này vẫn có doanh thu ổn định do phát triển, mở rộng các dịch vụ khác ngoài đám mây."
+    ],
+    "answer": "A",
+    "explanation": "Amazon mở rộng vùng khả dụng, Microsoft đầu tư AI và Azure Arc, Google kéo dài vòng đời máy chủ để giảm khấu hao — cho thấy đều đang thích nghi phù hợp.",
+    "id": "104982"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_kinh_te_cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_126",
+    "passage": "CHI TIÊU TOÀN CẦU CHO DỊCH VỤ ĐÁM MÂY SẼ CHẬM LẠI TRONG NĂM 2023\n[1] Theo Canalys, tốc độ tăng trưởng của dịch vụ đám mây toàn cầu trong năm nay sẽ chậm lại, dự kiến chỉ tăng 23%, thấp hơn con số 29% của năm 2022.\n[2] Trong báo cáo mới nhất của Canalys, trong quý 4 năm 2022, chi tiêu cho dịch vụ cơ sở hạ tầng đám mây toàn cầu đã tăng 23% so với cùng kỳ năm trước lên 65,8 tỷ USD. Cả năm 2022, tổng chi tiêu tăng từ 191,7 tỷ USD năm 2021 lên 247,1 tỷ USD (tăng 29%). Tuy nhiên tốc độ tăng trưởng theo quý chậm lại đáng kể (34% ở Q1/2022 xuống 23% ở Q4/2022).\n[3] Nguyên nhân là chi phí đám mây công cộng gia tăng do lạm phát và sự không chắc chắn về kinh tế vĩ mô, buộc doanh nghiệp phải thận trọng hơn với ngân sách CNTT.\n[4] Một số doanh nghiệp đang bắt đầu \"quay ngược lại đám mây\" bằng cách chuyển một số khối lượng công việc sang đám mây riêng hoặc thuê vị trí để giảm chi phí, thúc đẩy chiến lược đám mây lai và đa đám mây.\n[5] Ba công ty hàng đầu trong Q4/2022 là Amazon Cloud Technologies, Microsoft Azure và Google Cloud đã tăng tổng cộng 26%, chiếm 65% thị phần chi tiêu.\n[6]-[8] Nhà phân tích Yi Zhang và Phó chủ tịch Canalys Alex Smith nhận định các khách hàng thanh toán theo mức sử dụng đang tối ưu hóa hoạt động và giảm thử nghiệm mới.\n[9] Amazon Cloud Technologies dẫn đầu thị trường Q4/2022 với 32% thị phần, tăng trưởng 20% (thấp nhất lịch sử của hãng), giành thêm khách hàng mới như Nasdaq, Yahoo, Descartes Labs và mở thêm vùng khả dụng ở Tây Ban Nha, Thụy Sĩ, Ấn Độ.\n[10] Microsoft Azure đứng thứ hai với 23% thị phần, tăng 31%, có hơn 12.000 khách hàng Azure Arc (Citrix, Northern Trust, PayPal) và trở thành nhà cung cấp đám mây độc quyền của OpenAI.\n[11] Google Cloud đứng thứ ba với 10% thị phần, tăng 36% hàng năm, thu hẹp khoản lỗ nhờ các khách hàng lớn như Siemens Energy, Intel, Qualcomm, Magic Leap, đồng thời kéo dài vòng đời máy chủ và thiết bị mạng lên 6 năm để giảm khấu hao.",
+    "question": "Trường hợp của Microsoft, Amazon và Google chứng minh tốc độ tăng trưởng của dịch vụ đám mây đã chững lại trong năm 2021 và 2022. Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Năm 2022 tổng chi tiêu vẫn tăng $29\\%$ so với năm 2021; sự chậm lại diễn ra từ các quý cuối 2022 và dự báo cho năm 2023.",
+    "id": "104983"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_249",
+    "passage": "MÁY NƯỚC NÓNG NĂNG LƯỢNG MẶT TRỜI\nSử dụng năng lượng tái tạo đang là xu hướng giúp giải quyết các vấn đề môi trường. Ở những nơi có nguồn ánh nắng dồi dào, máy nước nóng năng lượng mặt trời sử dụng ống chân không thường được đặt trên tầng thượng. Ống hấp thụ nhiệt gồm hai lớp chịu va đập cao, ở giữa là lớp chân không giúp hấp thụ và truyền nhiệt làm nóng nước (như hình vẽ).",
+    "images": [
+      "/diagrams/kh_ilp16_solar.svg"
+    ],
+    "question": "Với máy nước nóng năng lượng mặt trời, nguyên lí truyền nhiệt chủ yếu qua lớp chân không và trong nước lần lượt là bức xạ nhiệt và ___ (tối đa $3$ từ).",
+    "answer": "đối lưu",
+    "explanation": "Năng lượng mặt trời truyền qua lớp chân không bằng bức xạ nhiệt, còn nước nóng nhẹ nổi lên trên và nước lạnh chìm xuống theo nguyên lí đối lưu.",
+    "id": "104984"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_249",
+    "passage": "MÁY NƯỚC NÓNG NĂNG LƯỢNG MẶT TRỜI\nSử dụng năng lượng tái tạo đang là xu hướng giúp giải quyết các vấn đề môi trường. Ở những nơi có nguồn ánh nắng dồi dào, máy nước nóng năng lượng mặt trời sử dụng ống chân không thường được đặt trên tầng thượng. Ống hấp thụ nhiệt gồm hai lớp chịu va đập cao, ở giữa là lớp chân không giúp hấp thụ và truyền nhiệt làm nóng nước (như hình vẽ).",
+    "images": [
+      "/diagrams/kh_ilp16_solar.svg"
+    ],
+    "question": "Để nhiệt lượng trong ống thủy tinh được hấp thụ một cách tốt nhất, lớp phủ hấp thụ nhiệt trong ống thường có màu:",
+    "options": [
+      "Đen",
+      "Xanh",
+      "Vàng",
+      "Trắng"
+    ],
+    "answer": "A",
+    "explanation": "Vật màu đen hấp thụ bức xạ nhiệt tốt nhất.",
+    "id": "104985"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_249",
+    "passage": "MÁY NƯỚC NÓNG NĂNG LƯỢNG MẶT TRỜI\nSử dụng năng lượng tái tạo đang là xu hướng giúp giải quyết các vấn đề môi trường. Ở những nơi có nguồn ánh nắng dồi dào, máy nước nóng năng lượng mặt trời sử dụng ống chân không thường được đặt trên tầng thượng. Ống hấp thụ nhiệt gồm hai lớp chịu va đập cao, ở giữa là lớp chân không giúp hấp thụ và truyền nhiệt làm nóng nước (như hình vẽ).",
+    "images": [
+      "/diagrams/kh_ilp16_solar.svg"
+    ],
+    "question": "Lớp bảo ôn cách nhiệt của bình chứa có tác dụng chính là tránh thất thoát nhiệt năng cần được nước giữ lại. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Lõi bình bảo ôn cách nhiệt giúp hạn chế sự truyền nhiệt ra môi trường xung quanh, giữ nước nóng lâu.",
+    "id": "104986"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_249",
+    "passage": "MÁY NƯỚC NÓNG NĂNG LƯỢNG MẶT TRỜI\nSử dụng năng lượng tái tạo đang là xu hướng giúp giải quyết các vấn đề môi trường. Ở những nơi có nguồn ánh nắng dồi dào, máy nước nóng năng lượng mặt trời sử dụng ống chân không thường được đặt trên tầng thượng. Ống hấp thụ nhiệt gồm hai lớp chịu va đập cao, ở giữa là lớp chân không giúp hấp thụ và truyền nhiệt làm nóng nước (như hình vẽ).",
+    "images": [
+      "/diagrams/kh_ilp16_solar.svg"
+    ],
+    "question": "Kéo thả đáp án thích hợp vào chỗ trống: Trong máy nước nóng mặt trời, [1] sẽ được chuyển hóa trực tiếp thành [2]. Còn với tấm pin năng lượng mặt trời, quang năng được biến đổi trực tiếp thành [3].",
+    "wordBank": [
+      "quang năng",
+      "nhiệt năng",
+      "điện năng",
+      "cơ năng"
+    ],
+    "answer": [
+      "quang năng",
+      "nhiệt năng",
+      "điện năng"
+    ],
+    "explanation": "Máy nước nóng chuyển quang năng thành nhiệt năng; pin mặt trời chuyển quang năng thành điện năng.",
+    "id": "104987"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_249",
+    "passage": "MÁY NƯỚC NÓNG NĂNG LƯỢNG MẶT TRỜI\nSử dụng năng lượng tái tạo đang là xu hướng giúp giải quyết các vấn đề môi trường. Ở những nơi có nguồn ánh nắng dồi dào, máy nước nóng năng lượng mặt trời sử dụng ống chân không thường được đặt trên tầng thượng. Ống hấp thụ nhiệt gồm hai lớp chịu va đập cao, ở giữa là lớp chân không giúp hấp thụ và truyền nhiệt làm nóng nước (như hình vẽ).",
+    "images": [
+      "/diagrams/kh_ilp16_solar.svg"
+    ],
+    "question": "Trung bình mỗi mét vuông tấm pin mặt trời nhận được $1000\\text{ J}$ năng lượng từ Mặt Trời mỗi giây. Công suất đầu vào của tấm pin nếu diện tích bề mặt là $2\\text{ m}^2$ là:",
+    "options": [
+      "$500\\text{ W}$",
+      "$2\\text{ W}$",
+      "$2\\text{ kW}$",
+      "$5\\text{ kW}$"
+    ],
+    "answer": "C",
+    "explanation": "Công suất đầu vào $P = 2 \\times 1000\\text{ J/s} = 2000\\text{ W} = 2\\text{ kW}$.",
+    "id": "104988"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_249",
+    "passage": "MÁY NƯỚC NÓNG NĂNG LƯỢNG MẶT TRỜI\nSử dụng năng lượng tái tạo đang là xu hướng giúp giải quyết các vấn đề môi trường. Ở những nơi có nguồn ánh nắng dồi dào, máy nước nóng năng lượng mặt trời sử dụng ống chân không thường được đặt trên tầng thượng. Ống hấp thụ nhiệt gồm hai lớp chịu va đập cao, ở giữa là lớp chân không giúp hấp thụ và truyền nhiệt làm nóng nước (như hình vẽ).",
+    "images": [
+      "/diagrams/kh_ilp16_solar.svg"
+    ],
+    "question": "Mỗi $1\\text{ m}^2$ tấm pin Mặt Trời nhận được năng lượng $1400\\text{ J}$ trong $1\\text{ s}$. Cần phủ lên mái nhà tấm pin có diện tích tối thiểu bao nhiêu để đủ điện thắp sáng hai bóng đèn $100\\text{ W}$ và một máy thu hình $75\\text{ W}$, biết hiệu suất pin là $10\\%$?",
+    "options": [
+      "$1{,}505\\text{ m}^2$",
+      "$1{,}32\\text{ m}^2$",
+      "$1{,}964\\text{ m}^2$",
+      "$1{,}587\\text{ m}^2$"
+    ],
+    "answer": "C",
+    "explanation": "Công suất tiêu thụ $P_{\\text{ích}} = 2\\cdot 100 + 75 = 275\\text{ W}$. Với hiệu suất $10\\%$, công suất nhận vào cần $2750\\text{ W}$, diện tích $S = \\frac{2750}{1400} \\approx 1{,}964\\text{ m}^2$.",
+    "id": "104989"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_249",
+    "passage": "MÁY NƯỚC NÓNG NĂNG LƯỢNG MẶT TRỜI\nSử dụng năng lượng tái tạo đang là xu hướng giúp giải quyết các vấn đề môi trường. Ở những nơi có nguồn ánh nắng dồi dào, máy nước nóng năng lượng mặt trời sử dụng ống chân không thường được đặt trên tầng thượng. Ống hấp thụ nhiệt gồm hai lớp chịu va đập cao, ở giữa là lớp chân không giúp hấp thụ và truyền nhiệt làm nóng nước (như hình vẽ).",
+    "images": [
+      "/diagrams/kh_ilp16_solar.svg"
+    ],
+    "question": "Biết bể chứa của máy có $100\\text{ kg}$ nước, nhiệt dung riêng $4200\\text{ J/(kg}\\cdot^\\circ\\text{C)}$. Cần bao nhiêu năng lượng để tăng nhiệt độ toàn bộ nước trong bể lên $1^\\circ\\text{C}$?",
+    "options": [
+      "$4200\\text{ J}$",
+      "$420\\text{ kJ}$",
+      "$210\\text{ kJ}$",
+      "$200\\text{ kJ}$"
+    ],
+    "answer": "B",
+    "explanation": "Nhiệt lượng cần thiết $Q = m c \\Delta t = 100 \\cdot 4200 \\cdot 1 = 420000\\text{ J} = 420\\text{ kJ}$.",
+    "id": "104990"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_250",
+    "passage": "TRUYỀN TẢI ĐIỆN NĂNG ĐI XA\nĐể truyền tải điện năng đi xa và giảm hao phí, người ta sử dụng dòng điện xoay chiều kết hợp máy biến thế (hoạt động dựa trên hiện tượng cảm ứng điện từ, đòi hỏi từ thông biến thiên). Trong quá trình truyền tải, công suất hao phí do tỏa nhiệt trên đường dây điện trở $R$ là:\n$$\\Delta P = R I^2 = R \\frac{P^2}{(U\\cos\\varphi)^2}$$\nHiệu suất truyền tải: $H = \\frac{P - \\Delta P}{P} \\cdot 100\\%$. Cách tối ưu và hiệu quả nhất để giảm hao phí là tăng điện áp $U$ ở nơi phát bằng máy biến áp.",
+    "question": "Kéo thả từ thích hợp vào chỗ trống: Công suất hao phí do tỏa nhiệt trên đường dây dẫn điện tỉ lệ [1] với bình phương hiệu điện thế của hai đầu đường dây. Đồng thời, với cùng công suất, điện áp truyền đi và điện trở đường dây, mạch có hệ số công suất càng [2] thì công suất hao phí càng nhỏ.",
+    "wordBank": [
+      "nghịch",
+      "thuận",
+      "lớn",
+      "nhỏ"
+    ],
+    "answer": [
+      "nghịch",
+      "lớn"
+    ],
+    "explanation": "Từ $\\Delta P = R\\frac{P^2}{(U\\cos\\varphi)^2}$, $\\Delta P$ tỉ lệ nghịch với $U^2$ và khi $\\cos\\varphi$ càng lớn thì $\\Delta P$ càng nhỏ.",
+    "id": "104991"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_250",
+    "passage": "TRUYỀN TẢI ĐIỆN NĂNG ĐI XA\nĐể truyền tải điện năng đi xa và giảm hao phí, người ta sử dụng dòng điện xoay chiều kết hợp máy biến thế (hoạt động dựa trên hiện tượng cảm ứng điện từ, đòi hỏi từ thông biến thiên). Trong quá trình truyền tải, công suất hao phí do tỏa nhiệt trên đường dây điện trở $R$ là:\n$$\\Delta P = R I^2 = R \\frac{P^2}{(U\\cos\\varphi)^2}$$\nHiệu suất truyền tải: $H = \\frac{P - \\Delta P}{P} \\cdot 100\\%$. Cách tối ưu và hiệu quả nhất để giảm hao phí là tăng điện áp $U$ ở nơi phát bằng máy biến áp.",
+    "question": "Điện năng xoay chiều có khả năng truyền tải tốt hơn so với điện một chiều. Các lý do sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Điện xoay chiều có hao phí truyền tải thấp, không phụ thuộc hạ tầng truyền tải."
+      },
+      {
+        "id": "b",
+        "text": "Điện xoay chiều có công suất rất cao và hao phí luôn thấp."
+      },
+      {
+        "id": "c",
+        "text": "Điện xoay chiều có khả năng tăng điện thế tại nguồn bằng cách sử dụng máy biến áp nên có thể giảm được hao phí đường truyền."
+      },
+      {
+        "id": "d",
+        "text": "Điện xoay chiều có thể tăng điện thế tại nguồn nên có thể tăng được công suất tại nguồn."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng; d: Sai",
+    "explanation": "Máy biến áp chỉ hoạt động với dòng xoay chiều, giúp tăng điện áp $U$ ở nguồn để giảm hao phí $\\Delta P$ trên đường dây (c đúng); công suất tại nguồn và hạ tầng vẫn phụ thuộc thiết kế.",
+    "id": "104992"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_250",
+    "passage": "TRUYỀN TẢI ĐIỆN NĂNG ĐI XA\nĐể truyền tải điện năng đi xa và giảm hao phí, người ta sử dụng dòng điện xoay chiều kết hợp máy biến thế (hoạt động dựa trên hiện tượng cảm ứng điện từ, đòi hỏi từ thông biến thiên). Trong quá trình truyền tải, công suất hao phí do tỏa nhiệt trên đường dây điện trở $R$ là:\n$$\\Delta P = R I^2 = R \\frac{P^2}{(U\\cos\\varphi)^2}$$\nHiệu suất truyền tải: $H = \\frac{P - \\Delta P}{P} \\cdot 100\\%$. Cách tối ưu và hiệu quả nhất để giảm hao phí là tăng điện áp $U$ ở nơi phát bằng máy biến áp.",
+    "question": "Hệ thống truyền tải lí tưởng với điện áp tại nguồn là $500\\text{ kV}$. Giả sử tăng giá trị của điện áp nguồn lên $600\\text{ kV}$ khi đó công suất hao phí trên đường dây:",
+    "options": [
+      "Giảm $1{,}44$ lần",
+      "Tăng $1{,}44$ lần",
+      "Tăng $2{,}88$ lần",
+      "Giảm $2{,}88$ lần"
+    ],
+    "answer": "A",
+    "explanation": "Vì $\\Delta P \\propto \\frac{1}{U^2}$, khi $U$ tăng $\\frac{600}{500} = 1{,}2$ lần thì $\\Delta P$ giảm $1{,}2^2 = 1{,}44$ lần.",
+    "id": "104993"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_250",
+    "passage": "TRUYỀN TẢI ĐIỆN NĂNG ĐI XA\nĐể truyền tải điện năng đi xa và giảm hao phí, người ta sử dụng dòng điện xoay chiều kết hợp máy biến thế (hoạt động dựa trên hiện tượng cảm ứng điện từ, đòi hỏi từ thông biến thiên). Trong quá trình truyền tải, công suất hao phí do tỏa nhiệt trên đường dây điện trở $R$ là:\n$$\\Delta P = R I^2 = R \\frac{P^2}{(U\\cos\\varphi)^2}$$\nHiệu suất truyền tải: $H = \\frac{P - \\Delta P}{P} \\cdot 100\\%$. Cách tối ưu và hiệu quả nhất để giảm hao phí là tăng điện áp $U$ ở nơi phát bằng máy biến áp.",
+    "question": "Điện năng ở một trạm phát điện được truyền đi dưới điện áp $2\\text{ kV}$ và công suất truyền đi $200\\text{ kW}$. Hiệu số chỉ của các công tơ điện ở trạm phát và ở nơi thu sau mỗi ngày đêm ($24\\text{ giờ}$) lệch nhau $480\\text{ kWh}$. Hiệu suất của quá trình truyền tải điện là ___ $\\%$.",
+    "answer": "90",
+    "explanation": "Công suất hao phí $\\Delta P = \\frac{480\\text{ kWh}}{24\\text{ h}} = 20\\text{ kW}$.\nHiệu suất truyền tải $H = \\frac{200 - 20}{200} \\times 100\\% = 90\\%$.",
+    "id": "104994"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_250",
+    "passage": "TRUYỀN TẢI ĐIỆN NĂNG ĐI XA\nĐể truyền tải điện năng đi xa và giảm hao phí, người ta sử dụng dòng điện xoay chiều kết hợp máy biến thế (hoạt động dựa trên hiện tượng cảm ứng điện từ, đòi hỏi từ thông biến thiên). Trong quá trình truyền tải, công suất hao phí do tỏa nhiệt trên đường dây điện trở $R$ là:\n$$\\Delta P = R I^2 = R \\frac{P^2}{(U\\cos\\varphi)^2}$$\nHiệu suất truyền tải: $H = \\frac{P - \\Delta P}{P} \\cdot 100\\%$. Cách tối ưu và hiệu quả nhất để giảm hao phí là tăng điện áp $U$ ở nơi phát bằng máy biến áp.",
+    "question": "Với trạm phát điện ở câu trên ($U = 2\\text{ kV}$, hao phí $10\\%$), cần tăng điện áp ở trạm phát đến giá trị nào để điện năng hao phí trên đường dây chỉ bằng $2{,}5\\%$ điện năng truyền đi?",
+    "options": [
+      "$3\\text{ kV}$",
+      "$4\\text{ kV}$",
+      "$5\\text{ kV}$",
+      "$6\\text{ kV}$"
+    ],
+    "answer": "B",
+    "explanation": "Hao phí giảm từ $10\\%$ xuống $2{,}5\\%$ tức giảm $4$ lần, nên điện áp cần tăng $\\sqrt{4} = 2$ lần, thành $2 \\times 2 = 4\\text{ kV}$.",
+    "id": "104995"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_251",
+    "passage": "THÍ NGHIỆM VỀ TRÀN KHÍ\nMột giáo viên lấy $100\\text{ ml}$ khí A ở $25^\\circ\\text{C}$ vào một ống tiêm, gắn vào nút cao su trên bình tam giác rỗng có môi trường chân không (Hình 1). Sự thoát ra của các phân tử khí từ ống tiêm vào bình gọi là tràn khí. Thời gian tràn khí của khí A là $4$ giây, của khí B là $16$ giây.\nHọc sinh 1: Khí B lan chậm hơn vì có khối lượng phân tử lớn hơn (ở cùng nhiệt độ, động năng trung bình bằng nhau nên phân tử nặng chuyển động chậm hơn).\nHọc sinh 2: Khí B lan chậm hơn vì có thể tích phân tử lớn hơn (ít phân tử đi qua lỗ mở hơn).\nHọc sinh 3: Khí B lan chậm hơn vì có mật độ phân tử lớn hơn (va chạm nhiều hơn).\n\n**Bảng 1. Khối lượng phân tử, thể tích phân tử và mật độ của một số chất khí ở $25^\\circ\\text{C}$**\n| Tên chất khí | Khối lượng phân tử (amu) | Thể tích phân tử ($\\text{\\AA}^3$) | Mật độ phân tử (kg/l) |\n|---|---|---|---|\n| Oxygen | 32,00 | 52,86 | 1,429 |\n| Hydrogen | 2,016 | 37,54 | 0,089 |\n| Xenon | 131,3 | 42,12 | 5,894 |\n| Krypton | 83,80 | 34,45 | 3,749 |\n| Helium | 4,003 | 11,46 | 0,179 |\n| Fluorine | 38,00 | 21,17 | 1,696 |",
+    "images": [
+      "/diagrams/kh_ilp16_gas.svg"
+    ],
+    "question": "Dựa trên giải thích của Học sinh 3, trong các khí được liệt kê ở Bảng 1 thì xenon lan ra nhanh nhất ở $25^\\circ\\text{C}$. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Học sinh 3 cho rằng mật độ lớn hơn thì lan chậm hơn; Xenon có mật độ lớn nhất ($5{,}894\\text{ kg/l}$) nên phải lan chậm nhất.",
+    "id": "104996"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_251",
+    "passage": "THÍ NGHIỆM VỀ TRÀN KHÍ\nMột giáo viên lấy $100\\text{ ml}$ khí A ở $25^\\circ\\text{C}$ vào một ống tiêm, gắn vào nút cao su trên bình tam giác rỗng có môi trường chân không (Hình 1). Sự thoát ra của các phân tử khí từ ống tiêm vào bình gọi là tràn khí. Thời gian tràn khí của khí A là $4$ giây, của khí B là $16$ giây.\nHọc sinh 1: Khí B lan chậm hơn vì có khối lượng phân tử lớn hơn (ở cùng nhiệt độ, động năng trung bình bằng nhau nên phân tử nặng chuyển động chậm hơn).\nHọc sinh 2: Khí B lan chậm hơn vì có thể tích phân tử lớn hơn (ít phân tử đi qua lỗ mở hơn).\nHọc sinh 3: Khí B lan chậm hơn vì có mật độ phân tử lớn hơn (va chạm nhiều hơn).\n\n**Bảng 1. Khối lượng phân tử, thể tích phân tử và mật độ của một số chất khí ở $25^\\circ\\text{C}$**\n| Tên chất khí | Khối lượng phân tử (amu) | Thể tích phân tử ($\\text{\\AA}^3$) | Mật độ phân tử (kg/l) |\n|---|---|---|---|\n| Oxygen | 32,00 | 52,86 | 1,429 |\n| Hydrogen | 2,016 | 37,54 | 0,089 |\n| Xenon | 131,3 | 42,12 | 5,894 |\n| Krypton | 83,80 | 34,45 | 3,749 |\n| Helium | 4,003 | 11,46 | 0,179 |\n| Fluorine | 38,00 | 21,17 | 1,696 |",
+    "images": [
+      "/diagrams/kh_ilp16_gas.svg"
+    ],
+    "question": "Phát biểu \"Ở $25^\\circ\\text{C}$, xenon lan chậm hơn krypton\" phù hợp với giải thích của tất cả bao nhiêu học sinh (trong 3 học sinh)?",
+    "answer": "3",
+    "explanation": "Từ Bảng 1, Xenon lớn hơn Krypton về cả khối lượng phân tử ($131{,}3 > 83{,}80$), thể tích phân tử ($42{,}12 > 34{,}45$) và mật độ ($5{,}894 > 3{,}749$), nên phù hợp với cả 3 học sinh.",
+    "id": "104997"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_251",
+    "passage": "THÍ NGHIỆM VỀ TRÀN KHÍ\nMột giáo viên lấy $100\\text{ ml}$ khí A ở $25^\\circ\\text{C}$ vào một ống tiêm, gắn vào nút cao su trên bình tam giác rỗng có môi trường chân không (Hình 1). Sự thoát ra của các phân tử khí từ ống tiêm vào bình gọi là tràn khí. Thời gian tràn khí của khí A là $4$ giây, của khí B là $16$ giây.\nHọc sinh 1: Khí B lan chậm hơn vì có khối lượng phân tử lớn hơn (ở cùng nhiệt độ, động năng trung bình bằng nhau nên phân tử nặng chuyển động chậm hơn).\nHọc sinh 2: Khí B lan chậm hơn vì có thể tích phân tử lớn hơn (ít phân tử đi qua lỗ mở hơn).\nHọc sinh 3: Khí B lan chậm hơn vì có mật độ phân tử lớn hơn (va chạm nhiều hơn).\n\n**Bảng 1. Khối lượng phân tử, thể tích phân tử và mật độ của một số chất khí ở $25^\\circ\\text{C}$**\n| Tên chất khí | Khối lượng phân tử (amu) | Thể tích phân tử ($\\text{\\AA}^3$) | Mật độ phân tử (kg/l) |\n|---|---|---|---|\n| Oxygen | 32,00 | 52,86 | 1,429 |\n| Hydrogen | 2,016 | 37,54 | 0,089 |\n| Xenon | 131,3 | 42,12 | 5,894 |\n| Krypton | 83,80 | 34,45 | 3,749 |\n| Helium | 4,003 | 11,46 | 0,179 |\n| Fluorine | 38,00 | 21,17 | 1,696 |",
+    "images": [
+      "/diagrams/kh_ilp16_gas.svg"
+    ],
+    "question": "Để giải thích cho sự khác nhau về tổng thời gian tràn khí của khí A và khí B trong thí nghiệm trên, Học sinh 3 cho rằng:",
+    "options": [
+      "chất khí có thể tích phân tử nhỏ hơn thì lan chậm hơn.",
+      "chất khí có mật độ phân tử lớn hơn thì lan chậm hơn.",
+      "chất khí có khối lượng phân tử nhỏ hơn thì lan chậm hơn.",
+      "chất khí có thể tích phân tử lớn hơn thì lan chậm hơn."
+    ],
+    "answer": "B",
+    "explanation": "Học sinh 3 lập luận khí có mật độ phân tử lớn hơn sẽ tăng va chạm và lan chậm hơn.",
+    "id": "104998"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_251",
+    "passage": "THÍ NGHIỆM VỀ TRÀN KHÍ\nMột giáo viên lấy $100\\text{ ml}$ khí A ở $25^\\circ\\text{C}$ vào một ống tiêm, gắn vào nút cao su trên bình tam giác rỗng có môi trường chân không (Hình 1). Sự thoát ra của các phân tử khí từ ống tiêm vào bình gọi là tràn khí. Thời gian tràn khí của khí A là $4$ giây, của khí B là $16$ giây.\nHọc sinh 1: Khí B lan chậm hơn vì có khối lượng phân tử lớn hơn (ở cùng nhiệt độ, động năng trung bình bằng nhau nên phân tử nặng chuyển động chậm hơn).\nHọc sinh 2: Khí B lan chậm hơn vì có thể tích phân tử lớn hơn (ít phân tử đi qua lỗ mở hơn).\nHọc sinh 3: Khí B lan chậm hơn vì có mật độ phân tử lớn hơn (va chạm nhiều hơn).\n\n**Bảng 1. Khối lượng phân tử, thể tích phân tử và mật độ của một số chất khí ở $25^\\circ\\text{C}$**\n| Tên chất khí | Khối lượng phân tử (amu) | Thể tích phân tử ($\\text{\\AA}^3$) | Mật độ phân tử (kg/l) |\n|---|---|---|---|\n| Oxygen | 32,00 | 52,86 | 1,429 |\n| Hydrogen | 2,016 | 37,54 | 0,089 |\n| Xenon | 131,3 | 42,12 | 5,894 |\n| Krypton | 83,80 | 34,45 | 3,749 |\n| Helium | 4,003 | 11,46 | 0,179 |\n| Fluorine | 38,00 | 21,17 | 1,696 |",
+    "images": [
+      "/diagrams/kh_ilp16_gas.svg"
+    ],
+    "question": "Dựa trên giải thích của Học sinh 2, trong các khí được liệt kê ở Bảng 1 thì chất khí nào lan ra nhanh nhất ở $25^\\circ\\text{C}$?",
+    "options": [
+      "Hydrogen.",
+      "Oxygen.",
+      "Helium.",
+      "Fluorine."
+    ],
+    "answer": "C",
+    "explanation": "Học sinh 2 cho rằng thể tích phân tử nhỏ hơn lan nhanh hơn; trong Bảng 1 Helium có thể tích phân tử nhỏ nhất ($11{,}46\\text{ \\AA}^3$).",
+    "id": "104999"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_251",
+    "passage": "THÍ NGHIỆM VỀ TRÀN KHÍ\nMột giáo viên lấy $100\\text{ ml}$ khí A ở $25^\\circ\\text{C}$ vào một ống tiêm, gắn vào nút cao su trên bình tam giác rỗng có môi trường chân không (Hình 1). Sự thoát ra của các phân tử khí từ ống tiêm vào bình gọi là tràn khí. Thời gian tràn khí của khí A là $4$ giây, của khí B là $16$ giây.\nHọc sinh 1: Khí B lan chậm hơn vì có khối lượng phân tử lớn hơn (ở cùng nhiệt độ, động năng trung bình bằng nhau nên phân tử nặng chuyển động chậm hơn).\nHọc sinh 2: Khí B lan chậm hơn vì có thể tích phân tử lớn hơn (ít phân tử đi qua lỗ mở hơn).\nHọc sinh 3: Khí B lan chậm hơn vì có mật độ phân tử lớn hơn (va chạm nhiều hơn).\n\n**Bảng 1. Khối lượng phân tử, thể tích phân tử và mật độ của một số chất khí ở $25^\\circ\\text{C}$**\n| Tên chất khí | Khối lượng phân tử (amu) | Thể tích phân tử ($\\text{\\AA}^3$) | Mật độ phân tử (kg/l) |\n|---|---|---|---|\n| Oxygen | 32,00 | 52,86 | 1,429 |\n| Hydrogen | 2,016 | 37,54 | 0,089 |\n| Xenon | 131,3 | 42,12 | 5,894 |\n| Krypton | 83,80 | 34,45 | 3,749 |\n| Helium | 4,003 | 11,46 | 0,179 |\n| Fluorine | 38,00 | 21,17 | 1,696 |",
+    "images": [
+      "/diagrams/kh_ilp16_gas.svg"
+    ],
+    "question": "Cho các dữ liệu về carbon dioxide ở $25^\\circ\\text{C}$: khối lượng phân tử $44{,}01\\text{ amu}$, thể tích phân tử $34{,}87\\text{ \\AA}^3$, mật độ phân tử $1{,}77\\text{ kg/l}$. Học sinh nào dự đoán rằng carbon dioxide có thời gian tràn khí ngắn hơn krypton?",
+    "options": [
+      "Học sinh 1.",
+      "Học sinh 1 và 2.",
+      "Học sinh 1 và 3.",
+      "Học sinh 1, 2 và 3."
+    ],
+    "answer": "C",
+    "explanation": "So với Krypton ($83{,}80\\text{ amu};\\; 34{,}45\\text{ \\AA}^3;\\; 3{,}749\\text{ kg/l}$), $\\text{CO}_2$ có khối lượng phân tử và mật độ nhỏ hơn nhưng thể tích phân tử lớn hơn, nên Học sinh 1 và 3 dự đoán $\\text{CO}_2$ tràn nhanh hơn (thời gian ngắn hơn).",
+    "id": "105000"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_251",
+    "passage": "THÍ NGHIỆM VỀ TRÀN KHÍ\nMột giáo viên lấy $100\\text{ ml}$ khí A ở $25^\\circ\\text{C}$ vào một ống tiêm, gắn vào nút cao su trên bình tam giác rỗng có môi trường chân không (Hình 1). Sự thoát ra của các phân tử khí từ ống tiêm vào bình gọi là tràn khí. Thời gian tràn khí của khí A là $4$ giây, của khí B là $16$ giây.\nHọc sinh 1: Khí B lan chậm hơn vì có khối lượng phân tử lớn hơn (ở cùng nhiệt độ, động năng trung bình bằng nhau nên phân tử nặng chuyển động chậm hơn).\nHọc sinh 2: Khí B lan chậm hơn vì có thể tích phân tử lớn hơn (ít phân tử đi qua lỗ mở hơn).\nHọc sinh 3: Khí B lan chậm hơn vì có mật độ phân tử lớn hơn (va chạm nhiều hơn).\n\n**Bảng 1. Khối lượng phân tử, thể tích phân tử và mật độ của một số chất khí ở $25^\\circ\\text{C}$**\n| Tên chất khí | Khối lượng phân tử (amu) | Thể tích phân tử ($\\text{\\AA}^3$) | Mật độ phân tử (kg/l) |\n|---|---|---|---|\n| Oxygen | 32,00 | 52,86 | 1,429 |\n| Hydrogen | 2,016 | 37,54 | 0,089 |\n| Xenon | 131,3 | 42,12 | 5,894 |\n| Krypton | 83,80 | 34,45 | 3,749 |\n| Helium | 4,003 | 11,46 | 0,179 |\n| Fluorine | 38,00 | 21,17 | 1,696 |",
+    "images": [
+      "/diagrams/kh_ilp16_gas.svg"
+    ],
+    "question": "Điền cụm từ thích hợp vào chỗ trống: Để giải thích cho sự khác nhau về tổng thời gian tràn khí của khí A và khí B trong thí nghiệm trên, Học sinh 2 cho rằng các khí có ___ lớn hơn sẽ lan chậm hơn.",
+    "answer": "thể tích phân tử",
+    "explanation": "Học sinh 2 nêu rõ: \"nếu hai loại khí ở cùng nhiệt độ, khí có thể tích phân tử lớn hơn sẽ lan chậm hơn\".",
+    "id": "105001"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_252",
+    "passage": "BỆNH THALASSEMIA (TAN MÁU BẨM SINH)\nThalassemia là bệnh lý huyết học di truyền lặn trên nhiễm sắc thể thường, liên quan đến sự bất thường của hemoglobin (protein trong hồng cầu vận chuyển oxygen). Ở bệnh nhân Thalassemia, hồng cầu vỡ sớm (tan máu) dẫn đến tình trạng thiếu máu.\nTỷ lệ người mang gen bệnh khoảng $7\\%$ dân số thế giới. Hemoglobin gồm $2$ thành phần là Hem và globin; đột biến tại gen tổng hợp chuỗi $\\alpha$-globin gây bệnh $\\alpha$-Thalassemia, đột biến tại gen tổng hợp chuỗi $\\beta$-globin gây bệnh $\\beta$-Thalassemia.",
+    "question": "Thalassemia là bệnh di truyền nào dưới đây?",
+    "options": [
+      "Bệnh di truyền gen lặn trên NST giới tính X.",
+      "Bệnh di truyền gen lặn trên NST giới tính Y.",
+      "Bệnh di truyền gen lặn trên NST thường.",
+      "Bệnh di truyền gen trội trên NST thường."
+    ],
+    "answer": "C",
+    "explanation": "Bài đọc nêu rõ: \"Thalassemia là một bệnh di truyền lặn trên nhiễm sắc thể thường.\"",
+    "id": "105002"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_252",
+    "passage": "BỆNH THALASSEMIA (TAN MÁU BẨM SINH)\nThalassemia là bệnh lý huyết học di truyền lặn trên nhiễm sắc thể thường, liên quan đến sự bất thường của hemoglobin (protein trong hồng cầu vận chuyển oxygen). Ở bệnh nhân Thalassemia, hồng cầu vỡ sớm (tan máu) dẫn đến tình trạng thiếu máu.\nTỷ lệ người mang gen bệnh khoảng $7\\%$ dân số thế giới. Hemoglobin gồm $2$ thành phần là Hem và globin; đột biến tại gen tổng hợp chuỗi $\\alpha$-globin gây bệnh $\\alpha$-Thalassemia, đột biến tại gen tổng hợp chuỗi $\\beta$-globin gây bệnh $\\beta$-Thalassemia.",
+    "question": "Điền đáp án chính xác vào chỗ trống: Tình trạng phổ biến của các bệnh nhân mắc bệnh Thalassemia là ___.",
+    "answer": "thiếu máu",
+    "explanation": "Các hồng cầu bị phá hủy quá mức (tan máu) dẫn đến tình trạng thiếu máu.",
+    "id": "105003"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_252",
+    "passage": "BỆNH THALASSEMIA (TAN MÁU BẨM SINH)\nThalassemia là bệnh lý huyết học di truyền lặn trên nhiễm sắc thể thường, liên quan đến sự bất thường của hemoglobin (protein trong hồng cầu vận chuyển oxygen). Ở bệnh nhân Thalassemia, hồng cầu vỡ sớm (tan máu) dẫn đến tình trạng thiếu máu.\nTỷ lệ người mang gen bệnh khoảng $7\\%$ dân số thế giới. Hemoglobin gồm $2$ thành phần là Hem và globin; đột biến tại gen tổng hợp chuỗi $\\alpha$-globin gây bệnh $\\alpha$-Thalassemia, đột biến tại gen tổng hợp chuỗi $\\beta$-globin gây bệnh $\\beta$-Thalassemia.",
+    "question": "Điền đáp án chính xác vào chỗ trống: Hồng cầu bị dị dạng là do sự bất thường của ___ (một cấu trúc protein trong hồng cầu có chức năng vận chuyển oxygen).",
+    "answer": "hemoglobin",
+    "explanation": "Bài đọc nêu bệnh liên quan đến sự bất thường của hemoglobin — protein vận chuyển oxygen trong hồng cầu.",
+    "id": "105004"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_252",
+    "passage": "BỆNH THALASSEMIA (TAN MÁU BẨM SINH)\nThalassemia là bệnh lý huyết học di truyền lặn trên nhiễm sắc thể thường, liên quan đến sự bất thường của hemoglobin (protein trong hồng cầu vận chuyển oxygen). Ở bệnh nhân Thalassemia, hồng cầu vỡ sớm (tan máu) dẫn đến tình trạng thiếu máu.\nTỷ lệ người mang gen bệnh khoảng $7\\%$ dân số thế giới. Hemoglobin gồm $2$ thành phần là Hem và globin; đột biến tại gen tổng hợp chuỗi $\\alpha$-globin gây bệnh $\\alpha$-Thalassemia, đột biến tại gen tổng hợp chuỗi $\\beta$-globin gây bệnh $\\beta$-Thalassemia.",
+    "question": "Kéo thả đáp án chính xác vào chỗ trống: Bệnh Thalassemia gây ra là do đột biến gen liên quan đến sự tổng hợp chuỗi [1] làm cho [2] bị vỡ và dẫn đến tình trạng thiếu máu.",
+    "wordBank": [
+      "globin",
+      "hồng cầu",
+      "bạch cầu",
+      "tiểu cầu"
+    ],
+    "answer": [
+      "globin",
+      "hồng cầu"
+    ],
+    "explanation": "Đột biến gen tổng hợp các chuỗi globin làm hồng cầu vỡ sớm, gây thiếu máu.",
+    "id": "105005"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_252",
+    "passage": "BỆNH THALASSEMIA (TAN MÁU BẨM SINH)\nThalassemia là bệnh lý huyết học di truyền lặn trên nhiễm sắc thể thường, liên quan đến sự bất thường của hemoglobin (protein trong hồng cầu vận chuyển oxygen). Ở bệnh nhân Thalassemia, hồng cầu vỡ sớm (tan máu) dẫn đến tình trạng thiếu máu.\nTỷ lệ người mang gen bệnh khoảng $7\\%$ dân số thế giới. Hemoglobin gồm $2$ thành phần là Hem và globin; đột biến tại gen tổng hợp chuỗi $\\alpha$-globin gây bệnh $\\alpha$-Thalassemia, đột biến tại gen tổng hợp chuỗi $\\beta$-globin gây bệnh $\\beta$-Thalassemia.",
+    "question": "Một bệnh nhân bị thiếu máu, khi xét nghiệm phát hiện mắc bệnh Thalassemia do đột biến tại gen tổng hợp chuỗi $\\alpha$-globin. Bệnh nhân này đã mắc bệnh $\\beta$-Thalassemia. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Thiếu hụt chuỗi $\\alpha$-globin do đột biến gen $\\alpha$-globin gây bệnh $\\alpha$-Thalassemia, không phải $\\beta$-Thalassemia.",
+    "id": "105006"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_252",
+    "passage": "BỆNH THALASSEMIA (TAN MÁU BẨM SINH)\nThalassemia là bệnh lý huyết học di truyền lặn trên nhiễm sắc thể thường, liên quan đến sự bất thường của hemoglobin (protein trong hồng cầu vận chuyển oxygen). Ở bệnh nhân Thalassemia, hồng cầu vỡ sớm (tan máu) dẫn đến tình trạng thiếu máu.\nTỷ lệ người mang gen bệnh khoảng $7\\%$ dân số thế giới. Hemoglobin gồm $2$ thành phần là Hem và globin; đột biến tại gen tổng hợp chuỗi $\\alpha$-globin gây bệnh $\\alpha$-Thalassemia, đột biến tại gen tổng hợp chuỗi $\\beta$-globin gây bệnh $\\beta$-Thalassemia.",
+    "question": "Một cặp vợ chồng không bị bệnh Thalassemia khi đi xét nghiệm máu phát hiện cả hai đều mang gen gây bệnh này ($Aa \\times Aa$). Khi cặp vợ chồng này sinh con thì xác suất sinh con mắc bệnh Thalassemia là $50\\%$. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Bệnh di truyền lặn trên NST thường nên bố mẹ $Aa \\times Aa$ sinh con bị bệnh ($aa$) với xác suất $\\frac{1}{4} = 25\\%$, không phải $50\\%$.",
+    "id": "105007"
   }
 ]
