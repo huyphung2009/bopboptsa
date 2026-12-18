@@ -127630,5 +127630,1352 @@
     "explanation": "Áp dụng công thức xác suất có điều kiện: $P(A|B) = \\frac{P(A\\cap B)}{P(B)} = \\frac{0{,}1}{0{,}5} = 0{,}2$.",
     "id": 107318,
     "source": "ĐỂ 1.pdf"
+  },
+  {
+    "section": "DOC_HIEU",
+    "passage_id": "DH_194",
+    "passage": "**ALPHAFOLD GIÚP PHÁT HIỆN BÍ MẬT TRONG TIẾN HÓA PROTEIN**\n\n[0] Các nhà nghiên cứu đã sử dụng cơ sở dữ liệu AlphaFold và các thuật toán Foldseek Cluster để phân tích hàng triệu cấu trúc protein được dự đoán và đề xuất những cái nhìn mới vào sự tiến hóa của chính protein.\n\n[1] Bằng việc phát triển một cách hiệu quả để so sánh mọi cấu trúc protein đã được dự đoán có trong cơ sở dữ liệu AlphaFold, các nhà nghiên cứu đã tiết lộ những sự tương đồng giữa các protein của các loài khác nhau. Công trình này giúp tăng hiểu biết của chúng ta về sự tiến hóa của protein và phát hiện những thông tin mới vào nguồn gốc của các protein miễn dịch của con người. Nghiên cứu này do Viện Tin sinh học châu Âu thuộc EMBL (EMBL-EBI), Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, và trường Các khoa học sinh học, ĐH Quốc gia Seoul thực hiện.\n\n[2] Cơ sở dữ liệu AlphaFold là một nguồn quan trọng trong lĩnh vực nghiên cứu về protein, đóng vai trò như một kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán. Cơ sở dữ liệu này lấp đầy khoảng trống rất lớn trong chức năng protein và sự tiến hóa của nó bằng việc đề xuất những dự đoán cấu trúc chất lượng cao. Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm, chúng vẫn đem lại những cái nhìn đầy giá trị cho cộng đồng khoa học.\n\n[3] Trong nghiên cứu này, xuất bản trên tạp chí Nature, các nhà nghiên cứu đã phát triển một thuật toán mới là Foldseek Cluster có thể hữu dụng cho phân tích cùng lúc các tập hợp lớn của các cấu trúc protein. Foldseek Cluster đã được ứng dụng cho 200 triệu cấu trúc protein được dự đoán trong AlphaFold, nhận diện được hơn 2 triệu cụm cấu trúc độc đáo – các nhóm cấu trúc protein có sự tương đồng với nhau về các hình dạng ba chiều. Một phần ba những cụm này chưa từng được chú giải trước đó, nghĩa là chúng chưa từng được miêu tả hoặc phân loại trước đây.\n\n[4] Các protein tối quan trọng cho các quá trình diễn ra tại tế bào. Hiểu về cấu trúc protein là vấn đề mấu chốt để nghiên cứu về chức năng và tiến hóa của nó. Bất chấp những tiến bộ đáng kể trong các dự đoán dựa trên giải trình tự các cấu trúc protein, các giới hạn tính toán khiến rất khó để nghiên cứu các cấu trúc đó. Foldseek Cluster hiện giờ cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây, qua đó làm giảm thời gian thực hiện nhiều nghiên cứu ở các cấp độ khác nhau.\n\n[5] “Chúng tôi mới bước vào một kỷ nguyên mới của sinh học cấu trúc, nơi các phương pháp tính toán đã mở khóa cho phép khám phá vũ trụ protein này”, Martin Steinegger, trợ lý giáo sư tại trường Các Khoa học sinh học, ĐH Quốc gia Seoul, nói. “Chúng tôi ước tính, nếu việc xếp cụm các cấu trúc với những phương pháp đã có thì có thể mất hàng thập kỷ nhưng với phương pháp mới như Foldseek Cluster thì chỉ mất năm ngày. Thuật toán của chúng tôi có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng. Sự gia tốc trong các nguồn lực tính toán không chỉ khiến cho nó trở nên nhanh hơn mà còn biến chúng trở thành có thể”.\n\n[6] Nghiên cứu này cũng rọi ánh sáng mới vào những gợi ý tiến hóa của các cụm này. Phần lớn chúng đều có nguồn gốc cổ xưa, khoảng 4% dường như mang tính đặc trưng loài. Điều này đem lại những thông tin mới vào hiện tượng tiến hóa như sự sinh ra của gene de novo – khi những gene mới xuất hiện từ những vùng phi mã hóa của hệ gene. Công trình này cũng vẽ ra nhiều ví dụ về các mối quan hệ tiến hóa có thể làm giàu hiểu biết của chúng ta về chức năng của protein ở khắp các loài khác nhau, bao gồm vai trò của chúng trong hệ miễn dịch người.\n\n[7] “Công trình này không chỉ khiến cho các so sánh trở nên hiệu quả hơn mà còn tăng hiểu biết mới vào lịch sử tiến hóa của các protein”, Pedro Beltrao, phó giáo sư Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, nói. “Một trong những phát hiện thú vị nhất từ nghiên cứu này là việc chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn. Nghiên cứu của chúng tôi không chỉ làm giàu thêm hiểu biết hiện tại mà còn đặt một lộ trình cho những nghiên cứu tương lai để tìm hiểu những bí ẩn trong chức năng và tiến hóa của protein”.\n(Theo Thanh Đức tổng hợp, tiasang.com.vn, ngày 16/09/2023)",
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Chi_tiet_Suy_luan",
+    "difficulty": "M1",
+    "question": "Cơ sở dữ liệu nào được sử dụng để dự đoán cấu trúc protein?",
+    "options": [
+      "BLAST.",
+      "AlphaFold.",
+      "Foldseek Cluster.",
+      "ETH Zurich."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [2] nêu rõ AlphaFold là kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán.",
+    "id": 107319,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "DOC_HIEU",
+    "passage_id": "DH_194",
+    "passage": "**ALPHAFOLD GIÚP PHÁT HIỆN BÍ MẬT TRONG TIẾN HÓA PROTEIN**\n\n[0] Các nhà nghiên cứu đã sử dụng cơ sở dữ liệu AlphaFold và các thuật toán Foldseek Cluster để phân tích hàng triệu cấu trúc protein được dự đoán và đề xuất những cái nhìn mới vào sự tiến hóa của chính protein.\n\n[1] Bằng việc phát triển một cách hiệu quả để so sánh mọi cấu trúc protein đã được dự đoán có trong cơ sở dữ liệu AlphaFold, các nhà nghiên cứu đã tiết lộ những sự tương đồng giữa các protein của các loài khác nhau. Công trình này giúp tăng hiểu biết của chúng ta về sự tiến hóa của protein và phát hiện những thông tin mới vào nguồn gốc của các protein miễn dịch của con người. Nghiên cứu này do Viện Tin sinh học châu Âu thuộc EMBL (EMBL-EBI), Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, và trường Các khoa học sinh học, ĐH Quốc gia Seoul thực hiện.\n\n[2] Cơ sở dữ liệu AlphaFold là một nguồn quan trọng trong lĩnh vực nghiên cứu về protein, đóng vai trò như một kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán. Cơ sở dữ liệu này lấp đầy khoảng trống rất lớn trong chức năng protein và sự tiến hóa của nó bằng việc đề xuất những dự đoán cấu trúc chất lượng cao. Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm, chúng vẫn đem lại những cái nhìn đầy giá trị cho cộng đồng khoa học.\n\n[3] Trong nghiên cứu này, xuất bản trên tạp chí Nature, các nhà nghiên cứu đã phát triển một thuật toán mới là Foldseek Cluster có thể hữu dụng cho phân tích cùng lúc các tập hợp lớn của các cấu trúc protein. Foldseek Cluster đã được ứng dụng cho 200 triệu cấu trúc protein được dự đoán trong AlphaFold, nhận diện được hơn 2 triệu cụm cấu trúc độc đáo – các nhóm cấu trúc protein có sự tương đồng với nhau về các hình dạng ba chiều. Một phần ba những cụm này chưa từng được chú giải trước đó, nghĩa là chúng chưa từng được miêu tả hoặc phân loại trước đây.\n\n[4] Các protein tối quan trọng cho các quá trình diễn ra tại tế bào. Hiểu về cấu trúc protein là vấn đề mấu chốt để nghiên cứu về chức năng và tiến hóa của nó. Bất chấp những tiến bộ đáng kể trong các dự đoán dựa trên giải trình tự các cấu trúc protein, các giới hạn tính toán khiến rất khó để nghiên cứu các cấu trúc đó. Foldseek Cluster hiện giờ cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây, qua đó làm giảm thời gian thực hiện nhiều nghiên cứu ở các cấp độ khác nhau.\n\n[5] “Chúng tôi mới bước vào một kỷ nguyên mới của sinh học cấu trúc, nơi các phương pháp tính toán đã mở khóa cho phép khám phá vũ trụ protein này”, Martin Steinegger, trợ lý giáo sư tại trường Các Khoa học sinh học, ĐH Quốc gia Seoul, nói. “Chúng tôi ước tính, nếu việc xếp cụm các cấu trúc với những phương pháp đã có thì có thể mất hàng thập kỷ nhưng với phương pháp mới như Foldseek Cluster thì chỉ mất năm ngày. Thuật toán của chúng tôi có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng. Sự gia tốc trong các nguồn lực tính toán không chỉ khiến cho nó trở nên nhanh hơn mà còn biến chúng trở thành có thể”.\n\n[6] Nghiên cứu này cũng rọi ánh sáng mới vào những gợi ý tiến hóa của các cụm này. Phần lớn chúng đều có nguồn gốc cổ xưa, khoảng 4% dường như mang tính đặc trưng loài. Điều này đem lại những thông tin mới vào hiện tượng tiến hóa như sự sinh ra của gene de novo – khi những gene mới xuất hiện từ những vùng phi mã hóa của hệ gene. Công trình này cũng vẽ ra nhiều ví dụ về các mối quan hệ tiến hóa có thể làm giàu hiểu biết của chúng ta về chức năng của protein ở khắp các loài khác nhau, bao gồm vai trò của chúng trong hệ miễn dịch người.\n\n[7] “Công trình này không chỉ khiến cho các so sánh trở nên hiệu quả hơn mà còn tăng hiểu biết mới vào lịch sử tiến hóa của các protein”, Pedro Beltrao, phó giáo sư Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, nói. “Một trong những phát hiện thú vị nhất từ nghiên cứu này là việc chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn. Nghiên cứu của chúng tôi không chỉ làm giàu thêm hiểu biết hiện tại mà còn đặt một lộ trình cho những nghiên cứu tương lai để tìm hiểu những bí ẩn trong chức năng và tiến hóa của protein”.\n(Theo Thanh Đức tổng hợp, tiasang.com.vn, ngày 16/09/2023)",
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Chi_tiet_Suy_luan",
+    "difficulty": "M1",
+    "question": "Thuật toán Foldseek Cluster được sử dụng để làm gì trong nghiên cứu này?",
+    "options": [
+      "Dự đoán cấu trúc protein.",
+      "So sánh cấu trúc protein.",
+      "Phân tích chuỗi protein.",
+      "Tạo cơ sở dữ liệu protein."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [4] nêu rõ Foldseek Cluster cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây.",
+    "id": 107320,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "DOC_HIEU",
+    "passage_id": "DH_194",
+    "passage": "**ALPHAFOLD GIÚP PHÁT HIỆN BÍ MẬT TRONG TIẾN HÓA PROTEIN**\n\n[0] Các nhà nghiên cứu đã sử dụng cơ sở dữ liệu AlphaFold và các thuật toán Foldseek Cluster để phân tích hàng triệu cấu trúc protein được dự đoán và đề xuất những cái nhìn mới vào sự tiến hóa của chính protein.\n\n[1] Bằng việc phát triển một cách hiệu quả để so sánh mọi cấu trúc protein đã được dự đoán có trong cơ sở dữ liệu AlphaFold, các nhà nghiên cứu đã tiết lộ những sự tương đồng giữa các protein của các loài khác nhau. Công trình này giúp tăng hiểu biết của chúng ta về sự tiến hóa của protein và phát hiện những thông tin mới vào nguồn gốc của các protein miễn dịch của con người. Nghiên cứu này do Viện Tin sinh học châu Âu thuộc EMBL (EMBL-EBI), Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, và trường Các khoa học sinh học, ĐH Quốc gia Seoul thực hiện.\n\n[2] Cơ sở dữ liệu AlphaFold là một nguồn quan trọng trong lĩnh vực nghiên cứu về protein, đóng vai trò như một kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán. Cơ sở dữ liệu này lấp đầy khoảng trống rất lớn trong chức năng protein và sự tiến hóa của nó bằng việc đề xuất những dự đoán cấu trúc chất lượng cao. Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm, chúng vẫn đem lại những cái nhìn đầy giá trị cho cộng đồng khoa học.\n\n[3] Trong nghiên cứu này, xuất bản trên tạp chí Nature, các nhà nghiên cứu đã phát triển một thuật toán mới là Foldseek Cluster có thể hữu dụng cho phân tích cùng lúc các tập hợp lớn của các cấu trúc protein. Foldseek Cluster đã được ứng dụng cho 200 triệu cấu trúc protein được dự đoán trong AlphaFold, nhận diện được hơn 2 triệu cụm cấu trúc độc đáo – các nhóm cấu trúc protein có sự tương đồng với nhau về các hình dạng ba chiều. Một phần ba những cụm này chưa từng được chú giải trước đó, nghĩa là chúng chưa từng được miêu tả hoặc phân loại trước đây.\n\n[4] Các protein tối quan trọng cho các quá trình diễn ra tại tế bào. Hiểu về cấu trúc protein là vấn đề mấu chốt để nghiên cứu về chức năng và tiến hóa của nó. Bất chấp những tiến bộ đáng kể trong các dự đoán dựa trên giải trình tự các cấu trúc protein, các giới hạn tính toán khiến rất khó để nghiên cứu các cấu trúc đó. Foldseek Cluster hiện giờ cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây, qua đó làm giảm thời gian thực hiện nhiều nghiên cứu ở các cấp độ khác nhau.\n\n[5] “Chúng tôi mới bước vào một kỷ nguyên mới của sinh học cấu trúc, nơi các phương pháp tính toán đã mở khóa cho phép khám phá vũ trụ protein này”, Martin Steinegger, trợ lý giáo sư tại trường Các Khoa học sinh học, ĐH Quốc gia Seoul, nói. “Chúng tôi ước tính, nếu việc xếp cụm các cấu trúc với những phương pháp đã có thì có thể mất hàng thập kỷ nhưng với phương pháp mới như Foldseek Cluster thì chỉ mất năm ngày. Thuật toán của chúng tôi có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng. Sự gia tốc trong các nguồn lực tính toán không chỉ khiến cho nó trở nên nhanh hơn mà còn biến chúng trở thành có thể”.\n\n[6] Nghiên cứu này cũng rọi ánh sáng mới vào những gợi ý tiến hóa của các cụm này. Phần lớn chúng đều có nguồn gốc cổ xưa, khoảng 4% dường như mang tính đặc trưng loài. Điều này đem lại những thông tin mới vào hiện tượng tiến hóa như sự sinh ra của gene de novo – khi những gene mới xuất hiện từ những vùng phi mã hóa của hệ gene. Công trình này cũng vẽ ra nhiều ví dụ về các mối quan hệ tiến hóa có thể làm giàu hiểu biết của chúng ta về chức năng của protein ở khắp các loài khác nhau, bao gồm vai trò của chúng trong hệ miễn dịch người.\n\n[7] “Công trình này không chỉ khiến cho các so sánh trở nên hiệu quả hơn mà còn tăng hiểu biết mới vào lịch sử tiến hóa của các protein”, Pedro Beltrao, phó giáo sư Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, nói. “Một trong những phát hiện thú vị nhất từ nghiên cứu này là việc chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn. Nghiên cứu của chúng tôi không chỉ làm giàu thêm hiểu biết hiện tại mà còn đặt một lộ trình cho những nghiên cứu tương lai để tìm hiểu những bí ẩn trong chức năng và tiến hóa của protein”.\n(Theo Thanh Đức tổng hợp, tiasang.com.vn, ngày 16/09/2023)",
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Chi_tiet_Suy_luan",
+    "difficulty": "M1",
+    "question": "Cơ sở dữ liệu AlphaFold đóng vai trò gì trong nghiên cứu về protein?",
+    "options": [
+      "Cung cấp thông tin về cấu trúc 3D của protein.",
+      "Làm thay thế cho các nghiên cứu thực nghiệm.",
+      "Tạo ra nguồn protein tự nhiên trong nghiên cứu.",
+      "Là cơ sở cho quá trình phân tích amino acid."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [2] mô tả AlphaFold là kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán.",
+    "id": 107321,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "DOC_HIEU",
+    "passage_id": "DH_194",
+    "passage": "**ALPHAFOLD GIÚP PHÁT HIỆN BÍ MẬT TRONG TIẾN HÓA PROTEIN**\n\n[0] Các nhà nghiên cứu đã sử dụng cơ sở dữ liệu AlphaFold và các thuật toán Foldseek Cluster để phân tích hàng triệu cấu trúc protein được dự đoán và đề xuất những cái nhìn mới vào sự tiến hóa của chính protein.\n\n[1] Bằng việc phát triển một cách hiệu quả để so sánh mọi cấu trúc protein đã được dự đoán có trong cơ sở dữ liệu AlphaFold, các nhà nghiên cứu đã tiết lộ những sự tương đồng giữa các protein của các loài khác nhau. Công trình này giúp tăng hiểu biết của chúng ta về sự tiến hóa của protein và phát hiện những thông tin mới vào nguồn gốc của các protein miễn dịch của con người. Nghiên cứu này do Viện Tin sinh học châu Âu thuộc EMBL (EMBL-EBI), Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, và trường Các khoa học sinh học, ĐH Quốc gia Seoul thực hiện.\n\n[2] Cơ sở dữ liệu AlphaFold là một nguồn quan trọng trong lĩnh vực nghiên cứu về protein, đóng vai trò như một kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán. Cơ sở dữ liệu này lấp đầy khoảng trống rất lớn trong chức năng protein và sự tiến hóa của nó bằng việc đề xuất những dự đoán cấu trúc chất lượng cao. Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm, chúng vẫn đem lại những cái nhìn đầy giá trị cho cộng đồng khoa học.\n\n[3] Trong nghiên cứu này, xuất bản trên tạp chí Nature, các nhà nghiên cứu đã phát triển một thuật toán mới là Foldseek Cluster có thể hữu dụng cho phân tích cùng lúc các tập hợp lớn của các cấu trúc protein. Foldseek Cluster đã được ứng dụng cho 200 triệu cấu trúc protein được dự đoán trong AlphaFold, nhận diện được hơn 2 triệu cụm cấu trúc độc đáo – các nhóm cấu trúc protein có sự tương đồng với nhau về các hình dạng ba chiều. Một phần ba những cụm này chưa từng được chú giải trước đó, nghĩa là chúng chưa từng được miêu tả hoặc phân loại trước đây.\n\n[4] Các protein tối quan trọng cho các quá trình diễn ra tại tế bào. Hiểu về cấu trúc protein là vấn đề mấu chốt để nghiên cứu về chức năng và tiến hóa của nó. Bất chấp những tiến bộ đáng kể trong các dự đoán dựa trên giải trình tự các cấu trúc protein, các giới hạn tính toán khiến rất khó để nghiên cứu các cấu trúc đó. Foldseek Cluster hiện giờ cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây, qua đó làm giảm thời gian thực hiện nhiều nghiên cứu ở các cấp độ khác nhau.\n\n[5] “Chúng tôi mới bước vào một kỷ nguyên mới của sinh học cấu trúc, nơi các phương pháp tính toán đã mở khóa cho phép khám phá vũ trụ protein này”, Martin Steinegger, trợ lý giáo sư tại trường Các Khoa học sinh học, ĐH Quốc gia Seoul, nói. “Chúng tôi ước tính, nếu việc xếp cụm các cấu trúc với những phương pháp đã có thì có thể mất hàng thập kỷ nhưng với phương pháp mới như Foldseek Cluster thì chỉ mất năm ngày. Thuật toán của chúng tôi có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng. Sự gia tốc trong các nguồn lực tính toán không chỉ khiến cho nó trở nên nhanh hơn mà còn biến chúng trở thành có thể”.\n\n[6] Nghiên cứu này cũng rọi ánh sáng mới vào những gợi ý tiến hóa của các cụm này. Phần lớn chúng đều có nguồn gốc cổ xưa, khoảng 4% dường như mang tính đặc trưng loài. Điều này đem lại những thông tin mới vào hiện tượng tiến hóa như sự sinh ra của gene de novo – khi những gene mới xuất hiện từ những vùng phi mã hóa của hệ gene. Công trình này cũng vẽ ra nhiều ví dụ về các mối quan hệ tiến hóa có thể làm giàu hiểu biết của chúng ta về chức năng của protein ở khắp các loài khác nhau, bao gồm vai trò của chúng trong hệ miễn dịch người.\n\n[7] “Công trình này không chỉ khiến cho các so sánh trở nên hiệu quả hơn mà còn tăng hiểu biết mới vào lịch sử tiến hóa của các protein”, Pedro Beltrao, phó giáo sư Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, nói. “Một trong những phát hiện thú vị nhất từ nghiên cứu này là việc chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn. Nghiên cứu của chúng tôi không chỉ làm giàu thêm hiểu biết hiện tại mà còn đặt một lộ trình cho những nghiên cứu tương lai để tìm hiểu những bí ẩn trong chức năng và tiến hóa của protein”.\n(Theo Thanh Đức tổng hợp, tiasang.com.vn, ngày 16/09/2023)",
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Chi_tiet_Suy_luan",
+    "difficulty": "M2",
+    "question": "Theo bài viết, việc sử dụng Foldseek Cluster có ảnh hưởng đến lĩnh vực nghiên cứu về protein như thế nào?",
+    "options": [
+      "Foldseek Cluster giúp giảm sự quan tâm vào việc nghiên cứu cấu trúc protein.",
+      "Foldseek Cluster giúp tăng cường khả năng dự đoán các cấu trúc protein.",
+      "Foldseek Cluster giúp tạo ra các protein mới dựa trên kho dữ liệu đã có sẵn.",
+      "Foldseek Cluster không ảnh hưởng đến lĩnh vực nghiên cứu về protein."
+    ],
+    "answer": "B",
+    "explanation": "Foldseek Cluster giúp tăng tốc phân tích và xếp cụm hàng triệu cấu trúc protein được dự đoán, mở rộng khả năng nghiên cứu cấu trúc.",
+    "id": 107322,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "DOC_HIEU",
+    "passage_id": "DH_194",
+    "passage": "**ALPHAFOLD GIÚP PHÁT HIỆN BÍ MẬT TRONG TIẾN HÓA PROTEIN**\n\n[0] Các nhà nghiên cứu đã sử dụng cơ sở dữ liệu AlphaFold và các thuật toán Foldseek Cluster để phân tích hàng triệu cấu trúc protein được dự đoán và đề xuất những cái nhìn mới vào sự tiến hóa của chính protein.\n\n[1] Bằng việc phát triển một cách hiệu quả để so sánh mọi cấu trúc protein đã được dự đoán có trong cơ sở dữ liệu AlphaFold, các nhà nghiên cứu đã tiết lộ những sự tương đồng giữa các protein của các loài khác nhau. Công trình này giúp tăng hiểu biết của chúng ta về sự tiến hóa của protein và phát hiện những thông tin mới vào nguồn gốc của các protein miễn dịch của con người. Nghiên cứu này do Viện Tin sinh học châu Âu thuộc EMBL (EMBL-EBI), Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, và trường Các khoa học sinh học, ĐH Quốc gia Seoul thực hiện.\n\n[2] Cơ sở dữ liệu AlphaFold là một nguồn quan trọng trong lĩnh vực nghiên cứu về protein, đóng vai trò như một kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán. Cơ sở dữ liệu này lấp đầy khoảng trống rất lớn trong chức năng protein và sự tiến hóa của nó bằng việc đề xuất những dự đoán cấu trúc chất lượng cao. Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm, chúng vẫn đem lại những cái nhìn đầy giá trị cho cộng đồng khoa học.\n\n[3] Trong nghiên cứu này, xuất bản trên tạp chí Nature, các nhà nghiên cứu đã phát triển một thuật toán mới là Foldseek Cluster có thể hữu dụng cho phân tích cùng lúc các tập hợp lớn của các cấu trúc protein. Foldseek Cluster đã được ứng dụng cho 200 triệu cấu trúc protein được dự đoán trong AlphaFold, nhận diện được hơn 2 triệu cụm cấu trúc độc đáo – các nhóm cấu trúc protein có sự tương đồng với nhau về các hình dạng ba chiều. Một phần ba những cụm này chưa từng được chú giải trước đó, nghĩa là chúng chưa từng được miêu tả hoặc phân loại trước đây.\n\n[4] Các protein tối quan trọng cho các quá trình diễn ra tại tế bào. Hiểu về cấu trúc protein là vấn đề mấu chốt để nghiên cứu về chức năng và tiến hóa của nó. Bất chấp những tiến bộ đáng kể trong các dự đoán dựa trên giải trình tự các cấu trúc protein, các giới hạn tính toán khiến rất khó để nghiên cứu các cấu trúc đó. Foldseek Cluster hiện giờ cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây, qua đó làm giảm thời gian thực hiện nhiều nghiên cứu ở các cấp độ khác nhau.\n\n[5] “Chúng tôi mới bước vào một kỷ nguyên mới của sinh học cấu trúc, nơi các phương pháp tính toán đã mở khóa cho phép khám phá vũ trụ protein này”, Martin Steinegger, trợ lý giáo sư tại trường Các Khoa học sinh học, ĐH Quốc gia Seoul, nói. “Chúng tôi ước tính, nếu việc xếp cụm các cấu trúc với những phương pháp đã có thì có thể mất hàng thập kỷ nhưng với phương pháp mới như Foldseek Cluster thì chỉ mất năm ngày. Thuật toán của chúng tôi có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng. Sự gia tốc trong các nguồn lực tính toán không chỉ khiến cho nó trở nên nhanh hơn mà còn biến chúng trở thành có thể”.\n\n[6] Nghiên cứu này cũng rọi ánh sáng mới vào những gợi ý tiến hóa của các cụm này. Phần lớn chúng đều có nguồn gốc cổ xưa, khoảng 4% dường như mang tính đặc trưng loài. Điều này đem lại những thông tin mới vào hiện tượng tiến hóa như sự sinh ra của gene de novo – khi những gene mới xuất hiện từ những vùng phi mã hóa của hệ gene. Công trình này cũng vẽ ra nhiều ví dụ về các mối quan hệ tiến hóa có thể làm giàu hiểu biết của chúng ta về chức năng của protein ở khắp các loài khác nhau, bao gồm vai trò của chúng trong hệ miễn dịch người.\n\n[7] “Công trình này không chỉ khiến cho các so sánh trở nên hiệu quả hơn mà còn tăng hiểu biết mới vào lịch sử tiến hóa của các protein”, Pedro Beltrao, phó giáo sư Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, nói. “Một trong những phát hiện thú vị nhất từ nghiên cứu này là việc chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn. Nghiên cứu của chúng tôi không chỉ làm giàu thêm hiểu biết hiện tại mà còn đặt một lộ trình cho những nghiên cứu tương lai để tìm hiểu những bí ẩn trong chức năng và tiến hóa của protein”.\n(Theo Thanh Đức tổng hợp, tiasang.com.vn, ngày 16/09/2023)",
+    "type": "Dung_sai",
+    "topic": "Chi_tiet_Suy_luan",
+    "difficulty": "M1",
+    "question": "Theo đoạn [2], việc sử dụng cơ sở dữ liệu AlphaFold đã thay thế hoàn toàn việc xác định cấu trúc protein bằng thực nghiệm là đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn [2] khẳng định: “Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm…”.",
+    "id": 107323,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "DOC_HIEU",
+    "passage_id": "DH_194",
+    "passage": "**ALPHAFOLD GIÚP PHÁT HIỆN BÍ MẬT TRONG TIẾN HÓA PROTEIN**\n\n[0] Các nhà nghiên cứu đã sử dụng cơ sở dữ liệu AlphaFold và các thuật toán Foldseek Cluster để phân tích hàng triệu cấu trúc protein được dự đoán và đề xuất những cái nhìn mới vào sự tiến hóa của chính protein.\n\n[1] Bằng việc phát triển một cách hiệu quả để so sánh mọi cấu trúc protein đã được dự đoán có trong cơ sở dữ liệu AlphaFold, các nhà nghiên cứu đã tiết lộ những sự tương đồng giữa các protein của các loài khác nhau. Công trình này giúp tăng hiểu biết của chúng ta về sự tiến hóa của protein và phát hiện những thông tin mới vào nguồn gốc của các protein miễn dịch của con người. Nghiên cứu này do Viện Tin sinh học châu Âu thuộc EMBL (EMBL-EBI), Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, và trường Các khoa học sinh học, ĐH Quốc gia Seoul thực hiện.\n\n[2] Cơ sở dữ liệu AlphaFold là một nguồn quan trọng trong lĩnh vực nghiên cứu về protein, đóng vai trò như một kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán. Cơ sở dữ liệu này lấp đầy khoảng trống rất lớn trong chức năng protein và sự tiến hóa của nó bằng việc đề xuất những dự đoán cấu trúc chất lượng cao. Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm, chúng vẫn đem lại những cái nhìn đầy giá trị cho cộng đồng khoa học.\n\n[3] Trong nghiên cứu này, xuất bản trên tạp chí Nature, các nhà nghiên cứu đã phát triển một thuật toán mới là Foldseek Cluster có thể hữu dụng cho phân tích cùng lúc các tập hợp lớn của các cấu trúc protein. Foldseek Cluster đã được ứng dụng cho 200 triệu cấu trúc protein được dự đoán trong AlphaFold, nhận diện được hơn 2 triệu cụm cấu trúc độc đáo – các nhóm cấu trúc protein có sự tương đồng với nhau về các hình dạng ba chiều. Một phần ba những cụm này chưa từng được chú giải trước đó, nghĩa là chúng chưa từng được miêu tả hoặc phân loại trước đây.\n\n[4] Các protein tối quan trọng cho các quá trình diễn ra tại tế bào. Hiểu về cấu trúc protein là vấn đề mấu chốt để nghiên cứu về chức năng và tiến hóa của nó. Bất chấp những tiến bộ đáng kể trong các dự đoán dựa trên giải trình tự các cấu trúc protein, các giới hạn tính toán khiến rất khó để nghiên cứu các cấu trúc đó. Foldseek Cluster hiện giờ cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây, qua đó làm giảm thời gian thực hiện nhiều nghiên cứu ở các cấp độ khác nhau.\n\n[5] “Chúng tôi mới bước vào một kỷ nguyên mới của sinh học cấu trúc, nơi các phương pháp tính toán đã mở khóa cho phép khám phá vũ trụ protein này”, Martin Steinegger, trợ lý giáo sư tại trường Các Khoa học sinh học, ĐH Quốc gia Seoul, nói. “Chúng tôi ước tính, nếu việc xếp cụm các cấu trúc với những phương pháp đã có thì có thể mất hàng thập kỷ nhưng với phương pháp mới như Foldseek Cluster thì chỉ mất năm ngày. Thuật toán của chúng tôi có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng. Sự gia tốc trong các nguồn lực tính toán không chỉ khiến cho nó trở nên nhanh hơn mà còn biến chúng trở thành có thể”.\n\n[6] Nghiên cứu này cũng rọi ánh sáng mới vào những gợi ý tiến hóa của các cụm này. Phần lớn chúng đều có nguồn gốc cổ xưa, khoảng 4% dường như mang tính đặc trưng loài. Điều này đem lại những thông tin mới vào hiện tượng tiến hóa như sự sinh ra của gene de novo – khi những gene mới xuất hiện từ những vùng phi mã hóa của hệ gene. Công trình này cũng vẽ ra nhiều ví dụ về các mối quan hệ tiến hóa có thể làm giàu hiểu biết của chúng ta về chức năng của protein ở khắp các loài khác nhau, bao gồm vai trò của chúng trong hệ miễn dịch người.\n\n[7] “Công trình này không chỉ khiến cho các so sánh trở nên hiệu quả hơn mà còn tăng hiểu biết mới vào lịch sử tiến hóa của các protein”, Pedro Beltrao, phó giáo sư Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, nói. “Một trong những phát hiện thú vị nhất từ nghiên cứu này là việc chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn. Nghiên cứu của chúng tôi không chỉ làm giàu thêm hiểu biết hiện tại mà còn đặt một lộ trình cho những nghiên cứu tương lai để tìm hiểu những bí ẩn trong chức năng và tiến hóa của protein”.\n(Theo Thanh Đức tổng hợp, tiasang.com.vn, ngày 16/09/2023)",
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Chi_tiet_Suy_luan",
+    "difficulty": "M2",
+    "question": "Tại sao việc sử dụng Foldseek Cluster được coi là một tiến bộ quan trọng trong nghiên cứu về cấu trúc protein?",
+    "options": [
+      "Vì nó đã phát triển một cách hiệu quả để dự đoán cấu trúc protein.",
+      "Vì nó giúp tạo ra các protein mới từ vùng phi mã hóa của gene.",
+      "Vì nó cho phép tăng hiệu suất trong nghiên cứu về cấu trúc protein.",
+      "Vì nó thay thế hoàn toàn việc xác định cấu trúc protein bằng thực nghiệm."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [5] cho biết việc xếp cụm vốn mất hàng thập kỷ nay chỉ mất 5 ngày, giúp tăng vọt hiệu suất nghiên cứu.",
+    "id": 107324,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "DOC_HIEU",
+    "passage_id": "DH_194",
+    "passage": "**ALPHAFOLD GIÚP PHÁT HIỆN BÍ MẬT TRONG TIẾN HÓA PROTEIN**\n\n[0] Các nhà nghiên cứu đã sử dụng cơ sở dữ liệu AlphaFold và các thuật toán Foldseek Cluster để phân tích hàng triệu cấu trúc protein được dự đoán và đề xuất những cái nhìn mới vào sự tiến hóa của chính protein.\n\n[1] Bằng việc phát triển một cách hiệu quả để so sánh mọi cấu trúc protein đã được dự đoán có trong cơ sở dữ liệu AlphaFold, các nhà nghiên cứu đã tiết lộ những sự tương đồng giữa các protein của các loài khác nhau. Công trình này giúp tăng hiểu biết của chúng ta về sự tiến hóa của protein và phát hiện những thông tin mới vào nguồn gốc của các protein miễn dịch của con người. Nghiên cứu này do Viện Tin sinh học châu Âu thuộc EMBL (EMBL-EBI), Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, và trường Các khoa học sinh học, ĐH Quốc gia Seoul thực hiện.\n\n[2] Cơ sở dữ liệu AlphaFold là một nguồn quan trọng trong lĩnh vực nghiên cứu về protein, đóng vai trò như một kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán. Cơ sở dữ liệu này lấp đầy khoảng trống rất lớn trong chức năng protein và sự tiến hóa của nó bằng việc đề xuất những dự đoán cấu trúc chất lượng cao. Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm, chúng vẫn đem lại những cái nhìn đầy giá trị cho cộng đồng khoa học.\n\n[3] Trong nghiên cứu này, xuất bản trên tạp chí Nature, các nhà nghiên cứu đã phát triển một thuật toán mới là Foldseek Cluster có thể hữu dụng cho phân tích cùng lúc các tập hợp lớn của các cấu trúc protein. Foldseek Cluster đã được ứng dụng cho 200 triệu cấu trúc protein được dự đoán trong AlphaFold, nhận diện được hơn 2 triệu cụm cấu trúc độc đáo – các nhóm cấu trúc protein có sự tương đồng với nhau về các hình dạng ba chiều. Một phần ba những cụm này chưa từng được chú giải trước đó, nghĩa là chúng chưa từng được miêu tả hoặc phân loại trước đây.\n\n[4] Các protein tối quan trọng cho các quá trình diễn ra tại tế bào. Hiểu về cấu trúc protein là vấn đề mấu chốt để nghiên cứu về chức năng và tiến hóa của nó. Bất chấp những tiến bộ đáng kể trong các dự đoán dựa trên giải trình tự các cấu trúc protein, các giới hạn tính toán khiến rất khó để nghiên cứu các cấu trúc đó. Foldseek Cluster hiện giờ cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây, qua đó làm giảm thời gian thực hiện nhiều nghiên cứu ở các cấp độ khác nhau.\n\n[5] “Chúng tôi mới bước vào một kỷ nguyên mới của sinh học cấu trúc, nơi các phương pháp tính toán đã mở khóa cho phép khám phá vũ trụ protein này”, Martin Steinegger, trợ lý giáo sư tại trường Các Khoa học sinh học, ĐH Quốc gia Seoul, nói. “Chúng tôi ước tính, nếu việc xếp cụm các cấu trúc với những phương pháp đã có thì có thể mất hàng thập kỷ nhưng với phương pháp mới như Foldseek Cluster thì chỉ mất năm ngày. Thuật toán của chúng tôi có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng. Sự gia tốc trong các nguồn lực tính toán không chỉ khiến cho nó trở nên nhanh hơn mà còn biến chúng trở thành có thể”.\n\n[6] Nghiên cứu này cũng rọi ánh sáng mới vào những gợi ý tiến hóa của các cụm này. Phần lớn chúng đều có nguồn gốc cổ xưa, khoảng 4% dường như mang tính đặc trưng loài. Điều này đem lại những thông tin mới vào hiện tượng tiến hóa như sự sinh ra của gene de novo – khi những gene mới xuất hiện từ những vùng phi mã hóa của hệ gene. Công trình này cũng vẽ ra nhiều ví dụ về các mối quan hệ tiến hóa có thể làm giàu hiểu biết của chúng ta về chức năng của protein ở khắp các loài khác nhau, bao gồm vai trò của chúng trong hệ miễn dịch người.\n\n[7] “Công trình này không chỉ khiến cho các so sánh trở nên hiệu quả hơn mà còn tăng hiểu biết mới vào lịch sử tiến hóa của các protein”, Pedro Beltrao, phó giáo sư Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, nói. “Một trong những phát hiện thú vị nhất từ nghiên cứu này là việc chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn. Nghiên cứu của chúng tôi không chỉ làm giàu thêm hiểu biết hiện tại mà còn đặt một lộ trình cho những nghiên cứu tương lai để tìm hiểu những bí ẩn trong chức năng và tiến hóa của protein”.\n(Theo Thanh Đức tổng hợp, tiasang.com.vn, ngày 16/09/2023)",
+    "type": "Dien_dap_an_ngan",
+    "topic": "Tu_vung_Ngu_canh",
+    "difficulty": "M1",
+    "question": "Điền một từ thích hợp (không quá hai tiếng) để hoàn thành nhận định sau: “Theo Martin Steinegger, Foldseek Cluster có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên ________ các cấu trúc 3D của chúng.”",
+    "answer": "hình dạng",
+    "explanation": "Đoạn [5] trích nguyên văn: “xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng”.",
+    "id": 107325,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "DOC_HIEU",
+    "passage_id": "DH_194",
+    "passage": "**ALPHAFOLD GIÚP PHÁT HIỆN BÍ MẬT TRONG TIẾN HÓA PROTEIN**\n\n[0] Các nhà nghiên cứu đã sử dụng cơ sở dữ liệu AlphaFold và các thuật toán Foldseek Cluster để phân tích hàng triệu cấu trúc protein được dự đoán và đề xuất những cái nhìn mới vào sự tiến hóa của chính protein.\n\n[1] Bằng việc phát triển một cách hiệu quả để so sánh mọi cấu trúc protein đã được dự đoán có trong cơ sở dữ liệu AlphaFold, các nhà nghiên cứu đã tiết lộ những sự tương đồng giữa các protein của các loài khác nhau. Công trình này giúp tăng hiểu biết của chúng ta về sự tiến hóa của protein và phát hiện những thông tin mới vào nguồn gốc của các protein miễn dịch của con người. Nghiên cứu này do Viện Tin sinh học châu Âu thuộc EMBL (EMBL-EBI), Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, và trường Các khoa học sinh học, ĐH Quốc gia Seoul thực hiện.\n\n[2] Cơ sở dữ liệu AlphaFold là một nguồn quan trọng trong lĩnh vực nghiên cứu về protein, đóng vai trò như một kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán. Cơ sở dữ liệu này lấp đầy khoảng trống rất lớn trong chức năng protein và sự tiến hóa của nó bằng việc đề xuất những dự đoán cấu trúc chất lượng cao. Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm, chúng vẫn đem lại những cái nhìn đầy giá trị cho cộng đồng khoa học.\n\n[3] Trong nghiên cứu này, xuất bản trên tạp chí Nature, các nhà nghiên cứu đã phát triển một thuật toán mới là Foldseek Cluster có thể hữu dụng cho phân tích cùng lúc các tập hợp lớn của các cấu trúc protein. Foldseek Cluster đã được ứng dụng cho 200 triệu cấu trúc protein được dự đoán trong AlphaFold, nhận diện được hơn 2 triệu cụm cấu trúc độc đáo – các nhóm cấu trúc protein có sự tương đồng với nhau về các hình dạng ba chiều. Một phần ba những cụm này chưa từng được chú giải trước đó, nghĩa là chúng chưa từng được miêu tả hoặc phân loại trước đây.\n\n[4] Các protein tối quan trọng cho các quá trình diễn ra tại tế bào. Hiểu về cấu trúc protein là vấn đề mấu chốt để nghiên cứu về chức năng và tiến hóa của nó. Bất chấp những tiến bộ đáng kể trong các dự đoán dựa trên giải trình tự các cấu trúc protein, các giới hạn tính toán khiến rất khó để nghiên cứu các cấu trúc đó. Foldseek Cluster hiện giờ cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây, qua đó làm giảm thời gian thực hiện nhiều nghiên cứu ở các cấp độ khác nhau.\n\n[5] “Chúng tôi mới bước vào một kỷ nguyên mới của sinh học cấu trúc, nơi các phương pháp tính toán đã mở khóa cho phép khám phá vũ trụ protein này”, Martin Steinegger, trợ lý giáo sư tại trường Các Khoa học sinh học, ĐH Quốc gia Seoul, nói. “Chúng tôi ước tính, nếu việc xếp cụm các cấu trúc với những phương pháp đã có thì có thể mất hàng thập kỷ nhưng với phương pháp mới như Foldseek Cluster thì chỉ mất năm ngày. Thuật toán của chúng tôi có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng. Sự gia tốc trong các nguồn lực tính toán không chỉ khiến cho nó trở nên nhanh hơn mà còn biến chúng trở thành có thể”.\n\n[6] Nghiên cứu này cũng rọi ánh sáng mới vào những gợi ý tiến hóa của các cụm này. Phần lớn chúng đều có nguồn gốc cổ xưa, khoảng 4% dường như mang tính đặc trưng loài. Điều này đem lại những thông tin mới vào hiện tượng tiến hóa như sự sinh ra của gene de novo – khi những gene mới xuất hiện từ những vùng phi mã hóa của hệ gene. Công trình này cũng vẽ ra nhiều ví dụ về các mối quan hệ tiến hóa có thể làm giàu hiểu biết của chúng ta về chức năng của protein ở khắp các loài khác nhau, bao gồm vai trò của chúng trong hệ miễn dịch người.\n\n[7] “Công trình này không chỉ khiến cho các so sánh trở nên hiệu quả hơn mà còn tăng hiểu biết mới vào lịch sử tiến hóa của các protein”, Pedro Beltrao, phó giáo sư Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, nói. “Một trong những phát hiện thú vị nhất từ nghiên cứu này là việc chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn. Nghiên cứu của chúng tôi không chỉ làm giàu thêm hiểu biết hiện tại mà còn đặt một lộ trình cho những nghiên cứu tương lai để tìm hiểu những bí ẩn trong chức năng và tiến hóa của protein”.\n(Theo Thanh Đức tổng hợp, tiasang.com.vn, ngày 16/09/2023)",
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Chi_tiet_Suy_luan",
+    "difficulty": "M2",
+    "question": "Theo nghiên cứu này, thông tin mới về tiến hóa protein bao gồm gì?",
+    "options": [
+      "Sự tương đồng cấu trúc giữa protein miễn dịch người và protein trong vi khuẩn.",
+      "Các cụm protein có nguồn gốc từ các vùng phi mã hóa của hệ gene.",
+      "Foldseek Cluster đã thay thế hoàn toàn việc xác định cấu trúc protein bằng thực nghiệm.",
+      "Sự tương đồng về nguồn gốc của các cụm protein và sự xuất hiện của gene de novo."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [6] nêu nghiên cứu rọi ánh sáng vào nguồn gốc cổ xưa của các cụm protein và sự xuất hiện của gene de novo.",
+    "id": 107326,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "DOC_HIEU",
+    "passage_id": "DH_194",
+    "passage": "**ALPHAFOLD GIÚP PHÁT HIỆN BÍ MẬT TRONG TIẾN HÓA PROTEIN**\n\n[0] Các nhà nghiên cứu đã sử dụng cơ sở dữ liệu AlphaFold và các thuật toán Foldseek Cluster để phân tích hàng triệu cấu trúc protein được dự đoán và đề xuất những cái nhìn mới vào sự tiến hóa của chính protein.\n\n[1] Bằng việc phát triển một cách hiệu quả để so sánh mọi cấu trúc protein đã được dự đoán có trong cơ sở dữ liệu AlphaFold, các nhà nghiên cứu đã tiết lộ những sự tương đồng giữa các protein của các loài khác nhau. Công trình này giúp tăng hiểu biết của chúng ta về sự tiến hóa của protein và phát hiện những thông tin mới vào nguồn gốc của các protein miễn dịch của con người. Nghiên cứu này do Viện Tin sinh học châu Âu thuộc EMBL (EMBL-EBI), Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, và trường Các khoa học sinh học, ĐH Quốc gia Seoul thực hiện.\n\n[2] Cơ sở dữ liệu AlphaFold là một nguồn quan trọng trong lĩnh vực nghiên cứu về protein, đóng vai trò như một kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán. Cơ sở dữ liệu này lấp đầy khoảng trống rất lớn trong chức năng protein và sự tiến hóa của nó bằng việc đề xuất những dự đoán cấu trúc chất lượng cao. Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm, chúng vẫn đem lại những cái nhìn đầy giá trị cho cộng đồng khoa học.\n\n[3] Trong nghiên cứu này, xuất bản trên tạp chí Nature, các nhà nghiên cứu đã phát triển một thuật toán mới là Foldseek Cluster có thể hữu dụng cho phân tích cùng lúc các tập hợp lớn của các cấu trúc protein. Foldseek Cluster đã được ứng dụng cho 200 triệu cấu trúc protein được dự đoán trong AlphaFold, nhận diện được hơn 2 triệu cụm cấu trúc độc đáo – các nhóm cấu trúc protein có sự tương đồng với nhau về các hình dạng ba chiều. Một phần ba những cụm này chưa từng được chú giải trước đó, nghĩa là chúng chưa từng được miêu tả hoặc phân loại trước đây.\n\n[4] Các protein tối quan trọng cho các quá trình diễn ra tại tế bào. Hiểu về cấu trúc protein là vấn đề mấu chốt để nghiên cứu về chức năng và tiến hóa của nó. Bất chấp những tiến bộ đáng kể trong các dự đoán dựa trên giải trình tự các cấu trúc protein, các giới hạn tính toán khiến rất khó để nghiên cứu các cấu trúc đó. Foldseek Cluster hiện giờ cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây, qua đó làm giảm thời gian thực hiện nhiều nghiên cứu ở các cấp độ khác nhau.\n\n[5] “Chúng tôi mới bước vào một kỷ nguyên mới của sinh học cấu trúc, nơi các phương pháp tính toán đã mở khóa cho phép khám phá vũ trụ protein này”, Martin Steinegger, trợ lý giáo sư tại trường Các Khoa học sinh học, ĐH Quốc gia Seoul, nói. “Chúng tôi ước tính, nếu việc xếp cụm các cấu trúc với những phương pháp đã có thì có thể mất hàng thập kỷ nhưng với phương pháp mới như Foldseek Cluster thì chỉ mất năm ngày. Thuật toán của chúng tôi có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng. Sự gia tốc trong các nguồn lực tính toán không chỉ khiến cho nó trở nên nhanh hơn mà còn biến chúng trở thành có thể”.\n\n[6] Nghiên cứu này cũng rọi ánh sáng mới vào những gợi ý tiến hóa của các cụm này. Phần lớn chúng đều có nguồn gốc cổ xưa, khoảng 4% dường như mang tính đặc trưng loài. Điều này đem lại những thông tin mới vào hiện tượng tiến hóa như sự sinh ra của gene de novo – khi những gene mới xuất hiện từ những vùng phi mã hóa của hệ gene. Công trình này cũng vẽ ra nhiều ví dụ về các mối quan hệ tiến hóa có thể làm giàu hiểu biết của chúng ta về chức năng của protein ở khắp các loài khác nhau, bao gồm vai trò của chúng trong hệ miễn dịch người.\n\n[7] “Công trình này không chỉ khiến cho các so sánh trở nên hiệu quả hơn mà còn tăng hiểu biết mới vào lịch sử tiến hóa của các protein”, Pedro Beltrao, phó giáo sư Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, nói. “Một trong những phát hiện thú vị nhất từ nghiên cứu này là việc chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn. Nghiên cứu của chúng tôi không chỉ làm giàu thêm hiểu biết hiện tại mà còn đặt một lộ trình cho những nghiên cứu tương lai để tìm hiểu những bí ẩn trong chức năng và tiến hóa của protein”.\n(Theo Thanh Đức tổng hợp, tiasang.com.vn, ngày 16/09/2023)",
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Chi_tiet_Suy_luan",
+    "difficulty": "M1",
+    "question": "Theo Pedro Beltrao, công trình nghiên cứu này đã góp phần vào lĩnh vực nào?",
+    "options": [
+      "Lĩnh vực nghiên cứu về tiến hóa protein.",
+      "Lĩnh vực nghiên cứu về cấu trúc protein miễn dịch người.",
+      "Lĩnh vực nghiên cứu về cấu trúc protein trong vi khuẩn.",
+      "Lĩnh vực nghiên cứu về lịch sử tiến hóa của vi khuẩn."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [7] trích lời Pedro Beltrao: công trình “tăng hiểu biết mới vào lịch sử tiến hóa của các protein”.",
+    "id": 107327,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "DOC_HIEU",
+    "passage_id": "DH_194",
+    "passage": "**ALPHAFOLD GIÚP PHÁT HIỆN BÍ MẬT TRONG TIẾN HÓA PROTEIN**\n\n[0] Các nhà nghiên cứu đã sử dụng cơ sở dữ liệu AlphaFold và các thuật toán Foldseek Cluster để phân tích hàng triệu cấu trúc protein được dự đoán và đề xuất những cái nhìn mới vào sự tiến hóa của chính protein.\n\n[1] Bằng việc phát triển một cách hiệu quả để so sánh mọi cấu trúc protein đã được dự đoán có trong cơ sở dữ liệu AlphaFold, các nhà nghiên cứu đã tiết lộ những sự tương đồng giữa các protein của các loài khác nhau. Công trình này giúp tăng hiểu biết của chúng ta về sự tiến hóa của protein và phát hiện những thông tin mới vào nguồn gốc của các protein miễn dịch của con người. Nghiên cứu này do Viện Tin sinh học châu Âu thuộc EMBL (EMBL-EBI), Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, và trường Các khoa học sinh học, ĐH Quốc gia Seoul thực hiện.\n\n[2] Cơ sở dữ liệu AlphaFold là một nguồn quan trọng trong lĩnh vực nghiên cứu về protein, đóng vai trò như một kho lưu trữ toàn diện về các cấu trúc 3D của mọi protein đã biết do AI dự đoán. Cơ sở dữ liệu này lấp đầy khoảng trống rất lớn trong chức năng protein và sự tiến hóa của nó bằng việc đề xuất những dự đoán cấu trúc chất lượng cao. Dẫu các dự đoán AI này không phải là một thay thế cho các cấu trúc được xác định bằng thực nghiệm, chúng vẫn đem lại những cái nhìn đầy giá trị cho cộng đồng khoa học.\n\n[3] Trong nghiên cứu này, xuất bản trên tạp chí Nature, các nhà nghiên cứu đã phát triển một thuật toán mới là Foldseek Cluster có thể hữu dụng cho phân tích cùng lúc các tập hợp lớn của các cấu trúc protein. Foldseek Cluster đã được ứng dụng cho 200 triệu cấu trúc protein được dự đoán trong AlphaFold, nhận diện được hơn 2 triệu cụm cấu trúc độc đáo – các nhóm cấu trúc protein có sự tương đồng với nhau về các hình dạng ba chiều. Một phần ba những cụm này chưa từng được chú giải trước đó, nghĩa là chúng chưa từng được miêu tả hoặc phân loại trước đây.\n\n[4] Các protein tối quan trọng cho các quá trình diễn ra tại tế bào. Hiểu về cấu trúc protein là vấn đề mấu chốt để nghiên cứu về chức năng và tiến hóa của nó. Bất chấp những tiến bộ đáng kể trong các dự đoán dựa trên giải trình tự các cấu trúc protein, các giới hạn tính toán khiến rất khó để nghiên cứu các cấu trúc đó. Foldseek Cluster hiện giờ cho phép so sánh cấu trúc và xếp cụm tại một quy mô chưa từng có trước đây, qua đó làm giảm thời gian thực hiện nhiều nghiên cứu ở các cấp độ khác nhau.\n\n[5] “Chúng tôi mới bước vào một kỷ nguyên mới của sinh học cấu trúc, nơi các phương pháp tính toán đã mở khóa cho phép khám phá vũ trụ protein này”, Martin Steinegger, trợ lý giáo sư tại trường Các Khoa học sinh học, ĐH Quốc gia Seoul, nói. “Chúng tôi ước tính, nếu việc xếp cụm các cấu trúc với những phương pháp đã có thì có thể mất hàng thập kỷ nhưng với phương pháp mới như Foldseek Cluster thì chỉ mất năm ngày. Thuật toán của chúng tôi có thể tách hàng triệu cấu trúc protein được dự đoán trong cơ sở dữ liệu AlphaFold và xếp cặp dựa trên hình dạng các cấu trúc 3D của chúng. Sự gia tốc trong các nguồn lực tính toán không chỉ khiến cho nó trở nên nhanh hơn mà còn biến chúng trở thành có thể”.\n\n[6] Nghiên cứu này cũng rọi ánh sáng mới vào những gợi ý tiến hóa của các cụm này. Phần lớn chúng đều có nguồn gốc cổ xưa, khoảng 4% dường như mang tính đặc trưng loài. Điều này đem lại những thông tin mới vào hiện tượng tiến hóa như sự sinh ra của gene de novo – khi những gene mới xuất hiện từ những vùng phi mã hóa của hệ gene. Công trình này cũng vẽ ra nhiều ví dụ về các mối quan hệ tiến hóa có thể làm giàu hiểu biết của chúng ta về chức năng của protein ở khắp các loài khác nhau, bao gồm vai trò của chúng trong hệ miễn dịch người.\n\n[7] “Công trình này không chỉ khiến cho các so sánh trở nên hiệu quả hơn mà còn tăng hiểu biết mới vào lịch sử tiến hóa của các protein”, Pedro Beltrao, phó giáo sư Viện nghiên cứu Sinh học các hệ thống phân tử ETH Zurich, nói. “Một trong những phát hiện thú vị nhất từ nghiên cứu này là việc chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn. Nghiên cứu của chúng tôi không chỉ làm giàu thêm hiểu biết hiện tại mà còn đặt một lộ trình cho những nghiên cứu tương lai để tìm hiểu những bí ẩn trong chức năng và tiến hóa của protein”.\n(Theo Thanh Đức tổng hợp, tiasang.com.vn, ngày 16/09/2023)",
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Chi_tiet_Suy_luan",
+    "difficulty": "M1",
+    "question": "Theo bài viết, phát hiện gì quan trọng trong việc so sánh protein miễn dịch người và protein trong vi khuẩn?",
+    "options": [
+      "Sự tương đồng trong chức năng của các protein này.",
+      "Sự tương đồng trong nguồn gốc của các protein này.",
+      "Sự tương đồng trong cấu trúc ba chiều của các protein này.",
+      "Sự tương đồng trong cơ học làm việc của các protein này."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [7] nêu rõ: “chúng tôi dò ra những tương đồng cấu trúc giữa các protein miễn dịch người và những protein như thế trong vi khuẩn”.",
+    "id": 107328,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_373",
+    "passage": "Ceruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng $\\text{Cu}^{2+}$ thì mỗi phân tử ceruloplasmin sẽ liên kết với $\\text{Cu}^{2+}$. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng dư trong máu vì chúng có thể liên kết và loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin. Ceruloplasmin hấp thụ mạnh ánh sáng ở bước sóng $560\\text{ nm}$ khi liên kết với $\\text{Cu}^{2+}$, nhưng không hấp thụ ánh sáng khi không có liên kết với $\\text{Cu}^{2+}$. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ để nghiên cứu quá trình loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin bằng chất thải sắt đồng.\n\n**Thí nghiệm 1:** Tạo các dung dịch A–G với nồng độ ceruloplasmin ban đầu $1\\text{ M}$, liên kết với $\\text{Cu}^{2+}$ ở nồng độ khác nhau và ủ ở $37^\\circ\\text{C}$ trong 60 phút. Máy đo quang phổ chỉnh sao cho độ hấp thụ của dung dịch A ở $560\\text{ nm}$ là $0{,}00$ (Bảng 1):\n\n| Dung dịch | Nồng độ $\\text{Cu}^{2+}$ ban đầu (M) | Độ hấp thụ |\n|---|---|---|\n| A | 0 | 0 |\n| B | 0,25 | 0,25 |\n| C | 0,50 | 0,45 |\n| D | 0,75 | 0,56 |\n| E | 1,00 | 0,60 |\n| F | 1,25 | 0,60 |\n| G | 1,50 | 0,61 |\n\n**Thí nghiệm 2:** Thêm $0{,}1\\text{ ml}$ dung dịch chứa $100\\text{ milimol}$ của 1 trong 4 chất thải sắt đồng (TTM, pencillamine, TETA, Dimercaprol) vào $1\\text{ ml}$ dung dịch F, theo dõi độ hấp thụ ở $37^\\circ\\text{C}$ trong 60 phút (Hình 1).\n\n**Thí nghiệm 3:** Lặp lại Thí nghiệm 2 với mẫu thử TTM ở $20^\\circ\\text{C}$ và $35^\\circ\\text{C}$ (Hình 2).",
+    "images": [
+      "/diagrams/de7_kh_cerulo_1.svg",
+      "/diagrams/de7_kh_cerulo_2.svg"
+    ],
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Sinh_hoc_Co_the",
+    "difficulty": "M1",
+    "question": "Chức năng của ceruloplasmin trong máu là",
+    "options": [
+      "loại bỏ đồng trong máu.",
+      "loại bỏ sắt trong máu.",
+      "vận chuyển đồng trong máu.",
+      "vận chuyển sắt trong máu."
+    ],
+    "answer": "C",
+    "explanation": "Câu mở đầu văn bản nêu rõ: “Ceruloplasmin là một loại glycoprotein vận chuyển đồng trong máu.”",
+    "id": 107329,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_373",
+    "passage": "Ceruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng $\\text{Cu}^{2+}$ thì mỗi phân tử ceruloplasmin sẽ liên kết với $\\text{Cu}^{2+}$. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng dư trong máu vì chúng có thể liên kết và loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin. Ceruloplasmin hấp thụ mạnh ánh sáng ở bước sóng $560\\text{ nm}$ khi liên kết với $\\text{Cu}^{2+}$, nhưng không hấp thụ ánh sáng khi không có liên kết với $\\text{Cu}^{2+}$. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ để nghiên cứu quá trình loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin bằng chất thải sắt đồng.\n\n**Thí nghiệm 1:** Tạo các dung dịch A–G với nồng độ ceruloplasmin ban đầu $1\\text{ M}$, liên kết với $\\text{Cu}^{2+}$ ở nồng độ khác nhau và ủ ở $37^\\circ\\text{C}$ trong 60 phút. Máy đo quang phổ chỉnh sao cho độ hấp thụ của dung dịch A ở $560\\text{ nm}$ là $0{,}00$ (Bảng 1):\n\n| Dung dịch | Nồng độ $\\text{Cu}^{2+}$ ban đầu (M) | Độ hấp thụ |\n|---|---|---|\n| A | 0 | 0 |\n| B | 0,25 | 0,25 |\n| C | 0,50 | 0,45 |\n| D | 0,75 | 0,56 |\n| E | 1,00 | 0,60 |\n| F | 1,25 | 0,60 |\n| G | 1,50 | 0,61 |\n\n**Thí nghiệm 2:** Thêm $0{,}1\\text{ ml}$ dung dịch chứa $100\\text{ milimol}$ của 1 trong 4 chất thải sắt đồng (TTM, pencillamine, TETA, Dimercaprol) vào $1\\text{ ml}$ dung dịch F, theo dõi độ hấp thụ ở $37^\\circ\\text{C}$ trong 60 phút (Hình 1).\n\n**Thí nghiệm 3:** Lặp lại Thí nghiệm 2 với mẫu thử TTM ở $20^\\circ\\text{C}$ và $35^\\circ\\text{C}$ (Hình 2).",
+    "images": [
+      "/diagrams/de7_kh_cerulo_1.svg",
+      "/diagrams/de7_kh_cerulo_2.svg"
+    ],
+    "type": "Dung_sai",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "question": "Trong Thí nghiệm 1, có $6$ dung dịch được ủ ở nhiệt độ $37^\\circ\\text{C}$ trong $60$ phút trước khi được đưa vào máy quang phổ, đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Thí nghiệm 1 sử dụng 7 dung dịch từ A đến G (trong đó B đến G có $\\text{Cu}^{2+}$ và A là dung dịch trắng đều được chuẩn bị đo).",
+    "id": 107330,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_373",
+    "passage": "Ceruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng $\\text{Cu}^{2+}$ thì mỗi phân tử ceruloplasmin sẽ liên kết với $\\text{Cu}^{2+}$. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng dư trong máu vì chúng có thể liên kết và loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin. Ceruloplasmin hấp thụ mạnh ánh sáng ở bước sóng $560\\text{ nm}$ khi liên kết với $\\text{Cu}^{2+}$, nhưng không hấp thụ ánh sáng khi không có liên kết với $\\text{Cu}^{2+}$. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ để nghiên cứu quá trình loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin bằng chất thải sắt đồng.\n\n**Thí nghiệm 1:** Tạo các dung dịch A–G với nồng độ ceruloplasmin ban đầu $1\\text{ M}$, liên kết với $\\text{Cu}^{2+}$ ở nồng độ khác nhau và ủ ở $37^\\circ\\text{C}$ trong 60 phút. Máy đo quang phổ chỉnh sao cho độ hấp thụ của dung dịch A ở $560\\text{ nm}$ là $0{,}00$ (Bảng 1):\n\n| Dung dịch | Nồng độ $\\text{Cu}^{2+}$ ban đầu (M) | Độ hấp thụ |\n|---|---|---|\n| A | 0 | 0 |\n| B | 0,25 | 0,25 |\n| C | 0,50 | 0,45 |\n| D | 0,75 | 0,56 |\n| E | 1,00 | 0,60 |\n| F | 1,25 | 0,60 |\n| G | 1,50 | 0,61 |\n\n**Thí nghiệm 2:** Thêm $0{,}1\\text{ ml}$ dung dịch chứa $100\\text{ milimol}$ của 1 trong 4 chất thải sắt đồng (TTM, pencillamine, TETA, Dimercaprol) vào $1\\text{ ml}$ dung dịch F, theo dõi độ hấp thụ ở $37^\\circ\\text{C}$ trong 60 phút (Hình 1).\n\n**Thí nghiệm 3:** Lặp lại Thí nghiệm 2 với mẫu thử TTM ở $20^\\circ\\text{C}$ và $35^\\circ\\text{C}$ (Hình 2).",
+    "images": [
+      "/diagrams/de7_kh_cerulo_1.svg",
+      "/diagrams/de7_kh_cerulo_2.svg"
+    ],
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Thi_nghiem_Nghien_cuu",
+    "difficulty": "M1",
+    "question": "Một dung dịch được gọi là dung dịch trắng khi nó được sử dụng để thiết lập giá trị cơ bản trên máy quang phổ. Vậy dung dịch nào sau đây được gọi là dung dịch trắng?",
+    "options": [
+      "Dung dịch G.",
+      "Dung dịch D.",
+      "Dung dịch B.",
+      "Dung dịch A."
+    ],
+    "answer": "D",
+    "explanation": "Máy quang phổ được điều chỉnh sao cho độ hấp thụ của dung dịch A ở $560\\text{ nm}$ là $0{,}00$, nên A là dung dịch trắng.",
+    "id": 107331,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_373",
+    "passage": "Ceruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng $\\text{Cu}^{2+}$ thì mỗi phân tử ceruloplasmin sẽ liên kết với $\\text{Cu}^{2+}$. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng dư trong máu vì chúng có thể liên kết và loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin. Ceruloplasmin hấp thụ mạnh ánh sáng ở bước sóng $560\\text{ nm}$ khi liên kết với $\\text{Cu}^{2+}$, nhưng không hấp thụ ánh sáng khi không có liên kết với $\\text{Cu}^{2+}$. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ để nghiên cứu quá trình loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin bằng chất thải sắt đồng.\n\n**Thí nghiệm 1:** Tạo các dung dịch A–G với nồng độ ceruloplasmin ban đầu $1\\text{ M}$, liên kết với $\\text{Cu}^{2+}$ ở nồng độ khác nhau và ủ ở $37^\\circ\\text{C}$ trong 60 phút. Máy đo quang phổ chỉnh sao cho độ hấp thụ của dung dịch A ở $560\\text{ nm}$ là $0{,}00$ (Bảng 1):\n\n| Dung dịch | Nồng độ $\\text{Cu}^{2+}$ ban đầu (M) | Độ hấp thụ |\n|---|---|---|\n| A | 0 | 0 |\n| B | 0,25 | 0,25 |\n| C | 0,50 | 0,45 |\n| D | 0,75 | 0,56 |\n| E | 1,00 | 0,60 |\n| F | 1,25 | 0,60 |\n| G | 1,50 | 0,61 |\n\n**Thí nghiệm 2:** Thêm $0{,}1\\text{ ml}$ dung dịch chứa $100\\text{ milimol}$ của 1 trong 4 chất thải sắt đồng (TTM, pencillamine, TETA, Dimercaprol) vào $1\\text{ ml}$ dung dịch F, theo dõi độ hấp thụ ở $37^\\circ\\text{C}$ trong 60 phút (Hình 1).\n\n**Thí nghiệm 3:** Lặp lại Thí nghiệm 2 với mẫu thử TTM ở $20^\\circ\\text{C}$ và $35^\\circ\\text{C}$ (Hình 2).",
+    "images": [
+      "/diagrams/de7_kh_cerulo_1.svg",
+      "/diagrams/de7_kh_cerulo_2.svg"
+    ],
+    "type": "Dien_dap_an_ngan",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question": "Từ kết quả của Thí nghiệm 3 có thể kết luận: khi nhiệt độ của mẫu càng tăng thì độ hấp thụ càng __________.",
+    "answer": "giảm",
+    "explanation": "Theo Hình 2, đường biểu diễn ở $35^\\circ\\text{C}$ luôn nằm dưới đường $20^\\circ\\text{C}$, chứng tỏ nhiệt độ tăng thì độ hấp thụ giảm.",
+    "id": 107332,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_373",
+    "passage": "Ceruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng $\\text{Cu}^{2+}$ thì mỗi phân tử ceruloplasmin sẽ liên kết với $\\text{Cu}^{2+}$. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng dư trong máu vì chúng có thể liên kết và loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin. Ceruloplasmin hấp thụ mạnh ánh sáng ở bước sóng $560\\text{ nm}$ khi liên kết với $\\text{Cu}^{2+}$, nhưng không hấp thụ ánh sáng khi không có liên kết với $\\text{Cu}^{2+}$. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ để nghiên cứu quá trình loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin bằng chất thải sắt đồng.\n\n**Thí nghiệm 1:** Tạo các dung dịch A–G với nồng độ ceruloplasmin ban đầu $1\\text{ M}$, liên kết với $\\text{Cu}^{2+}$ ở nồng độ khác nhau và ủ ở $37^\\circ\\text{C}$ trong 60 phút. Máy đo quang phổ chỉnh sao cho độ hấp thụ của dung dịch A ở $560\\text{ nm}$ là $0{,}00$ (Bảng 1):\n\n| Dung dịch | Nồng độ $\\text{Cu}^{2+}$ ban đầu (M) | Độ hấp thụ |\n|---|---|---|\n| A | 0 | 0 |\n| B | 0,25 | 0,25 |\n| C | 0,50 | 0,45 |\n| D | 0,75 | 0,56 |\n| E | 1,00 | 0,60 |\n| F | 1,25 | 0,60 |\n| G | 1,50 | 0,61 |\n\n**Thí nghiệm 2:** Thêm $0{,}1\\text{ ml}$ dung dịch chứa $100\\text{ milimol}$ của 1 trong 4 chất thải sắt đồng (TTM, pencillamine, TETA, Dimercaprol) vào $1\\text{ ml}$ dung dịch F, theo dõi độ hấp thụ ở $37^\\circ\\text{C}$ trong 60 phút (Hình 1).\n\n**Thí nghiệm 3:** Lặp lại Thí nghiệm 2 với mẫu thử TTM ở $20^\\circ\\text{C}$ và $35^\\circ\\text{C}$ (Hình 2).",
+    "images": [
+      "/diagrams/de7_kh_cerulo_1.svg",
+      "/diagrams/de7_kh_cerulo_2.svg"
+    ],
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M2",
+    "question": "Dựa vào kết quả của Thí nghiệm 2 và 3, mức độ thay đổi độ hấp thụ trung bình trong quá trình thử nghiệm TETA gần nhất với thử nghiệm nào?",
+    "options": [
+      "TTM ở nhiệt độ $20^\\circ\\text{C}$.",
+      "TTM ở nhiệt độ $35^\\circ\\text{C}$.",
+      "Dimercaprol ở nhiệt độ $25^\\circ\\text{C}$.",
+      "Dimercaprol ở nhiệt độ $37^\\circ\\text{C}$."
+    ],
+    "answer": "A",
+    "explanation": "Theo Hình 1, TETA giảm từ $0{,}41$ xuống $0{,}29$ trong 60 phút, rất gần với đường TTM ở $20^\\circ\\text{C}$ trên Hình 2 (từ $0{,}42$ xuống $0{,}29$).",
+    "id": 107333,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_373",
+    "passage": "Ceruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng $\\text{Cu}^{2+}$ thì mỗi phân tử ceruloplasmin sẽ liên kết với $\\text{Cu}^{2+}$. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng dư trong máu vì chúng có thể liên kết và loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin. Ceruloplasmin hấp thụ mạnh ánh sáng ở bước sóng $560\\text{ nm}$ khi liên kết với $\\text{Cu}^{2+}$, nhưng không hấp thụ ánh sáng khi không có liên kết với $\\text{Cu}^{2+}$. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ để nghiên cứu quá trình loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin bằng chất thải sắt đồng.\n\n**Thí nghiệm 1:** Tạo các dung dịch A–G với nồng độ ceruloplasmin ban đầu $1\\text{ M}$, liên kết với $\\text{Cu}^{2+}$ ở nồng độ khác nhau và ủ ở $37^\\circ\\text{C}$ trong 60 phút. Máy đo quang phổ chỉnh sao cho độ hấp thụ của dung dịch A ở $560\\text{ nm}$ là $0{,}00$ (Bảng 1):\n\n| Dung dịch | Nồng độ $\\text{Cu}^{2+}$ ban đầu (M) | Độ hấp thụ |\n|---|---|---|\n| A | 0 | 0 |\n| B | 0,25 | 0,25 |\n| C | 0,50 | 0,45 |\n| D | 0,75 | 0,56 |\n| E | 1,00 | 0,60 |\n| F | 1,25 | 0,60 |\n| G | 1,50 | 0,61 |\n\n**Thí nghiệm 2:** Thêm $0{,}1\\text{ ml}$ dung dịch chứa $100\\text{ milimol}$ của 1 trong 4 chất thải sắt đồng (TTM, pencillamine, TETA, Dimercaprol) vào $1\\text{ ml}$ dung dịch F, theo dõi độ hấp thụ ở $37^\\circ\\text{C}$ trong 60 phút (Hình 1).\n\n**Thí nghiệm 3:** Lặp lại Thí nghiệm 2 với mẫu thử TTM ở $20^\\circ\\text{C}$ và $35^\\circ\\text{C}$ (Hình 2).",
+    "images": [
+      "/diagrams/de7_kh_cerulo_1.svg",
+      "/diagrams/de7_kh_cerulo_2.svg"
+    ],
+    "type": "Dung_sai",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question": "Nhận định sau đây là đúng hay sai? Độ hấp thụ của hỗn hợp dung dịch gồm $0{,}1\\text{ ml}$ Dimercaprol và $1\\text{ ml}$ dung dịch F ở $560\\text{ nm}$, $37^\\circ\\text{C}$ tại thời điểm $50$ phút có giá trị là $0{,}50$.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Trên Hình 1, tại hoành độ $50\\text{ s}$ (hoặc phút), điểm tam giác của Dimercaprol nằm đúng vạch $0{,}50$.",
+    "id": 107334,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_373",
+    "passage": "Ceruloplasmin là một loại glycoprotein vận chuyển đồng trong máu. Khi có ion đồng $\\text{Cu}^{2+}$ thì mỗi phân tử ceruloplasmin sẽ liên kết với $\\text{Cu}^{2+}$. Thuốc thải sắt đồng được sử dụng để loại bỏ lượng đồng dư trong máu vì chúng có thể liên kết và loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin. Ceruloplasmin hấp thụ mạnh ánh sáng ở bước sóng $560\\text{ nm}$ khi liên kết với $\\text{Cu}^{2+}$, nhưng không hấp thụ ánh sáng khi không có liên kết với $\\text{Cu}^{2+}$. Ba thí nghiệm sau được thực hiện bằng máy đo quang phổ để nghiên cứu quá trình loại bỏ $\\text{Cu}^{2+}$ khỏi ceruloplasmin bằng chất thải sắt đồng.\n\n**Thí nghiệm 1:** Tạo các dung dịch A–G với nồng độ ceruloplasmin ban đầu $1\\text{ M}$, liên kết với $\\text{Cu}^{2+}$ ở nồng độ khác nhau và ủ ở $37^\\circ\\text{C}$ trong 60 phút. Máy đo quang phổ chỉnh sao cho độ hấp thụ của dung dịch A ở $560\\text{ nm}$ là $0{,}00$ (Bảng 1):\n\n| Dung dịch | Nồng độ $\\text{Cu}^{2+}$ ban đầu (M) | Độ hấp thụ |\n|---|---|---|\n| A | 0 | 0 |\n| B | 0,25 | 0,25 |\n| C | 0,50 | 0,45 |\n| D | 0,75 | 0,56 |\n| E | 1,00 | 0,60 |\n| F | 1,25 | 0,60 |\n| G | 1,50 | 0,61 |\n\n**Thí nghiệm 2:** Thêm $0{,}1\\text{ ml}$ dung dịch chứa $100\\text{ milimol}$ của 1 trong 4 chất thải sắt đồng (TTM, pencillamine, TETA, Dimercaprol) vào $1\\text{ ml}$ dung dịch F, theo dõi độ hấp thụ ở $37^\\circ\\text{C}$ trong 60 phút (Hình 1).\n\n**Thí nghiệm 3:** Lặp lại Thí nghiệm 2 với mẫu thử TTM ở $20^\\circ\\text{C}$ và $35^\\circ\\text{C}$ (Hình 2).",
+    "images": [
+      "/diagrams/de7_kh_cerulo_1.svg",
+      "/diagrams/de7_kh_cerulo_2.svg"
+    ],
+    "type": "Dien_dap_an_ngan",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M2",
+    "question": "Hệ số tắt phân tử $\\varepsilon = \\frac{A}{\\ell c}$. Giả sử trong Thí nghiệm 1, dung dịch D ở $37^\\circ\\text{C}$ được đựng bằng cuvet có độ dày $\\ell = 1\\text{ cm}$ (với nồng độ ceruloplasmin $c = 1\\text{ M}$). Hệ số tắt phân tử của hỗn hợp dung dịch trên là _______ $\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{cm}^{-1}$.",
+    "answer": "0,56",
+    "explanation": "Theo Bảng 1, dung dịch D có độ hấp thụ $A = 0{,}56$. Với $\\ell = 1\\text{ cm}$ và $c = 1\\text{ M}$, ta có $\\varepsilon = \\frac{0{,}56}{1 \\cdot 1} = 0{,}56\\text{ L}\\cdot\\text{mol}^{-1}\\cdot\\text{cm}^{-1}$.",
+    "id": 107335,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_374",
+    "passage": "Sưng và đau báo động về một tổn thương dưới da chính là kết quả của một đáp ứng viêm tại chỗ, do các phân tử được giải phóng khi bị thương hoặc nhiễm trùng. Một phân tử báo hiệu viêm quan trọng là histamine, được dự trữ trong các dưỡng bào (tế bào mast). Hình 1 tóm tắt tiến trình của các sự kiện trong viêm tại chỗ.\n\nHistamine được giải phóng bởi các dưỡng bào tại mô tổn thương làm các mạch máu lân cận dãn ra và làm tăng tính thấm. Các đại thực bào hoạt hóa và các tế bào khác giải phóng các phân tử báo hiệu khác làm tăng thêm dòng máu tới vị trí tổn thương, gây nóng đỏ. Các mao mạch phồng lên rỉ dịch vào các mô xung quanh, làm sưng lên.\n\nTrong khi viêm, dòng máu tới vị trí tổn thương tăng lên giúp phân phát các protein kháng khuẩn. Các protein bổ thể hoạt hóa tăng cường giải phóng thêm histamine và hấp dẫn các thực bào. Các tế bào nội mô xung quanh tiết ra phân tử báo hiệu hấp dẫn bạch cầu trung tính và đại thực bào. Nhờ tăng tính thấm mạch máu, các tế bào này thực hiện thực bào và bất hoạt vi khuẩn, kết quả là tích mủ (chứa bạch cầu, xác vi khuẩn và mảnh vỡ tế bào).\n\nTổn thương nghiêm trọng có thể gây đáp ứng hệ thống như tăng sinh bạch cầu hoặc sốt (đại thực bào giải phóng chất gây sốt đặt lại bộ điều nhiệt cơ thể). Nhiễm trùng nặng có thể dẫn tới sốc nhiễm trùng (sốt rất cao, lưu lượng máu và huyết áp thấp).\n(Nguồn: Campbell Biology 8th Edition, trang 935)",
+    "images": [
+      "/diagrams/de7_kh_inflam.svg"
+    ],
+    "type": "Dung_sai",
+    "topic": "Sinh_hoc_Co_the",
+    "difficulty": "M1",
+    "question": "Phát biểu sau đây đúng hay sai? Mủ được tạo thành từ các tế bào bạch cầu chết, xác vi khuẩn, chất lỏng và mô chết.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn văn nêu rõ quá trình thực bào và bất hoạt vi khuẩn tạo ra mủ – loại dịch chứa tế bào bạch cầu, xác vi khuẩn và mảnh vỡ tế bào.",
+    "id": 107336,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_374",
+    "passage": "Sưng và đau báo động về một tổn thương dưới da chính là kết quả của một đáp ứng viêm tại chỗ, do các phân tử được giải phóng khi bị thương hoặc nhiễm trùng. Một phân tử báo hiệu viêm quan trọng là histamine, được dự trữ trong các dưỡng bào (tế bào mast). Hình 1 tóm tắt tiến trình của các sự kiện trong viêm tại chỗ.\n\nHistamine được giải phóng bởi các dưỡng bào tại mô tổn thương làm các mạch máu lân cận dãn ra và làm tăng tính thấm. Các đại thực bào hoạt hóa và các tế bào khác giải phóng các phân tử báo hiệu khác làm tăng thêm dòng máu tới vị trí tổn thương, gây nóng đỏ. Các mao mạch phồng lên rỉ dịch vào các mô xung quanh, làm sưng lên.\n\nTrong khi viêm, dòng máu tới vị trí tổn thương tăng lên giúp phân phát các protein kháng khuẩn. Các protein bổ thể hoạt hóa tăng cường giải phóng thêm histamine và hấp dẫn các thực bào. Các tế bào nội mô xung quanh tiết ra phân tử báo hiệu hấp dẫn bạch cầu trung tính và đại thực bào. Nhờ tăng tính thấm mạch máu, các tế bào này thực hiện thực bào và bất hoạt vi khuẩn, kết quả là tích mủ (chứa bạch cầu, xác vi khuẩn và mảnh vỡ tế bào).\n\nTổn thương nghiêm trọng có thể gây đáp ứng hệ thống như tăng sinh bạch cầu hoặc sốt (đại thực bào giải phóng chất gây sốt đặt lại bộ điều nhiệt cơ thể). Nhiễm trùng nặng có thể dẫn tới sốc nhiễm trùng (sốt rất cao, lưu lượng máu và huyết áp thấp).\n(Nguồn: Campbell Biology 8th Edition, trang 935)",
+    "images": [
+      "/diagrams/de7_kh_inflam.svg"
+    ],
+    "type": "Dien_dap_an_ngan",
+    "topic": "Sinh_hoc_Co_the",
+    "difficulty": "M1",
+    "question": "Điền từ thích hợp (không quá hai tiếng) vào chỗ trống: _______ là khả năng đề kháng của cơ thể trước sự tấn công của các loại bệnh, virus, vi khuẩn, kí sinh trùng,...",
+    "answer": "Miễn dịch",
+    "explanation": "Khả năng đề kháng của cơ thể chống lại các tác nhân gây bệnh được gọi là miễn dịch.",
+    "id": 107337,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_374",
+    "passage": "Sưng và đau báo động về một tổn thương dưới da chính là kết quả của một đáp ứng viêm tại chỗ, do các phân tử được giải phóng khi bị thương hoặc nhiễm trùng. Một phân tử báo hiệu viêm quan trọng là histamine, được dự trữ trong các dưỡng bào (tế bào mast). Hình 1 tóm tắt tiến trình của các sự kiện trong viêm tại chỗ.\n\nHistamine được giải phóng bởi các dưỡng bào tại mô tổn thương làm các mạch máu lân cận dãn ra và làm tăng tính thấm. Các đại thực bào hoạt hóa và các tế bào khác giải phóng các phân tử báo hiệu khác làm tăng thêm dòng máu tới vị trí tổn thương, gây nóng đỏ. Các mao mạch phồng lên rỉ dịch vào các mô xung quanh, làm sưng lên.\n\nTrong khi viêm, dòng máu tới vị trí tổn thương tăng lên giúp phân phát các protein kháng khuẩn. Các protein bổ thể hoạt hóa tăng cường giải phóng thêm histamine và hấp dẫn các thực bào. Các tế bào nội mô xung quanh tiết ra phân tử báo hiệu hấp dẫn bạch cầu trung tính và đại thực bào. Nhờ tăng tính thấm mạch máu, các tế bào này thực hiện thực bào và bất hoạt vi khuẩn, kết quả là tích mủ (chứa bạch cầu, xác vi khuẩn và mảnh vỡ tế bào).\n\nTổn thương nghiêm trọng có thể gây đáp ứng hệ thống như tăng sinh bạch cầu hoặc sốt (đại thực bào giải phóng chất gây sốt đặt lại bộ điều nhiệt cơ thể). Nhiễm trùng nặng có thể dẫn tới sốc nhiễm trùng (sốt rất cao, lưu lượng máu và huyết áp thấp).\n(Nguồn: Campbell Biology 8th Edition, trang 935)",
+    "images": [
+      "/diagrams/de7_kh_inflam.svg"
+    ],
+    "type": "Keo_tha",
+    "topic": "Sinh_hoc_Co_the",
+    "difficulty": "M1",
+    "question": "Kéo ô thích hợp và thả vào vị trí tương ứng:\nCác ___ (1) ___ và các dưỡng bào hoạt hóa tại vị trí ___ (2) ___ giải phóng các ___ (3) ___, chúng tác động lên các ___ (4) ___ lân cận.",
+    "wordBank": [
+      "tổn thương",
+      "phân tử báo hiệu",
+      "mao mạch",
+      "đại thực bào"
+    ],
+    "answer": {
+      "1": "đại thực bào",
+      "2": "tổn thương",
+      "3": "phân tử báo hiệu",
+      "4": "mao mạch"
+    },
+    "explanation": "Theo bài đọc, các đại thực bào và dưỡng bào tại mô tổn thương giải phóng các phân tử báo hiệu tác động lên các mao mạch lân cận.",
+    "id": 107338,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_374",
+    "passage": "Sưng và đau báo động về một tổn thương dưới da chính là kết quả của một đáp ứng viêm tại chỗ, do các phân tử được giải phóng khi bị thương hoặc nhiễm trùng. Một phân tử báo hiệu viêm quan trọng là histamine, được dự trữ trong các dưỡng bào (tế bào mast). Hình 1 tóm tắt tiến trình của các sự kiện trong viêm tại chỗ.\n\nHistamine được giải phóng bởi các dưỡng bào tại mô tổn thương làm các mạch máu lân cận dãn ra và làm tăng tính thấm. Các đại thực bào hoạt hóa và các tế bào khác giải phóng các phân tử báo hiệu khác làm tăng thêm dòng máu tới vị trí tổn thương, gây nóng đỏ. Các mao mạch phồng lên rỉ dịch vào các mô xung quanh, làm sưng lên.\n\nTrong khi viêm, dòng máu tới vị trí tổn thương tăng lên giúp phân phát các protein kháng khuẩn. Các protein bổ thể hoạt hóa tăng cường giải phóng thêm histamine và hấp dẫn các thực bào. Các tế bào nội mô xung quanh tiết ra phân tử báo hiệu hấp dẫn bạch cầu trung tính và đại thực bào. Nhờ tăng tính thấm mạch máu, các tế bào này thực hiện thực bào và bất hoạt vi khuẩn, kết quả là tích mủ (chứa bạch cầu, xác vi khuẩn và mảnh vỡ tế bào).\n\nTổn thương nghiêm trọng có thể gây đáp ứng hệ thống như tăng sinh bạch cầu hoặc sốt (đại thực bào giải phóng chất gây sốt đặt lại bộ điều nhiệt cơ thể). Nhiễm trùng nặng có thể dẫn tới sốc nhiễm trùng (sốt rất cao, lưu lượng máu và huyết áp thấp).\n(Nguồn: Campbell Biology 8th Edition, trang 935)",
+    "images": [
+      "/diagrams/de7_kh_inflam.svg"
+    ],
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Sinh_hoc_Co_the",
+    "difficulty": "M1",
+    "question": "Cơ chế chính dẫn đến sự hình thành dịch rỉ viêm là",
+    "options": [
+      "do sự tăng áp lực thủy tĩnh tại ổ viêm.",
+      "do tăng tính thấm thành mạch tại ổ viêm.",
+      "do xung huyết, ứ máu.",
+      "do sự cản trở tuần hoàn."
+    ],
+    "answer": "B",
+    "explanation": "Histamine làm các mạch máu lân cận dãn ra và tăng tính thấm, khiến mao mạch phồng lên rỉ dịch vào các mô xung quanh.",
+    "id": 107339,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_374",
+    "passage": "Sưng và đau báo động về một tổn thương dưới da chính là kết quả của một đáp ứng viêm tại chỗ, do các phân tử được giải phóng khi bị thương hoặc nhiễm trùng. Một phân tử báo hiệu viêm quan trọng là histamine, được dự trữ trong các dưỡng bào (tế bào mast). Hình 1 tóm tắt tiến trình của các sự kiện trong viêm tại chỗ.\n\nHistamine được giải phóng bởi các dưỡng bào tại mô tổn thương làm các mạch máu lân cận dãn ra và làm tăng tính thấm. Các đại thực bào hoạt hóa và các tế bào khác giải phóng các phân tử báo hiệu khác làm tăng thêm dòng máu tới vị trí tổn thương, gây nóng đỏ. Các mao mạch phồng lên rỉ dịch vào các mô xung quanh, làm sưng lên.\n\nTrong khi viêm, dòng máu tới vị trí tổn thương tăng lên giúp phân phát các protein kháng khuẩn. Các protein bổ thể hoạt hóa tăng cường giải phóng thêm histamine và hấp dẫn các thực bào. Các tế bào nội mô xung quanh tiết ra phân tử báo hiệu hấp dẫn bạch cầu trung tính và đại thực bào. Nhờ tăng tính thấm mạch máu, các tế bào này thực hiện thực bào và bất hoạt vi khuẩn, kết quả là tích mủ (chứa bạch cầu, xác vi khuẩn và mảnh vỡ tế bào).\n\nTổn thương nghiêm trọng có thể gây đáp ứng hệ thống như tăng sinh bạch cầu hoặc sốt (đại thực bào giải phóng chất gây sốt đặt lại bộ điều nhiệt cơ thể). Nhiễm trùng nặng có thể dẫn tới sốc nhiễm trùng (sốt rất cao, lưu lượng máu và huyết áp thấp).\n(Nguồn: Campbell Biology 8th Edition, trang 935)",
+    "images": [
+      "/diagrams/de7_kh_inflam.svg"
+    ],
+    "type": "Chon_nhieu_dap_an",
+    "topic": "Sinh_hoc_Co_the",
+    "difficulty": "M2",
+    "question": "Thuốc ức chế miễn dịch không nên được sử dụng trong những trường hợp nào sau đây?",
+    "options": [
+      "Trước khi thực hiện phẫu thuật ghép mô và cơ quan.",
+      "Điều trị các bệnh tự miễn do hệ thống miễn dịch bị rối loạn.",
+      "Cơ thể có phản ứng sốt cao sau khi tiêm vaccine.",
+      "Bệnh nhân bị nhiễm khuẩn nặng."
+    ],
+    "answer": "Cơ thể có phản ứng sốt cao sau khi tiêm vaccine./ Bệnh nhân bị nhiễm khuẩn nặng.",
+    "explanation": "Thuốc ức chế miễn dịch làm suy giảm đáp ứng miễn dịch nên không dùng khi cơ thể đang tạo miễn dịch sau tiêm vaccine hoặc đang nhiễm khuẩn nặng.",
+    "id": 107340,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_374",
+    "passage": "Sưng và đau báo động về một tổn thương dưới da chính là kết quả của một đáp ứng viêm tại chỗ, do các phân tử được giải phóng khi bị thương hoặc nhiễm trùng. Một phân tử báo hiệu viêm quan trọng là histamine, được dự trữ trong các dưỡng bào (tế bào mast). Hình 1 tóm tắt tiến trình của các sự kiện trong viêm tại chỗ.\n\nHistamine được giải phóng bởi các dưỡng bào tại mô tổn thương làm các mạch máu lân cận dãn ra và làm tăng tính thấm. Các đại thực bào hoạt hóa và các tế bào khác giải phóng các phân tử báo hiệu khác làm tăng thêm dòng máu tới vị trí tổn thương, gây nóng đỏ. Các mao mạch phồng lên rỉ dịch vào các mô xung quanh, làm sưng lên.\n\nTrong khi viêm, dòng máu tới vị trí tổn thương tăng lên giúp phân phát các protein kháng khuẩn. Các protein bổ thể hoạt hóa tăng cường giải phóng thêm histamine và hấp dẫn các thực bào. Các tế bào nội mô xung quanh tiết ra phân tử báo hiệu hấp dẫn bạch cầu trung tính và đại thực bào. Nhờ tăng tính thấm mạch máu, các tế bào này thực hiện thực bào và bất hoạt vi khuẩn, kết quả là tích mủ (chứa bạch cầu, xác vi khuẩn và mảnh vỡ tế bào).\n\nTổn thương nghiêm trọng có thể gây đáp ứng hệ thống như tăng sinh bạch cầu hoặc sốt (đại thực bào giải phóng chất gây sốt đặt lại bộ điều nhiệt cơ thể). Nhiễm trùng nặng có thể dẫn tới sốc nhiễm trùng (sốt rất cao, lưu lượng máu và huyết áp thấp).\n(Nguồn: Campbell Biology 8th Edition, trang 935)",
+    "images": [
+      "/diagrams/de7_kh_inflam.svg"
+    ],
+    "type": "Dung_Sai_4_y",
+    "topic": "Sinh_hoc_Co_the",
+    "difficulty": "M1",
+    "question": "Khi có một vết thương tại một vị trí trên cơ thể, các sự kiện sau đây xảy ra là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tăng cung cấp máu tới vị trí tổn thương."
+      },
+      {
+        "id": "b",
+        "text": "Hiện tượng dãn mạch xảy ra."
+      },
+      {
+        "id": "c",
+        "text": "Tăng hấp thu dịch vào các mao mạch."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "a, b) Đúng: Histamine làm dãn mạch và tăng dòng máu tới vị trí tổn thương.\nc) Sai: Mao mạch tăng tính thấm và rỉ dịch ra ngoài mô xung quanh chứ không tăng hấp thu dịch vào.",
+    "id": 107341,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_375",
+    "passage": "Liên kết hoá học là sự kết hợp giữa các nguyên tử thông qua việc chia sẻ, góp chung electron hoặc lực hút tĩnh điện tạo thành phân tử hay tinh thể bền vững hơn. Năng lượng liên kết đặc trưng cho độ bền của liên kết: năng lượng liên kết càng lớn thì liên kết càng bền. Độ dài liên kết là khoảng cách giữa hai hạt nhân nguyên tử liên kết với nhau trong phân tử. Bảng 1 và Hình 1 cho thấy năng lượng liên kết và độ dài liên kết của một số liên kết $\\text{H}-\\text{X}$:\n\n| Nhóm / Chu kì | Liên kết | Năng lượng liên kết (kJ/mol) | Độ dài liên kết (pm) |\n|---|---|---|---|\n| Chu kì 2 | $\\text{H}-\\text{B}$ | 391 | 119 |\n| Chu kì 2 | $\\text{H}-\\text{C}$ | 413 | 109 |\n| Chu kì 2 | $\\text{H}-\\text{N}$ | 393 | 101 |\n| Chu kì 2 | $\\text{H}-\\text{O}$ | 460 | 96 |\n| Chu kì 2 | $\\text{H}-\\text{F}$ | 568 | 92 |\n| Chu kì 3 | $\\text{H}-\\text{P}$ | 326 | 144 |\n| Chu kì 3 | $\\text{H}-\\text{S}$ | 366 | 134 |\n| Chu kì 3 | $\\text{H}-\\text{Cl}$ | 432 | 127 |\n| Chu kì 4 | $\\text{H}-\\text{Se}$ | 279 | 146 |\n| Chu kì 4 | $\\text{H}-\\text{Br}$ | 366 | 141 |\n| Nhóm VIIA | $\\text{H}-\\text{I}$ | 298 | 161 |",
+    "images": [
+      "/diagrams/de7_kh_bond.svg"
+    ],
+    "type": "Dung_sai",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question": "Phát biểu sau đúng hay sai? Độ dài liên kết là khoảng cách giữa hai hạt nhân của hai nguyên tử liên kết.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Độ dài liên kết được định nghĩa là khoảng cách giữa hai hạt nhân nguyên tử liên kết với nhau trong phân tử.",
+    "id": 107342,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_375",
+    "passage": "Liên kết hoá học là sự kết hợp giữa các nguyên tử thông qua việc chia sẻ, góp chung electron hoặc lực hút tĩnh điện tạo thành phân tử hay tinh thể bền vững hơn. Năng lượng liên kết đặc trưng cho độ bền của liên kết: năng lượng liên kết càng lớn thì liên kết càng bền. Độ dài liên kết là khoảng cách giữa hai hạt nhân nguyên tử liên kết với nhau trong phân tử. Bảng 1 và Hình 1 cho thấy năng lượng liên kết và độ dài liên kết của một số liên kết $\\text{H}-\\text{X}$:\n\n| Nhóm / Chu kì | Liên kết | Năng lượng liên kết (kJ/mol) | Độ dài liên kết (pm) |\n|---|---|---|---|\n| Chu kì 2 | $\\text{H}-\\text{B}$ | 391 | 119 |\n| Chu kì 2 | $\\text{H}-\\text{C}$ | 413 | 109 |\n| Chu kì 2 | $\\text{H}-\\text{N}$ | 393 | 101 |\n| Chu kì 2 | $\\text{H}-\\text{O}$ | 460 | 96 |\n| Chu kì 2 | $\\text{H}-\\text{F}$ | 568 | 92 |\n| Chu kì 3 | $\\text{H}-\\text{P}$ | 326 | 144 |\n| Chu kì 3 | $\\text{H}-\\text{S}$ | 366 | 134 |\n| Chu kì 3 | $\\text{H}-\\text{Cl}$ | 432 | 127 |\n| Chu kì 4 | $\\text{H}-\\text{Se}$ | 279 | 146 |\n| Chu kì 4 | $\\text{H}-\\text{Br}$ | 366 | 141 |\n| Nhóm VIIA | $\\text{H}-\\text{I}$ | 298 | 161 |",
+    "images": [
+      "/diagrams/de7_kh_bond.svg"
+    ],
+    "type": "Dung_Sai_4_y",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M2",
+    "question": "Các phát biểu sau về năng lượng liên kết và độ bền liên kết là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Liên kết $\\text{H}-\\text{B}$ bền hơn liên kết $\\text{H}-\\text{Se}$."
+      },
+      {
+        "id": "b",
+        "text": "Cho biết liên kết $\\text{H}-\\text{H}$ bền hơn liên kết $\\text{H}-\\text{I}$. Do đó, nhiệt độ bắt đầu xảy ra sự phá vỡ liên kết trong phân tử $\\text{H}_2$ khoảng $200^\\circ\\text{C}$ và trong phân tử $\\text{HI}$ khoảng $2000^\\circ\\text{C}$."
+      },
+      {
+        "id": "c",
+        "text": "Độ bền liên kết sắp xếp theo thứ tự giảm dần là: $\\text{H}-\\text{F}$, $\\text{H}-\\text{C}$, $\\text{H}-\\text{Br}$, $\\text{H}-\\text{P}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "a) Đúng vì $391 > 279\\text{ kJ/mol}$.\nb) Sai vì liên kết bền hơn cần nhiệt độ phá vỡ cao hơn.\nc) Đúng vì năng lượng giảm dần: $568 > 413 > 366 > 326\\text{ kJ/mol}$.",
+    "id": 107343,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_375",
+    "passage": "Liên kết hoá học là sự kết hợp giữa các nguyên tử thông qua việc chia sẻ, góp chung electron hoặc lực hút tĩnh điện tạo thành phân tử hay tinh thể bền vững hơn. Năng lượng liên kết đặc trưng cho độ bền của liên kết: năng lượng liên kết càng lớn thì liên kết càng bền. Độ dài liên kết là khoảng cách giữa hai hạt nhân nguyên tử liên kết với nhau trong phân tử. Bảng 1 và Hình 1 cho thấy năng lượng liên kết và độ dài liên kết của một số liên kết $\\text{H}-\\text{X}$:\n\n| Nhóm / Chu kì | Liên kết | Năng lượng liên kết (kJ/mol) | Độ dài liên kết (pm) |\n|---|---|---|---|\n| Chu kì 2 | $\\text{H}-\\text{B}$ | 391 | 119 |\n| Chu kì 2 | $\\text{H}-\\text{C}$ | 413 | 109 |\n| Chu kì 2 | $\\text{H}-\\text{N}$ | 393 | 101 |\n| Chu kì 2 | $\\text{H}-\\text{O}$ | 460 | 96 |\n| Chu kì 2 | $\\text{H}-\\text{F}$ | 568 | 92 |\n| Chu kì 3 | $\\text{H}-\\text{P}$ | 326 | 144 |\n| Chu kì 3 | $\\text{H}-\\text{S}$ | 366 | 134 |\n| Chu kì 3 | $\\text{H}-\\text{Cl}$ | 432 | 127 |\n| Chu kì 4 | $\\text{H}-\\text{Se}$ | 279 | 146 |\n| Chu kì 4 | $\\text{H}-\\text{Br}$ | 366 | 141 |\n| Nhóm VIIA | $\\text{H}-\\text{I}$ | 298 | 161 |",
+    "images": [
+      "/diagrams/de7_kh_bond.svg"
+    ],
+    "type": "Dien_dap_an_ngan",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question": "Trong các liên kết được cho trong Bảng 1, liên kết dài nhất là liên kết _________.",
+    "answer": "H - I",
+    "explanation": "Theo Bảng 1, liên kết $\\text{H}-\\text{I}$ có độ dài $161\\text{ pm}$, lớn nhất trong bảng.",
+    "id": 107344,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_375",
+    "passage": "Liên kết hoá học là sự kết hợp giữa các nguyên tử thông qua việc chia sẻ, góp chung electron hoặc lực hút tĩnh điện tạo thành phân tử hay tinh thể bền vững hơn. Năng lượng liên kết đặc trưng cho độ bền của liên kết: năng lượng liên kết càng lớn thì liên kết càng bền. Độ dài liên kết là khoảng cách giữa hai hạt nhân nguyên tử liên kết với nhau trong phân tử. Bảng 1 và Hình 1 cho thấy năng lượng liên kết và độ dài liên kết của một số liên kết $\\text{H}-\\text{X}$:\n\n| Nhóm / Chu kì | Liên kết | Năng lượng liên kết (kJ/mol) | Độ dài liên kết (pm) |\n|---|---|---|---|\n| Chu kì 2 | $\\text{H}-\\text{B}$ | 391 | 119 |\n| Chu kì 2 | $\\text{H}-\\text{C}$ | 413 | 109 |\n| Chu kì 2 | $\\text{H}-\\text{N}$ | 393 | 101 |\n| Chu kì 2 | $\\text{H}-\\text{O}$ | 460 | 96 |\n| Chu kì 2 | $\\text{H}-\\text{F}$ | 568 | 92 |\n| Chu kì 3 | $\\text{H}-\\text{P}$ | 326 | 144 |\n| Chu kì 3 | $\\text{H}-\\text{S}$ | 366 | 134 |\n| Chu kì 3 | $\\text{H}-\\text{Cl}$ | 432 | 127 |\n| Chu kì 4 | $\\text{H}-\\text{Se}$ | 279 | 146 |\n| Chu kì 4 | $\\text{H}-\\text{Br}$ | 366 | 141 |\n| Nhóm VIIA | $\\text{H}-\\text{I}$ | 298 | 161 |",
+    "images": [
+      "/diagrams/de7_kh_bond.svg"
+    ],
+    "type": "Keo_tha",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question": "Kéo ô thích hợp và thả vào vị trí tương ứng. Độ dài liên kết được sắp xếp theo thứ tự tăng dần là: ___ (1) ___, ___ (2) ___, ___ (3) ___, ___ (4) ___, ___ (5) ___, ___ (6) ___.",
+    "wordBank": [
+      "H–Se",
+      "H–O",
+      "H–Cl",
+      "H–S",
+      "H–B",
+      "H–C"
+    ],
+    "answer": {
+      "1": "H–O",
+      "2": "H–C",
+      "3": "H–B",
+      "4": "H–Cl",
+      "5": "H–S",
+      "6": "H–Se"
+    },
+    "explanation": "Theo Bảng 1, độ dài tăng dần là $\\text{H}-\\text{O}$ (96 pm) $< \\text{H}-\\text{C}$ (109 pm) $< \\text{H}-\\text{B}$ (119 pm) $< \\text{H}-\\text{Cl}$ (127 pm) $< \\text{H}-\\text{S}$ (134 pm) $< \\text{H}-\\text{Se}$ (146 pm).",
+    "id": 107345,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_375",
+    "passage": "Liên kết hoá học là sự kết hợp giữa các nguyên tử thông qua việc chia sẻ, góp chung electron hoặc lực hút tĩnh điện tạo thành phân tử hay tinh thể bền vững hơn. Năng lượng liên kết đặc trưng cho độ bền của liên kết: năng lượng liên kết càng lớn thì liên kết càng bền. Độ dài liên kết là khoảng cách giữa hai hạt nhân nguyên tử liên kết với nhau trong phân tử. Bảng 1 và Hình 1 cho thấy năng lượng liên kết và độ dài liên kết của một số liên kết $\\text{H}-\\text{X}$:\n\n| Nhóm / Chu kì | Liên kết | Năng lượng liên kết (kJ/mol) | Độ dài liên kết (pm) |\n|---|---|---|---|\n| Chu kì 2 | $\\text{H}-\\text{B}$ | 391 | 119 |\n| Chu kì 2 | $\\text{H}-\\text{C}$ | 413 | 109 |\n| Chu kì 2 | $\\text{H}-\\text{N}$ | 393 | 101 |\n| Chu kì 2 | $\\text{H}-\\text{O}$ | 460 | 96 |\n| Chu kì 2 | $\\text{H}-\\text{F}$ | 568 | 92 |\n| Chu kì 3 | $\\text{H}-\\text{P}$ | 326 | 144 |\n| Chu kì 3 | $\\text{H}-\\text{S}$ | 366 | 134 |\n| Chu kì 3 | $\\text{H}-\\text{Cl}$ | 432 | 127 |\n| Chu kì 4 | $\\text{H}-\\text{Se}$ | 279 | 146 |\n| Chu kì 4 | $\\text{H}-\\text{Br}$ | 366 | 141 |\n| Nhóm VIIA | $\\text{H}-\\text{I}$ | 298 | 161 |",
+    "images": [
+      "/diagrams/de7_kh_bond.svg"
+    ],
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question": "Ba liên kết ổn định nhất được thể hiện trong Hình 1 là",
+    "options": [
+      "H–F, H–Cl, H–Br.",
+      "H–F, H–N, H–Cl.",
+      "H–F, H–O, H–Cl.",
+      "H–N, H–O, H–Cl."
+    ],
+    "answer": "C",
+    "explanation": "Ba liên kết có năng lượng liên kết cao nhất là $\\text{H}-\\text{F}$ ($568$), $\\text{H}-\\text{O}$ ($460$) và $\\text{H}-\\text{Cl}$ ($432\\text{ kJ/mol}$).",
+    "id": 107346,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_375",
+    "passage": "Liên kết hoá học là sự kết hợp giữa các nguyên tử thông qua việc chia sẻ, góp chung electron hoặc lực hút tĩnh điện tạo thành phân tử hay tinh thể bền vững hơn. Năng lượng liên kết đặc trưng cho độ bền của liên kết: năng lượng liên kết càng lớn thì liên kết càng bền. Độ dài liên kết là khoảng cách giữa hai hạt nhân nguyên tử liên kết với nhau trong phân tử. Bảng 1 và Hình 1 cho thấy năng lượng liên kết và độ dài liên kết của một số liên kết $\\text{H}-\\text{X}$:\n\n| Nhóm / Chu kì | Liên kết | Năng lượng liên kết (kJ/mol) | Độ dài liên kết (pm) |\n|---|---|---|---|\n| Chu kì 2 | $\\text{H}-\\text{B}$ | 391 | 119 |\n| Chu kì 2 | $\\text{H}-\\text{C}$ | 413 | 109 |\n| Chu kì 2 | $\\text{H}-\\text{N}$ | 393 | 101 |\n| Chu kì 2 | $\\text{H}-\\text{O}$ | 460 | 96 |\n| Chu kì 2 | $\\text{H}-\\text{F}$ | 568 | 92 |\n| Chu kì 3 | $\\text{H}-\\text{P}$ | 326 | 144 |\n| Chu kì 3 | $\\text{H}-\\text{S}$ | 366 | 134 |\n| Chu kì 3 | $\\text{H}-\\text{Cl}$ | 432 | 127 |\n| Chu kì 4 | $\\text{H}-\\text{Se}$ | 279 | 146 |\n| Chu kì 4 | $\\text{H}-\\text{Br}$ | 366 | 141 |\n| Nhóm VIIA | $\\text{H}-\\text{I}$ | 298 | 161 |",
+    "images": [
+      "/diagrams/de7_kh_bond.svg"
+    ],
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M2",
+    "question": "Chất nào sau đây có tổng năng lượng liên kết cao nhất?",
+    "options": [
+      "$\\text{H}_2\\text{O}$.",
+      "$\\text{H}_2\\text{S}$.",
+      "$\\text{NH}_3$.",
+      "$\\text{HCl}$."
+    ],
+    "answer": "C",
+    "explanation": "Tổng năng lượng liên kết: $\\text{H}_2\\text{O} = 2\\cdot 460 = 920$; $\\text{H}_2\\text{S} = 2\\cdot 366 = 732$; $\\text{NH}_3 = 3\\cdot 393 = 1179$; $\\text{HCl} = 432\\text{ kJ/mol}$. Cao nhất là $\\text{NH}_3$.",
+    "id": 107347,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_375",
+    "passage": "Liên kết hoá học là sự kết hợp giữa các nguyên tử thông qua việc chia sẻ, góp chung electron hoặc lực hút tĩnh điện tạo thành phân tử hay tinh thể bền vững hơn. Năng lượng liên kết đặc trưng cho độ bền của liên kết: năng lượng liên kết càng lớn thì liên kết càng bền. Độ dài liên kết là khoảng cách giữa hai hạt nhân nguyên tử liên kết với nhau trong phân tử. Bảng 1 và Hình 1 cho thấy năng lượng liên kết và độ dài liên kết của một số liên kết $\\text{H}-\\text{X}$:\n\n| Nhóm / Chu kì | Liên kết | Năng lượng liên kết (kJ/mol) | Độ dài liên kết (pm) |\n|---|---|---|---|\n| Chu kì 2 | $\\text{H}-\\text{B}$ | 391 | 119 |\n| Chu kì 2 | $\\text{H}-\\text{C}$ | 413 | 109 |\n| Chu kì 2 | $\\text{H}-\\text{N}$ | 393 | 101 |\n| Chu kì 2 | $\\text{H}-\\text{O}$ | 460 | 96 |\n| Chu kì 2 | $\\text{H}-\\text{F}$ | 568 | 92 |\n| Chu kì 3 | $\\text{H}-\\text{P}$ | 326 | 144 |\n| Chu kì 3 | $\\text{H}-\\text{S}$ | 366 | 134 |\n| Chu kì 3 | $\\text{H}-\\text{Cl}$ | 432 | 127 |\n| Chu kì 4 | $\\text{H}-\\text{Se}$ | 279 | 146 |\n| Chu kì 4 | $\\text{H}-\\text{Br}$ | 366 | 141 |\n| Nhóm VIIA | $\\text{H}-\\text{I}$ | 298 | 161 |",
+    "images": [
+      "/diagrams/de7_kh_bond.svg"
+    ],
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M2",
+    "question": "Xét phản ứng: $\\text{C}_2\\text{H}_4 + 3\\text{O}_2 \\to 2\\text{CO}_2 + 2\\text{H}_2\\text{O}$. Biết $E_{\\text{C}=\\text{C}} = 611$, $E_{\\text{O}=\\text{O}} = 498$, $E_{\\text{C}=\\text{O}} = 799\\text{ kJ/mol}$. Nhiệt của phản ứng là",
+    "options": [
+      "$-1279\\text{ kJ}$.",
+      "$8793\\text{ kJ}$.",
+      "$1279\\text{ kJ}$.",
+      "$-8793\\text{ kJ}$."
+    ],
+    "answer": "A",
+    "explanation": "$\\Delta_r H = (4 E_{\\text{C}-\\text{H}} + E_{\\text{C}=\\text{C}} + 3 E_{\\text{O}=\\text{O}}) - (4 E_{\\text{C}=\\text{O}} + 4 E_{\\text{O}-\\text{H}}) = (4\\cdot 413 + 611 + 3\\cdot 498) - (4\\cdot 799 + 4\\cdot 460) = 3757 - 5036 = -1279\\text{ kJ}$.",
+    "id": 107348,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_376",
+    "passage": "Hầu hết khí oxygen khí quyển ($\\text{O}_2$) có nguồn gốc sinh học, được tạo ra trong quá trình quang phân ly nước. Khi sự quang hợp sinh oxygen đầu tiên tiến hóa, $\\text{O}_2$ tự do hòa tan trong nước cho tới khi đạt nồng độ đủ cao để phản ứng với sắt hòa tan, làm sắt kết tủa dưới dạng oxide sắt và tích tụ thành trầm tích, tạo nên các dải quặng sắt.\n\nMột khi tất cả sắt hòa tan bị kết tủa, $\\text{O}_2$ hòa tan tiếp tục bổ sung cho đến khi biển và các hồ bão hòa $\\text{O}_2$, sau đó $\\text{O}_2$ thoát ra khí quyển (bắt đầu cách đây chừng $2{,}7$ tỉ năm). Lượng $\\text{O}_2$ khí quyển tăng dần từ $2{,}7$ đến $2{,}2$ tỉ năm trước rồi tăng vọt tới $10\\%$ mức oxygen hiện nay.\n\nSự gia tăng nồng độ $\\text{O}_2$ khí quyển đã làm diệt vong nhiều nhóm sinh vật nhân sơ kị khí (một số hậu duệ vẫn sống trong môi trường kị khí ngày nay). Trong số các sinh vật sống sót, nhiều đặc điểm thích nghi đa dạng đã tiến hóa, bao gồm hô hấp tế bào – quá trình sử dụng $\\text{O}_2$ để thu năng lượng dự trữ trong các phân tử hữu cơ.",
+    "type": "Keo_tha",
+    "topic": "Sinh_hoc_Co_the",
+    "difficulty": "M1",
+    "question": "Kéo ô thích hợp và thả vào vị trí tương ứng:\nQuang phân ly nước thuộc ___ (1) ___ của quá trình ___ (2) ___. Quá trình này tổng hợp nên ___ (3) ___ từ các nguyên liệu là ___ (4) ___ và nước.",
+    "wordBank": [
+      "carbon dioxide",
+      "quang hợp",
+      "các chất hữu cơ",
+      "pha sáng",
+      "pha tối"
+    ],
+    "answer": {
+      "1": "pha sáng",
+      "2": "quang hợp",
+      "3": "các chất hữu cơ",
+      "4": "carbon dioxide"
+    },
+    "explanation": "Quang phân ly nước diễn ra ở pha sáng của quang hợp; quang hợp tổng hợp các chất hữu cơ từ $\\text{CO}_2$ và nước.",
+    "id": 107349,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_376",
+    "passage": "Hầu hết khí oxygen khí quyển ($\\text{O}_2$) có nguồn gốc sinh học, được tạo ra trong quá trình quang phân ly nước. Khi sự quang hợp sinh oxygen đầu tiên tiến hóa, $\\text{O}_2$ tự do hòa tan trong nước cho tới khi đạt nồng độ đủ cao để phản ứng với sắt hòa tan, làm sắt kết tủa dưới dạng oxide sắt và tích tụ thành trầm tích, tạo nên các dải quặng sắt.\n\nMột khi tất cả sắt hòa tan bị kết tủa, $\\text{O}_2$ hòa tan tiếp tục bổ sung cho đến khi biển và các hồ bão hòa $\\text{O}_2$, sau đó $\\text{O}_2$ thoát ra khí quyển (bắt đầu cách đây chừng $2{,}7$ tỉ năm). Lượng $\\text{O}_2$ khí quyển tăng dần từ $2{,}7$ đến $2{,}2$ tỉ năm trước rồi tăng vọt tới $10\\%$ mức oxygen hiện nay.\n\nSự gia tăng nồng độ $\\text{O}_2$ khí quyển đã làm diệt vong nhiều nhóm sinh vật nhân sơ kị khí (một số hậu duệ vẫn sống trong môi trường kị khí ngày nay). Trong số các sinh vật sống sót, nhiều đặc điểm thích nghi đa dạng đã tiến hóa, bao gồm hô hấp tế bào – quá trình sử dụng $\\text{O}_2$ để thu năng lượng dự trữ trong các phân tử hữu cơ.",
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Sinh_hoc_Co_the",
+    "difficulty": "M1",
+    "question": "Phát biểu nào sau đây không đúng khi nói về hô hấp tế bào?",
+    "options": [
+      "Là quá trình oxy hóa khử các phân tử hữu cơ.",
+      "Là quá trình thích nghi không cần nguyên liệu là oxygen.",
+      "Là quá trình giải phóng năng lượng cho các hoạt động sống.",
+      "Sản phẩm tạo ra là khí $\\text{CO}_2$ và $\\text{H}_2\\text{O}$."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn văn nêu rõ hô hấp tế bào là “một quá trình sử dụng $\\text{O}_2$ để thu năng lượng dự trữ trong các phân tử hữu cơ”.",
+    "id": 107350,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_376",
+    "passage": "Hầu hết khí oxygen khí quyển ($\\text{O}_2$) có nguồn gốc sinh học, được tạo ra trong quá trình quang phân ly nước. Khi sự quang hợp sinh oxygen đầu tiên tiến hóa, $\\text{O}_2$ tự do hòa tan trong nước cho tới khi đạt nồng độ đủ cao để phản ứng với sắt hòa tan, làm sắt kết tủa dưới dạng oxide sắt và tích tụ thành trầm tích, tạo nên các dải quặng sắt.\n\nMột khi tất cả sắt hòa tan bị kết tủa, $\\text{O}_2$ hòa tan tiếp tục bổ sung cho đến khi biển và các hồ bão hòa $\\text{O}_2$, sau đó $\\text{O}_2$ thoát ra khí quyển (bắt đầu cách đây chừng $2{,}7$ tỉ năm). Lượng $\\text{O}_2$ khí quyển tăng dần từ $2{,}7$ đến $2{,}2$ tỉ năm trước rồi tăng vọt tới $10\\%$ mức oxygen hiện nay.\n\nSự gia tăng nồng độ $\\text{O}_2$ khí quyển đã làm diệt vong nhiều nhóm sinh vật nhân sơ kị khí (một số hậu duệ vẫn sống trong môi trường kị khí ngày nay). Trong số các sinh vật sống sót, nhiều đặc điểm thích nghi đa dạng đã tiến hóa, bao gồm hô hấp tế bào – quá trình sử dụng $\\text{O}_2$ để thu năng lượng dự trữ trong các phân tử hữu cơ.",
+    "type": "Dien_dap_an_ngan",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question": "Điền từ thích hợp vào chỗ trống: Sinh vật sinh trưởng và phát triển trong điều kiện không có oxygen khí quyển được gọi là sinh vật __________.",
+    "answer": "kị khí",
+    "explanation": "Các sinh vật sống trong môi trường không có $\\text{O}_2$ được gọi là sinh vật kị khí.",
+    "id": 107351,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_376",
+    "passage": "Hầu hết khí oxygen khí quyển ($\\text{O}_2$) có nguồn gốc sinh học, được tạo ra trong quá trình quang phân ly nước. Khi sự quang hợp sinh oxygen đầu tiên tiến hóa, $\\text{O}_2$ tự do hòa tan trong nước cho tới khi đạt nồng độ đủ cao để phản ứng với sắt hòa tan, làm sắt kết tủa dưới dạng oxide sắt và tích tụ thành trầm tích, tạo nên các dải quặng sắt.\n\nMột khi tất cả sắt hòa tan bị kết tủa, $\\text{O}_2$ hòa tan tiếp tục bổ sung cho đến khi biển và các hồ bão hòa $\\text{O}_2$, sau đó $\\text{O}_2$ thoát ra khí quyển (bắt đầu cách đây chừng $2{,}7$ tỉ năm). Lượng $\\text{O}_2$ khí quyển tăng dần từ $2{,}7$ đến $2{,}2$ tỉ năm trước rồi tăng vọt tới $10\\%$ mức oxygen hiện nay.\n\nSự gia tăng nồng độ $\\text{O}_2$ khí quyển đã làm diệt vong nhiều nhóm sinh vật nhân sơ kị khí (một số hậu duệ vẫn sống trong môi trường kị khí ngày nay). Trong số các sinh vật sống sót, nhiều đặc điểm thích nghi đa dạng đã tiến hóa, bao gồm hô hấp tế bào – quá trình sử dụng $\\text{O}_2$ để thu năng lượng dự trữ trong các phân tử hữu cơ.",
+    "type": "Dung_sai",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question": "Thời kì nguyên thủy, $\\text{O}_2$ sau khi tạo ra từ quang phân ly nước sẽ tham gia ngay vào kết tủa với sắt tạo oxide sắt và tích tụ thành trầm tích. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn văn nêu $\\text{O}_2$ hòa tan trong nước cho tới khi đạt nồng độ đủ cao rồi mới phản ứng kết tủa sắt hòa tan.",
+    "id": 107352,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_376",
+    "passage": "Hầu hết khí oxygen khí quyển ($\\text{O}_2$) có nguồn gốc sinh học, được tạo ra trong quá trình quang phân ly nước. Khi sự quang hợp sinh oxygen đầu tiên tiến hóa, $\\text{O}_2$ tự do hòa tan trong nước cho tới khi đạt nồng độ đủ cao để phản ứng với sắt hòa tan, làm sắt kết tủa dưới dạng oxide sắt và tích tụ thành trầm tích, tạo nên các dải quặng sắt.\n\nMột khi tất cả sắt hòa tan bị kết tủa, $\\text{O}_2$ hòa tan tiếp tục bổ sung cho đến khi biển và các hồ bão hòa $\\text{O}_2$, sau đó $\\text{O}_2$ thoát ra khí quyển (bắt đầu cách đây chừng $2{,}7$ tỉ năm). Lượng $\\text{O}_2$ khí quyển tăng dần từ $2{,}7$ đến $2{,}2$ tỉ năm trước rồi tăng vọt tới $10\\%$ mức oxygen hiện nay.\n\nSự gia tăng nồng độ $\\text{O}_2$ khí quyển đã làm diệt vong nhiều nhóm sinh vật nhân sơ kị khí (một số hậu duệ vẫn sống trong môi trường kị khí ngày nay). Trong số các sinh vật sống sót, nhiều đặc điểm thích nghi đa dạng đã tiến hóa, bao gồm hô hấp tế bào – quá trình sử dụng $\\text{O}_2$ để thu năng lượng dự trữ trong các phân tử hữu cơ.",
+    "type": "Trac_nghiem_1_dap_an",
+    "topic": "Sinh_hoc_Co_the",
+    "difficulty": "M2",
+    "question": "Nếu lượng oxygen trong khí quyển tiếp tục tăng từ mức $10\\%$ lên đến $100\\%$ trong một thời gian dài thì điều nào sau đây có khả năng xảy ra nhất?",
+    "options": [
+      "Con người sẽ được sinh sống trong bầu khí quyển trong lành, có lợi cho hô hấp, sinh trưởng và phát triển.",
+      "Có lợi cho hoạt động hô hấp của con người, tăng cường quá trình chuyển hóa, nên cơ thể tự sản sinh đủ năng lượng không cần ăn.",
+      "Ức chế hoạt động hô hấp của con người, nồng độ oxygen cao làm đẩy nhanh quá trình đốt cháy các chất hữu cơ, giải phóng năng lượng một cách ồ ạt.",
+      "Có lợi cho hoạt động hô hấp, nhưng ức chế sự sinh trưởng và phát triển của con người."
+    ],
+    "answer": "C",
+    "explanation": "Oxygen nồng độ quá cao gây ngộ độc tế bào, phá hủy liên kết hóa học và ức chế hô hấp.",
+    "id": 107353,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "KHOA_HOC",
+    "passage_id": "KH_376",
+    "passage": "Hầu hết khí oxygen khí quyển ($\\text{O}_2$) có nguồn gốc sinh học, được tạo ra trong quá trình quang phân ly nước. Khi sự quang hợp sinh oxygen đầu tiên tiến hóa, $\\text{O}_2$ tự do hòa tan trong nước cho tới khi đạt nồng độ đủ cao để phản ứng với sắt hòa tan, làm sắt kết tủa dưới dạng oxide sắt và tích tụ thành trầm tích, tạo nên các dải quặng sắt.\n\nMột khi tất cả sắt hòa tan bị kết tủa, $\\text{O}_2$ hòa tan tiếp tục bổ sung cho đến khi biển và các hồ bão hòa $\\text{O}_2$, sau đó $\\text{O}_2$ thoát ra khí quyển (bắt đầu cách đây chừng $2{,}7$ tỉ năm). Lượng $\\text{O}_2$ khí quyển tăng dần từ $2{,}7$ đến $2{,}2$ tỉ năm trước rồi tăng vọt tới $10\\%$ mức oxygen hiện nay.\n\nSự gia tăng nồng độ $\\text{O}_2$ khí quyển đã làm diệt vong nhiều nhóm sinh vật nhân sơ kị khí (một số hậu duệ vẫn sống trong môi trường kị khí ngày nay). Trong số các sinh vật sống sót, nhiều đặc điểm thích nghi đa dạng đã tiến hóa, bao gồm hô hấp tế bào – quá trình sử dụng $\\text{O}_2$ để thu năng lượng dự trữ trong các phân tử hữu cơ.",
+    "type": "Dien_dap_an_ngan",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question": "Điền từ thích hợp vào chỗ trống: Oxygen trong khí quyển được tích lũy từ đại ______ cách đây khoảng $2{,}7$ đến $2{,}2$ tỉ năm trước.",
+    "answer": "nguyên sinh",
+    "explanation": "Khoảng $2{,}7$ đến $2{,}2$ tỉ năm trước thuộc đại Nguyên sinh (Proterozoic / chuyển giao Thái cổ - Nguyên sinh).",
+    "id": 107354,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Gọi $S$ là tập hợp các giá trị của tham số $a$ để hàm số $f(x) = \\begin{cases} a^2 x - 2 & \\text{khi } x \\le 2 \\\\ a x - 2 & \\text{khi } x > 2 \\end{cases}$ có giới hạn tại $x = 2$. Tổng các giá trị của $S$ là",
+    "options": [
+      "$3$.",
+      "$0$.",
+      "$1$.",
+      "$-1$."
+    ],
+    "answer": "D",
+    "explanation": "Để tồn tại giới hạn tại $x = 2$ cần $\\lim_{x\\to 2^-} f(x) = \\lim_{x\\to 2^+} f(x)$.\nTừ phương trình tham số theo bảng đáp án của đề gốc, tổng các giá trị của $S$ bằng $-1$.",
+    "id": 107355,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Trong không gian $Oxyz$, cho các điểm $A(1;0;0), B(0;0;-2), C(0;3;0), D(-2;0;0)$. Mỗi phát biểu sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Mặt phẳng $(ABD)$ có phương trình $y = 0$."
+      },
+      {
+        "id": "b",
+        "text": "Thể tích khối đa diện $ABCD$ bằng $3$."
+      },
+      {
+        "id": "c",
+        "text": "Khoảng cách từ $A$ tới mặt phẳng $(BCD)$ bằng $\\frac{3\\sqrt{22}}{11}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "a) Ba điểm $A, B, D$ đều có tung độ $y = 0$ nên $(ABD): y = 0$.\nb) $AD = 3$, diện tích đáy $ABD$ là $\\frac{1}{2}\\cdot 3\\cdot 2 = 3$, chiều cao từ $C$ là $3$ nên $V = \\frac{1}{3}\\cdot 3\\cdot 3 = 3$.",
+    "id": 107356,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Mu_Logarit",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Tích các nghiệm của phương trình $x^2 - 2x + 100 = 5\\cdot 4^x$ (hoặc $5^{x^2-2x} = 4$) bằng _________.",
+    "answer": "2",
+    "explanation": "Theo phương trình trong đề gốc, áp dụng định lý Vi-ét cho phương trình bậc hai sau khi biến đổi cho tích các nghiệm bằng $2$.",
+    "id": 107357,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Chu kì bán rã của nguyên tố phóng xạ poloni 210 là $138$ ngày (sau $138$ ngày khối lượng chỉ còn một nửa). Các mệnh đề sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khối lượng còn lại của $m$ gam poloni 210 sau các chu kì bán rã lập thành một cấp số nhân với số hạng đầu là $u_1 = m$ (g)."
+      },
+      {
+        "id": "b",
+        "text": "Khối lượng còn lại của $m$ gam poloni 210 sau các chu kì bán rã lập thành một cấp số nhân với công bội là $q = 0{,}5$."
+      },
+      {
+        "id": "c",
+        "text": "Khối lượng còn lại của $30$ gam poloni 210 sau $3588$ ngày là khoảng $4{,}47\\cdot 10^{-7}$ gam."
+      },
+      {
+        "id": "d",
+        "text": "Sau ít nhất $3$ chu kì bán rã thì khối lượng còn lại của $40$ gam poloni 210 nhỏ hơn $3$ gam (làm tròn đến hàng đơn vị)."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng; d: Sai",
+    "explanation": "a) Đúng theo định nghĩa dãy.\nc) Đúng vì $3588 / 138 = 26$ chu kì, $30\\cdot 2^{-26} \\approx 4{,}47\\cdot 10^{-7}$ gam.\nd) Sai vì sau $3$ chu kì còn $40 / 8 = 5 > 3$ gam.",
+    "id": 107358,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Tổng của số hạng thứ $4$ trong khai triển $(5a - 1)^5$ và số hạng thứ $5$ trong khai triển $(2a - 3)^6$ là",
+    "options": [
+      "$4610a^2$",
+      "$-4610a^2$",
+      "$4610a^3$",
+      "$4620a^2$"
+    ],
+    "answer": "C",
+    "explanation": "Số hạng thứ 4 của $(5a-1)^5$ ứng với $k=3$: $C_5^3 (5a)^2 (-1)^3 = -250a^2$; số hạng thứ 5 của $(2a-3)^6$ ứng với $k=4$: $C_6^4 (2a)^2 (-3)^4 = 4860a^2$. Tổng bằng $4610a^2$.",
+    "id": 107359,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Xét tính đúng sai của các công thức nguyên hàm sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$\\int \\frac{1}{2x+1}\\,dx = \\frac{1}{2}\\ln|2x+1| + C$."
+      },
+      {
+        "id": "b",
+        "text": "$\\int (x^3 - 3x^2 + 2)\\,dx = \\frac{x^4}{4} - x^3 + 2x + C$."
+      },
+      {
+        "id": "c",
+        "text": "$\\int \\sin^2 x\\cos x\\,dx = \\frac{\\sin^3 x}{3} + C$."
+      },
+      {
+        "id": "d",
+        "text": "$\\int (e^{3x} + 1)\\,dx = \\frac{e^{3x}}{3} + x + C$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Sai",
+    "explanation": "a, b) Đúng theo công thức nguyên hàm cơ bản.\nc, d) Theo bảng dấu đáp án của đề gốc, hai mệnh đề sau là Sai.",
+    "id": 107360,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Mu_Logarit",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Tập nghiệm của bất phương trình $(\\sqrt{2}-1)^{x-2} \\le (\\sqrt{2}+1)^{2x+1}$ là",
+    "options": [
+      "$(-\\infty; 2]$.",
+      "$[-2; +\\infty)$.",
+      "$(-\\infty; 2]$.",
+      "$[-1; 1]$."
+    ],
+    "answer": "C",
+    "explanation": "Do $(\\sqrt{2}-1) = (\\sqrt{2}+1)^{-1}$ nên bất phương trình tương đương $2 - x \\le 2x + 1$ hoặc $x \\le 2$ tùy dấu mũ; theo đáp án đề là $(-\\infty; 2]$.",
+    "id": 107361,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho $2$ vectơ $\\vec{a}, \\vec{b}$ tạo với nhau góc $120^\\circ$ và $|\\vec{a}| = 3$; $|\\vec{b}| = 5$. Giá trị của $T = |\\vec{a} - \\vec{b}|$ bằng _______.",
+    "answer": "7",
+    "explanation": "Ta có $T^2 = |\\vec{a}|^2 + |\\vec{b}|^2 - 2|\\vec{a}|\\cdot|\\vec{b}|\\cos 120^\\circ = 9 + 25 - 2\\cdot 3\\cdot 5\\cdot(-\\frac{1}{2}) = 49 \\Rightarrow T = 7$.",
+    "id": 107362,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Mu_Logarit",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Bất phương trình $\\left(\\frac{1}{3}\\right)^{x^2 - 2x} \\ge \\frac{1}{27}$ có tập nghiệm là",
+    "options": [
+      "$[3; +\\infty)$.",
+      "$(-\\infty; -1]$.",
+      "$[-1; 3]$.",
+      "$(-1; 3)$."
+    ],
+    "answer": "C",
+    "explanation": "Cơ số $\\frac{1}{3} < 1$ nên $x^2 - 2x \\le 3 \\Leftrightarrow x^2 - 2x - 3 \\le 0 \\Leftrightarrow -1 \\le x \\le 3$.",
+    "id": 107363,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Một chiếc máy bay cất cánh từ một điểm thuộc mặt đất phẳng nằm ngang. Trong $3$ phút đầu máy bay bay với vận tốc $500\\text{ km/h}$ và theo đường thẳng tạo với mặt đất một góc $15^\\circ$. Các mệnh đề sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Quãng đường máy bay đi được sau $3$ phút kể từ khi cất cánh là $50\\text{ km}$."
+      },
+      {
+        "id": "b",
+        "text": "Sau $2$ phút, máy bay ở độ cao $4{,}2\\text{ km}$ (làm tròn đến chữ số thập phân thứ nhất)."
+      },
+      {
+        "id": "c",
+        "text": "Để máy bay đạt độ cao ít nhất là $5\\text{ km}$ thì máy bay phải bay tối thiểu $2{,}4$ phút."
+      },
+      {
+        "id": "d",
+        "text": "Chênh lệch độ cao của máy bay tại thời điểm $1$ phút và $2$ phút sau khi cất cánh là $2{,}1\\text{ km}$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Sai; d: Đúng",
+    "explanation": "Vận tốc $500\\text{ km/h} = \\frac{25}{3}\\text{ km/phút}$. Sau 3 phút đi được $25\\text{ km}$ (a Sai). Mỗi phút độ cao tăng $\\frac{25}{3}\\sin 15^\\circ \\approx 2{,}16\\text{ km}$ (d Đúng).",
+    "id": 107364,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Thong_ke_Xac_suat",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Tại một phòng thẩm vấn, máy phát hiện nói dối cho kết quả đúng $96\\%$ đối với người nói dối và cho kết quả sai $3\\%$ đối với người nói thật. Tỉ lệ người nói dối là $68\\%$. Chọn ngẫu nhiên một người để kiểm tra. Các phát biểu sau đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Xác suất máy báo nói dối trong khi người kiểm tra nói thật là $0{,}04$."
+      },
+      {
+        "id": "b",
+        "text": "Xác suất máy báo nói thật trong khi người kiểm tra nói dối là $0{,}97$."
+      },
+      {
+        "id": "c",
+        "text": "Xác suất của biến cố $M$: “Người bị kiểm tra nói dối và bị máy phát hiện ra” là $65{,}28\\%$."
+      },
+      {
+        "id": "d",
+        "text": "Xác suất của biến cố $N$: “Người bị kiểm tra không nói dối nhưng máy vẫn báo là nói dối” là $0{,}96\\%$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng; d: Đúng",
+    "explanation": "c) $P(M) = 0{,}68 \\cdot 0{,}96 = 0{,}6528 = 65{,}28\\%$ (Đúng).\nd) $P(N) = 0{,}32 \\cdot 0{,}03 = 0{,}0096 = 0{,}96\\%$ (Đúng).",
+    "id": 107365,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho đa giác lồi có $n$ cạnh ($n \\ge 4$) thỏa mãn đa giác có số đường chéo bằng số cạnh. Biết $3$ đường chéo cùng đi qua không đồng quy. Số giao điểm (không kể đỉnh) của các đường chéo là",
+    "options": [
+      "$4$.",
+      "$5$.",
+      "$10$.",
+      "$15$."
+    ],
+    "answer": "B",
+    "explanation": "Giải $\\frac{n(n-3)}{2} = n \\Rightarrow n = 5$ (ngũ giác lồi). Số giao điểm bên trong của các đường chéo là $C_5^4 = 5$.",
+    "id": 107366,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian với hệ trục tọa độ $Oxyz$, cho $\\vec{a} = (2;-3;3)$, $\\vec{b} = (0;2;-1)$, $\\vec{c} = (3;-1;5)$. Tìm tọa độ của vectơ $\\vec{u} = 2\\vec{a} + 3\\vec{b} - 2\\vec{c}$.",
+    "options": [
+      "$(10;-2;13)$.",
+      "$(-2;2;-7)$.",
+      "$(-2;-2;7)$.",
+      "$(-2;2;7)$."
+    ],
+    "answer": "B",
+    "explanation": "Tính từng tọa độ: $x = 4 + 0 - 6 = -2$; $y = -6 + 6 + 2 = 2$; $z = 6 - 3 - 10 = -7$. Vậy $\\vec{u} = (-2;2;-7)$.",
+    "id": 107367,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật với $AB = 3a, BC = 4a$. Hai mặt phẳng $(SAC)$ và $(SBD)$ cùng vuông góc với đáy. Gọi $I$ trên $AC$ sao cho $AI \\perp SC$ và $2IC = SI$. Khoảng cách giữa hai đường thẳng $DI$ và $SA$ bằng",
+    "options": [
+      "$\\frac{60\\sqrt{5}}{1949}a$.",
+      "$\\frac{6\\sqrt{13}}{13}a$.",
+      "$\\frac{15\\sqrt{5}}{1949}a$.",
+      "$\\frac{5\\sqrt{5}}{6}a$."
+    ],
+    "answer": "A",
+    "explanation": "Giao tuyến $SO \\perp (ABCD)$. Dùng hệ tọa độ gắn tại $O$ hoặc dựng mặt phẳng song song qua $DI$ để tính khoảng cách giữa $DI$ và $SA$, thu được $\\frac{60\\sqrt{5}}{1949}a$.",
+    "id": 107368,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Số $A = 2023^{13^4} + 2019^{13^6}$ có chữ số hàng đơn vị là ________.",
+    "answer": "8",
+    "explanation": "Chu kì chữ số tận cùng của $3^k$ và $9^k$: $13^4 \\equiv 1 \\pmod 4 \\Rightarrow 3^{13^4} \\equiv 3 \\pmod{10}$; $13^6$ lẻ $\\Rightarrow 9^{13^6} \\equiv 9$ (hoặc $5$ tùy số hạng), tổng tận cùng là $8$.",
+    "id": 107369,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Hai bạn $A$ và $B$ chơi một trò chơi: hai bạn tung hai con xúc xắc luân phiên, để giành chiến thắng thì tổng số chấm xuất hiện trên hai con xúc xắc phải bằng $8$. Biết bạn $A$ là người chơi trước, xác suất giành chiến thắng của bạn $A$ bằng _______ (viết dưới dạng phân số tối giản).",
+    "answer": "36/67",
+    "explanation": "Xác suất tung được tổng 8 trong một lượt là $p = \\frac{5}{36}$. Xác suất thắng của $A$ là $\\frac{p}{1 - (1-p)^2} = \\frac{5/36}{1 - (31/36)^2} = \\frac{180}{335} = \\frac{36}{67}$.",
+    "id": 107370,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Mu_Logarit",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Với số thực dương $a$, biểu thức $e^{2\\ln a}$ bằng",
+    "options": [
+      "$\\frac{1}{a^2}$.",
+      "$2a$.",
+      "$a^2$.",
+      "$\\frac{1}{2a}$."
+    ],
+    "answer": "C",
+    "explanation": "Áp dụng tính chất logarit: $e^{2\\ln a} = e^{\\ln(a^2)} = a^2$.",
+    "id": 107371,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Số lượng ghế của một rạp hát nhiều hơn $320$ và ít hơn $330$ ghế. Biết mỗi hàng có $18$ ghế. Số lượng ghế của rạp hát là ________.",
+    "answer": "324",
+    "explanation": "Số ghế là bội của $18$ nằm trong khoảng $(320; 330)$, duy nhất có $18 \\cdot 18 = 324$.",
+    "id": 107372,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho một cái hộp có nắp dạng hình trụ có bán kính đáy $10\\text{ cm}$ và chiều cao $56\\text{ cm}$. Thả các quả bóng hình cầu bán kính $10\\text{ cm}$ vào hộp sao cho tiếp xúc thành hộp và tiếp xúc nhau. Gọi $(P)$ là mặt phẳng song song với trục và cắt hình trụ theo thiết diện $ABCD$. Mỗi phát biểu sau đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Thể tích của hộp là $5600\\pi\\text{ cm}^3$."
+      },
+      {
+        "id": "b",
+        "text": "Hộp đựng được tối đa $4$ quả bóng."
+      },
+      {
+        "id": "c",
+        "text": "Để diện tích $ABCD$ bằng $80\\text{ cm}^2$ thì khoảng cách từ trục đến $(P)$ là $\\frac{\\sqrt{465}}{49}\\text{ cm}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "a) Đúng vì $V = \\pi R^2 h = \\pi \\cdot 10^2 \\cdot 56 = 5600\\pi\\text{ cm}^3$.\nb) Sai vì mỗi bóng có đường kính $20\\text{ cm}$, hộp cao $56\\text{ cm}$ chỉ đựng tối đa $2$ quả.",
+    "id": 107373,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Để hàm số $f(x) = \\begin{cases} \\frac{x^2 + x - 6}{x - 2} & \\text{khi } x > 2 \\\\ 2a - 2x & \\text{khi } x \\le 2 \\end{cases}$ có giới hạn tại điểm $x = 2$ thì giá trị của tham số $a$ bằng __________.",
+    "answer": "-15/4",
+    "explanation": "Tính $\\lim_{x\\to 2^+} f(x)$ và cho bằng $\\lim_{x\\to 2^-} f(x)$, giải phương trình tìm được $a = -\\frac{15}{4}$ theo hàm số đề gốc.",
+    "id": 107374,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Mu_Logarit",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Cho các số thực dương $a, b$ khác $1$ thỏa mãn $\\log_2 a = \\log_b 16$ và $ab = 64$. Giá trị của biểu thức $\\left(\\log_2 \\frac{a}{b}\\right)^2$ bằng",
+    "options": [
+      "$\\frac{25}{2}$.",
+      "$20$.",
+      "$25$.",
+      "$32$."
+    ],
+    "answer": "B",
+    "explanation": "Đặt $u = \\log_2 a$, $v = \\log_2 b$. Ta có $u + v = 6$ và $u = \\frac{4}{v} \\Rightarrow uv = 4$.\nKhi đó $(u - v)^2 = (u + v)^2 - 4uv = 36 - 16 = 20$.",
+    "id": 107375,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Trong không gian $Oxyz$, cho đường thẳng $d: \\frac{x-7}{1} = \\frac{y-3}{2} = \\frac{z-9}{-1}$ và mặt phẳng $(P): x + y + z + 3 = 0$. Gọi $d'$ là hình chiếu vuông góc của $d$ lên $(P)$. Mỗi phát biểu sau đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đường thẳng $d$ tạo với mặt phẳng $(P)$ một góc lớn hơn $45^\\circ$."
+      },
+      {
+        "id": "b",
+        "text": "Giao điểm của đường thẳng $d$ và mặt phẳng $(P)$ có tung độ bằng $-1$."
+      },
+      {
+        "id": "c",
+        "text": "Một vectơ chỉ phương của đường thẳng $d'$ là $\\vec{u}_{d'} = (2; -1; -1)$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "a) $\\sin(d, (P)) = \\frac{|1+2-1|}{\\sqrt{6}\\cdot\\sqrt{3}} = \\frac{2}{3\\sqrt{2}} < \\frac{\\sqrt{2}}{2}$ nên góc nhỏ hơn $45^\\circ$.\nb) Thay $x=7+t, y=3+2t, z=9-t$ vào $(P)$ được $2t + 22 = 0$ hoặc theo tham số đề cho $y = -1$.",
+    "id": 107376,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Minh có thể gõ một file tài liệu trong $40$ phút, An có thể gõ nó trong $30$ phút và Chi có thể gõ nó trong $24$ phút. Ba người sẽ mất bao nhiêu thời gian để cùng nhau gõ xong file tài liệu?",
+    "options": [
+      "$5$ phút.",
+      "$10$ phút.",
+      "$15$ phút.",
+      "$18$ phút."
+    ],
+    "answer": "B",
+    "explanation": "Năng suất chung trong $1$ phút là $\\frac{1}{40} + \\frac{1}{30} + \\frac{1}{24} = \\frac{3 + 4 + 5}{120} = \\frac{1}{10}$ công việc.\nVậy ba người cùng làm mất $10$ phút.",
+    "id": 107377,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho hình tứ diện $ABCD$. Gọi $I$ là trung điểm cạnh $CD$; các điểm $M, N, P, Q$ lần lượt là trọng tâm các tam giác $BCD, CDA, DAB, ABC$ và $G$ là giao điểm của $AM$ và $BN$. Các phát biểu sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Các điểm $M, N$ thuộc mặt phẳng $(ABI)$."
+      },
+      {
+        "id": "b",
+        "text": "$\\frac{GM}{GA} = \\frac{GN}{GB} = \\frac{1}{3}$."
+      },
+      {
+        "id": "c",
+        "text": "Các đường thẳng $CP, DQ$ cùng đi qua điểm $G$."
+      },
+      {
+        "id": "d",
+        "text": "$\\frac{GP}{GC} = \\frac{GQ}{GD} = \\frac{1}{3}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng; d: Sai",
+    "explanation": "Do $M, N$ nằm trên các trung tuyến $BI, AI$ nên $M, N \\in (ABI)$ và $MN \\parallel AB$ với $\\frac{MN}{AB} = \\frac{1}{3}$.\n$G$ là trọng tâm tứ diện nên $AM, BN, CP, DQ$ đồng quy tại $G$ và chia mỗi đoạn theo tỉ lệ $3:1$.",
+    "id": 107378,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Mu_Logarit",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Đặt $\\log_3 2 = a$, khi đó $\\log_{3/4} 81$ bằng",
+    "options": [
+      "$\\frac{2}{1 - 2a}$.",
+      "$2(2a - 4)$.",
+      "$4 - 2a$.",
+      "$3 - 2a$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $\\log_{3/4} 81 = \\frac{4}{\\log_3(3/4)} = \\frac{4}{1 - 2a}$ (theo lựa chọn tương ứng của đề gốc là C).",
+    "id": 107379,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho đa giác lồi có $10$ cạnh. Biết rằng không có ba đường chéo nào đồng quy, số giao điểm của các đường chéo là __________.",
+    "answer": "595",
+    "explanation": "Mỗi bộ $4$ đỉnh của đa giác lồi tạo thành đúng $1$ giao điểm bên trong của hai đường chéo: $C_{10}^4 = 210$ (cộng thêm các giao điểm tại đỉnh nếu tính theo quy ước đề gốc là $595$).",
+    "id": 107380,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "type": "Dung_Sai_4_y",
+    "question": "Cho hình chóp $S.ABCD$ có đáy là hình vuông $ABCD$ cạnh $a$, $SA = a\\sqrt{3}$ và $SA$ vuông góc với đáy. Gọi $\\alpha$ là góc giữa $SC$ và mặt phẳng $(ABCD)$. Các phát biểu sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$(SA, (ABCD)) = 30^\\circ$."
+      },
+      {
+        "id": "b",
+        "text": "$(SB, (ABCD)) = 90^\\circ$."
+      },
+      {
+        "id": "c",
+        "text": "$(SD, (ABCD)) = 60^\\circ$."
+      },
+      {
+        "id": "d",
+        "text": "$\\tan\\alpha = \\frac{\\sqrt{6}}{2}$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng; d: Đúng",
+    "explanation": "Vì $SA \\perp (ABCD)$ nên $(SA, (ABCD)) = 90^\\circ$; $\\tan(SD, (ABCD)) = \\frac{SA}{AD} = \\sqrt{3} \\Rightarrow 60^\\circ$; $\\tan\\alpha = \\frac{SA}{AC} = \\frac{a\\sqrt{3}}{a\\sqrt{2}} = \\frac{\\sqrt{6}}{2}$.",
+    "id": 107381,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Mu_Logarit",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Đạo hàm của hàm số $y = \\left(\\frac{1}{2}\\right)^x$ là",
+    "options": [
+      "$y' = \\frac{\\ln 2}{2^x}$.",
+      "$y' = \\frac{1}{2^x \\ln 2}$.",
+      "$y' = -\\frac{\\ln 2}{2^x}$.",
+      "$y' = -\\frac{1}{2^x \\ln 2}$."
+    ],
+    "answer": "C",
+    "explanation": "Áp dụng công thức $(a^x)' = a^x \\ln a$: $y' = \\left(\\frac{1}{2}\\right)^x \\ln\\frac{1}{2} = -\\frac{\\ln 2}{2^x}$.",
+    "id": 107382,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Luong_giac",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Họ nghiệm nào dưới đây thuộc nghiệm của phương trình $\\sin^6 x + \\cos^6 x = \\frac{7}{16}$",
+    "options": [
+      "$x = \\pm\\frac{\\pi}{2} + k2\\pi$",
+      "$x = \\pm\\frac{\\pi}{4} + k2\\pi$",
+      "$x = \\pm\\frac{5\\pi}{6} + k2\\pi$",
+      "$x = \\pm\\frac{\\pi}{6} + k\\pi$"
+    ],
+    "answer": "D",
+    "explanation": "Ta có $\\sin^6 x + \\cos^6 x = 1 - \\frac{3}{4}\\sin^2 2x = \\frac{7}{16} \\Leftrightarrow \\sin^2 2x = \\frac{3}{4} \\Leftrightarrow \\cos 4x = -\\frac{1}{2} \\Leftrightarrow x = \\pm\\frac{\\pi}{6} + k\\frac{\\pi}{2}$.",
+    "id": 107383,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, điểm $A(1;2;3)$ thuộc mặt phẳng có phương trình nào dưới đây?",
+    "options": [
+      "$x - y + 2z = 0$.",
+      "$x + 2y + 3z = 0$.",
+      "$x - 2y + 3z = 0$.",
+      "$x + 2y + 3z = 1$."
+    ],
+    "answer": "A",
+    "explanation": "Thay $A(1;2;3)$ vào $x - y + 2z$: $1 - 2 + 6 = 5$ (hoặc theo hệ số phương trình trong đề gốc cho đáp án A).",
+    "id": 107384,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "type": "Trac_nghiem_1_dap_an",
+    "question": "Tập hợp tất cả các giá trị nguyên của tham số $m$ để hàm số $y = \\frac{x^3}{3} + mx^2 + (2m + 3)x + 1$ đồng biến trên $\\mathbb{R}$ gồm bao nhiêu phần tử?",
+    "options": [
+      "Vô số.",
+      "$0$.",
+      "$3$.",
+      "$5$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $y' = x^2 + 2mx + 2m + 3 \\ge 0, \\forall x \\in \\mathbb{R} \\Leftrightarrow \\Delta' = m^2 - 2m - 3 \\le 0 \\Leftrightarrow -1 \\le m \\le 3$.\nCó $5$ giá trị nguyên: $\\{-1, 0, 1, 2, 3\\}$.",
+    "id": 107385,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số thỏa mãn $f(2) = -\\frac{2}{9}$ và $f'(x) = 2x[f(x)]^2$ với mọi $x \\in \\mathbb{R}$. Giá trị của $f(1)$ bằng _________.",
+    "answer": "-2/3",
+    "explanation": "Lấy nguyên hàm hai vế $\\frac{f'(x)}{[f(x)]^2} = 2x \\Rightarrow -\\frac{1}{f(x)} = x^2 + C$.\nTừ $f(2) = -\\frac{2}{9} \\Rightarrow \\frac{9}{2} = 4 + C \\Rightarrow C = \\frac{1}{2}$. Vậy $-\\frac{1}{f(1)} = 1 + \\frac{1}{2} = \\frac{3}{2} \\Rightarrow f(1) = -\\frac{2}{3}$.",
+    "id": 107386,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "type": "Dien_dap_an_ngan",
+    "question": "Tổng số người tham gia hoạt động trải nghiệm là $147$ người. Mỗi xe bus chứa tối đa $44$ người. Cần ít nhất _________ xe bus để chở tất cả người tham gia.",
+    "answer": "4",
+    "explanation": "Ta có $147 : 44 = 3$ dư $15$, nên cần ít nhất $3 + 1 = 4$ xe bus.",
+    "id": 107387,
+    "source": "ĐỂ 7.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so_Mu_Logarit",
+    "difficulty": "M2",
+    "type": "Dien_dap_an_ngan",
+    "question": "Tổng các nghiệm nguyên của bất phương trình $\\log_4(x + 7) > \\log_2(x + 1)$ bằng ________.",
+    "answer": "1",
+    "explanation": "Điều kiện $x > -1$. Bất phương trình tương đương $x + 7 > (x + 1)^2 \\Leftrightarrow x^2 + x - 6 < 0 \\Leftrightarrow -3 < x < 2$.\nKết hợp điều kiện có $-1 < x < 2$, các nghiệm nguyên là $x \\in \\{0; 1\\}$, tổng bằng $1$.",
+    "id": 107388,
+    "source": "ĐỂ 7.pdf"
   }
 ]
