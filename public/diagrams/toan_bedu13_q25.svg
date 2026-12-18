@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="320" height="280" font-family="Arial, sans-serif">
+  <rect width="320" height="280" fill="#ffffff"/>
+  <g stroke="#94a3b8" stroke-width="1">
+    <!-- Outer triangle: top (160,30), bottom-left (40,238), bottom-right (280,238) -->
+    <polygon points="160,30 40,238 280,238" fill="none" stroke="#475569" stroke-width="1.5"/>
+    <!-- Horizontal lines (k=1..4) -->
+    <line x1="136" y1="71.6" x2="184" y2="71.6"/>
+    <line x1="112" y1="113.2" x2="208" y2="113.2"/>
+    <line x1="88" y1="154.8" x2="232" y2="154.8"/>
+    <line x1="64" y1="196.4" x2="256" y2="196.4"/>
+    <!-- Parallel to left side -->
+    <line x1="184" y1="71.6" x2="88" y2="238"/>
+    <line x1="208" y1="113.2" x2="136" y2="238"/>
+    <line x1="232" y1="154.8" x2="184" y2="238"/>
+    <line x1="256" y1="196.4" x2="232" y2="238"/>
+    <!-- Parallel to right side -->
+    <line x1="136" y1="71.6" x2="232" y2="238"/>
+    <line x1="112" y1="113.2" x2="184" y2="238"/>
+    <line x1="88" y1="154.8" x2="136" y2="238"/>
+    <line x1="64" y1="196.4" x2="88" y2="238"/>
+  </g>
+  <!-- Triangle ABC: A=(136,71.6) [row 1, col 0], B=(208,154.8) [row 3, col 2.5? Wait: let's match PNG: A is row 1 left (136,71.6), B is row 2 right (208,113.2)? No, row 3: 88, 136, 184, 232 -> B=(208,113.2) is row 2 right! And C=(88,238) is bottom row 2nd point from left -->
+  <polygon points="136,71.6 208,113.2 88,238" fill="#3b82f6" fill-opacity="0.18" stroke="#0f172a" stroke-width="2.5"/>
+  <circle cx="136" cy="71.6" r="4" fill="#0f172a"/><text x="122" y="70" font-size="14" font-weight="700" font-style="italic">A</text>
+  <circle cx="208" cy="113.2" r="4" fill="#0f172a"/><text x="216" y="116" font-size="14" font-weight="700" font-style="italic">B</text>
+  <circle cx="88" cy="238" r="4" fill="#0f172a"/><text x="82" y="256" font-size="14" font-weight="700" font-style="italic">C</text>
+</svg>

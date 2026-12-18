@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="Arial, sans-serif">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <!-- Hình 1: Sleep latency -->
+  <text x="320" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Hình 1: Thời gian trung bình đi vào giấc ngủ (phút)</text>
+  <line x1="70" y1="185" x2="590" y2="185" stroke="#334155" stroke-width="1.5"/>
+  <line x1="70" y1="35" x2="70" y2="185" stroke="#334155" stroke-width="1.5"/>
+  <text x="62" y="42" text-anchor="end" font-size="10">24</text>
+  <text x="62" y="112" text-anchor="end" font-size="10">12</text>
+  <text x="62" y="185" text-anchor="end" font-size="10">0</text>
+  <!-- X ticks: 9:30AM, 11:30AM, 1:30PM, 3:30PM, 5:30PM, 7:30PM, 9:30PM, 11:30PM, 1:30AM, 3:30AM, 5:30AM, 7:30AM -->
+  <g font-size="9" fill="#475569" text-anchor="middle">
+    <text x="85" y="198">9:30AM</text><text x="130" y="198">11:30AM</text><text x="175" y="198">1:30PM</text>
+    <text x="220" y="198">3:30PM</text><text x="265" y="198">5:30PM</text><text x="310" y="198">7:30PM</text>
+    <text x="355" y="198">9:30PM</text><text x="400" y="198">11:30PM</text><text x="445" y="198">1:30AM</text>
+    <text x="490" y="198">3:30AM</text><text x="535" y="198">5:30AM</text><text x="580" y="198">7:30AM</text>
+  </g>
+  <!-- 9-13 (blue): 10,14,12,15,14,8,7,2,2.2,2.5,2.7,4 -->
+  <polyline points="85,123 130,98 175,110 220,91 265,98 310,135 355,141 400,172 445,171 490,169 535,168 580,160" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,3"/>
+  <!-- 16-20 Thanh nien (orange): 14,12,12,10,14,17,22,11,9,8,7,4 -->
+  <polyline points="85,98 130,110 175,110 220,123 265,98 310,79 355,48 400,116 445,129 490,135 535,141 580,160" fill="none" stroke="#f97316" stroke-width="2"/>
+  <!-- 35-58 Trung nien (green): 18,14,12,9,14,15.5,16.5,14,13,9,8,8.2 -->
+  <polyline points="85,73 130,98 175,110 220,129 265,98 310,88 355,82 400,98 445,104 490,129 535,135 580,134" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="2,2"/>
+  <!-- 61-78 Nguoi gia (red): 20,12,12,6,14,20,16,14,8,8,8,10 -->
+  <polyline points="85,60 130,110 175,110 220,148 265,98 310,60 355,85 400,98 445,135 490,135 535,135 580,123" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <!-- Legend 1 -->
+  <text x="480" y="45" font-size="10" fill="#2563eb">■ 9–13 tuổi</text>
+  <text x="480" y="58" font-size="10" fill="#f97316">◆ Thanh niên (16–20)</text>
+  <text x="480" y="71" font-size="10" fill="#16a34a">★ Trung niên (35–58)</text>
+  <text x="480" y="84" font-size="10" fill="#dc2626">● Người già (61–78)</text>
+
+  <!-- Hình 2: Oral temperature -->
+  <text x="320" y="232" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Hình 2: Nhiệt độ miệng trung bình (°F)</text>
+  <line x1="70" y1="385" x2="590" y2="385" stroke="#334155" stroke-width="1.5"/>
+  <line x1="70" y1="250" x2="70" y2="385" stroke="#334155" stroke-width="1.5"/>
+  <text x="62" y="255" text-anchor="end" font-size="10">99.0</text>
+  <text x="62" y="320" text-anchor="end" font-size="10">97.5</text>
+  <text x="62" y="385" text-anchor="end" font-size="10">96.0</text>
+  <!-- Teen (blue): 97.7,97.8,98.3,98.1,98.4,98.55,97.7,97.6,96.6,97.0,97.4,97.6 -->
+  <polyline points="85,308 130,304 175,281 220,290 265,277 310,270 355,308 400,313 445,358 490,340 535,322 580,313" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <!-- Elderly (orange): 97.5,97.2,97.0,97.7,97.85,97.8,97.4,97.1,97.0,96.9,97.12,97.25 -->
+  <polyline points="85,317 130,331 175,340 220,308 265,301 310,304 355,322 400,335 445,340 490,344 535,334 580,328" fill="none" stroke="#f97316" stroke-width="2.2" stroke-dasharray="4,3"/>
+  <text x="455" y="265" font-size="10" fill="#2563eb">◆ Thanh thiếu niên (16–20)</text>
+  <text x="455" y="279" font-size="10" fill="#f97316">● Người cao tuổi (61–78)</text>
+  <text x="330" y="406" text-anchor="middle" font-size="10" fill="#475569">Thời điểm trong ngày (9:30 AM → 7:30 AM hôm sau)</text>
+</svg>

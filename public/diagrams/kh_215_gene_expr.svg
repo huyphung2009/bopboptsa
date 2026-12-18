@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" font-family="Arial, sans-serif">
+  <rect width="640" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="ga" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <!-- Nucleus box -->
+  <rect x="25" y="20" width="590" height="165" rx="16" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="585" y="45" text-anchor="end" font-size="14" font-weight="700" fill="#1d4ed8">NHÂN</text>
+  <!-- Chromatin -> DNA -> pre-mRNA -> mRNA -->
+  <rect x="45" y="45" width="145" height="44" rx="8" fill="#ffffff" stroke="#64748b"/>
+  <text x="117" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Biến đổi chất nhiễm sắc</text>
+  <text x="117" y="79" text-anchor="middle" font-size="10" fill="#475569">(acetyl hóa histone / methyl hóa)</text>
+  <line x1="117" y1="89" x2="117" y2="115" stroke="#334155" stroke-width="2" marker-end="url(#ga)"/>
+
+  <rect x="45" y="118" width="145" height="42" rx="8" fill="#ffffff" stroke="#64748b"/>
+  <text x="117" y="137" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">DNA (Gene sẵn sàng)</text>
+  <text x="117" y="151" text-anchor="middle" font-size="10" fill="#475569">Phiên mã</text>
+  <line x1="190" y1="139" x2="235" y2="139" stroke="#334155" stroke-width="2" marker-end="url(#ga)"/>
+
+  <rect x="238" y="118" width="150" height="42" rx="8" fill="#ffffff" stroke="#64748b"/>
+  <text x="313" y="137" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Tiền mRNA (sơ cấp)</text>
+  <text x="313" y="151" text-anchor="middle" font-size="10" fill="#475569">Cắt intron, nối exon, gắn mũ/đuôi</text>
+  <line x1="388" y1="139" x2="435" y2="139" stroke="#334155" stroke-width="2" marker-end="url(#ga)"/>
+
+  <rect x="438" y="118" width="145" height="42" rx="8" fill="#ffffff" stroke="#64748b"/>
+  <text x="510" y="137" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">mRNA trưởng thành</text>
+  <text x="510" y="151" text-anchor="middle" font-size="10" fill="#475569">(trong nhân)</text>
+
+  <!-- Transport out of nucleus -->
+  <line x1="510" y1="160" x2="510" y2="215" stroke="#334155" stroke-width="2" marker-end="url(#ga)"/>
+  <text x="498" y="198" text-anchor="end" font-size="11" font-weight="600" fill="#0f172a">Vận chuyển ra tế bào chất</text>
+
+  <!-- Cytoplasm box -->
+  <rect x="25" y="218" width="590" height="102" rx="16" fill="#fefce8" stroke="#eab308" stroke-width="2"/>
+  <text x="50" y="242" text-anchor="start" font-size="14" font-weight="700" fill="#a16207">TẾ BÀO CHẤT</text>
+
+  <rect x="438" y="248" width="145" height="44" rx="8" fill="#ffffff" stroke="#64748b"/>
+  <text x="510" y="268" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">mRNA / Dịch mã</text>
+  <text x="510" y="282" text-anchor="middle" font-size="10" fill="#475569">(hoặc phân giải mRNA)</text>
+  <line x1="438" y1="270" x2="392" y2="270" stroke="#334155" stroke-width="2" marker-end="url(#ga)"/>
+
+  <rect x="238" y="248" width="150" height="44" rx="8" fill="#ffffff" stroke="#64748b"/>
+  <text x="313" y="268" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Chuỗi Polypeptide</text>
+  <text x="313" y="282" text-anchor="middle" font-size="10" fill="#475569">Gấp cuộn &amp; biến đổi sau dịch mã</text>
+  <line x1="238" y1="270" x2="192" y2="270" stroke="#334155" stroke-width="2" marker-end="url(#ga)"/>
+
+  <rect x="45" y="248" width="145" height="44" rx="8" fill="#ffffff" stroke="#64748b"/>
+  <text x="117" y="268" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Protein hoạt động</text>
+  <text x="117" y="282" text-anchor="middle" font-size="10" fill="#475569">(hoặc phân giải protein)</text>
+</svg>

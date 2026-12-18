@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360" font-family="Arial, sans-serif">
+  <rect width="360" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="bfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <!-- Furnace body -->
+  <polygon points="145,55 215,55 245,235 225,315 135,315 115,235" fill="#f1f5f9" stroke="#0d9488" stroke-width="5"/>
+  <!-- Hopper A -->
+  <polygon points="160,55 200,55 180,35" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <line x1="180" y1="15" x2="180" y2="33" stroke="#0f172a" stroke-width="2" marker-end="url(#bfa)"/>
+  <text x="180" y="12" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">A</text>
+  <!-- Gas outlet B -->
+  <polyline points="215,75 265,55" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#bfa)"/>
+  <text x="275" y="55" font-size="14" font-weight="700" fill="#dc2626">B</text>
+  <!-- Hot air C -->
+  <line x1="75" y1="245" x2="115" y2="245" stroke="#0f172a" stroke-width="2" marker-end="url(#bfa)"/>
+  <text x="60" y="250" font-size="14" font-weight="700" fill="#dc2626">C</text>
+  <line x1="285" y1="245" x2="245" y2="245" stroke="#0f172a" stroke-width="2" marker-end="url(#bfa)"/>
+  <text x="295" y="250" font-size="14" font-weight="700" fill="#dc2626">C</text>
+  <!-- Slag D -->
+  <rect x="137" y="268" width="86" height="18" fill="#94a3b8"/>
+  <line x1="135" y1="277" x2="85" y2="277" stroke="#0f172a" stroke-width="2" marker-end="url(#bfa)"/>
+  <text x="68" y="282" font-size="14" font-weight="700" fill="#dc2626">D</text>
+  <!-- Molten iron E -->
+  <rect x="137" y="286" width="86" height="26" fill="#f97316"/>
+  <line x1="225" y1="300" x2="275" y2="300" stroke="#0f172a" stroke-width="2" marker-end="url(#bfa)"/>
+  <text x="285" y="305" font-size="14" font-weight="700" fill="#dc2626">E</text>
+  <text x="180" y="345" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Sơ đồ lò cao luyện gang</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320" font-family="Arial, sans-serif">
+  <rect width="560" height="320" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Phase dividers -->
+  <line x1="150" y1="45" x2="150" y2="265" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="270" y1="45" x2="270" y2="265" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="410" y1="45" x2="410" y2="265" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <!-- Axes -->
+  <line x1="65" y1="265" x2="525" y2="265" stroke="#1e293b" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="65" y1="265" x2="65" y2="25" stroke="#1e293b" stroke-width="2" marker-end="url(#arr)"/>
+  <!-- Curve -->
+  <path d="M 65 245 L 135 245 Q 155 245 168 220 L 252 92 Q 268 72 292 72 L 395 72 Q 418 72 435 90 L 505 145"
+        fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+  <!-- Phase labels -->
+  <text x="108" y="42" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Pha tiềm</text>
+  <text x="108" y="58" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">phát</text>
+  <text x="210" y="42" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Pha lũy thừa</text>
+  <text x="340" y="42" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Pha cân bằng</text>
+  <text x="465" y="42" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Pha suy vong</text>
+  <!-- Axis labels -->
+  <text x="480" y="290" text-anchor="middle" font-size="14" font-style="italic" fill="#1e293b">Thời gian</text>
+  <text x="30" y="145" text-anchor="middle" font-size="14" font-style="italic" fill="#1e293b" transform="rotate(-90 30 145)">Log số lượng tế bào</text>
+</svg>
