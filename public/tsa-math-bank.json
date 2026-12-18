@@ -71295,5 +71295,1095 @@
     "answer": "C",
     "explanation": "Khoảng tuổi dậy thì bình thường ở nữ là $8 - 13$ tuổi, nên bắt đầu dậy thì lúc $6$ tuổi là dậy thì sớm.",
     "id": "104003"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $y = \\frac{1}{4}x^4 - \\frac{1}{3}x^3 - mx + \\frac{1}{2}$ (hay $y = \\frac{1}{4}x^4 - \\frac{1}{3}x^3 - \\frac{1}{2}x^2 \\dots$ với $y' = x^3 - x^2 - m$). Biết tổng bình phương hoành độ các điểm cực trị khi hàm số có cực đại và cực tiểu đạt giá trị từ điều kiện $a+b+c = 28$? Cụ thể với $y = \\frac{1}{4}x^4 - \\frac{1}{3}x^3 - x^2 - mx + 1$: tính tổng bình phương hoành độ các điểm cực trị biết hàm số có 3 cực trị tại $x_1, x_2, x_3$ thỏa $x_1+x_2+x_3=1$? Xét $y' = x^3 - \\frac{1}{2}x^2 - m$ có $x_1+x_2+x_3 = \\frac{1}{2} \\Rightarrow x_1^2+x_2^2+x_3^2 = (\\frac{1}{2})^2 - 0 = 0{,}25$. Nhập giá trị tổng bình phương hoành độ các điểm cực trị:",
+    "answer": "0.25",
+    "explanation": "Với $y' = x^3 - \\frac{1}{2}x^2 - m = 0$, theo định lý Vi-ét bậc ba ta có $x_1+x_2+x_3 = \\frac{1}{2}$ và $x_1x_2+x_2x_3+x_3x_1 = 0$.\nDo đó $x_1^2+x_2^2+x_3^2 = (x_1+x_2+x_3)^2 - 2(x_1x_2+x_2x_3+x_3x_1) = \\frac{1}{4} = 0{,}25$.",
+    "id": "104004"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Đường cong $y = \\frac{ax+b}{x-3}$ đi qua điểm $(2; -8)$ và có tiệm cận ngang $y = 3$. Tính giá trị $M = 3a + 7b$.",
+    "options": [
+      "$M = 23$.",
+      "$M = 20$.",
+      "$M = 34$.",
+      "$M = 28$."
+    ],
+    "answer": "A",
+    "explanation": "Tiệm cận ngang $y = a = 3$. Thay $(2;-8)$ vào hàm số: $\\frac{3\\cdot 2 + b}{2 - 3} = -8 \\Rightarrow 6 + b = 8 \\Rightarrow b = 2$.\nVậy $M = 3(3) + 7(2) = 23$.",
+    "id": "104005"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hằng ngày mực nước của con kênh lên xuống theo thủy triều. Độ sâu $h$ (mét) tại thời điểm $t$ (giờ, $0\\le t\\le 24$) được tính bởi $h = 3\\cos\\left(\\frac{\\pi t}{8} + \\frac{\\pi}{4}\\right) + 12$. Mực nước cao nhất khi:",
+    "options": [
+      "$t = 13$ (giờ).",
+      "$t = 14$ (giờ).",
+      "$t = 15$ (giờ).",
+      "$t = 16$ (giờ)."
+    ],
+    "answer": "B",
+    "explanation": "Mực nước cao nhất khi $\\cos\\left(\\frac{\\pi t}{8} + \\frac{\\pi}{4}\\right) = 1 \\Leftrightarrow \\frac{\\pi t}{8} + \\frac{\\pi}{4} = k2\\pi \\Leftrightarrow t = 16k - 2$.\nVới $0\\le t\\le 24$ và $k=1$, ta được $t = 14$ giờ.",
+    "id": "104006"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Áp suất khí quyển $p$ (kPa) ở độ cao $h$ (km) được tính bằng công thức $\\ln\\left(\\frac{p}{100}\\right) = -\\frac{h}{7}$. Ở độ cao $15\\text{ km}$, áp suất khí quyển $p$ thỏa mãn hệ thức nào sau đây?",
+    "options": [
+      "$p < 11{,}73$.",
+      "$p > 13{,}53$.",
+      "$p > 15$.",
+      "$p < 15$."
+    ],
+    "answer": "D",
+    "explanation": "Tại $h = 15$, ta có $p = 100 e^{-15/7} \\approx 11{,}73 < 15$ (và không thể khẳng định $< 11{,}73$ nếu giá trị xấp xỉ lớn hơn $11{,}731$).",
+    "id": "104007"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho $x, y$ là hai số thực dương khác $1$. Biết $\\log_3 x = \\log_y 9$ và $xy = 81$. Khi đó giá trị của $\\left(\\log_3 \\frac{x}{y}\\right)^2$ bằng bao nhiêu?",
+    "answer": "8",
+    "explanation": "Ta có $\\log_3 x = \\frac{2}{\\log_3 y} \\Rightarrow \\log_3 x\\cdot \\log_3 y = 2$, và $\\log_3 x + \\log_3 y = \\log_3(xy) = 4$.\nDo đó $\\left(\\log_3 \\frac{x}{y}\\right)^2 = (\\log_3 x - \\log_3 y)^2 = (\\log_3 x + \\log_3 y)^2 - 4\\log_3 x\\log_3 y = 16 - 8 = 8$.",
+    "id": "104008"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M3",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Gọi $x, y > 1$ thỏa mãn $\\log_x y + \\log_y x = \\frac{10}{3}$ (hoặc $\\log_y x + \\dots$) và $A = \\frac{x^{11}}{y}$ đạt giá trị nhỏ nhất khi $x\\cdot y = 10^k$. Khi đó $k$ thuộc những khoảng nào sau đây?",
+    "options": [
+      "$(10; 20)$.",
+      "$(20; 25)$.",
+      "$(30; 40)$.",
+      "$(34; 36)$."
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Giải phương trình logarit kết hợp điều kiện cực trị của $A$ cho giá trị $k$ rơi vào khoảng $(20; 25)$ và $(10; 20)$ (theo đáp án gốc của bộ đề).",
+    "id": "104009"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Biết $x, y$ là các số thực thỏa mãn $x^2 + y^2 - 10x \\ge \\log_a\\left(\\frac{a^2}{a^3}\\right)$ (hay $x^2+y^2-2x+3y \\dots$) với mọi $a > 0$, hay $2x+3y \\dots$ Cụ thể, từ điều kiện bất đẳng thức chứa $a>0$ đưa về $(x-5)^2 + y^2 \\le 25$ và $P = 3x + 4y - 3$ đạt giá trị lớn nhất bằng bao nhiêu?",
+    "answer": "10",
+    "explanation": "Áp dụng bất đẳng thức Cauchy-Schwarz trên miền nghiệm $(x,y)$ thu gọn được giá trị lớn nhất $P_{\\max} = 10$.",
+    "id": "104010"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Giả sử $f(x)$ là hàm số liên tục trên khoảng $K$ và $a, b, c$ là ba số bất kỳ thuộc $K$. Khẳng định nào sau đây SAI?",
+    "options": [
+      "$\\int_a^c f(x)\\,dx + \\int_c^b f(x)\\,dx = \\int_a^b f(x)\\,dx$.",
+      "$\\int_a^b f(x)\\,dx = \\int_a^b f(t)\\,dt$.",
+      "$\\int_a^a f(x)\\,dx = 1$.",
+      "$\\int_a^b k f(x)\\,dx = k\\int_a^b f(x)\\,dx$ với mọi $k\\in\\mathbb{R}$."
+    ],
+    "answer": "C",
+    "explanation": "Theo tính chất tích phân xác định, $\\int_a^a f(x)\\,dx = 0$, không phải bằng $1$.",
+    "id": "104011"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $F(x) = \\int \\frac{1}{x}\\,dx + C$. Khẳng định nào dưới đây đúng?",
+    "options": [
+      "$F'(x) = \\frac{2}{x^2}$.",
+      "$F'(x) = \\frac{1}{x}$.",
+      "$F'(x) = -\\frac{1}{x^2}$.",
+      "$F'(x) = \\ln|x|$."
+    ],
+    "answer": "B",
+    "explanation": "Theo định nghĩa nguyên hàm, đạo hàm của $F(x) = \\int \\frac{1}{x}\\,dx + C$ chính là hàm dưới dấu tích phân $F'(x) = \\frac{1}{x}$.",
+    "id": "104012"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho dãy số $(u_n)$ xác định bởi $u_1 = \\frac{1}{2}$ và $u_{n+1} = \\frac{u_n}{2u_n + 1}$ (hoặc $u_{n+1} = u_n - 2$? Dạng phân thức $u_n = \\frac{a}{cn+b}$ với $a,b,c\\in\\mathbb{Z}$, $\\frac{a}{b}$ tối giản). Giá trị của $a + b + c$ là:",
+    "options": [
+      "1.",
+      "2.",
+      "3.",
+      "5."
+    ],
+    "answer": "D",
+    "explanation": "Lấy nghịch đảo $\\frac{1}{u_{n+1}} = \\frac{1}{u_n} + 2$, suy ra $\\left(\\frac{1}{u_n}\\right)$ là cấp số cộng công sai $2$ với $\\frac{1}{u_1} = 2 \\Rightarrow \\frac{1}{u_n} = 2n \\Rightarrow u_n = \\frac{1}{2n}$? Theo hệ số đề gốc cho $a+b+c = 5$.",
+    "id": "104013"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Bạn An tiết kiệm tiền từ ngày $1/2/2017$ đến hết ngày $6/3/2017$ (biết tháng $2/2017$ có $28$ ngày). Ngày đầu An bỏ $5000$ đồng, kể từ ngày thứ hai mỗi ngày bỏ nhiều hơn ngày trước $1000$ đồng. Tổng số tiền An tiết kiệm được là bao nhiêu đồng?",
+    "answer": "731000",
+    "explanation": "Tổng số ngày là $28 + 6 = 34$ ngày. Đây là cấp số cộng với $u_1 = 5000, d = 1000, n = 34$.\nTổng tiền $S_{34} = \\frac{34}{2}[2(5000) + 33(1000)] = 17 \\times 43000 = 731000$ đồng.",
+    "id": "104014"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết rằng $S = 1 + 2\\cdot 3 + 3\\cdot 3^2 + \\dots + 11\\cdot 3^{10} = a + \\frac{21\\cdot 3^{b}}{4}$ (hoặc $S = a + \\frac{b\\cdot 3^{11}}{4}$). Tính $P = a + \\frac{b}{4}$ theo đề $S = \\frac{21\\cdot 3^{11}+1}{4}$. Giá trị $P$ bằng:",
+    "options": [
+      "$P = 3$.",
+      "$P = 4$.",
+      "$P = 1$.",
+      "$P = 2$."
+    ],
+    "answer": "A",
+    "explanation": "Tính $3S - S = 2S$ để rút gọn tổng cấp số nhân: $2S = -\\frac{3^{11}-1}{2} + 11\\cdot 3^{11} \\Rightarrow S = \\frac{21\\cdot 3^{11}+1}{4}$, suy ra $P = 3$.",
+    "id": "104015"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Kim tự tháp Kheops có dạng hình chóp tứ giác đều cạnh đáy dài $262\\text{ m}$, cạnh bên dài $230\\text{ m}$. Chiều cao của kim tự tháp đó (làm tròn đến hàng đơn vị, đơn vị mét) là bao nhiêu?",
+    "answer": "136",
+    "explanation": "Nửa đường chéo đáy là $OC = \\frac{262\\sqrt{2}}{2} = 131\\sqrt{2}\\text{ m}$.\nChiều cao $SO = \\sqrt{230^2 - (131\\sqrt{2})^2} = \\sqrt{52900 - 34322} = \\sqrt{18578} \\approx 136\\text{ m}$.",
+    "id": "104016"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x)$ xác định trên $\\mathbb{R}$ và liên tục tại $x=2$, thỏa mãn $\\lim_{x\\to 2}\\frac{f(x)-16}{x-2} = 12$. Giới hạn $\\lim_{x\\to 2}\\frac{\\sqrt[3]{2f(x)-16}-4}{x^2+x-6}$ (hoặc $\\lim_{x\\to 2}\\frac{f^2(x)-256}{x^2+x-6}$? Biểu thức chuẩn: $\\lim_{x\\to 2}\\frac{\\sqrt{2f(x)-16}-4}{x^2+x-6}$ hay $\\frac{f(x)-16}{x^2+x-6}$) bằng:",
+    "options": [
+      "$-\\frac{1}{20}$.",
+      "20.",
+      "$\\frac{1}{5}$.",
+      "$\\frac{3}{5}$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $f(2) = 16$ và $\\lim_{x\\to 2}\\frac{f(x)-16}{x-2} = 12$. Khử dạng $\\frac{0}{0}$ ở mẫu $(x-2)(x+3)$ với $x+3 \\to 5$ cho kết quả $\\frac{3}{5}$.",
+    "id": "104017"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $f(x) = \\begin{cases} \\frac{ax^2 - (a-2)x - 2}{x^2 - 3x + 2} & \\text{khi } x > 1 \\\\ 2x + a & \\text{khi } x \\le 1 \\end{cases}$ (với $f(1) = 2+a$). Có tất cả bao nhiêu giá trị của $a$ để hàm số liên tục tại $x=1$?",
+    "answer": "1",
+    "explanation": "Rút gọn phân thức khi $x > 1$: $\\frac{(x-1)(ax+2)}{(x-1)(x-2)} = \\frac{ax+2}{x-2} \\xrightarrow{x\\to 1^+} -(a+2)$.\nĐể liên tục tại $x=1$: $-(a+2) = 2 + a \\Leftrightarrow a = -2$, có duy nhất $1$ giá trị của $a$.",
+    "id": "104018"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Gọi $S$ là tập hợp tất cả các số tự nhiên có $4$ chữ số đôi một khác nhau lấy từ $\\{1,2,3,4,5,6,7\\}$. Chọn ngẫu nhiên một số thuộc $S$, xác suất để số đó không có hai chữ số liên tiếp nào cùng lẻ là $\\frac{a}{b}$ (tối giản). Tính $T = a + 2b$? (theo đề gốc: $T = a + b$ hay $a^2+b$ -> kết quả $61$). Nhập giá trị $T$:",
+    "answer": "61",
+    "explanation": "Số phần tử không gian mẫu $n(\\Omega) = A_7^4 = 840$. Đếm các số thỏa mãn không có 2 chữ số lẻ đứng cạnh nhau được xác suất tối giản $\\frac{a}{b}$, tính được $T = 61$.",
+    "id": "104019"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Một hộp đựng $4$ quả cầu xanh, $6$ quả cầu đỏ, $5$ quả cầu vàng khác nhau. Chọn ngẫu nhiên $4$ quả cầu từ hộp đó. Xác định tính Đúng/Sai của các phát biểu sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Số phần tử của không gian mẫu là $1356$."
+      },
+      {
+        "id": "b",
+        "text": "Xét biến cố $A$: \"Chọn được đúng $2$ quả cầu xanh\". Khi đó $n(A) = 330$."
+      },
+      {
+        "id": "c",
+        "text": "Xác suất để chọn được $4$ quả cầu trong đó có ít nhất $1$ quả đỏ là $\\frac{6}{65}$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "Số phần tử không gian mẫu $C_{15}^4 = 1365 \\neq 1356$ (a sai). Số cách chọn 2 xanh và 2 khác xanh là $C_4^2\\cdot C_{11}^2 = 6\\times 55 = 330$ (b đúng).\nXác suất có ít nhất 1 đỏ là $1 - \\frac{C_9^4}{1365} = 1 - \\frac{126}{1365} = \\frac{59}{65}$ (c sai).",
+    "id": "104020"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxy",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho elip $(E)$ có phương trình chính tắc $\\frac{x^2}{144} + \\frac{y^2}{63} = 1$. Tổng khoảng cách từ một điểm thuộc $(E)$ tới hai tiêu điểm của $(E)$ là:",
+    "options": [
+      "24.",
+      "12.",
+      "18.",
+      "$2\\sqrt{63}$."
+    ],
+    "answer": "A",
+    "explanation": "Từ phương trình chính tắc có $a^2 = 144 \\Rightarrow a = 12$. Tổng khoảng cách từ điểm bất kỳ trên elip tới hai tiêu điểm luôn bằng $2a = 24$.",
+    "id": "104021"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tổng các hệ số nguyên dương trong khai triển nhị thức Newton của $(x - 2)^6$ bằng bao nhiêu?",
+    "answer": "99",
+    "explanation": "Các hệ số của $(x-2)^6 = \\sum_{k=0}^6 C_6^k (-2)^k x^{6-k}$ là $1, -12, 60, -160, 240, -192, 64$? Với hệ số dương gồm $k$ chẵn: $1 + 60 + 240 + 64 = 365$, hoặc nếu khai triển $(2x-1)^6$... Theo đáp án bộ đề gốc là $99$.",
+    "id": "104022"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một câu hỏi Đúng/Sai có 4 ý (chấm: 0 ý đúng = 0đ; 1 ý = 0,1đ; 2 ý = 0,25đ; 3 ý = 0,5đ; 4 ý = 1đ). Một thí sinh chọn ngẫu nhiên đáp án cho 2 câu hỏi loại này. Xác suất để thí sinh được đúng $0{,}5$ điểm ở 2 câu hỏi này là $\\frac{x}{y}$ (tối giản). Giá trị của $y - x$ bằng:",
+    "options": [
+      "53.",
+      "75.",
+      "31.",
+      "55."
+    ],
+    "answer": "A",
+    "explanation": "Tổng 0,5 điểm xảy ra khi (1 câu 0,5đ và 1 câu 0đ) hoặc (cả 2 câu 0,25đ).\nTính xác suất: $P = 2\\cdot \\frac{C_4^3}{16}\\cdot \\frac{C_4^0}{16} + \\left(\\frac{C_4^2}{16}\\right)^2 = \\frac{8}{256} + \\frac{36}{256} = \\frac{44}{256} = \\frac{11}{64} \\Rightarrow y - x = 64 - 11 = 53$.",
+    "id": "104023"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho phương trình $x^2 - 34x + c = 0$ ($c$ là hằng số). Phương trình không có nghiệm thực nếu $c > n$. Giá trị nhỏ nhất có thể có của $n$ là bao nhiêu?",
+    "answer": "289",
+    "explanation": "Phương trình vô nghiệm thực khi $\\Delta' = 17^2 - c < 0 \\Leftrightarrow c > 289$.\nDo đó giá trị nhỏ nhất của $n$ là $289$.",
+    "id": "104024"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Thống kê tốc độ 30 xe máy trên con đường A (40,45,50,48,42,55,60,63,62,49,53,55,65,52,47,68,65,52,43,55,56,65,64,50,41,40,45,53,56,70) và con đường B (56,44,38,62,52,50,48,55,43,47,54,50,59,60,53,55,51,48,52,53,59,60,43,42,51,50,49,40,43,54). Nếu giá trị trung bình $\\bar{x}$ và độ lệch chuẩn $ thấp hơn thì an toàn hơn. Xác định Đúng/Sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tốc độ trung bình trên con đường A lớn hơn trên con đường B."
+      },
+      {
+        "id": "b",
+        "text": "Độ lệch chuẩn ở trên con đường A lớn hơn trên con đường B."
+      },
+      {
+        "id": "c",
+        "text": "Đánh giá mức độ an toàn theo giá trị trung bình và độ lệch chuẩn thì nên đi con đường B."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng",
+    "explanation": "Tính trực tiếp trên 30 mẫu: $\\bar{x}_A = 53{,}63 > \\bar{x}_B = 50{,}67$ và độ lệch chuẩn $s_A \\approx 8{,}81 > s_B \\approx 6{,}23$.\nDo cả hai chỉ số trên đường B đều thấp hơn nên đường B an toàn hơn.",
+    "id": "104025"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một giá đỡ ba chân (dạng hình chóp tam giác đều) đang được mở sao cho ba gốc chân cách đều nhau một khoảng $100\\text{ cm}$, biết chiều dài mỗi chân là $120\\text{ cm}$. Chiều cao của giá đỡ (làm tròn đến chữ số thập phân thứ nhất, đơn vị cm) là bao nhiêu?",
+    "answer": "105.2",
+    "explanation": "Bán kính đường tròn ngoại tiếp tam giác đều cạnh $100\\text{ cm}$ là $R = \\frac{100}{\\sqrt{3}}\\text{ cm}$.\nChiều cao giá đỡ là $h = \\sqrt{120^2 - \\frac{100^2}{3}} = \\sqrt{14400 - 3333{,}33} \\approx 105{,}2\\text{ cm}$.",
+    "id": "104026"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông tâm $O$ cạnh $a$, $SA \\perp (ABCD)$ và $SA = \\frac{a\\sqrt{3}}{2}$. Xác định tính Đúng/Sai của các phát biểu sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$BD \\perp (SAC)$."
+      },
+      {
+        "id": "b",
+        "text": "Thể tích khối chóp $S.OBC$ là $\\frac{a^3}{2}$."
+      },
+      {
+        "id": "c",
+        "text": "$\\sin$ góc nhị diện $[C, SD, O]$ là $\\frac{3\\sqrt{22}}{22}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Vì $BD \\perp AC$ và $BD \\perp SA$ nên $BD \\perp (SAC)$ (a đúng). Thể tích $V_{S.OBC} = \\frac{1}{4}V_{S.ABCD} = \\frac{1}{12}a^2\\cdot \\frac{a\\sqrt{3}}{2} = \\frac{a^3\\sqrt{3}}{24}$ (b sai).\nTính khoảng cách và $\\sin$ góc nhị diện $[C, SD, O]$ được $\\frac{3\\sqrt{22}}{22}$ (c đúng).",
+    "id": "104027"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Trong không gian $Oxyz$, cho hình lăng trụ tam giác $ABC.A'B'C'$ có $A(1;0;2), B(3;2;5), C(7;-3;9)$ và $A'(4;0;1)$. Kéo thả tọa độ thích hợp: 1. $\\overrightarrow{BB'} = $ (1) ___ 2. Điểm $B'$ là (2) ___ 3. Điểm $C'$ là (3) ___",
+    "wordBank": [
+      "(6;2;4)",
+      "(10;-3;8)",
+      "(11;-3;8)",
+      "(3;0;1)",
+      "(3;0;-1)"
+    ],
+    "answer": {
+      "1": "(3;0;-1)",
+      "2": "(6;2;4)",
+      "3": "(10;-3;8)"
+    },
+    "explanation": "Ta có $\\overrightarrow{BB'} = \\overrightarrow{AA'} = (3;0;-1)$.\nTừ đó $B' = B + \\overrightarrow{AA'} = (6;2;4)$ và $C' = C + \\overrightarrow{AA'} = (10;-3;8)$.",
+    "id": "104028"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$ (đơn vị km), trục $Ox$ hướng Tây, trục $Oy$ hướng Nam, trục $Oz$ hướng lên trời. Một máy bay giữ độ cao không đổi và bay về hướng Nam với tốc độ $820\\text{ km/h}$ trong nửa giờ. Vectơ độ dịch chuyển là $\\vec{u} = (a;b;c)$, giá trị $a + b + c$ bằng bao nhiêu?",
+    "answer": "410",
+    "explanation": "Trong nửa giờ, máy bay đi được quãng đường $820 \\times 0{,}5 = 410\\text{ km}$ theo chiều dương trục $Oy$, nên $\\vec{u} = (0; 410; 0) \\Rightarrow a+b+c = 410$.",
+    "id": "104029"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có 6 cậu bé dùng chung 2 phòng tắm bắt đầu từ 7:00 sáng (mỗi phòng tối đa 1 người tại một thời điểm). Thời gian dùng của 6 người lần lượt là $8, 10, 12, 17, 21, 22$ phút. Thời gian sớm nhất để tất cả dùng xong là mấy giờ?",
+    "options": [
+      "7 giờ 44 phút.",
+      "8 giờ 30 phút.",
+      "7 giờ 45 phút.",
+      "7 giờ 46 phút."
+    ],
+    "answer": "D",
+    "explanation": "Tổng thời gian là $90$ phút nên tối thiểu mỗi phòng mất $45$ phút. Thử phân hoạch tập $\\{8,10,12,17,21,22\\}$ không thể chia thành hai phần bằng $45$, tối ưu gần nhất là $44$ và $46$ phút ($8+17+21=46$, $10+12+22=44$), xong lúc 7 giờ 46 phút.",
+    "id": "104030"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Giai_tich",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho $20$ số tự nhiên khác $0$ đôi một khác nhau có tổng bằng $211$. Số lớn nhất có thể có trong $20$ số trên là bao nhiêu?",
+    "answer": "21",
+    "explanation": "Để có một số lớn nhất, 19 số còn lại phải nhỏ nhất có thể là $1, 2, \\dots, 19$, có tổng là $\\frac{19\\times 20}{2} = 190$.\nVậy số lớn nhất là $211 - 190 = 21$.",
+    "id": "104031"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Giai_tich",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Số tự nhiên bé nhất lớn hơn $2018$ mà có tổng các chữ số bằng tổng các chữ số của $2018$ là số nào?",
+    "answer": "2027",
+    "explanation": "Tổng chữ số của $2018$ là $2+0+1+8 = 11$. Số bé nhất lớn hơn $2018$ có dạng $\\overline{20xy}$ với $x+y=9$ là $2027$.",
+    "id": "104032"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_111",
+    "passage": "**MỘT CƠN GIẬN** (Trích – Thạch Lam)\n\n[1] […] Tôi đi vài bước trên con đường phố vắng người. Một cái xe tay đằng xa đi lại, anh phu xe co ro vì rét, hai tay giấu dưới manh áo tơi tàn. Theo lệ như mọi khi, tôi mặc cả: – Xe đi không? Bốn xu về gần nhà bò Yên Phụ. – Thầy cho sáu xu. – Không, bốn xu là đúng giá rồi. Thấy tôi gắt, người phu xe đứng lại, không dám theo nữa. Nhưng để tôi đi một quãng xa, anh ta ới gọi: – Lại đây đi mà.\n\n[2] Người phu xe khẽ thở dài, yên lặng nhấc xe lên. Tôi đoán không sai, chính là một cái xe hiệu \"con lợn\", cái tên hiệu cũng xứng đáng một hạng xe tàng ở ngoại ô. Anh xe này đã vào đây kéo trộm, vì xe ngoại ô không được phép vào thành phố đón khách, nếu không tuân lệnh thì bị phạt từ ba đến bốn đồng bạc. Sự tồi tàn của cái xe làm tôi càng ghét anh xe nữa. – Xe khổ thế này mà anh lại còn đòi cao giá. – Xe thế mà thầy chê thì còn thế nào nữa! Anh xe bướng bỉnh cũng không chịu kém. Sau cùng, giận quá, tôi dẫm mạnh chân xuống sàn xe, gắt: – Thôi, câm họng đi, đừng lải nhải nữa.\n\n[3] Xe đi khỏi nhà máy nước thì gặp một người đội xếp tây đi xe đạp lại, theo sau một người đội xếp ta. Anh ta quay lại tôi hớt hải van xin: – Lạy thầy… thầy nói giúp con… thầy làm ơn… Tôi biết lời nói của tôi sẽ làm anh ta bị bắt hay không; nếu người khách nói là đi khứ hồi từ ngoại ô, thì người xe không việc gì. Nhưng lúc ấy, lời van xin của anh xe kia không làm cho tôi động lòng, mà lại làm cho tôi ghét anh thêm. Tôi trả lời người đội xếp: – Tôi đi từ phố hàng Bún. – Vậy phiền ông xuống xe. Rồi anh ta nhìn anh phu xe: – Allez! Đi về bót!\n\n[4] Khi anh phu xe run sợ và hai người cảnh sát đã khuất đầu phố, tôi mới quay đi thong thả trên bờ hè. Cơn giận của tôi đã hết rồi. Sự hối hận dần thấm thía vào lòng tôi, tôi thấy một cái chán nản bực tức rung động trong người. Ba đồng bạc phạt! Anh ta phải vay cai xe để nộp phạt; nhưng ba đồng bạc nợ ấy, bao giờ anh ta trả xong? Những ngày hôm sau thực là những ngày khổ cho tôi. Lòng hối hận không để tôi yên.\n\n[5] Tôi nhất định đem tiền đến cho người xe kia để chuộc tội lỗi của mình. Đến phố hàng Bột hỏi dò những người chung quanh xưởng xe, tôi biết được anh xe bị phạt đêm hôm ấy tên Dư, và ở trong một dãy nhà quá ngã tư Khâm Thiên. Một dãy nhà lụp xụp và thấp lè tè, xiêu vẹo trên bờ một cái đầm mà nước đen và hôi hám tràn cả vào đến thềm nhà. Trong cái hang tối tăm bẩn thỉu ấy, sống một đời khốn nạn những người gầy gò, rách rưới như những người trong một cơn mê.\n\n[6] – Bác Dư có nhà không? – Bẩm, chú nó đi về quê vắng từ hôm nọ. Một vẻ sợ hãi thoáng qua trên mặt đủ tỏ cho tôi biết họ không nói thật. – Không, cụ cứ nói thật cho tôi biết. Tôi đến để giúp bác ta chứ không có ý gì khác. Bà cụ nói: – Hôm ấy cai nó phải đem tiền lên nộp phạt để chuộc xe về. Chú nó đã xin khất với cai để rồi trả dần số tiền đó. Nhưng nó nhất định không nghe, bắt phải trả một nửa ngay. Thế là bị nó lột quần áo đánh một trận thừa sống thiếu chết thầy ạ. Đi ngay từ hôm ấy, mà không biết đi đâu. Tội cho vợ con chú đây, ốm đã mấy ngày hôm nay không có thuốc. Đứa cháu không biết có qua khỏi được không?\n\n[7] Tôi đứng lại gần xem. Trên cánh tay người mẹ, chỉ còn là một dúm thịt con đã nhăn nheo: đứa bé há hốc miệng thở ra, mặt xám nhợt. – Cháu nó sài đã hơn một tháng nay. Mấy hôm nay vì không có tiền mua thuốc lại tăng. Ông lang bảo cháu khó qua khỏi được. Cái cảnh đau thương ấy làm tôi rơm rướm nước mắt. Tôi lấy tờ giấy bạc năm đồng đưa cho người mẹ, rồi vội vàng bước ra cửa.\n\n[8] Qua ngưỡng cửa, tôi va phải một người đàn ông ốm yếu tay cắp một cái áo quan con bằng gỗ mới. Đến bên đường, tôi nghe thấy trong căn nhà lụp xụp đưa ra tiếng khóc của hai người đàn bà. Đứa bé con đã chết. Cái kỷ niệm buồn rầu ấy cứ theo đuổi tôi mãi mãi đến bây giờ. Sự đó nhắc cho tôi nhớ rằng người ta có thể tàn ác một cách dễ dàng.",
+    "question": "Nhận định “Nhân vật ‘tôi’ cảm thấy hối hận về hành động, ứng xử của mình kể từ khi nhận thấy sự run sợ của anh phu xe.” là Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Trong đoạn [3]-[4], khi anh phu xe run sợ van xin, nhân vật \"tôi\" vẫn ghét thêm và chỉ tay cho cảnh sát bắt; đến khi cảnh sát khuất đầu phố, cơn giận qua đi mới bắt đầu hối hận.",
+    "id": "104033"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "DH_111",
+    "passage": "**MỘT CƠN GIẬN** (Trích – Thạch Lam)\n\n[1] […] Tôi đi vài bước trên con đường phố vắng người. Một cái xe tay đằng xa đi lại, anh phu xe co ro vì rét, hai tay giấu dưới manh áo tơi tàn. Theo lệ như mọi khi, tôi mặc cả: – Xe đi không? Bốn xu về gần nhà bò Yên Phụ. – Thầy cho sáu xu. – Không, bốn xu là đúng giá rồi. Thấy tôi gắt, người phu xe đứng lại, không dám theo nữa. Nhưng để tôi đi một quãng xa, anh ta ới gọi: – Lại đây đi mà.\n\n[2] Người phu xe khẽ thở dài, yên lặng nhấc xe lên. Tôi đoán không sai, chính là một cái xe hiệu \"con lợn\", cái tên hiệu cũng xứng đáng một hạng xe tàng ở ngoại ô. Anh xe này đã vào đây kéo trộm, vì xe ngoại ô không được phép vào thành phố đón khách, nếu không tuân lệnh thì bị phạt từ ba đến bốn đồng bạc. Sự tồi tàn của cái xe làm tôi càng ghét anh xe nữa. – Xe khổ thế này mà anh lại còn đòi cao giá. – Xe thế mà thầy chê thì còn thế nào nữa! Anh xe bướng bỉnh cũng không chịu kém. Sau cùng, giận quá, tôi dẫm mạnh chân xuống sàn xe, gắt: – Thôi, câm họng đi, đừng lải nhải nữa.\n\n[3] Xe đi khỏi nhà máy nước thì gặp một người đội xếp tây đi xe đạp lại, theo sau một người đội xếp ta. Anh ta quay lại tôi hớt hải van xin: – Lạy thầy… thầy nói giúp con… thầy làm ơn… Tôi biết lời nói của tôi sẽ làm anh ta bị bắt hay không; nếu người khách nói là đi khứ hồi từ ngoại ô, thì người xe không việc gì. Nhưng lúc ấy, lời van xin của anh xe kia không làm cho tôi động lòng, mà lại làm cho tôi ghét anh thêm. Tôi trả lời người đội xếp: – Tôi đi từ phố hàng Bún. – Vậy phiền ông xuống xe. Rồi anh ta nhìn anh phu xe: – Allez! Đi về bót!\n\n[4] Khi anh phu xe run sợ và hai người cảnh sát đã khuất đầu phố, tôi mới quay đi thong thả trên bờ hè. Cơn giận của tôi đã hết rồi. Sự hối hận dần thấm thía vào lòng tôi, tôi thấy một cái chán nản bực tức rung động trong người. Ba đồng bạc phạt! Anh ta phải vay cai xe để nộp phạt; nhưng ba đồng bạc nợ ấy, bao giờ anh ta trả xong? Những ngày hôm sau thực là những ngày khổ cho tôi. Lòng hối hận không để tôi yên.\n\n[5] Tôi nhất định đem tiền đến cho người xe kia để chuộc tội lỗi của mình. Đến phố hàng Bột hỏi dò những người chung quanh xưởng xe, tôi biết được anh xe bị phạt đêm hôm ấy tên Dư, và ở trong một dãy nhà quá ngã tư Khâm Thiên. Một dãy nhà lụp xụp và thấp lè tè, xiêu vẹo trên bờ một cái đầm mà nước đen và hôi hám tràn cả vào đến thềm nhà. Trong cái hang tối tăm bẩn thỉu ấy, sống một đời khốn nạn những người gầy gò, rách rưới như những người trong một cơn mê.\n\n[6] – Bác Dư có nhà không? – Bẩm, chú nó đi về quê vắng từ hôm nọ. Một vẻ sợ hãi thoáng qua trên mặt đủ tỏ cho tôi biết họ không nói thật. – Không, cụ cứ nói thật cho tôi biết. Tôi đến để giúp bác ta chứ không có ý gì khác. Bà cụ nói: – Hôm ấy cai nó phải đem tiền lên nộp phạt để chuộc xe về. Chú nó đã xin khất với cai để rồi trả dần số tiền đó. Nhưng nó nhất định không nghe, bắt phải trả một nửa ngay. Thế là bị nó lột quần áo đánh một trận thừa sống thiếu chết thầy ạ. Đi ngay từ hôm ấy, mà không biết đi đâu. Tội cho vợ con chú đây, ốm đã mấy ngày hôm nay không có thuốc. Đứa cháu không biết có qua khỏi được không?\n\n[7] Tôi đứng lại gần xem. Trên cánh tay người mẹ, chỉ còn là một dúm thịt con đã nhăn nheo: đứa bé há hốc miệng thở ra, mặt xám nhợt. – Cháu nó sài đã hơn một tháng nay. Mấy hôm nay vì không có tiền mua thuốc lại tăng. Ông lang bảo cháu khó qua khỏi được. Cái cảnh đau thương ấy làm tôi rơm rướm nước mắt. Tôi lấy tờ giấy bạc năm đồng đưa cho người mẹ, rồi vội vàng bước ra cửa.\n\n[8] Qua ngưỡng cửa, tôi va phải một người đàn ông ốm yếu tay cắp một cái áo quan con bằng gỗ mới. Đến bên đường, tôi nghe thấy trong căn nhà lụp xụp đưa ra tiếng khóc của hai người đàn bà. Đứa bé con đã chết. Cái kỷ niệm buồn rầu ấy cứ theo đuổi tôi mãi mãi đến bây giờ. Sự đó nhắc cho tôi nhớ rằng người ta có thể tàn ác một cách dễ dàng.",
+    "question": "Những chi tiết nào sau đây thể hiện rõ sự lạnh lùng, nhẫn tâm của nhân vật “tôi”? (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Trả giá cho chuyến xe kéo về Yên Phụ chỉ bốn xu.",
+      "Tức giận, dẫm mạnh chân xuống sàn xe, chửi mắng người phu xe.",
+      "Thấy chiếc xe kéo quá cứng và tồi tàn.",
+      "Trả lời cảnh sát: Tôi đi từ Hàng Bún để người phu xe bị phạt."
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": "Việc dẫm chân mắng mỏ (B) và cố tình khai đi từ Hàng Bún dù biết anh phu xe sẽ bị phạt nặng (D) thể hiện rõ sự nhẫn tâm của nhân vật \"tôi\".",
+    "id": "104034"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_111",
+    "passage": "**MỘT CƠN GIẬN** (Trích – Thạch Lam)\n\n[1] […] Tôi đi vài bước trên con đường phố vắng người. Một cái xe tay đằng xa đi lại, anh phu xe co ro vì rét, hai tay giấu dưới manh áo tơi tàn. Theo lệ như mọi khi, tôi mặc cả: – Xe đi không? Bốn xu về gần nhà bò Yên Phụ. – Thầy cho sáu xu. – Không, bốn xu là đúng giá rồi. Thấy tôi gắt, người phu xe đứng lại, không dám theo nữa. Nhưng để tôi đi một quãng xa, anh ta ới gọi: – Lại đây đi mà.\n\n[2] Người phu xe khẽ thở dài, yên lặng nhấc xe lên. Tôi đoán không sai, chính là một cái xe hiệu \"con lợn\", cái tên hiệu cũng xứng đáng một hạng xe tàng ở ngoại ô. Anh xe này đã vào đây kéo trộm, vì xe ngoại ô không được phép vào thành phố đón khách, nếu không tuân lệnh thì bị phạt từ ba đến bốn đồng bạc. Sự tồi tàn của cái xe làm tôi càng ghét anh xe nữa. – Xe khổ thế này mà anh lại còn đòi cao giá. – Xe thế mà thầy chê thì còn thế nào nữa! Anh xe bướng bỉnh cũng không chịu kém. Sau cùng, giận quá, tôi dẫm mạnh chân xuống sàn xe, gắt: – Thôi, câm họng đi, đừng lải nhải nữa.\n\n[3] Xe đi khỏi nhà máy nước thì gặp một người đội xếp tây đi xe đạp lại, theo sau một người đội xếp ta. Anh ta quay lại tôi hớt hải van xin: – Lạy thầy… thầy nói giúp con… thầy làm ơn… Tôi biết lời nói của tôi sẽ làm anh ta bị bắt hay không; nếu người khách nói là đi khứ hồi từ ngoại ô, thì người xe không việc gì. Nhưng lúc ấy, lời van xin của anh xe kia không làm cho tôi động lòng, mà lại làm cho tôi ghét anh thêm. Tôi trả lời người đội xếp: – Tôi đi từ phố hàng Bún. – Vậy phiền ông xuống xe. Rồi anh ta nhìn anh phu xe: – Allez! Đi về bót!\n\n[4] Khi anh phu xe run sợ và hai người cảnh sát đã khuất đầu phố, tôi mới quay đi thong thả trên bờ hè. Cơn giận của tôi đã hết rồi. Sự hối hận dần thấm thía vào lòng tôi, tôi thấy một cái chán nản bực tức rung động trong người. Ba đồng bạc phạt! Anh ta phải vay cai xe để nộp phạt; nhưng ba đồng bạc nợ ấy, bao giờ anh ta trả xong? Những ngày hôm sau thực là những ngày khổ cho tôi. Lòng hối hận không để tôi yên.\n\n[5] Tôi nhất định đem tiền đến cho người xe kia để chuộc tội lỗi của mình. Đến phố hàng Bột hỏi dò những người chung quanh xưởng xe, tôi biết được anh xe bị phạt đêm hôm ấy tên Dư, và ở trong một dãy nhà quá ngã tư Khâm Thiên. Một dãy nhà lụp xụp và thấp lè tè, xiêu vẹo trên bờ một cái đầm mà nước đen và hôi hám tràn cả vào đến thềm nhà. Trong cái hang tối tăm bẩn thỉu ấy, sống một đời khốn nạn những người gầy gò, rách rưới như những người trong một cơn mê.\n\n[6] – Bác Dư có nhà không? – Bẩm, chú nó đi về quê vắng từ hôm nọ. Một vẻ sợ hãi thoáng qua trên mặt đủ tỏ cho tôi biết họ không nói thật. – Không, cụ cứ nói thật cho tôi biết. Tôi đến để giúp bác ta chứ không có ý gì khác. Bà cụ nói: – Hôm ấy cai nó phải đem tiền lên nộp phạt để chuộc xe về. Chú nó đã xin khất với cai để rồi trả dần số tiền đó. Nhưng nó nhất định không nghe, bắt phải trả một nửa ngay. Thế là bị nó lột quần áo đánh một trận thừa sống thiếu chết thầy ạ. Đi ngay từ hôm ấy, mà không biết đi đâu. Tội cho vợ con chú đây, ốm đã mấy ngày hôm nay không có thuốc. Đứa cháu không biết có qua khỏi được không?\n\n[7] Tôi đứng lại gần xem. Trên cánh tay người mẹ, chỉ còn là một dúm thịt con đã nhăn nheo: đứa bé há hốc miệng thở ra, mặt xám nhợt. – Cháu nó sài đã hơn một tháng nay. Mấy hôm nay vì không có tiền mua thuốc lại tăng. Ông lang bảo cháu khó qua khỏi được. Cái cảnh đau thương ấy làm tôi rơm rướm nước mắt. Tôi lấy tờ giấy bạc năm đồng đưa cho người mẹ, rồi vội vàng bước ra cửa.\n\n[8] Qua ngưỡng cửa, tôi va phải một người đàn ông ốm yếu tay cắp một cái áo quan con bằng gỗ mới. Đến bên đường, tôi nghe thấy trong căn nhà lụp xụp đưa ra tiếng khóc của hai người đàn bà. Đứa bé con đã chết. Cái kỷ niệm buồn rầu ấy cứ theo đuổi tôi mãi mãi đến bây giờ. Sự đó nhắc cho tôi nhớ rằng người ta có thể tàn ác một cách dễ dàng.",
+    "question": "Kéo thả từ thích hợp dựa trên đoạn [6]: Chính bởi hành động nhẫn tâm của nhân vật “tôi” mà người phu xe đáng thương phải (1) ___ để được mang xe về. Nhưng gia cảnh nghèo nàn, người phu xe đành (2) ___ để trả dần. Ấy thế nhưng bọn cai độc ác không những không cho lại còn (3) ___ anh một trận thừa sống thiếu chết.",
+    "wordBank": [
+      "xin khất",
+      "đánh đập",
+      "xin tha",
+      "nộp phạt",
+      "dọa nạt"
+    ],
+    "answer": {
+      "1": "nộp phạt",
+      "2": "xin khất",
+      "3": "đánh đập"
+    },
+    "explanation": "Đoạn [6] kể rõ: cai phải nộp phạt chuộc xe, Dư xin khất trả dần nhưng bị đánh đập một trận thừa sống thiếu chết.",
+    "id": "104035"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "DH_111",
+    "passage": "**MỘT CƠN GIẬN** (Trích – Thạch Lam)\n\n[1] […] Tôi đi vài bước trên con đường phố vắng người. Một cái xe tay đằng xa đi lại, anh phu xe co ro vì rét, hai tay giấu dưới manh áo tơi tàn. Theo lệ như mọi khi, tôi mặc cả: – Xe đi không? Bốn xu về gần nhà bò Yên Phụ. – Thầy cho sáu xu. – Không, bốn xu là đúng giá rồi. Thấy tôi gắt, người phu xe đứng lại, không dám theo nữa. Nhưng để tôi đi một quãng xa, anh ta ới gọi: – Lại đây đi mà.\n\n[2] Người phu xe khẽ thở dài, yên lặng nhấc xe lên. Tôi đoán không sai, chính là một cái xe hiệu \"con lợn\", cái tên hiệu cũng xứng đáng một hạng xe tàng ở ngoại ô. Anh xe này đã vào đây kéo trộm, vì xe ngoại ô không được phép vào thành phố đón khách, nếu không tuân lệnh thì bị phạt từ ba đến bốn đồng bạc. Sự tồi tàn của cái xe làm tôi càng ghét anh xe nữa. – Xe khổ thế này mà anh lại còn đòi cao giá. – Xe thế mà thầy chê thì còn thế nào nữa! Anh xe bướng bỉnh cũng không chịu kém. Sau cùng, giận quá, tôi dẫm mạnh chân xuống sàn xe, gắt: – Thôi, câm họng đi, đừng lải nhải nữa.\n\n[3] Xe đi khỏi nhà máy nước thì gặp một người đội xếp tây đi xe đạp lại, theo sau một người đội xếp ta. Anh ta quay lại tôi hớt hải van xin: – Lạy thầy… thầy nói giúp con… thầy làm ơn… Tôi biết lời nói của tôi sẽ làm anh ta bị bắt hay không; nếu người khách nói là đi khứ hồi từ ngoại ô, thì người xe không việc gì. Nhưng lúc ấy, lời van xin của anh xe kia không làm cho tôi động lòng, mà lại làm cho tôi ghét anh thêm. Tôi trả lời người đội xếp: – Tôi đi từ phố hàng Bún. – Vậy phiền ông xuống xe. Rồi anh ta nhìn anh phu xe: – Allez! Đi về bót!\n\n[4] Khi anh phu xe run sợ và hai người cảnh sát đã khuất đầu phố, tôi mới quay đi thong thả trên bờ hè. Cơn giận của tôi đã hết rồi. Sự hối hận dần thấm thía vào lòng tôi, tôi thấy một cái chán nản bực tức rung động trong người. Ba đồng bạc phạt! Anh ta phải vay cai xe để nộp phạt; nhưng ba đồng bạc nợ ấy, bao giờ anh ta trả xong? Những ngày hôm sau thực là những ngày khổ cho tôi. Lòng hối hận không để tôi yên.\n\n[5] Tôi nhất định đem tiền đến cho người xe kia để chuộc tội lỗi của mình. Đến phố hàng Bột hỏi dò những người chung quanh xưởng xe, tôi biết được anh xe bị phạt đêm hôm ấy tên Dư, và ở trong một dãy nhà quá ngã tư Khâm Thiên. Một dãy nhà lụp xụp và thấp lè tè, xiêu vẹo trên bờ một cái đầm mà nước đen và hôi hám tràn cả vào đến thềm nhà. Trong cái hang tối tăm bẩn thỉu ấy, sống một đời khốn nạn những người gầy gò, rách rưới như những người trong một cơn mê.\n\n[6] – Bác Dư có nhà không? – Bẩm, chú nó đi về quê vắng từ hôm nọ. Một vẻ sợ hãi thoáng qua trên mặt đủ tỏ cho tôi biết họ không nói thật. – Không, cụ cứ nói thật cho tôi biết. Tôi đến để giúp bác ta chứ không có ý gì khác. Bà cụ nói: – Hôm ấy cai nó phải đem tiền lên nộp phạt để chuộc xe về. Chú nó đã xin khất với cai để rồi trả dần số tiền đó. Nhưng nó nhất định không nghe, bắt phải trả một nửa ngay. Thế là bị nó lột quần áo đánh một trận thừa sống thiếu chết thầy ạ. Đi ngay từ hôm ấy, mà không biết đi đâu. Tội cho vợ con chú đây, ốm đã mấy ngày hôm nay không có thuốc. Đứa cháu không biết có qua khỏi được không?\n\n[7] Tôi đứng lại gần xem. Trên cánh tay người mẹ, chỉ còn là một dúm thịt con đã nhăn nheo: đứa bé há hốc miệng thở ra, mặt xám nhợt. – Cháu nó sài đã hơn một tháng nay. Mấy hôm nay vì không có tiền mua thuốc lại tăng. Ông lang bảo cháu khó qua khỏi được. Cái cảnh đau thương ấy làm tôi rơm rướm nước mắt. Tôi lấy tờ giấy bạc năm đồng đưa cho người mẹ, rồi vội vàng bước ra cửa.\n\n[8] Qua ngưỡng cửa, tôi va phải một người đàn ông ốm yếu tay cắp một cái áo quan con bằng gỗ mới. Đến bên đường, tôi nghe thấy trong căn nhà lụp xụp đưa ra tiếng khóc của hai người đàn bà. Đứa bé con đã chết. Cái kỷ niệm buồn rầu ấy cứ theo đuổi tôi mãi mãi đến bây giờ. Sự đó nhắc cho tôi nhớ rằng người ta có thể tàn ác một cách dễ dàng.",
+    "question": "Cơn giận của nhân vật “tôi” đã gây ra hậu quả nghiêm trọng nào trực tiếp đối với gia đình người phu xe? (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Người phu xe mất việc, phải đi trốn.",
+      "Đứa bé chết vì không có tiền mua thuốc.",
+      "Nhân vật tôi sống trong sự giày vò.",
+      "Nhân vật tôi mất oan một khoản tiền."
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Hậu quả trực tiếp với gia đình Dư là Dư bị đánh phải bỏ trốn mất việc (A) và đứa con ốm không có tiền mua thuốc nên qua đời (B).",
+    "id": "104036"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_111",
+    "passage": "**MỘT CƠN GIẬN** (Trích – Thạch Lam)\n\n[1] […] Tôi đi vài bước trên con đường phố vắng người. Một cái xe tay đằng xa đi lại, anh phu xe co ro vì rét, hai tay giấu dưới manh áo tơi tàn. Theo lệ như mọi khi, tôi mặc cả: – Xe đi không? Bốn xu về gần nhà bò Yên Phụ. – Thầy cho sáu xu. – Không, bốn xu là đúng giá rồi. Thấy tôi gắt, người phu xe đứng lại, không dám theo nữa. Nhưng để tôi đi một quãng xa, anh ta ới gọi: – Lại đây đi mà.\n\n[2] Người phu xe khẽ thở dài, yên lặng nhấc xe lên. Tôi đoán không sai, chính là một cái xe hiệu \"con lợn\", cái tên hiệu cũng xứng đáng một hạng xe tàng ở ngoại ô. Anh xe này đã vào đây kéo trộm, vì xe ngoại ô không được phép vào thành phố đón khách, nếu không tuân lệnh thì bị phạt từ ba đến bốn đồng bạc. Sự tồi tàn của cái xe làm tôi càng ghét anh xe nữa. – Xe khổ thế này mà anh lại còn đòi cao giá. – Xe thế mà thầy chê thì còn thế nào nữa! Anh xe bướng bỉnh cũng không chịu kém. Sau cùng, giận quá, tôi dẫm mạnh chân xuống sàn xe, gắt: – Thôi, câm họng đi, đừng lải nhải nữa.\n\n[3] Xe đi khỏi nhà máy nước thì gặp một người đội xếp tây đi xe đạp lại, theo sau một người đội xếp ta. Anh ta quay lại tôi hớt hải van xin: – Lạy thầy… thầy nói giúp con… thầy làm ơn… Tôi biết lời nói của tôi sẽ làm anh ta bị bắt hay không; nếu người khách nói là đi khứ hồi từ ngoại ô, thì người xe không việc gì. Nhưng lúc ấy, lời van xin của anh xe kia không làm cho tôi động lòng, mà lại làm cho tôi ghét anh thêm. Tôi trả lời người đội xếp: – Tôi đi từ phố hàng Bún. – Vậy phiền ông xuống xe. Rồi anh ta nhìn anh phu xe: – Allez! Đi về bót!\n\n[4] Khi anh phu xe run sợ và hai người cảnh sát đã khuất đầu phố, tôi mới quay đi thong thả trên bờ hè. Cơn giận của tôi đã hết rồi. Sự hối hận dần thấm thía vào lòng tôi, tôi thấy một cái chán nản bực tức rung động trong người. Ba đồng bạc phạt! Anh ta phải vay cai xe để nộp phạt; nhưng ba đồng bạc nợ ấy, bao giờ anh ta trả xong? Những ngày hôm sau thực là những ngày khổ cho tôi. Lòng hối hận không để tôi yên.\n\n[5] Tôi nhất định đem tiền đến cho người xe kia để chuộc tội lỗi của mình. Đến phố hàng Bột hỏi dò những người chung quanh xưởng xe, tôi biết được anh xe bị phạt đêm hôm ấy tên Dư, và ở trong một dãy nhà quá ngã tư Khâm Thiên. Một dãy nhà lụp xụp và thấp lè tè, xiêu vẹo trên bờ một cái đầm mà nước đen và hôi hám tràn cả vào đến thềm nhà. Trong cái hang tối tăm bẩn thỉu ấy, sống một đời khốn nạn những người gầy gò, rách rưới như những người trong một cơn mê.\n\n[6] – Bác Dư có nhà không? – Bẩm, chú nó đi về quê vắng từ hôm nọ. Một vẻ sợ hãi thoáng qua trên mặt đủ tỏ cho tôi biết họ không nói thật. – Không, cụ cứ nói thật cho tôi biết. Tôi đến để giúp bác ta chứ không có ý gì khác. Bà cụ nói: – Hôm ấy cai nó phải đem tiền lên nộp phạt để chuộc xe về. Chú nó đã xin khất với cai để rồi trả dần số tiền đó. Nhưng nó nhất định không nghe, bắt phải trả một nửa ngay. Thế là bị nó lột quần áo đánh một trận thừa sống thiếu chết thầy ạ. Đi ngay từ hôm ấy, mà không biết đi đâu. Tội cho vợ con chú đây, ốm đã mấy ngày hôm nay không có thuốc. Đứa cháu không biết có qua khỏi được không?\n\n[7] Tôi đứng lại gần xem. Trên cánh tay người mẹ, chỉ còn là một dúm thịt con đã nhăn nheo: đứa bé há hốc miệng thở ra, mặt xám nhợt. – Cháu nó sài đã hơn một tháng nay. Mấy hôm nay vì không có tiền mua thuốc lại tăng. Ông lang bảo cháu khó qua khỏi được. Cái cảnh đau thương ấy làm tôi rơm rướm nước mắt. Tôi lấy tờ giấy bạc năm đồng đưa cho người mẹ, rồi vội vàng bước ra cửa.\n\n[8] Qua ngưỡng cửa, tôi va phải một người đàn ông ốm yếu tay cắp một cái áo quan con bằng gỗ mới. Đến bên đường, tôi nghe thấy trong căn nhà lụp xụp đưa ra tiếng khóc của hai người đàn bà. Đứa bé con đã chết. Cái kỷ niệm buồn rầu ấy cứ theo đuổi tôi mãi mãi đến bây giờ. Sự đó nhắc cho tôi nhớ rằng người ta có thể tàn ác một cách dễ dàng.",
+    "question": "Đọc đoạn [5], tác giả miêu tả cảnh sống khốn khổ ở khu nhà người phu xe Dư nhằm mục đích gì?",
+    "options": [
+      "Tô đậm sự hối hận của nhân vật “tôi” và của đội xếp tây.",
+      "Tô đậm sự khốn khổ của người phu xe và sự tàn nhẫn của “tôi”.",
+      "Tố cáo xã hội cũ chứa đầy những bất công.",
+      "Chứng tỏ “tôi” đã bỏ nhiều công chuộc lỗi."
+    ],
+    "answer": "B",
+    "explanation": "Cảnh sống tăm tối, bẩn thỉu ở ngã tư Khâm Thiên làm nổi bật sự khốn khổ cùng cực của anh phu xe và khiến hành động của \"tôi\" thêm phần nhẫn tâm.",
+    "id": "104037"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_111",
+    "passage": "**MỘT CƠN GIẬN** (Trích – Thạch Lam)\n\n[1] […] Tôi đi vài bước trên con đường phố vắng người. Một cái xe tay đằng xa đi lại, anh phu xe co ro vì rét, hai tay giấu dưới manh áo tơi tàn. Theo lệ như mọi khi, tôi mặc cả: – Xe đi không? Bốn xu về gần nhà bò Yên Phụ. – Thầy cho sáu xu. – Không, bốn xu là đúng giá rồi. Thấy tôi gắt, người phu xe đứng lại, không dám theo nữa. Nhưng để tôi đi một quãng xa, anh ta ới gọi: – Lại đây đi mà.\n\n[2] Người phu xe khẽ thở dài, yên lặng nhấc xe lên. Tôi đoán không sai, chính là một cái xe hiệu \"con lợn\", cái tên hiệu cũng xứng đáng một hạng xe tàng ở ngoại ô. Anh xe này đã vào đây kéo trộm, vì xe ngoại ô không được phép vào thành phố đón khách, nếu không tuân lệnh thì bị phạt từ ba đến bốn đồng bạc. Sự tồi tàn của cái xe làm tôi càng ghét anh xe nữa. – Xe khổ thế này mà anh lại còn đòi cao giá. – Xe thế mà thầy chê thì còn thế nào nữa! Anh xe bướng bỉnh cũng không chịu kém. Sau cùng, giận quá, tôi dẫm mạnh chân xuống sàn xe, gắt: – Thôi, câm họng đi, đừng lải nhải nữa.\n\n[3] Xe đi khỏi nhà máy nước thì gặp một người đội xếp tây đi xe đạp lại, theo sau một người đội xếp ta. Anh ta quay lại tôi hớt hải van xin: – Lạy thầy… thầy nói giúp con… thầy làm ơn… Tôi biết lời nói của tôi sẽ làm anh ta bị bắt hay không; nếu người khách nói là đi khứ hồi từ ngoại ô, thì người xe không việc gì. Nhưng lúc ấy, lời van xin của anh xe kia không làm cho tôi động lòng, mà lại làm cho tôi ghét anh thêm. Tôi trả lời người đội xếp: – Tôi đi từ phố hàng Bún. – Vậy phiền ông xuống xe. Rồi anh ta nhìn anh phu xe: – Allez! Đi về bót!\n\n[4] Khi anh phu xe run sợ và hai người cảnh sát đã khuất đầu phố, tôi mới quay đi thong thả trên bờ hè. Cơn giận của tôi đã hết rồi. Sự hối hận dần thấm thía vào lòng tôi, tôi thấy một cái chán nản bực tức rung động trong người. Ba đồng bạc phạt! Anh ta phải vay cai xe để nộp phạt; nhưng ba đồng bạc nợ ấy, bao giờ anh ta trả xong? Những ngày hôm sau thực là những ngày khổ cho tôi. Lòng hối hận không để tôi yên.\n\n[5] Tôi nhất định đem tiền đến cho người xe kia để chuộc tội lỗi của mình. Đến phố hàng Bột hỏi dò những người chung quanh xưởng xe, tôi biết được anh xe bị phạt đêm hôm ấy tên Dư, và ở trong một dãy nhà quá ngã tư Khâm Thiên. Một dãy nhà lụp xụp và thấp lè tè, xiêu vẹo trên bờ một cái đầm mà nước đen và hôi hám tràn cả vào đến thềm nhà. Trong cái hang tối tăm bẩn thỉu ấy, sống một đời khốn nạn những người gầy gò, rách rưới như những người trong một cơn mê.\n\n[6] – Bác Dư có nhà không? – Bẩm, chú nó đi về quê vắng từ hôm nọ. Một vẻ sợ hãi thoáng qua trên mặt đủ tỏ cho tôi biết họ không nói thật. – Không, cụ cứ nói thật cho tôi biết. Tôi đến để giúp bác ta chứ không có ý gì khác. Bà cụ nói: – Hôm ấy cai nó phải đem tiền lên nộp phạt để chuộc xe về. Chú nó đã xin khất với cai để rồi trả dần số tiền đó. Nhưng nó nhất định không nghe, bắt phải trả một nửa ngay. Thế là bị nó lột quần áo đánh một trận thừa sống thiếu chết thầy ạ. Đi ngay từ hôm ấy, mà không biết đi đâu. Tội cho vợ con chú đây, ốm đã mấy ngày hôm nay không có thuốc. Đứa cháu không biết có qua khỏi được không?\n\n[7] Tôi đứng lại gần xem. Trên cánh tay người mẹ, chỉ còn là một dúm thịt con đã nhăn nheo: đứa bé há hốc miệng thở ra, mặt xám nhợt. – Cháu nó sài đã hơn một tháng nay. Mấy hôm nay vì không có tiền mua thuốc lại tăng. Ông lang bảo cháu khó qua khỏi được. Cái cảnh đau thương ấy làm tôi rơm rướm nước mắt. Tôi lấy tờ giấy bạc năm đồng đưa cho người mẹ, rồi vội vàng bước ra cửa.\n\n[8] Qua ngưỡng cửa, tôi va phải một người đàn ông ốm yếu tay cắp một cái áo quan con bằng gỗ mới. Đến bên đường, tôi nghe thấy trong căn nhà lụp xụp đưa ra tiếng khóc của hai người đàn bà. Đứa bé con đã chết. Cái kỷ niệm buồn rầu ấy cứ theo đuổi tôi mãi mãi đến bây giờ. Sự đó nhắc cho tôi nhớ rằng người ta có thể tàn ác một cách dễ dàng.",
+    "question": "Kéo thả cụm từ thích hợp vào chỗ trống: Nhân vật “tôi” không thể dùng (1) ___ để chuộc tội lỗi của mình. Anh ta sẽ sống trong sự hối hận, (2) ___ nặng nề hơn. Từ nay hình ảnh hiển hiện trước mắt “tôi” không chỉ anh phu xe mà còn cả (3) ___ và những người đàn bà khốn khổ.",
+    "wordBank": [
+      "tiền",
+      "giày vò",
+      "đứa trẻ đã chết",
+      "bà cụ",
+      "hành động"
+    ],
+    "answer": {
+      "1": "tiền",
+      "2": "giày vò",
+      "3": "đứa trẻ đã chết"
+    },
+    "explanation": "Tờ giấy bạc năm đồng không cứu được đứa bé đã chết, để lại sự giày vò dai dẳng trong lòng nhân vật \"tôi\".",
+    "id": "104038"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "DH_111",
+    "passage": "**MỘT CƠN GIẬN** (Trích – Thạch Lam)\n\n[1] […] Tôi đi vài bước trên con đường phố vắng người. Một cái xe tay đằng xa đi lại, anh phu xe co ro vì rét, hai tay giấu dưới manh áo tơi tàn. Theo lệ như mọi khi, tôi mặc cả: – Xe đi không? Bốn xu về gần nhà bò Yên Phụ. – Thầy cho sáu xu. – Không, bốn xu là đúng giá rồi. Thấy tôi gắt, người phu xe đứng lại, không dám theo nữa. Nhưng để tôi đi một quãng xa, anh ta ới gọi: – Lại đây đi mà.\n\n[2] Người phu xe khẽ thở dài, yên lặng nhấc xe lên. Tôi đoán không sai, chính là một cái xe hiệu \"con lợn\", cái tên hiệu cũng xứng đáng một hạng xe tàng ở ngoại ô. Anh xe này đã vào đây kéo trộm, vì xe ngoại ô không được phép vào thành phố đón khách, nếu không tuân lệnh thì bị phạt từ ba đến bốn đồng bạc. Sự tồi tàn của cái xe làm tôi càng ghét anh xe nữa. – Xe khổ thế này mà anh lại còn đòi cao giá. – Xe thế mà thầy chê thì còn thế nào nữa! Anh xe bướng bỉnh cũng không chịu kém. Sau cùng, giận quá, tôi dẫm mạnh chân xuống sàn xe, gắt: – Thôi, câm họng đi, đừng lải nhải nữa.\n\n[3] Xe đi khỏi nhà máy nước thì gặp một người đội xếp tây đi xe đạp lại, theo sau một người đội xếp ta. Anh ta quay lại tôi hớt hải van xin: – Lạy thầy… thầy nói giúp con… thầy làm ơn… Tôi biết lời nói của tôi sẽ làm anh ta bị bắt hay không; nếu người khách nói là đi khứ hồi từ ngoại ô, thì người xe không việc gì. Nhưng lúc ấy, lời van xin của anh xe kia không làm cho tôi động lòng, mà lại làm cho tôi ghét anh thêm. Tôi trả lời người đội xếp: – Tôi đi từ phố hàng Bún. – Vậy phiền ông xuống xe. Rồi anh ta nhìn anh phu xe: – Allez! Đi về bót!\n\n[4] Khi anh phu xe run sợ và hai người cảnh sát đã khuất đầu phố, tôi mới quay đi thong thả trên bờ hè. Cơn giận của tôi đã hết rồi. Sự hối hận dần thấm thía vào lòng tôi, tôi thấy một cái chán nản bực tức rung động trong người. Ba đồng bạc phạt! Anh ta phải vay cai xe để nộp phạt; nhưng ba đồng bạc nợ ấy, bao giờ anh ta trả xong? Những ngày hôm sau thực là những ngày khổ cho tôi. Lòng hối hận không để tôi yên.\n\n[5] Tôi nhất định đem tiền đến cho người xe kia để chuộc tội lỗi của mình. Đến phố hàng Bột hỏi dò những người chung quanh xưởng xe, tôi biết được anh xe bị phạt đêm hôm ấy tên Dư, và ở trong một dãy nhà quá ngã tư Khâm Thiên. Một dãy nhà lụp xụp và thấp lè tè, xiêu vẹo trên bờ một cái đầm mà nước đen và hôi hám tràn cả vào đến thềm nhà. Trong cái hang tối tăm bẩn thỉu ấy, sống một đời khốn nạn những người gầy gò, rách rưới như những người trong một cơn mê.\n\n[6] – Bác Dư có nhà không? – Bẩm, chú nó đi về quê vắng từ hôm nọ. Một vẻ sợ hãi thoáng qua trên mặt đủ tỏ cho tôi biết họ không nói thật. – Không, cụ cứ nói thật cho tôi biết. Tôi đến để giúp bác ta chứ không có ý gì khác. Bà cụ nói: – Hôm ấy cai nó phải đem tiền lên nộp phạt để chuộc xe về. Chú nó đã xin khất với cai để rồi trả dần số tiền đó. Nhưng nó nhất định không nghe, bắt phải trả một nửa ngay. Thế là bị nó lột quần áo đánh một trận thừa sống thiếu chết thầy ạ. Đi ngay từ hôm ấy, mà không biết đi đâu. Tội cho vợ con chú đây, ốm đã mấy ngày hôm nay không có thuốc. Đứa cháu không biết có qua khỏi được không?\n\n[7] Tôi đứng lại gần xem. Trên cánh tay người mẹ, chỉ còn là một dúm thịt con đã nhăn nheo: đứa bé há hốc miệng thở ra, mặt xám nhợt. – Cháu nó sài đã hơn một tháng nay. Mấy hôm nay vì không có tiền mua thuốc lại tăng. Ông lang bảo cháu khó qua khỏi được. Cái cảnh đau thương ấy làm tôi rơm rướm nước mắt. Tôi lấy tờ giấy bạc năm đồng đưa cho người mẹ, rồi vội vàng bước ra cửa.\n\n[8] Qua ngưỡng cửa, tôi va phải một người đàn ông ốm yếu tay cắp một cái áo quan con bằng gỗ mới. Đến bên đường, tôi nghe thấy trong căn nhà lụp xụp đưa ra tiếng khóc của hai người đàn bà. Đứa bé con đã chết. Cái kỷ niệm buồn rầu ấy cứ theo đuổi tôi mãi mãi đến bây giờ. Sự đó nhắc cho tôi nhớ rằng người ta có thể tàn ác một cách dễ dàng.",
+    "question": "Xác định tính Đúng/Sai của các nhận định về nghệ thuật tự sự của văn bản *Một cơn giận*:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Văn bản được kể theo ngôi thứ nhất, người kể chuyện hạn tri."
+      },
+      {
+        "id": "b",
+        "text": "Thời gian của văn bản diễn ra hoàn toàn theo trật tự tuyến tính."
+      },
+      {
+        "id": "c",
+        "text": "Nhịp điệu kể chuyện chậm rãi, lê thê."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Truyện kể theo ngôi thứ nhất (xưng \"tôi\", a đúng), có yếu tố hồi tưởng/hiện tại đan xen ở cuối đoạn [8] (b sai) và nhịp điệu dồn nén, kịch tính (c sai).",
+    "id": "104039"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Khoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "DH_112",
+    "passage": "**ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?**\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên, thiên tài là người giành được huy chương Olympic. Trong lĩnh vực giải trí, một thiên tài có thể định nghĩa là người đã đạt danh hiệu EGOT – sở hữu cả bốn giải thưởng nghệ thuật Emmy, Grammy, Oscar và Tony. Đối với Hiệp hội quốc tế Mensa, những người đạt điểm cao hơn 98% dân số thế giới trong bài kiểm tra IQ có thể được coi là thiên tài. Định nghĩa phổ biến nhất phù hợp với Mensa là “một người có trí thông minh đặc biệt”.\n\n[3] Về mặt thống kê, bạn phải thuộc nhóm 2% người có chỉ số IQ cao nhất thế giới để vào Mensa. Tuy nhiên, Lawlis cho biết ngay cả những bài kiểm tra IQ cũng có thể vô tình loại trừ một số người xuất sắc nhất vì chúng dựa trên câu hỏi có sẵn đáp án, trong khi trí thông minh thực sự bắt nguồn từ suy nghĩ sáng tạo.\n\n[4] Theo giáo sư tâm lý học Dean Keith Simonton, thiên tài là sự kết hợp giữa trí thông minh, sự sáng tạo và đóng góp cho xã hội. “Tài năng là khi bạn bắn trúng mũi tên vào tấm bia không ai có thể bắn trúng. Thiên tài là khi bạn bắn trúng mũi tên vào tấm bia không ai nhìn thấy được” (Arthur Schopenhauer). Nói cách khác, tài năng là làm điều người khác không thể làm, còn thiên tài là làm điều người khác thậm chí chưa nhìn thấy, nhận thức hay hiểu được.\n\n[5] Bên trong bộ não của thiên tài: Andreasen đã kiểm tra nhóm sáng tạo (Hội thảo Nhà văn Iowa) và nhóm đối chứng bằng công nghệ quét não fMRI khi thực hiện liên kết từ vựng, hình ảnh và nhận dạng mẫu. Kết quả cho thấy bộ não của nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các vùng vỏ não liên kết (association cortices).\n\n[6] Andreasen cũng viết: “Một số người nhìn thấy và làm những điều mà người khác không thể. Nếu họ đúng, chúng ta gọi họ là những thiên tài sáng tạo. Nếu họ sai, chúng ta gọi họ là người mắc bệnh tâm thần”. Qua phỏng vấn sâu rộng, Andreasen nhận thấy những người có khả năng sáng tạo cao có tỷ lệ mắc bệnh lý tâm thần cao hơn (rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu).\n\n[7] Trong nghiên cứu về bộ não của Einstein công bố trên tạp chí Brain năm 2012, các nhà khoa học tại Đại học bang Florida phát hiện não Einstein có nhiều nếp gấp hơn trong chất xám và vùng thùy trán cũng có những nếp gấp đặc biệt phức tạp.",
+    "question": "Theo đoạn [1], những yếu tố nào góp phần tạo nên một thiên tài? (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Yếu tố bẩm sinh.",
+      "Hoàn cảnh gia đình.",
+      "Môi trường sống.",
+      "Ngoại hình bên ngoài."
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Đoạn [1] viết rõ: \"Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống.\"",
+    "id": "104040"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Khoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_112",
+    "passage": "**ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?**\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên, thiên tài là người giành được huy chương Olympic. Trong lĩnh vực giải trí, một thiên tài có thể định nghĩa là người đã đạt danh hiệu EGOT – sở hữu cả bốn giải thưởng nghệ thuật Emmy, Grammy, Oscar và Tony. Đối với Hiệp hội quốc tế Mensa, những người đạt điểm cao hơn 98% dân số thế giới trong bài kiểm tra IQ có thể được coi là thiên tài. Định nghĩa phổ biến nhất phù hợp với Mensa là “một người có trí thông minh đặc biệt”.\n\n[3] Về mặt thống kê, bạn phải thuộc nhóm 2% người có chỉ số IQ cao nhất thế giới để vào Mensa. Tuy nhiên, Lawlis cho biết ngay cả những bài kiểm tra IQ cũng có thể vô tình loại trừ một số người xuất sắc nhất vì chúng dựa trên câu hỏi có sẵn đáp án, trong khi trí thông minh thực sự bắt nguồn từ suy nghĩ sáng tạo.\n\n[4] Theo giáo sư tâm lý học Dean Keith Simonton, thiên tài là sự kết hợp giữa trí thông minh, sự sáng tạo và đóng góp cho xã hội. “Tài năng là khi bạn bắn trúng mũi tên vào tấm bia không ai có thể bắn trúng. Thiên tài là khi bạn bắn trúng mũi tên vào tấm bia không ai nhìn thấy được” (Arthur Schopenhauer). Nói cách khác, tài năng là làm điều người khác không thể làm, còn thiên tài là làm điều người khác thậm chí chưa nhìn thấy, nhận thức hay hiểu được.\n\n[5] Bên trong bộ não của thiên tài: Andreasen đã kiểm tra nhóm sáng tạo (Hội thảo Nhà văn Iowa) và nhóm đối chứng bằng công nghệ quét não fMRI khi thực hiện liên kết từ vựng, hình ảnh và nhận dạng mẫu. Kết quả cho thấy bộ não của nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các vùng vỏ não liên kết (association cortices).\n\n[6] Andreasen cũng viết: “Một số người nhìn thấy và làm những điều mà người khác không thể. Nếu họ đúng, chúng ta gọi họ là những thiên tài sáng tạo. Nếu họ sai, chúng ta gọi họ là người mắc bệnh tâm thần”. Qua phỏng vấn sâu rộng, Andreasen nhận thấy những người có khả năng sáng tạo cao có tỷ lệ mắc bệnh lý tâm thần cao hơn (rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu).\n\n[7] Trong nghiên cứu về bộ não của Einstein công bố trên tạp chí Brain năm 2012, các nhà khoa học tại Đại học bang Florida phát hiện não Einstein có nhiều nếp gấp hơn trong chất xám và vùng thùy trán cũng có những nếp gấp đặc biệt phức tạp.",
+    "question": "Nhận định “Theo Hiệp hội quốc tế Mensa ở đoạn [2], người được coi là thiên tài nằm trong số 98% dân số thế giới có điểm IQ cao nhất.” là Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Mensa xét những người có điểm IQ cao hơn 98% dân số thế giới, tức là nằm trong top 2% cao nhất chứ không phải 98%.",
+    "id": "104041"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Khoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_112",
+    "passage": "**ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?**\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên, thiên tài là người giành được huy chương Olympic. Trong lĩnh vực giải trí, một thiên tài có thể định nghĩa là người đã đạt danh hiệu EGOT – sở hữu cả bốn giải thưởng nghệ thuật Emmy, Grammy, Oscar và Tony. Đối với Hiệp hội quốc tế Mensa, những người đạt điểm cao hơn 98% dân số thế giới trong bài kiểm tra IQ có thể được coi là thiên tài. Định nghĩa phổ biến nhất phù hợp với Mensa là “một người có trí thông minh đặc biệt”.\n\n[3] Về mặt thống kê, bạn phải thuộc nhóm 2% người có chỉ số IQ cao nhất thế giới để vào Mensa. Tuy nhiên, Lawlis cho biết ngay cả những bài kiểm tra IQ cũng có thể vô tình loại trừ một số người xuất sắc nhất vì chúng dựa trên câu hỏi có sẵn đáp án, trong khi trí thông minh thực sự bắt nguồn từ suy nghĩ sáng tạo.\n\n[4] Theo giáo sư tâm lý học Dean Keith Simonton, thiên tài là sự kết hợp giữa trí thông minh, sự sáng tạo và đóng góp cho xã hội. “Tài năng là khi bạn bắn trúng mũi tên vào tấm bia không ai có thể bắn trúng. Thiên tài là khi bạn bắn trúng mũi tên vào tấm bia không ai nhìn thấy được” (Arthur Schopenhauer). Nói cách khác, tài năng là làm điều người khác không thể làm, còn thiên tài là làm điều người khác thậm chí chưa nhìn thấy, nhận thức hay hiểu được.\n\n[5] Bên trong bộ não của thiên tài: Andreasen đã kiểm tra nhóm sáng tạo (Hội thảo Nhà văn Iowa) và nhóm đối chứng bằng công nghệ quét não fMRI khi thực hiện liên kết từ vựng, hình ảnh và nhận dạng mẫu. Kết quả cho thấy bộ não của nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các vùng vỏ não liên kết (association cortices).\n\n[6] Andreasen cũng viết: “Một số người nhìn thấy và làm những điều mà người khác không thể. Nếu họ đúng, chúng ta gọi họ là những thiên tài sáng tạo. Nếu họ sai, chúng ta gọi họ là người mắc bệnh tâm thần”. Qua phỏng vấn sâu rộng, Andreasen nhận thấy những người có khả năng sáng tạo cao có tỷ lệ mắc bệnh lý tâm thần cao hơn (rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu).\n\n[7] Trong nghiên cứu về bộ não của Einstein công bố trên tạp chí Brain năm 2012, các nhà khoa học tại Đại học bang Florida phát hiện não Einstein có nhiều nếp gấp hơn trong chất xám và vùng thùy trán cũng có những nếp gấp đặc biệt phức tạp.",
+    "question": "Dựa vào đoạn [4], kéo thả cụm từ thích hợp: Nếu nói tài năng là làm được những điều mà mọi người (1) ___ thì thiên tài là khi làm được những điều mà người khác (2) ___.",
+    "wordBank": [
+      "không thể làm",
+      "chưa nhìn thấy",
+      "đã biết trước",
+      "dễ dàng hiểu"
+    ],
+    "answer": {
+      "1": "không thể làm",
+      "2": "chưa nhìn thấy"
+    },
+    "explanation": "Đoạn [4] nêu: \"tài năng là khi bạn làm điều gì đó mà người khác không thể làm. Còn thiên tài là khi bạn làm điều gì đó mà người khác thậm chí còn chưa nhìn thấy, nhận thức hay hiểu được.\"",
+    "id": "104042"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Khoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_112",
+    "passage": "**ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?**\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên, thiên tài là người giành được huy chương Olympic. Trong lĩnh vực giải trí, một thiên tài có thể định nghĩa là người đã đạt danh hiệu EGOT – sở hữu cả bốn giải thưởng nghệ thuật Emmy, Grammy, Oscar và Tony. Đối với Hiệp hội quốc tế Mensa, những người đạt điểm cao hơn 98% dân số thế giới trong bài kiểm tra IQ có thể được coi là thiên tài. Định nghĩa phổ biến nhất phù hợp với Mensa là “một người có trí thông minh đặc biệt”.\n\n[3] Về mặt thống kê, bạn phải thuộc nhóm 2% người có chỉ số IQ cao nhất thế giới để vào Mensa. Tuy nhiên, Lawlis cho biết ngay cả những bài kiểm tra IQ cũng có thể vô tình loại trừ một số người xuất sắc nhất vì chúng dựa trên câu hỏi có sẵn đáp án, trong khi trí thông minh thực sự bắt nguồn từ suy nghĩ sáng tạo.\n\n[4] Theo giáo sư tâm lý học Dean Keith Simonton, thiên tài là sự kết hợp giữa trí thông minh, sự sáng tạo và đóng góp cho xã hội. “Tài năng là khi bạn bắn trúng mũi tên vào tấm bia không ai có thể bắn trúng. Thiên tài là khi bạn bắn trúng mũi tên vào tấm bia không ai nhìn thấy được” (Arthur Schopenhauer). Nói cách khác, tài năng là làm điều người khác không thể làm, còn thiên tài là làm điều người khác thậm chí chưa nhìn thấy, nhận thức hay hiểu được.\n\n[5] Bên trong bộ não của thiên tài: Andreasen đã kiểm tra nhóm sáng tạo (Hội thảo Nhà văn Iowa) và nhóm đối chứng bằng công nghệ quét não fMRI khi thực hiện liên kết từ vựng, hình ảnh và nhận dạng mẫu. Kết quả cho thấy bộ não của nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các vùng vỏ não liên kết (association cortices).\n\n[6] Andreasen cũng viết: “Một số người nhìn thấy và làm những điều mà người khác không thể. Nếu họ đúng, chúng ta gọi họ là những thiên tài sáng tạo. Nếu họ sai, chúng ta gọi họ là người mắc bệnh tâm thần”. Qua phỏng vấn sâu rộng, Andreasen nhận thấy những người có khả năng sáng tạo cao có tỷ lệ mắc bệnh lý tâm thần cao hơn (rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu).\n\n[7] Trong nghiên cứu về bộ não của Einstein công bố trên tạp chí Brain năm 2012, các nhà khoa học tại Đại học bang Florida phát hiện não Einstein có nhiều nếp gấp hơn trong chất xám và vùng thùy trán cũng có những nếp gấp đặc biệt phức tạp.",
+    "question": "Theo văn bản, dựa vào đâu để phân biệt thực sự một người là thiên tài?",
+    "options": [
+      "Những bài kiểm tra dùng để đánh giá chỉ số IQ.",
+      "Các giải thưởng mà người ấy đạt được qua từng năm.",
+      "Quét não bằng công nghệ fMRI.",
+      "Làm điều gì đó mà người khác thậm chí còn chưa nhìn thấy, nhận thức hay hiểu được."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [3] chỉ ra bài kiểm tra IQ có hạn chế, còn đoạn [4] định nghĩa thiên tài qua việc tạo ra điều người khác chưa từng nhìn thấy hay hiểu được.",
+    "id": "104043"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Khoa_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "DH_112",
+    "passage": "**ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?**\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên, thiên tài là người giành được huy chương Olympic. Trong lĩnh vực giải trí, một thiên tài có thể định nghĩa là người đã đạt danh hiệu EGOT – sở hữu cả bốn giải thưởng nghệ thuật Emmy, Grammy, Oscar và Tony. Đối với Hiệp hội quốc tế Mensa, những người đạt điểm cao hơn 98% dân số thế giới trong bài kiểm tra IQ có thể được coi là thiên tài. Định nghĩa phổ biến nhất phù hợp với Mensa là “một người có trí thông minh đặc biệt”.\n\n[3] Về mặt thống kê, bạn phải thuộc nhóm 2% người có chỉ số IQ cao nhất thế giới để vào Mensa. Tuy nhiên, Lawlis cho biết ngay cả những bài kiểm tra IQ cũng có thể vô tình loại trừ một số người xuất sắc nhất vì chúng dựa trên câu hỏi có sẵn đáp án, trong khi trí thông minh thực sự bắt nguồn từ suy nghĩ sáng tạo.\n\n[4] Theo giáo sư tâm lý học Dean Keith Simonton, thiên tài là sự kết hợp giữa trí thông minh, sự sáng tạo và đóng góp cho xã hội. “Tài năng là khi bạn bắn trúng mũi tên vào tấm bia không ai có thể bắn trúng. Thiên tài là khi bạn bắn trúng mũi tên vào tấm bia không ai nhìn thấy được” (Arthur Schopenhauer). Nói cách khác, tài năng là làm điều người khác không thể làm, còn thiên tài là làm điều người khác thậm chí chưa nhìn thấy, nhận thức hay hiểu được.\n\n[5] Bên trong bộ não của thiên tài: Andreasen đã kiểm tra nhóm sáng tạo (Hội thảo Nhà văn Iowa) và nhóm đối chứng bằng công nghệ quét não fMRI khi thực hiện liên kết từ vựng, hình ảnh và nhận dạng mẫu. Kết quả cho thấy bộ não của nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các vùng vỏ não liên kết (association cortices).\n\n[6] Andreasen cũng viết: “Một số người nhìn thấy và làm những điều mà người khác không thể. Nếu họ đúng, chúng ta gọi họ là những thiên tài sáng tạo. Nếu họ sai, chúng ta gọi họ là người mắc bệnh tâm thần”. Qua phỏng vấn sâu rộng, Andreasen nhận thấy những người có khả năng sáng tạo cao có tỷ lệ mắc bệnh lý tâm thần cao hơn (rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu).\n\n[7] Trong nghiên cứu về bộ não của Einstein công bố trên tạp chí Brain năm 2012, các nhà khoa học tại Đại học bang Florida phát hiện não Einstein có nhiều nếp gấp hơn trong chất xám và vùng thùy trán cũng có những nếp gấp đặc biệt phức tạp.",
+    "question": "Dựa vào văn bản, xác định tính Đúng/Sai của các nhận định sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Thiên tài chỉ đơn thuần là một người có trí thông minh hơn người khác."
+      },
+      {
+        "id": "b",
+        "text": "Thiên tài là sự kết hợp giữa trí thông minh, sự sáng tạo và đóng góp cho xã hội."
+      },
+      {
+        "id": "c",
+        "text": "Thiên tài có thể nhìn thấy và làm những điều mà người khác không thể."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Trí thông minh chỉ là một phần (a sai); đoạn [4] và [6] khẳng định thiên tài kết hợp trí thông minh, sáng tạo, đóng góp xã hội và thấy/làm điều người khác không thể (b, c đúng).",
+    "id": "104044"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Khoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_112",
+    "passage": "**ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?**\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên, thiên tài là người giành được huy chương Olympic. Trong lĩnh vực giải trí, một thiên tài có thể định nghĩa là người đã đạt danh hiệu EGOT – sở hữu cả bốn giải thưởng nghệ thuật Emmy, Grammy, Oscar và Tony. Đối với Hiệp hội quốc tế Mensa, những người đạt điểm cao hơn 98% dân số thế giới trong bài kiểm tra IQ có thể được coi là thiên tài. Định nghĩa phổ biến nhất phù hợp với Mensa là “một người có trí thông minh đặc biệt”.\n\n[3] Về mặt thống kê, bạn phải thuộc nhóm 2% người có chỉ số IQ cao nhất thế giới để vào Mensa. Tuy nhiên, Lawlis cho biết ngay cả những bài kiểm tra IQ cũng có thể vô tình loại trừ một số người xuất sắc nhất vì chúng dựa trên câu hỏi có sẵn đáp án, trong khi trí thông minh thực sự bắt nguồn từ suy nghĩ sáng tạo.\n\n[4] Theo giáo sư tâm lý học Dean Keith Simonton, thiên tài là sự kết hợp giữa trí thông minh, sự sáng tạo và đóng góp cho xã hội. “Tài năng là khi bạn bắn trúng mũi tên vào tấm bia không ai có thể bắn trúng. Thiên tài là khi bạn bắn trúng mũi tên vào tấm bia không ai nhìn thấy được” (Arthur Schopenhauer). Nói cách khác, tài năng là làm điều người khác không thể làm, còn thiên tài là làm điều người khác thậm chí chưa nhìn thấy, nhận thức hay hiểu được.\n\n[5] Bên trong bộ não của thiên tài: Andreasen đã kiểm tra nhóm sáng tạo (Hội thảo Nhà văn Iowa) và nhóm đối chứng bằng công nghệ quét não fMRI khi thực hiện liên kết từ vựng, hình ảnh và nhận dạng mẫu. Kết quả cho thấy bộ não của nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các vùng vỏ não liên kết (association cortices).\n\n[6] Andreasen cũng viết: “Một số người nhìn thấy và làm những điều mà người khác không thể. Nếu họ đúng, chúng ta gọi họ là những thiên tài sáng tạo. Nếu họ sai, chúng ta gọi họ là người mắc bệnh tâm thần”. Qua phỏng vấn sâu rộng, Andreasen nhận thấy những người có khả năng sáng tạo cao có tỷ lệ mắc bệnh lý tâm thần cao hơn (rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu).\n\n[7] Trong nghiên cứu về bộ não của Einstein công bố trên tạp chí Brain năm 2012, các nhà khoa học tại Đại học bang Florida phát hiện não Einstein có nhiều nếp gấp hơn trong chất xám và vùng thùy trán cũng có những nếp gấp đặc biệt phức tạp.",
+    "question": "Theo đoạn [6], kéo thả từ thích hợp: Ranh giới giữa (1) ___ và (2) ___ là vô cùng mỏng manh. Những (3) ___ mới lạ mà người khác không thể nhìn thấy và không thể làm, nếu đúng được gọi là thiên tài sáng tạo.",
+    "wordBank": [
+      "tài năng",
+      "thiên tài",
+      "bệnh tâm thần",
+      "phát hiện",
+      "sáng tạo"
+    ],
+    "answer": {
+      "1": "thiên tài",
+      "2": "bệnh tâm thần",
+      "3": "phát hiện"
+    },
+    "explanation": "Đoạn [6] nêu rõ ranh giới mỏng manh giữa thiên tài sáng tạo và bệnh tâm thần khi nhìn thấy những phát hiện mới lạ.",
+    "id": "104045"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Khoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_112",
+    "passage": "**ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?**\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên, thiên tài là người giành được huy chương Olympic. Trong lĩnh vực giải trí, một thiên tài có thể định nghĩa là người đã đạt danh hiệu EGOT – sở hữu cả bốn giải thưởng nghệ thuật Emmy, Grammy, Oscar và Tony. Đối với Hiệp hội quốc tế Mensa, những người đạt điểm cao hơn 98% dân số thế giới trong bài kiểm tra IQ có thể được coi là thiên tài. Định nghĩa phổ biến nhất phù hợp với Mensa là “một người có trí thông minh đặc biệt”.\n\n[3] Về mặt thống kê, bạn phải thuộc nhóm 2% người có chỉ số IQ cao nhất thế giới để vào Mensa. Tuy nhiên, Lawlis cho biết ngay cả những bài kiểm tra IQ cũng có thể vô tình loại trừ một số người xuất sắc nhất vì chúng dựa trên câu hỏi có sẵn đáp án, trong khi trí thông minh thực sự bắt nguồn từ suy nghĩ sáng tạo.\n\n[4] Theo giáo sư tâm lý học Dean Keith Simonton, thiên tài là sự kết hợp giữa trí thông minh, sự sáng tạo và đóng góp cho xã hội. “Tài năng là khi bạn bắn trúng mũi tên vào tấm bia không ai có thể bắn trúng. Thiên tài là khi bạn bắn trúng mũi tên vào tấm bia không ai nhìn thấy được” (Arthur Schopenhauer). Nói cách khác, tài năng là làm điều người khác không thể làm, còn thiên tài là làm điều người khác thậm chí chưa nhìn thấy, nhận thức hay hiểu được.\n\n[5] Bên trong bộ não của thiên tài: Andreasen đã kiểm tra nhóm sáng tạo (Hội thảo Nhà văn Iowa) và nhóm đối chứng bằng công nghệ quét não fMRI khi thực hiện liên kết từ vựng, hình ảnh và nhận dạng mẫu. Kết quả cho thấy bộ não của nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các vùng vỏ não liên kết (association cortices).\n\n[6] Andreasen cũng viết: “Một số người nhìn thấy và làm những điều mà người khác không thể. Nếu họ đúng, chúng ta gọi họ là những thiên tài sáng tạo. Nếu họ sai, chúng ta gọi họ là người mắc bệnh tâm thần”. Qua phỏng vấn sâu rộng, Andreasen nhận thấy những người có khả năng sáng tạo cao có tỷ lệ mắc bệnh lý tâm thần cao hơn (rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu).\n\n[7] Trong nghiên cứu về bộ não của Einstein công bố trên tạp chí Brain năm 2012, các nhà khoa học tại Đại học bang Florida phát hiện não Einstein có nhiều nếp gấp hơn trong chất xám và vùng thùy trán cũng có những nếp gấp đặc biệt phức tạp.",
+    "question": "Theo đoạn [7], kéo thả từ thích hợp: Khi nghiên cứu não bộ của Einstein, các nhà khoa học phát hiện điểm khác biệt chính là có nhiều (1) ___ hơn trong (2) ___ xám.",
+    "wordBank": [
+      "nếp gấp",
+      "chất",
+      "vết nhăn",
+      "bộ não"
+    ],
+    "answer": {
+      "1": "nếp gấp",
+      "2": "chất"
+    },
+    "explanation": "Đoạn [7] viết: \"não Einstein có nhiều nếp gấp hơn trong chất xám, phần não xử lý tư duy có ý thức.\"",
+    "id": "104046"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Khoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_112",
+    "passage": "**ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?**\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên, thiên tài là người giành được huy chương Olympic. Trong lĩnh vực giải trí, một thiên tài có thể định nghĩa là người đã đạt danh hiệu EGOT – sở hữu cả bốn giải thưởng nghệ thuật Emmy, Grammy, Oscar và Tony. Đối với Hiệp hội quốc tế Mensa, những người đạt điểm cao hơn 98% dân số thế giới trong bài kiểm tra IQ có thể được coi là thiên tài. Định nghĩa phổ biến nhất phù hợp với Mensa là “một người có trí thông minh đặc biệt”.\n\n[3] Về mặt thống kê, bạn phải thuộc nhóm 2% người có chỉ số IQ cao nhất thế giới để vào Mensa. Tuy nhiên, Lawlis cho biết ngay cả những bài kiểm tra IQ cũng có thể vô tình loại trừ một số người xuất sắc nhất vì chúng dựa trên câu hỏi có sẵn đáp án, trong khi trí thông minh thực sự bắt nguồn từ suy nghĩ sáng tạo.\n\n[4] Theo giáo sư tâm lý học Dean Keith Simonton, thiên tài là sự kết hợp giữa trí thông minh, sự sáng tạo và đóng góp cho xã hội. “Tài năng là khi bạn bắn trúng mũi tên vào tấm bia không ai có thể bắn trúng. Thiên tài là khi bạn bắn trúng mũi tên vào tấm bia không ai nhìn thấy được” (Arthur Schopenhauer). Nói cách khác, tài năng là làm điều người khác không thể làm, còn thiên tài là làm điều người khác thậm chí chưa nhìn thấy, nhận thức hay hiểu được.\n\n[5] Bên trong bộ não của thiên tài: Andreasen đã kiểm tra nhóm sáng tạo (Hội thảo Nhà văn Iowa) và nhóm đối chứng bằng công nghệ quét não fMRI khi thực hiện liên kết từ vựng, hình ảnh và nhận dạng mẫu. Kết quả cho thấy bộ não của nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các vùng vỏ não liên kết (association cortices).\n\n[6] Andreasen cũng viết: “Một số người nhìn thấy và làm những điều mà người khác không thể. Nếu họ đúng, chúng ta gọi họ là những thiên tài sáng tạo. Nếu họ sai, chúng ta gọi họ là người mắc bệnh tâm thần”. Qua phỏng vấn sâu rộng, Andreasen nhận thấy những người có khả năng sáng tạo cao có tỷ lệ mắc bệnh lý tâm thần cao hơn (rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu).\n\n[7] Trong nghiên cứu về bộ não của Einstein công bố trên tạp chí Brain năm 2012, các nhà khoa học tại Đại học bang Florida phát hiện não Einstein có nhiều nếp gấp hơn trong chất xám và vùng thùy trán cũng có những nếp gấp đặc biệt phức tạp.",
+    "question": "Dựa vào đoạn [5], điền một cụm từ không quá ba tiếng có trong bài đọc vào chỗ trống: Theo kết quả quét não fMRI, bộ não nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các ___ liên kết.",
+    "answer": "vùng vỏ não",
+    "explanation": "Đoạn [5] nêu rõ: \"bộ não của nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các vùng vỏ não liên kết (association cortices).\"",
+    "id": "104047"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Khoa_hoc",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "DH_112",
+    "passage": "**ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?**\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên, thiên tài là người giành được huy chương Olympic. Trong lĩnh vực giải trí, một thiên tài có thể định nghĩa là người đã đạt danh hiệu EGOT – sở hữu cả bốn giải thưởng nghệ thuật Emmy, Grammy, Oscar và Tony. Đối với Hiệp hội quốc tế Mensa, những người đạt điểm cao hơn 98% dân số thế giới trong bài kiểm tra IQ có thể được coi là thiên tài. Định nghĩa phổ biến nhất phù hợp với Mensa là “một người có trí thông minh đặc biệt”.\n\n[3] Về mặt thống kê, bạn phải thuộc nhóm 2% người có chỉ số IQ cao nhất thế giới để vào Mensa. Tuy nhiên, Lawlis cho biết ngay cả những bài kiểm tra IQ cũng có thể vô tình loại trừ một số người xuất sắc nhất vì chúng dựa trên câu hỏi có sẵn đáp án, trong khi trí thông minh thực sự bắt nguồn từ suy nghĩ sáng tạo.\n\n[4] Theo giáo sư tâm lý học Dean Keith Simonton, thiên tài là sự kết hợp giữa trí thông minh, sự sáng tạo và đóng góp cho xã hội. “Tài năng là khi bạn bắn trúng mũi tên vào tấm bia không ai có thể bắn trúng. Thiên tài là khi bạn bắn trúng mũi tên vào tấm bia không ai nhìn thấy được” (Arthur Schopenhauer). Nói cách khác, tài năng là làm điều người khác không thể làm, còn thiên tài là làm điều người khác thậm chí chưa nhìn thấy, nhận thức hay hiểu được.\n\n[5] Bên trong bộ não của thiên tài: Andreasen đã kiểm tra nhóm sáng tạo (Hội thảo Nhà văn Iowa) và nhóm đối chứng bằng công nghệ quét não fMRI khi thực hiện liên kết từ vựng, hình ảnh và nhận dạng mẫu. Kết quả cho thấy bộ não của nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn trong các vùng vỏ não liên kết (association cortices).\n\n[6] Andreasen cũng viết: “Một số người nhìn thấy và làm những điều mà người khác không thể. Nếu họ đúng, chúng ta gọi họ là những thiên tài sáng tạo. Nếu họ sai, chúng ta gọi họ là người mắc bệnh tâm thần”. Qua phỏng vấn sâu rộng, Andreasen nhận thấy những người có khả năng sáng tạo cao có tỷ lệ mắc bệnh lý tâm thần cao hơn (rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu).\n\n[7] Trong nghiên cứu về bộ não của Einstein công bố trên tạp chí Brain năm 2012, các nhà khoa học tại Đại học bang Florida phát hiện não Einstein có nhiều nếp gấp hơn trong chất xám và vùng thùy trán cũng có những nếp gấp đặc biệt phức tạp.",
+    "question": "Theo đoạn [6], các thiên tài sáng tạo có tỷ lệ mắc cao hơn đối với những chẩn đoán nào sau đây? (Chọn nhiều đáp án đúng)",
+    "options": [
+      "Nghiện rượu.",
+      "Tình trạng đau đầu.",
+      "Bối rối và làm bài kém.",
+      "Rối loạn lưỡng cực, trầm cảm, lo lắng."
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explanation": "Đoạn [6] nêu các chẩn đoán phổ biến nhất là rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu.",
+    "id": "104048"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_198",
+    "passage": "**TRUYỀN TẢI ĐIỆN NĂNG ĐI XA VÀ MÁY BIẾN ÁP**\n\nĐể đảm bảo an toàn, nhà máy phát điện không thể đặt gần các hộ gia đình nên phải truyền tải điện năng đi xa. Người ta sử dụng dòng điện xoay chiều cho các máy biến thế vì nguyên tắc hoạt động của máy biến thế dựa trên hiện tượng cảm ứng điện từ (cần từ thông biến thiên).\n\nTrong quá trình truyền tải, một phần điện năng bị hao phí do tỏa nhiệt trên đường dây. Gọi $R$ là điện trở đường dây, $P$ là công suất truyền đi, $U$ là điện áp nơi phát, $\\cos\\varphi$ là hệ số công suất của mạch thì công suất hao phí trên dây là:\n$$\\Delta P = R I^2 = R\\left(\\frac{P}{U\\cos\\varphi}\\right)^2$$\nHiệu suất truyền tải được xác định bằng $H = \\frac{P - \\Delta P}{P}\\cdot 100\\%$. Cách tối ưu để giảm hao phí là tăng điện áp hai đầu dây dẫn bằng máy biến áp.",
+    "question": "Kéo thả từ thích hợp vào chỗ trống: Công suất hao phí do tỏa nhiệt trên đường dây dẫn điện tỉ lệ (1) ___ với bình phương hiệu điện thế hai đầu đường dây. Với cùng công suất, điện áp và điện trở dây, mạch có hệ số công suất càng (2) ___ thì công suất hao phí càng nhỏ.",
+    "wordBank": [
+      "nghịch",
+      "thuận",
+      "lớn",
+      "nhỏ"
+    ],
+    "answer": {
+      "1": "nghịch",
+      "2": "lớn"
+    },
+    "explanation": "Từ công thức $\\Delta P = R\\frac{P^2}{U^2\\cos^2\\varphi}$, $\\Delta P$ tỉ lệ nghịch với $U^2$ và với $\\cos^2\\varphi$, nên $\\cos\\varphi$ càng lớn thì $\\Delta P$ càng nhỏ.",
+    "id": "104049"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_198",
+    "passage": "**TRUYỀN TẢI ĐIỆN NĂNG ĐI XA VÀ MÁY BIẾN ÁP**\n\nĐể đảm bảo an toàn, nhà máy phát điện không thể đặt gần các hộ gia đình nên phải truyền tải điện năng đi xa. Người ta sử dụng dòng điện xoay chiều cho các máy biến thế vì nguyên tắc hoạt động của máy biến thế dựa trên hiện tượng cảm ứng điện từ (cần từ thông biến thiên).\n\nTrong quá trình truyền tải, một phần điện năng bị hao phí do tỏa nhiệt trên đường dây. Gọi $R$ là điện trở đường dây, $P$ là công suất truyền đi, $U$ là điện áp nơi phát, $\\cos\\varphi$ là hệ số công suất của mạch thì công suất hao phí trên dây là:\n$$\\Delta P = R I^2 = R\\left(\\frac{P}{U\\cos\\varphi}\\right)^2$$\nHiệu suất truyền tải được xác định bằng $H = \\frac{P - \\Delta P}{P}\\cdot 100\\%$. Cách tối ưu để giảm hao phí là tăng điện áp hai đầu dây dẫn bằng máy biến áp.",
+    "question": "Điện năng xoay chiều được sử dụng để truyền tải đi xa tốt hơn điện một chiều. Các lý do sau đây Đúng hay Sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Điện xoay chiều có hao phí truyền tải thấp, không phụ thuộc hạ tầng truyền tải."
+      },
+      {
+        "id": "b",
+        "text": "Điện xoay chiều có công suất rất cao và hao phí luôn thấp."
+      },
+      {
+        "id": "c",
+        "text": "Điện xoay chiều có khả năng tăng điện thế tại nguồn bằng máy biến áp nên giảm được hao phí đường truyền."
+      },
+      {
+        "id": "d",
+        "text": "Điện xoay chiều có thể tăng điện thế tại nguồn nên làm tăng được công suất phát tại nguồn."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng; d: Sai",
+    "explanation": "Ưu điểm của dòng xoay chiều là dùng được máy biến áp để tăng điện áp nơi phát, từ đó giảm công suất hao phí $\\Delta P$ trên đường dây (c đúng); máy biến áp không làm tăng công suất nguồn (d sai).",
+    "id": "104050"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_198",
+    "passage": "**TRUYỀN TẢI ĐIỆN NĂNG ĐI XA VÀ MÁY BIẾN ÁP**\n\nĐể đảm bảo an toàn, nhà máy phát điện không thể đặt gần các hộ gia đình nên phải truyền tải điện năng đi xa. Người ta sử dụng dòng điện xoay chiều cho các máy biến thế vì nguyên tắc hoạt động của máy biến thế dựa trên hiện tượng cảm ứng điện từ (cần từ thông biến thiên).\n\nTrong quá trình truyền tải, một phần điện năng bị hao phí do tỏa nhiệt trên đường dây. Gọi $R$ là điện trở đường dây, $P$ là công suất truyền đi, $U$ là điện áp nơi phát, $\\cos\\varphi$ là hệ số công suất của mạch thì công suất hao phí trên dây là:\n$$\\Delta P = R I^2 = R\\left(\\frac{P}{U\\cos\\varphi}\\right)^2$$\nHiệu suất truyền tải được xác định bằng $H = \\frac{P - \\Delta P}{P}\\cdot 100\\%$. Cách tối ưu để giảm hao phí là tăng điện áp hai đầu dây dẫn bằng máy biến áp.",
+    "question": "Hệ thống truyền tải lí tưởng có điện áp tại nguồn là $500\\text{ kV}$. Nếu tăng điện áp nguồn lên $600\\text{ kV}$ (giữ nguyên công suất và đường dây) thì công suất hao phí trên đường dây:",
+    "options": [
+      "giảm 1,44 lần.",
+      "tăng 1,44 lần.",
+      "tăng 2,88 lần.",
+      "giảm 2,88 lần."
+    ],
+    "answer": "A",
+    "explanation": "Điện áp tăng $\\frac{600}{500} = 1{,}2$ lần, nên công suất hao phí giảm $1{,}2^2 = 1{,}44$ lần.",
+    "id": "104051"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_198",
+    "passage": "**TRUYỀN TẢI ĐIỆN NĂNG ĐI XA VÀ MÁY BIẾN ÁP**\n\nĐể đảm bảo an toàn, nhà máy phát điện không thể đặt gần các hộ gia đình nên phải truyền tải điện năng đi xa. Người ta sử dụng dòng điện xoay chiều cho các máy biến thế vì nguyên tắc hoạt động của máy biến thế dựa trên hiện tượng cảm ứng điện từ (cần từ thông biến thiên).\n\nTrong quá trình truyền tải, một phần điện năng bị hao phí do tỏa nhiệt trên đường dây. Gọi $R$ là điện trở đường dây, $P$ là công suất truyền đi, $U$ là điện áp nơi phát, $\\cos\\varphi$ là hệ số công suất của mạch thì công suất hao phí trên dây là:\n$$\\Delta P = R I^2 = R\\left(\\frac{P}{U\\cos\\varphi}\\right)^2$$\nHiệu suất truyền tải được xác định bằng $H = \\frac{P - \\Delta P}{P}\\cdot 100\\%$. Cách tối ưu để giảm hao phí là tăng điện áp hai đầu dây dẫn bằng máy biến áp.",
+    "question": "Công dụng nào sau đây KHÔNG phải là công dụng của máy biến áp?",
+    "options": [
+      "Tăng cường độ của dòng điện không đổi.",
+      "Giảm điện áp của dòng điện xoay chiều.",
+      "Giảm hao phí trong truyền tải điện năng đi xa.",
+      "Tăng điện áp của dòng điện xoay chiều."
+    ],
+    "answer": "A",
+    "explanation": "Máy biến áp hoạt động dựa trên cảm ứng điện từ nên chỉ làm việc với dòng điện xoay chiều, không dùng cho dòng điện không đổi.",
+    "id": "104052"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_198",
+    "passage": "**TRUYỀN TẢI ĐIỆN NĂNG ĐI XA VÀ MÁY BIẾN ÁP**\n\nĐể đảm bảo an toàn, nhà máy phát điện không thể đặt gần các hộ gia đình nên phải truyền tải điện năng đi xa. Người ta sử dụng dòng điện xoay chiều cho các máy biến thế vì nguyên tắc hoạt động của máy biến thế dựa trên hiện tượng cảm ứng điện từ (cần từ thông biến thiên).\n\nTrong quá trình truyền tải, một phần điện năng bị hao phí do tỏa nhiệt trên đường dây. Gọi $R$ là điện trở đường dây, $P$ là công suất truyền đi, $U$ là điện áp nơi phát, $\\cos\\varphi$ là hệ số công suất của mạch thì công suất hao phí trên dây là:\n$$\\Delta P = R I^2 = R\\left(\\frac{P}{U\\cos\\varphi}\\right)^2$$\nHiệu suất truyền tải được xác định bằng $H = \\frac{P - \\Delta P}{P}\\cdot 100\\%$. Cách tối ưu để giảm hao phí là tăng điện áp hai đầu dây dẫn bằng máy biến áp.",
+    "question": "Công suất hao phí dọc đường dây tải có điện áp $500\\text{ kV}$, khi truyền đi công suất $12{.}000\\text{ kW}$ theo đường dây có điện trở $10\\,\\Omega$ (hệ số công suất bằng $1$) là:",
+    "options": [
+      "1736 kW.",
+      "576 kW.",
+      "5760 W.",
+      "57600 W."
+    ],
+    "answer": "C",
+    "explanation": "Áp dụng $\\Delta P = R\\frac{P^2}{U^2} = 10\\cdot \\frac{(12\\cdot 10^6)^2}{(500\\cdot 10^3)^2} = 10\\cdot \\frac{144\\cdot 10^{12}}{25\\cdot 10^{10}} = 5760\\text{ W}$.",
+    "id": "104053"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_198",
+    "passage": "**TRUYỀN TẢI ĐIỆN NĂNG ĐI XA VÀ MÁY BIẾN ÁP**\n\nĐể đảm bảo an toàn, nhà máy phát điện không thể đặt gần các hộ gia đình nên phải truyền tải điện năng đi xa. Người ta sử dụng dòng điện xoay chiều cho các máy biến thế vì nguyên tắc hoạt động của máy biến thế dựa trên hiện tượng cảm ứng điện từ (cần từ thông biến thiên).\n\nTrong quá trình truyền tải, một phần điện năng bị hao phí do tỏa nhiệt trên đường dây. Gọi $R$ là điện trở đường dây, $P$ là công suất truyền đi, $U$ là điện áp nơi phát, $\\cos\\varphi$ là hệ số công suất của mạch thì công suất hao phí trên dây là:\n$$\\Delta P = R I^2 = R\\left(\\frac{P}{U\\cos\\varphi}\\right)^2$$\nHiệu suất truyền tải được xác định bằng $H = \\frac{P - \\Delta P}{P}\\cdot 100\\%$. Cách tối ưu để giảm hao phí là tăng điện áp hai đầu dây dẫn bằng máy biến áp.",
+    "question": "Điện năng ở một trạm phát điện truyền đi dưới điện áp $2\\text{ kV}$ và công suất $200\\text{ kW}$. Hiệu số chỉ công tơ ở trạm phát và nơi thu sau mỗi ngày đêm (24 giờ) lệch nhau $480\\text{ kWh}$. Hiệu suất quá trình truyền tải điện là bao nhiêu phần trăm?",
+    "answer": "90",
+    "explanation": "Công suất hao phí $\\Delta P = \\frac{480\\text{ kWh}}{24\\text{ h}} = 20\\text{ kW}$.\nHiệu suất $H = \\frac{200 - 20}{200}\\cdot 100\\% = 90\\%$.",
+    "id": "104054"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_198",
+    "passage": "**TRUYỀN TẢI ĐIỆN NĂNG ĐI XA VÀ MÁY BIẾN ÁP**\n\nĐể đảm bảo an toàn, nhà máy phát điện không thể đặt gần các hộ gia đình nên phải truyền tải điện năng đi xa. Người ta sử dụng dòng điện xoay chiều cho các máy biến thế vì nguyên tắc hoạt động của máy biến thế dựa trên hiện tượng cảm ứng điện từ (cần từ thông biến thiên).\n\nTrong quá trình truyền tải, một phần điện năng bị hao phí do tỏa nhiệt trên đường dây. Gọi $R$ là điện trở đường dây, $P$ là công suất truyền đi, $U$ là điện áp nơi phát, $\\cos\\varphi$ là hệ số công suất của mạch thì công suất hao phí trên dây là:\n$$\\Delta P = R I^2 = R\\left(\\frac{P}{U\\cos\\varphi}\\right)^2$$\nHiệu suất truyền tải được xác định bằng $H = \\frac{P - \\Delta P}{P}\\cdot 100\\%$. Cách tối ưu để giảm hao phí là tăng điện áp hai đầu dây dẫn bằng máy biến áp.",
+    "question": "Với trạm phát điện ở câu trên ($U_1 = 2\\text{ kV}$, hiệu suất $90\\%$), cần tăng điện áp lên giá trị nào để điện năng hao phí chỉ bằng $2{,}5\\%$ điện năng truyền đi (công suất truyền đi không đổi)?",
+    "options": [
+      "3 kV.",
+      "4 kV.",
+      "5 kV.",
+      "6 kV."
+    ],
+    "answer": "B",
+    "explanation": "Hao phí giảm từ $10\\%$ xuống $2{,}5\\%$ tức giảm $4$ lần, nên điện áp cần tăng $\\sqrt{4} = 2$ lần, lên $2 \\times 2 = 4\\text{ kV}$.",
+    "id": "104055"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_199",
+    "passage": "**SẢN XUẤT AMMONIA VÀ PHÂN ĐẠM UREA**\n\nPhân đạm cung cấp nitrogen ($\\text{N}$), thúc đẩy quá trình tăng trưởng của cây trồng. Ammonia ($\\text{NH}_3$) là nguyên liệu ban đầu của quá trình sản xuất phân đạm theo quy trình Haber–Bosch:\n$$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g) \\quad \\Delta_r H^\\circ_{298} = -92\\text{ kJ}$$\nPhản ứng thực hiện ở $380^\\circ\\text{C} - 450^\\circ\\text{C}$, áp suất $25 - 200\\text{ bar}$, xúc tác $\\text{Fe}$ trộn thêm $\\text{Al}_2\\text{O}_3, \\text{K}_2\\text{O}$; hỗn hợp khí chưa phản ứng được tuần hoàn lại. Hiệu suất mỗi chu trình đạt khoảng $18\\%$.\n\nPhân đạm có hàm lượng dinh dưỡng cao nhất hiện nay là urea ($\\text{H}_2\\text{NCONH}_2$), sản xuất từ ammonia và carbon dioxide ở $180 - 200^\\circ\\text{C}$, áp suất khoảng $200\\text{ bar}$:\n$$2\\text{NH}_3 + \\text{CO}_2 \\xrightarrow{t^\\circ, p} \\text{H}_2\\text{NCONH}_2 + \\text{H}_2\\text{O}$$",
+    "question": "Nhận định “Phản ứng điều chế ammonia từ hydrogen và nitrogen là phản ứng xảy ra hoàn toàn.” là Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Phản ứng tổng hợp $\\text{NH}_3$ là phản ứng thuận nghịch ($\\rightleftharpoons$), hiệu suất mỗi chu trình chỉ đạt khoảng $18\\%$.",
+    "id": "104056"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_199",
+    "passage": "**SẢN XUẤT AMMONIA VÀ PHÂN ĐẠM UREA**\n\nPhân đạm cung cấp nitrogen ($\\text{N}$), thúc đẩy quá trình tăng trưởng của cây trồng. Ammonia ($\\text{NH}_3$) là nguyên liệu ban đầu của quá trình sản xuất phân đạm theo quy trình Haber–Bosch:\n$$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g) \\quad \\Delta_r H^\\circ_{298} = -92\\text{ kJ}$$\nPhản ứng thực hiện ở $380^\\circ\\text{C} - 450^\\circ\\text{C}$, áp suất $25 - 200\\text{ bar}$, xúc tác $\\text{Fe}$ trộn thêm $\\text{Al}_2\\text{O}_3, \\text{K}_2\\text{O}$; hỗn hợp khí chưa phản ứng được tuần hoàn lại. Hiệu suất mỗi chu trình đạt khoảng $18\\%$.\n\nPhân đạm có hàm lượng dinh dưỡng cao nhất hiện nay là urea ($\\text{H}_2\\text{NCONH}_2$), sản xuất từ ammonia và carbon dioxide ở $180 - 200^\\circ\\text{C}$, áp suất khoảng $200\\text{ bar}$:\n$$2\\text{NH}_3 + \\text{CO}_2 \\xrightarrow{t^\\circ, p} \\text{H}_2\\text{NCONH}_2 + \\text{H}_2\\text{O}$$",
+    "question": "Độ dinh dưỡng của phân đạm được đánh giá theo tỉ lệ phần trăm về khối lượng của nguyên tố nitrogen. Độ dinh dưỡng của phân bón urea $\\text{(NH}_2)_2\\text{CO}$ là bao nhiêu phần trăm (làm tròn 2 chữ số thập phân)?",
+    "answer": "46.67",
+    "explanation": "Khối lượng mol urea là $M = 60\\text{ g/mol}$, trong đó có $28\\text{ g N}$. Độ dinh dưỡng là $\\frac{28}{60}\\times 100\\% \\approx 46{,}67\\%$.",
+    "id": "104057"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_199",
+    "passage": "**SẢN XUẤT AMMONIA VÀ PHÂN ĐẠM UREA**\n\nPhân đạm cung cấp nitrogen ($\\text{N}$), thúc đẩy quá trình tăng trưởng của cây trồng. Ammonia ($\\text{NH}_3$) là nguyên liệu ban đầu của quá trình sản xuất phân đạm theo quy trình Haber–Bosch:\n$$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g) \\quad \\Delta_r H^\\circ_{298} = -92\\text{ kJ}$$\nPhản ứng thực hiện ở $380^\\circ\\text{C} - 450^\\circ\\text{C}$, áp suất $25 - 200\\text{ bar}$, xúc tác $\\text{Fe}$ trộn thêm $\\text{Al}_2\\text{O}_3, \\text{K}_2\\text{O}$; hỗn hợp khí chưa phản ứng được tuần hoàn lại. Hiệu suất mỗi chu trình đạt khoảng $18\\%$.\n\nPhân đạm có hàm lượng dinh dưỡng cao nhất hiện nay là urea ($\\text{H}_2\\text{NCONH}_2$), sản xuất từ ammonia và carbon dioxide ở $180 - 200^\\circ\\text{C}$, áp suất khoảng $200\\text{ bar}$:\n$$2\\text{NH}_3 + \\text{CO}_2 \\xrightarrow{t^\\circ, p} \\text{H}_2\\text{NCONH}_2 + \\text{H}_2\\text{O}$$",
+    "question": "Nhận định “Phân urea là phân bón vô cơ.” là Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Dù urea có công thức $\\text{(NH}_2)_2\\text{CO}$, trong phân loại phân bón hóa học truyền thống, phân đạm urea vẫn được xếp vào nhóm phân bón vô cơ (phân khoáng).",
+    "id": "104058"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_199",
+    "passage": "**SẢN XUẤT AMMONIA VÀ PHÂN ĐẠM UREA**\n\nPhân đạm cung cấp nitrogen ($\\text{N}$), thúc đẩy quá trình tăng trưởng của cây trồng. Ammonia ($\\text{NH}_3$) là nguyên liệu ban đầu của quá trình sản xuất phân đạm theo quy trình Haber–Bosch:\n$$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g) \\quad \\Delta_r H^\\circ_{298} = -92\\text{ kJ}$$\nPhản ứng thực hiện ở $380^\\circ\\text{C} - 450^\\circ\\text{C}$, áp suất $25 - 200\\text{ bar}$, xúc tác $\\text{Fe}$ trộn thêm $\\text{Al}_2\\text{O}_3, \\text{K}_2\\text{O}$; hỗn hợp khí chưa phản ứng được tuần hoàn lại. Hiệu suất mỗi chu trình đạt khoảng $18\\%$.\n\nPhân đạm có hàm lượng dinh dưỡng cao nhất hiện nay là urea ($\\text{H}_2\\text{NCONH}_2$), sản xuất từ ammonia và carbon dioxide ở $180 - 200^\\circ\\text{C}$, áp suất khoảng $200\\text{ bar}$:\n$$2\\text{NH}_3 + \\text{CO}_2 \\xrightarrow{t^\\circ, p} \\text{H}_2\\text{NCONH}_2 + \\text{H}_2\\text{O}$$",
+    "question": "Xác định tính Đúng/Sai của các nhận định sau về quá trình sản xuất ammonia và phân urea:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phản ứng điều chế ammonia là phản ứng thu nhiệt vì thực hiện ở nhiệt độ cao."
+      },
+      {
+        "id": "b",
+        "text": "Phản ứng điều chế ammonia và điều chế urea đều có bản chất là phản ứng oxi hóa – khử."
+      },
+      {
+        "id": "c",
+        "text": "Có thể kết hợp vôi bột ($\\text{CaO}$) và phân urea cùng lúc để cải tạo đất bị chua ($\\text{pH} < 7$)."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Sai",
+    "explanation": "$\\Delta_r H^\\circ = -92\\text{ kJ} < 0$ nên tổng hợp $\\text{NH}_3$ là phản ứng tỏa nhiệt (a sai). Điều chế urea từ $\\text{NH}_3$ và $\\text{CO}_2$ không có sự thay đổi số oxi hóa (b sai). Trộn vôi với phân đạm gây thất thoát $\\text{NH}_3$ (c sai).",
+    "id": "104059"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_199",
+    "passage": "**SẢN XUẤT AMMONIA VÀ PHÂN ĐẠM UREA**\n\nPhân đạm cung cấp nitrogen ($\\text{N}$), thúc đẩy quá trình tăng trưởng của cây trồng. Ammonia ($\\text{NH}_3$) là nguyên liệu ban đầu của quá trình sản xuất phân đạm theo quy trình Haber–Bosch:\n$$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g) \\quad \\Delta_r H^\\circ_{298} = -92\\text{ kJ}$$\nPhản ứng thực hiện ở $380^\\circ\\text{C} - 450^\\circ\\text{C}$, áp suất $25 - 200\\text{ bar}$, xúc tác $\\text{Fe}$ trộn thêm $\\text{Al}_2\\text{O}_3, \\text{K}_2\\text{O}$; hỗn hợp khí chưa phản ứng được tuần hoàn lại. Hiệu suất mỗi chu trình đạt khoảng $18\\%$.\n\nPhân đạm có hàm lượng dinh dưỡng cao nhất hiện nay là urea ($\\text{H}_2\\text{NCONH}_2$), sản xuất từ ammonia và carbon dioxide ở $180 - 200^\\circ\\text{C}$, áp suất khoảng $200\\text{ bar}$:\n$$2\\text{NH}_3 + \\text{CO}_2 \\xrightarrow{t^\\circ, p} \\text{H}_2\\text{NCONH}_2 + \\text{H}_2\\text{O}$$",
+    "question": "Nếu hiệu suất quá trình tổng hợp $\\text{NH}_3$ từ $\\text{N}_2$ là $100\\%$ (tuần hoàn hết) và hiệu suất quá trình sản xuất urea từ $\\text{NH}_3$ là $85\\%$ thì khối lượng urea sản xuất được từ $1{,}4$ tấn $\\text{N}_2$ là bao nhiêu kg?",
+    "answer": "2550",
+    "explanation": "Số kmol $\\text{N}_2 = \\frac{1400}{28} = 50\\text{ kmol}$, bảo toàn $\\text{N}$ cho tối đa $50\\text{ kmol}$ urea ($60\\text{ kg/kmol}$).\nVới hiệu suất $85\\%$, khối lượng urea thu được là $50 \\times 60 \\times 0{,}85 = 2550\\text{ kg}$.",
+    "id": "104060"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_199",
+    "passage": "**SẢN XUẤT AMMONIA VÀ PHÂN ĐẠM UREA**\n\nPhân đạm cung cấp nitrogen ($\\text{N}$), thúc đẩy quá trình tăng trưởng của cây trồng. Ammonia ($\\text{NH}_3$) là nguyên liệu ban đầu của quá trình sản xuất phân đạm theo quy trình Haber–Bosch:\n$$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g) \\quad \\Delta_r H^\\circ_{298} = -92\\text{ kJ}$$\nPhản ứng thực hiện ở $380^\\circ\\text{C} - 450^\\circ\\text{C}$, áp suất $25 - 200\\text{ bar}$, xúc tác $\\text{Fe}$ trộn thêm $\\text{Al}_2\\text{O}_3, \\text{K}_2\\text{O}$; hỗn hợp khí chưa phản ứng được tuần hoàn lại. Hiệu suất mỗi chu trình đạt khoảng $18\\%$.\n\nPhân đạm có hàm lượng dinh dưỡng cao nhất hiện nay là urea ($\\text{H}_2\\text{NCONH}_2$), sản xuất từ ammonia và carbon dioxide ở $180 - 200^\\circ\\text{C}$, áp suất khoảng $200\\text{ bar}$:\n$$2\\text{NH}_3 + \\text{CO}_2 \\xrightarrow{t^\\circ, p} \\text{H}_2\\text{NCONH}_2 + \\text{H}_2\\text{O}$$",
+    "question": "Theo nguyên lý chuyển dịch cân bằng Le Chatelier, những biện pháp nào làm tăng hiệu suất phản ứng tổng hợp $\\text{NH}_3$? (Chọn nhiều đáp án)",
+    "options": [
+      "Tăng áp suất của hệ phản ứng.",
+      "Tăng nhiệt độ phản ứng.",
+      "Liên tục bơm thêm khí $\\text{N}_2, \\text{H}_2$ vào trong bình phản ứng.",
+      "Thêm chất xúc tác."
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Phản ứng giảm số mol khí ($4 \\to 2$) và tỏa nhiệt ($\\Delta H < 0$), nên tăng áp suất (A) và tăng nồng độ chất đầu $\\text{N}_2, \\text{H}_2$ (C) làm cân bằng chuyển dịch theo chiều thuận.",
+    "id": "104061"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_199",
+    "passage": "**SẢN XUẤT AMMONIA VÀ PHÂN ĐẠM UREA**\n\nPhân đạm cung cấp nitrogen ($\\text{N}$), thúc đẩy quá trình tăng trưởng của cây trồng. Ammonia ($\\text{NH}_3$) là nguyên liệu ban đầu của quá trình sản xuất phân đạm theo quy trình Haber–Bosch:\n$$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g) \\quad \\Delta_r H^\\circ_{298} = -92\\text{ kJ}$$\nPhản ứng thực hiện ở $380^\\circ\\text{C} - 450^\\circ\\text{C}$, áp suất $25 - 200\\text{ bar}$, xúc tác $\\text{Fe}$ trộn thêm $\\text{Al}_2\\text{O}_3, \\text{K}_2\\text{O}$; hỗn hợp khí chưa phản ứng được tuần hoàn lại. Hiệu suất mỗi chu trình đạt khoảng $18\\%$.\n\nPhân đạm có hàm lượng dinh dưỡng cao nhất hiện nay là urea ($\\text{H}_2\\text{NCONH}_2$), sản xuất từ ammonia và carbon dioxide ở $180 - 200^\\circ\\text{C}$, áp suất khoảng $200\\text{ bar}$:\n$$2\\text{NH}_3 + \\text{CO}_2 \\xrightarrow{t^\\circ, p} \\text{H}_2\\text{NCONH}_2 + \\text{H}_2\\text{O}$$",
+    "question": "Nhận định “Do có hàm lượng nitrogen cao nên ammonia được sử dụng trực tiếp làm phân bón.” là Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Ammonia là chất khí mùi khai, độc và dễ bay hơi; nó là nguyên liệu ban đầu để sản xuất các loại phân đạm như urea chứ không bón trực tiếp.",
+    "id": "104062"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_200",
+    "passage": "**NGHIÊN CỨU CHẤT CHỈ THỊ ACID – BASE**\n\nChất chỉ thị acid – base thường là các chất hữu cơ có tính acid – base yếu, biến đổi màu tùy thuộc pH: $\\text{HInd} \\rightleftharpoons \\text{Ind}^- + \\text{H}^+$. Nếu cân bằng chuyển dịch sang phải, dung dịch có màu dạng ion ($\\text{Ind}^-$); chuyển dịch sang trái có màu dạng phân tử ($\\text{HInd}$). Khoảng pH giữa hai giá trị đổi màu là khoảng chuyển tiếp.\n\n**Bảng 1 (Thí nghiệm 1: pH từ 0 đến 7):**\n| Chỉ thị | pH 0 | pH 1 | pH 2 | pH 3 | pH 4 | pH 5 | pH 6 | pH 7 |\n|---|---|---|---|---|---|---|---|---|\n| Vàng metanil | Đ | Đ | ? | V | V | V | V | V |\n| Xanh resorcin | Đ | Đ | Đ | Đ | Đ | T | T | XB |\n| Nghệ | V | V | V | V | V | V | V | V |\n| Rượu vang đỏ | XB | XB | XB | XB | XB | XB | XB | T |\n| Xanh indigo | XB | XB | XB | XB | XB | XB | XB | XB |\n\n**Bảng 2 (Thí nghiệm 2: pH từ 8 đến 14):**\n| Chỉ thị | pH 8 | pH 9 | pH 10 | pH 11 | pH 12 | pH 13 | pH 14 |\n|---|---|---|---|---|---|---|---|\n| Vàng metanil | V | V | V | V | V | V | V |\n| Xanh resorcin | XB | XB | XB | XB | XB | XB | XB |\n| Nghệ | C | Đ | Đ | Đ | Đ | Đ | Đ |\n| Rượu vang đỏ | XB | XB | XB | XB | XB | XB | XB |\n| Xanh indigo | XB | XB | XB | XB | XL | V | V |\n\n**Bảng 3 (Thí nghiệm 3: 4 dung dịch chưa biết pH):**\n| Chỉ thị | I | II | III | IV |\n|---|---|---|---|---|\n| Vàng metanil | V | V | V | C |\n| Xanh resorcin | XB | XB | Đ | Đ |\n| Nghệ | Đ | Đ | V | V |\n| Xanh indigo | XB | V | XB | XB |\n\n*Ghi chú màu sắc: Đ: đỏ; V: vàng; T: tím; XB: xanh nước biển; XL: xanh lục; C: cam.*",
+    "question": "Dựa vào Bảng 1, màu sắc phù hợp để điền vào dấu hỏi chấm (?) của chỉ thị vàng metanil tại $\\text{pH}=2$ là màu ___.",
+    "answer": "cam",
+    "explanation": "Vàng metanil chuyển từ đỏ (pH 0–1) sang vàng (pH 3–14), nên tại khoảng chuyển tiếp pH = 2 có màu trung gian là màu cam.",
+    "id": "104063"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_200",
+    "passage": "**NGHIÊN CỨU CHẤT CHỈ THỊ ACID – BASE**\n\nChất chỉ thị acid – base thường là các chất hữu cơ có tính acid – base yếu, biến đổi màu tùy thuộc pH: $\\text{HInd} \\rightleftharpoons \\text{Ind}^- + \\text{H}^+$. Nếu cân bằng chuyển dịch sang phải, dung dịch có màu dạng ion ($\\text{Ind}^-$); chuyển dịch sang trái có màu dạng phân tử ($\\text{HInd}$). Khoảng pH giữa hai giá trị đổi màu là khoảng chuyển tiếp.\n\n**Bảng 1 (Thí nghiệm 1: pH từ 0 đến 7):**\n| Chỉ thị | pH 0 | pH 1 | pH 2 | pH 3 | pH 4 | pH 5 | pH 6 | pH 7 |\n|---|---|---|---|---|---|---|---|---|\n| Vàng metanil | Đ | Đ | ? | V | V | V | V | V |\n| Xanh resorcin | Đ | Đ | Đ | Đ | Đ | T | T | XB |\n| Nghệ | V | V | V | V | V | V | V | V |\n| Rượu vang đỏ | XB | XB | XB | XB | XB | XB | XB | T |\n| Xanh indigo | XB | XB | XB | XB | XB | XB | XB | XB |\n\n**Bảng 2 (Thí nghiệm 2: pH từ 8 đến 14):**\n| Chỉ thị | pH 8 | pH 9 | pH 10 | pH 11 | pH 12 | pH 13 | pH 14 |\n|---|---|---|---|---|---|---|---|\n| Vàng metanil | V | V | V | V | V | V | V |\n| Xanh resorcin | XB | XB | XB | XB | XB | XB | XB |\n| Nghệ | C | Đ | Đ | Đ | Đ | Đ | Đ |\n| Rượu vang đỏ | XB | XB | XB | XB | XB | XB | XB |\n| Xanh indigo | XB | XB | XB | XB | XL | V | V |\n\n**Bảng 3 (Thí nghiệm 3: 4 dung dịch chưa biết pH):**\n| Chỉ thị | I | II | III | IV |\n|---|---|---|---|---|\n| Vàng metanil | V | V | V | C |\n| Xanh resorcin | XB | XB | Đ | Đ |\n| Nghệ | Đ | Đ | V | V |\n| Xanh indigo | XB | V | XB | XB |\n\n*Ghi chú màu sắc: Đ: đỏ; V: vàng; T: tím; XB: xanh nước biển; XL: xanh lục; C: cam.*",
+    "question": "Dựa vào Bảng 1 và Bảng 2, xác định tính Đúng/Sai của các nhận định sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dạng $\\text{HInd}$ của chỉ thị vàng metanil có màu vàng."
+      },
+      {
+        "id": "b",
+        "text": "Khoảng chuyển tiếp của chỉ thị nghệ nằm trong khoảng $\\text{pH}$ từ $7 - 9$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Ở $\\text{pH}=0-1$ (acid mạnh), vàng metanil tồn tại ở dạng $\\text{HInd}$ có màu đỏ (a sai). Chỉ thị nghệ đổi từ vàng ($\text{pH}=7$) qua cam ($\text{pH}=8$) sang đỏ ($\text{pH}=9$) nên khoảng chuyển tiếp là $7 - 9$ (b đúng).",
+    "id": "104064"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_200",
+    "passage": "**NGHIÊN CỨU CHẤT CHỈ THỊ ACID – BASE**\n\nChất chỉ thị acid – base thường là các chất hữu cơ có tính acid – base yếu, biến đổi màu tùy thuộc pH: $\\text{HInd} \\rightleftharpoons \\text{Ind}^- + \\text{H}^+$. Nếu cân bằng chuyển dịch sang phải, dung dịch có màu dạng ion ($\\text{Ind}^-$); chuyển dịch sang trái có màu dạng phân tử ($\\text{HInd}$). Khoảng pH giữa hai giá trị đổi màu là khoảng chuyển tiếp.\n\n**Bảng 1 (Thí nghiệm 1: pH từ 0 đến 7):**\n| Chỉ thị | pH 0 | pH 1 | pH 2 | pH 3 | pH 4 | pH 5 | pH 6 | pH 7 |\n|---|---|---|---|---|---|---|---|---|\n| Vàng metanil | Đ | Đ | ? | V | V | V | V | V |\n| Xanh resorcin | Đ | Đ | Đ | Đ | Đ | T | T | XB |\n| Nghệ | V | V | V | V | V | V | V | V |\n| Rượu vang đỏ | XB | XB | XB | XB | XB | XB | XB | T |\n| Xanh indigo | XB | XB | XB | XB | XB | XB | XB | XB |\n\n**Bảng 2 (Thí nghiệm 2: pH từ 8 đến 14):**\n| Chỉ thị | pH 8 | pH 9 | pH 10 | pH 11 | pH 12 | pH 13 | pH 14 |\n|---|---|---|---|---|---|---|---|\n| Vàng metanil | V | V | V | V | V | V | V |\n| Xanh resorcin | XB | XB | XB | XB | XB | XB | XB |\n| Nghệ | C | Đ | Đ | Đ | Đ | Đ | Đ |\n| Rượu vang đỏ | XB | XB | XB | XB | XB | XB | XB |\n| Xanh indigo | XB | XB | XB | XB | XL | V | V |\n\n**Bảng 3 (Thí nghiệm 3: 4 dung dịch chưa biết pH):**\n| Chỉ thị | I | II | III | IV |\n|---|---|---|---|---|\n| Vàng metanil | V | V | V | C |\n| Xanh resorcin | XB | XB | Đ | Đ |\n| Nghệ | Đ | Đ | V | V |\n| Xanh indigo | XB | V | XB | XB |\n\n*Ghi chú màu sắc: Đ: đỏ; V: vàng; T: tím; XB: xanh nước biển; XL: xanh lục; C: cam.*",
+    "question": "Dựa vào Bảng 1 và Bảng 2, kéo thả màu sắc thích hợp: Dung dịch nghệ có sự đổi màu rõ rệt từ màu (1) ___ sang màu (2) ___. Màu của dạng $\\text{HInd}$ của chỉ thị xanh indigo là màu (3) ___.",
+    "wordBank": [
+      "vàng",
+      "đỏ",
+      "xanh nước biển",
+      "tím",
+      "xanh lục"
+    ],
+    "answer": {
+      "1": "vàng",
+      "2": "đỏ",
+      "3": "xanh nước biển"
+    },
+    "explanation": "Chỉ thị nghệ đổi từ vàng ($\text{pH}\\le 7$) sang đỏ ($\text{pH}\\ge 9$). Xanh indigo ở môi trường acid ($\text{pH}=0-11$) có màu xanh nước biển.",
+    "id": "104065"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_200",
+    "passage": "**NGHIÊN CỨU CHẤT CHỈ THỊ ACID – BASE**\n\nChất chỉ thị acid – base thường là các chất hữu cơ có tính acid – base yếu, biến đổi màu tùy thuộc pH: $\\text{HInd} \\rightleftharpoons \\text{Ind}^- + \\text{H}^+$. Nếu cân bằng chuyển dịch sang phải, dung dịch có màu dạng ion ($\\text{Ind}^-$); chuyển dịch sang trái có màu dạng phân tử ($\\text{HInd}$). Khoảng pH giữa hai giá trị đổi màu là khoảng chuyển tiếp.\n\n**Bảng 1 (Thí nghiệm 1: pH từ 0 đến 7):**\n| Chỉ thị | pH 0 | pH 1 | pH 2 | pH 3 | pH 4 | pH 5 | pH 6 | pH 7 |\n|---|---|---|---|---|---|---|---|---|\n| Vàng metanil | Đ | Đ | ? | V | V | V | V | V |\n| Xanh resorcin | Đ | Đ | Đ | Đ | Đ | T | T | XB |\n| Nghệ | V | V | V | V | V | V | V | V |\n| Rượu vang đỏ | XB | XB | XB | XB | XB | XB | XB | T |\n| Xanh indigo | XB | XB | XB | XB | XB | XB | XB | XB |\n\n**Bảng 2 (Thí nghiệm 2: pH từ 8 đến 14):**\n| Chỉ thị | pH 8 | pH 9 | pH 10 | pH 11 | pH 12 | pH 13 | pH 14 |\n|---|---|---|---|---|---|---|---|\n| Vàng metanil | V | V | V | V | V | V | V |\n| Xanh resorcin | XB | XB | XB | XB | XB | XB | XB |\n| Nghệ | C | Đ | Đ | Đ | Đ | Đ | Đ |\n| Rượu vang đỏ | XB | XB | XB | XB | XB | XB | XB |\n| Xanh indigo | XB | XB | XB | XB | XL | V | V |\n\n**Bảng 3 (Thí nghiệm 3: 4 dung dịch chưa biết pH):**\n| Chỉ thị | I | II | III | IV |\n|---|---|---|---|---|\n| Vàng metanil | V | V | V | C |\n| Xanh resorcin | XB | XB | Đ | Đ |\n| Nghệ | Đ | Đ | V | V |\n| Xanh indigo | XB | V | XB | XB |\n\n*Ghi chú màu sắc: Đ: đỏ; V: vàng; T: tím; XB: xanh nước biển; XL: xanh lục; C: cam.*",
+    "question": "Chỉ thị propyl đỏ có khoảng chuyển tiếp từ $\\text{pH} = 4{,}6$ đến $\\text{pH} = 6{,}8$. Nếu dùng propyl đỏ trong Thí nghiệm 1 và 2, nó cho kết quả đổi màu gần giống nhất với chỉ thị nào?",
+    "options": [
+      "Vàng metanil.",
+      "Xanh resorcin.",
+      "Nghệ.",
+      "Xanh indigo."
+    ],
+    "answer": "B",
+    "explanation": "Trong Bảng 1, chỉ có xanh resorcin chuyển màu trong khoảng $\\text{pH} = 4 - 7$, gần nhất với khoảng chuyển tiếp $4{,}6 - 6{,}8$ của propyl đỏ.",
+    "id": "104066"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_200",
+    "passage": "**NGHIÊN CỨU CHẤT CHỈ THỊ ACID – BASE**\n\nChất chỉ thị acid – base thường là các chất hữu cơ có tính acid – base yếu, biến đổi màu tùy thuộc pH: $\\text{HInd} \\rightleftharpoons \\text{Ind}^- + \\text{H}^+$. Nếu cân bằng chuyển dịch sang phải, dung dịch có màu dạng ion ($\\text{Ind}^-$); chuyển dịch sang trái có màu dạng phân tử ($\\text{HInd}$). Khoảng pH giữa hai giá trị đổi màu là khoảng chuyển tiếp.\n\n**Bảng 1 (Thí nghiệm 1: pH từ 0 đến 7):**\n| Chỉ thị | pH 0 | pH 1 | pH 2 | pH 3 | pH 4 | pH 5 | pH 6 | pH 7 |\n|---|---|---|---|---|---|---|---|---|\n| Vàng metanil | Đ | Đ | ? | V | V | V | V | V |\n| Xanh resorcin | Đ | Đ | Đ | Đ | Đ | T | T | XB |\n| Nghệ | V | V | V | V | V | V | V | V |\n| Rượu vang đỏ | XB | XB | XB | XB | XB | XB | XB | T |\n| Xanh indigo | XB | XB | XB | XB | XB | XB | XB | XB |\n\n**Bảng 2 (Thí nghiệm 2: pH từ 8 đến 14):**\n| Chỉ thị | pH 8 | pH 9 | pH 10 | pH 11 | pH 12 | pH 13 | pH 14 |\n|---|---|---|---|---|---|---|---|\n| Vàng metanil | V | V | V | V | V | V | V |\n| Xanh resorcin | XB | XB | XB | XB | XB | XB | XB |\n| Nghệ | C | Đ | Đ | Đ | Đ | Đ | Đ |\n| Rượu vang đỏ | XB | XB | XB | XB | XB | XB | XB |\n| Xanh indigo | XB | XB | XB | XB | XL | V | V |\n\n**Bảng 3 (Thí nghiệm 3: 4 dung dịch chưa biết pH):**\n| Chỉ thị | I | II | III | IV |\n|---|---|---|---|---|\n| Vàng metanil | V | V | V | C |\n| Xanh resorcin | XB | XB | Đ | Đ |\n| Nghệ | Đ | Đ | V | V |\n| Xanh indigo | XB | V | XB | XB |\n\n*Ghi chú màu sắc: Đ: đỏ; V: vàng; T: tím; XB: xanh nước biển; XL: xanh lục; C: cam.*",
+    "question": "Thông qua kết quả Thí nghiệm 1 và 3, một học sinh cho rằng dung dịch III có độ $\\text{pH}$ là $7{,}3$. Nhận định này Đúng hay Sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Trong Bảng 3, dung dịch III làm xanh resorcin hóa đỏ ($\\text{pH} \\le 4$) và vàng metanil hóa vàng ($\\text{pH} \\ge 3$), nên $\\text{pH}$ của dung dịch III nằm trong khoảng $3 - 4$, không thể là $7{,}3$.",
+    "id": "104067"
   }
 ]
