@@ -66929,5 +66929,1571 @@
     ],
     "answer": "C",
     "explanation": "Thiếu kênh CFTR chức năng trên màng làm giảm vận chuyển ion $\\text{Cl}^-$, gây mất cân bằng ion và tích tụ muối."
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một công ty giao hàng ghi nhận: xác suất giao đúng hạn nếu nhân viên có kinh nghiệm là $80\\%$, nếu nhân viên mới là $60\\%$; xác suất đơn giao bởi nhân viên có kinh nghiệm là $70\\%$; xác suất đơn hàng gặp vấn đề giao thông là $30\\%$; xác suất cả hai nhóm nhân viên đều gặp vấn đề giao thông (và giao đúng hạn) theo thống kê là $15\\%$. Xác suất để đơn hàng được giao đúng hạn khi biết đơn gặp vấn đề giao thông và có thể do nhân viên mới hoặc có kinh nghiệm giao gần nhất với giá trị nào?",
+    "options": [
+      "12.35%",
+      "15.5%",
+      "9.85%",
+      "7.5%"
+    ],
+    "answer": "A",
+    "explanation": "Áp dụng công thức cộng: $P(T\\cup E) = 0{,}30 + 0{,}70 - 0{,}15 = 0{,}85$.\nTheo định lý Bayes: $P(D\\mid T\\cup E) = \\frac{0{,}15 \\times 0{,}70}{0{,}85} \\approx 0{,}1235 = 12{,}35\\%$.",
+    "id": "103758"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + z^2 + 2x - 4y - 6z + m - 3 = 0$. Tìm số thực $m$ để mặt phẳng $(\\beta): 2x - y + 2z - 8 = 0$ cắt mặt cầu $(S)$ theo một đường tròn có chu vi bằng $8\\pi$.",
+    "options": [
+      "-3",
+      "-10",
+      "15",
+      "9"
+    ],
+    "answer": "A",
+    "explanation": "Mặt cầu $(S)$ có tâm $I(-1;2;3)$ và bán kính $R = \\sqrt{17-m}$.\nKhoảng cách $d(I,(\\beta)) = \\frac{|-2-2+6-8|}{3} = 2$; đường tròn giao tuyến có bán kính $r = \\frac{8\\pi}{2\\pi} = 4$.\nDo đó $R^2 = r^2 + d^2 = 16 + 4 = 20 \\Rightarrow 17 - m = 20 \\Rightarrow m = -3$.",
+    "id": "103759"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một lớp học có 12 học sinh và có 5 giải thưởng khác nhau. Ban tổ chức muốn chọn 5 học sinh từ lớp này để trao giải thưởng sao cho không có học sinh nào nhận hơn một giải thưởng. Có bao nhiêu cách chọn và sắp xếp 5 học sinh để trao 5 giải thưởng khác nhau?",
+    "answer": "95040",
+    "explanation": "Số cách chọn 5 học sinh từ 12 học sinh là $C_{12}^5 = 792$, sau đó sắp xếp vào 5 giải khác nhau có $5! = 120$ cách.\nVậy tổng số cách là $A_{12}^5 = 792 \\times 120 = 95040$.",
+    "id": "103760"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một công ty viễn thông có $5\\%$ khách hàng gặp sự cố đường truyền trong tháng. Nếu gặp sự cố, xác suất hệ thống phát hiện đúng là $93\\%$; nếu không gặp sự cố, xác suất báo nhầm là $6\\%$. Do hạn chế tài nguyên, chỉ có $80\\%$ khách hàng được kiểm tra. Một khách hàng nhận được thông báo gặp sự cố, xác suất người đó thực sự gặp sự cố gần nhất với:",
+    "options": [
+      "0.35",
+      "0.41",
+      "0.45",
+      "0.67"
+    ],
+    "answer": "C",
+    "explanation": "Ta có $P(F)=0{,}05$, $P(T^+\\mid F)=0{,}93\\times 0{,}80=0{,}744$, $P(T^+\\mid F^c)=0{,}06\\times 0{,}80=0{,}048$.\nSuy ra $P(T^+) = 0{,}744\\times 0{,}05 + 0{,}048\\times 0{,}95 = 0{,}0828$.\nTheo định lý Bayes: $P(F\\mid T^+) = \\frac{0{,}0372}{0{,}0828} \\approx 0{,}45$.",
+    "id": "103761"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x) = \\int_0^x (5t^2 - 3t + 2)\\,dt + x^3 - 6x^2 + 5x + 1$. Điểm cực đại và giá trị lớn nhất của $f(x)$ trên đoạn $x \\in [-1; 2]$ là:",
+    "options": [
+      "$x = 1$ là điểm cực đại, giá trị lớn nhất của $f(x)$ là $10$",
+      "$x = 1$ là điểm cực tiểu, giá trị nhỏ nhất của $f(x)$ là $3$",
+      "$x = \\frac{7}{8}$ là điểm cực đại, giá trị lớn nhất của $f(x)$ là $6$",
+      "$x = \\frac{7}{8}$ là điểm cực đại, giá trị lớn nhất của $f(x)$ là $\\frac{19}{3}$"
+    ],
+    "answer": "D",
+    "explanation": "Ta có $f'(x) = (5x^2-3x+2) + (3x^2-12x+5) = 8x^2 - 15x + 7 = 0 \\Leftrightarrow x = 1$ hoặc $x = \\frac{7}{8}$.\nXét dấu $f'(x)$ cho thấy $x = \\frac{7}{8}$ là điểm cực đại, $x = 1$ là điểm cực tiểu.\nTính giá trị trên $[-1;2]$ được $f(2) = \\frac{19}{3}$ là giá trị lớn nhất.",
+    "id": "103762"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, cạnh bên $SA = a$ vuông góc với đáy. Tính góc giữa hai mặt phẳng $(SAB)$ và $(SBC)$ (đơn vị độ).",
+    "options": [
+      "45",
+      "60",
+      "30",
+      "90"
+    ],
+    "answer": "D",
+    "explanation": "Vì $BC \\perp AB$ và $BC \\perp SA$ nên $BC \\perp (SAB)$.\nDo $BC \\subset (SBC)$ nên $(SBC) \\perp (SAB)$, tức góc giữa hai mặt phẳng là $90^\\circ$.",
+    "id": "103763"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x) = e^{2x} + \\ln(2x)$ với $x > 0$. Tính đạo hàm của hàm ngược $Df^{-1}(e)$.",
+    "options": [
+      "$\\frac{1}{2e+2}$",
+      "$\\frac{1}{2e+1}$",
+      "$\\frac{1}{2e^2+1}$",
+      "$\\frac{1}{e+2}$"
+    ],
+    "answer": "A",
+    "explanation": "Giải $f(x) = e \\Leftrightarrow e^{2x} + \\ln(2x) = e$, nhận thấy $x = \\frac{1}{2}$ thỏa mãn.\nTa có $f'(x) = 2e^{2x} + \\frac{1}{x} \\Rightarrow f'\\left(\\frac{1}{2}\\right) = 2e + 2$, suy ra $Df^{-1}(e) = \\frac{1}{2e+2}$.",
+    "id": "103764"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một nông dân có 100 con lợn, mỗi con nặng $136\\text{ kg}$. Chi phí nuôi một con là $11{,}500\\text{ VND/ngày}$. Lợn tăng cân $4{,}5\\text{ kg/ngày}$. Hiện giá bán là $60{,}000\\text{ VND/kg}$ và giảm $1{,}000\\text{ VND/ngày}$. Hỏi người nông dân nên đợi bao nhiêu ngày để bán lợn nhằm tối đa hóa lợi nhuận?",
+    "options": [
+      "13 ngày",
+      "15 ngày",
+      "7 ngày",
+      "14 ngày"
+    ],
+    "answer": "D",
+    "explanation": "Lợi nhuận sau $t$ ngày: $L(t) = 100(136+4{,}5t)(60000-1000t) - 1150000t = 816\\cdot 10^6 + 12{,}25\\cdot 10^6 t - 450000 t^2$.\nĐạo hàm $L'(t) = 12{,}25\\cdot 10^6 - 900000 t = 0 \\Rightarrow t \\approx 13{,}61$, làm tròn gần nhất là $14$ ngày.",
+    "id": "103765"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Một số dạng $\\overline{abcdef}$ (6 chữ số từ $0$ đến $9$, có thể bắt đầu bằng $0$) gọi là may mắn nếu $a+b+c = d+e+f$. Kéo thả đáp án thích hợp vào các vị trí: 1. Có tất cả bao nhiêu vé số may mắn? (1) ___ 2. Có bao nhiêu vé may mắn có $a+b+c=15$ và $d+e+f=15$? (2) ___",
+    "wordBank": [
+      "5816",
+      "5984",
+      "55252",
+      "5329",
+      "54680",
+      "5969"
+    ],
+    "answer": {
+      "1": "55252",
+      "2": "5329"
+    },
+    "explanation": "Đặt $x=9-d, y=9-e, z=9-f$, ta đếm nghiệm nguyên không âm $\\le 9$ của $a+b+c+x+y+z=27$ bằng bao hàm loại trừ được $C_{32}^5 - 6C_{22}^5 + 15C_{12}^5 = 55252$.\nVới $a+b+c=15$, số bộ 3 chữ số là $C_{17}^2 - 3C_7^2 = 73$, nên có $73^2 = 5329$ vé.",
+    "id": "103766"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một đoạn dây dài $100\\text{ cm}$ được cắt thành hai phần: một phần uốn thành hình tròn, phần còn lại uốn thành hình vuông. Cách cắt nào để tổng diện tích hai hình nhỏ nhất?",
+    "options": [
+      "Cắt 44 cm cho hình tròn và 56 cm cho hình vuông.",
+      "Cắt 50 cm cho hình tròn và 50 cm cho hình vuông.",
+      "Cắt 30 cm cho hình tròn và 70 cm cho hình vuông.",
+      "Cắt 45 cm cho hình tròn và 55 cm cho hình vuông."
+    ],
+    "answer": "A",
+    "explanation": "Gọi $x$ là độ dài phần uốn thành hình tròn, tổng diện tích là $A(x) = \\frac{x^2}{4\\pi} + \\frac{(100-x)^2}{16}$.\nGiải $A'(x) = \\frac{x}{2\\pi} - \\frac{100-x}{8} = 0 \\Rightarrow x = \\frac{200\\pi}{8+2\\pi} \\approx 44\\text{ cm}$, phần còn lại là $56\\text{ cm}$.",
+    "id": "103767"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x) = \\ln x + x^2$ và biểu thức $Q(x) = xf'(x) - 2f(x) - f'(1)$. Xác định tính Đúng/Sai của các phát biểu sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Giá trị của biểu thức $Q(x)$ tại $x = 1$ là $-2$."
+      },
+      {
+        "id": "b",
+        "text": "Số nghiệm nguyên thuộc đoạn $[1;4]$ của bất phương trình $Q(x) > 0$ là $2$."
+      },
+      {
+        "id": "c",
+        "text": "Số nghiệm thực của phương trình $Q(x) = 1$ là $2$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Ta có $f'(x) = \\frac{1}{x} + 2x \\Rightarrow f'(1) = 3$, suy ra $Q(x) = (1+2x^2) - 2(\\ln x + x^2) - 3 = -2\\ln x - 2$.\nDo đó $Q(1) = -2$ (a đúng); $Q(x) > 0 \\Leftrightarrow x < e^{-1}$ vô nghiệm trên $[1;4]$ (b sai); $Q(x)=1$ chỉ có 1 nghiệm $x = e^{-3/2}$ (c sai).",
+    "id": "103768"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Trong không gian $Oxyz$, cho lăng trụ tam giác đều $ABC.A'B'C'$ biết $A(1;2;0)$, $B(7;2;0)$, $C(4;6;0)$, $A'(1;2;8)$. Xác định tính Đúng/Sai của các phát biểu sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đường thẳng $A'A$ vuông góc với mặt đáy $(ABC)$."
+      },
+      {
+        "id": "b",
+        "text": "Góc $\\widehat{BAC}$ bằng $60^\\circ$."
+      },
+      {
+        "id": "c",
+        "text": "Khoảng cách từ $A'$ đến mặt phẳng $(BCC'B')$ là $4\\sqrt{2}$."
+      },
+      {
+        "id": "d",
+        "text": "Tâm mặt cầu ngoại tiếp lăng trụ $ABC.A'B'C'$ là $I(4;3;4)$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai; d: Sai",
+    "explanation": "Vector $\\overrightarrow{AA'} = (0;0;8) \\perp (ABC)$ nên a đúng. $\\cos\\widehat{BAC} = \\frac{18}{6\\cdot 5} = 0{,}6 \\neq \\cos 60^\\circ$ (b sai).\nKhoảng cách từ $A'$ đến $(BCC'B'): 4x+3y=34$ là $\\frac{24}{5} = 4{,}8$ (c sai); $IC = 5 \\neq IA = \\sqrt{26}$ nên $I(4;3;4)$ không phải tâm mặt cầu ngoại tiếp (d sai).",
+    "id": "103769"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tìm tổng tất cả các nghiệm của phương trình $\\log_2(10 - 2^x) = 3 - x$.",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "1"
+    ],
+    "answer": "A",
+    "explanation": "Đặt $t = 2^x > 0$, phương trình trở thành $10 - t = \\frac{8}{t} \\Leftrightarrow t^2 - 10t + 8 = 0$.\nTheo định lý Vi-ét, $t_1 t_2 = 8 \\Rightarrow 2^{x_1+x_2} = 8 \\Rightarrow x_1 + x_2 = 3$.",
+    "id": "103770"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một hình thang vuông có đáy lớn tăng với tốc độ $3\\text{ cm/phút}$ và chiều cao giảm với tốc độ $2\\text{ cm/phút}$ (đáy nhỏ không đổi). Tại thời điểm đáy lớn $10\\text{ cm}$, đáy nhỏ $6\\text{ cm}$, chiều cao $8\\text{ cm}$, tốc độ thay đổi (độ lớn) của diện tích hình thang là:",
+    "options": [
+      "$6\\text{ cm}^2/\\text{phút}$",
+      "$13\\text{ cm}^2/\\text{phút}$",
+      "$4\\text{ cm}^2/\\text{phút}$",
+      "$8\\text{ cm}^2/\\text{phút}$"
+    ],
+    "answer": "C",
+    "explanation": "Diện tích $A = \\frac{1}{2}(B+b)h \\Rightarrow A' = \\frac{1}{2}(hB' + (B+b)h')$.\nThay số: $A' = \\frac{1}{2}(8\\cdot 3 + (10+6)(-2)) = -4\\text{ cm}^2/\\text{phút}$, tức giảm $4\\text{ cm}^2/\\text{phút}$.",
+    "id": "103771"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "images": [
+      "/diagrams/toan_de04_c20.svg"
+    ],
+    "question": "Hình chữ nhật như hình vẽ có một cạnh nằm trên trục $Oy$ dương, một cạnh nằm trên trục $Ox$ dương và đỉnh trên bên phải nằm trên đường cong $y = \\frac{1}{1+x^2}$. Kéo thả đáp án thích hợp: 1. Giá trị nào của $x$ để hình chữ nhật có diện tích lớn nhất? (1) ___ 2. Diện tích lớn nhất của hình chữ nhật là bao nhiêu? (2) ___",
+    "wordBank": [
+      "1",
+      "1/2",
+      "2/5",
+      "4/5",
+      "1/√2",
+      "2/√3"
+    ],
+    "answer": {
+      "1": "1",
+      "2": "1/2"
+    },
+    "explanation": "Diện tích $A(x) = \\frac{x}{1+x^2}$ có đạo hàm $A'(x) = \\frac{1-x^2}{(1+x^2)^2} = 0 \\Leftrightarrow x = 1$ (với $x>0$).\nKhi $x = 1$ thì diện tích lớn nhất đạt $A(1) = \\frac{1}{2}$.",
+    "id": "103772"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một nhà máy sản xuất $10{.}000$ tấn xi măng mỗi năm. Chi phí lưu trữ là $40{.}000\\text{ VND/tấn/năm}$, lượng lưu kho trung bình mỗi đợt là $\\frac{x}{2}$ (với $x$ là số tấn đặt mỗi lần). Mỗi lần đặt hàng có chi phí cố định $500{.}000\\text{ VND}$ cộng thêm $30{.}000\\text{ VND/tấn}$. Mỗi lần nhà máy nên đặt bao nhiêu tấn xi măng để tổng chi phí năm tối thiểu?",
+    "answer": "500",
+    "explanation": "Tổng chi phí $C(x) = 20000x + \\frac{5\\cdot 10^9}{x} + 3\\cdot 10^8$.\nGiải $C'(x) = 20000 - \\frac{5\\cdot 10^9}{x^2} = 0 \\Rightarrow x^2 = 250000 \\Rightarrow x = 500$ tấn.",
+    "id": "103773"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, mặt phẳng $(P): 3x + y - 4z - 12 = 0$ cắt trục $Ox$ tại $A$ và trục $Oz$ tại $B$. Chu vi tam giác $OAB$ bằng bao nhiêu?",
+    "options": [
+      "15",
+      "12",
+      "8",
+      "6"
+    ],
+    "answer": "B",
+    "explanation": "Giao điểm với $Ox$ là $A(4;0;0)$ và với $Oz$ là $B(0;0;-3)$, suy ra $OA=4, OB=3, AB=\\sqrt{4^2+3^2}=5$.\nChu vi tam giác $OAB$ là $4 + 3 + 5 = 12$.",
+    "id": "103774"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $4a$, hình chiếu vuông góc của $S$ lên $(ABCD)$ trùng với trung điểm $H$ của cạnh $AD$. Cạnh $SB$ hợp với đáy một góc $30^\\circ$. Tính thể tích $V$ của khối chóp $S.ABCD$.",
+    "options": [
+      "$\\frac{32\\sqrt{15}}{3}a^3$",
+      "$\\frac{32\\sqrt{15}}{9}a^3$",
+      "$\\frac{32\\sqrt{5}}{4}a^3$",
+      "$\\frac{32\\sqrt{15}}{6}a^3$"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $HB = \\sqrt{AH^2+AB^2} = \\sqrt{(2a)^2+(4a)^2} = 2a\\sqrt{5}$, suy ra $SH = HB\\tan 30^\\circ = \\frac{2a\\sqrt{15}}{3}$.\nThể tích $V = \\frac{1}{3}(4a)^2\\cdot \\frac{2a\\sqrt{15}}{3} = \\frac{32\\sqrt{15}}{9}a^3$.",
+    "id": "103775"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Giả sử các số $x + 4y$, $3x - 3y$, $3x + 2y$ lập thành một cấp số cộng, còn các số $(y+1)^2$, $xy+2$, $(x-2)^2$ lập thành một cấp số nhân. Tìm giá trị nguyên của $x$ và $y$.",
+    "options": [
+      "$x=12; y=2$",
+      "$x=18; y=3$",
+      "$x=24; y=4$",
+      "$x=6; y=1$"
+    ],
+    "answer": "D",
+    "explanation": "Từ cấp số cộng: $2(3x-3y) = (x+4y)+(3x+2y) \\Rightarrow x = 6y$.\nThay vào cấp số nhân: $(6y^2+2)^2 = (y+1)^2(6y-2)^2 \\Rightarrow 48y^3 - 32y^2 - 16y = 0$, với nghiệm nguyên dương $y=1, x=6$.",
+    "id": "103776"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Một nhà sản xuất hộp thực phẩm hình trụ có thể tích $500\\text{ cm}^3$ muốn diện tích bề mặt hộp nhỏ nhất. Kéo thả các giá trị tối ưu (làm tròn 2 chữ số thập phân): Bán kính (1) ___ cm, chiều cao (2) ___ cm, diện tích bề mặt nhỏ nhất (3) ___ $\\text{cm}^2$.",
+    "wordBank": [
+      "4.85",
+      "6.77",
+      "4.29",
+      "8.65",
+      "353.9",
+      "348.83"
+    ],
+    "answer": {
+      "1": "4.29",
+      "2": "8.65",
+      "3": "348.83"
+    },
+    "explanation": "Diện tích toàn phần $A(r) = 2\\pi r^2 + \\frac{1000}{r}$. Đặt $A'(r) = 4\\pi r - \\frac{1000}{r^2} = 0 \\Rightarrow r = \\sqrt[3]{\\frac{250}{\\pi}} \\approx 4{,}29\\text{ cm}$.\nKhi đó $h = 2r \\approx 8{,}65\\text{ cm}$ và $A_{\\min} \\approx 348{,}83\\text{ cm}^2$.",
+    "id": "103777"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hai số thực $a, b \\in [0;1]$ chọn ngẫu nhiên đều. Xét phương trình $4x^3 - 6ax^2 + b = 0$. Tính xác suất để phương trình có tối đa hai nghiệm thực (viết dưới dạng phân số tối giản a/b).",
+    "answer": "1/2",
+    "explanation": "Hàm $y = 4x^3-6ax^2+b$ có cực trị tại $x=0$ và $x=a$, phương trình có tối đa 2 nghiệm khi $y(0)y(a) \\ge 0 \\Leftrightarrow b(b-2a^3)\\ge 0 \\Leftrightarrow b \\ge 2a^3$.\nDiện tích miền thỏa mãn trong $[0;1]^2$ là $\\int_0^1 (1-2a^3)\\,da = 1 - \\frac{1}{2} = \\frac{1}{2}$.",
+    "id": "103778"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một cửa vòm (cửa Norman) gồm một hình chữ nhật chiều rộng $x$ (m), chiều cao $y$ (m) và một nửa hình tròn đường kính $x$ phía trên. Chu vi cửa sổ là $24\\text{ m}$. Diện tích chiếu sáng lớn nhất qua cửa là bao nhiêu $\\text{m}^2$ (làm tròn 2 chữ số thập phân)?",
+    "answer": "36.82",
+    "explanation": "Từ chu vi $x + 2y + \\frac{\\pi x}{2} = 24$, rút $y$ thế vào diện tích $A(x) = xy + \\frac{\\pi x^2}{8} = 12x - \\frac{x^2}{2} - \\frac{\\pi x^2}{8}$.\nGiải $A'(x) = 0 \\Rightarrow x = \\frac{48}{4+\\pi} \\approx 6{,}19\\text{ m}$, suy ra $A_{\\max} \\approx 36{,}82\\text{ m}^2$.",
+    "id": "103779"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$, cạnh bên $SA = 3a$ và vuông góc với mặt phẳng đáy. Tính $\\tan$ của góc tạo bởi hai mặt phẳng $(ABD)$ và $(SBC)$.",
+    "options": [
+      "3",
+      "$\\frac{1}{3}$",
+      "$\\frac{2\\sqrt{3}}{5}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": "A",
+    "explanation": "Góc giữa $(SBC)$ và $(ABCD)$ (tức $(ABD)$) chính là góc $\\widehat{SBA}$ vì $BC \\perp AB$ và $BC \\perp SA$.\nTrong tam giác vuông $SAB$, $\\tan\\widehat{SBA} = \\frac{SA}{AB} = \\frac{3a}{a} = 3$.",
+    "id": "103780"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho phương trình $kx^2 + 16\\pi^2 = 16\\pi^2\\cos x$. Tổng tất cả các giá trị nguyên của tham số $k$ để phương trình có nghiệm thuộc khoảng $\\left(0; \\frac{\\pi}{2}\\right)$ bằng:",
+    "options": [
+      "-1016",
+      "-1001",
+      "-1032",
+      "-1009"
+    ],
+    "answer": "B",
+    "explanation": "Cô lập $k = 16\\pi^2 \\frac{\\cos x - 1}{x^2}$ đồng biến trên $\\left(0;\\frac{\\pi}{2}\\right)$, nên có nghiệm khi $-8\\pi^2 < k < -64$.\nCác giá trị nguyên là $k \\in \\{-78, -77, \\dots, -65\\}$, có tổng bằng $\\frac{14(-78-65)}{2} = -1001$.",
+    "id": "103781"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Cho hai đường cong $y = \\frac{1}{(2x-1)^4}$ và $y = \\frac{1}{(2x-1)^5}$ trên miền $x \\in [1; \\infty)$. Kéo thả đáp án thích hợp: 1. Thể tích khối tròn xoay khi miền giới hạn giữa hai đường quay quanh trục $Ox$: (1) ___ 2. Thể tích khối tròn xoay khi miền này quay quanh trục $Oy$: (2) ___",
+    "wordBank": [
+      "π/60",
+      "π/25",
+      "π/63",
+      "π/6",
+      "π/4",
+      "π/2"
+    ],
+    "answer": {
+      "1": "π/63",
+      "2": "π/4"
+    },
+    "explanation": "Đặt $u = 2x-1 \\in [1;\\infty)$: $V_x = \\frac{\\pi}{2}\\int_1^\\infty (u^{-8}-u^{-10})\\,du = \\frac{\\pi}{2}\\left(\\frac{1}{7}-\\frac{1}{9}\\right) = \\frac{\\pi}{63}$.\nQuay quanh $Oy$: $V_y = 2\\pi\\int_1^\\infty x\\left(\\frac{1}{(2x-1)^4}-\\frac{1}{(2x-1)^5}\\right)dx = \\pi\\int_1^\\infty (u^{-3}-u^{-5})\\,du = \\frac{\\pi}{4}$.",
+    "id": "103782"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Một chiếc xe máy chuyển động thẳng với vận tốc $v(t) = t^3 - 5kt^2 + 10t + 3k - 7\\text{ (m/s)}$, trong đó $t$ là thời gian (giây) và $k$ là tham số thực. Xác định tính Đúng/Sai của các phát biểu sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Xe đang tăng tốc trong khoảng $(1;3)$ khi $k = 1$."
+      },
+      {
+        "id": "b",
+        "text": "Xe đạt vận tốc cực đại tại thời điểm $t = 2$ khi $k = 1$."
+      },
+      {
+        "id": "c",
+        "text": "Vận tốc lớn nhất của xe trong đoạn $[0;4]$ là $30\\text{ m/s}$ khi $k = 2$."
+      },
+      {
+        "id": "d",
+        "text": "Gia tốc của xe tại thời điểm $t = 2$ là $4\\text{ m/s}^2$ khi $k = 1$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai; d: Sai",
+    "explanation": "Gia tốc $a(t) = v'(t) = 3t^2 - 10kt + 10$. Khi $k=1$, $\\Delta = -20 < 0$ nên $a(t)>0$ mọi $t$ (a đúng, b sai), và $a(2) = 12 - 20 + 10 = 2\\text{ m/s}^2$ (d sai).\nKhi $k=2$, $v(0)=-1, v(4)=-57$ và cực đại trên $[0;4]$ chỉ đạt khoảng $2{,}01\\text{ m/s}$ (c sai).",
+    "id": "103783"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Chọn ngẫu nhiên hai số $a$ và $b$ khác nhau từ tập hợp $A = \\{2, 2^2, 2^3, \\dots, 2^{25}\\}$. Tính xác suất để $\\log_a b$ là số nguyên.",
+    "options": [
+      "$\\frac{1}{15}$",
+      "$\\frac{1}{20}$",
+      "$\\frac{31}{150}$",
+      "$\\frac{1}{25}$"
+    ],
+    "answer": "C",
+    "explanation": "Đặt $a=2^x, b=2^y$ ($x\\neq y \\in \\{1..25\\}$). Để $\\log_a b = \\frac{y}{x} \\in \\mathbb{Z}$ thì $y$ là bội khác $x$ của $x$, tổng cộng có $\\sum_{x=1}^{12}(\\lfloor 25/x\\rfloor - 1) = 62$ cặp.\nXác suất là $\\frac{62}{C_{25}^2} = \\frac{62}{300} = \\frac{31}{150}$.",
+    "id": "103784"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tìm tất cả các giá trị thực của tham số $m$ để phương trình $\\tan x + e^m \\cot x = 2025$ có nghiệm.",
+    "options": [
+      "$m \\ge 2\\ln(2025) - \\ln(2)$",
+      "$m \\ge \\ln(2025) - \\ln(4)$",
+      "$m \\le 2\\ln(2025) - \\ln(4)$",
+      "$m \\le 2\\ln(2025) - \\ln(2)$"
+    ],
+    "answer": "C",
+    "explanation": "Đặt $t = \\tan x \\neq 0$, phương trình thành $t^2 - 2025t + e^m = 0$.\nĐiều kiện có nghiệm thực là $\\Delta = 2025^2 - 4e^m \\ge 0 \\Leftrightarrow e^m \\le \\frac{2025^2}{4} \\Leftrightarrow m \\le 2\\ln(2025) - \\ln(4)$.",
+    "id": "103785"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một khu rừng sinh thái có hàm sinh sản $f(P) = -0{,}03P^3 + 1{,}8P^2 + 4P$ ($P$ là số nghìn cây, sức chứa tối đa 120 nghìn cây). Hàm khai thác bền vững là $H(P) = f(P) - P$. Tìm số lượng cây $P$ (nghìn cây, làm tròn 2 chữ số thập phân) để mức khai thác gỗ bền vững đạt tối đa.",
+    "answer": "40.83",
+    "explanation": "Ta có $H(P) = -0{,}03P^3 + 1{,}8P^2 + 3P \\Rightarrow H'(P) = -0{,}09P^2 + 3{,}6P + 3 = 0$.\nGiải phương trình bậc hai lấy nghiệm dương $P = \\frac{-3{,}6 - \\sqrt{14{,}04}}{-0{,}18} \\approx 40{,}83$ nghìn cây.",
+    "id": "103786"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một công ty sản xuất ô tô điện có sản lượng ban đầu là $1{,}000$ chiếc và tăng trưởng liên tục với tốc độ $20\\%$ mỗi năm theo mô hình $\\frac{dS}{dt} = 0{,}20 S(t)$. Sản lượng ô tô của công ty sau $6$ năm là bao nhiêu chiếc (làm tròn đến hàng đơn vị)?",
+    "answer": "3320",
+    "explanation": "Nghiệm của phương trình vi phân là $S(t) = 1000e^{0{,}20t}$.\nSau $6$ năm, $S(6) = 1000e^{1{,}2} \\approx 3320$ chiếc.",
+    "id": "103787"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hai số thực dương $m, n$ thỏa mãn $\\sqrt[3]{\\log m} + \\sqrt[6]{\\log n} + \\log m + \\log n$... Biết $\\sqrt[6]{\\log m} + \\sqrt{\\log n} + \\log\\sqrt[3]{m} + \\log\\sqrt[6]{n} = 258$ và bốn số $\\sqrt[6]{\\log m}, \\sqrt{\\log n}, \\log\\sqrt[3]{m}, \\log\\sqrt[6]{n}$ là các số nguyên dương. Giá trị của $mn$ bằng:",
+    "options": [
+      "$10^{784}$",
+      "$10^{788}$",
+      "$10^{765}$",
+      "$10^{800}$"
+    ],
+    "answer": "C",
+    "explanation": "Đặt $x = \\sqrt[6]{\\log m} \\in \\mathbb{Z}^+, y = \\sqrt{\\log n} \\in \\mathbb{Z}^+$, phương trình thành $x + y + \\frac{1}{3}x^6 + \\frac{1}{6}y^2 = 258$.\nThử được $x = 3, y = 6 \\Rightarrow \\log m = 729, \\log n = 36$, suy ra $mn = 10^{729+36} = 10^{765}$.",
+    "id": "103788"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trên mạng lưới $12\\times 12$, một người đi từ $(0;0)$ đến $(12;12)$ chỉ bằng bước sang phải hoặc lên trên, không được đi qua phía dưới đường chéo chính $y=x$ (tức số bước sang phải không vượt quá số bước lên trên). Có bao nhiêu đường đi thỏa mãn?",
+    "answer": "208012",
+    "explanation": "Số đường đi trên lưới $n\\times n$ không vượt quá đường chéo chính chính là số Catalan thứ $n$: $C_n = \\frac{1}{n+1}\\binom{2n}{n}$.\nVới $n=12$, $C_{12} = \\frac{1}{13}\\binom{24}{12} = 208012$.",
+    "id": "103789"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Giai_tich",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Xác định tính Đúng/Sai cho mỗi mệnh đề toán học sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$\\lim_{x\\to 0}\\frac{e^x-1}{x}=1 \\Rightarrow \\lim_{x\\to 0}\\frac{e^{2x}-1}{x}=2$."
+      },
+      {
+        "id": "b",
+        "text": "$\\int_0^1 (3x^2+2x)\\,dx = 1 \\Rightarrow \\int_0^2 (3x^2+2x)\\,dx = 8$."
+      },
+      {
+        "id": "c",
+        "text": "Với mọi số tự nhiên $n$, $2^n + 1$ luôn là một số nguyên tố."
+      },
+      {
+        "id": "d",
+        "text": "Tổng của ba số lẻ liên tiếp luôn chia hết cho $3$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai; d: Đúng",
+    "explanation": "Ta có $\\lim_{x\\to 0}\\frac{e^{2x}-1}{x} = 2$ (a đúng); $\\int_0^1 (3x^2+2x)dx = 2 \\neq 1$ và $\\int_0^2 (3x^2+2x)dx = 12$ (b sai).\nVới $n=5$, $2^5+1=33$ là hợp số (c sai); $a+(a+2)+(a+4) = 3(a+2) \\vdots 3$ (d đúng).",
+    "id": "103790"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Một bồn chứa nước ngầm gồm: phần thân trụ đứng đường kính $10\\text{ m}$, cao $8\\text{ m}$; phần đáy nón ngược bán kính $5\\text{ m}$, cao $3\\text{ m}$; phần đỉnh bán cầu bán kính $5\\text{ m}$; và một ống thép rỗng đường kính $1\\text{ m}$ xuyên dọc toàn bộ chiều cao $16\\text{ m}$ từ đỉnh bán cầu tới đáy nón. Kéo thả kết quả (làm tròn 2 chữ số thập phân): 1. Thể tích nước chứa được ($\\text{m}^3$): (1) ___ 2. Thể tích thép làm vỏ dày $0{,}1\\text{ m}$ ($\\text{m}^3$): (2) ___ 3. Thể tích ống rỗng ($\\text{m}^3$): (3) ___ 4. Khối lượng thép biết $\\rho=7850\\text{ kg/m}^3$ (tấn): (4) ___",
+    "wordBank": [
+      "12.57",
+      "806",
+      "956.09",
+      "612.28",
+      "44.3",
+      "347.75"
+    ],
+    "answer": {
+      "1": "956.09",
+      "2": "44.3",
+      "3": "12.57",
+      "4": "347.75"
+    },
+    "explanation": "$V_{\\text{ống}} = \\pi(0{,}5)^2\\cdot 16 = 4\\pi \\approx 12{,}57\\text{ m}^3$; $V_{\\text{nước}} = 200\\pi + 25\\pi + \\frac{250\\pi}{3} - 4\\pi \\approx 956{,}09\\text{ m}^3$.\nThể tích lớp thép dày $0{,}1\\text{ m}$ là $V_{\\text{thép}} \\approx 44{,}3\\text{ m}^3$, khối lượng $44{,}3\\times 7{,}85 \\approx 347{,}75$ tấn.",
+    "id": "103791"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_105",
+    "passage": "**SẢN XUẤT ĐIỆN GIÓ BẰNG DRONE**\n\n[1] Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\n\n[2] Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí. Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES) thu thập năng lượng gió ở độ cao lớn hơn turbine truyền thống bằng cách gắn drone vào trạm trên mặt đất. Khi drone bay lên cao từ trạm, gió mạnh giúp chạy máy phát để sản xuất điện. Nhóm nghiên cứu ở Đại học Bristol, đứng đầu là tiến sĩ Duc H. Nguyen, giảng viên khí động và điều khiển bay, nhận được kinh phí 477.300 từ Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh (EPSRC) để tìm hiểu sâu hơn về AWES.\n\n[3] Nhóm nghiên cứu cho biết công nghệ có thể làm lợi cho ngành năng lượng của Anh thông qua giảm lượng carbon, cung cấp tính linh hoạt cho cả hoạt động trên đất liền và ngoài khơi, cải thiện khả năng sản xuất điện ở khu vực hẻo lánh. Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\n\n[4] Để thu thập năng lượng gió, phương tiện bay không người lái nối với trạm trên mặt đất qua dây buộc sẽ bay cao khi gió mạnh, cung cấp năng lượng cho máy phát và sản xuất điện. Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc. Để sản xuất phần lớn điện, AWES phải bay theo mô hình phức tạp trong khi chịu lực khí động mạnh. Cách bố trí này dẫn tới một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.\n\n[5] Kinh phí từ EPSRC sẽ giúp Nguyen và cộng sự giải quyết khó khăn này. Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES. Theo nhóm nghiên cứu, hiện nay cộng đồng phát triển AWES chưa có phương pháp để kiểm nghiệm mô hình phức tạp một cách nhanh chóng. Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa. Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi, từ đó tạo ra thiết kế mới tối đa hóa sản xuất năng lượng trong khi giảm thiểu thời gian phát triển.",
+    "question": "Công nghệ “Hệ thống năng lượng gió trên không” có tên viết tắt là gì?",
+    "options": [
+      "EPSRC",
+      "AWRS",
+      "EWES",
+      "AWES"
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [2] nêu rõ: \"Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES)...\"",
+    "id": "103792"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_105",
+    "passage": "**SẢN XUẤT ĐIỆN GIÓ BẰNG DRONE**\n\n[1] Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\n\n[2] Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí. Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES) thu thập năng lượng gió ở độ cao lớn hơn turbine truyền thống bằng cách gắn drone vào trạm trên mặt đất. Khi drone bay lên cao từ trạm, gió mạnh giúp chạy máy phát để sản xuất điện. Nhóm nghiên cứu ở Đại học Bristol, đứng đầu là tiến sĩ Duc H. Nguyen, giảng viên khí động và điều khiển bay, nhận được kinh phí 477.300 từ Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh (EPSRC) để tìm hiểu sâu hơn về AWES.\n\n[3] Nhóm nghiên cứu cho biết công nghệ có thể làm lợi cho ngành năng lượng của Anh thông qua giảm lượng carbon, cung cấp tính linh hoạt cho cả hoạt động trên đất liền và ngoài khơi, cải thiện khả năng sản xuất điện ở khu vực hẻo lánh. Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\n\n[4] Để thu thập năng lượng gió, phương tiện bay không người lái nối với trạm trên mặt đất qua dây buộc sẽ bay cao khi gió mạnh, cung cấp năng lượng cho máy phát và sản xuất điện. Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc. Để sản xuất phần lớn điện, AWES phải bay theo mô hình phức tạp trong khi chịu lực khí động mạnh. Cách bố trí này dẫn tới một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.\n\n[5] Kinh phí từ EPSRC sẽ giúp Nguyen và cộng sự giải quyết khó khăn này. Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES. Theo nhóm nghiên cứu, hiện nay cộng đồng phát triển AWES chưa có phương pháp để kiểm nghiệm mô hình phức tạp một cách nhanh chóng. Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa. Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi, từ đó tạo ra thiết kế mới tối đa hóa sản xuất năng lượng trong khi giảm thiểu thời gian phát triển.",
+    "question": "Để tăng hiệu suất và tiến gần mục tiêu không thải khí, các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách nào?",
+    "options": [
+      "Sử dụng drone nối với trạm mặt đất.",
+      "Sử dụng drone đang bay.",
+      "Kết hợp sử dụng drone nối với trạm mặt đất và drone đang bay.",
+      "Sử dụng sức gió đẩy drone."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [2] viết: \"Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí.\"",
+    "id": "103793"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_105",
+    "passage": "**SẢN XUẤT ĐIỆN GIÓ BẰNG DRONE**\n\n[1] Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\n\n[2] Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí. Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES) thu thập năng lượng gió ở độ cao lớn hơn turbine truyền thống bằng cách gắn drone vào trạm trên mặt đất. Khi drone bay lên cao từ trạm, gió mạnh giúp chạy máy phát để sản xuất điện. Nhóm nghiên cứu ở Đại học Bristol, đứng đầu là tiến sĩ Duc H. Nguyen, giảng viên khí động và điều khiển bay, nhận được kinh phí 477.300 từ Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh (EPSRC) để tìm hiểu sâu hơn về AWES.\n\n[3] Nhóm nghiên cứu cho biết công nghệ có thể làm lợi cho ngành năng lượng của Anh thông qua giảm lượng carbon, cung cấp tính linh hoạt cho cả hoạt động trên đất liền và ngoài khơi, cải thiện khả năng sản xuất điện ở khu vực hẻo lánh. Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\n\n[4] Để thu thập năng lượng gió, phương tiện bay không người lái nối với trạm trên mặt đất qua dây buộc sẽ bay cao khi gió mạnh, cung cấp năng lượng cho máy phát và sản xuất điện. Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc. Để sản xuất phần lớn điện, AWES phải bay theo mô hình phức tạp trong khi chịu lực khí động mạnh. Cách bố trí này dẫn tới một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.\n\n[5] Kinh phí từ EPSRC sẽ giúp Nguyen và cộng sự giải quyết khó khăn này. Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES. Theo nhóm nghiên cứu, hiện nay cộng đồng phát triển AWES chưa có phương pháp để kiểm nghiệm mô hình phức tạp một cách nhanh chóng. Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa. Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi, từ đó tạo ra thiết kế mới tối đa hóa sản xuất năng lượng trong khi giảm thiểu thời gian phát triển.",
+    "question": "Nhận định “Cách bố trí drone ở phiên bản mà Kitemill phát triển đã dẫn đến một hệ thống tinh vi cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone rơi xuống.” là đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không đề cập",
+      "Chưa đủ thông tin"
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [4] nêu rõ cách bố trí ở phiên bản Kitemill dẫn tới hệ thống tinh vi cực nhạy, chỉ một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.",
+    "id": "103794"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_105",
+    "passage": "**SẢN XUẤT ĐIỆN GIÓ BẰNG DRONE**\n\n[1] Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\n\n[2] Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí. Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES) thu thập năng lượng gió ở độ cao lớn hơn turbine truyền thống bằng cách gắn drone vào trạm trên mặt đất. Khi drone bay lên cao từ trạm, gió mạnh giúp chạy máy phát để sản xuất điện. Nhóm nghiên cứu ở Đại học Bristol, đứng đầu là tiến sĩ Duc H. Nguyen, giảng viên khí động và điều khiển bay, nhận được kinh phí 477.300 từ Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh (EPSRC) để tìm hiểu sâu hơn về AWES.\n\n[3] Nhóm nghiên cứu cho biết công nghệ có thể làm lợi cho ngành năng lượng của Anh thông qua giảm lượng carbon, cung cấp tính linh hoạt cho cả hoạt động trên đất liền và ngoài khơi, cải thiện khả năng sản xuất điện ở khu vực hẻo lánh. Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\n\n[4] Để thu thập năng lượng gió, phương tiện bay không người lái nối với trạm trên mặt đất qua dây buộc sẽ bay cao khi gió mạnh, cung cấp năng lượng cho máy phát và sản xuất điện. Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc. Để sản xuất phần lớn điện, AWES phải bay theo mô hình phức tạp trong khi chịu lực khí động mạnh. Cách bố trí này dẫn tới một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.\n\n[5] Kinh phí từ EPSRC sẽ giúp Nguyen và cộng sự giải quyết khó khăn này. Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES. Theo nhóm nghiên cứu, hiện nay cộng đồng phát triển AWES chưa có phương pháp để kiểm nghiệm mô hình phức tạp một cách nhanh chóng. Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa. Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi, từ đó tạo ra thiết kế mới tối đa hóa sản xuất năng lượng trong khi giảm thiểu thời gian phát triển.",
+    "question": "Tiến sĩ Duc H. Nguyen dự đoán nghiên cứu sẽ giúp đạt được điều gì?",
+    "options": [
+      "Tăng độ hiệu quả của công nghệ.",
+      "Tăng độ an toàn của công nghệ.",
+      "Mở đường để thương mại hóa AWES.",
+      "Cả 3 đáp án trên."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [5] viết: \"Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES.\"",
+    "id": "103795"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_105",
+    "passage": "**SẢN XUẤT ĐIỆN GIÓ BẰNG DRONE**\n\n[1] Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\n\n[2] Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí. Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES) thu thập năng lượng gió ở độ cao lớn hơn turbine truyền thống bằng cách gắn drone vào trạm trên mặt đất. Khi drone bay lên cao từ trạm, gió mạnh giúp chạy máy phát để sản xuất điện. Nhóm nghiên cứu ở Đại học Bristol, đứng đầu là tiến sĩ Duc H. Nguyen, giảng viên khí động và điều khiển bay, nhận được kinh phí 477.300 từ Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh (EPSRC) để tìm hiểu sâu hơn về AWES.\n\n[3] Nhóm nghiên cứu cho biết công nghệ có thể làm lợi cho ngành năng lượng của Anh thông qua giảm lượng carbon, cung cấp tính linh hoạt cho cả hoạt động trên đất liền và ngoài khơi, cải thiện khả năng sản xuất điện ở khu vực hẻo lánh. Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\n\n[4] Để thu thập năng lượng gió, phương tiện bay không người lái nối với trạm trên mặt đất qua dây buộc sẽ bay cao khi gió mạnh, cung cấp năng lượng cho máy phát và sản xuất điện. Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc. Để sản xuất phần lớn điện, AWES phải bay theo mô hình phức tạp trong khi chịu lực khí động mạnh. Cách bố trí này dẫn tới một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.\n\n[5] Kinh phí từ EPSRC sẽ giúp Nguyen và cộng sự giải quyết khó khăn này. Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES. Theo nhóm nghiên cứu, hiện nay cộng đồng phát triển AWES chưa có phương pháp để kiểm nghiệm mô hình phức tạp một cách nhanh chóng. Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa. Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi, từ đó tạo ra thiết kế mới tối đa hóa sản xuất năng lượng trong khi giảm thiểu thời gian phát triển.",
+    "question": "Hoàn thành câu sau dựa vào đoạn [5]: Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh (1) ___ và kiểm tra độ tin cậy của (2) ___ với hệ thống điều khiển phức tạp trở nên khả thi.",
+    "wordBank": [
+      "nguyên mẫu",
+      "các mẫu AWES",
+      "turbine gió",
+      "trạm mặt đất"
+    ],
+    "answer": {
+      "1": "nguyên mẫu",
+      "2": "các mẫu AWES"
+    },
+    "explanation": "Đoạn [5] nêu nguyên văn: \"Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi\".",
+    "id": "103796"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_105",
+    "passage": "**SẢN XUẤT ĐIỆN GIÓ BẰNG DRONE**\n\n[1] Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\n\n[2] Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí. Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES) thu thập năng lượng gió ở độ cao lớn hơn turbine truyền thống bằng cách gắn drone vào trạm trên mặt đất. Khi drone bay lên cao từ trạm, gió mạnh giúp chạy máy phát để sản xuất điện. Nhóm nghiên cứu ở Đại học Bristol, đứng đầu là tiến sĩ Duc H. Nguyen, giảng viên khí động và điều khiển bay, nhận được kinh phí 477.300 từ Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh (EPSRC) để tìm hiểu sâu hơn về AWES.\n\n[3] Nhóm nghiên cứu cho biết công nghệ có thể làm lợi cho ngành năng lượng của Anh thông qua giảm lượng carbon, cung cấp tính linh hoạt cho cả hoạt động trên đất liền và ngoài khơi, cải thiện khả năng sản xuất điện ở khu vực hẻo lánh. Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\n\n[4] Để thu thập năng lượng gió, phương tiện bay không người lái nối với trạm trên mặt đất qua dây buộc sẽ bay cao khi gió mạnh, cung cấp năng lượng cho máy phát và sản xuất điện. Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc. Để sản xuất phần lớn điện, AWES phải bay theo mô hình phức tạp trong khi chịu lực khí động mạnh. Cách bố trí này dẫn tới một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.\n\n[5] Kinh phí từ EPSRC sẽ giúp Nguyen và cộng sự giải quyết khó khăn này. Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES. Theo nhóm nghiên cứu, hiện nay cộng đồng phát triển AWES chưa có phương pháp để kiểm nghiệm mô hình phức tạp một cách nhanh chóng. Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa. Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi, từ đó tạo ra thiết kế mới tối đa hóa sản xuất năng lượng trong khi giảm thiểu thời gian phát triển.",
+    "question": "Khoảng trống hiện tại của cộng đồng phát triển AWES dẫn đến hệ quả nào?",
+    "options": [
+      "Ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ.",
+      "Khiến dự án bị hủy bỏ sớm.",
+      "Cản trở thương mại hóa.",
+      "Cả 3 đáp án trên."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [5] nêu rõ: \"Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa.\"",
+    "id": "103797"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_105",
+    "passage": "**SẢN XUẤT ĐIỆN GIÓ BẰNG DRONE**\n\n[1] Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\n\n[2] Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí. Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES) thu thập năng lượng gió ở độ cao lớn hơn turbine truyền thống bằng cách gắn drone vào trạm trên mặt đất. Khi drone bay lên cao từ trạm, gió mạnh giúp chạy máy phát để sản xuất điện. Nhóm nghiên cứu ở Đại học Bristol, đứng đầu là tiến sĩ Duc H. Nguyen, giảng viên khí động và điều khiển bay, nhận được kinh phí 477.300 từ Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh (EPSRC) để tìm hiểu sâu hơn về AWES.\n\n[3] Nhóm nghiên cứu cho biết công nghệ có thể làm lợi cho ngành năng lượng của Anh thông qua giảm lượng carbon, cung cấp tính linh hoạt cho cả hoạt động trên đất liền và ngoài khơi, cải thiện khả năng sản xuất điện ở khu vực hẻo lánh. Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\n\n[4] Để thu thập năng lượng gió, phương tiện bay không người lái nối với trạm trên mặt đất qua dây buộc sẽ bay cao khi gió mạnh, cung cấp năng lượng cho máy phát và sản xuất điện. Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc. Để sản xuất phần lớn điện, AWES phải bay theo mô hình phức tạp trong khi chịu lực khí động mạnh. Cách bố trí này dẫn tới một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.\n\n[5] Kinh phí từ EPSRC sẽ giúp Nguyen và cộng sự giải quyết khó khăn này. Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES. Theo nhóm nghiên cứu, hiện nay cộng đồng phát triển AWES chưa có phương pháp để kiểm nghiệm mô hình phức tạp một cách nhanh chóng. Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa. Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi, từ đó tạo ra thiết kế mới tối đa hóa sản xuất năng lượng trong khi giảm thiểu thời gian phát triển.",
+    "question": "Theo nhóm nghiên cứu, những ý nào sau đây là lợi ích của công nghệ AWES? (1) Làm lợi cho ngành năng lượng Anh qua giảm carbon; (2) Linh hoạt trên đất liền và ngoài khơi; (3) Cải thiện ô nhiễm tiếng ồn; (4) Cải thiện sản xuất điện ở khu vực hẻo lánh; (5) Tạo hệ thống điều khiển cực nhạy.",
+    "options": [
+      "(1), (2), (3)",
+      "(1), (2), (4)",
+      "(1), (2), (5)",
+      "(3), (4), (5)"
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [3] nêu ba lợi ích: giảm lượng carbon cho ngành năng lượng Anh, linh hoạt cả trên đất liền và ngoài khơi, và cải thiện sản xuất điện ở khu vực hẻo lánh.",
+    "id": "103798"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_105",
+    "passage": "**SẢN XUẤT ĐIỆN GIÓ BẰNG DRONE**\n\n[1] Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\n\n[2] Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí. Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES) thu thập năng lượng gió ở độ cao lớn hơn turbine truyền thống bằng cách gắn drone vào trạm trên mặt đất. Khi drone bay lên cao từ trạm, gió mạnh giúp chạy máy phát để sản xuất điện. Nhóm nghiên cứu ở Đại học Bristol, đứng đầu là tiến sĩ Duc H. Nguyen, giảng viên khí động và điều khiển bay, nhận được kinh phí 477.300 từ Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh (EPSRC) để tìm hiểu sâu hơn về AWES.\n\n[3] Nhóm nghiên cứu cho biết công nghệ có thể làm lợi cho ngành năng lượng của Anh thông qua giảm lượng carbon, cung cấp tính linh hoạt cho cả hoạt động trên đất liền và ngoài khơi, cải thiện khả năng sản xuất điện ở khu vực hẻo lánh. Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\n\n[4] Để thu thập năng lượng gió, phương tiện bay không người lái nối với trạm trên mặt đất qua dây buộc sẽ bay cao khi gió mạnh, cung cấp năng lượng cho máy phát và sản xuất điện. Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc. Để sản xuất phần lớn điện, AWES phải bay theo mô hình phức tạp trong khi chịu lực khí động mạnh. Cách bố trí này dẫn tới một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.\n\n[5] Kinh phí từ EPSRC sẽ giúp Nguyen và cộng sự giải quyết khó khăn này. Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES. Theo nhóm nghiên cứu, hiện nay cộng đồng phát triển AWES chưa có phương pháp để kiểm nghiệm mô hình phức tạp một cách nhanh chóng. Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa. Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi, từ đó tạo ra thiết kế mới tối đa hóa sản xuất năng lượng trong khi giảm thiểu thời gian phát triển.",
+    "question": "Hệ thống AWES thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng cách nào?",
+    "options": [
+      "Drone bay vòng tròn theo hướng gió thổi, đồng thời tạo lực nâng nhờ kéo dây buộc.",
+      "Một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy.",
+      "Drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.",
+      "Cả 3 đáp án trên."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [1] nêu rõ: \"Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\"",
+    "id": "103799"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_105",
+    "passage": "**SẢN XUẤT ĐIỆN GIÓ BẰNG DRONE**\n\n[1] Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\n\n[2] Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí. Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES) thu thập năng lượng gió ở độ cao lớn hơn turbine truyền thống bằng cách gắn drone vào trạm trên mặt đất. Khi drone bay lên cao từ trạm, gió mạnh giúp chạy máy phát để sản xuất điện. Nhóm nghiên cứu ở Đại học Bristol, đứng đầu là tiến sĩ Duc H. Nguyen, giảng viên khí động và điều khiển bay, nhận được kinh phí 477.300 từ Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh (EPSRC) để tìm hiểu sâu hơn về AWES.\n\n[3] Nhóm nghiên cứu cho biết công nghệ có thể làm lợi cho ngành năng lượng của Anh thông qua giảm lượng carbon, cung cấp tính linh hoạt cho cả hoạt động trên đất liền và ngoài khơi, cải thiện khả năng sản xuất điện ở khu vực hẻo lánh. Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\n\n[4] Để thu thập năng lượng gió, phương tiện bay không người lái nối với trạm trên mặt đất qua dây buộc sẽ bay cao khi gió mạnh, cung cấp năng lượng cho máy phát và sản xuất điện. Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc. Để sản xuất phần lớn điện, AWES phải bay theo mô hình phức tạp trong khi chịu lực khí động mạnh. Cách bố trí này dẫn tới một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.\n\n[5] Kinh phí từ EPSRC sẽ giúp Nguyen và cộng sự giải quyết khó khăn này. Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES. Theo nhóm nghiên cứu, hiện nay cộng đồng phát triển AWES chưa có phương pháp để kiểm nghiệm mô hình phức tạp một cách nhanh chóng. Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa. Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi, từ đó tạo ra thiết kế mới tối đa hóa sản xuất năng lượng trong khi giảm thiểu thời gian phát triển.",
+    "question": "Ở phiên bản mà Kitemill phát triển, drone được bố trí bay như thế nào?",
+    "options": [
+      "Theo hướng từ Đông sang Tây.",
+      "Bay tự do trong không trung.",
+      "Bay song song từ hướng Tây sang Đông.",
+      "Bay vòng tròn theo hướng gió thổi."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [4] viết: \"Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc.\"",
+    "id": "103800"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_105",
+    "passage": "**SẢN XUẤT ĐIỆN GIÓ BẰNG DRONE**\n\n[1] Hệ thống AWES sẽ thu thập năng lượng gió ở độ cao lớn hơn turbine thông thường bằng drone nối với trạm mặt đất, mượn sức gió đẩy drone để chạy máy phát điện.\n\n[2] Các nhà nghiên cứu Anh dự định nâng cấp thu thập năng lượng gió bằng cách sử dụng drone đang bay, giúp tăng hiệu suất và tiến gần tới mục tiêu không thải khí. Công nghệ mang tên Hệ thống năng lượng gió trên không (AWES) thu thập năng lượng gió ở độ cao lớn hơn turbine truyền thống bằng cách gắn drone vào trạm trên mặt đất. Khi drone bay lên cao từ trạm, gió mạnh giúp chạy máy phát để sản xuất điện. Nhóm nghiên cứu ở Đại học Bristol, đứng đầu là tiến sĩ Duc H. Nguyen, giảng viên khí động và điều khiển bay, nhận được kinh phí 477.300 từ Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh (EPSRC) để tìm hiểu sâu hơn về AWES.\n\n[3] Nhóm nghiên cứu cho biết công nghệ có thể làm lợi cho ngành năng lượng của Anh thông qua giảm lượng carbon, cung cấp tính linh hoạt cho cả hoạt động trên đất liền và ngoài khơi, cải thiện khả năng sản xuất điện ở khu vực hẻo lánh. Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\n\n[4] Để thu thập năng lượng gió, phương tiện bay không người lái nối với trạm trên mặt đất qua dây buộc sẽ bay cao khi gió mạnh, cung cấp năng lượng cho máy phát và sản xuất điện. Ở phiên bản mà Kitemill phát triển, drone bay vòng tròn theo hướng gió thổi, đồng thời tạo ra lực nâng nhờ kéo dây buộc. Để sản xuất phần lớn điện, AWES phải bay theo mô hình phức tạp trong khi chịu lực khí động mạnh. Cách bố trí này dẫn tới một hệ thống tinh vi với những đặc điểm điều khiển cực nhạy, ngay cả một sai lầm nhỏ cũng có thể khiến drone đâm xuống đất.\n\n[5] Kinh phí từ EPSRC sẽ giúp Nguyen và cộng sự giải quyết khó khăn này. Ông dự đoán nghiên cứu sẽ giúp tăng độ hiệu quả và an toàn của công nghệ, mở đường để thương mại hóa AWES. Theo nhóm nghiên cứu, hiện nay cộng đồng phát triển AWES chưa có phương pháp để kiểm nghiệm mô hình phức tạp một cách nhanh chóng. Khoảng trống này ngăn nhiều nguyên mẫu đi vào hoạt động đầy đủ, khiến dự án bị hủy bỏ sớm và cản trở thương mại hóa. Dự án mới do Nguyen chỉ đạo sẽ giúp chế tạo nhanh nguyên mẫu và kiểm tra độ tin cậy của các mẫu AWES với hệ thống điều khiển phức tạp trở nên khả thi, từ đó tạo ra thiết kế mới tối đa hóa sản xuất năng lượng trong khi giảm thiểu thời gian phát triển.",
+    "question": "Cùng với kinh phí từ EPSRC, dự án của tiến sĩ Duc H. Nguyen còn có sự tham gia của đơn vị nào?",
+    "options": [
+      "Công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.",
+      "Nhóm nghiên cứu ở Đại học Bristol và EPSRC.",
+      "Hội đồng nghiên cứu khoa học vật lý và kỹ thuật Anh.",
+      "Cả 3 đáp án trên."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [3] nêu: \"Cùng với kinh phí từ EPSRC, dự án cũng có sự tham gia của công ty khởi nghiệp năng lượng sạch Na Uy Kitemill và Đại học Carlos III ở Madrid.\"",
+    "id": "103801"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_106",
+    "passage": "**HỒN TRƯƠNG BA, DA HÀNG THỊT** (Trích đoạn – Lưu Quang Vũ)\n\n[1] Hồn Trương Ba: (ngồi ôm đầu một hồi lâu rồi đứng vụt dậy) Không! Không! Tôi không muốn sống như thế này mãi! (nhìn chân tay, thân thể) Tôi chán cái chỗ ở không phải của tôi này lắm rồi, chán lắm rồi! Cái thân thể kềnh càng thô lỗ này, ta bắt đầu sợ mi, ta chỉ muốn rời xa mi tức khắc! Nếu cái hồn của ta có hình thù riêng nhỉ, để nó được tách ra khỏi cái xác này, dù chỉ một lát! Xác hàng thịt: Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu, dù tôi chỉ là thân xác...\n\n[2] Hồn Trương Ba: Bà! (sau một hồi lâu) Sao lại đến nông nỗi này? Vợ Trương Ba: Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... (khóc) ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa, ông biết không: Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt. Hồn Trương Ba: Thật sao? Không được! Vợ Trương Ba: Ông bảo không được nhưng tôi biết rồi sự thể sẽ cứ dẫn đến như vậy, ông sẽ đành ưng chịu như vậy... Thôi tuỳ ông, tôi chỉ muốn ông được thảnh thơi sung sướng... Tôi không còn giúp gì ông được, tốt nhất là... là... không có tôi nữa, cũng như không có khu vườn nữa! (bỏ ra)\n\n[3] Hồn Trương Ba: Dù sao... Cháu... Sáng nào ông cũng ra cuốc xới chăm chút cây cối ngoài vườn, cháu không thấy sao: Chỉ có ông nội cháu mới biết quý cây như thế... Cái Gái: Quý cây! Hừ, tôi phải rình lúc này, cả nhà đi vắng hết để đến nói với ông: Từ nay ông không được động vào cây cối trong vườn ông tôi nữa! Ông mà quý cây à? Sáng qua, tôi để ý lúc ông chiết cây cam, bàn tay giết lợn của ông làm gãy tiệt cái chồi non, chân ông to bè như cái xẻng, giẫm lên nát cả cây sâm quý mới ươm! Ông nội đời nào thô lỗ phũ phàng như vậy! Cái Gái: Còn cái diều của cu Tị nữa, chiều hôm kia nó mang diều sang đây chơi, ông cầm lấy đòi chữa cho nó, thế là ông làm gãy cả nan, rách cả giấy, hỏng mất cái diều đẹp mà cu Tị rất quý! Lúc nãy, trong cơn sốt mê man, cu Tị cứ khóc bắt đền cái diều, nó tiếc...\n\n[4] Chị con dâu: (gọi theo con) Gái, quay lại đây, Gái! (nhìn thấy Hồn Trương Ba đang run rẩy, liền đi tới bên cạnh) Thầy, thầy đừng giận con trẻ... Nó rất yêu thương ông nội. Đêm nào nó cũng khóc thương ông... Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn... Chỉ tại nó nghĩ thầy không phải là ông nội của nó, con dỗ dành thế nào nó cũng không nghe... (rưng rưng) Khổ thân thầy... Hồn Trương Ba: Đến lúc này, cả nhà chỉ còn mình con vẫn thương thầy như xưa. Chị con dâu: Hơn xưa nữa, thưa thầy. Hơn cả hôm thầy mới từ nhà người hàng thịt trở về. Bởi con biết giờ thầy khổ hơn xưa nhiều lắm... (khẽ) Mà u con cũng khổ hơn nhiều lắm. U đã định bỏ đi đâu thật xa, cho thầy được thảnh thơi. Nhà ta như sắp tan hoang ra cả... Chị con dâu: Thầy bảo con: Cái bên ngoài là không đáng kể, chỉ có cái bên trong, nhưng thầy ơi, con sợ lắm, bởi con cảm thấy, đau đớn thấy... mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa... Con càng thương thầy, nhưng thầy ơi, làm sao, làm sao giữ được thầy ở lại, hiền hậu, vui vẻ, tốt lành như thầy của chúng con xưa kia?\n\n[5] Hồn Trương Ba: (sau một lát) Ông Đế Thích ạ, tôi không thể tiếp tục mang thân anh hàng thịt được nữa, không thể được! Đế Thích: Sao thế? Có gì không ổn đâu! Hồn Trương Ba: Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn. Đế Thích: Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong. Mà cả Ngọc Hoàng nữa, chính người lắm khi cũng phải khuôn ép mình cho xứng với danh vị Ngọc Hoàng. Dưới đất, trên trời đều thế cả, nữa là ông. Ông đã bị gạch tên khỏi sổ Nam Tào. Thân thể thật của ông đã tan rữa trong bùn đất, còn chút hình thù gì của ông đâu!",
+    "question": "Nội dung chính của lời thoại đầu tiên của Hồn Trương Ba trong đoạn [1] thể hiện điều gì?",
+    "options": [
+      "Tâm trạng chán ngán của hồn Trương Ba.",
+      "Sự sợ hãi của hồn Trương Ba trước cái thân xác mà ông đang vay mượn.",
+      "Cả A và B đều đúng.",
+      "Cả A và B đều sai."
+    ],
+    "answer": "C",
+    "explanation": "Hồn Trương Ba vừa thể hiện sự chán ngán (\"Tôi chán cái chỗ ở không phải của tôi này lắm rồi\") vừa sợ hãi thân xác thô lỗ (\"ta bắt đầu sợ mi\").",
+    "id": "103802"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_106",
+    "passage": "**HỒN TRƯƠNG BA, DA HÀNG THỊT** (Trích đoạn – Lưu Quang Vũ)\n\n[1] Hồn Trương Ba: (ngồi ôm đầu một hồi lâu rồi đứng vụt dậy) Không! Không! Tôi không muốn sống như thế này mãi! (nhìn chân tay, thân thể) Tôi chán cái chỗ ở không phải của tôi này lắm rồi, chán lắm rồi! Cái thân thể kềnh càng thô lỗ này, ta bắt đầu sợ mi, ta chỉ muốn rời xa mi tức khắc! Nếu cái hồn của ta có hình thù riêng nhỉ, để nó được tách ra khỏi cái xác này, dù chỉ một lát! Xác hàng thịt: Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu, dù tôi chỉ là thân xác...\n\n[2] Hồn Trương Ba: Bà! (sau một hồi lâu) Sao lại đến nông nỗi này? Vợ Trương Ba: Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... (khóc) ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa, ông biết không: Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt. Hồn Trương Ba: Thật sao? Không được! Vợ Trương Ba: Ông bảo không được nhưng tôi biết rồi sự thể sẽ cứ dẫn đến như vậy, ông sẽ đành ưng chịu như vậy... Thôi tuỳ ông, tôi chỉ muốn ông được thảnh thơi sung sướng... Tôi không còn giúp gì ông được, tốt nhất là... là... không có tôi nữa, cũng như không có khu vườn nữa! (bỏ ra)\n\n[3] Hồn Trương Ba: Dù sao... Cháu... Sáng nào ông cũng ra cuốc xới chăm chút cây cối ngoài vườn, cháu không thấy sao: Chỉ có ông nội cháu mới biết quý cây như thế... Cái Gái: Quý cây! Hừ, tôi phải rình lúc này, cả nhà đi vắng hết để đến nói với ông: Từ nay ông không được động vào cây cối trong vườn ông tôi nữa! Ông mà quý cây à? Sáng qua, tôi để ý lúc ông chiết cây cam, bàn tay giết lợn của ông làm gãy tiệt cái chồi non, chân ông to bè như cái xẻng, giẫm lên nát cả cây sâm quý mới ươm! Ông nội đời nào thô lỗ phũ phàng như vậy! Cái Gái: Còn cái diều của cu Tị nữa, chiều hôm kia nó mang diều sang đây chơi, ông cầm lấy đòi chữa cho nó, thế là ông làm gãy cả nan, rách cả giấy, hỏng mất cái diều đẹp mà cu Tị rất quý! Lúc nãy, trong cơn sốt mê man, cu Tị cứ khóc bắt đền cái diều, nó tiếc...\n\n[4] Chị con dâu: (gọi theo con) Gái, quay lại đây, Gái! (nhìn thấy Hồn Trương Ba đang run rẩy, liền đi tới bên cạnh) Thầy, thầy đừng giận con trẻ... Nó rất yêu thương ông nội. Đêm nào nó cũng khóc thương ông... Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn... Chỉ tại nó nghĩ thầy không phải là ông nội của nó, con dỗ dành thế nào nó cũng không nghe... (rưng rưng) Khổ thân thầy... Hồn Trương Ba: Đến lúc này, cả nhà chỉ còn mình con vẫn thương thầy như xưa. Chị con dâu: Hơn xưa nữa, thưa thầy. Hơn cả hôm thầy mới từ nhà người hàng thịt trở về. Bởi con biết giờ thầy khổ hơn xưa nhiều lắm... (khẽ) Mà u con cũng khổ hơn nhiều lắm. U đã định bỏ đi đâu thật xa, cho thầy được thảnh thơi. Nhà ta như sắp tan hoang ra cả... Chị con dâu: Thầy bảo con: Cái bên ngoài là không đáng kể, chỉ có cái bên trong, nhưng thầy ơi, con sợ lắm, bởi con cảm thấy, đau đớn thấy... mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa... Con càng thương thầy, nhưng thầy ơi, làm sao, làm sao giữ được thầy ở lại, hiền hậu, vui vẻ, tốt lành như thầy của chúng con xưa kia?\n\n[5] Hồn Trương Ba: (sau một lát) Ông Đế Thích ạ, tôi không thể tiếp tục mang thân anh hàng thịt được nữa, không thể được! Đế Thích: Sao thế? Có gì không ổn đâu! Hồn Trương Ba: Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn. Đế Thích: Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong. Mà cả Ngọc Hoàng nữa, chính người lắm khi cũng phải khuôn ép mình cho xứng với danh vị Ngọc Hoàng. Dưới đất, trên trời đều thế cả, nữa là ông. Ông đã bị gạch tên khỏi sổ Nam Tào. Thân thể thật của ông đã tan rữa trong bùn đất, còn chút hình thù gì của ông đâu!",
+    "question": "Khi đối thoại với hồn Trương Ba, xác hàng thịt cho rằng hồn Trương Ba không thể tách ra khỏi thân xác của ông. Nhận định này đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không đề cập",
+      "Chưa đủ cơ sở"
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [1] có lời xác hàng thịt: \"Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu...\"",
+    "id": "103803"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_106",
+    "passage": "**HỒN TRƯƠNG BA, DA HÀNG THỊT** (Trích đoạn – Lưu Quang Vũ)\n\n[1] Hồn Trương Ba: (ngồi ôm đầu một hồi lâu rồi đứng vụt dậy) Không! Không! Tôi không muốn sống như thế này mãi! (nhìn chân tay, thân thể) Tôi chán cái chỗ ở không phải của tôi này lắm rồi, chán lắm rồi! Cái thân thể kềnh càng thô lỗ này, ta bắt đầu sợ mi, ta chỉ muốn rời xa mi tức khắc! Nếu cái hồn của ta có hình thù riêng nhỉ, để nó được tách ra khỏi cái xác này, dù chỉ một lát! Xác hàng thịt: Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu, dù tôi chỉ là thân xác...\n\n[2] Hồn Trương Ba: Bà! (sau một hồi lâu) Sao lại đến nông nỗi này? Vợ Trương Ba: Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... (khóc) ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa, ông biết không: Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt. Hồn Trương Ba: Thật sao? Không được! Vợ Trương Ba: Ông bảo không được nhưng tôi biết rồi sự thể sẽ cứ dẫn đến như vậy, ông sẽ đành ưng chịu như vậy... Thôi tuỳ ông, tôi chỉ muốn ông được thảnh thơi sung sướng... Tôi không còn giúp gì ông được, tốt nhất là... là... không có tôi nữa, cũng như không có khu vườn nữa! (bỏ ra)\n\n[3] Hồn Trương Ba: Dù sao... Cháu... Sáng nào ông cũng ra cuốc xới chăm chút cây cối ngoài vườn, cháu không thấy sao: Chỉ có ông nội cháu mới biết quý cây như thế... Cái Gái: Quý cây! Hừ, tôi phải rình lúc này, cả nhà đi vắng hết để đến nói với ông: Từ nay ông không được động vào cây cối trong vườn ông tôi nữa! Ông mà quý cây à? Sáng qua, tôi để ý lúc ông chiết cây cam, bàn tay giết lợn của ông làm gãy tiệt cái chồi non, chân ông to bè như cái xẻng, giẫm lên nát cả cây sâm quý mới ươm! Ông nội đời nào thô lỗ phũ phàng như vậy! Cái Gái: Còn cái diều của cu Tị nữa, chiều hôm kia nó mang diều sang đây chơi, ông cầm lấy đòi chữa cho nó, thế là ông làm gãy cả nan, rách cả giấy, hỏng mất cái diều đẹp mà cu Tị rất quý! Lúc nãy, trong cơn sốt mê man, cu Tị cứ khóc bắt đền cái diều, nó tiếc...\n\n[4] Chị con dâu: (gọi theo con) Gái, quay lại đây, Gái! (nhìn thấy Hồn Trương Ba đang run rẩy, liền đi tới bên cạnh) Thầy, thầy đừng giận con trẻ... Nó rất yêu thương ông nội. Đêm nào nó cũng khóc thương ông... Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn... Chỉ tại nó nghĩ thầy không phải là ông nội của nó, con dỗ dành thế nào nó cũng không nghe... (rưng rưng) Khổ thân thầy... Hồn Trương Ba: Đến lúc này, cả nhà chỉ còn mình con vẫn thương thầy như xưa. Chị con dâu: Hơn xưa nữa, thưa thầy. Hơn cả hôm thầy mới từ nhà người hàng thịt trở về. Bởi con biết giờ thầy khổ hơn xưa nhiều lắm... (khẽ) Mà u con cũng khổ hơn nhiều lắm. U đã định bỏ đi đâu thật xa, cho thầy được thảnh thơi. Nhà ta như sắp tan hoang ra cả... Chị con dâu: Thầy bảo con: Cái bên ngoài là không đáng kể, chỉ có cái bên trong, nhưng thầy ơi, con sợ lắm, bởi con cảm thấy, đau đớn thấy... mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa... Con càng thương thầy, nhưng thầy ơi, làm sao, làm sao giữ được thầy ở lại, hiền hậu, vui vẻ, tốt lành như thầy của chúng con xưa kia?\n\n[5] Hồn Trương Ba: (sau một lát) Ông Đế Thích ạ, tôi không thể tiếp tục mang thân anh hàng thịt được nữa, không thể được! Đế Thích: Sao thế? Có gì không ổn đâu! Hồn Trương Ba: Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn. Đế Thích: Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong. Mà cả Ngọc Hoàng nữa, chính người lắm khi cũng phải khuôn ép mình cho xứng với danh vị Ngọc Hoàng. Dưới đất, trên trời đều thế cả, nữa là ông. Ông đã bị gạch tên khỏi sổ Nam Tào. Thân thể thật của ông đã tan rữa trong bùn đất, còn chút hình thù gì của ông đâu!",
+    "question": "Trong mắt người vợ ở đoạn [2], Trương Ba được miêu tả như thế nào?",
+    "options": [
+      "Trương Ba vốn là người hết lòng thương yêu vợ con.",
+      "Không còn là ông Trương Ba làm vườn ngày xưa nữa.",
+      "Trương Ba được thảnh thơi, sung sướng, không có khu vườn nữa.",
+      "Cả A và B."
+    ],
+    "answer": "D",
+    "explanation": "Trong đoạn [2], vợ Trương Ba nói: \"Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa\".",
+    "id": "103804"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_106",
+    "passage": "**HỒN TRƯƠNG BA, DA HÀNG THỊT** (Trích đoạn – Lưu Quang Vũ)\n\n[1] Hồn Trương Ba: (ngồi ôm đầu một hồi lâu rồi đứng vụt dậy) Không! Không! Tôi không muốn sống như thế này mãi! (nhìn chân tay, thân thể) Tôi chán cái chỗ ở không phải của tôi này lắm rồi, chán lắm rồi! Cái thân thể kềnh càng thô lỗ này, ta bắt đầu sợ mi, ta chỉ muốn rời xa mi tức khắc! Nếu cái hồn của ta có hình thù riêng nhỉ, để nó được tách ra khỏi cái xác này, dù chỉ một lát! Xác hàng thịt: Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu, dù tôi chỉ là thân xác...\n\n[2] Hồn Trương Ba: Bà! (sau một hồi lâu) Sao lại đến nông nỗi này? Vợ Trương Ba: Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... (khóc) ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa, ông biết không: Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt. Hồn Trương Ba: Thật sao? Không được! Vợ Trương Ba: Ông bảo không được nhưng tôi biết rồi sự thể sẽ cứ dẫn đến như vậy, ông sẽ đành ưng chịu như vậy... Thôi tuỳ ông, tôi chỉ muốn ông được thảnh thơi sung sướng... Tôi không còn giúp gì ông được, tốt nhất là... là... không có tôi nữa, cũng như không có khu vườn nữa! (bỏ ra)\n\n[3] Hồn Trương Ba: Dù sao... Cháu... Sáng nào ông cũng ra cuốc xới chăm chút cây cối ngoài vườn, cháu không thấy sao: Chỉ có ông nội cháu mới biết quý cây như thế... Cái Gái: Quý cây! Hừ, tôi phải rình lúc này, cả nhà đi vắng hết để đến nói với ông: Từ nay ông không được động vào cây cối trong vườn ông tôi nữa! Ông mà quý cây à? Sáng qua, tôi để ý lúc ông chiết cây cam, bàn tay giết lợn của ông làm gãy tiệt cái chồi non, chân ông to bè như cái xẻng, giẫm lên nát cả cây sâm quý mới ươm! Ông nội đời nào thô lỗ phũ phàng như vậy! Cái Gái: Còn cái diều của cu Tị nữa, chiều hôm kia nó mang diều sang đây chơi, ông cầm lấy đòi chữa cho nó, thế là ông làm gãy cả nan, rách cả giấy, hỏng mất cái diều đẹp mà cu Tị rất quý! Lúc nãy, trong cơn sốt mê man, cu Tị cứ khóc bắt đền cái diều, nó tiếc...\n\n[4] Chị con dâu: (gọi theo con) Gái, quay lại đây, Gái! (nhìn thấy Hồn Trương Ba đang run rẩy, liền đi tới bên cạnh) Thầy, thầy đừng giận con trẻ... Nó rất yêu thương ông nội. Đêm nào nó cũng khóc thương ông... Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn... Chỉ tại nó nghĩ thầy không phải là ông nội của nó, con dỗ dành thế nào nó cũng không nghe... (rưng rưng) Khổ thân thầy... Hồn Trương Ba: Đến lúc này, cả nhà chỉ còn mình con vẫn thương thầy như xưa. Chị con dâu: Hơn xưa nữa, thưa thầy. Hơn cả hôm thầy mới từ nhà người hàng thịt trở về. Bởi con biết giờ thầy khổ hơn xưa nhiều lắm... (khẽ) Mà u con cũng khổ hơn nhiều lắm. U đã định bỏ đi đâu thật xa, cho thầy được thảnh thơi. Nhà ta như sắp tan hoang ra cả... Chị con dâu: Thầy bảo con: Cái bên ngoài là không đáng kể, chỉ có cái bên trong, nhưng thầy ơi, con sợ lắm, bởi con cảm thấy, đau đớn thấy... mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa... Con càng thương thầy, nhưng thầy ơi, làm sao, làm sao giữ được thầy ở lại, hiền hậu, vui vẻ, tốt lành như thầy của chúng con xưa kia?\n\n[5] Hồn Trương Ba: (sau một lát) Ông Đế Thích ạ, tôi không thể tiếp tục mang thân anh hàng thịt được nữa, không thể được! Đế Thích: Sao thế? Có gì không ổn đâu! Hồn Trương Ba: Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn. Đế Thích: Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong. Mà cả Ngọc Hoàng nữa, chính người lắm khi cũng phải khuôn ép mình cho xứng với danh vị Ngọc Hoàng. Dưới đất, trên trời đều thế cả, nữa là ông. Ông đã bị gạch tên khỏi sổ Nam Tào. Thân thể thật của ông đã tan rữa trong bùn đất, còn chút hình thù gì của ông đâu!",
+    "question": "Ai là người quyết định dứt khoát sẽ bán khu vườn của Trương Ba?",
+    "options": [
+      "Vợ Trương Ba",
+      "Thằng Cả",
+      "Chị con dâu",
+      "Vợ Trương Ba và chị con dâu"
+    ],
+    "answer": "B",
+    "explanation": "Trong đoạn [2], vợ Trương Ba nói rõ: \"Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt.\"",
+    "id": "103805"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_106",
+    "passage": "**HỒN TRƯƠNG BA, DA HÀNG THỊT** (Trích đoạn – Lưu Quang Vũ)\n\n[1] Hồn Trương Ba: (ngồi ôm đầu một hồi lâu rồi đứng vụt dậy) Không! Không! Tôi không muốn sống như thế này mãi! (nhìn chân tay, thân thể) Tôi chán cái chỗ ở không phải của tôi này lắm rồi, chán lắm rồi! Cái thân thể kềnh càng thô lỗ này, ta bắt đầu sợ mi, ta chỉ muốn rời xa mi tức khắc! Nếu cái hồn của ta có hình thù riêng nhỉ, để nó được tách ra khỏi cái xác này, dù chỉ một lát! Xác hàng thịt: Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu, dù tôi chỉ là thân xác...\n\n[2] Hồn Trương Ba: Bà! (sau một hồi lâu) Sao lại đến nông nỗi này? Vợ Trương Ba: Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... (khóc) ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa, ông biết không: Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt. Hồn Trương Ba: Thật sao? Không được! Vợ Trương Ba: Ông bảo không được nhưng tôi biết rồi sự thể sẽ cứ dẫn đến như vậy, ông sẽ đành ưng chịu như vậy... Thôi tuỳ ông, tôi chỉ muốn ông được thảnh thơi sung sướng... Tôi không còn giúp gì ông được, tốt nhất là... là... không có tôi nữa, cũng như không có khu vườn nữa! (bỏ ra)\n\n[3] Hồn Trương Ba: Dù sao... Cháu... Sáng nào ông cũng ra cuốc xới chăm chút cây cối ngoài vườn, cháu không thấy sao: Chỉ có ông nội cháu mới biết quý cây như thế... Cái Gái: Quý cây! Hừ, tôi phải rình lúc này, cả nhà đi vắng hết để đến nói với ông: Từ nay ông không được động vào cây cối trong vườn ông tôi nữa! Ông mà quý cây à? Sáng qua, tôi để ý lúc ông chiết cây cam, bàn tay giết lợn của ông làm gãy tiệt cái chồi non, chân ông to bè như cái xẻng, giẫm lên nát cả cây sâm quý mới ươm! Ông nội đời nào thô lỗ phũ phàng như vậy! Cái Gái: Còn cái diều của cu Tị nữa, chiều hôm kia nó mang diều sang đây chơi, ông cầm lấy đòi chữa cho nó, thế là ông làm gãy cả nan, rách cả giấy, hỏng mất cái diều đẹp mà cu Tị rất quý! Lúc nãy, trong cơn sốt mê man, cu Tị cứ khóc bắt đền cái diều, nó tiếc...\n\n[4] Chị con dâu: (gọi theo con) Gái, quay lại đây, Gái! (nhìn thấy Hồn Trương Ba đang run rẩy, liền đi tới bên cạnh) Thầy, thầy đừng giận con trẻ... Nó rất yêu thương ông nội. Đêm nào nó cũng khóc thương ông... Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn... Chỉ tại nó nghĩ thầy không phải là ông nội của nó, con dỗ dành thế nào nó cũng không nghe... (rưng rưng) Khổ thân thầy... Hồn Trương Ba: Đến lúc này, cả nhà chỉ còn mình con vẫn thương thầy như xưa. Chị con dâu: Hơn xưa nữa, thưa thầy. Hơn cả hôm thầy mới từ nhà người hàng thịt trở về. Bởi con biết giờ thầy khổ hơn xưa nhiều lắm... (khẽ) Mà u con cũng khổ hơn nhiều lắm. U đã định bỏ đi đâu thật xa, cho thầy được thảnh thơi. Nhà ta như sắp tan hoang ra cả... Chị con dâu: Thầy bảo con: Cái bên ngoài là không đáng kể, chỉ có cái bên trong, nhưng thầy ơi, con sợ lắm, bởi con cảm thấy, đau đớn thấy... mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa... Con càng thương thầy, nhưng thầy ơi, làm sao, làm sao giữ được thầy ở lại, hiền hậu, vui vẻ, tốt lành như thầy của chúng con xưa kia?\n\n[5] Hồn Trương Ba: (sau một lát) Ông Đế Thích ạ, tôi không thể tiếp tục mang thân anh hàng thịt được nữa, không thể được! Đế Thích: Sao thế? Có gì không ổn đâu! Hồn Trương Ba: Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn. Đế Thích: Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong. Mà cả Ngọc Hoàng nữa, chính người lắm khi cũng phải khuôn ép mình cho xứng với danh vị Ngọc Hoàng. Dưới đất, trên trời đều thế cả, nữa là ông. Ông đã bị gạch tên khỏi sổ Nam Tào. Thân thể thật của ông đã tan rữa trong bùn đất, còn chút hình thù gì của ông đâu!",
+    "question": "Hoàn thành nhận định dựa trên đoạn [3]: Cái Gái không thể chấp nhận người có \"bàn tay giết lợn\", bàn chân \"to bè như cái xẻng\" đã làm gãy tiệt (1) ___, giẫm nát cả (2) ___ mới ươm trong vườn và làm hỏng mất (3) ___ của cu Tị.",
+    "wordBank": [
+      "cái chồi non",
+      "cây sâm quý",
+      "cái diều đẹp",
+      "cây cam",
+      "đôi guốc gỗ"
+    ],
+    "answer": {
+      "1": "cái chồi non",
+      "2": "cây sâm quý",
+      "3": "cái diều đẹp"
+    },
+    "explanation": "Đoạn [3] lời cái Gái nêu đích danh: làm gãy tiệt cái chồi non, giẫm nát cả cây sâm quý mới ươm và làm hỏng mất cái diều đẹp của cu Tị.",
+    "id": "103806"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_106",
+    "passage": "**HỒN TRƯƠNG BA, DA HÀNG THỊT** (Trích đoạn – Lưu Quang Vũ)\n\n[1] Hồn Trương Ba: (ngồi ôm đầu một hồi lâu rồi đứng vụt dậy) Không! Không! Tôi không muốn sống như thế này mãi! (nhìn chân tay, thân thể) Tôi chán cái chỗ ở không phải của tôi này lắm rồi, chán lắm rồi! Cái thân thể kềnh càng thô lỗ này, ta bắt đầu sợ mi, ta chỉ muốn rời xa mi tức khắc! Nếu cái hồn của ta có hình thù riêng nhỉ, để nó được tách ra khỏi cái xác này, dù chỉ một lát! Xác hàng thịt: Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu, dù tôi chỉ là thân xác...\n\n[2] Hồn Trương Ba: Bà! (sau một hồi lâu) Sao lại đến nông nỗi này? Vợ Trương Ba: Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... (khóc) ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa, ông biết không: Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt. Hồn Trương Ba: Thật sao? Không được! Vợ Trương Ba: Ông bảo không được nhưng tôi biết rồi sự thể sẽ cứ dẫn đến như vậy, ông sẽ đành ưng chịu như vậy... Thôi tuỳ ông, tôi chỉ muốn ông được thảnh thơi sung sướng... Tôi không còn giúp gì ông được, tốt nhất là... là... không có tôi nữa, cũng như không có khu vườn nữa! (bỏ ra)\n\n[3] Hồn Trương Ba: Dù sao... Cháu... Sáng nào ông cũng ra cuốc xới chăm chút cây cối ngoài vườn, cháu không thấy sao: Chỉ có ông nội cháu mới biết quý cây như thế... Cái Gái: Quý cây! Hừ, tôi phải rình lúc này, cả nhà đi vắng hết để đến nói với ông: Từ nay ông không được động vào cây cối trong vườn ông tôi nữa! Ông mà quý cây à? Sáng qua, tôi để ý lúc ông chiết cây cam, bàn tay giết lợn của ông làm gãy tiệt cái chồi non, chân ông to bè như cái xẻng, giẫm lên nát cả cây sâm quý mới ươm! Ông nội đời nào thô lỗ phũ phàng như vậy! Cái Gái: Còn cái diều của cu Tị nữa, chiều hôm kia nó mang diều sang đây chơi, ông cầm lấy đòi chữa cho nó, thế là ông làm gãy cả nan, rách cả giấy, hỏng mất cái diều đẹp mà cu Tị rất quý! Lúc nãy, trong cơn sốt mê man, cu Tị cứ khóc bắt đền cái diều, nó tiếc...\n\n[4] Chị con dâu: (gọi theo con) Gái, quay lại đây, Gái! (nhìn thấy Hồn Trương Ba đang run rẩy, liền đi tới bên cạnh) Thầy, thầy đừng giận con trẻ... Nó rất yêu thương ông nội. Đêm nào nó cũng khóc thương ông... Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn... Chỉ tại nó nghĩ thầy không phải là ông nội của nó, con dỗ dành thế nào nó cũng không nghe... (rưng rưng) Khổ thân thầy... Hồn Trương Ba: Đến lúc này, cả nhà chỉ còn mình con vẫn thương thầy như xưa. Chị con dâu: Hơn xưa nữa, thưa thầy. Hơn cả hôm thầy mới từ nhà người hàng thịt trở về. Bởi con biết giờ thầy khổ hơn xưa nhiều lắm... (khẽ) Mà u con cũng khổ hơn nhiều lắm. U đã định bỏ đi đâu thật xa, cho thầy được thảnh thơi. Nhà ta như sắp tan hoang ra cả... Chị con dâu: Thầy bảo con: Cái bên ngoài là không đáng kể, chỉ có cái bên trong, nhưng thầy ơi, con sợ lắm, bởi con cảm thấy, đau đớn thấy... mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa... Con càng thương thầy, nhưng thầy ơi, làm sao, làm sao giữ được thầy ở lại, hiền hậu, vui vẻ, tốt lành như thầy của chúng con xưa kia?\n\n[5] Hồn Trương Ba: (sau một lát) Ông Đế Thích ạ, tôi không thể tiếp tục mang thân anh hàng thịt được nữa, không thể được! Đế Thích: Sao thế? Có gì không ổn đâu! Hồn Trương Ba: Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn. Đế Thích: Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong. Mà cả Ngọc Hoàng nữa, chính người lắm khi cũng phải khuôn ép mình cho xứng với danh vị Ngọc Hoàng. Dưới đất, trên trời đều thế cả, nữa là ông. Ông đã bị gạch tên khỏi sổ Nam Tào. Thân thể thật của ông đã tan rữa trong bùn đất, còn chút hình thù gì của ông đâu!",
+    "question": "Cái Gái đã cất giữ nâng niu những đồ vật kỉ niệm nào của ông nội?",
+    "options": [
+      "Đôi guốc gỗ.",
+      "Bó đóm thuốc lào.",
+      "Những cây thuốc trong vườn.",
+      "Cả 3 đáp án trên."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [4] chị con dâu kể: \"Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn...\"",
+    "id": "103807"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_106",
+    "passage": "**HỒN TRƯƠNG BA, DA HÀNG THỊT** (Trích đoạn – Lưu Quang Vũ)\n\n[1] Hồn Trương Ba: (ngồi ôm đầu một hồi lâu rồi đứng vụt dậy) Không! Không! Tôi không muốn sống như thế này mãi! (nhìn chân tay, thân thể) Tôi chán cái chỗ ở không phải của tôi này lắm rồi, chán lắm rồi! Cái thân thể kềnh càng thô lỗ này, ta bắt đầu sợ mi, ta chỉ muốn rời xa mi tức khắc! Nếu cái hồn của ta có hình thù riêng nhỉ, để nó được tách ra khỏi cái xác này, dù chỉ một lát! Xác hàng thịt: Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu, dù tôi chỉ là thân xác...\n\n[2] Hồn Trương Ba: Bà! (sau một hồi lâu) Sao lại đến nông nỗi này? Vợ Trương Ba: Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... (khóc) ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa, ông biết không: Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt. Hồn Trương Ba: Thật sao? Không được! Vợ Trương Ba: Ông bảo không được nhưng tôi biết rồi sự thể sẽ cứ dẫn đến như vậy, ông sẽ đành ưng chịu như vậy... Thôi tuỳ ông, tôi chỉ muốn ông được thảnh thơi sung sướng... Tôi không còn giúp gì ông được, tốt nhất là... là... không có tôi nữa, cũng như không có khu vườn nữa! (bỏ ra)\n\n[3] Hồn Trương Ba: Dù sao... Cháu... Sáng nào ông cũng ra cuốc xới chăm chút cây cối ngoài vườn, cháu không thấy sao: Chỉ có ông nội cháu mới biết quý cây như thế... Cái Gái: Quý cây! Hừ, tôi phải rình lúc này, cả nhà đi vắng hết để đến nói với ông: Từ nay ông không được động vào cây cối trong vườn ông tôi nữa! Ông mà quý cây à? Sáng qua, tôi để ý lúc ông chiết cây cam, bàn tay giết lợn của ông làm gãy tiệt cái chồi non, chân ông to bè như cái xẻng, giẫm lên nát cả cây sâm quý mới ươm! Ông nội đời nào thô lỗ phũ phàng như vậy! Cái Gái: Còn cái diều của cu Tị nữa, chiều hôm kia nó mang diều sang đây chơi, ông cầm lấy đòi chữa cho nó, thế là ông làm gãy cả nan, rách cả giấy, hỏng mất cái diều đẹp mà cu Tị rất quý! Lúc nãy, trong cơn sốt mê man, cu Tị cứ khóc bắt đền cái diều, nó tiếc...\n\n[4] Chị con dâu: (gọi theo con) Gái, quay lại đây, Gái! (nhìn thấy Hồn Trương Ba đang run rẩy, liền đi tới bên cạnh) Thầy, thầy đừng giận con trẻ... Nó rất yêu thương ông nội. Đêm nào nó cũng khóc thương ông... Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn... Chỉ tại nó nghĩ thầy không phải là ông nội của nó, con dỗ dành thế nào nó cũng không nghe... (rưng rưng) Khổ thân thầy... Hồn Trương Ba: Đến lúc này, cả nhà chỉ còn mình con vẫn thương thầy như xưa. Chị con dâu: Hơn xưa nữa, thưa thầy. Hơn cả hôm thầy mới từ nhà người hàng thịt trở về. Bởi con biết giờ thầy khổ hơn xưa nhiều lắm... (khẽ) Mà u con cũng khổ hơn nhiều lắm. U đã định bỏ đi đâu thật xa, cho thầy được thảnh thơi. Nhà ta như sắp tan hoang ra cả... Chị con dâu: Thầy bảo con: Cái bên ngoài là không đáng kể, chỉ có cái bên trong, nhưng thầy ơi, con sợ lắm, bởi con cảm thấy, đau đớn thấy... mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa... Con càng thương thầy, nhưng thầy ơi, làm sao, làm sao giữ được thầy ở lại, hiền hậu, vui vẻ, tốt lành như thầy của chúng con xưa kia?\n\n[5] Hồn Trương Ba: (sau một lát) Ông Đế Thích ạ, tôi không thể tiếp tục mang thân anh hàng thịt được nữa, không thể được! Đế Thích: Sao thế? Có gì không ổn đâu! Hồn Trương Ba: Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn. Đế Thích: Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong. Mà cả Ngọc Hoàng nữa, chính người lắm khi cũng phải khuôn ép mình cho xứng với danh vị Ngọc Hoàng. Dưới đất, trên trời đều thế cả, nữa là ông. Ông đã bị gạch tên khỏi sổ Nam Tào. Thân thể thật của ông đã tan rữa trong bùn đất, còn chút hình thù gì của ông đâu!",
+    "question": "Nhận định “Chị con dâu cảm thấy Trương Ba mỗi ngày một đổi khác dần, mất mát dần, nhòa mờ dần đến mức có lúc chị cũng không nhận ra ông nữa.” là đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không đề cập",
+      "Chưa đủ thông tin"
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [4] chị con dâu nói: \"mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa...\"",
+    "id": "103808"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_106",
+    "passage": "**HỒN TRƯƠNG BA, DA HÀNG THỊT** (Trích đoạn – Lưu Quang Vũ)\n\n[1] Hồn Trương Ba: (ngồi ôm đầu một hồi lâu rồi đứng vụt dậy) Không! Không! Tôi không muốn sống như thế này mãi! (nhìn chân tay, thân thể) Tôi chán cái chỗ ở không phải của tôi này lắm rồi, chán lắm rồi! Cái thân thể kềnh càng thô lỗ này, ta bắt đầu sợ mi, ta chỉ muốn rời xa mi tức khắc! Nếu cái hồn của ta có hình thù riêng nhỉ, để nó được tách ra khỏi cái xác này, dù chỉ một lát! Xác hàng thịt: Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu, dù tôi chỉ là thân xác...\n\n[2] Hồn Trương Ba: Bà! (sau một hồi lâu) Sao lại đến nông nỗi này? Vợ Trương Ba: Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... (khóc) ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa, ông biết không: Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt. Hồn Trương Ba: Thật sao? Không được! Vợ Trương Ba: Ông bảo không được nhưng tôi biết rồi sự thể sẽ cứ dẫn đến như vậy, ông sẽ đành ưng chịu như vậy... Thôi tuỳ ông, tôi chỉ muốn ông được thảnh thơi sung sướng... Tôi không còn giúp gì ông được, tốt nhất là... là... không có tôi nữa, cũng như không có khu vườn nữa! (bỏ ra)\n\n[3] Hồn Trương Ba: Dù sao... Cháu... Sáng nào ông cũng ra cuốc xới chăm chút cây cối ngoài vườn, cháu không thấy sao: Chỉ có ông nội cháu mới biết quý cây như thế... Cái Gái: Quý cây! Hừ, tôi phải rình lúc này, cả nhà đi vắng hết để đến nói với ông: Từ nay ông không được động vào cây cối trong vườn ông tôi nữa! Ông mà quý cây à? Sáng qua, tôi để ý lúc ông chiết cây cam, bàn tay giết lợn của ông làm gãy tiệt cái chồi non, chân ông to bè như cái xẻng, giẫm lên nát cả cây sâm quý mới ươm! Ông nội đời nào thô lỗ phũ phàng như vậy! Cái Gái: Còn cái diều của cu Tị nữa, chiều hôm kia nó mang diều sang đây chơi, ông cầm lấy đòi chữa cho nó, thế là ông làm gãy cả nan, rách cả giấy, hỏng mất cái diều đẹp mà cu Tị rất quý! Lúc nãy, trong cơn sốt mê man, cu Tị cứ khóc bắt đền cái diều, nó tiếc...\n\n[4] Chị con dâu: (gọi theo con) Gái, quay lại đây, Gái! (nhìn thấy Hồn Trương Ba đang run rẩy, liền đi tới bên cạnh) Thầy, thầy đừng giận con trẻ... Nó rất yêu thương ông nội. Đêm nào nó cũng khóc thương ông... Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn... Chỉ tại nó nghĩ thầy không phải là ông nội của nó, con dỗ dành thế nào nó cũng không nghe... (rưng rưng) Khổ thân thầy... Hồn Trương Ba: Đến lúc này, cả nhà chỉ còn mình con vẫn thương thầy như xưa. Chị con dâu: Hơn xưa nữa, thưa thầy. Hơn cả hôm thầy mới từ nhà người hàng thịt trở về. Bởi con biết giờ thầy khổ hơn xưa nhiều lắm... (khẽ) Mà u con cũng khổ hơn nhiều lắm. U đã định bỏ đi đâu thật xa, cho thầy được thảnh thơi. Nhà ta như sắp tan hoang ra cả... Chị con dâu: Thầy bảo con: Cái bên ngoài là không đáng kể, chỉ có cái bên trong, nhưng thầy ơi, con sợ lắm, bởi con cảm thấy, đau đớn thấy... mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa... Con càng thương thầy, nhưng thầy ơi, làm sao, làm sao giữ được thầy ở lại, hiền hậu, vui vẻ, tốt lành như thầy của chúng con xưa kia?\n\n[5] Hồn Trương Ba: (sau một lát) Ông Đế Thích ạ, tôi không thể tiếp tục mang thân anh hàng thịt được nữa, không thể được! Đế Thích: Sao thế? Có gì không ổn đâu! Hồn Trương Ba: Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn. Đế Thích: Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong. Mà cả Ngọc Hoàng nữa, chính người lắm khi cũng phải khuôn ép mình cho xứng với danh vị Ngọc Hoàng. Dưới đất, trên trời đều thế cả, nữa là ông. Ông đã bị gạch tên khỏi sổ Nam Tào. Thân thể thật của ông đã tan rữa trong bùn đất, còn chút hình thù gì của ông đâu!",
+    "question": "Câu nói: “Không thể bên trong một đằng, bên ngoài một nẻo được.” là lời của nhân vật nào?",
+    "options": [
+      "Trương Ba",
+      "Anh hàng thịt",
+      "Đế Thích",
+      "Nam Tào"
+    ],
+    "answer": "A",
+    "explanation": "Trong đoạn [5], Hồn Trương Ba khẳng định với Đế Thích: \"Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn.\"",
+    "id": "103809"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_106",
+    "passage": "**HỒN TRƯƠNG BA, DA HÀNG THỊT** (Trích đoạn – Lưu Quang Vũ)\n\n[1] Hồn Trương Ba: (ngồi ôm đầu một hồi lâu rồi đứng vụt dậy) Không! Không! Tôi không muốn sống như thế này mãi! (nhìn chân tay, thân thể) Tôi chán cái chỗ ở không phải của tôi này lắm rồi, chán lắm rồi! Cái thân thể kềnh càng thô lỗ này, ta bắt đầu sợ mi, ta chỉ muốn rời xa mi tức khắc! Nếu cái hồn của ta có hình thù riêng nhỉ, để nó được tách ra khỏi cái xác này, dù chỉ một lát! Xác hàng thịt: Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu, dù tôi chỉ là thân xác...\n\n[2] Hồn Trương Ba: Bà! (sau một hồi lâu) Sao lại đến nông nỗi này? Vợ Trương Ba: Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... (khóc) ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa, ông biết không: Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt. Hồn Trương Ba: Thật sao? Không được! Vợ Trương Ba: Ông bảo không được nhưng tôi biết rồi sự thể sẽ cứ dẫn đến như vậy, ông sẽ đành ưng chịu như vậy... Thôi tuỳ ông, tôi chỉ muốn ông được thảnh thơi sung sướng... Tôi không còn giúp gì ông được, tốt nhất là... là... không có tôi nữa, cũng như không có khu vườn nữa! (bỏ ra)\n\n[3] Hồn Trương Ba: Dù sao... Cháu... Sáng nào ông cũng ra cuốc xới chăm chút cây cối ngoài vườn, cháu không thấy sao: Chỉ có ông nội cháu mới biết quý cây như thế... Cái Gái: Quý cây! Hừ, tôi phải rình lúc này, cả nhà đi vắng hết để đến nói với ông: Từ nay ông không được động vào cây cối trong vườn ông tôi nữa! Ông mà quý cây à? Sáng qua, tôi để ý lúc ông chiết cây cam, bàn tay giết lợn của ông làm gãy tiệt cái chồi non, chân ông to bè như cái xẻng, giẫm lên nát cả cây sâm quý mới ươm! Ông nội đời nào thô lỗ phũ phàng như vậy! Cái Gái: Còn cái diều của cu Tị nữa, chiều hôm kia nó mang diều sang đây chơi, ông cầm lấy đòi chữa cho nó, thế là ông làm gãy cả nan, rách cả giấy, hỏng mất cái diều đẹp mà cu Tị rất quý! Lúc nãy, trong cơn sốt mê man, cu Tị cứ khóc bắt đền cái diều, nó tiếc...\n\n[4] Chị con dâu: (gọi theo con) Gái, quay lại đây, Gái! (nhìn thấy Hồn Trương Ba đang run rẩy, liền đi tới bên cạnh) Thầy, thầy đừng giận con trẻ... Nó rất yêu thương ông nội. Đêm nào nó cũng khóc thương ông... Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn... Chỉ tại nó nghĩ thầy không phải là ông nội của nó, con dỗ dành thế nào nó cũng không nghe... (rưng rưng) Khổ thân thầy... Hồn Trương Ba: Đến lúc này, cả nhà chỉ còn mình con vẫn thương thầy như xưa. Chị con dâu: Hơn xưa nữa, thưa thầy. Hơn cả hôm thầy mới từ nhà người hàng thịt trở về. Bởi con biết giờ thầy khổ hơn xưa nhiều lắm... (khẽ) Mà u con cũng khổ hơn nhiều lắm. U đã định bỏ đi đâu thật xa, cho thầy được thảnh thơi. Nhà ta như sắp tan hoang ra cả... Chị con dâu: Thầy bảo con: Cái bên ngoài là không đáng kể, chỉ có cái bên trong, nhưng thầy ơi, con sợ lắm, bởi con cảm thấy, đau đớn thấy... mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa... Con càng thương thầy, nhưng thầy ơi, làm sao, làm sao giữ được thầy ở lại, hiền hậu, vui vẻ, tốt lành như thầy của chúng con xưa kia?\n\n[5] Hồn Trương Ba: (sau một lát) Ông Đế Thích ạ, tôi không thể tiếp tục mang thân anh hàng thịt được nữa, không thể được! Đế Thích: Sao thế? Có gì không ổn đâu! Hồn Trương Ba: Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn. Đế Thích: Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong. Mà cả Ngọc Hoàng nữa, chính người lắm khi cũng phải khuôn ép mình cho xứng với danh vị Ngọc Hoàng. Dưới đất, trên trời đều thế cả, nữa là ông. Ông đã bị gạch tên khỏi sổ Nam Tào. Thân thể thật của ông đã tan rữa trong bùn đất, còn chút hình thù gì của ông đâu!",
+    "question": "Trương Ba đã bị gạch tên khỏi sổ bởi ai?",
+    "options": [
+      "Đế Thích",
+      "Bà Vương Hầu",
+      "Ngọc Hoàng",
+      "Nam Tào"
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [5], Đế Thích nói: \"Ông đã bị gạch tên khỏi sổ Nam Tào.\"",
+    "id": "103810"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_106",
+    "passage": "**HỒN TRƯƠNG BA, DA HÀNG THỊT** (Trích đoạn – Lưu Quang Vũ)\n\n[1] Hồn Trương Ba: (ngồi ôm đầu một hồi lâu rồi đứng vụt dậy) Không! Không! Tôi không muốn sống như thế này mãi! (nhìn chân tay, thân thể) Tôi chán cái chỗ ở không phải của tôi này lắm rồi, chán lắm rồi! Cái thân thể kềnh càng thô lỗ này, ta bắt đầu sợ mi, ta chỉ muốn rời xa mi tức khắc! Nếu cái hồn của ta có hình thù riêng nhỉ, để nó được tách ra khỏi cái xác này, dù chỉ một lát! Xác hàng thịt: Vô ích, cái linh hồn mờ nhạt của ông Trương Ba khốn khổ kia ơi, ông không tách ra khỏi tôi được đâu, dù tôi chỉ là thân xác...\n\n[2] Hồn Trương Ba: Bà! (sau một hồi lâu) Sao lại đến nông nỗi này? Vợ Trương Ba: Tôi biết, ông vốn là người hết lòng thương yêu vợ con... Chỉ tại bây giờ... (khóc) ông đâu còn là ông, đâu còn là ông Trương Ba làm vườn ngày xưa, ông biết không: Thằng Cả đã quyết định dứt khoát sẽ bán khu vườn để có tiền mở thêm vốn liếng cửa hàng thịt. Hồn Trương Ba: Thật sao? Không được! Vợ Trương Ba: Ông bảo không được nhưng tôi biết rồi sự thể sẽ cứ dẫn đến như vậy, ông sẽ đành ưng chịu như vậy... Thôi tuỳ ông, tôi chỉ muốn ông được thảnh thơi sung sướng... Tôi không còn giúp gì ông được, tốt nhất là... là... không có tôi nữa, cũng như không có khu vườn nữa! (bỏ ra)\n\n[3] Hồn Trương Ba: Dù sao... Cháu... Sáng nào ông cũng ra cuốc xới chăm chút cây cối ngoài vườn, cháu không thấy sao: Chỉ có ông nội cháu mới biết quý cây như thế... Cái Gái: Quý cây! Hừ, tôi phải rình lúc này, cả nhà đi vắng hết để đến nói với ông: Từ nay ông không được động vào cây cối trong vườn ông tôi nữa! Ông mà quý cây à? Sáng qua, tôi để ý lúc ông chiết cây cam, bàn tay giết lợn của ông làm gãy tiệt cái chồi non, chân ông to bè như cái xẻng, giẫm lên nát cả cây sâm quý mới ươm! Ông nội đời nào thô lỗ phũ phàng như vậy! Cái Gái: Còn cái diều của cu Tị nữa, chiều hôm kia nó mang diều sang đây chơi, ông cầm lấy đòi chữa cho nó, thế là ông làm gãy cả nan, rách cả giấy, hỏng mất cái diều đẹp mà cu Tị rất quý! Lúc nãy, trong cơn sốt mê man, cu Tị cứ khóc bắt đền cái diều, nó tiếc...\n\n[4] Chị con dâu: (gọi theo con) Gái, quay lại đây, Gái! (nhìn thấy Hồn Trương Ba đang run rẩy, liền đi tới bên cạnh) Thầy, thầy đừng giận con trẻ... Nó rất yêu thương ông nội. Đêm nào nó cũng khóc thương ông... Nó cất giữ nâng niu từng chút kỉ niệm của ông: đôi guốc gỗ, bó đóm thuốc lào, nhất là những cây thuốc trong vườn... Chỉ tại nó nghĩ thầy không phải là ông nội của nó, con dỗ dành thế nào nó cũng không nghe... (rưng rưng) Khổ thân thầy... Hồn Trương Ba: Đến lúc này, cả nhà chỉ còn mình con vẫn thương thầy như xưa. Chị con dâu: Hơn xưa nữa, thưa thầy. Hơn cả hôm thầy mới từ nhà người hàng thịt trở về. Bởi con biết giờ thầy khổ hơn xưa nhiều lắm... (khẽ) Mà u con cũng khổ hơn nhiều lắm. U đã định bỏ đi đâu thật xa, cho thầy được thảnh thơi. Nhà ta như sắp tan hoang ra cả... Chị con dâu: Thầy bảo con: Cái bên ngoài là không đáng kể, chỉ có cái bên trong, nhưng thầy ơi, con sợ lắm, bởi con cảm thấy, đau đớn thấy... mỗi ngày thầy một đổi khác dần, mất mát dần, tất cả cứ như lệch lạc, nhoà mờ dần đi, đến nỗi có lúc chính con cũng không nhận ra thầy nữa... Con càng thương thầy, nhưng thầy ơi, làm sao, làm sao giữ được thầy ở lại, hiền hậu, vui vẻ, tốt lành như thầy của chúng con xưa kia?\n\n[5] Hồn Trương Ba: (sau một lát) Ông Đế Thích ạ, tôi không thể tiếp tục mang thân anh hàng thịt được nữa, không thể được! Đế Thích: Sao thế? Có gì không ổn đâu! Hồn Trương Ba: Không thể bên trong một đằng, bên ngoài một nẻo được. Tôi muốn được là tôi toàn vẹn. Đế Thích: Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong. Mà cả Ngọc Hoàng nữa, chính người lắm khi cũng phải khuôn ép mình cho xứng với danh vị Ngọc Hoàng. Dưới đất, trên trời đều thế cả, nữa là ông. Ông đã bị gạch tên khỏi sổ Nam Tào. Thân thể thật của ông đã tan rữa trong bùn đất, còn chút hình thù gì của ông đâu!",
+    "question": "Nhận định “Đế Thích cho rằng mọi người đều không được là mình toàn vẹn, ngay cả bản thân ông cũng không được sống theo những điều mà ông nghĩ bên trong.” là đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không đề cập",
+      "Chưa đủ thông tin"
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [5], Đế Thích nói: \"Thế ông ngỡ tất cả mọi người đều được là mình toàn vẹn có ư? Ngay cả tôi đây. Ở bên ngoài, tôi đâu có được sống theo những điều tôi nghĩ bên trong.\"",
+    "id": "103811"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_183",
+    "passage": "**SẢN XUẤT VÀ ỨNG DỤNG COPPER(II) SULFATE PENTAHYDRATE**\n\nCopper(II) sulfate thường được sản xuất dưới dạng copper(II) sulfate pentahydrate ($\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$). Copper(II) sulfate có nhiều ứng dụng trong nông nghiệp như làm phân bón tăng sức đề kháng, bổ sung vi lượng đồng khi cây thiếu, dùng làm thuốc kháng nấm, diệt sâu bệnh, diệt cỏ, và tác động đến sự tổng hợp đường bột, đạm, chất béo, enzyme. Ngoài ra, copper(II) sulfate là thành phần trong thức ăn chăn nuôi để bổ sung đồng và điều hòa sinh trưởng.\n\nTrong công nghiệp, chất rắn $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ được sản xuất từ copper vụn và copper(II) oxide theo quá trình:\n- (1) $\\text{CuO}(s) \\xrightarrow{\\text{dd } \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (2) $\\text{Cu}(s) \\xrightarrow{\\text{O}_2 + \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (3) $\\text{CuSO}_4(aq) \\xrightarrow{\\text{kết tinh}} \\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}(s)$",
+    "question": "Trong công nghiệp, $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ được sản xuất từ những chất rắn nào?",
+    "options": [
+      "$\\text{Cu}$ và $\\text{CuO}$.",
+      "$\\text{Cu}$ và $\\text{CuCO}_3$.",
+      "$\\text{CuO}$ và $\\text{Cu(OH)}_2$.",
+      "$\\text{Cu}$ và $\\text{Cu(OH)}_2$."
+    ],
+    "answer": "A",
+    "explanation": "Theo sơ đồ sản xuất trong đoạn trích, $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ được điều chế từ copper vụn ($\\text{Cu}$) và copper(II) oxide ($\\text{CuO}$).",
+    "id": "103812"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_183",
+    "passage": "**SẢN XUẤT VÀ ỨNG DỤNG COPPER(II) SULFATE PENTAHYDRATE**\n\nCopper(II) sulfate thường được sản xuất dưới dạng copper(II) sulfate pentahydrate ($\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$). Copper(II) sulfate có nhiều ứng dụng trong nông nghiệp như làm phân bón tăng sức đề kháng, bổ sung vi lượng đồng khi cây thiếu, dùng làm thuốc kháng nấm, diệt sâu bệnh, diệt cỏ, và tác động đến sự tổng hợp đường bột, đạm, chất béo, enzyme. Ngoài ra, copper(II) sulfate là thành phần trong thức ăn chăn nuôi để bổ sung đồng và điều hòa sinh trưởng.\n\nTrong công nghiệp, chất rắn $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ được sản xuất từ copper vụn và copper(II) oxide theo quá trình:\n- (1) $\\text{CuO}(s) \\xrightarrow{\\text{dd } \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (2) $\\text{Cu}(s) \\xrightarrow{\\text{O}_2 + \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (3) $\\text{CuSO}_4(aq) \\xrightarrow{\\text{kết tinh}} \\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}(s)$",
+    "question": "Sản phẩm của quá trình (1) và (2) là $\\text{CuSO}_4$ và chất nào sau đây?",
+    "options": [
+      "$\\text{SO}_2$ và $\\text{H}_2\\text{O}$.",
+      "$\\text{H}_2\\text{O}$.",
+      "$\\text{SO}_2$ và $\\text{H}_2$.",
+      "$\\text{H}_2\\text{S}$."
+    ],
+    "answer": "B",
+    "explanation": "Phản ứng (1): $\\text{CuO} + \\text{H}_2\\text{SO}_4 \\to \\text{CuSO}_4 + \\text{H}_2\\text{O}$ và (2): $2\\text{Cu} + \\text{O}_2 + 2\\text{H}_2\\text{SO}_4 \\to 2\\text{CuSO}_4 + 2\\text{H}_2\\text{O}$ đều tạo $\\text{CuSO}_4$ và $\\text{H}_2\\text{O}$.",
+    "id": "103813"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_183",
+    "passage": "**SẢN XUẤT VÀ ỨNG DỤNG COPPER(II) SULFATE PENTAHYDRATE**\n\nCopper(II) sulfate thường được sản xuất dưới dạng copper(II) sulfate pentahydrate ($\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$). Copper(II) sulfate có nhiều ứng dụng trong nông nghiệp như làm phân bón tăng sức đề kháng, bổ sung vi lượng đồng khi cây thiếu, dùng làm thuốc kháng nấm, diệt sâu bệnh, diệt cỏ, và tác động đến sự tổng hợp đường bột, đạm, chất béo, enzyme. Ngoài ra, copper(II) sulfate là thành phần trong thức ăn chăn nuôi để bổ sung đồng và điều hòa sinh trưởng.\n\nTrong công nghiệp, chất rắn $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ được sản xuất từ copper vụn và copper(II) oxide theo quá trình:\n- (1) $\\text{CuO}(s) \\xrightarrow{\\text{dd } \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (2) $\\text{Cu}(s) \\xrightarrow{\\text{O}_2 + \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (3) $\\text{CuSO}_4(aq) \\xrightarrow{\\text{kết tinh}} \\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}(s)$",
+    "question": "Điền một từ thích hợp vào chỗ trống: Dung dịch $\\text{CuSO}_4$ có môi trường ___.",
+    "answer": "acid",
+    "explanation": "Muối $\\text{CuSO}_4$ tạo bởi base yếu $\\text{Cu(OH)}_2$ và acid mạnh $\\text{H}_2\\text{SO}_4$, ion $\\text{Cu}^{2+}$ bị thủy phân tạo môi trường acid ($\\text{pH} < 7$).",
+    "id": "103814"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_183",
+    "passage": "**SẢN XUẤT VÀ ỨNG DỤNG COPPER(II) SULFATE PENTAHYDRATE**\n\nCopper(II) sulfate thường được sản xuất dưới dạng copper(II) sulfate pentahydrate ($\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$). Copper(II) sulfate có nhiều ứng dụng trong nông nghiệp như làm phân bón tăng sức đề kháng, bổ sung vi lượng đồng khi cây thiếu, dùng làm thuốc kháng nấm, diệt sâu bệnh, diệt cỏ, và tác động đến sự tổng hợp đường bột, đạm, chất béo, enzyme. Ngoài ra, copper(II) sulfate là thành phần trong thức ăn chăn nuôi để bổ sung đồng và điều hòa sinh trưởng.\n\nTrong công nghiệp, chất rắn $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ được sản xuất từ copper vụn và copper(II) oxide theo quá trình:\n- (1) $\\text{CuO}(s) \\xrightarrow{\\text{dd } \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (2) $\\text{Cu}(s) \\xrightarrow{\\text{O}_2 + \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (3) $\\text{CuSO}_4(aq) \\xrightarrow{\\text{kết tinh}} \\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}(s)$",
+    "question": "Có thể dùng $\\text{CuSO}_4$ khan để phát hiện vết nước trong xăng dầu. Nhận định này đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Chỉ đúng với dầu hỏa",
+      "Không xác định được"
+    ],
+    "answer": "A",
+    "explanation": "$\\text{CuSO}_4$ khan màu trắng khi gặp nước sẽ kết hợp tạo tinh thể $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ màu xanh lam đặc trưng.",
+    "id": "103815"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_183",
+    "passage": "**SẢN XUẤT VÀ ỨNG DỤNG COPPER(II) SULFATE PENTAHYDRATE**\n\nCopper(II) sulfate thường được sản xuất dưới dạng copper(II) sulfate pentahydrate ($\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$). Copper(II) sulfate có nhiều ứng dụng trong nông nghiệp như làm phân bón tăng sức đề kháng, bổ sung vi lượng đồng khi cây thiếu, dùng làm thuốc kháng nấm, diệt sâu bệnh, diệt cỏ, và tác động đến sự tổng hợp đường bột, đạm, chất béo, enzyme. Ngoài ra, copper(II) sulfate là thành phần trong thức ăn chăn nuôi để bổ sung đồng và điều hòa sinh trưởng.\n\nTrong công nghiệp, chất rắn $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ được sản xuất từ copper vụn và copper(II) oxide theo quá trình:\n- (1) $\\text{CuO}(s) \\xrightarrow{\\text{dd } \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (2) $\\text{Cu}(s) \\xrightarrow{\\text{O}_2 + \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (3) $\\text{CuSO}_4(aq) \\xrightarrow{\\text{kết tinh}} \\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}(s)$",
+    "question": "Từ 1 tấn nguyên liệu chứa $64\\%$ $\\text{Cu}$ và $32\\%$ $\\text{CuO}$ theo khối lượng (còn lại là tạp chất trơ) sẽ thu được bao nhiêu kilogam $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ rắn? Cho hiệu suất cả quá trình là $85\\%$.",
+    "answer": "2975",
+    "explanation": "Trong $1000\\text{ kg}$ có $640\\text{ kg Cu}$ ($10\\text{ kmol}$) và $320\\text{ kg CuO}$ ($4\\text{ kmol}$), tổng $n_{\\text{Cu}} = 14\\text{ kmol}$.\nKhối lượng $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ thu được là $14 \\times 250 \\times 0{,}85 = 2975\\text{ kg}$.",
+    "id": "103816"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_183",
+    "passage": "**SẢN XUẤT VÀ ỨNG DỤNG COPPER(II) SULFATE PENTAHYDRATE**\n\nCopper(II) sulfate thường được sản xuất dưới dạng copper(II) sulfate pentahydrate ($\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$). Copper(II) sulfate có nhiều ứng dụng trong nông nghiệp như làm phân bón tăng sức đề kháng, bổ sung vi lượng đồng khi cây thiếu, dùng làm thuốc kháng nấm, diệt sâu bệnh, diệt cỏ, và tác động đến sự tổng hợp đường bột, đạm, chất béo, enzyme. Ngoài ra, copper(II) sulfate là thành phần trong thức ăn chăn nuôi để bổ sung đồng và điều hòa sinh trưởng.\n\nTrong công nghiệp, chất rắn $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ được sản xuất từ copper vụn và copper(II) oxide theo quá trình:\n- (1) $\\text{CuO}(s) \\xrightarrow{\\text{dd } \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (2) $\\text{Cu}(s) \\xrightarrow{\\text{O}_2 + \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (3) $\\text{CuSO}_4(aq) \\xrightarrow{\\text{kết tinh}} \\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}(s)$",
+    "question": "Một ao nuôi thủy sản có diện tích bề mặt $2000\\text{ m}^2$, độ sâu trung bình $0{,}7\\text{ m}$. Để xử lí tảo xanh, người dân cho $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ vào ao trong 3 ngày, mỗi ngày một lần, mỗi lần $0{,}25\\text{ g}$ cho $1\\text{ m}^3$ nước. Tổng khối lượng $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ đã sử dụng là:",
+    "options": [
+      "1,400 kg.",
+      "1,050 kg.",
+      "0,350 kg.",
+      "2,100 kg."
+    ],
+    "answer": "B",
+    "explanation": "Thể tích nước là $2000 \\times 0{,}7 = 1400\\text{ m}^3$.\nTổng khối lượng $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ trong 3 ngày là $1400 \\times 0{,}25 \\times 3 = 1050\\text{ g} = 1{,}050\\text{ kg}$.",
+    "id": "103817"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_183",
+    "passage": "**SẢN XUẤT VÀ ỨNG DỤNG COPPER(II) SULFATE PENTAHYDRATE**\n\nCopper(II) sulfate thường được sản xuất dưới dạng copper(II) sulfate pentahydrate ($\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$). Copper(II) sulfate có nhiều ứng dụng trong nông nghiệp như làm phân bón tăng sức đề kháng, bổ sung vi lượng đồng khi cây thiếu, dùng làm thuốc kháng nấm, diệt sâu bệnh, diệt cỏ, và tác động đến sự tổng hợp đường bột, đạm, chất béo, enzyme. Ngoài ra, copper(II) sulfate là thành phần trong thức ăn chăn nuôi để bổ sung đồng và điều hòa sinh trưởng.\n\nTrong công nghiệp, chất rắn $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ được sản xuất từ copper vụn và copper(II) oxide theo quá trình:\n- (1) $\\text{CuO}(s) \\xrightarrow{\\text{dd } \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (2) $\\text{Cu}(s) \\xrightarrow{\\text{O}_2 + \\text{H}_2\\text{SO}_4\\text{ loãng}} \\text{CuSO}_4(aq)$\n- (3) $\\text{CuSO}_4(aq) \\xrightarrow{\\text{kết tinh}} \\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}(s)$",
+    "question": "Số mg $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$ cần dùng để pha chế $1{,}0\\text{ L}$ dung dịch $\\text{CuSO}_4$ $10^{-4}\\text{ M}$ là:",
+    "options": [
+      "2,50 mg.",
+      "25,0 mg.",
+      "100 mg.",
+      "10,0 mg."
+    ],
+    "answer": "B",
+    "explanation": "Số mol $n_{\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}} = n_{\\text{CuSO}_4} = 10^{-4}\\text{ mol}$.\nKhối lượng cần dùng là $10^{-4} \\times 250 = 0{,}025\\text{ g} = 25{,}0\\text{ mg}$.",
+    "id": "103818"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_184",
+    "passage": "**ỨNG DỤNG VÀ SẢN XUẤT ZINC (KẼM)**\n\nZinc ($\\text{Zn}$) là kim loại có nhiều ứng dụng trong công nghiệp và đời sống:\n- Tạo hợp kim: Đồng thau là hợp kim phổ biến nhất của kẽm gồm đồng và kẽm, dùng trong thiết bị truyền thông, dụng cụ âm nhạc, van nước.\n- Chống ăn mòn: Vì kẽm dễ bị oxi hóa hơn sắt, thép nên thường được mạ bao phủ lên các vật dụng bằng sắt, thép (tôn, rào kẽm gai, thiết bị trao đổi nhiệt, thân tàu biển) để bảo vệ.\n- Vi lượng sinh học: Kẽm là chất khoáng vi lượng quan trọng cấu tạo da, tóc, móng, kích thích tiêu hóa, tăng cường miễn dịch, phòng ngừa thoái hóa giác mạc và hỗ trợ phát triển thai nhi.\n\nTrong công nghiệp, $\\text{Zn}$ được sản xuất từ quặng blend theo sơ đồ:\n$$2\\text{ZnS} + 3\\text{O}_2 \\xrightarrow{t^\\circ} 2\\text{ZnO} + 2\\text{SO}_2; \\quad \\text{ZnO} + \\text{C} \\xrightarrow{t^\\circ} \\text{Zn} + \\text{CO}_2\\text{ (hoặc CO)}$$",
+    "question": "Thành phần chủ yếu của khí thải gây ô nhiễm môi trường trong quá trình sản xuất kẽm từ quặng blend là:",
+    "options": [
+      "$\\text{N}_2, \\text{CO}_2$.",
+      "$\\text{SO}_2$ và $\\text{CO}_2$.",
+      "$\\text{CO}$ và $\\text{N}_2$.",
+      "$\\text{SO}_2$ và $\\text{N}_2$."
+    ],
+    "answer": "B",
+    "explanation": "Theo hai phương trình phản ứng đốt quặng $\\text{ZnS}$ và khử $\\text{ZnO}$ bằng $\\text{C}$, khí thải chủ yếu gồm $\\text{SO}_2$ và $\\text{CO}_2$.",
+    "id": "103819"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_184",
+    "passage": "**ỨNG DỤNG VÀ SẢN XUẤT ZINC (KẼM)**\n\nZinc ($\\text{Zn}$) là kim loại có nhiều ứng dụng trong công nghiệp và đời sống:\n- Tạo hợp kim: Đồng thau là hợp kim phổ biến nhất của kẽm gồm đồng và kẽm, dùng trong thiết bị truyền thông, dụng cụ âm nhạc, van nước.\n- Chống ăn mòn: Vì kẽm dễ bị oxi hóa hơn sắt, thép nên thường được mạ bao phủ lên các vật dụng bằng sắt, thép (tôn, rào kẽm gai, thiết bị trao đổi nhiệt, thân tàu biển) để bảo vệ.\n- Vi lượng sinh học: Kẽm là chất khoáng vi lượng quan trọng cấu tạo da, tóc, móng, kích thích tiêu hóa, tăng cường miễn dịch, phòng ngừa thoái hóa giác mạc và hỗ trợ phát triển thai nhi.\n\nTrong công nghiệp, $\\text{Zn}$ được sản xuất từ quặng blend theo sơ đồ:\n$$2\\text{ZnS} + 3\\text{O}_2 \\xrightarrow{t^\\circ} 2\\text{ZnO} + 2\\text{SO}_2; \\quad \\text{ZnO} + \\text{C} \\xrightarrow{t^\\circ} \\text{Zn} + \\text{CO}_2\\text{ (hoặc CO)}$$",
+    "question": "Quặng blend có thành phần chính là hợp chất nào?",
+    "options": [
+      "$\\text{ZnS}$.",
+      "$\\text{ZnO}$.",
+      "$\\text{CuS}$.",
+      "$\\text{FeS}_2$."
+    ],
+    "answer": "A",
+    "explanation": "Theo sơ đồ sản xuất kẽm từ blend, thành phần chính của quặng blend là $\\text{ZnS}$.",
+    "id": "103820"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_184",
+    "passage": "**ỨNG DỤNG VÀ SẢN XUẤT ZINC (KẼM)**\n\nZinc ($\\text{Zn}$) là kim loại có nhiều ứng dụng trong công nghiệp và đời sống:\n- Tạo hợp kim: Đồng thau là hợp kim phổ biến nhất của kẽm gồm đồng và kẽm, dùng trong thiết bị truyền thông, dụng cụ âm nhạc, van nước.\n- Chống ăn mòn: Vì kẽm dễ bị oxi hóa hơn sắt, thép nên thường được mạ bao phủ lên các vật dụng bằng sắt, thép (tôn, rào kẽm gai, thiết bị trao đổi nhiệt, thân tàu biển) để bảo vệ.\n- Vi lượng sinh học: Kẽm là chất khoáng vi lượng quan trọng cấu tạo da, tóc, móng, kích thích tiêu hóa, tăng cường miễn dịch, phòng ngừa thoái hóa giác mạc và hỗ trợ phát triển thai nhi.\n\nTrong công nghiệp, $\\text{Zn}$ được sản xuất từ quặng blend theo sơ đồ:\n$$2\\text{ZnS} + 3\\text{O}_2 \\xrightarrow{t^\\circ} 2\\text{ZnO} + 2\\text{SO}_2; \\quad \\text{ZnO} + \\text{C} \\xrightarrow{t^\\circ} \\text{Zn} + \\text{CO}_2\\text{ (hoặc CO)}$$",
+    "question": "Hợp kim đồng thau có thành phần chính là $\\text{Cu}-\\text{Zn}$. Nhận định này đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Chỉ có Cu",
+      "Chỉ có Zn và Sn"
+    ],
+    "answer": "A",
+    "explanation": "Đoạn trích nêu rõ: \"Đồng thau là hợp kim phổ biến nhất của kẽm bao gồm đồng và kẽm\".",
+    "id": "103821"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_184",
+    "passage": "**ỨNG DỤNG VÀ SẢN XUẤT ZINC (KẼM)**\n\nZinc ($\\text{Zn}$) là kim loại có nhiều ứng dụng trong công nghiệp và đời sống:\n- Tạo hợp kim: Đồng thau là hợp kim phổ biến nhất của kẽm gồm đồng và kẽm, dùng trong thiết bị truyền thông, dụng cụ âm nhạc, van nước.\n- Chống ăn mòn: Vì kẽm dễ bị oxi hóa hơn sắt, thép nên thường được mạ bao phủ lên các vật dụng bằng sắt, thép (tôn, rào kẽm gai, thiết bị trao đổi nhiệt, thân tàu biển) để bảo vệ.\n- Vi lượng sinh học: Kẽm là chất khoáng vi lượng quan trọng cấu tạo da, tóc, móng, kích thích tiêu hóa, tăng cường miễn dịch, phòng ngừa thoái hóa giác mạc và hỗ trợ phát triển thai nhi.\n\nTrong công nghiệp, $\\text{Zn}$ được sản xuất từ quặng blend theo sơ đồ:\n$$2\\text{ZnS} + 3\\text{O}_2 \\xrightarrow{t^\\circ} 2\\text{ZnO} + 2\\text{SO}_2; \\quad \\text{ZnO} + \\text{C} \\xrightarrow{t^\\circ} \\text{Zn} + \\text{CO}_2\\text{ (hoặc CO)}$$",
+    "question": "Điền cụm từ thích hợp vào chỗ trống: Kẽm là nguyên tố ___ rất quan trọng đối với các sinh vật và con người.",
+    "answer": "vi lượng",
+    "explanation": "Đoạn trích nêu rõ: \"Ngoài ra kẽm là một chất khoáng vi lượng rất quan trọng đối với các sinh vật và con người.\"",
+    "id": "103822"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_184",
+    "passage": "**ỨNG DỤNG VÀ SẢN XUẤT ZINC (KẼM)**\n\nZinc ($\\text{Zn}$) là kim loại có nhiều ứng dụng trong công nghiệp và đời sống:\n- Tạo hợp kim: Đồng thau là hợp kim phổ biến nhất của kẽm gồm đồng và kẽm, dùng trong thiết bị truyền thông, dụng cụ âm nhạc, van nước.\n- Chống ăn mòn: Vì kẽm dễ bị oxi hóa hơn sắt, thép nên thường được mạ bao phủ lên các vật dụng bằng sắt, thép (tôn, rào kẽm gai, thiết bị trao đổi nhiệt, thân tàu biển) để bảo vệ.\n- Vi lượng sinh học: Kẽm là chất khoáng vi lượng quan trọng cấu tạo da, tóc, móng, kích thích tiêu hóa, tăng cường miễn dịch, phòng ngừa thoái hóa giác mạc và hỗ trợ phát triển thai nhi.\n\nTrong công nghiệp, $\\text{Zn}$ được sản xuất từ quặng blend theo sơ đồ:\n$$2\\text{ZnS} + 3\\text{O}_2 \\xrightarrow{t^\\circ} 2\\text{ZnO} + 2\\text{SO}_2; \\quad \\text{ZnO} + \\text{C} \\xrightarrow{t^\\circ} \\text{Zn} + \\text{CO}_2\\text{ (hoặc CO)}$$",
+    "question": "Ghép từ/cụm từ thích hợp vào chỗ trống: Kẽm có tính khử mạnh hơn (1) ___. Tôn là sắt tráng (2) ___. Trong công nghiệp kẽm được sản xuất bằng phương pháp (3) ___. Khi gắn lá $\\text{Zn}$ vào vỏ tàu thép thì vỏ tàu đóng vai trò là (4) ___.",
+    "wordBank": [
+      "cathode",
+      "nhiệt luyện",
+      "Iron (Fe)",
+      "kẽm"
+    ],
+    "answer": {
+      "1": "Iron (Fe)",
+      "2": "kẽm",
+      "3": "nhiệt luyện",
+      "4": "cathode"
+    },
+    "explanation": "$\\text{Zn}$ khử mạnh hơn $\\text{Fe}$, khi gắn lên vỏ tàu thép thì $\\text{Zn}$ là anode bị ăn mòn, vỏ tàu là cathode. Tôn là sắt tráng kẽm và $\\text{Zn}$ được điều chế bằng phương pháp nhiệt luyện.",
+    "id": "103823"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_184",
+    "passage": "**ỨNG DỤNG VÀ SẢN XUẤT ZINC (KẼM)**\n\nZinc ($\\text{Zn}$) là kim loại có nhiều ứng dụng trong công nghiệp và đời sống:\n- Tạo hợp kim: Đồng thau là hợp kim phổ biến nhất của kẽm gồm đồng và kẽm, dùng trong thiết bị truyền thông, dụng cụ âm nhạc, van nước.\n- Chống ăn mòn: Vì kẽm dễ bị oxi hóa hơn sắt, thép nên thường được mạ bao phủ lên các vật dụng bằng sắt, thép (tôn, rào kẽm gai, thiết bị trao đổi nhiệt, thân tàu biển) để bảo vệ.\n- Vi lượng sinh học: Kẽm là chất khoáng vi lượng quan trọng cấu tạo da, tóc, móng, kích thích tiêu hóa, tăng cường miễn dịch, phòng ngừa thoái hóa giác mạc và hỗ trợ phát triển thai nhi.\n\nTrong công nghiệp, $\\text{Zn}$ được sản xuất từ quặng blend theo sơ đồ:\n$$2\\text{ZnS} + 3\\text{O}_2 \\xrightarrow{t^\\circ} 2\\text{ZnO} + 2\\text{SO}_2; \\quad \\text{ZnO} + \\text{C} \\xrightarrow{t^\\circ} \\text{Zn} + \\text{CO}_2\\text{ (hoặc CO)}$$",
+    "question": "Cho $19{,}5\\text{ g}$ $\\text{Zn}$ vào $200\\text{ g}$ dung dịch chứa $0{,}2\\text{ mol}$ $\\text{Fe}_2(\\text{SO}_4)_3$. Sau phản ứng hoàn toàn thu được dung dịch X. Khối lượng của dung dịch X là bao nhiêu gam?",
+    "answer": "213.9",
+    "explanation": "$n_{\\text{Zn}} = 0{,}3\\text{ mol}$, $n_{\\text{Fe}^{3+}} = 0{,}4\\text{ mol}$. Trước hết $\\text{Zn}$ khử $0{,}4\\text{ mol Fe}^{3+}$ về $\\text{Fe}^{2+}$ hết $0{,}2\\text{ mol Zn}$, còn $0{,}1\\text{ mol Zn}$ khử $0{,}1\\text{ mol Fe}^{2+}$ thành $0{,}1\\text{ mol Fe}$ ($5{,}6\\text{ g}$).\nVậy $m_{\\text{dd X}} = 200 + 19{,}5 - 5{,}6 = 213{,}9\\text{ g}$.",
+    "id": "103824"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_184",
+    "passage": "**ỨNG DỤNG VÀ SẢN XUẤT ZINC (KẼM)**\n\nZinc ($\\text{Zn}$) là kim loại có nhiều ứng dụng trong công nghiệp và đời sống:\n- Tạo hợp kim: Đồng thau là hợp kim phổ biến nhất của kẽm gồm đồng và kẽm, dùng trong thiết bị truyền thông, dụng cụ âm nhạc, van nước.\n- Chống ăn mòn: Vì kẽm dễ bị oxi hóa hơn sắt, thép nên thường được mạ bao phủ lên các vật dụng bằng sắt, thép (tôn, rào kẽm gai, thiết bị trao đổi nhiệt, thân tàu biển) để bảo vệ.\n- Vi lượng sinh học: Kẽm là chất khoáng vi lượng quan trọng cấu tạo da, tóc, móng, kích thích tiêu hóa, tăng cường miễn dịch, phòng ngừa thoái hóa giác mạc và hỗ trợ phát triển thai nhi.\n\nTrong công nghiệp, $\\text{Zn}$ được sản xuất từ quặng blend theo sơ đồ:\n$$2\\text{ZnS} + 3\\text{O}_2 \\xrightarrow{t^\\circ} 2\\text{ZnO} + 2\\text{SO}_2; \\quad \\text{ZnO} + \\text{C} \\xrightarrow{t^\\circ} \\text{Zn} + \\text{CO}_2\\text{ (hoặc CO)}$$",
+    "question": "Sản xuất $\\text{Zn}$ từ 52 tấn quặng blend (chứa $80\\%$ $\\text{ZnS}$) với hiệu suất $90\\%$. Toàn bộ kẽm thu được đúc thành $k$ tấm kích thước $600\\text{ cm}\\times 150\\text{ cm}\\times 1\\text{ cm}$, biết $D_{\\text{Zn}} = 7{,}14\\text{ g/cm}^3$. Giá trị của $k$ là:",
+    "options": [
+      "39.",
+      "54.",
+      "75.",
+      "42."
+    ],
+    "answer": "A",
+    "explanation": "Khối lượng $\\text{Zn}$ thu được: $m_{\\text{Zn}} = \\frac{52000\\times 0{,}8\\times 0{,}9}{97}\\times 65 \\approx 25088{,}66\\text{ kg}$.\nMỗi tấm nặng $600\\times 150\\times 1\\times 7{,}14 = 642{,}6\\text{ kg} \\Rightarrow k = \\frac{25088{,}66}{642{,}6} \\approx 39$.",
+    "id": "103825"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Luong_tu",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_185",
+    "passage": "**BỨC XẠ VẬT ĐEN**\n\nVật đen là vật hấp thụ hoàn toàn tất cả các bức xạ điện từ chiếu lên nó, bất kể bước sóng nào. Điều này có nghĩa là sẽ không có hiện tượng phản xạ hay tán xạ trên vật đó, cũng như không có dòng bức xạ điện từ nào đi qua vật đen. Tuy nhiên, vật đen cũng luôn bức xạ trở lại môi trường xung quanh các bức xạ điện từ gọi là *bức xạ vật đen*.\n\nĐộ sáng của bức xạ vật đen ở một bước sóng nhất định phụ thuộc vào nhiệt độ của vật đen. Đồ thị độ sáng theo bước sóng của vật đen được gọi là *đường cong vật đen*. Hình 1 thể hiện các đường cong vật đen của cùng một vật đen ở 3 nhiệt độ khác nhau ($300\\text{ K}$, $400\\text{ K}$, $500\\text{ K}$).\n\n*(Lưu ý: $1\\text{ W} = 1\\text{ J/s}$. Ở bước sóng trên $25\\cdot 10^{-6}\\text{ m}$, độ sáng của vật đen tương ứng với mỗi nhiệt độ tiếp tục giảm.)*",
+    "images": [
+      "/diagrams/kh_de04_blackbody.svg"
+    ],
+    "question": "Dựa vào văn bản và Hình 1, xác định tính Đúng/Sai của các phát biểu sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Vật đen chỉ hấp thụ các bức xạ điện từ và không bức xạ trở lại các bức xạ điện từ."
+      },
+      {
+        "id": "b",
+        "text": "Đồ thị độ sáng theo bước sóng của vật đen là đường đồ thị có cực trị."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Vật đen hấp thụ hoàn toàn bức xạ chiếu tới nhưng luôn bức xạ trở lại môi trường (a sai).\nQuan sát Hình 1 thấy mỗi đường cong đều có một điểm cực đại (b đúng).",
+    "id": "103826"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Luong_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_185",
+    "passage": "**BỨC XẠ VẬT ĐEN**\n\nVật đen là vật hấp thụ hoàn toàn tất cả các bức xạ điện từ chiếu lên nó, bất kể bước sóng nào. Điều này có nghĩa là sẽ không có hiện tượng phản xạ hay tán xạ trên vật đó, cũng như không có dòng bức xạ điện từ nào đi qua vật đen. Tuy nhiên, vật đen cũng luôn bức xạ trở lại môi trường xung quanh các bức xạ điện từ gọi là *bức xạ vật đen*.\n\nĐộ sáng của bức xạ vật đen ở một bước sóng nhất định phụ thuộc vào nhiệt độ của vật đen. Đồ thị độ sáng theo bước sóng của vật đen được gọi là *đường cong vật đen*. Hình 1 thể hiện các đường cong vật đen của cùng một vật đen ở 3 nhiệt độ khác nhau ($300\\text{ K}$, $400\\text{ K}$, $500\\text{ K}$).\n\n*(Lưu ý: $1\\text{ W} = 1\\text{ J/s}$. Ở bước sóng trên $25\\cdot 10^{-6}\\text{ m}$, độ sáng của vật đen tương ứng với mỗi nhiệt độ tiếp tục giảm.)*",
+    "images": [
+      "/diagrams/kh_de04_blackbody.svg"
+    ],
+    "question": "Diện tích bên dưới mỗi đường cong vật đen cho biết tổng năng lượng phát ra mỗi giây trên $1\\text{ m}^2$ vật đen. Sắp xếp nào đúng theo thứ tự tăng dần tổng năng lượng phát ra ứng với 3 nhiệt độ trên Hình 1?",
+    "options": [
+      "300 K, 500 K, 400 K.",
+      "300 K, 400 K, 500 K.",
+      "400 K, 500 K, 300 K.",
+      "500 K, 400 K, 300 K."
+    ],
+    "answer": "B",
+    "explanation": "Trên Hình 1, khi nhiệt độ tăng thì diện tích bên dưới đường cong vật đen tăng theo, nên thứ tự tăng dần là $300\\text{ K}, 400\\text{ K}, 500\\text{ K}$.",
+    "id": "103827"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Luong_tu",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_185",
+    "passage": "**BỨC XẠ VẬT ĐEN**\n\nVật đen là vật hấp thụ hoàn toàn tất cả các bức xạ điện từ chiếu lên nó, bất kể bước sóng nào. Điều này có nghĩa là sẽ không có hiện tượng phản xạ hay tán xạ trên vật đó, cũng như không có dòng bức xạ điện từ nào đi qua vật đen. Tuy nhiên, vật đen cũng luôn bức xạ trở lại môi trường xung quanh các bức xạ điện từ gọi là *bức xạ vật đen*.\n\nĐộ sáng của bức xạ vật đen ở một bước sóng nhất định phụ thuộc vào nhiệt độ của vật đen. Đồ thị độ sáng theo bước sóng của vật đen được gọi là *đường cong vật đen*. Hình 1 thể hiện các đường cong vật đen của cùng một vật đen ở 3 nhiệt độ khác nhau ($300\\text{ K}$, $400\\text{ K}$, $500\\text{ K}$).\n\n*(Lưu ý: $1\\text{ W} = 1\\text{ J/s}$. Ở bước sóng trên $25\\cdot 10^{-6}\\text{ m}$, độ sáng của vật đen tương ứng với mỗi nhiệt độ tiếp tục giảm.)*",
+    "images": [
+      "/diagrams/kh_de04_blackbody.svg"
+    ],
+    "question": "Quan sát Hình 1 và kéo thả số thích hợp: Đường cong của vật đen ở nhiệt độ $400\\text{ K}$ đạt cực đại khi có bước sóng xấp xỉ (1) ___$\\cdot 10^{-6}\\text{ m}$ và độ sáng xấp xỉ (2) ___$\\cdot 10^{-6}\\text{ W/m}^3$.",
+    "wordBank": [
+      "7",
+      "40",
+      "6",
+      "130",
+      "10",
+      "20"
+    ],
+    "answer": {
+      "1": "7",
+      "2": "40"
+    },
+    "explanation": "Nhìn đường nét đứt ứng với $400\\text{ K}$ trên Hình 1, đỉnh cực đại nằm tại bước sóng khoảng $7\\cdot 10^{-6}\\text{ m}$ và độ sáng xấp xỉ $40\\cdot 10^{-6}\\text{ W/m}^3$.",
+    "id": "103828"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Luong_tu",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_185",
+    "passage": "**BỨC XẠ VẬT ĐEN**\n\nVật đen là vật hấp thụ hoàn toàn tất cả các bức xạ điện từ chiếu lên nó, bất kể bước sóng nào. Điều này có nghĩa là sẽ không có hiện tượng phản xạ hay tán xạ trên vật đó, cũng như không có dòng bức xạ điện từ nào đi qua vật đen. Tuy nhiên, vật đen cũng luôn bức xạ trở lại môi trường xung quanh các bức xạ điện từ gọi là *bức xạ vật đen*.\n\nĐộ sáng của bức xạ vật đen ở một bước sóng nhất định phụ thuộc vào nhiệt độ của vật đen. Đồ thị độ sáng theo bước sóng của vật đen được gọi là *đường cong vật đen*. Hình 1 thể hiện các đường cong vật đen của cùng một vật đen ở 3 nhiệt độ khác nhau ($300\\text{ K}$, $400\\text{ K}$, $500\\text{ K}$).\n\n*(Lưu ý: $1\\text{ W} = 1\\text{ J/s}$. Ở bước sóng trên $25\\cdot 10^{-6}\\text{ m}$, độ sáng của vật đen tương ứng với mỗi nhiệt độ tiếp tục giảm.)*",
+    "images": [
+      "/diagrams/kh_de04_blackbody.svg",
+      "/diagrams/kh_de04_c85.svg"
+    ],
+    "question": "Dựa vào Hình 1, trong hình 4 đồ thị A, B, C, D dưới đây, tập hợp đường cong vật đen nào biểu diễn chính xác nhất đối với các ngôi sao có đường kính bằng nhau với nhiệt độ bề mặt $3000\\text{ K}$, $6000\\text{ K}$ và $9000\\text{ K}$?",
+    "options": [
+      "Hình A",
+      "Hình B",
+      "Hình C",
+      "Hình D"
+    ],
+    "answer": "D",
+    "explanation": "Theo Hình 1, khi nhiệt độ tăng thì độ sáng cực đại tăng và bước sóng ứng với cực đại dịch chuyển sang trái (giảm).\nDo đó đường $9000\\text{ K}$ cao nhất và đỉnh lệch trái nhất, phù hợp với Hình D.",
+    "id": "103829"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Luong_tu",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_185",
+    "passage": "**BỨC XẠ VẬT ĐEN**\n\nVật đen là vật hấp thụ hoàn toàn tất cả các bức xạ điện từ chiếu lên nó, bất kể bước sóng nào. Điều này có nghĩa là sẽ không có hiện tượng phản xạ hay tán xạ trên vật đó, cũng như không có dòng bức xạ điện từ nào đi qua vật đen. Tuy nhiên, vật đen cũng luôn bức xạ trở lại môi trường xung quanh các bức xạ điện từ gọi là *bức xạ vật đen*.\n\nĐộ sáng của bức xạ vật đen ở một bước sóng nhất định phụ thuộc vào nhiệt độ của vật đen. Đồ thị độ sáng theo bước sóng của vật đen được gọi là *đường cong vật đen*. Hình 1 thể hiện các đường cong vật đen của cùng một vật đen ở 3 nhiệt độ khác nhau ($300\\text{ K}$, $400\\text{ K}$, $500\\text{ K}$).\n\n*(Lưu ý: $1\\text{ W} = 1\\text{ J/s}$. Ở bước sóng trên $25\\cdot 10^{-6}\\text{ m}$, độ sáng của vật đen tương ứng với mỗi nhiệt độ tiếp tục giảm.)*",
+    "images": [
+      "/diagrams/kh_de04_blackbody.svg"
+    ],
+    "question": "Chọn cụm từ thích hợp (tăng / giảm / tăng rồi giảm / giảm rồi tăng): Tần số bức xạ tăng khi bước sóng giảm. Dựa trên Hình 1, khi tần số của bức xạ vật đen tăng lên thì độ sáng của bức xạ ___.",
+    "answer": "tăng rồi giảm",
+    "explanation": "Khi bước sóng giảm (từ phải sang trái trên Hình 1) tức tần số tăng, đường cong độ sáng đi lên đạt cực đại rồi giảm xuống, nên độ sáng tăng rồi giảm.",
+    "id": "103830"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Luong_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_185",
+    "passage": "**BỨC XẠ VẬT ĐEN**\n\nVật đen là vật hấp thụ hoàn toàn tất cả các bức xạ điện từ chiếu lên nó, bất kể bước sóng nào. Điều này có nghĩa là sẽ không có hiện tượng phản xạ hay tán xạ trên vật đó, cũng như không có dòng bức xạ điện từ nào đi qua vật đen. Tuy nhiên, vật đen cũng luôn bức xạ trở lại môi trường xung quanh các bức xạ điện từ gọi là *bức xạ vật đen*.\n\nĐộ sáng của bức xạ vật đen ở một bước sóng nhất định phụ thuộc vào nhiệt độ của vật đen. Đồ thị độ sáng theo bước sóng của vật đen được gọi là *đường cong vật đen*. Hình 1 thể hiện các đường cong vật đen của cùng một vật đen ở 3 nhiệt độ khác nhau ($300\\text{ K}$, $400\\text{ K}$, $500\\text{ K}$).\n\n*(Lưu ý: $1\\text{ W} = 1\\text{ J/s}$. Ở bước sóng trên $25\\cdot 10^{-6}\\text{ m}$, độ sáng của vật đen tương ứng với mỗi nhiệt độ tiếp tục giảm.)*",
+    "images": [
+      "/diagrams/kh_de04_blackbody.svg"
+    ],
+    "question": "Ở nhiệt độ $500\\text{ K}$ và bước sóng $40\\cdot 10^{-6}\\text{ m}$, độ sáng của vật đen có thể nhận giá trị nào?",
+    "options": [
+      "Trong khoảng $5\\cdot 10^{-6}\\text{ W/m}^3$ và $10\\cdot 10^{-6}\\text{ W/m}^3$.",
+      "Nhỏ hơn $5\\cdot 10^{-6}\\text{ W/m}^3$.",
+      "Trong khoảng $10\\cdot 10^{-6}\\text{ W/m}^3$ và $20\\cdot 10^{-6}\\text{ W/m}^3$.",
+      "Trong khoảng $20\\cdot 10^{-6}\\text{ W/m}^3$ và $30\\cdot 10^{-6}\\text{ W/m}^3$."
+    ],
+    "answer": "B",
+    "explanation": "Ở $500\\text{ K}$, tại bước sóng $24\\cdot 10^{-6}\\text{ m}$ độ sáng đã dưới $5\\cdot 10^{-6}\\text{ W/m}^3$ và tiếp tục giảm trên $25\\cdot 10^{-6}\\text{ m}$, nên tại $40\\cdot 10^{-6}\\text{ m}$ độ sáng nhỏ hơn $5\\cdot 10^{-6}\\text{ W/m}^3$.",
+    "id": "103831"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_186",
+    "passage": "**ẢNH HƯỞNG CỦA CHẶT PHÁ RỪNG ĐẾN SỰ THẤT THOÁT KHOÁNG TRONG ĐẤT**\n\nĐể nghiên cứu ảnh hưởng của chặt phá rừng đến sự thất thoát lượng khoáng trong đất, người ta chọn hai lô trong một khu rừng với điều kiện ban đầu như nhau:\n- **Lô A:** Không chặt phá rừng và không sử dụng thuốc diệt cỏ trong thời gian nghiên cứu.\n- **Lô B:** Trải qua ba giai đoạn: giai đoạn I (rừng chưa bị chặt phá), giai đoạn II (rừng bị chặt hoàn toàn và sử dụng thuốc diệt cỏ để ngăn thảm thực vật phát triển nhưng không tiêu diệt hết động vật), giai đoạn III (ngừng sử dụng thuốc diệt cỏ nên thảm thực vật bắt đầu phát triển tự nhiên).\n\n| Chỉ tiêu | Lô | GĐ I (Năm 1) | GĐ I (Năm 2) | GĐ I (Năm 3) | GĐ II (Năm 4) | GĐ II (Năm 5) | GĐ II (Năm 6) | GĐ III (Năm 7) | GĐ III (Năm 8) | GĐ III (Năm 9) | GĐ III (Năm 10) |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Sinh khối thực vật (g/m²) | Lô A | 780 | 782 | 780 | 779 | 778 | 780 | 782 | 781 | 780 | 779 |\n| Sinh khối thực vật (g/m²) | Lô B | 779 | 781 | 780 | 0 | 0 | 0 | 50 | 120 | 250 | 400 |\n| Lượng khoáng thất thoát (kg/ha) | Lô A | 13 | 9 | 13 | 13 | 14 | 13 | 12 | 13 | 12 | 13 |\n| Lượng khoáng thất thoát (kg/ha) | Lô B | 14 | 10 | 13 | 65 | 72 | 76 | 55 | 35 | 20 | 18 |",
+    "question": "Từ kết quả nghiên cứu ở lô B, có thể rút ra kết luận nào về diễn thế sinh thái?",
+    "options": [
+      "Ở lô B đã xảy ra diễn thế nguyên sinh.",
+      "Ở lô B đã xảy ra diễn thế thứ sinh.",
+      "Ở lô B không xảy ra diễn thế.",
+      "Ở lô B diễn ra cả hai loại diễn thế cùng lúc."
+    ],
+    "answer": "B",
+    "explanation": "Lô B vốn có rừng (quần xã sinh vật) bị chặt phá rồi tự phục hồi ở giai đoạn III, nên đây là diễn thế thứ sinh.",
+    "id": "103832"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_186",
+    "passage": "**ẢNH HƯỞNG CỦA CHẶT PHÁ RỪNG ĐẾN SỰ THẤT THOÁT KHOÁNG TRONG ĐẤT**\n\nĐể nghiên cứu ảnh hưởng của chặt phá rừng đến sự thất thoát lượng khoáng trong đất, người ta chọn hai lô trong một khu rừng với điều kiện ban đầu như nhau:\n- **Lô A:** Không chặt phá rừng và không sử dụng thuốc diệt cỏ trong thời gian nghiên cứu.\n- **Lô B:** Trải qua ba giai đoạn: giai đoạn I (rừng chưa bị chặt phá), giai đoạn II (rừng bị chặt hoàn toàn và sử dụng thuốc diệt cỏ để ngăn thảm thực vật phát triển nhưng không tiêu diệt hết động vật), giai đoạn III (ngừng sử dụng thuốc diệt cỏ nên thảm thực vật bắt đầu phát triển tự nhiên).\n\n| Chỉ tiêu | Lô | GĐ I (Năm 1) | GĐ I (Năm 2) | GĐ I (Năm 3) | GĐ II (Năm 4) | GĐ II (Năm 5) | GĐ II (Năm 6) | GĐ III (Năm 7) | GĐ III (Năm 8) | GĐ III (Năm 9) | GĐ III (Năm 10) |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Sinh khối thực vật (g/m²) | Lô A | 780 | 782 | 780 | 779 | 778 | 780 | 782 | 781 | 780 | 779 |\n| Sinh khối thực vật (g/m²) | Lô B | 779 | 781 | 780 | 0 | 0 | 0 | 50 | 120 | 250 | 400 |\n| Lượng khoáng thất thoát (kg/ha) | Lô A | 13 | 9 | 13 | 13 | 14 | 13 | 12 | 13 | 12 | 13 |\n| Lượng khoáng thất thoát (kg/ha) | Lô B | 14 | 10 | 13 | 65 | 72 | 76 | 55 | 35 | 20 | 18 |",
+    "question": "Trong giai đoạn III, điều gì xảy ra với sinh khối thực vật ở lô B?",
+    "options": [
+      "Sinh khối thực vật tiếp tục giảm.",
+      "Sinh khối thực vật tăng dần do thảm thực vật tự nhiên phát triển trở lại.",
+      "Sinh khối thực vật không thay đổi so với giai đoạn II.",
+      "Sinh khối thực vật giảm xuống thấp hơn giai đoạn II."
+    ],
+    "answer": "B",
+    "explanation": "Theo bảng số liệu, từ năm 7 đến năm 10 (giai đoạn III), sinh khối thực vật ở lô B tăng từ $50$ lên $400\\text{ g/m}^2$.",
+    "id": "103833"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_186",
+    "passage": "**ẢNH HƯỞNG CỦA CHẶT PHÁ RỪNG ĐẾN SỰ THẤT THOÁT KHOÁNG TRONG ĐẤT**\n\nĐể nghiên cứu ảnh hưởng của chặt phá rừng đến sự thất thoát lượng khoáng trong đất, người ta chọn hai lô trong một khu rừng với điều kiện ban đầu như nhau:\n- **Lô A:** Không chặt phá rừng và không sử dụng thuốc diệt cỏ trong thời gian nghiên cứu.\n- **Lô B:** Trải qua ba giai đoạn: giai đoạn I (rừng chưa bị chặt phá), giai đoạn II (rừng bị chặt hoàn toàn và sử dụng thuốc diệt cỏ để ngăn thảm thực vật phát triển nhưng không tiêu diệt hết động vật), giai đoạn III (ngừng sử dụng thuốc diệt cỏ nên thảm thực vật bắt đầu phát triển tự nhiên).\n\n| Chỉ tiêu | Lô | GĐ I (Năm 1) | GĐ I (Năm 2) | GĐ I (Năm 3) | GĐ II (Năm 4) | GĐ II (Năm 5) | GĐ II (Năm 6) | GĐ III (Năm 7) | GĐ III (Năm 8) | GĐ III (Năm 9) | GĐ III (Năm 10) |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Sinh khối thực vật (g/m²) | Lô A | 780 | 782 | 780 | 779 | 778 | 780 | 782 | 781 | 780 | 779 |\n| Sinh khối thực vật (g/m²) | Lô B | 779 | 781 | 780 | 0 | 0 | 0 | 50 | 120 | 250 | 400 |\n| Lượng khoáng thất thoát (kg/ha) | Lô A | 13 | 9 | 13 | 13 | 14 | 13 | 12 | 13 | 12 | 13 |\n| Lượng khoáng thất thoát (kg/ha) | Lô B | 14 | 10 | 13 | 65 | 72 | 76 | 55 | 35 | 20 | 18 |",
+    "question": "Sinh khối thực vật ở lô A thay đổi thế nào trong suốt thí nghiệm?",
+    "options": [
+      "Có biến động nhưng không đáng kể.",
+      "Tăng đáng kể qua các năm.",
+      "Không thay đổi trong suốt thí nghiệm.",
+      "Tăng mạnh ở giai đoạn III."
+    ],
+    "answer": "A",
+    "explanation": "Sinh khối thực vật ở lô A dao động quanh mức $778 - 782\\text{ g/m}^2$ suốt 10 năm, biến động rất nhỏ.",
+    "id": "103834"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_186",
+    "passage": "**ẢNH HƯỞNG CỦA CHẶT PHÁ RỪNG ĐẾN SỰ THẤT THOÁT KHOÁNG TRONG ĐẤT**\n\nĐể nghiên cứu ảnh hưởng của chặt phá rừng đến sự thất thoát lượng khoáng trong đất, người ta chọn hai lô trong một khu rừng với điều kiện ban đầu như nhau:\n- **Lô A:** Không chặt phá rừng và không sử dụng thuốc diệt cỏ trong thời gian nghiên cứu.\n- **Lô B:** Trải qua ba giai đoạn: giai đoạn I (rừng chưa bị chặt phá), giai đoạn II (rừng bị chặt hoàn toàn và sử dụng thuốc diệt cỏ để ngăn thảm thực vật phát triển nhưng không tiêu diệt hết động vật), giai đoạn III (ngừng sử dụng thuốc diệt cỏ nên thảm thực vật bắt đầu phát triển tự nhiên).\n\n| Chỉ tiêu | Lô | GĐ I (Năm 1) | GĐ I (Năm 2) | GĐ I (Năm 3) | GĐ II (Năm 4) | GĐ II (Năm 5) | GĐ II (Năm 6) | GĐ III (Năm 7) | GĐ III (Năm 8) | GĐ III (Năm 9) | GĐ III (Năm 10) |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Sinh khối thực vật (g/m²) | Lô A | 780 | 782 | 780 | 779 | 778 | 780 | 782 | 781 | 780 | 779 |\n| Sinh khối thực vật (g/m²) | Lô B | 779 | 781 | 780 | 0 | 0 | 0 | 50 | 120 | 250 | 400 |\n| Lượng khoáng thất thoát (kg/ha) | Lô A | 13 | 9 | 13 | 13 | 14 | 13 | 12 | 13 | 12 | 13 |\n| Lượng khoáng thất thoát (kg/ha) | Lô B | 14 | 10 | 13 | 65 | 72 | 76 | 55 | 35 | 20 | 18 |",
+    "question": "Kết luận nào dưới đây là đúng khi so sánh lô A và lô B?",
+    "options": [
+      "Lượng khoáng thất thoát ở lô B luôn thấp hơn so với lô A.",
+      "Lô B chịu thất thoát khoáng cao nhất trong giai đoạn II do không có lớp thảm thực vật bảo vệ.",
+      "Sinh khối thực vật ở lô B luôn cao hơn lô A qua mọi giai đoạn.",
+      "Lô A có lượng khoáng thất thoát cao hơn lô B trong giai đoạn III."
+    ],
+    "answer": "B",
+    "explanation": "Ở giai đoạn II, sinh khối thực vật lô B bằng $0$ và lượng khoáng thất thoát tăng vọt lên $65 - 76\\text{ kg/ha}$.",
+    "id": "103835"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_186",
+    "passage": "**ẢNH HƯỞNG CỦA CHẶT PHÁ RỪNG ĐẾN SỰ THẤT THOÁT KHOÁNG TRONG ĐẤT**\n\nĐể nghiên cứu ảnh hưởng của chặt phá rừng đến sự thất thoát lượng khoáng trong đất, người ta chọn hai lô trong một khu rừng với điều kiện ban đầu như nhau:\n- **Lô A:** Không chặt phá rừng và không sử dụng thuốc diệt cỏ trong thời gian nghiên cứu.\n- **Lô B:** Trải qua ba giai đoạn: giai đoạn I (rừng chưa bị chặt phá), giai đoạn II (rừng bị chặt hoàn toàn và sử dụng thuốc diệt cỏ để ngăn thảm thực vật phát triển nhưng không tiêu diệt hết động vật), giai đoạn III (ngừng sử dụng thuốc diệt cỏ nên thảm thực vật bắt đầu phát triển tự nhiên).\n\n| Chỉ tiêu | Lô | GĐ I (Năm 1) | GĐ I (Năm 2) | GĐ I (Năm 3) | GĐ II (Năm 4) | GĐ II (Năm 5) | GĐ II (Năm 6) | GĐ III (Năm 7) | GĐ III (Năm 8) | GĐ III (Năm 9) | GĐ III (Năm 10) |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Sinh khối thực vật (g/m²) | Lô A | 780 | 782 | 780 | 779 | 778 | 780 | 782 | 781 | 780 | 779 |\n| Sinh khối thực vật (g/m²) | Lô B | 779 | 781 | 780 | 0 | 0 | 0 | 50 | 120 | 250 | 400 |\n| Lượng khoáng thất thoát (kg/ha) | Lô A | 13 | 9 | 13 | 13 | 14 | 13 | 12 | 13 | 12 | 13 |\n| Lượng khoáng thất thoát (kg/ha) | Lô B | 14 | 10 | 13 | 65 | 72 | 76 | 55 | 35 | 20 | 18 |",
+    "question": "Từ kết quả thí nghiệm, điều nào dưới đây KHÔNG đúng về vai trò của thực vật trong việc giữ lại khoáng chất trong đất?",
+    "options": [
+      "Thực vật giúp giảm xói mòn đất thông qua hệ thống rễ.",
+      "Thực vật hấp thụ và tái chế khoáng chất, hạn chế lượng khoáng bị thất thoát.",
+      "Sự phát triển của thực vật làm tăng lượng khoáng thất thoát.",
+      "Thực vật đóng vai trò quan trọng trong việc bảo vệ đất trước tác động của môi trường."
+    ],
+    "answer": "C",
+    "explanation": "Thảm thực vật phát triển giúp giữ khoáng và giảm lượng khoáng thất thoát, không phải làm tăng thất thoát.",
+    "id": "103836"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_186",
+    "passage": "**ẢNH HƯỞNG CỦA CHẶT PHÁ RỪNG ĐẾN SỰ THẤT THOÁT KHOÁNG TRONG ĐẤT**\n\nĐể nghiên cứu ảnh hưởng của chặt phá rừng đến sự thất thoát lượng khoáng trong đất, người ta chọn hai lô trong một khu rừng với điều kiện ban đầu như nhau:\n- **Lô A:** Không chặt phá rừng và không sử dụng thuốc diệt cỏ trong thời gian nghiên cứu.\n- **Lô B:** Trải qua ba giai đoạn: giai đoạn I (rừng chưa bị chặt phá), giai đoạn II (rừng bị chặt hoàn toàn và sử dụng thuốc diệt cỏ để ngăn thảm thực vật phát triển nhưng không tiêu diệt hết động vật), giai đoạn III (ngừng sử dụng thuốc diệt cỏ nên thảm thực vật bắt đầu phát triển tự nhiên).\n\n| Chỉ tiêu | Lô | GĐ I (Năm 1) | GĐ I (Năm 2) | GĐ I (Năm 3) | GĐ II (Năm 4) | GĐ II (Năm 5) | GĐ II (Năm 6) | GĐ III (Năm 7) | GĐ III (Năm 8) | GĐ III (Năm 9) | GĐ III (Năm 10) |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Sinh khối thực vật (g/m²) | Lô A | 780 | 782 | 780 | 779 | 778 | 780 | 782 | 781 | 780 | 779 |\n| Sinh khối thực vật (g/m²) | Lô B | 779 | 781 | 780 | 0 | 0 | 0 | 50 | 120 | 250 | 400 |\n| Lượng khoáng thất thoát (kg/ha) | Lô A | 13 | 9 | 13 | 13 | 14 | 13 | 12 | 13 | 12 | 13 |\n| Lượng khoáng thất thoát (kg/ha) | Lô B | 14 | 10 | 13 | 65 | 72 | 76 | 55 | 35 | 20 | 18 |",
+    "question": "Vào năm thứ 9, lượng khoáng thất thoát ở lô B thấp hơn bao nhiêu $\\text{kg/ha}$ so với năm thứ 6?",
+    "answer": "56",
+    "explanation": "Lượng khoáng thất thoát ở lô B năm thứ 6 là $76\\text{ kg/ha}$, năm thứ 9 là $20\\text{ kg/ha}$, chênh lệch là $76 - 20 = 56\\text{ kg/ha}$.",
+    "id": "103837"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_186",
+    "passage": "**ẢNH HƯỞNG CỦA CHẶT PHÁ RỪNG ĐẾN SỰ THẤT THOÁT KHOÁNG TRONG ĐẤT**\n\nĐể nghiên cứu ảnh hưởng của chặt phá rừng đến sự thất thoát lượng khoáng trong đất, người ta chọn hai lô trong một khu rừng với điều kiện ban đầu như nhau:\n- **Lô A:** Không chặt phá rừng và không sử dụng thuốc diệt cỏ trong thời gian nghiên cứu.\n- **Lô B:** Trải qua ba giai đoạn: giai đoạn I (rừng chưa bị chặt phá), giai đoạn II (rừng bị chặt hoàn toàn và sử dụng thuốc diệt cỏ để ngăn thảm thực vật phát triển nhưng không tiêu diệt hết động vật), giai đoạn III (ngừng sử dụng thuốc diệt cỏ nên thảm thực vật bắt đầu phát triển tự nhiên).\n\n| Chỉ tiêu | Lô | GĐ I (Năm 1) | GĐ I (Năm 2) | GĐ I (Năm 3) | GĐ II (Năm 4) | GĐ II (Năm 5) | GĐ II (Năm 6) | GĐ III (Năm 7) | GĐ III (Năm 8) | GĐ III (Năm 9) | GĐ III (Năm 10) |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Sinh khối thực vật (g/m²) | Lô A | 780 | 782 | 780 | 779 | 778 | 780 | 782 | 781 | 780 | 779 |\n| Sinh khối thực vật (g/m²) | Lô B | 779 | 781 | 780 | 0 | 0 | 0 | 50 | 120 | 250 | 400 |\n| Lượng khoáng thất thoát (kg/ha) | Lô A | 13 | 9 | 13 | 13 | 14 | 13 | 12 | 13 | 12 | 13 |\n| Lượng khoáng thất thoát (kg/ha) | Lô B | 14 | 10 | 13 | 65 | 72 | 76 | 55 | 35 | 20 | 18 |",
+    "question": "Xác định tính Đúng/Sai của các nhận định sau dựa trên nghiên cứu chặt phá rừng:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Lô A là lô đối chứng, lô B là lô thí nghiệm."
+      },
+      {
+        "id": "b",
+        "text": "Ở lô B, giai đoạn I có sinh khối thực vật lớn nhất và lượng khoáng thất thoát hằng năm là nhỏ nhất."
+      },
+      {
+        "id": "c",
+        "text": "Ở lô B, giai đoạn II có lượng khoáng thất thoát hằng năm tăng làm lượng khoáng trong đất giảm dần."
+      },
+      {
+        "id": "d",
+        "text": "Ở lô B, giai đoạn III xảy ra diễn thế nguyên sinh với sinh khối thực vật tăng dần."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng; d: Sai",
+    "explanation": "Lô A giữ nguyên để đối chứng, lô B thí nghiệm (a đúng); giai đoạn I ở lô B sinh khối $779-781$ cao nhất và thất thoát $10-14$ nhỏ nhất (b đúng); giai đoạn II thất thoát $65-76$ làm nghèo khoáng đất (c đúng); giai đoạn III là diễn thế thứ sinh (d sai).",
+    "id": "103838"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_187",
+    "passage": "**BIẾN ĐỘNG NHIỆT ĐỘ VÀ GIỚI HẠN SINH THÁI CỦA VẬT NUÔI**\n\nBiểu đồ nhiệt độ biểu thị sự biến động về nhiệt độ giả định cao nhất và thấp nhất theo tháng ở một vùng. Thời gian sinh trưởng từ khi bắt đầu nuôi trong môi trường tự nhiên đến khi xuất chuồng của các giống vật nuôi A, B, C và D tối thiểu là 160 ngày. Giả sử các điều kiện sinh thái khác không ảnh hưởng đến sức sống; khi nhiệt độ môi trường thấp hơn giới hạn dưới hoặc cao hơn giới hạn trên thì vật nuôi sẽ bị chết.\n\n| Giống vật nuôi | Giới hạn sinh thái (°C) |\n|---|---|\n| Giống A | 12 – 32 |\n| Giống B | 8 – 26 |\n| Giống C | 14 – 40 |\n| Giống D | 5 – 25 |",
+    "images": [
+      "/diagrams/kh_de04_nhietdo.svg"
+    ],
+    "question": "Điền tên giống vật nuôi phù hợp nhất (Giống A, Giống B, Giống C hoặc Giống D): Giống phù hợp nhất để nuôi ở vùng này (tối thiểu 160 ngày liên tục) là ___.",
+    "answer": "Giống C",
+    "explanation": "Giống C có giới hạn $14-40^\\circ\\text{C}$. Từ tháng 5 đến tháng 11, nhiệt độ thấp nhất đều $\\ge 15^\\circ\\text{C}$ và cao nhất $\\le 34^\\circ\\text{C}$, đủ thời gian $>160$ ngày để sinh trưởng và xuất chuồng.",
+    "id": "103839"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_187",
+    "passage": "**BIẾN ĐỘNG NHIỆT ĐỘ VÀ GIỚI HẠN SINH THÁI CỦA VẬT NUÔI**\n\nBiểu đồ nhiệt độ biểu thị sự biến động về nhiệt độ giả định cao nhất và thấp nhất theo tháng ở một vùng. Thời gian sinh trưởng từ khi bắt đầu nuôi trong môi trường tự nhiên đến khi xuất chuồng của các giống vật nuôi A, B, C và D tối thiểu là 160 ngày. Giả sử các điều kiện sinh thái khác không ảnh hưởng đến sức sống; khi nhiệt độ môi trường thấp hơn giới hạn dưới hoặc cao hơn giới hạn trên thì vật nuôi sẽ bị chết.\n\n| Giống vật nuôi | Giới hạn sinh thái (°C) |\n|---|---|\n| Giống A | 12 – 32 |\n| Giống B | 8 – 26 |\n| Giống C | 14 – 40 |\n| Giống D | 5 – 25 |",
+    "images": [
+      "/diagrams/kh_de04_nhietdo.svg"
+    ],
+    "question": "Nếu nuôi giống phù hợp nhất ở vùng này (giống C), thời gian thích hợp bắt đầu từ tháng mấy (nhập số tháng)?",
+    "answer": "5",
+    "explanation": "Từ tháng 5, nhiệt độ thấp nhất đạt $15^\\circ\\text{C} > 14^\\circ\\text{C}$ và duy trì trong giới hạn của giống C đến tháng 11 (hơn 160 ngày).",
+    "id": "103840"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_187",
+    "passage": "**BIẾN ĐỘNG NHIỆT ĐỘ VÀ GIỚI HẠN SINH THÁI CỦA VẬT NUÔI**\n\nBiểu đồ nhiệt độ biểu thị sự biến động về nhiệt độ giả định cao nhất và thấp nhất theo tháng ở một vùng. Thời gian sinh trưởng từ khi bắt đầu nuôi trong môi trường tự nhiên đến khi xuất chuồng của các giống vật nuôi A, B, C và D tối thiểu là 160 ngày. Giả sử các điều kiện sinh thái khác không ảnh hưởng đến sức sống; khi nhiệt độ môi trường thấp hơn giới hạn dưới hoặc cao hơn giới hạn trên thì vật nuôi sẽ bị chết.\n\n| Giống vật nuôi | Giới hạn sinh thái (°C) |\n|---|---|\n| Giống A | 12 – 32 |\n| Giống B | 8 – 26 |\n| Giống C | 14 – 40 |\n| Giống D | 5 – 25 |",
+    "images": [
+      "/diagrams/kh_de04_nhietdo.svg"
+    ],
+    "question": "Giống vật nuôi có giới hạn dưới thấp nhất là:",
+    "options": [
+      "giống B.",
+      "giống C.",
+      "giống D.",
+      "giống A."
+    ],
+    "answer": "C",
+    "explanation": "Theo bảng giới hạn sinh thái, giống D có giới hạn dưới là $5^\\circ\\text{C}$, thấp nhất trong bốn giống.",
+    "id": "103841"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_187",
+    "passage": "**BIẾN ĐỘNG NHIỆT ĐỘ VÀ GIỚI HẠN SINH THÁI CỦA VẬT NUÔI**\n\nBiểu đồ nhiệt độ biểu thị sự biến động về nhiệt độ giả định cao nhất và thấp nhất theo tháng ở một vùng. Thời gian sinh trưởng từ khi bắt đầu nuôi trong môi trường tự nhiên đến khi xuất chuồng của các giống vật nuôi A, B, C và D tối thiểu là 160 ngày. Giả sử các điều kiện sinh thái khác không ảnh hưởng đến sức sống; khi nhiệt độ môi trường thấp hơn giới hạn dưới hoặc cao hơn giới hạn trên thì vật nuôi sẽ bị chết.\n\n| Giống vật nuôi | Giới hạn sinh thái (°C) |\n|---|---|\n| Giống A | 12 – 32 |\n| Giống B | 8 – 26 |\n| Giống C | 14 – 40 |\n| Giống D | 5 – 25 |",
+    "images": [
+      "/diagrams/kh_de04_nhietdo.svg"
+    ],
+    "question": "Giống vật nuôi có giới hạn sinh thái về nhiệt rộng nhất là:",
+    "options": [
+      "giống B.",
+      "giống C.",
+      "giống D.",
+      "giống A."
+    ],
+    "answer": "B",
+    "explanation": "Biên độ nhiệt của các giống: A ($32-12=20^\\circ\\text{C}$), B ($26-8=18^\\circ\\text{C}$), C ($40-14=26^\\circ\\text{C}$), D ($25-5=20^\\circ\\text{C}$). Vậy giống C rộng nhất.",
+    "id": "103842"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_187",
+    "passage": "**BIẾN ĐỘNG NHIỆT ĐỘ VÀ GIỚI HẠN SINH THÁI CỦA VẬT NUÔI**\n\nBiểu đồ nhiệt độ biểu thị sự biến động về nhiệt độ giả định cao nhất và thấp nhất theo tháng ở một vùng. Thời gian sinh trưởng từ khi bắt đầu nuôi trong môi trường tự nhiên đến khi xuất chuồng của các giống vật nuôi A, B, C và D tối thiểu là 160 ngày. Giả sử các điều kiện sinh thái khác không ảnh hưởng đến sức sống; khi nhiệt độ môi trường thấp hơn giới hạn dưới hoặc cao hơn giới hạn trên thì vật nuôi sẽ bị chết.\n\n| Giống vật nuôi | Giới hạn sinh thái (°C) |\n|---|---|\n| Giống A | 12 – 32 |\n| Giống B | 8 – 26 |\n| Giống C | 14 – 40 |\n| Giống D | 5 – 25 |",
+    "images": [
+      "/diagrams/kh_de04_nhietdo.svg"
+    ],
+    "question": "Giống vật nuôi có giới hạn sinh thái về nhiệt hẹp nhất là:",
+    "options": [
+      "giống B.",
+      "giống C.",
+      "giống D.",
+      "giống A."
+    ],
+    "answer": "A",
+    "explanation": "Giống B có khoảng nhiệt $8 - 26^\\circ\\text{C}$ với biên độ $18^\\circ\\text{C}$, hẹp nhất trong bốn giống.",
+    "id": "103843"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Sinh_thai",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_187",
+    "passage": "**BIẾN ĐỘNG NHIỆT ĐỘ VÀ GIỚI HẠN SINH THÁI CỦA VẬT NUÔI**\n\nBiểu đồ nhiệt độ biểu thị sự biến động về nhiệt độ giả định cao nhất và thấp nhất theo tháng ở một vùng. Thời gian sinh trưởng từ khi bắt đầu nuôi trong môi trường tự nhiên đến khi xuất chuồng của các giống vật nuôi A, B, C và D tối thiểu là 160 ngày. Giả sử các điều kiện sinh thái khác không ảnh hưởng đến sức sống; khi nhiệt độ môi trường thấp hơn giới hạn dưới hoặc cao hơn giới hạn trên thì vật nuôi sẽ bị chết.\n\n| Giống vật nuôi | Giới hạn sinh thái (°C) |\n|---|---|\n| Giống A | 12 – 32 |\n| Giống B | 8 – 26 |\n| Giống C | 14 – 40 |\n| Giống D | 5 – 25 |",
+    "images": [
+      "/diagrams/kh_de04_nhietdo.svg"
+    ],
+    "question": "Dựa vào biểu đồ nhiệt độ và bảng giới hạn sinh thái, xác định tính Đúng/Sai của các thông tin sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Giống A phù hợp để chăn thả quanh năm ở vùng này."
+      },
+      {
+        "id": "b",
+        "text": "Có thể nuôi giống D từ tháng 2 để đảm bảo xuất chuồng với năng suất cao nhất."
+      },
+      {
+        "id": "c",
+        "text": "Không thể nuôi được giống B đủ 160 ngày để xuất chuồng ở vùng này."
+      },
+      {
+        "id": "d",
+        "text": "Giống A chỉ phù hợp về nhiệt độ ở vùng này từ tháng 3 đến tháng 5."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng; d: Đúng",
+    "explanation": "Giống A ($12-32^\\circ\\text{C}$) bị chết vào mùa đông và mùa hè (tháng 6-7 vượt $32^\\circ\\text{C}$), chỉ phù hợp tháng 3-5 nên không nuôi quanh năm được (a sai, d đúng).\nGiống D nuôi từ tháng 2 sau 160 ngày rơi vào tháng 7 vượt $25^\\circ\\text{C}$ (b sai); giống B tối đa chỉ có khoảng tháng 3-5 (90 ngày) nằm trong $8-26^\\circ\\text{C}$ nên không đủ 160 ngày (c đúng).",
+    "id": "103844"
   }
 ]
