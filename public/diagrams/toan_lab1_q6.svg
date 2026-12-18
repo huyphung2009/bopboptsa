@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 260" width="280" height="260" font-family="Arial, sans-serif" font-size="14" fill="#0f172a">
+  <rect width="280" height="260" fill="#ffffff"/>
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#16a34a" stroke-width="1.3"/>
+    </pattern>
+  </defs>
+  <!-- Square ABCD: (50,35) to (230,215), center (140,125), side=180 (represents 80cm, R=10cm => r_px=22.5) -->
+  <!-- Shaded region bounded by 4 parabolas -->
+  <path d="M50,35 Q140,102.5 230,35 Q162.5,125 230,215 Q140,147.5 50,215 Q117.5,125 50,35 Z" fill="url(#hatch)" stroke="#15803d" stroke-width="2"/>
+  <!-- Outer square -->
+  <rect x="50" y="35" width="180" height="180" fill="none" stroke="#15803d" stroke-width="2.2"/>
+  <!-- Center white circle R=10 (radius 22.5px) -->
+  <circle cx="140" cy="125" r="22.5" fill="#ffffff" stroke="#15803d" stroke-width="1.8"/>
+  <!-- Vertex labels -->
+  <text x="34" y="32" font-style="italic">A</text>
+  <text x="236" y="32" font-style="italic">B</text>
+  <text x="236" y="226" font-style="italic">C</text>
+  <text x="34" y="226" font-style="italic">D</text>
+</svg>

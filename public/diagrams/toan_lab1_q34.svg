@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" font-family="Arial, sans-serif" font-size="13" fill="#0f172a">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="ax3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+  </defs>
+  <!-- Axes: O at (165, 130) -->
+  <line x1="30" y1="130" x2="335" y2="130" stroke="#0284c7" stroke-width="1.6" marker-end="url(#ax3)"/>
+  <line x1="165" y1="205" x2="165" y2="18" stroke="#0284c7" stroke-width="1.6" marker-end="url(#ax3)"/>
+  <text x="330" y="146" font-style="italic">x</text>
+  <text x="150" y="22" font-style="italic">y</text>
+  <!-- Common tangent line d through (110, 82), (205, 58), (260, 44) -->
+  <line x1="40" y1="99.5" x2="310" y2="31.3" stroke="#0284c7" stroke-width="1.6"/>
+  <text x="312" y="34" font-style="italic">d</text>
+  <!-- Dashed projections to x-axis: a=110, b=205, c=260; y=3 at 58 -->
+  <line x1="110" y1="82" x2="110" y2="130" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="205" y1="58" x2="205" y2="130" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="260" y1="44" x2="260" y2="130" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="110" y1="82" x2="165" y2="82" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <line x1="205" y1="58" x2="165" y2="58" stroke="#0284c7" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="171" y="77" font-size="12">3</text>
+  <text x="106" y="145" font-style="italic">a</text>
+  <text x="201" y="145" font-style="italic">b</text>
+  <text x="256" y="145" font-style="italic">c</text>
+  <!-- Curve y = f(x) tangent at (110, 82) -->
+  <path d="M 65,148 Q 92,86 110,82 Q 130,78 165,122 T 230,175" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="48" y="162" font-style="italic">y = f(x)</text>
+  <!-- Curve y = g(x) tangent at (205, 58) -->
+  <path d="M 155,190 Q 178,65 205,58 Q 228,52 248,145" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="105" y="196" font-style="italic">y = g(x)</text>
+  <!-- Curve y = h(x) tangent at (260, 44) -->
+  <path d="M 208,108 Q 238,50 260,44 Q 285,38 308,158" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="292" y="175" font-style="italic">y = h(x)</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" width="340" height="260" font-family="Arial, sans-serif" font-size="12" fill="#0f172a">
+  <rect width="340" height="260" fill="#ffffff"/>
+  <defs>
+    <marker id="ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <!-- Axes: origin at (55, 225) -->
+  <line x1="55" y1="225" x2="55" y2="25" stroke="#0f172a" stroke-width="1.6" marker-end="url(#ax)"/>
+  <line x1="55" y1="225" x2="310" y2="225" stroke="#0f172a" stroke-width="1.6" marker-end="url(#ax)"/>
+  <text x="55" y="16" text-anchor="middle" font-weight="bold">Số trang</text>
+  <text x="315" y="242" text-anchor="middle" font-weight="bold">Số lỗi</text>
+  <!-- Y ticks: max 130 -> y=45 (scale: 180px for 140 => ~1.28px per page) -->
+  <!-- y = 225 - val * 1.25 -->
+  <g stroke="#0f172a" stroke-width="1">
+    <line x1="51" y1="212.5" x2="59" y2="212.5"/> <!-- 10 -->
+    <line x1="51" y1="207.5" x2="59" y2="207.5"/> <!-- 14 -->
+    <line x1="51" y1="181.25" x2="59" y2="181.25"/> <!-- 35 -->
+    <line x1="51" y1="112.5" x2="59" y2="112.5"/> <!-- 90 -->
+    <line x1="51" y1="73.75" x2="59" y2="73.75"/> <!-- 121 -->
+    <line x1="51" y1="62.5" x2="59" y2="62.5"/> <!-- 130 -->
+  </g>
+  <text x="47" y="216" text-anchor="end">10</text>
+  <text x="47" y="205" text-anchor="end">14</text>
+  <text x="47" y="185" text-anchor="end">35</text>
+  <text x="47" y="116" text-anchor="end">90</text>
+  <text x="47" y="77" text-anchor="end">121</text>
+  <text x="47" y="64" text-anchor="end">130</text>
+  <!-- X ticks: 1..5 at x = 55 + 42*k -->
+  <g stroke="#0f172a" stroke-width="1">
+    <line x1="97" y1="221" x2="97" y2="229"/>
+    <line x1="139" y1="221" x2="139" y2="229"/>
+    <line x1="181" y1="221" x2="181" y2="229"/>
+    <line x1="223" y1="221" x2="223" y2="229"/>
+    <line x1="265" y1="221" x2="265" y2="229"/>
+  </g>
+  <text x="97" y="242" text-anchor="middle">1</text>
+  <text x="139" y="242" text-anchor="middle">2</text>
+  <text x="181" y="242" text-anchor="middle">3</text>
+  <text x="223" y="242" text-anchor="middle">4</text>
+  <text x="265" y="242" text-anchor="middle">5</text>
+  <!-- Polyline: (0,90)->(55,112.5), (1,121)->(97,73.75), (2,130)->(139,62.5), (3,35)->(181,181.25), (4,14)->(223,207.5), (5,10)->(265,212.5) -->
+  <polyline points="55,112.5 97,73.75 139,62.5 181,181.25 223,207.5 265,212.5" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <circle cx="55" cy="112.5" r="3.5" fill="#1d4ed8"/>
+  <circle cx="97" cy="73.75" r="3.5" fill="#1d4ed8"/>
+  <circle cx="139" cy="62.5" r="3.5" fill="#1d4ed8"/>
+  <circle cx="181" cy="181.25" r="3.5" fill="#1d4ed8"/>
+  <circle cx="223" cy="207.5" r="3.5" fill="#1d4ed8"/>
+  <circle cx="265" cy="212.5" r="3.5" fill="#1d4ed8"/>
+</svg>
