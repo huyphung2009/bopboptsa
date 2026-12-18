@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" width="360" height="130" font-family="Arial, sans-serif">
+<rect width="360" height="130" fill="#ffffff"/>
+
+  <!-- Grid 1: all 9 shaded, A at (0,0), B at (2,2) -->
+  <g transform="translate(20,20)">
+    <rect x="0" y="0" width="90" height="90" fill="#d1d5db" stroke="#374151"/>
+    <rect x="0" y="0" width="30" height="30" fill="#be185d"/><text x="15" y="20" fill="#fff" font-size="14" text-anchor="middle">A</text>
+    <rect x="60" y="60" width="30" height="30" fill="#be185d"/><text x="75" y="80" fill="#fff" font-size="14" text-anchor="middle">B</text>
+    <path d="M30,0 V90 M60,0 V90 M0,30 H90 M0,60 H90" stroke="#374151" fill="none"/>
+  </g>
+  <!-- Grid 2: cols 1-2 shaded, A at (0,1), B at (2,2) -->
+  <g transform="translate(135,20)">
+    <rect x="30" y="0" width="60" height="90" fill="#d1d5db"/>
+    <rect x="0" y="0" width="90" height="90" fill="none" stroke="#374151"/>
+    <rect x="30" y="0" width="30" height="30" fill="#be185d"/><text x="45" y="20" fill="#fff" font-size="14" text-anchor="middle">A</text>
+    <rect x="60" y="60" width="30" height="30" fill="#be185d"/><text x="75" y="80" fill="#fff" font-size="14" text-anchor="middle">B</text>
+    <path d="M30,0 V90 M60,0 V90 M0,30 H90 M0,60 H90" stroke="#374151" fill="none"/>
+  </g>
+  <!-- Grid 3: row 1 cols 1-2, A at (1,1), B at (1,2) -->
+  <g transform="translate(250,20)">
+    <rect x="0" y="0" width="90" height="90" fill="none" stroke="#374151"/>
+    <rect x="30" y="30" width="30" height="30" fill="#be185d"/><text x="45" y="50" fill="#fff" font-size="14" text-anchor="middle">A</text>
+    <rect x="60" y="30" width="30" height="30" fill="#be185d"/><text x="75" y="50" fill="#fff" font-size="14" text-anchor="middle">B</text>
+    <path d="M30,0 V90 M60,0 V90 M0,30 H90 M0,60 H90" stroke="#374151" fill="none"/>
+  </g>
+
+</svg>

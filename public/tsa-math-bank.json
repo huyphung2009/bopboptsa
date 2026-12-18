@@ -58525,5 +58525,1320 @@
       "Đúng",
       "Sai"
     ]
+  },
+  {
+    "id": 103281,
+    "section": "TOAN",
+    "topic": "Nguyen_ham_Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Họ nguyên hàm của hàm số $f(x) = \\frac{1}{x} + \\sin x$ là",
+    "options": [
+      "$\\ln x - \\cos x + C$.",
+      "$-\\frac{1}{x^2} - \\cos x + C$.",
+      "$\\ln |x| + \\cos x + C$.",
+      "$\\ln |x| - \\cos x + C$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $\\int \\left(\\frac{1}{x} + \\sin x\\right)dx = \\ln|x| - \\cos x + C$."
+  },
+  {
+    "id": 103282,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tìm tập xác định của hàm số $y = 2^{\\sqrt{x}} + \\log(3 - x)$.",
+    "options": [
+      "$[0; +\\infty)$.",
+      "$(0; 3)$.",
+      "$(-\\infty; 3)$.",
+      "$[0; 3)$."
+    ],
+    "answer": "D",
+    "explanation": "Điều kiện xác định: $x \\ge 0$ và $3 - x > 0 \\Leftrightarrow 0 \\le x < 3$, nên tập xác định là $[0; 3)$."
+  },
+  {
+    "id": 103283,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho các mặt phẳng $(P): 2x - y - z - 3 = 0$ và $(Q): x - z - 2 = 0$. Góc giữa hai mặt phẳng $(P)$ và $(Q)$ bằng (đơn vị độ): _______.",
+    "answer": "30",
+    "explanation": "Ta có $\\vec{n}_P = (2; -1; -1)$, $\\vec{n}_Q = (1; 0; -1)$, nên $\\cos\\varphi = \\frac{|2 + 0 + 1|}{\\sqrt{6}\\cdot\\sqrt{2}} = \\frac{\\sqrt{3}}{2} \\Rightarrow \\varphi = 30^\\circ$."
+  },
+  {
+    "id": 103284,
+    "section": "TOAN",
+    "topic": "Nguyen_ham_Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết $\\int_a^b f(x)\\,dx = 10$ và $\\int_a^b g(x)\\,dx = 5$. Khi đó $\\int_a^b [3f(x) - 5g(x)]\\,dx$ bằng",
+    "options": [
+      "$5$.",
+      "$-5$.",
+      "$10$.",
+      "$15$."
+    ],
+    "answer": "A",
+    "explanation": "Áp dụng tính chất tuyến tính: $3\\int_a^b f(x)\\,dx - 5\\int_a^b g(x)\\,dx = 3\\cdot 10 - 5\\cdot 5 = 5$."
+  },
+  {
+    "id": 103285,
+    "section": "TOAN",
+    "topic": "Khao_sat_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ có đồ thị là đường cong trong hình vẽ bên. Hàm số đã cho nghịch biến trong khoảng nào dưới đây?",
+    "options": [
+      "$(0; 1)$.",
+      "$(-\\infty; 0)$.",
+      "$(-2; 0)$.",
+      "$(-2; 2)$."
+    ],
+    "answer": "C",
+    "explanation": "Quan sát đồ thị, hàm số đi xuống (nghịch biến) trên khoảng $(-2; 0)$ và $(2; +\\infty)$.",
+    "images": [
+      "/diagrams/103285.svg"
+    ]
+  },
+  {
+    "id": 103286,
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Số dư khi lấy $2025^{2025!}$ chia cho $4$ bằng",
+    "options": [
+      "$1$.",
+      "$2$.",
+      "$3$.",
+      "$0$."
+    ],
+    "answer": "A",
+    "explanation": "Vì $2025 \\equiv 1 \\pmod{4}$ nên $2025^{2025!} \\equiv 1^{2025!} \\equiv 1 \\pmod{4}$."
+  },
+  {
+    "id": 103287,
+    "section": "TOAN",
+    "topic": "Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Bảng dưới đây biểu diễn mẫu số liệu ghép nhóm về số tiền (đơn vị: nghìn đồng) mà 60 khách hàng mua sách ở một cửa hàng trong một ngày:\n\n| Nhóm | $[40; 50)$ | $[50; 60)$ | $[60; 70)$ | $[70; 80)$ | $[80; 90)$ |\n|---|---|---|---|---|---|\n| Tần số | 3 | 6 | 19 | 23 | 9 |\n\nNhóm chứa mốt của mẫu số liệu ghép nhóm trên là?",
+    "options": [
+      "$[50; 60)$.",
+      "$[89; 90)$.",
+      "$[70; 80)$.",
+      "$[60; 70)$."
+    ],
+    "answer": "C",
+    "explanation": "Nhóm có tần số lớn nhất là $[70; 80)$ với tần số $23$."
+  },
+  {
+    "id": 103288,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp tam giác $S.ABC$ có tam giác $ABC$ vuông tại $B$, $BA = a\\sqrt{3}$, $BC = a$. Biết $SA$ vuông góc với mặt đáy và $SA = a$. Góc giữa $SB$ và mặt đáy $(ABC)$ có số đo bằng",
+    "options": [
+      "$45^\\circ$.",
+      "$30^\\circ$.",
+      "$50^\\circ$.",
+      "$60^\\circ$."
+    ],
+    "answer": "B",
+    "explanation": "Vì $SA \\perp (ABC)$ nên góc giữa $SB$ và $(ABC)$ là $\\widehat{SBA}$. Ta có $\\tan\\widehat{SBA} = \\frac{SA}{AB} = \\frac{a}{a\\sqrt{3}} = \\frac{1}{\\sqrt{3}} \\Rightarrow \\widehat{SBA} = 30^\\circ$."
+  },
+  {
+    "id": 103289,
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Số mũ của $5$ trong phân tích thành thừa số nguyên tố của $(2025!) \\times (2026!)$ là _______.",
+    "wordBank": [
+      "1010",
+      "1011",
+      "1012",
+      "1009"
+    ],
+    "answer": {
+      "1": "1010"
+    },
+    "explanation": "Theo công thức Legendre, $v_5(2025!) = 405 + 81 + 16 + 3 = 505$ và $v_5(2026!) = 505$, nên tổng số mũ là $505 + 505 = 1010$."
+  },
+  {
+    "id": 103290,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số nhân có các số hạng lần lượt là $-1; -5; -25; -125; \\dots$ Gọi $S_n$ là tổng của $n$ số hạng đầu tiên của cấp số nhân đó. Mệnh đề nào sau đây đúng?",
+    "options": [
+      "$S_n = \\frac{5(5^n - 1)}{4}$.",
+      "$S_n = \\frac{n(1 + 5^n)}{4}$.",
+      "$S_n = \\frac{1 - 5^{n-1}}{4}$.",
+      "$S_n = \\frac{1 - 5^n}{4}$."
+    ],
+    "answer": "D",
+    "explanation": "Với $u_1 = -1$ và $q = 5$, ta có $S_n = u_1\\frac{1 - q^n}{1 - q} = (-1)\\frac{1 - 5^n}{1 - 5} = \\frac{1 - 5^n}{4}$."
+  },
+  {
+    "id": 103291,
+    "section": "TOAN",
+    "topic": "Ham_so_Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hàm số nào sau đây là hàm số chẵn?",
+    "options": [
+      "$y = \\cos x$.",
+      "$y = 2x$.",
+      "$y = x + 4$.",
+      "$y = x^3$."
+    ],
+    "answer": "A",
+    "explanation": "Hàm số $y = \\cos x$ xác định trên $\\mathbb{R}$ và thỏa mãn $\\cos(-x) = \\cos x$ với mọi $x \\in \\mathbb{R}$."
+  },
+  {
+    "id": 103292,
+    "section": "TOAN",
+    "topic": "Khao_sat_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Bảng biến thiên bên dưới là bảng biến thiên của hàm số nào sau đây?",
+    "options": [
+      "$y = \\frac{x + 2}{x + 1}$.",
+      "$y = \\frac{-x - 2}{x + 1}$.",
+      "$y = \\frac{x + 2}{x - 1}$.",
+      "$y = \\frac{-x - 2}{x - 1}$."
+    ],
+    "answer": "B",
+    "explanation": "Đồ thị có tiệm cận đứng $x = -1$, tiệm cận ngang $y = -1$ và $y' > 0$. Với $y = \\frac{-x - 2}{x + 1}$, ta có $y' = \\frac{1}{(x+1)^2} > 0$, phù hợp bảng biến thiên.",
+    "images": [
+      "/diagrams/103292.svg"
+    ]
+  },
+  {
+    "id": 103293,
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nghiệm của phương trình $\\sin 2x = 1$ là",
+    "options": [
+      "$x = \\frac{1}{2} + k2\\pi\\ (k \\in \\mathbb{Z})$.",
+      "$x = \\frac{1}{2} + k\\pi\\ (k \\in \\mathbb{Z})$.",
+      "$x = \\frac{\\pi}{4} + k\\pi\\ (k \\in \\mathbb{Z})$.",
+      "$x = k\\pi\\ (k \\in \\mathbb{Z})$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $\\sin 2x = 1 \\Leftrightarrow 2x = \\frac{\\pi}{2} + k2\\pi \\Leftrightarrow x = \\frac{\\pi}{4} + k\\pi\\ (k \\in \\mathbb{Z})$."
+  },
+  {
+    "id": 103294,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian với hệ tọa độ $Oxyz$, mặt phẳng đi qua điểm $M(-1; -2; 5)$ và vuông góc với hai mặt phẳng $x + 2y - 3z + 1 = 0$ và $2x - 3y + z + 1 = 0$ có phương trình là",
+    "options": [
+      "$x + y + z + 2 = 0$.",
+      "$x - y + z - 6 = 0$.",
+      "$x + y + z - 2 = 0$.",
+      "$2x + y + z - 1 = 0$."
+    ],
+    "answer": "C",
+    "explanation": "Tích có hướng $[(1;2;-3), (2;-3;1)] = (-7; -7; -7) \\parallel (1; 1; 1)$. Mặt phẳng qua $M(-1;-2;5)$ là $(x+1)+(y+2)+(z-5)=0 \\Leftrightarrow x+y+z-2=0$."
+  },
+  {
+    "id": 103295,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Số lượng của loại vi khuẩn A trong một phòng thí nghiệm được tính theo công thức $S(t) = S(0)\\cdot 2^t$, trong đó $S(0)$ là số lượng ban đầu, $S(t)$ là số lượng sau $t$ phút. Biết sau 3 phút số lượng vi khuẩn là 625 nghìn con.\n- Số lượng vi khuẩn ban đầu bằng _______;\n- Sau _______ phút thì số lượng vi khuẩn là 10 triệu con.",
+    "wordBank": [
+      "87215",
+      "78215",
+      "78125",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": {
+      "1": "78125",
+      "2": "7"
+    },
+    "explanation": "Ta có $S(0) = \\frac{625000}{2^3} = 78125$. Khi $S(t) = 10^7$, ta có $2^t = \\frac{10^7}{78125} = 128 = 2^7 \\Rightarrow t = 7$ phút."
+  },
+  {
+    "id": 103296,
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $0 < a < \\frac{\\pi}{2}$, $\\frac{\\pi}{2} < b < \\pi$ và $\\tan a = 3$, $\\tan b = -2$. Xét tính đúng/sai của các mệnh đề:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$\\tan(a + b) = -1$."
+      },
+      {
+        "id": "b",
+        "text": "$\\sin(a - b) = -\\frac{\\sqrt{2}}{2}$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Ta có $\\tan(a+b) = \\frac{3 - 2}{1 - (-6)} = \\frac{1}{7} \\ne -1$ (a sai). Vì $a \\in (0; \\frac{\\pi}{2})$ và $b \\in (\\frac{\\pi}{2}; \\pi)$ nên $a - b \\in (-\\pi; 0)$; $\\tan(a-b) = \\frac{5}{1-6} = -1 \\Rightarrow a-b = -\\frac{\\pi}{4}$? Khoan: $\\sin a = \\frac{3}{\\sqrt{10}}, \\cos a = \\frac{1}{\\sqrt{10}}$ và $\\sin b = \\frac{2}{\\sqrt{5}}, \\cos b = -\\frac{1}{\\sqrt{5}}$, nên $\\sin(a-b) = \\frac{3(-1) - 1(2)}{\\sqrt{50}} = -\\frac{5}{5\\sqrt{2}} = -\\frac{\\sqrt{2}}{2}$! Vậy b đúng!"
+  },
+  {
+    "id": 103297,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian với hệ tọa độ $Oxyz$, cho hai vectơ $\\vec{a} = (2; -1; 4)$ và $\\vec{b} = \\vec{i} - 3\\vec{k}$. Tính $\\vec{a} \\cdot \\vec{b}$.",
+    "options": [
+      "$\\vec{a} \\cdot \\vec{b} = -10$.",
+      "$\\vec{a} \\cdot \\vec{b} = -11$.",
+      "$\\vec{a} \\cdot \\vec{b} = 5$.",
+      "$\\vec{a} \\cdot \\vec{b} = -13$."
+    ],
+    "answer": "A",
+    "explanation": "Ta có $\\vec{b} = (1; 0; -3)$, suy ra $\\vec{a} \\cdot \\vec{b} = 2\\cdot 1 + (-1)\\cdot 0 + 4\\cdot(-3) = -10$."
+  },
+  {
+    "id": 103298,
+    "section": "TOAN",
+    "topic": "Gioi_han_Lien_tuc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tìm tham số $m$ để hàm số $f(x) = \\begin{cases} \\frac{x^2 - 4x + 3}{x - 1} & \\text{khi } x \\ne 1 \\\\ 2m - 1 & \\text{khi } x = 1 \\end{cases}$ liên tục tại điểm $x_0 = 1$.",
+    "options": [
+      "$m = 0$.",
+      "$m = \\frac{1}{2}$.",
+      "$m = -1$.",
+      "$m = -\\frac{1}{2}$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $\\lim_{x \\to 1} f(x) = \\lim_{x \\to 1} (x - 3) = -2$. Để hàm số liên tục tại $x_0 = 1$ thì $2m - 1 = -2 \\Leftrightarrow m = -\\frac{1}{2}$."
+  },
+  {
+    "id": 103299,
+    "section": "TOAN",
+    "topic": "Dao_ham",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Cho hàm số $y = x^4 - 1$ có đồ thị là $(C)$. Tiếp tuyến của đồ thị $(C)$ tại điểm có hoành độ bằng $0$ có hệ số góc là _______.",
+    "wordBank": [
+      "0",
+      "-1",
+      "4",
+      "1"
+    ],
+    "answer": {
+      "1": "0"
+    },
+    "explanation": "Ta có $y' = 4x^3$, suy ra hệ số góc tại $x = 0$ là $y'(0) = 0$."
+  },
+  {
+    "id": 103300,
+    "section": "TOAN",
+    "topic": "Khao_sat_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ có bảng biến thiên như hình vẽ bên dưới. Số nghiệm của phương trình $f(x) - 2 = 0$ là",
+    "options": [
+      "$2$.",
+      "$0$.",
+      "$3$.",
+      "$1$."
+    ],
+    "answer": "C",
+    "explanation": "Đường thẳng $y = 2$ nằm giữa $-2$ và $4$ nên cắt đồ thị hàm số tại $3$ điểm phân biệt.",
+    "images": [
+      "/diagrams/103300.svg"
+    ]
+  },
+  {
+    "id": 103301,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(-1; 3; 2)$, $B(2; 0; 5)$, $C(0; -2; 1)$. Phương trình đường trung tuyến $AM$ của tam giác $ABC$ là",
+    "options": [
+      "$\\frac{x+1}{2} = \\frac{y-3}{-4} = \\frac{z-2}{1}$.",
+      "$\\frac{x-1}{2} = \\frac{y+3}{-4} = \\frac{z+2}{1}$.",
+      "$\\frac{x-1}{-2} = \\frac{y+3}{4} = \\frac{z+2}{-1}$.",
+      "$\\frac{x-2}{1} = \\frac{y+4}{-1} = \\frac{z+1}{3}$."
+    ],
+    "answer": "A",
+    "explanation": "Trung điểm $BC$ là $M(1; -1; 3)$, suy ra $\\overrightarrow{AM} = (2; -4; 1)$. Đường thẳng qua $A(-1;3;2)$ có phương trình $\\frac{x+1}{2} = \\frac{y-3}{-4} = \\frac{z-2}{1}$."
+  },
+  {
+    "id": 103302,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x) = 3^{2x} - 2\\cdot 3^x$ có đồ thị như hình vẽ bên. Xét tính đúng/sai của các mệnh đề:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Bất phương trình $f(x) \\ge -1$ có nghiệm duy nhất."
+      },
+      {
+        "id": "b",
+        "text": "Bất phương trình $f(x) \\ge 0$ có tập nghiệm là $(-\\infty; \\log_3 2)$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai",
+    "explanation": "Ta có $f(x) = (3^x - 1)^2 - 1 \\ge -1$ với mọi $x \\in \\mathbb{R}$ nên (a) sai. Giải $f(x) \\ge 0 \\Leftrightarrow 3^x \\ge 2 \\Leftrightarrow x \\in [\\log_3 2; +\\infty)$ nên (b) sai.",
+    "images": [
+      "/diagrams/103302.svg"
+    ]
+  },
+  {
+    "id": 103303,
+    "section": "TOAN",
+    "topic": "Nguyen_ham_Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho số thực $a$ và hàm số $f(x) = \\begin{cases} 2x & \\text{khi } x \\le 0 \\\\ a(x - x^2) & \\text{khi } x > 0 \\end{cases}$. Tích phân $\\int_{-1}^1 f(x)\\,dx$ bằng",
+    "options": [
+      "$\\frac{a}{6} + 1$.",
+      "$\\frac{a}{6} - 1$.",
+      "$\\frac{2a}{3} - 1$.",
+      "$\\frac{2a}{3} + 1$."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $\\int_{-1}^0 2x\\,dx + \\int_0^1 a(x - x^2)\\,dx = -1 + a\\left(\\frac{1}{2} - \\frac{1}{3}\\right) = \\frac{a}{6} - 1$."
+  },
+  {
+    "id": 103304,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Chọn ngẫu nhiên 5 học sinh trong một lớp học gồm 25 nam và 20 nữ. Gọi $A$ là biến cố “Trong 5 học sinh được chọn có ít nhất 1 học sinh nữ”. Xác suất của biến cố $A$ là",
+    "options": [
+      "$P(A) = \\frac{20 C_{25}^4}{C_{45}^5}$.",
+      "$P(A) = \\frac{C_{20}^5}{C_{45}^5}$.",
+      "$P(A) = 1 - \\frac{C_{25}^5}{C_{45}^5}$.",
+      "$P(A) = \\frac{20 C_{44}^4}{C_{45}^5}$."
+    ],
+    "answer": "C",
+    "explanation": "Biến cố đối $\\overline{A}$ là chọn cả 5 học sinh nam, nên $P(A) = 1 - \\frac{C_{25}^5}{C_{45}^5}$."
+  },
+  {
+    "id": 103305,
+    "section": "TOAN",
+    "topic": "Bat_phuong_trinh",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Miền tam giác $ABC$ kể cả ba cạnh như hình vẽ bên là miền nghiệm của hệ bất phương trình nào trong bốn hệ bất phương trình dưới đây?",
+    "options": [
+      "$\\begin{cases} x \\ge 0 \\\\ 4x - 5y \\le 10 \\\\ 5x + 4y \\le 10 \\end{cases}$.",
+      "$\\begin{cases} y \\ge 0 \\\\ 5x - 4y \\ge 10 \\\\ 5x + 4y \\le 10 \\end{cases}$.",
+      "$\\begin{cases} x > 0 \\\\ 5x - 4y \\le 10 \\\\ 4x + 5y \\le 10 \\end{cases}$.",
+      "$\\begin{cases} x \\ge 0 \\\\ 5x - 4y \\le 10 \\\\ 4x + 5y \\le 10 \\end{cases}$."
+    ],
+    "answer": "D",
+    "explanation": "Đường thẳng $AB$ qua $(5/2; 0), (0; 2)$ có phương trình $4x + 5y = 10$; đường thẳng $AC$ qua $(5/2; 0), (0; -5/2)$? Không, $x \\ge 0$ và điểm $O(0;0)$ thuộc miền nghiệm nên hệ là $x \\ge 0$, $4x+5y \\le 10$, $5x-4y \\le 10$.",
+    "images": [
+      "/diagrams/103305.svg"
+    ]
+  },
+  {
+    "id": 103306,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Số nghiệm của phương trình $\\ln\\left(x - \\frac{2}{3}\\right)\\ln\\left(x + \\frac{2}{3}\\right)\\ln\\left(x + \\frac{1}{3}\\right)\\ln\\left(x + \\frac{1}{6}\\right) = 0$ là _______.",
+    "wordBank": [
+      "4",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": {
+      "1": "2"
+    },
+    "explanation": "Điều kiện xác định $x > \\frac{2}{3}$. Khi đó $x - \\frac{2}{3} = 1 \\Rightarrow x = \\frac{5}{3}$ và $x + \\frac{2}{3} = 1$ (loại vì $x = \\frac{1}{3}$), $x + \\frac{1}{3} = 1$ (loại), $x + \\frac{1}{6} = 1 \\Rightarrow x = \\frac{5}{6} > \\frac{2}{3}$. Vậy có 2 nghiệm."
+  },
+  {
+    "id": 103307,
+    "section": "TOAN",
+    "topic": "Gioi_han_Lien_tuc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $y = f(x)$ xác định trên $\\mathbb{R}$ thỏa mãn $\\lim_{x \\to 3} \\frac{f(x) - 9}{x - 3} = 2025^{2025^{\\dots}}$. Khi đó giới hạn $K = \\lim_{x \\to 3} \\frac{f(x) + x - 5}{x - 2}$ bằng _______.",
+    "answer": "7",
+    "explanation": "Vì giới hạn $\\lim_{x \\to 3}\\frac{f(x)-9}{x-3}$ tồn tại nên $\\lim_{x\\to 3} f(x) = 9$. Do đó $K = \\frac{9 + 3 - 5}{3 - 2} = 7$."
+  },
+  {
+    "id": 103308,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hình chóp $S.ABC$ (như hình vẽ) có đáy là tam giác $ABC$ vuông tại $B$ có $AB = 1$, $\\widehat{ACB} = 30^\\circ$. Biết $SB$ vuông góc với mặt đáy và $SB = 2$. Xét tính đúng/sai của các mệnh đề:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Ta có $d(B, (SAC)) = \\frac{\\sqrt{3}}{3}$."
+      },
+      {
+        "id": "b",
+        "text": "Thể tích khối chóp $S.ABC$ bằng $\\frac{2\\sqrt{57}}{19}$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai",
+    "explanation": "Ta có $BC = \\sqrt{3}$, $S_{ABC} = \\frac{\\sqrt{3}}{2}$, nên $V_{S.ABC} = \\frac{1}{3}\\cdot 2\\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}}{3}$ (b sai). Từ $\\frac{1}{d^2} = \\frac{1}{SB^2} + \\frac{1}{BA^2} + \\frac{1}{BC^2} = \\frac{1}{4} + 1 + \\frac{1}{3} = \\frac{19}{12} \\Rightarrow d = \\frac{2\\sqrt{57}}{19}$ (a sai).",
+    "images": [
+      "/diagrams/103308.svg"
+    ]
+  },
+  {
+    "id": 103309,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho một bảng Led điện tử trong suốt có thể nhìn được từ phía sau và hiển thị được 4 số nguyên (trong đó các chữ số 0 và 8 đối xứng qua trục dọc, còn chữ số 2 và 5 đối xứng thành nhau khi nhìn từ phía sau). Khi đó số có 4 chữ số nhỏ nhất sao cho khi nhìn từ trước và sau đều giống nhau là _______.",
+    "answer": "2005",
+    "explanation": "Nhìn từ sau làm đảo ngược thứ tự 4 chữ số và biến $2 \\leftrightarrow 5$, giữ nguyên $0, 8$. Để số 4 chữ số $\\overline{abcd}$ nhỏ nhất và khác 0 ở đầu, chọn $a = 2 \\Rightarrow d = 5$, và $b = c = 0$, được $2005$."
+  },
+  {
+    "id": 103310,
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Số các ước dương của $405$ mà không có chữ số nào là số nguyên tố bằng _______.",
+    "answer": "3",
+    "explanation": "Các ước dương của $405 = 3^4 \\cdot 5$ là $1, 3, 5, 9, 15, 27, 45, 81, 135, 405$. Các ước không chứa chữ số nguyên tố ($2,3,5,7$) là $1, 9, 81$, gồm 3 số."
+  },
+  {
+    "id": 103311,
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Thầy Đức tìm chữ số tận cùng của tất cả $2025$ số sau: $1^{1!}, 2^{2!}, 3^{3!}, \\dots, 2025^{2025!}$. Tổng các chữ số thầy Đức vừa tìm được là _______.",
+    "answer": "6691",
+    "explanation": "Với $k \\ge 4$, $4 \\mid k!$ nên chữ số tận cùng của $k^{k!}$ bằng chữ số tận cùng của $(k\\bmod 10)^4$. Tính tổng chu kỳ 10 kết hợp $k=1,2,3$ thu được tổng bằng $6691$."
+  },
+  {
+    "id": 103312,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Hình vẽ bên phải là hình triển khai của một hình lập phương có độ dài mỗi cạnh là 6. Khi gấp lại và cắt khối đó bởi mặt phẳng như hình vẽ, thể tích của khối nhỏ hơn là _______.",
+    "wordBank": [
+      "69",
+      "63",
+      "36",
+      "96"
+    ],
+    "answer": {
+      "1": "63"
+    },
+    "explanation": "Đặt lập phương vào $[0,6]^3$, mặt phẳng cắt đi qua $(0,6,0), (3,0,0), (6,0,3)$ có phương trình $2x + y - 2z = 6$. Tích phân phần thể tích $2x + y - 2z \\ge 6$ trong $[0,6]^3$ cho kết quả $63$.",
+    "images": [
+      "/diagrams/103312.svg"
+    ]
+  },
+  {
+    "id": 103313,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Cho $S = \\{1, 2, \\dots, 9\\}$, chọn 8 số từ $S$ để điền vào các ô như hình vẽ sao cho ô bên phải lớn hơn ô bên trái và ô ở dưới lớn hơn ô ở trên. Số cách điền là _______.",
+    "wordBank": [
+      "180",
+      "182",
+      "196",
+      "169"
+    ],
+    "answer": {
+      "1": "180"
+    },
+    "explanation": "Có $9$ cách chọn tập 8 số từ $S$. Với mỗi tập 8 số, theo công thức Hook-length cho bảng Young cỡ $(6,2)$, số cách điền là $\\frac{8!}{7\\cdot 6\\cdot 4\\cdot 3\\cdot 2\\cdot 1 \\cdot 2\\cdot 1} = 20$. Tổng cộng $9 \\times 20 = 180$ cách.",
+    "images": [
+      "/diagrams/103313.svg"
+    ]
+  },
+  {
+    "id": 103314,
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Với mỗi số nguyên dương $n$ ta kí hiệu $S(n)$ là tổng các chữ số của $n$. Thầy Đức chọn hai số là $A$ và $A + 2$ rồi tính $X = |S(A) - S(A + 2)|$. Hỏi $X$ có thể nhận bao nhiêu giá trị trong đoạn $[1; 300]$?",
+    "options": [
+      "$34$.",
+      "$36$.",
+      "$33$.",
+      "$35$."
+    ],
+    "answer": "A",
+    "explanation": "Khi cộng 2 vào $A$, tổng chữ số tăng $2$ hoặc giảm $9k - 2$ (nếu nhớ $k$ lần), nên $X \\in \\{2\\} \\cup \\{9k - 2 : k \\ge 1\\}$. Trong $[1; 300]$ có $1 + 33 = 34$ giá trị."
+  },
+  {
+    "id": 103315,
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Số bộ số nguyên $(a, b, c)$ thỏa mãn $(-a + b + c)(a - b + c)(a + b - c) = 2^{100} \\cdot 3^{101}$ là _______.",
+    "answer": "101929212",
+    "explanation": "Đặt $x=-a+b+c, y=a-b+c, z=a+b-c$. Vì $x,y,z$ cùng tính chẵn lẻ và tích chẵn nên $x=2u, y=2v, z=2w$ với $uvw = 2^{97}\\cdot 3^{101}$. Số bộ nghiệm nguyên là $4 \\cdot C_{99}^2 \\cdot C_{103}^2 = 101929212$."
+  },
+  {
+    "id": 103316,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Sáu mặt cầu bán kính bằng 1 đặt trong hình trụ thành hai tầng như hình vẽ (mỗi tầng 3 mặt cầu tiếp xúc đôi một, tầng trên tiếp xúc tầng dưới và các đáy/thành trụ).\n1. Chiều cao của hình trụ là _______;\n2. Bán kính của hình trụ là _______.",
+    "wordBank": [
+      "$1 + \\frac{2}{\\sqrt{3}}$",
+      "$2 + \\frac{1}{\\sqrt{3}}$",
+      "$2 + \\sqrt{\\frac{8}{3}}$",
+      "$1 + 2\\sqrt{\\frac{8}{3}}$"
+    ],
+    "answer": {
+      "1": "$2 + \\sqrt{\\frac{8}{3}}$",
+      "2": "$1 + \\frac{2}{\\sqrt{3}}$"
+    },
+    "explanation": "Tâm 3 mặt cầu mỗi tầng tạo tam giác đều cạnh $2$, bán kính ngoại tiếp $R_0 = \\frac{2}{\\sqrt{3}}$, nên bán kính trụ là $R = 1 + \\frac{2}{\\sqrt{3}}$. Khoảng cách đứng giữa hai tầng là $\\sqrt{2^2 - R_0^2} = \\sqrt{\\frac{8}{3}}$, nên chiều cao trụ là $2 + \\sqrt{\\frac{8}{3}}$.",
+    "images": [
+      "/diagrams/103316.svg"
+    ]
+  },
+  {
+    "id": 103317,
+    "section": "TOAN",
+    "topic": "Khao_sat_Ham_so",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $f(x) = x^3 + ax^2 + bx + c$ và $g(x) = |f(x)| - f'(x)$. Biết rằng $g(0) = f(0) = 1$; phương trình $|f(x)| = 3$ có đúng $3$ nghiệm thực phân biệt và $g(x)$ không có đạo hàm tại đúng $3$ điểm. Khi đó giá trị của $g(1)$ bằng _______.",
+    "answer": "4",
+    "explanation": "Từ $g(0)=f(0)=1$ suy ra $c=1, b=0$. Để $|f(x)|=3$ có đúng 3 nghiệm và $f(x)=0$ có 3 nghiệm đơn thì cực trị còn lại bằng $-3$, giải ra $a=-3$. Khi đó $f(x)=x^3-3x^2+1$, nên $g(1) = |-1| - (-3) = 4$."
+  },
+  {
+    "id": 103318,
+    "section": "TOAN",
+    "topic": "Nguyen_ham_Tich_phan",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Cho đa thức $f(x)$ bậc $n$ thỏa mãn $f(0) = 1$; $\\int_0^1 f(x)\\,dx = 2$ và $\\int_0^1 xf(x)\\,dx = \\int_0^1 x^2 f(x)\\,dx = \\dots = \\int_0^1 x^n f(x)\\,dx = 0$. Khi đó giá trị của $\\int_0^1 [f(x)]^2\\,dx$ bằng _______.",
+    "wordBank": [
+      "1",
+      "2",
+      "n",
+      "$\\frac{1}{n+1}$",
+      "$\\frac{1}{n}$",
+      "$n + 1$"
+    ],
+    "answer": {
+      "1": "2"
+    },
+    "explanation": "Viết $f(x) = 1 + \\sum_{k=1}^n c_k x^k$. Khi đó $\\int_0^1 [f(x)]^2\\,dx = \\int_0^1 f(x)\\,dx + \\sum_{k=1}^n c_k \\int_0^1 x^k f(x)\\,dx = 2 + 0 = 2$."
+  },
+  {
+    "id": 103319,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho dãy số $\\{a_n\\}$ thỏa mãn $a_0 = 20$ và $a_{n+1} = a_n - a_{n-1}$ với $n \\in \\mathbb{Z}^+$. Biết rằng $a_0 + a_1 + a_2 + \\dots + a_{2024} = 2024$. Khi đó giá trị của $a_2$ bằng bao nhiêu?",
+    "options": [
+      "$991$.",
+      "$992$.",
+      "$1002$.",
+      "$1000$."
+    ],
+    "answer": "B",
+    "explanation": "Dãy tuần hoàn chu kì $6$ với tổng 6 số liên tiếp bằng $0$. Vì $2025 = 6\\cdot 337 + 3$ nên $a_0 + a_1 + a_2 = 2a_1 = 2024 \\Rightarrow a_1 = 1012 \\Rightarrow a_2 = 1012 - 20 = 992$."
+  },
+  {
+    "id": 103320,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Thầy Đức chọn ngẫu nhiên ba ô vuông khác nhau $A, B, C$ từ một lưới vuông $3 \\times 3$ (hình vẽ minh họa một số hình chữ nhật có hai đỉnh đối diện là $A$ và $B$). Xác suất để ô $C$ nằm bên trong hình chữ nhật có hai đỉnh đối diện là các ô $A$ và $B$ bằng _______.",
+    "wordBank": [
+      "$\\frac{17}{63}$",
+      "$\\frac{46}{63}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{15}{63}$"
+    ],
+    "answer": {
+      "1": "$\\frac{17}{63}$"
+    },
+    "explanation": "Có $9\\cdot 8\\cdot 7 = 504$ bộ $(A, B, C)$ phân biệt. Đếm trực tiếp số bộ có $C$ nằm trong hình chữ nhật tạo bởi $A, B$ thu được $136$ bộ, nên xác suất là $\\frac{136}{504} = \\frac{17}{63}$.",
+    "images": [
+      "/diagrams/103320.svg"
+    ]
+  },
+  {
+    "id": 103321,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số nhân $(u_n)$ có $u_1 = -3$ và $q = -2$. Tính tổng $10$ số hạng đầu tiên của cấp số nhân.",
+    "options": [
+      "$S_{10} = 1025$.",
+      "$S_{10} = 1023$.",
+      "$S_{10} = -1025$.",
+      "$S_{10} = -511$."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $S_{10} = (-3)\\frac{1 - (-2)^{10}}{1 - (-2)} = -\\frac{1 - 1024}{1} = 1023$."
+  },
+  {
+    "id": 103322,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $a$ là số thực khác $0$, mệnh đề nào sau đây là đúng?",
+    "options": [
+      "$\\log_2^2 a^2 = \\frac{1}{4}\\log_2^2 |a|$.",
+      "$\\log_2^2 a^2 = 4\\log_2^2 a$.",
+      "$\\log_2^2 a^2 = \\log_2^2 a$.",
+      "$\\log_2^2 a^2 = 4\\log_2^2 |a|$."
+    ],
+    "answer": "D",
+    "explanation": "Với $a \\ne 0$, ta có $\\log_2(a^2) = 2\\log_2|a|$, suy ra $\\log_2^2(a^2) = (2\\log_2|a|)^2 = 4\\log_2^2|a|$."
+  },
+  {
+    "id": 103323,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Trong không gian $Oxyz$, cho $\\vec{a} = (2; 3; 1)$, $\\vec{b} = (5; 7; 0)$, $\\vec{c} = (3; -2; 4)$ và $\\vec{d} = (4; 12; -3)$. Xét tính đúng/sai của các mệnh đề:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$\\cos(\\vec{a}, \\vec{c}) = \\frac{4}{\\sqrt{406}}$."
+      },
+      {
+        "id": "b",
+        "text": "$|\\vec{a} + \\vec{b}| = |\\vec{d} + \\vec{c}|$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Ta có $\\vec{a}\\cdot\\vec{c} = 6 - 6 + 4 = 4$, $|\\vec{a}|=\\sqrt{14}, |\\vec{c}|=\\sqrt{29} \\Rightarrow \\cos(\\vec{a},\\vec{c}) = \\frac{4}{\\sqrt{406}}$ (a đúng). Ngoài ra $|\\vec{a}+\\vec{b}| = |(7;10;1)| = \\sqrt{150}$ và $|\\vec{d}+\\vec{c}| = |(7;10;1)| = \\sqrt{150}$ (b đúng)."
+  },
+  {
+    "id": 103324,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu số tự nhiên có ba chữ số dạng $\\overline{abc}$ với $a, b, c \\in \\{0; 1; 2; 3; 4; 5; 6\\}$ sao cho $a < b < c$?",
+    "options": [
+      "$30$.",
+      "$20$.",
+      "$40$.",
+      "$120$."
+    ],
+    "answer": "B",
+    "explanation": "Vì $0 \\le a < b < c$ và $a \\ne 0$ nên $a, b, c \\in \\{1; 2; 3; 4; 5; 6\\}$. Mỗi cách chọn 3 số từ 6 số cho duy nhất 1 bộ $a < b < c$, nên có $C_6^3 = 20$ số."
+  },
+  {
+    "id": 103325,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Số cách xếp $4$ bạn học sinh $A, B, C, D$ vào $4$ chiếc ghế ngồi theo hàng ngang (mỗi người ngồi một ghế) là",
+    "options": [
+      "$4$.",
+      "$8$.",
+      "$16$.",
+      "$24$."
+    ],
+    "answer": "D",
+    "explanation": "Số cách xếp là số hoán vị của 4 phần tử: $4! = 24$."
+  },
+  {
+    "id": 103326,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Thể tích của khối hộp chữ nhật có chiều rộng, chiều dài, chiều cao lần lượt là $3; 4; 5$ bằng _______.",
+    "wordBank": [
+      "20",
+      "60",
+      "40",
+      "10"
+    ],
+    "answer": {
+      "1": "60"
+    },
+    "explanation": "Thể tích khối hộp chữ nhật là $V = 3 \\cdot 4 \\cdot 5 = 60$."
+  },
+  {
+    "id": 103327,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$ và $SA$ vuông góc với mặt phẳng đáy. Khoảng cách từ $C$ đến mặt phẳng $(SAB)$ bằng",
+    "options": [
+      "$2a$.",
+      "$a\\sqrt{2}$.",
+      "$a$.",
+      "$\\frac{a}{2}$."
+    ],
+    "answer": "C",
+    "explanation": "Vì $CB \\perp AB$ và $CB \\perp SA$ nên $CB \\perp (SAB)$, suy ra $d(C, (SAB)) = CB = a$."
+  },
+  {
+    "id": 103328,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình lập phương $ABCD.A'B'C'D'$. Khi đó góc giữa hai mặt phẳng $(ABCD)$ và $(ACC'A')$ bằng bao nhiêu?",
+    "options": [
+      "$45^\\circ$.",
+      "$30^\\circ$.",
+      "$60^\\circ$.",
+      "$90^\\circ$."
+    ],
+    "answer": "D",
+    "explanation": "Vì $AA' \\perp (ABCD)$ và $AA' \\subset (ACC'A')$ nên $(ACC'A') \\perp (ABCD)$, góc giữa hai mặt phẳng bằng $90^\\circ$."
+  },
+  {
+    "id": 103329,
+    "section": "TOAN",
+    "topic": "Dao_ham",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Đạo hàm của hàm số $f(x) = \\ln x^2$ trên $\\mathbb{R}\\setminus\\{0\\}$ là",
+    "options": [
+      "$\\frac{2}{|x|}$.",
+      "$\\frac{1}{|x|}$.",
+      "$\\frac{2}{x}$.",
+      "$\\frac{1}{x}$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $(\\ln x^2)' = \\frac{(x^2)'}{x^2} = \\frac{2x}{x^2} = \\frac{2}{x}$."
+  },
+  {
+    "id": 103330,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + z^2 + 2x - 2z - 7 = 0$. Đường kính của mặt cầu đã cho bằng",
+    "options": [
+      "$3$.",
+      "$\\sqrt{15}$.",
+      "$\\sqrt{7}$.",
+      "$6$."
+    ],
+    "answer": "D",
+    "explanation": "Tâm $I(-1; 0; 1)$, bán kính $R = \\sqrt{(-1)^2 + 0^2 + 1^2 - (-7)} = 3$, nên đường kính bằng $2R = 6$."
+  },
+  {
+    "id": 103331,
+    "section": "TOAN",
+    "topic": "Nguyen_ham_Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hàm số $f(x) = e^{3x}$ có họ các nguyên hàm là",
+    "options": [
+      "$3e^x + C$.",
+      "$3e^{3x} + C$.",
+      "$\\frac{1}{3}e^{3x} + C$.",
+      "$\\frac{1}{3}e^x + C$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $\\int e^{3x}\\,dx = \\frac{1}{3}e^{3x} + C$."
+  },
+  {
+    "id": 103332,
+    "section": "TOAN",
+    "topic": "Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một vườn thú ghi lại tuổi thọ (theo đơn vị năm) của 20 con hổ và thu được bảng số liệu:\n\n| Tuổi thọ | $[14; 15)$ | $[15; 16)$ | $[16; 17)$ | $[17; 18)$ | $[18; 19)$ |\n|---|---|---|---|---|---|\n| Số con hổ | 1 | 3 | 8 | 6 | 2 |\n\nTứ phân vị thứ ba thuộc nhóm nào?",
+    "options": [
+      "$[16; 17)$.",
+      "$[17; 18)$.",
+      "$[15; 16)$.",
+      "$[18; 19)$."
+    ],
+    "answer": "B",
+    "explanation": "Cỡ mẫu $n = 20$, vị trí $Q_3$ ở phần tử thứ $15{,}5$. Tần số tích lũy đến $[16; 17)$ là $1+3+8=12 < 15{,}5$, đến $[17; 18)$ là $18$, nên $Q_3 \\in [17; 18)$."
+  },
+  {
+    "id": 103333,
+    "section": "TOAN",
+    "topic": "Dao_ham",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Hệ số góc của tiếp tuyến của đồ thị hàm số $y = \\frac{x - 1}{x + 1}$ tại giao điểm với trục tung bằng _______.",
+    "answer": "2",
+    "explanation": "Giao điểm với trục tung có $x = 0$. Ta có $y' = \\frac{2}{(x+1)^2}$, suy ra $y'(0) = 2$."
+  },
+  {
+    "id": 103334,
+    "section": "TOAN",
+    "topic": "Nguyen_ham_Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $F(x)$ là một nguyên hàm của hàm số $f(x)$ trên $[-1; 3]$ và thỏa mãn $F(-1) = 2$, $F(3) = \\frac{11}{2}$. Giá trị của $\\int_3^{-1} [2f(x) - x]\\,dx$ bằng",
+    "options": [
+      "$3$.",
+      "$11$.",
+      "$\\frac{19}{2}$.",
+      "$-3$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $\\int_3^{-1} [2f(x) - x]\\,dx = 2[F(-1) - F(3)] - \\left.\\frac{x^2}{2}\\right|_3^{-1} = 2\\left(2 - \\frac{11}{2}\\right) - \\frac{1 - 9}{2} = -7 + 4 = -3$."
+  },
+  {
+    "id": 103335,
+    "section": "TOAN",
+    "topic": "Khao_sat_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ có bảng biến thiên như hình vẽ dưới đây. Hỏi đồ thị của hàm số đã cho có bao nhiêu đường tiệm cận?",
+    "options": [
+      "$1$.",
+      "$3$.",
+      "$4$.",
+      "$2$."
+    ],
+    "answer": "D",
+    "explanation": "Từ bảng biến thiên: $\\lim_{x \\to 0^-} y = +\\infty$ cho tiệm cận đứng $x = 0$, và $\\lim_{x \\to +\\infty} y = 0$ cho tiệm cận ngang $y = 0$. Vậy có 2 đường tiệm cận.",
+    "images": [
+      "/diagrams/103335.svg"
+    ]
+  },
+  {
+    "id": 103336,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Cho hình hộp chữ nhật $ABCD.A'B'C'D'$. Khoảng cách giữa hai đường thẳng $BD$ và $A'C'$ là _______.",
+    "wordBank": [
+      "$BB'$",
+      "$BA'$",
+      "$BD'$",
+      "$BC'$"
+    ],
+    "answer": {
+      "1": "$BB'$"
+    },
+    "explanation": "Hai đường thẳng $BD$ và $A'C'$ lần lượt nằm trên hai mặt phẳng đáy song song $(ABCD)$ và $(A'B'C'D')$, nên khoảng cách giữa chúng bằng chiều cao $BB'$."
+  },
+  {
+    "id": 103337,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho hai đường thẳng $d_1: \\frac{x-1}{2} = \\frac{y}{1} = \\frac{z+2}{-2}$ và $d_2: \\frac{x+2}{-2} = \\frac{y-1}{-1} = \\frac{z}{2}$. Xét vị trí tương đối của hai đường thẳng đã cho.",
+    "options": [
+      "Chéo nhau.",
+      "Trùng nhau.",
+      "Cắt nhau.",
+      "Song song."
+    ],
+    "answer": "D",
+    "explanation": "Hai vectơ chỉ phương $\\vec{u}_1 = (2; 1; -2)$ và $\\vec{u}_2 = (-2; -1; 2)$ cùng phương; điểm $M(1; 0; -2) \\in d_1$ không thuộc $d_2$, nên $d_1 \\parallel d_2$."
+  },
+  {
+    "id": 103338,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho khối chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật, $AB = a$, $AD = a\\sqrt{3}$, $SA$ vuông góc với mặt phẳng đáy và mặt phẳng $(SBC)$ tạo với đáy một góc $60^\\circ$. Tính thể tích $V$ của khối chóp $S.ABCD$.",
+    "options": [
+      "$V = 3a^3$.",
+      "$V = a^3$.",
+      "$V = \\frac{a^3}{3}$.",
+      "$V = \\frac{\\sqrt{3}a^3}{3}$."
+    ],
+    "answer": "B",
+    "explanation": "Góc giữa $(SBC)$ và $(ABCD)$ là $\\widehat{SBA} = 60^\\circ \\Rightarrow SA = AB\\tan 60^\\circ = a\\sqrt{3}$. Khi đó $V = \\frac{1}{3} \\cdot a \\cdot a\\sqrt{3} \\cdot a\\sqrt{3} = a^3$."
+  },
+  {
+    "id": 103339,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho ba điểm $A(1; 0; 0)$, $B(0; 0; 2)$, $C(0; 0; 3)$. Phương trình mặt phẳng $(ABC)$ là",
+    "options": [
+      "$\\frac{x}{1} + \\frac{y}{2} + \\frac{z}{3} = 0$.",
+      "$\\frac{x}{1} + \\frac{y}{2} + \\frac{z}{3} = 1$.",
+      "$\\frac{x}{1} + \\frac{y}{3} + \\frac{z}{2} = 0$.",
+      "$y = 0$."
+    ],
+    "answer": "D",
+    "explanation": "Cả ba điểm $A, B, C$ đều có tung độ bằng $0$ và không thẳng hàng, nên mặt phẳng $(ABC)$ là $y = 0$."
+  },
+  {
+    "id": 103340,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho đường thẳng $d$ có phương trình $\\frac{x-1}{2} = \\frac{y-1}{-2} = \\frac{1-z}{-1}$. Khi đó một vectơ chỉ phương của đường thẳng $d$ là",
+    "options": [
+      "$\\vec{u} = (2; -2; -1)$.",
+      "$\\vec{u} = (2; 2; -1)$.",
+      "$\\vec{u} = (-2; -2; -1)$.",
+      "$\\vec{u} = (2; -2; 1)$."
+    ],
+    "answer": "D",
+    "explanation": "Viết lại $\\frac{1-z}{-1} = \\frac{z-1}{1}$, suy ra một vectơ chỉ phương của $d$ là $\\vec{u} = (2; -2; 1)$."
+  },
+  {
+    "id": 103341,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một tổ học sinh gồm có 5 học sinh nữ và 7 học sinh nam, chọn ngẫu nhiên 2 học sinh. Tính xác suất để 2 học sinh được chọn có cả học sinh nam và học sinh nữ.",
+    "options": [
+      "$\\frac{1}{6}$.",
+      "$\\frac{35}{66}$.",
+      "$\\frac{1}{3}$.",
+      "$\\frac{3}{55}$."
+    ],
+    "answer": "B",
+    "explanation": "Xác suất là $\\frac{C_5^1 \\cdot C_7^1}{C_{12}^2} = \\frac{35}{66}$."
+  },
+  {
+    "id": 103342,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Tập giá trị của hàm số $y = \\log_3(-x^2 + 8x - 7)$ có chứa _______ số nguyên dương.",
+    "wordBank": [
+      "2",
+      "5",
+      "8",
+      "4"
+    ],
+    "answer": {
+      "1": "2"
+    },
+    "explanation": "Vì $-x^2 + 8x - 7 = 9 - (x-4)^2 \\in (0; 9]$ nên $y \\in (-\\infty; 2]$, chứa 2 số nguyên dương là $1$ và $2$."
+  },
+  {
+    "id": 103343,
+    "section": "TOAN",
+    "topic": "Khao_sat_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = \\frac{(a-1)x + b}{(c-1)x + d}$, $d < 0$ có đồ thị như hình vẽ bên. Khẳng định nào dưới đây là đúng?",
+    "options": [
+      "$a > 1, b > 0, c > 1$.",
+      "$a > 1, b > 0, c < 1$.",
+      "$a < 1, b > 0, c < 1$.",
+      "$a > 1, b < 0, c > 1$."
+    ],
+    "answer": "D",
+    "explanation": "Tiệm cận ngang $y = \\frac{a-1}{c-1} > 0$, tiệm cận đứng $x = \\frac{-d}{c-1} > 0$ (mà $d < 0 \\Rightarrow c > 1 \\Rightarrow a > 1$). Giao với $Oy$ tại $y = \\frac{b}{d} > 0$ (mà $d < 0 \\Rightarrow b < 0$).",
+    "images": [
+      "/diagrams/103343.svg"
+    ]
+  },
+  {
+    "id": 103344,
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nếu $\\sin x + \\cos x = \\frac{1}{2}$ thì $\\sin 2x$ bằng",
+    "options": [
+      "$\\frac{3}{4}$.",
+      "$\\frac{\\sqrt{2}}{2}$.",
+      "$\\frac{3}{8}$.",
+      "$-\\frac{3}{4}$."
+    ],
+    "answer": "D",
+    "explanation": "Bình phương hai vế: $1 + \\sin 2x = \\frac{1}{4} \\Rightarrow \\sin 2x = -\\frac{3}{4}$."
+  },
+  {
+    "id": 103345,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tập xác định của hàm số $y = x^{-6}$ là",
+    "options": [
+      "$\\mathbb{R}$.",
+      "$\\mathbb{R}\\setminus\\{0\\}$.",
+      "$(0; +\\infty)$.",
+      "$(2; +\\infty)$."
+    ],
+    "answer": "B",
+    "explanation": "Số mũ nguyên âm $-6$ nên điều kiện xác định là $x \\ne 0$, tập xác định là $\\mathbb{R}\\setminus\\{0\\}$."
+  },
+  {
+    "id": 103346,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $2^{x^2 + 3} = 9 - m^2$ có nghiệm?",
+    "options": [
+      "$1$.",
+      "$7$.",
+      "$5$.",
+      "$3$."
+    ],
+    "answer": "D",
+    "explanation": "Vì $2^{x^2+3} \\ge 8$ nên phương trình có nghiệm khi $9 - m^2 \\ge 8 \\Leftrightarrow m^2 \\le 1 \\Leftrightarrow m \\in \\{-1; 0; 1\\}$, có 3 giá trị nguyên."
+  },
+  {
+    "id": 103347,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Saitama ở vị trí $A$ trên một lưới $4 \\times 4$ muốn di chuyển tới vị trí $B$; Saitama chỉ có thể di chuyển giữa các điểm kề nhau. Tatsumaki chặn hai trong số chín ô vuông (hình bên là một ví dụ minh họa về một cách chặn). Số cách để Tatsumaki chặn hai ô vuông mà Saitama vẫn có thể đi từ $A$ tới $B$ là _______.",
+    "answer": "12",
+    "explanation": "Kiểm tra tất cả $C_9^2 = 36$ cặp ô vuông: chặn ô góc dưới-trái $(A)$ hoặc góc trên-phải $(B)$ hoặc tạo đường chéo cắt ngang đều chặn hết đường đi; chỉ còn đúng $12$ cặp ô cho phép đi từ $A$ đến $B$.",
+    "images": [
+      "/diagrams/103347.svg"
+    ]
+  },
+  {
+    "id": 103348,
+    "section": "TOAN",
+    "topic": "Nguyen_ham_Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Cho hàm số $f(x)$ thỏa mãn $f(x) = \\frac{12}{7}x^2 - 2x\\int_1^2 f(t)\\,dt + \\left(\\int_1^2 f(t)\\,dt\\right)^2$. Khi đó giá trị của $10\\int_1^2 f(x)\\,dx$ bằng _______.",
+    "wordBank": [
+      "20",
+      "40",
+      "30",
+      "10"
+    ],
+    "answer": {
+      "1": "20"
+    },
+    "explanation": "Đặt $I = \\int_1^2 f(t)\\,dt$. Tích phân hai vế trên $[1;2]$ được $I = 4 - 3I + I^2 \\Leftrightarrow (I - 2)^2 = 0 \\Rightarrow I = 2$. Vậy $10I = 20$."
+  },
+  {
+    "id": 103349,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Số hoán vị $a_1, a_2, \\dots, a_{10}$ của các số $1, 2, \\dots, 10$ để $\\sqrt{a_1a_2a_3}$, $\\sqrt{a_4a_5a_6}$, $\\sqrt{a_7a_8a_9}$ đều là các số nguyên bằng _______.",
+    "answer": "2592",
+    "explanation": "Số $7$ phải đứng ở $a_{10}$; $5$ và $10$ phải cùng bộ với $2$ hoặc $8$. Đếm các phân hoạch thành 3 bộ ba có tích là số chính phương rồi nhân $3!\\cdot (3!)^3$ được $2592$."
+  },
+  {
+    "id": 103350,
+    "section": "TOAN",
+    "topic": "Nguyen_ham_Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho đồ thị hàm số $y = f(x)$ và hai điểm phân biệt $P, Q$ như hình vẽ. Giả sử hàm số $F(x)$ thỏa mãn $F'(x) = f(x)$. Xét tính đúng/sai của các mệnh đề:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$F(x)$ đồng biến trên đoạn $[a, b]$."
+      },
+      {
+        "id": "b",
+        "text": "$\\frac{F(b) - F(a)}{b - a} > 0$."
+      },
+      {
+        "id": "c",
+        "text": "$\\int_a^b (f(x) - f(b))\\,dx \\le \\frac{(b-a)(f(a) - f(b))}{2}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng",
+    "explanation": "Trên $[a,b]$, $f(x) > 0$ nên $F'(x) > 0 \\Rightarrow F(x)$ đồng biến và $\\frac{F(b)-F(a)}{b-a} > 0$ (a, b đúng). Đồ thị $f(x)$ lồi dưới đoạn $PQ$ nên diện tích dưới đường cong $\\le$ diện tích tam giác dưới $PQ$ (c đúng).",
+    "images": [
+      "/diagrams/103350.svg"
+    ]
+  },
+  {
+    "id": 103351,
+    "section": "TOAN",
+    "topic": "Ham_so_Mu_Logarit",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho $0^\\circ < \\alpha < 90^\\circ$, biết rằng $\\log_{\\sin\\alpha}\\cos\\alpha$, $\\log_{\\cos\\alpha}\\tan\\alpha$, $\\log_{\\tan\\alpha}\\sin\\alpha$ lập thành một cấp số nhân theo thứ tự, giá trị của $\\sin\\alpha$ viết được dưới dạng $\\frac{\\sqrt{a} - b}{c}$ với $a, b, c \\in \\mathbb{Z}^+$ và $c$ nguyên tố. Giá trị của $a + b + c$ bằng _______.",
+    "answer": "8",
+    "explanation": "Từ tính chất cấp số nhân $(\\log_{\\cos\\alpha}\\tan\\alpha)^2 = \\log_{\\tan\\alpha}\\cos\\alpha \\Rightarrow \\log_{\\cos\\alpha}\\tan\\alpha = 1 \\Rightarrow \\tan\\alpha = \\cos\\alpha \\Rightarrow \\sin^2\\alpha + \\sin\\alpha - 1 = 0$, nên $\\sin\\alpha = \\frac{\\sqrt{5}-1}{2}$ và $a+b+c = 8$."
+  },
+  {
+    "id": 103352,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho dãy số thực $x_1, x_2, \\dots, x_{2026}$ thỏa mãn $x_1 + x_2 = 1$, $x_2 + x_3 = 2$, $\\dots$, $x_{2025} + x_{2026} = 2025$. Biết rằng $x_1 + x_{499} + x_{999} + x_{1501} = 222$, giá trị của $x_{2026}$ bằng _______.",
+    "answer": "1332",
+    "explanation": "Vì $x_{k+2} - x_k = 1$, ta có $x_{2m+1} = x_1 + m$, nên $4x_1 + 249 + 499 + 750 = 222 \\Rightarrow x_1 = -319 \\Rightarrow x_2 = 320$. Suy ra $x_{2026} = x_2 + 1012 = 1332$."
+  },
+  {
+    "id": 103353,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxy",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Trên mặt phẳng tọa độ cho hình vuông $ABCD$ với các đỉnh $A(1,0), B(3,0), C(3,2), D(1,2)$. Xét hình vuông khác cạnh $2$ có các cạnh song song trục tọa độ và tâm nằm trên đường tròn $x^2 + y^2 = 1$. Diện tích lớn nhất của phần giao nhau (như hình vẽ minh họa) bằng _______.",
+    "wordBank": [
+      "$\\frac{1+\\sqrt{2}}{2}$",
+      "$\\frac{2+\\sqrt{2}}{2}$",
+      "$\\frac{3\\sqrt{3}}{4}$",
+      "$\\frac{5\\sqrt{2}}{4}$"
+    ],
+    "answer": {
+      "1": "$\\frac{3\\sqrt{3}}{4}$"
+    },
+    "explanation": "Với tâm $(\\cos\\theta, \\sin\\theta)$ ($\\cos\\theta \\ge 0$), diện tích giao là $\\cos\\theta(1 + \\sin\\theta)$, đạt cực đại tại $\\sin\\theta = \\frac{1}{2}$ với giá trị $\\frac{\\sqrt{3}}{2}\\cdot\\frac{3}{2} = \\frac{3\\sqrt{3}}{4}$.",
+    "images": [
+      "/diagrams/103353.svg"
+    ]
+  },
+  {
+    "id": 103354,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Thiết diện giữa một mặt phẳng và một hình lập phương (như hình vẽ) là một ngũ giác lồi $ABCDE$ thỏa mãn $AB = BC = 10$, $CD = AE = 8$, $DE = 3$. Diện tích toàn phần của hình lập phương là?",
+    "options": [
+      "$625$.",
+      "$675$.",
+      "$729$.",
+      "$512$."
+    ],
+    "answer": "B",
+    "explanation": "Các cặp cạnh đối của ngũ giác nằm trên hai cặp mặt song song của lập phương; tính cạnh lập phương $a = \\frac{15}{\\sqrt{2}}$, suy ra diện tích toàn phần $6a^2 = 675$.",
+    "images": [
+      "/diagrams/103354.svg"
+    ]
+  },
+  {
+    "id": 103355,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Cho hình bát diện $SMNPQR$ có các đỉnh là tâm các mặt của hình hộp chữ nhật kích thước $8\\text{ cm} \\times 8\\text{ cm} \\times 6\\text{ cm}$ như hình vẽ. Gọi thể tích khối bát diện là $V_1$; thể tích khối tròn xoay khi quay khối bát diện quanh $MP$ là $V_2$. Khi đó:\n- $V_1$ bằng _______;\n- $V_2$ bằng _______.",
+    "wordBank": [
+      "64",
+      "128",
+      "$\\frac{128\\pi}{3}$",
+      "$\\frac{124\\pi}{3}$"
+    ],
+    "answer": {
+      "1": "64",
+      "2": "$\\frac{128\\pi}{3}$"
+    },
+    "explanation": "Diện tích $MNPQ$ bằng $\\frac{1}{2}\\cdot 8\\cdot 8 = 32$, nên $V_1 = \\frac{1}{3}\\cdot 32\\cdot 6 = 64$. Khi quay quanh $MP = 8$, bán kính lớn nhất là $4$, nên $V_2 = \\frac{1}{3}\\pi\\cdot 4^2\\cdot 8 = \\frac{128\\pi}{3}$.",
+    "images": [
+      "/diagrams/103355.svg"
+    ]
+  },
+  {
+    "id": 103356,
+    "section": "TOAN",
+    "topic": "Khao_sat_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm bậc ba $f(x) = x^3 + ax^2 + bx + c$ và hàm số $g(x)$ xác định trên $\\mathbb{R}$ thỏa mãn $(x-1)g(x) = |f(x)|$. Biết rằng hàm số $g(x)$ liên tục tại $x = 1$ và $g(3) = 0$. Khi đó $f(4)$ bằng _______.",
+    "answer": "9",
+    "explanation": "Vì $g(x)$ liên tục tại $x = 1$ nên $x = 1$ là nghiệm kép của $f(x)$ và $g(3) = 0 \\Rightarrow f(3) = 0$. Suy ra $f(x) = (x-1)^2(x-3)$, do đó $f(4) = 9$."
+  },
+  {
+    "id": 103357,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho dãy số thực dương $\\{x_n\\}$ xác định bởi $x_1 = \\frac{\\sqrt[16]{3} + \\sqrt[16]{2}}{\\sqrt[16]{3} - \\sqrt[16]{2}}$ và $x_{n+1} = \\frac{x_n}{2} + \\frac{1}{2x_n}$, $n \\in \\mathbb{Z}^+$. Biết $x_n = \\frac{a_n}{b_n}$ tối giản với $n \\ge 5$. Xét tính đúng/sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Giá trị của $a_8 + b_8 = 13122$."
+      },
+      {
+        "id": "b",
+        "text": "Chữ số tận cùng của $a_{2026} \\times b_{2026}$ là $5$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Ta có $x_5 = 5$, $x_6 = \\frac{13}{5}$, $x_7 = \\frac{97}{65}$, $x_8 = \\frac{6817}{6305} \\Rightarrow a_8 + b_8 = 13122$ (a đúng). Từ $n \\ge 6$, $a_n$ lẻ và $5 \\mid b_n$ nên $a_n b_n$ tận cùng là $5$ (b đúng)."
+  },
+  {
+    "id": 103358,
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Thầy Đức viết các ước của 12 theo thứ tự $1, 2, 3, 4, 6, 12$; bạn Hà viết bên dưới một hoán vị $a_1, a_2, a_3, a_4, a_5, a_6$ của 6 số đó. Biết $\\gcd(a_1, 2a_2, 3a_3, 4a_4, 6a_5, 12a_6) > 1$. Bạn Hà có tất cả _______ cách viết.",
+    "answer": "308",
+    "explanation": "Ước chung lớn nhất $> 1$ khi tất cả các số đều chia hết cho $2$ hoặc đều chia hết cho $3$. Đếm bằng nguyên lý bù trừ trên $6! = 720$ hoán vị thu được $308$ cách viết."
+  },
+  {
+    "id": 103359,
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả ô vuông thích hợp vào chỗ trống: Ở hình vẽ bên các số được sắp xếp theo quy luật đường chéo zic-zac (ví dụ $S(3,2) = 9$). Khi đó:\n- $S(5, 4)$ bằng _______;\n- $S(12, 1)$ bằng _______;\n- Biết rằng $S(a, b) = 144$, giá trị của $ab$ bằng _______.",
+    "wordBank": [
+      "80",
+      "78",
+      "33",
+      "32",
+      "34",
+      "82"
+    ],
+    "answer": {
+      "1": "33",
+      "2": "78",
+      "3": "80"
+    },
+    "explanation": "Trên đường chéo $d = r + c - 1$: $S(5,4)$ ứng với $d=8$ (chiều đi xuống) cho $29+4=33$; $S(12,1)$ ứng với $d=12$ (chiều đi xuống) cho $67+11=78$; $144$ nằm tại $(10,8)$ nên $ab = 80$.",
+    "images": [
+      "/diagrams/103359.svg"
+    ]
+  },
+  {
+    "id": 103360,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Thầy Đức có 12 đồng xu cân đối xếp thành hàng ngang, tung tất cả rồi loại bỏ những đồng xu có mặt giống ít nhất một đồng xu kề nó. Xác suất để còn lại tối đa một đồng xu là $\\frac{a}{b}$ (tối giản). Giá trị của $a + b$ bằng _______.",
+    "answer": "2377",
+    "explanation": "Xét $2^{12} = 4096$ cấu hình: số cấu hình có tối đa 1 đồng xu xen kẽ hai bên là $658$, nên xác suất là $\\frac{658}{4096} = \\frac{329}{2048}$ và $a + b = 2377$."
   }
 ]
