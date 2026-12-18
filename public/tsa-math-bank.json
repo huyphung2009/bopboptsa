@@ -137669,5 +137669,1249 @@
     ],
     "source": "[HS] Đề SHIBA 04 - FULL (1).pdf",
     "id": 107836
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = \\begin{cases} \\frac{\\sqrt{4-x} - \\sqrt{4+x}}{x}, & x < 0 \\\\ \\frac{m+2-x}{1+x}, & x \\ge 0 \\end{cases}$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khi $m = -2$ thì hàm số trên gián đoạn tại điểm $x = 0$."
+      },
+      {
+        "id": "b",
+        "text": "Với mọi $m \\ne -\\frac{5}{2}$ thì hàm số trên liên tục trên $\\mathbb{R}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Ta có $\\lim_{x \\to 0^-} y = \\lim_{x \\to 0^-} \\frac{-2}{\\sqrt{4-x}+\\sqrt{4+x}} = -\\frac{1}{2}$ và $y(0) = \\lim_{x \\to 0^+} y = m + 2$.\nHàm số liên tục tại $x = 0$ khi và chỉ khi $m = -\\frac{5}{2}$. Do đó $m = -2$ thì gián đoạn (a Đúng), còn $m \\ne -\\frac{5}{2}$ thì gián đoạn tại $x=0$ (b Sai).",
+    "id": 107837
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Gọi $l, r, h$ lần lượt là đường sinh, bán kính đáy và chiều cao của hình trụ. Đẳng thức nào sau đây là đúng?",
+    "options": [
+      "$l^2 = h^2 + r^2$.",
+      "$r^2 = h^2 + l^2$.",
+      "$l = h$.",
+      "$\\frac{1}{l^2} = \\frac{1}{h^2} + \\frac{1}{r^2}$."
+    ],
+    "answer": "C",
+    "explanation": "Đối với hình trụ tròn xoay, đường sinh có độ dài bằng chiều cao: $l = h$.",
+    "id": 107838
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Bất phương trình $\\left(\\frac{1}{2}\\right)^{x^2 - 3x} \\ge \\frac{1}{16}$ có tập nghiệm là",
+    "options": [
+      "$[4; +\\infty)$.",
+      "$(-\\infty; -1]$.",
+      "$[-1; 4]$.",
+      "$(-1; 4)$."
+    ],
+    "answer": "C",
+    "explanation": "Bất phương trình tương đương $x^2 - 3x \\le 4 \\Leftrightarrow x^2 - 3x - 4 \\le 0 \\Leftrightarrow -1 \\le x \\le 4$.",
+    "id": 107839
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho điểm $P(4; 5; -1)$. Mặt phẳng chứa $P$ và vuông góc với trục $Oy$ có phương trình là",
+    "options": [
+      "$4x + 5y - z = 0$.",
+      "$x - z - 5 = 0$.",
+      "$y = 5$.",
+      "$y - 4 = 0$."
+    ],
+    "answer": "C",
+    "explanation": "Mặt phẳng vuông góc với trục $Oy$ có dạng $y = d$. Do đi qua $P(4; 5; -1)$ nên phương trình là $y = 5$.",
+    "id": 107840
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Dai_so",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Chữ số tận cùng của tích $S = 7 \\times 17 \\times 27 \\times \\cdots \\times 2027$ là bao nhiêu?",
+    "answer": "3",
+    "explanation": "Số thừa số có tận cùng là $7$ là $\\frac{2027 - 7}{10} + 1 = 203$.\nChữ số tận cùng của $S$ bằng chữ số tận cùng của $7^{203} = (7^4)^{50} \\cdot 7^3$, tức là $3$.",
+    "id": 107841
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Gọi $A$ là tập hợp các số tự nhiên có $5$ chữ số khác nhau được lập từ $1; 2; 3; 4; 5; 6; 7$ trong đó có mặt hai chữ số $1$ và $2$. Gọi $B$ là tập con của $A$ gồm các số có $1$ và $2$ không đứng cạnh nhau.\n- Số phần tử của tập hợp $A$ là ___(1)___.\n- Số phần tử của tập hợp $B$ là ___(2)___.",
+    "wordBank": [
+      "480",
+      "720",
+      "840",
+      "1000",
+      "1200"
+    ],
+    "answer": {
+      "1": "1200",
+      "2": "720"
+    },
+    "explanation": "Chọn thêm $3$ chữ số từ $5$ số còn lại rồi hoán vị: $|A| = C_5^3 \\cdot 5! = 1200$.\nSố trường hợp $1$ và $2$ đứng cạnh nhau là $C_5^3 \\cdot 2! \\cdot 4! = 480$, nên $|B| = 1200 - 480 = 720$.",
+    "id": 107842
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tìm số hạng chứa $x^2$ trong khai triển $\\left(x - \\frac{1}{x}\\right)^{10}$.",
+    "options": [
+      "$-C_{10}^4 x^2$.",
+      "$C_{10}^4 x^2$.",
+      "$-C_{10}^4$.",
+      "$C_{10}^4$."
+    ],
+    "answer": "B",
+    "explanation": "Số hạng tổng quát $C_{10}^k x^{10-k}(-x^{-1})^k = C_{10}^k (-1)^k x^{10-2k}$. Cho $10 - 2k = 2 \\Rightarrow k = 4$, thu được $C_{10}^4 x^2$.",
+    "id": 107843
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (a_1; a_2; a_3)$ và $\\vec{b} = (b_1; b_2; b_3)$ khác $\\vec{0}$ cùng phương với nhau. Khẳng định nào sau đây có thể sai?",
+    "options": [
+      "$\\frac{a_1}{b_1} = \\frac{a_2}{b_2} = \\frac{a_3}{b_3}$.",
+      "$a_1 b_2 - a_2 b_1 = 0,\\ a_2 b_3 - a_3 b_2 = 0,\\ a_3 b_1 - a_1 b_3 = 0$.",
+      "$a_1 = k b_1,\\ a_2 = k b_2,\\ a_3 = k b_3$ ($k \\in \\mathbb{R}$).",
+      "Tích có hướng $[\\vec{a}, \\vec{b}] = \\vec{0}$."
+    ],
+    "answer": "A",
+    "explanation": "Biểu thức $\\frac{a_1}{b_1} = \\frac{a_2}{b_2} = \\frac{a_3}{b_3}$ chỉ viết được khi $b_1, b_2, b_3$ đều khác $0$.",
+    "id": 107844
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và có đồ thị đạo hàm $y = f'(x)$ như hình bên. Xét tính đúng/sai:",
+    "images": [
+      "/diagrams/107855.svg"
+    ],
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đồ thị $y = f(x)$ có $4$ điểm cực trị."
+      },
+      {
+        "id": "b",
+        "text": "Phương trình $f'(x) = 1$ có $5$ nghiệm."
+      },
+      {
+        "id": "c",
+        "text": "Đồ thị $y = f(x)$ có $2$ điểm cực đại."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "Đồ thị $f'(x)$ cắt $Ox$ và đổi dấu tại $3$ điểm ($x \\approx -2,5$; $x = 2$; $x = 4$, còn tại $x=-1$ tiếp xúc không đổi dấu) nên có $3$ cực trị ($1$ cực đại tại $x=2$, $2$ cực tiểu; a, c Sai).\nĐường thẳng $y = 1$ cắt đồ thị $f'(x)$ tại $5$ điểm phân biệt (b Đúng).",
+    "id": 107845
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho phương trình $\\log_2^2 x - 5\\log_2 x + m - 2 = 0$. Có bao nhiêu giá trị nguyên của tham số $m$ để phương trình có hai nghiệm phân biệt thỏa mãn $x_1 > x_2 > 1$?",
+    "options": [
+      "$6$.",
+      "$4$.",
+      "$5$.",
+      "$7$."
+    ],
+    "answer": "A",
+    "explanation": "Đặt $t = \\log_2 x > 0$. Phương trình $t^2 - 5t + m - 2 = 0$ có $2$ nghiệm dương phân biệt khi $\\Delta = 25 - 4(m-2) > 0$ và $m - 2 > 0 \\Leftrightarrow 2 < m < 8,25$.\nCó $6$ giá trị nguyên: $m \\in \\{3, 4, 5, 6, 7, 8\\}$.",
+    "id": 107846
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Nhiệt độ cao bình thường hằng ngày $T$ ($^\\circ\\text{F}$) tại Savannah được xấp xỉ bởi $T = 78,5 + 14\\cos\\left(\\frac{\\pi t}{6} - \\frac{7\\pi}{6}\\right)$ ($t = 1$ ứng với tháng Giêng). Gọi nhiệt độ của tháng Giêng, tháng Bảy, tháng Mười lần lượt là $a, b, c$. Tính $a + b - c$ (làm tròn đến hàng phần mười).",
+    "answer": "78,5",
+    "explanation": "Ta có $a = T(1) = 64,5$; $b = T(7) = 92,5$; $c = T(10) = 78,5$.\nVậy $a + b - c = 64,5 + 92,5 - 78,5 = 78,5$.",
+    "id": 107847
+  },
+  {
+    "section": "TOAN",
+    "topic": "Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Quãng đường đi bộ mỗi ngày (km) của bác Tú trong $30$ ngày:\n| Quãng đường | [2,0; 2,5) | [2,5; 3,0) | [3,0; 3,5) | [3,5; 4,0) | [4,0; 4,5) |\n|---|---|---|---|---|---|\n| Số ngày | 4 | 9 | 8 | 5 | 4 |\nXét tính đúng sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khoảng biến thiên của mẫu số liệu ghép nhóm trên là $2,5$."
+      },
+      {
+        "id": "b",
+        "text": "Nhóm chứa tứ phân vị thứ nhất là $[3,0; 3,5)$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Khoảng biến thiên $R = 4,5 - 2,0 = 2,5$ (a Đúng).\nTổng $N = 30$, vị trí $Q_1$ là $7,5$, nằm trong nhóm $[2,5; 3,0)$ (b Sai).",
+    "id": 107848
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Chiều cao của con diều từ $x = 0$ đến $x = 80\\text{ m}$ cho bởi $h = 200 - \\frac{1}{40}(x-50)^2\\text{ (m)}$. Tính quãng đường $L = \\int_0^{80} \\sqrt{1 + [h'(x)]^2}\\,dx$ con diều di chuyển (làm tròn đến 2 chữ số thập phân).",
+    "options": [
+      "$115,25\\text{ m}$.",
+      "$122,78\\text{ m}$.",
+      "$128,73\\text{ m}$.",
+      "$140,50\\text{ m}$."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $h'(x) = -\\frac{x-50}{20}$.\nTính tích phân $L = \\int_0^{80} \\sqrt{1 + \\left(\\frac{x-50}{20}\\right)^2}\\,dx \\approx 122,78\\text{ m}$.",
+    "id": 107849
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Dai_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Chị Nguyên bán cho người đầu tiên $\\frac{1}{2}$ số bánh và tặng thêm $3$ chiếc; người thứ hai $\\frac{1}{2}$ số bánh còn lại và tặng thêm $3$ chiếc... Tiếp tục như vậy, sau khi bán cho người thứ năm thì còn $2$ chiếc bánh. Số bánh ban đầu là bao nhiêu?",
+    "answer": "250",
+    "explanation": "Truy ngược từ cuối: $x_5 = 2$, $x_{k-1} = 2(x_k + 3)$.\nLần lượt được $10, 26, 58, 122, 250$. Số bánh ban đầu là $250$.",
+    "id": 107850
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho tam giác $ABC$ và $M$ là trung điểm của $BC$. Biết $\\overrightarrow{AB} = (1; 2; -1)$, $\\overrightarrow{AM} = (4; 0; 3)$. Tổng các tọa độ của vectơ $\\overrightarrow{AC}$ bằng bao nhiêu?",
+    "answer": "12",
+    "explanation": "Ta có $\\overrightarrow{AC} = 2\\overrightarrow{AM} - \\overrightarrow{AB} = (7; -2; 7)$. Tổng các tọa độ là $7 - 2 + 7 = 12$.",
+    "id": 107851
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, tập hợp các điểm $M(a; b; c)$ thỏa mãn $\\begin{cases} a = b \\\\ a + c = 2 \\end{cases}$ là một",
+    "options": [
+      "Mặt phẳng.",
+      "Mặt trụ.",
+      "Đường tròn.",
+      "Đường thẳng."
+    ],
+    "answer": "D",
+    "explanation": "Hệ gồm phương trình hai mặt phẳng $x - y = 0$ và $x + z - 2 = 0$ cắt nhau, nên tập hợp điểm $M$ là một đường thẳng.",
+    "id": 107852
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Có ba hộp bút: Hộp 1 ($16$ đỏ, $4$ xanh), Hộp 2 ($10$ đỏ, $10$ xanh), Hộp 3 ($4$ đỏ, $16$ xanh). Chọn ngẫu nhiên một hộp rồi lấy ngẫu nhiên $1$ cây bút. Xét tính đúng sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Xác suất để bạn Đan chọn hộp 2 là $\\frac{1}{3}$."
+      },
+      {
+        "id": "b",
+        "text": "Xác suất để cây bút chì lấy ra có màu đỏ là $\\frac{1}{2}$."
+      },
+      {
+        "id": "c",
+        "text": "Giả sử cây bút chì lấy ra có màu đỏ. Xác suất để cây bút chì đó thuộc hộp 1 là $\\frac{2}{5}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "Chọn ngẫu nhiên $1$ trong $3$ hộp có xác suất $\\frac{1}{3}$ (a Đúng). $P(\\text{Đỏ}) = \\frac{1}{3}\\left(\\frac{16}{20} + \\frac{10}{20} + \\frac{4}{20}\\right) = \\frac{1}{2}$ (b Đúng).\n$P(\\text{Hộp 1} \\mid \\text{Đỏ}) = \\frac{16}{16+10+4} = \\frac{8}{15} \\ne \\frac{2}{5}$ (c Sai).",
+    "id": 107853
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxy",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một mảnh sân hình tam giác có độ dài các cạnh $10\\text{ m}, 14\\text{ m}, 16\\text{ m}$. Một nửa diện tích lát đá hoa cương giá $600$ nghìn đồng/$\\text{m}^2$, nửa còn lại rải sỏi giá $200$ nghìn đồng/$\\text{m}^2$. Tổng chi phí hết bao nhiêu nghìn đồng (làm tròn đến hàng đơn vị)?",
+    "answer": "27713",
+    "explanation": "Nửa chu vi $p = 20\\text{ m}$, diện tích $S = \\sqrt{20\\cdot 10\\cdot 6\\cdot 4} = 40\\sqrt{3}\\text{ m}^2$.\nTổng chi phí là $20\\sqrt{3}\\cdot 600 + 20\\sqrt{3}\\cdot 200 = 16000\\sqrt{3} \\approx 27713$ nghìn đồng.",
+    "id": 107854
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Bé Đạt có $4$ đôi giày khác nhau và $7$ chiếc áo dài khác nhau. Đạt muốn chọn $1$ đôi giày và $1$ chiếc áo dài để đi dự lễ hội. Bé Đạt có bao nhiêu cách chọn?",
+    "options": [
+      "$11$.",
+      "$28$.",
+      "$47$.",
+      "$16$."
+    ],
+    "answer": "B",
+    "explanation": "Theo quy tắc nhân, số cách chọn là $4 \\times 7 = 28$ cách.",
+    "id": 107855
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Một khinh khí cầu bay cách điểm xuất phát $O(0;0;0)$ về phía Đông ($Oy$) $12\\text{ km}$, về phía Nam ($Ox$) $5\\text{ km}$ và cách mặt đất ($Oz$) $300\\text{ m}$ (đơn vị mỗi trục là km). Gọi tọa độ khinh khí cầu là $M(a; b; c)$.\n- Tích $abc$ bằng ___(1)___.\n- Khoảng cách của khinh khí cầu so với vị trí xuất phát là ___(2)___ $\\text{km}$ (làm tròn đến hàng đơn vị).",
+    "wordBank": [
+      "13",
+      "17",
+      "18",
+      "20",
+      "18000"
+    ],
+    "answer": {
+      "1": "18",
+      "2": "13"
+    },
+    "explanation": "Tọa độ $M(5; 12; 0,3)$, suy ra $abc = 5 \\cdot 12 \\cdot 0,3 = 18$.\nKhoảng cách $OM = \\sqrt{5^2 + 12^2 + 0,3^2} \\approx 13\\text{ km}$.",
+    "id": 107856
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tìm số hạng không chứa $x$ trong khai triển $\\left(x^2 - \\frac{1}{x}\\right)^n$ biết $A_n^2 - C_n^2 = 66$.",
+    "options": [
+      "$-495$.",
+      "$495$.",
+      "$-792$.",
+      "$792$."
+    ],
+    "answer": "B",
+    "explanation": "Từ $A_n^2 - C_n^2 = \\frac{n(n-1)}{2} = 66 \\Rightarrow n = 12$.\nSố hạng tổng quát $C_{12}^k x^{24 - 3k}(-1)^k$ không chứa $x$ khi $k = 8$, giá trị $C_{12}^8 (-1)^8 = 495$.",
+    "id": 107857
+  },
+  {
+    "section": "TOAN",
+    "topic": "Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Thống kê cân nặng của học sinh lớp 12A1:\n| Cân nặng (kg) | $[42,5; 47,5)$ | $[47,5; 52,5)$ | $[52,5; 57,5)$ | $[57,5; 62,5)$ | $[62,5; 67,5)$ |\n|---|---|---|---|---|---|\n| Số học sinh | 5 | 12 | 14 | 6 | 3 |\nCân nặng trung bình của các học sinh lớp 12A1 là",
+    "options": [
+      "$52,5$.",
+      "$53,75$.",
+      "$54,2$.",
+      "$55,0$."
+    ],
+    "answer": "B",
+    "explanation": "Giá trị trung bình $\\bar{x} = \\frac{45\\cdot 5 + 50\\cdot 12 + 55\\cdot 14 + 60\\cdot 6 + 65\\cdot 3}{40} = \\frac{2150}{40} = 53,75$.",
+    "id": 107858
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Một ô tô phanh gấp để lại vết trượt dài $50\\text{ m}$ đến khi va chạm (tốc độ giới hạn $80\\text{ km/h}$), chuyển động theo phương trình $s(t) = 25t - 2t^2$ ($0 \\le t \\le 6$). Phát biểu nào đúng, sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Vận tốc tức thời của ô tô tại thời điểm $t$ là $v(t) = 25t - 4t^2$."
+      },
+      {
+        "id": "b",
+        "text": "Xe ô tô này đã chạy quá tốc độ cho phép."
+      },
+      {
+        "id": "c",
+        "text": "Vận tốc tức thời của ô tô ngay khi xảy ra va chạm là $15\\text{ m/s}$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Vận tốc $v(t) = s'(t) = 25 - 4t$ (a Sai). Tại $t = 0$, $v(0) = 25\\text{ m/s} = 90\\text{ km/h} > 80\\text{ km/h}$ (b Đúng).\nVa chạm khi $25t - 2t^2 = 50 \\Rightarrow t = 2,5\\text{ s}$, khi đó $v(2,5) = 25 - 10 = 15\\text{ m/s}$ (c Đúng).",
+    "id": 107859
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một chiếc cốc hình nón có chiều cao $h = 4$ và bán kính đáy $R = 2$ đang chứa một lượng nước có thể tích $V$. Bỏ một viên bi hình cầu bán kính $r = 1$ vào cốc thì nước dâng lên vừa đủ phủ kín viên bi. Giá trị của $V$ là?",
+    "options": [
+      "$\\frac{2\\sqrt{3}}{5}\\pi$.",
+      "$\\frac{3\\sqrt{2}}{5}\\pi$.",
+      "$\\frac{2\\sqrt{5}}{3}\\pi$.",
+      "$\\frac{5\\sqrt{2}}{3}\\pi$."
+    ],
+    "answer": "C",
+    "explanation": "Góc nửa đỉnh nón thỏa $\\sin\\alpha = \\frac{2}{\\sqrt{20}} = \\frac{1}{\\sqrt{5}}$, nên tâm cầu cách đỉnh nón $\\frac{r}{\\sin\\alpha} = \\sqrt{5}$, mực nước cao $H = \\sqrt{5} + 1$.\nThể tích nước $V = \\frac{1}{12}\\pi H^3 - \\frac{4}{3}\\pi = \\frac{2\\sqrt{5}}{3}\\pi$.",
+    "id": 107860
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Dung lượng pin nạp được tính theo $Q(t) = Q_0\\left(1 - e^{-t\\sqrt{3}}\\right)$ ($t$ tính bằng giờ). Thời gian nạp từ lúc cạn pin đến khi đạt $95\\%$ dung lượng tối đa là bao nhiêu (làm tròn đến hàng phần trăm)?",
+    "options": [
+      "$1,70$ giờ.",
+      "$1,71$ giờ.",
+      "$1,73$ giờ.",
+      "$1,75$ giờ."
+    ],
+    "answer": "C",
+    "explanation": "Từ $1 - e^{-t\\sqrt{3}} = 0,95 \\Rightarrow e^{t\\sqrt{3}} = 20 \\Rightarrow t = \\frac{\\ln 20}{\\sqrt{3}} \\approx 1,73$ giờ.",
+    "id": 107861
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x) = \\log_2 x - 2$ và $g(x) = -x^2 + x + 4$. Có bao nhiêu giá trị nguyên của $3x$ để hàm số $f(g(f(x)))$ nhận giá trị dương?",
+    "options": [
+      "$10$.",
+      "$11$.",
+      "$12$.",
+      "$13$."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $f(g(f(x))) > 0 \\Leftrightarrow g(f(x)) > 4 \\Leftrightarrow -f(x)^2 + f(x) > 0 \\Leftrightarrow 0 < f(x) < 1 \\Leftrightarrow 4 < x < 8$.\nSuy ra $12 < 3x < 24$, có $11$ giá trị nguyên của $3x$.",
+    "id": 107862
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $f(x) = a(x-1)^2 + 5$ với $a > 0$. Biết $\\lim_{x \\to +\\infty} (\\sqrt{f(-x)} - \\sqrt{f(x)}) = 8$. Giá trị của $a$ là bao nhiêu?",
+    "answer": "16",
+    "explanation": "Liên hợp: $\\lim_{x \\to +\\infty} \\frac{a(x+1)^2 - a(x-1)^2}{\\sqrt{f(-x)}+\\sqrt{f(x)}} = \\lim_{x \\to +\\infty} \\frac{4ax}{2\\sqrt{a}x} = 2\\sqrt{a} = 8 \\Rightarrow a = 16$.",
+    "id": 107863
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho dãy số $(a_n)$ thỏa mãn $a_1 = 2$ và $a_n = 10a_{n-1} - 3$ ($\\forall n \\ge 2$). Giá trị nhỏ nhất của $n$ để $\\log a_n > 50$ là",
+    "options": [
+      "$49$.",
+      "$50$.",
+      "$51$.",
+      "$52$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $a_n - \\frac{1}{3} = 10^{n-1}\\left(2 - \\frac{1}{3}\\right) = \\frac{5}{3}\\cdot 10^{n-1}$.\nĐể $a_n > 10^{50}$ cần $n - 1 \\ge 50 \\Rightarrow n_{\\min} = 51$.",
+    "id": 107864
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a}, \\vec{b}$ tạo với nhau góc $120^\\circ$ và $|\\vec{a}| = 7, |\\vec{b}| = 8$. Giá trị của $T = |\\vec{a} - \\vec{b}|$ bằng bao nhiêu?",
+    "answer": "13",
+    "explanation": "Ta có $T = \\sqrt{|\\vec{a}|^2 + |\\vec{b}|^2 - 2|\\vec{a}|\\cdot|\\vec{b}|\\cos 120^\\circ} = \\sqrt{49 + 64 + 56} = \\sqrt{169} = 13$.",
+    "id": 107865
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Dai_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một người vay $A$ triệu đồng trả góp trong $48$ tháng với lãi suất $0,8\\%/\\text{tháng}$ trên dư nợ giảm dần. Số tiền phải trả cuối mỗi tháng là $20$ triệu đồng. Số tiền $A$ (làm tròn đến hàng đơn vị) là bao nhiêu triệu đồng?",
+    "answer": "795",
+    "explanation": "Áp dụng công thức trả góp: $A = 20 \\cdot \\frac{1 - (1,008)^{-48}}{0,008} \\approx 794,86 \\approx 795$ triệu đồng.",
+    "id": 107866
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Trong không gian $Oxyz$, cho $A(1; 1; 1)$ và đường thẳng $d: \\frac{x-2}{1} = \\frac{y}{2} = \\frac{z+1}{1}$. Gọi $(P)$ là mặt phẳng chứa $d$ sao cho $d(A, (P))$ lớn nhất; $H, K$ lần lượt là hình chiếu của $A$ lên $d$ và $(P)$. Mỗi phát biểu sau đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tọa độ điểm $H$ là $\\left(\\frac{5}{2}; 1; \\frac{1}{2}\\right)$."
+      },
+      {
+        "id": "b",
+        "text": "$AH \\le AK$."
+      },
+      {
+        "id": "c",
+        "text": "Khoảng cách từ $A$ đến đường thẳng $d$ là $\\frac{3\\sqrt{2}}{2}$."
+      },
+      {
+        "id": "d",
+        "text": "Phương trình mặt phẳng $(P)$ là $x - z - 3 = 0$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng; d: Đúng",
+    "explanation": "Hình chiếu $H(2+t; 2t; -1+t)$ thỏa $\\overrightarrow{AH}\\cdot\\vec{u}_d = 0 \\Rightarrow t = \\frac{1}{2} \\Rightarrow H\\left(\\frac{5}{2}; 1; -\\frac{1}{2}\\right)$ (a Sai).\nDo $AK \\le AH$ nên $d(A,(P))$ lớn nhất khi $K \\equiv H$ (b Sai), khi đó $AH = \\frac{3\\sqrt{2}}{2}$ (c Đúng) và $(P)$ qua $H$ nhận $\\overrightarrow{AH}$ làm VTPT có phương trình $x - z - 3 = 0$ (d Đúng).",
+    "id": 107867
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Kéo ô thích hợp thả vào vị trí tương ứng:\n- Số nghiệm nguyên của phương trình $\\sqrt{x - x^2} = 0$ là ___(1)___.\n- Số nghiệm của phương trình $\\sqrt{x - x^2} \\cdot \\sin(2026x) = 0$ là ___(2)___.",
+    "wordBank": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "644",
+      "645",
+      "646",
+      "647"
+    ],
+    "answer": {
+      "1": "2",
+      "2": "646"
+    },
+    "explanation": "Phương trình $\\sqrt{x - x^2} = 0$ có $2$ nghiệm $x = 0, x = 1$.\nPhương trình $\\sin(2026x) = 0$ trên $(0; 1)$ có nghiệm $x = \\frac{k\\pi}{2026}$ với $1 \\le k \\le \\lfloor 2026/\\pi \\rfloor = 644$. Tổng cộng $644 + 2 = 646$ nghiệm.",
+    "id": 107868
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = x^3 - 3mx + m^2$. Có bao nhiêu số nguyên $m < 8$ thỏa mãn đồ thị hàm số có hai điểm cực trị $A, B$ mà $AB \\ge 2\\sqrt{5}$?",
+    "options": [
+      "$5$.",
+      "$6$.",
+      "$7$.",
+      "$8$."
+    ],
+    "answer": "C",
+    "explanation": "Điều kiện có $2$ cực trị là $m > 0$. Khi đó $AB^2 = 4m + 16m^3 \\ge 20 \\Leftrightarrow m \\ge 1$.\nCác số nguyên $m \\in \\{1, 2, 3, 4, 5, 6, 7\\}$ gồm $7$ giá trị.",
+    "id": 107869
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho $d: 2 - x = y + 1 = \\frac{z-1}{2}$ và $A(4; 3; -1), B(-1; 0; 3)$. Điểm $M \\in d$ sao cho $|\\overrightarrow{MA} - 2\\overrightarrow{MB}|$ đạt giá trị nhỏ nhất bằng $\\sqrt{a}$ ($a \\in \\mathbb{N}^*$). Giá trị của $a$ bằng bao nhiêu?",
+    "answer": "50",
+    "explanation": "Chọn $C = 2B - A = (-6; -3; 7)$, ta có $|\\overrightarrow{MA} - 2\\overrightarrow{MB}| = MC$ nhỏ nhất bằng $d(C, d) = \\sqrt{50}$, nên $a = 50$.",
+    "id": 107870
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho ba số thực dương $a, b, c$ khác $1$ thỏa mãn $\\log_a b = 3\\log_b c = 9\\log_c a$ và $a + b + c = 18$. Giá trị của tích $abc$ là bao nhiêu?",
+    "answer": "128",
+    "explanation": "Đặt $\\log_a b = 3\\log_b c = 9\\log_c a = k$. Nhân $3$ vế được $k^3 = 27 \\Rightarrow k = 3$.\nKhi đó $b = a^3, c = a^3$, thay vào $2a^3 + a = 18 \\Rightarrow a = 2, b = 8, c = 8$, nên $abc = 128$.",
+    "id": 107871
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho lăng trụ đứng $ABCD.A'B'C'D'$ có đáy là hình thang vuông tại $A, B$, $E$ là trung điểm $AD$, $AD = 2AB = 2BC = 4a$. Khoảng cách giữa $BE$ và $A'D$ là $\\frac{2a\\sqrt{3}}{3}$. Mỗi phát biểu sau đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khoảng cách từ điểm $A$ đến mặt phẳng $(A'CD)$ bằng $\\frac{2a\\sqrt{3}}{3}$."
+      },
+      {
+        "id": "b",
+        "text": "Thể tích của lăng trụ $ABCD.A'B'C'D'$ bằng $24a^3$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Do $BE \\parallel CD$ và $E$ là trung điểm $AD$ nên $d(A, (A'CD)) = 2 d(BE, A'D) = \\frac{4a\\sqrt{3}}{3}$ (a Sai).\nTừ $\\frac{1}{d(A,(A'CD))^2} = \\frac{1}{AA'^2} + \\frac{1}{AC^2}$ với $AC = 2a\\sqrt{2}$ tìm được $AA' = 4a$, suy ra $V = 6a^2 \\cdot 4a = 24a^3$ (b Đúng).",
+    "id": 107872
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Với tham số $a > 0$, hàm số $y = (ax^2 + bx + c)e^x$ có đạo hàm $y' = (ax^2 + 4ax + 3b + 5c)e^x$. Tính $M = x_1 + x_2 - 6x_1 x_2$ với $x_1, x_2$ là nghiệm của phương trình $y = 0$.",
+    "options": [
+      "$4$.",
+      "$6$.",
+      "$8$.",
+      "$10$."
+    ],
+    "answer": "A",
+    "explanation": "Đồng nhất $y' = (ax^2 + (2a+b)x + b + c)e^x$ được $b = 2a, c = -a$.\nPhương trình $ax^2 + 2ax - a = 0 \\Leftrightarrow x^2 + 2x - 1 = 0$ có $x_1 + x_2 = -2, x_1 x_2 = -1 \\Rightarrow M = -2 - 6(-1) = 4$.",
+    "id": 107873
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Bạn Giang vẽ một bảng $3 \\times 3$ ô vuông như hình dưới rồi đặt ngẫu nhiên $4$ viên bi giống nhau vào $4$ ô vuông. Xác suất để bất kì hàng nào và cột nào cũng có viên bi là $\\frac{x}{y}$ (phân số tối giản). Giá trị của $xy$ là bao nhiêu?",
+    "images": [
+      "/diagrams/107884.svg"
+    ],
+    "answer": "70",
+    "explanation": "Tổng số cách đặt $C_9^4 = 126$. Để $3$ hàng và $3$ cột đều có bi, một hàng có $2$ bi và hai hàng có $1$ bi; cột cũng vậy, đếm được $45$ cách.\nXác suất $\\frac{45}{126} = \\frac{5}{14}$, nên $xy = 5 \\times 14 = 70$.",
+    "id": 107874
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ có đạo hàm trên $(0; +\\infty)$ thỏa $f(x^3 - 3x + 1) = 4x + 1, \\forall x > 1$. Tìm giá trị nhỏ nhất của $m$ để phương trình $x^2 - 4x - m = \\frac{9}{4} f'(3) f(3)$ có ít nhất một nghiệm thực dương.",
+    "options": [
+      "$m = -9$.",
+      "$m = -4$.",
+      "$m = -13$.",
+      "$m = 0$."
+    ],
+    "answer": "C",
+    "explanation": "Tại $x = 2$, $f(3) = 9$; đạo hàm hai vế tại $x=2$ được $f'(3)\\cdot 9 = 4 \\Rightarrow f'(3) = \\frac{4}{9}$, nên $\\frac{9}{4}f'(3)f(3) = 9$.\nPhương trình $m = x^2 - 4x - 9$ có nghiệm $x > 0$ khi $m \\ge \\min_{x>0}(x^2-4x-9) = -13$.",
+    "id": 107875
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Các nhà nghiên cứu tại Gladstone và SanBio đã phát triển một phương pháp điều trị đột quỵ có thể ngăn chặn hoàn toàn các di chứng dài hạn ở người, ngay cả khi áp dụng sau vài tháng.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Nghiên cứu mới chỉ chứng minh hiệu quả trên chuột sau một tháng, và đoạn [5] nêu rõ vẫn cần nghiên cứu thêm trên người bệnh.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_207",
+    "passage": "LIỆU PHÁP TẾ BÀO GỐC\n\n[1] Hiện nay, các nhà khoa học tại Học viện Gladstone và Công ty Y học tái tạo SanBio chứng minh rằng liệu pháp tế bào gốc có thể khôi phục hoạt động của não sau đột quỵ. Trong khi hầu hết các phương pháp điều trị đột quỵ chỉ phát huy hiệu quả khi được áp dụng trong vài giờ đầu, liệu pháp này vẫn có tác dụng trên chuột ngay cả khi áp dụng sau một tháng. “Hiện chưa có liệu pháp nào ngăn chặn được các di chứng dài hạn, nếu áp dụng sau vài tuần hoặc vài tháng”, TS. Jeanne Paz ở Gladstone cho biết.\n[2] Các tế bào gốc biến đổi trong nghiên cứu này đã được phát triển trong hơn một thập kỷ để điều trị đột quỵ và chấn thương sọ não. Các thử nghiệm lâm sàng trước đây cho thấy, ở một số bệnh nhân, tế bào gốc có thể giúp họ lấy lại khả năng kiểm soát tay chân. Tuy nhiên, các nhà khoa học vẫn chưa rõ những thay đổi nào trong não bộ đã mang lại sự cải thiện này.\n[3] Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn, khiến tế bào não mất đi oxy và chất dinh dưỡng, làm chết và thay đổi hoạt động của một số tế bào. Paz và cộng sự phát hiện các tế bào ở những vùng não bị tổn thương có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên đến những vùng não khác. “Khả năng dễ bị kích thích quá mức liên quan đến vận động và co giật, nhưng chưa có liệu pháp nào đảo ngược hiệu quả tình trạng này.” Một tháng sau khi chuột bị đột quỵ, các nhà nghiên cứu đã tiêm tế bào gốc được biến đổi của con người vào gần vùng não tổn thương của chúng.\n[4] Kết quả cho thấy, liệu pháp đã giúp giảm kích thích não ở chuột đột quỵ, khôi phục sự cân bằng trong mạng lưới thần kinh. Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%. Barbara Klein ở SanBio chia sẻ: “Dường như các tế bào này đang kích hoạt quá trình tự chữa lành của não.” Tiến sĩ Agnieszka Ciesielska nhấn mạnh liệu pháp mở ra hy vọng cho bệnh nhân chấn thương não mãn tính.\n[5] Tuy nhiên, vẫn cần những nghiên cứu khác để chứng minh khả năng giảm kích thích não ở người bệnh. Nhóm nghiên cứu cũng muốn xác định những phân tử mấu chốt để có thể chế tạo các loại thuốc phân tử nhỏ có thể “bắt chước” tác dụng của tế bào gốc.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107876
+  },
+  {
+    "topic": "Y_chinh_Tieu_de",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Điểm nổi bật của liệu pháp tế bào gốc được nghiên cứu bởi Học viện Gladstone và Công ty SanBio là gì?",
+    "options": [
+      "Chỉ có tác dụng nếu được áp dụng ngay sau khi đột quỵ xảy ra.",
+      "Có khả năng khôi phục hoạt động của não ngay cả khi được áp dụng muộn sau đột quỵ.",
+      "Hoàn toàn thay thế các phương pháp điều trị đột quỵ hiện có.",
+      "Giúp chữa khỏi hoàn toàn các di chứng của đột quỵ ở bệnh nhân."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [1] và [4] nhấn mạnh điểm đột phá là liệu pháp vẫn khôi phục hoạt động não ngay cả khi áp dụng muộn một tháng sau đột quỵ.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_207",
+    "passage": "LIỆU PHÁP TẾ BÀO GỐC\n\n[1] Hiện nay, các nhà khoa học tại Học viện Gladstone và Công ty Y học tái tạo SanBio chứng minh rằng liệu pháp tế bào gốc có thể khôi phục hoạt động của não sau đột quỵ. Trong khi hầu hết các phương pháp điều trị đột quỵ chỉ phát huy hiệu quả khi được áp dụng trong vài giờ đầu, liệu pháp này vẫn có tác dụng trên chuột ngay cả khi áp dụng sau một tháng. “Hiện chưa có liệu pháp nào ngăn chặn được các di chứng dài hạn, nếu áp dụng sau vài tuần hoặc vài tháng”, TS. Jeanne Paz ở Gladstone cho biết.\n[2] Các tế bào gốc biến đổi trong nghiên cứu này đã được phát triển trong hơn một thập kỷ để điều trị đột quỵ và chấn thương sọ não. Các thử nghiệm lâm sàng trước đây cho thấy, ở một số bệnh nhân, tế bào gốc có thể giúp họ lấy lại khả năng kiểm soát tay chân. Tuy nhiên, các nhà khoa học vẫn chưa rõ những thay đổi nào trong não bộ đã mang lại sự cải thiện này.\n[3] Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn, khiến tế bào não mất đi oxy và chất dinh dưỡng, làm chết và thay đổi hoạt động của một số tế bào. Paz và cộng sự phát hiện các tế bào ở những vùng não bị tổn thương có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên đến những vùng não khác. “Khả năng dễ bị kích thích quá mức liên quan đến vận động và co giật, nhưng chưa có liệu pháp nào đảo ngược hiệu quả tình trạng này.” Một tháng sau khi chuột bị đột quỵ, các nhà nghiên cứu đã tiêm tế bào gốc được biến đổi của con người vào gần vùng não tổn thương của chúng.\n[4] Kết quả cho thấy, liệu pháp đã giúp giảm kích thích não ở chuột đột quỵ, khôi phục sự cân bằng trong mạng lưới thần kinh. Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%. Barbara Klein ở SanBio chia sẻ: “Dường như các tế bào này đang kích hoạt quá trình tự chữa lành của não.” Tiến sĩ Agnieszka Ciesielska nhấn mạnh liệu pháp mở ra hy vọng cho bệnh nhân chấn thương não mãn tính.\n[5] Tuy nhiên, vẫn cần những nghiên cứu khác để chứng minh khả năng giảm kích thích não ở người bệnh. Nhóm nghiên cứu cũng muốn xác định những phân tử mấu chốt để có thể chế tạo các loại thuốc phân tử nhỏ có thể “bắt chước” tác dụng của tế bào gốc.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107877
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo thả các từ vào đúng vị trí:\nViệc ___(1)___ liệu pháp tế bào gốc đang dần trở thành một ___(2)___ quan trọng trong việc khôi phục chức năng não bộ. Các nhà khoa học đang tìm cách sử dụng tế bào gốc để ___(3)___ sự phục hồi của các tế bào thần kinh.",
+    "wordBank": [
+      "nghiên cứu",
+      "tế bào",
+      "tác dụng",
+      "phương pháp",
+      "cải thiện",
+      "phục hồi"
+    ],
+    "answer": {
+      "1": "nghiên cứu",
+      "2": "phương pháp",
+      "3": "cải thiện"
+    },
+    "explanation": "Dựa vào mạch văn: việc nghiên cứu liệu pháp tế bào gốc trở thành phương pháp quan trọng để cải thiện sự phục hồi của tế bào thần kinh.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_207",
+    "passage": "LIỆU PHÁP TẾ BÀO GỐC\n\n[1] Hiện nay, các nhà khoa học tại Học viện Gladstone và Công ty Y học tái tạo SanBio chứng minh rằng liệu pháp tế bào gốc có thể khôi phục hoạt động của não sau đột quỵ. Trong khi hầu hết các phương pháp điều trị đột quỵ chỉ phát huy hiệu quả khi được áp dụng trong vài giờ đầu, liệu pháp này vẫn có tác dụng trên chuột ngay cả khi áp dụng sau một tháng. “Hiện chưa có liệu pháp nào ngăn chặn được các di chứng dài hạn, nếu áp dụng sau vài tuần hoặc vài tháng”, TS. Jeanne Paz ở Gladstone cho biết.\n[2] Các tế bào gốc biến đổi trong nghiên cứu này đã được phát triển trong hơn một thập kỷ để điều trị đột quỵ và chấn thương sọ não. Các thử nghiệm lâm sàng trước đây cho thấy, ở một số bệnh nhân, tế bào gốc có thể giúp họ lấy lại khả năng kiểm soát tay chân. Tuy nhiên, các nhà khoa học vẫn chưa rõ những thay đổi nào trong não bộ đã mang lại sự cải thiện này.\n[3] Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn, khiến tế bào não mất đi oxy và chất dinh dưỡng, làm chết và thay đổi hoạt động của một số tế bào. Paz và cộng sự phát hiện các tế bào ở những vùng não bị tổn thương có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên đến những vùng não khác. “Khả năng dễ bị kích thích quá mức liên quan đến vận động và co giật, nhưng chưa có liệu pháp nào đảo ngược hiệu quả tình trạng này.” Một tháng sau khi chuột bị đột quỵ, các nhà nghiên cứu đã tiêm tế bào gốc được biến đổi của con người vào gần vùng não tổn thương của chúng.\n[4] Kết quả cho thấy, liệu pháp đã giúp giảm kích thích não ở chuột đột quỵ, khôi phục sự cân bằng trong mạng lưới thần kinh. Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%. Barbara Klein ở SanBio chia sẻ: “Dường như các tế bào này đang kích hoạt quá trình tự chữa lành của não.” Tiến sĩ Agnieszka Ciesielska nhấn mạnh liệu pháp mở ra hy vọng cho bệnh nhân chấn thương não mãn tính.\n[5] Tuy nhiên, vẫn cần những nghiên cứu khác để chứng minh khả năng giảm kích thích não ở người bệnh. Nhóm nghiên cứu cũng muốn xác định những phân tử mấu chốt để có thể chế tạo các loại thuốc phân tử nhỏ có thể “bắt chước” tác dụng của tế bào gốc.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107878
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo nghiên cứu của nhóm TS. Jeanne Paz, điều gì xảy ra với các tế bào thần kinh trong vùng tổn thương sau đột quỵ?",
+    "options": [
+      "Chúng ngừng hoạt động hoàn toàn, dẫn đến mất chức năng não vĩnh viễn.",
+      "Chúng hoạt động quá mức hoặc dễ bị kích thích, gây rối loạn tín hiệu trong não.",
+      "Chúng tự phục hồi mà không cần bất kỳ can thiệp y học nào.",
+      "Chúng chỉ bị ảnh hưởng trong thời gian ngắn, sau đó trở lại bình thường."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [3] nêu rõ các tế bào ở vùng tổn thương “có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên”.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_207",
+    "passage": "LIỆU PHÁP TẾ BÀO GỐC\n\n[1] Hiện nay, các nhà khoa học tại Học viện Gladstone và Công ty Y học tái tạo SanBio chứng minh rằng liệu pháp tế bào gốc có thể khôi phục hoạt động của não sau đột quỵ. Trong khi hầu hết các phương pháp điều trị đột quỵ chỉ phát huy hiệu quả khi được áp dụng trong vài giờ đầu, liệu pháp này vẫn có tác dụng trên chuột ngay cả khi áp dụng sau một tháng. “Hiện chưa có liệu pháp nào ngăn chặn được các di chứng dài hạn, nếu áp dụng sau vài tuần hoặc vài tháng”, TS. Jeanne Paz ở Gladstone cho biết.\n[2] Các tế bào gốc biến đổi trong nghiên cứu này đã được phát triển trong hơn một thập kỷ để điều trị đột quỵ và chấn thương sọ não. Các thử nghiệm lâm sàng trước đây cho thấy, ở một số bệnh nhân, tế bào gốc có thể giúp họ lấy lại khả năng kiểm soát tay chân. Tuy nhiên, các nhà khoa học vẫn chưa rõ những thay đổi nào trong não bộ đã mang lại sự cải thiện này.\n[3] Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn, khiến tế bào não mất đi oxy và chất dinh dưỡng, làm chết và thay đổi hoạt động của một số tế bào. Paz và cộng sự phát hiện các tế bào ở những vùng não bị tổn thương có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên đến những vùng não khác. “Khả năng dễ bị kích thích quá mức liên quan đến vận động và co giật, nhưng chưa có liệu pháp nào đảo ngược hiệu quả tình trạng này.” Một tháng sau khi chuột bị đột quỵ, các nhà nghiên cứu đã tiêm tế bào gốc được biến đổi của con người vào gần vùng não tổn thương của chúng.\n[4] Kết quả cho thấy, liệu pháp đã giúp giảm kích thích não ở chuột đột quỵ, khôi phục sự cân bằng trong mạng lưới thần kinh. Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%. Barbara Klein ở SanBio chia sẻ: “Dường như các tế bào này đang kích hoạt quá trình tự chữa lành của não.” Tiến sĩ Agnieszka Ciesielska nhấn mạnh liệu pháp mở ra hy vọng cho bệnh nhân chấn thương não mãn tính.\n[5] Tuy nhiên, vẫn cần những nghiên cứu khác để chứng minh khả năng giảm kích thích não ở người bệnh. Nhóm nghiên cứu cũng muốn xác định những phân tử mấu chốt để có thể chế tạo các loại thuốc phân tử nhỏ có thể “bắt chước” tác dụng của tế bào gốc.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107879
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Một điểm đặc biệt của liệu pháp tế bào gốc trong nghiên cứu này là dù lượng tế bào cấy ghép giảm xuống rất ít, hiệu quả phục hồi não vẫn kéo dài.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [4] nêu: “Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%.”",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_207",
+    "passage": "LIỆU PHÁP TẾ BÀO GỐC\n\n[1] Hiện nay, các nhà khoa học tại Học viện Gladstone và Công ty Y học tái tạo SanBio chứng minh rằng liệu pháp tế bào gốc có thể khôi phục hoạt động của não sau đột quỵ. Trong khi hầu hết các phương pháp điều trị đột quỵ chỉ phát huy hiệu quả khi được áp dụng trong vài giờ đầu, liệu pháp này vẫn có tác dụng trên chuột ngay cả khi áp dụng sau một tháng. “Hiện chưa có liệu pháp nào ngăn chặn được các di chứng dài hạn, nếu áp dụng sau vài tuần hoặc vài tháng”, TS. Jeanne Paz ở Gladstone cho biết.\n[2] Các tế bào gốc biến đổi trong nghiên cứu này đã được phát triển trong hơn một thập kỷ để điều trị đột quỵ và chấn thương sọ não. Các thử nghiệm lâm sàng trước đây cho thấy, ở một số bệnh nhân, tế bào gốc có thể giúp họ lấy lại khả năng kiểm soát tay chân. Tuy nhiên, các nhà khoa học vẫn chưa rõ những thay đổi nào trong não bộ đã mang lại sự cải thiện này.\n[3] Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn, khiến tế bào não mất đi oxy và chất dinh dưỡng, làm chết và thay đổi hoạt động của một số tế bào. Paz và cộng sự phát hiện các tế bào ở những vùng não bị tổn thương có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên đến những vùng não khác. “Khả năng dễ bị kích thích quá mức liên quan đến vận động và co giật, nhưng chưa có liệu pháp nào đảo ngược hiệu quả tình trạng này.” Một tháng sau khi chuột bị đột quỵ, các nhà nghiên cứu đã tiêm tế bào gốc được biến đổi của con người vào gần vùng não tổn thương của chúng.\n[4] Kết quả cho thấy, liệu pháp đã giúp giảm kích thích não ở chuột đột quỵ, khôi phục sự cân bằng trong mạng lưới thần kinh. Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%. Barbara Klein ở SanBio chia sẻ: “Dường như các tế bào này đang kích hoạt quá trình tự chữa lành của não.” Tiến sĩ Agnieszka Ciesielska nhấn mạnh liệu pháp mở ra hy vọng cho bệnh nhân chấn thương não mãn tính.\n[5] Tuy nhiên, vẫn cần những nghiên cứu khác để chứng minh khả năng giảm kích thích não ở người bệnh. Nhóm nghiên cứu cũng muốn xác định những phân tử mấu chốt để có thể chế tạo các loại thuốc phân tử nhỏ có thể “bắt chước” tác dụng của tế bào gốc.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107880
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo nghiên cứu, yếu tố nào có thể giúp tối ưu hóa hiệu quả điều trị từ phát hiện của liệu pháp tế bào gốc?",
+    "options": [
+      "Tiêm tế bào gốc ngay lập tức sau khi đột quỵ xảy ra.",
+      "Xác định chính xác các phân tử quan trọng giúp tế bào gốc cải thiện chức năng não.",
+      "Tăng liều lượng tế bào gốc được tiêm vào não để duy trì hiệu quả lâu dài.",
+      "Kết hợp liệu pháp tế bào gốc với phương pháp phẫu thuật thần kinh."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [5] nêu nếu xác định được những phân tử mấu chốt, họ có thể chế tạo thuốc phân tử nhỏ bắt chước tác dụng của tế bào gốc.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_207",
+    "passage": "LIỆU PHÁP TẾ BÀO GỐC\n\n[1] Hiện nay, các nhà khoa học tại Học viện Gladstone và Công ty Y học tái tạo SanBio chứng minh rằng liệu pháp tế bào gốc có thể khôi phục hoạt động của não sau đột quỵ. Trong khi hầu hết các phương pháp điều trị đột quỵ chỉ phát huy hiệu quả khi được áp dụng trong vài giờ đầu, liệu pháp này vẫn có tác dụng trên chuột ngay cả khi áp dụng sau một tháng. “Hiện chưa có liệu pháp nào ngăn chặn được các di chứng dài hạn, nếu áp dụng sau vài tuần hoặc vài tháng”, TS. Jeanne Paz ở Gladstone cho biết.\n[2] Các tế bào gốc biến đổi trong nghiên cứu này đã được phát triển trong hơn một thập kỷ để điều trị đột quỵ và chấn thương sọ não. Các thử nghiệm lâm sàng trước đây cho thấy, ở một số bệnh nhân, tế bào gốc có thể giúp họ lấy lại khả năng kiểm soát tay chân. Tuy nhiên, các nhà khoa học vẫn chưa rõ những thay đổi nào trong não bộ đã mang lại sự cải thiện này.\n[3] Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn, khiến tế bào não mất đi oxy và chất dinh dưỡng, làm chết và thay đổi hoạt động của một số tế bào. Paz và cộng sự phát hiện các tế bào ở những vùng não bị tổn thương có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên đến những vùng não khác. “Khả năng dễ bị kích thích quá mức liên quan đến vận động và co giật, nhưng chưa có liệu pháp nào đảo ngược hiệu quả tình trạng này.” Một tháng sau khi chuột bị đột quỵ, các nhà nghiên cứu đã tiêm tế bào gốc được biến đổi của con người vào gần vùng não tổn thương của chúng.\n[4] Kết quả cho thấy, liệu pháp đã giúp giảm kích thích não ở chuột đột quỵ, khôi phục sự cân bằng trong mạng lưới thần kinh. Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%. Barbara Klein ở SanBio chia sẻ: “Dường như các tế bào này đang kích hoạt quá trình tự chữa lành của não.” Tiến sĩ Agnieszka Ciesielska nhấn mạnh liệu pháp mở ra hy vọng cho bệnh nhân chấn thương não mãn tính.\n[5] Tuy nhiên, vẫn cần những nghiên cứu khác để chứng minh khả năng giảm kích thích não ở người bệnh. Nhóm nghiên cứu cũng muốn xác định những phân tử mấu chốt để có thể chế tạo các loại thuốc phân tử nhỏ có thể “bắt chước” tác dụng của tế bào gốc.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107881
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Dựa vào đoạn [3], điền một từ không quá hai tiếng có trong bài đọc vào chỗ trống: Sau đột quỵ, một số tế bào thần kinh liên tục gửi đi các tín hiệu thần kinh quá mức do dễ bị ___.",
+    "answer": "kích thích",
+    "explanation": "Đoạn [3] viết: “hoạt động quá mức hoặc dễ bị kích thích”.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_207",
+    "passage": "LIỆU PHÁP TẾ BÀO GỐC\n\n[1] Hiện nay, các nhà khoa học tại Học viện Gladstone và Công ty Y học tái tạo SanBio chứng minh rằng liệu pháp tế bào gốc có thể khôi phục hoạt động của não sau đột quỵ. Trong khi hầu hết các phương pháp điều trị đột quỵ chỉ phát huy hiệu quả khi được áp dụng trong vài giờ đầu, liệu pháp này vẫn có tác dụng trên chuột ngay cả khi áp dụng sau một tháng. “Hiện chưa có liệu pháp nào ngăn chặn được các di chứng dài hạn, nếu áp dụng sau vài tuần hoặc vài tháng”, TS. Jeanne Paz ở Gladstone cho biết.\n[2] Các tế bào gốc biến đổi trong nghiên cứu này đã được phát triển trong hơn một thập kỷ để điều trị đột quỵ và chấn thương sọ não. Các thử nghiệm lâm sàng trước đây cho thấy, ở một số bệnh nhân, tế bào gốc có thể giúp họ lấy lại khả năng kiểm soát tay chân. Tuy nhiên, các nhà khoa học vẫn chưa rõ những thay đổi nào trong não bộ đã mang lại sự cải thiện này.\n[3] Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn, khiến tế bào não mất đi oxy và chất dinh dưỡng, làm chết và thay đổi hoạt động của một số tế bào. Paz và cộng sự phát hiện các tế bào ở những vùng não bị tổn thương có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên đến những vùng não khác. “Khả năng dễ bị kích thích quá mức liên quan đến vận động và co giật, nhưng chưa có liệu pháp nào đảo ngược hiệu quả tình trạng này.” Một tháng sau khi chuột bị đột quỵ, các nhà nghiên cứu đã tiêm tế bào gốc được biến đổi của con người vào gần vùng não tổn thương của chúng.\n[4] Kết quả cho thấy, liệu pháp đã giúp giảm kích thích não ở chuột đột quỵ, khôi phục sự cân bằng trong mạng lưới thần kinh. Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%. Barbara Klein ở SanBio chia sẻ: “Dường như các tế bào này đang kích hoạt quá trình tự chữa lành của não.” Tiến sĩ Agnieszka Ciesielska nhấn mạnh liệu pháp mở ra hy vọng cho bệnh nhân chấn thương não mãn tính.\n[5] Tuy nhiên, vẫn cần những nghiên cứu khác để chứng minh khả năng giảm kích thích não ở người bệnh. Nhóm nghiên cứu cũng muốn xác định những phân tử mấu chốt để có thể chế tạo các loại thuốc phân tử nhỏ có thể “bắt chước” tác dụng của tế bào gốc.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107882
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Cơ chế khiến đột quỵ gây tổn thương lâu dài là do các tế bào thần kinh trong vùng tổn thương bị mất chức năng hoàn toàn.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Ngoài việc một số tế bào chết, các tế bào còn lại ở vùng tổn thương hoạt động quá mức hoặc dễ bị kích thích quá mức (đoạn [3]).",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_207",
+    "passage": "LIỆU PHÁP TẾ BÀO GỐC\n\n[1] Hiện nay, các nhà khoa học tại Học viện Gladstone và Công ty Y học tái tạo SanBio chứng minh rằng liệu pháp tế bào gốc có thể khôi phục hoạt động của não sau đột quỵ. Trong khi hầu hết các phương pháp điều trị đột quỵ chỉ phát huy hiệu quả khi được áp dụng trong vài giờ đầu, liệu pháp này vẫn có tác dụng trên chuột ngay cả khi áp dụng sau một tháng. “Hiện chưa có liệu pháp nào ngăn chặn được các di chứng dài hạn, nếu áp dụng sau vài tuần hoặc vài tháng”, TS. Jeanne Paz ở Gladstone cho biết.\n[2] Các tế bào gốc biến đổi trong nghiên cứu này đã được phát triển trong hơn một thập kỷ để điều trị đột quỵ và chấn thương sọ não. Các thử nghiệm lâm sàng trước đây cho thấy, ở một số bệnh nhân, tế bào gốc có thể giúp họ lấy lại khả năng kiểm soát tay chân. Tuy nhiên, các nhà khoa học vẫn chưa rõ những thay đổi nào trong não bộ đã mang lại sự cải thiện này.\n[3] Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn, khiến tế bào não mất đi oxy và chất dinh dưỡng, làm chết và thay đổi hoạt động của một số tế bào. Paz và cộng sự phát hiện các tế bào ở những vùng não bị tổn thương có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên đến những vùng não khác. “Khả năng dễ bị kích thích quá mức liên quan đến vận động và co giật, nhưng chưa có liệu pháp nào đảo ngược hiệu quả tình trạng này.” Một tháng sau khi chuột bị đột quỵ, các nhà nghiên cứu đã tiêm tế bào gốc được biến đổi của con người vào gần vùng não tổn thương của chúng.\n[4] Kết quả cho thấy, liệu pháp đã giúp giảm kích thích não ở chuột đột quỵ, khôi phục sự cân bằng trong mạng lưới thần kinh. Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%. Barbara Klein ở SanBio chia sẻ: “Dường như các tế bào này đang kích hoạt quá trình tự chữa lành của não.” Tiến sĩ Agnieszka Ciesielska nhấn mạnh liệu pháp mở ra hy vọng cho bệnh nhân chấn thương não mãn tính.\n[5] Tuy nhiên, vẫn cần những nghiên cứu khác để chứng minh khả năng giảm kích thích não ở người bệnh. Nhóm nghiên cứu cũng muốn xác định những phân tử mấu chốt để có thể chế tạo các loại thuốc phân tử nhỏ có thể “bắt chước” tác dụng của tế bào gốc.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107883
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền cụm từ không quá bốn tiếng có trong bài đọc vào chỗ trống: Tình trạng đột quỵ do ___ khiến tế bào não không nhận đủ oxy và chất dinh dưỡng.",
+    "answer": "thiếu máu cục bộ",
+    "explanation": "Đoạn [3] mở đầu: “Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn”.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_207",
+    "passage": "LIỆU PHÁP TẾ BÀO GỐC\n\n[1] Hiện nay, các nhà khoa học tại Học viện Gladstone và Công ty Y học tái tạo SanBio chứng minh rằng liệu pháp tế bào gốc có thể khôi phục hoạt động của não sau đột quỵ. Trong khi hầu hết các phương pháp điều trị đột quỵ chỉ phát huy hiệu quả khi được áp dụng trong vài giờ đầu, liệu pháp này vẫn có tác dụng trên chuột ngay cả khi áp dụng sau một tháng. “Hiện chưa có liệu pháp nào ngăn chặn được các di chứng dài hạn, nếu áp dụng sau vài tuần hoặc vài tháng”, TS. Jeanne Paz ở Gladstone cho biết.\n[2] Các tế bào gốc biến đổi trong nghiên cứu này đã được phát triển trong hơn một thập kỷ để điều trị đột quỵ và chấn thương sọ não. Các thử nghiệm lâm sàng trước đây cho thấy, ở một số bệnh nhân, tế bào gốc có thể giúp họ lấy lại khả năng kiểm soát tay chân. Tuy nhiên, các nhà khoa học vẫn chưa rõ những thay đổi nào trong não bộ đã mang lại sự cải thiện này.\n[3] Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn, khiến tế bào não mất đi oxy và chất dinh dưỡng, làm chết và thay đổi hoạt động của một số tế bào. Paz và cộng sự phát hiện các tế bào ở những vùng não bị tổn thương có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên đến những vùng não khác. “Khả năng dễ bị kích thích quá mức liên quan đến vận động và co giật, nhưng chưa có liệu pháp nào đảo ngược hiệu quả tình trạng này.” Một tháng sau khi chuột bị đột quỵ, các nhà nghiên cứu đã tiêm tế bào gốc được biến đổi của con người vào gần vùng não tổn thương của chúng.\n[4] Kết quả cho thấy, liệu pháp đã giúp giảm kích thích não ở chuột đột quỵ, khôi phục sự cân bằng trong mạng lưới thần kinh. Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%. Barbara Klein ở SanBio chia sẻ: “Dường như các tế bào này đang kích hoạt quá trình tự chữa lành của não.” Tiến sĩ Agnieszka Ciesielska nhấn mạnh liệu pháp mở ra hy vọng cho bệnh nhân chấn thương não mãn tính.\n[5] Tuy nhiên, vẫn cần những nghiên cứu khác để chứng minh khả năng giảm kích thích não ở người bệnh. Nhóm nghiên cứu cũng muốn xác định những phân tử mấu chốt để có thể chế tạo các loại thuốc phân tử nhỏ có thể “bắt chước” tác dụng của tế bào gốc.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107884
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Những nhận định nào sau đây phản ánh đúng về việc nghiên cứu liệu pháp tế bào gốc? (Chọn tất cả đáp án đúng)",
+    "options": [
+      "Trước nghiên cứu này, chưa có liệu pháp nào có thể đảo ngược tình trạng kích thích quá mức của tế bào thần kinh sau đột quỵ.",
+      "Các nhà nghiên cứu đã xác định chính xác những thay đổi trong não bộ giúp tế bào gốc cải thiện khả năng vận động.",
+      "Cần có thêm nghiên cứu để xác định các phân tử quan trọng giúp tế bào gốc kích hoạt cơ chế tự phục hồi của não.",
+      "Liệu pháp tế bào gốc không có tác dụng với các bệnh nhân chấn thương não mãn tính."
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Đoạn [3] và [5] xác nhận trước đó chưa có liệu pháp đảo ngược tình trạng kích thích quá mức và vẫn cần tìm phân tử mấu chốt.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_207",
+    "passage": "LIỆU PHÁP TẾ BÀO GỐC\n\n[1] Hiện nay, các nhà khoa học tại Học viện Gladstone và Công ty Y học tái tạo SanBio chứng minh rằng liệu pháp tế bào gốc có thể khôi phục hoạt động của não sau đột quỵ. Trong khi hầu hết các phương pháp điều trị đột quỵ chỉ phát huy hiệu quả khi được áp dụng trong vài giờ đầu, liệu pháp này vẫn có tác dụng trên chuột ngay cả khi áp dụng sau một tháng. “Hiện chưa có liệu pháp nào ngăn chặn được các di chứng dài hạn, nếu áp dụng sau vài tuần hoặc vài tháng”, TS. Jeanne Paz ở Gladstone cho biết.\n[2] Các tế bào gốc biến đổi trong nghiên cứu này đã được phát triển trong hơn một thập kỷ để điều trị đột quỵ và chấn thương sọ não. Các thử nghiệm lâm sàng trước đây cho thấy, ở một số bệnh nhân, tế bào gốc có thể giúp họ lấy lại khả năng kiểm soát tay chân. Tuy nhiên, các nhà khoa học vẫn chưa rõ những thay đổi nào trong não bộ đã mang lại sự cải thiện này.\n[3] Đột quỵ do thiếu máu cục bộ xảy ra khi lưu lượng máu đến một phần não bị tắc nghẽn, khiến tế bào não mất đi oxy và chất dinh dưỡng, làm chết và thay đổi hoạt động của một số tế bào. Paz và cộng sự phát hiện các tế bào ở những vùng não bị tổn thương có thể hoạt động quá mức hoặc dễ bị kích thích, từ đó gửi những tín hiệu quá mạnh hoặc quá thường xuyên đến những vùng não khác. “Khả năng dễ bị kích thích quá mức liên quan đến vận động và co giật, nhưng chưa có liệu pháp nào đảo ngược hiệu quả tình trạng này.” Một tháng sau khi chuột bị đột quỵ, các nhà nghiên cứu đã tiêm tế bào gốc được biến đổi của con người vào gần vùng não tổn thương của chúng.\n[4] Kết quả cho thấy, liệu pháp đã giúp giảm kích thích não ở chuột đột quỵ, khôi phục sự cân bằng trong mạng lưới thần kinh. Sau một tuần cấy ghép, hiệu quả của liệu pháp vẫn kéo dài dù lượng tế bào gốc được tiêm vào não chuột chỉ còn dưới 1%. Barbara Klein ở SanBio chia sẻ: “Dường như các tế bào này đang kích hoạt quá trình tự chữa lành của não.” Tiến sĩ Agnieszka Ciesielska nhấn mạnh liệu pháp mở ra hy vọng cho bệnh nhân chấn thương não mãn tính.\n[5] Tuy nhiên, vẫn cần những nghiên cứu khác để chứng minh khả năng giảm kích thích não ở người bệnh. Nhóm nghiên cứu cũng muốn xác định những phân tử mấu chốt để có thể chế tạo các loại thuốc phân tử nhỏ có thể “bắt chước” tác dụng của tế bào gốc.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107885
+  },
+  {
+    "topic": "Suy_luan_Ham_y",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nguyên nhân sâu xa dẫn đến cái chết của Tcherviakov là:",
+    "options": [
+      "Thái độ dửng dưng, thờ ơ của người vợ.",
+      "Áp lực từ tư duy thứ bậc và nỗi sợ phạm lỗi trong xã hội quan liêu.",
+      "Sự không hiểu ý nhau của Tcherviakov và Brizjalov.",
+      "Sự ám ảnh của Tcherviakov về lỗi lầm nhỏ nhặt mà ông cho là nghiêm trọng."
+    ],
+    "answer": "B",
+    "explanation": "Truyện ngắn Chekhov phơi bày bi kịch của tâm lý nô lệ, nỗi sợ hãi quyền lực quan liêu và tư duy thứ bậc nặng nề.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_208",
+    "passage": "CÁI CHẾT CỦA MỘT VIÊN CHỨC (Anton Chekhov)\n\n[1] Vào một buổi tối đẹp trời, Ivan Dmitritch Tcherviakov, một viên chức tư pháp ngồi ở hàng ghế bành thứ hai xem vở “Chuông Corneville”. Bỗng dưng anh khom người xuống và... hách xì! Anh đã hắt hơi.\n[2] Không ai bị cấm hắt hơi, dù ở đâu cũng vậy. Tcherviakov chẳng tỏ ra ngượng ngùng gì, lấy khăn tay ra lau và nhìn quanh xem có làm phiền ai không.\n[3] Ngay lúc đó anh cảm thấy bối rối khi thấy một người có tuổi ngồi hàng ghế đầu vừa càu nhàu vừa lau đầu hói — đó là Brizjalov, quan chức cao cấp ở Tổng cục đường sắt, hàng ngũ cấp tướng. Tcherviakov thì thào:\n- Thưa Ngài, ngài thứ lỗi cho, tôi trót làm bắn nước bọt vào ngài, tôi không cố ý.\n- Không hề gì, không hề gì!\n[4] Đến giờ giải lao, Tcherviakov lại mon men tới xin lỗi lần nữa. Viên tướng bực dọc nói: “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.”\n[5] Về nhà, Tcherviakov kể cho vợ nghe; bà vợ khuyên dù sao cũng nên đến xin lỗi để ông ấy không nghĩ anh cư xử thiếu đúng mực.\n[6] Hôm sau, Tcherviakov mặc lễ phục đến phòng khách chỗ Brizjalov để thanh minh. Viên tướng gắt: “Thật vớ vẩn... Thiệt tình...” rồi quay sang người khác.\n[7] Khi viên tướng định quay vào trong, Tcherviakov lại lắp bắp xin lỗi. Viên tướng cau mặt: “Này anh kia, anh muốn giễu cợt tôi đấy hả?” rồi đi khuất sau cánh cửa.\n[8] Sáng hôm sau nữa anh vẫn đến đích thân xin lỗi.\n- Cút đi! — viên tướng bỗng quát to, mặt tái xanh, người run lên — Cút xéo đi!\nTrong bụng Tcherviakov như có cái gì vừa bung ra. Anh chậm rãi lê gót về nhà, chẳng buồn cởi lễ phục, nằm ngả mình trên ghế dài... và tắt thở.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107886
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Sự việc nào đã khiến Tcherviakov cảm thấy lo lắng và ám ảnh trong suốt câu chuyện?",
+    "options": [
+      "Hành động hắt hơi vào Brizjalov trong rạp hát.",
+      "Câu nói của vợ ông về việc xin lỗi Brizjalov.",
+      "Việc gặp gỡ viên tướng Brizjalov để xin lỗi.",
+      "Sự im lặng của viên tướng khi ông tiếp xúc."
+    ],
+    "answer": "A",
+    "explanation": "Từ cái hắt hơi vô tình bắn nước bọt vào viên tướng, Tcherviakov rơi vào chuỗi ám ảnh sợ hãi không dứt.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_208",
+    "passage": "CÁI CHẾT CỦA MỘT VIÊN CHỨC (Anton Chekhov)\n\n[1] Vào một buổi tối đẹp trời, Ivan Dmitritch Tcherviakov, một viên chức tư pháp ngồi ở hàng ghế bành thứ hai xem vở “Chuông Corneville”. Bỗng dưng anh khom người xuống và... hách xì! Anh đã hắt hơi.\n[2] Không ai bị cấm hắt hơi, dù ở đâu cũng vậy. Tcherviakov chẳng tỏ ra ngượng ngùng gì, lấy khăn tay ra lau và nhìn quanh xem có làm phiền ai không.\n[3] Ngay lúc đó anh cảm thấy bối rối khi thấy một người có tuổi ngồi hàng ghế đầu vừa càu nhàu vừa lau đầu hói — đó là Brizjalov, quan chức cao cấp ở Tổng cục đường sắt, hàng ngũ cấp tướng. Tcherviakov thì thào:\n- Thưa Ngài, ngài thứ lỗi cho, tôi trót làm bắn nước bọt vào ngài, tôi không cố ý.\n- Không hề gì, không hề gì!\n[4] Đến giờ giải lao, Tcherviakov lại mon men tới xin lỗi lần nữa. Viên tướng bực dọc nói: “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.”\n[5] Về nhà, Tcherviakov kể cho vợ nghe; bà vợ khuyên dù sao cũng nên đến xin lỗi để ông ấy không nghĩ anh cư xử thiếu đúng mực.\n[6] Hôm sau, Tcherviakov mặc lễ phục đến phòng khách chỗ Brizjalov để thanh minh. Viên tướng gắt: “Thật vớ vẩn... Thiệt tình...” rồi quay sang người khác.\n[7] Khi viên tướng định quay vào trong, Tcherviakov lại lắp bắp xin lỗi. Viên tướng cau mặt: “Này anh kia, anh muốn giễu cợt tôi đấy hả?” rồi đi khuất sau cánh cửa.\n[8] Sáng hôm sau nữa anh vẫn đến đích thân xin lỗi.\n- Cút đi! — viên tướng bỗng quát to, mặt tái xanh, người run lên — Cút xéo đi!\nTrong bụng Tcherviakov như có cái gì vừa bung ra. Anh chậm rãi lê gót về nhà, chẳng buồn cởi lễ phục, nằm ngả mình trên ghế dài... và tắt thở.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107887
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo thả cụm từ vào đúng vị trí để thể hiện thái độ qua câu nói của Brizjalov:\n1. “Không hề gì, không hề gì!” - ___(1)___.\n2. “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.” - ___(2)___.\n3. “Cút xéo đi!” - ___(3)___.",
+    "wordBank": [
+      "nổi giận, lớn tiếng quát mắng",
+      "khó chịu, mất kiên nhẫn",
+      "quan tâm, ân cần với cấp dưới",
+      "bình thản, không để ý nhiều"
+    ],
+    "answer": {
+      "1": "bình thản, không để ý nhiều",
+      "2": "khó chịu, mất kiên nhẫn",
+      "3": "nổi giận, lớn tiếng quát mắng"
+    },
+    "explanation": "Thái độ của Brizjalov chuyển từ bình thản bỏ qua, sang khó chịu mất kiên nhẫn và cuối cùng bùng nổ quát mắng.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_208",
+    "passage": "CÁI CHẾT CỦA MỘT VIÊN CHỨC (Anton Chekhov)\n\n[1] Vào một buổi tối đẹp trời, Ivan Dmitritch Tcherviakov, một viên chức tư pháp ngồi ở hàng ghế bành thứ hai xem vở “Chuông Corneville”. Bỗng dưng anh khom người xuống và... hách xì! Anh đã hắt hơi.\n[2] Không ai bị cấm hắt hơi, dù ở đâu cũng vậy. Tcherviakov chẳng tỏ ra ngượng ngùng gì, lấy khăn tay ra lau và nhìn quanh xem có làm phiền ai không.\n[3] Ngay lúc đó anh cảm thấy bối rối khi thấy một người có tuổi ngồi hàng ghế đầu vừa càu nhàu vừa lau đầu hói — đó là Brizjalov, quan chức cao cấp ở Tổng cục đường sắt, hàng ngũ cấp tướng. Tcherviakov thì thào:\n- Thưa Ngài, ngài thứ lỗi cho, tôi trót làm bắn nước bọt vào ngài, tôi không cố ý.\n- Không hề gì, không hề gì!\n[4] Đến giờ giải lao, Tcherviakov lại mon men tới xin lỗi lần nữa. Viên tướng bực dọc nói: “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.”\n[5] Về nhà, Tcherviakov kể cho vợ nghe; bà vợ khuyên dù sao cũng nên đến xin lỗi để ông ấy không nghĩ anh cư xử thiếu đúng mực.\n[6] Hôm sau, Tcherviakov mặc lễ phục đến phòng khách chỗ Brizjalov để thanh minh. Viên tướng gắt: “Thật vớ vẩn... Thiệt tình...” rồi quay sang người khác.\n[7] Khi viên tướng định quay vào trong, Tcherviakov lại lắp bắp xin lỗi. Viên tướng cau mặt: “Này anh kia, anh muốn giễu cợt tôi đấy hả?” rồi đi khuất sau cánh cửa.\n[8] Sáng hôm sau nữa anh vẫn đến đích thân xin lỗi.\n- Cút đi! — viên tướng bỗng quát to, mặt tái xanh, người run lên — Cút xéo đi!\nTrong bụng Tcherviakov như có cái gì vừa bung ra. Anh chậm rãi lê gót về nhà, chẳng buồn cởi lễ phục, nằm ngả mình trên ghế dài... và tắt thở.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107888
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Viên tướng Brizjalov ngay từ đầu đã có thái độ tức giận khi Tcherviakov xin lỗi vì hắt hơi trúng vào ông.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Lần đầu tiên ở đoạn [3], viên tướng nói “Không hề gì, không hề gì!” một cách bình thường.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_208",
+    "passage": "CÁI CHẾT CỦA MỘT VIÊN CHỨC (Anton Chekhov)\n\n[1] Vào một buổi tối đẹp trời, Ivan Dmitritch Tcherviakov, một viên chức tư pháp ngồi ở hàng ghế bành thứ hai xem vở “Chuông Corneville”. Bỗng dưng anh khom người xuống và... hách xì! Anh đã hắt hơi.\n[2] Không ai bị cấm hắt hơi, dù ở đâu cũng vậy. Tcherviakov chẳng tỏ ra ngượng ngùng gì, lấy khăn tay ra lau và nhìn quanh xem có làm phiền ai không.\n[3] Ngay lúc đó anh cảm thấy bối rối khi thấy một người có tuổi ngồi hàng ghế đầu vừa càu nhàu vừa lau đầu hói — đó là Brizjalov, quan chức cao cấp ở Tổng cục đường sắt, hàng ngũ cấp tướng. Tcherviakov thì thào:\n- Thưa Ngài, ngài thứ lỗi cho, tôi trót làm bắn nước bọt vào ngài, tôi không cố ý.\n- Không hề gì, không hề gì!\n[4] Đến giờ giải lao, Tcherviakov lại mon men tới xin lỗi lần nữa. Viên tướng bực dọc nói: “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.”\n[5] Về nhà, Tcherviakov kể cho vợ nghe; bà vợ khuyên dù sao cũng nên đến xin lỗi để ông ấy không nghĩ anh cư xử thiếu đúng mực.\n[6] Hôm sau, Tcherviakov mặc lễ phục đến phòng khách chỗ Brizjalov để thanh minh. Viên tướng gắt: “Thật vớ vẩn... Thiệt tình...” rồi quay sang người khác.\n[7] Khi viên tướng định quay vào trong, Tcherviakov lại lắp bắp xin lỗi. Viên tướng cau mặt: “Này anh kia, anh muốn giễu cợt tôi đấy hả?” rồi đi khuất sau cánh cửa.\n[8] Sáng hôm sau nữa anh vẫn đến đích thân xin lỗi.\n- Cút đi! — viên tướng bỗng quát to, mặt tái xanh, người run lên — Cút xéo đi!\nTrong bụng Tcherviakov như có cái gì vừa bung ra. Anh chậm rãi lê gót về nhà, chẳng buồn cởi lễ phục, nằm ngả mình trên ghế dài... và tắt thở.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107889
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Việc viên tướng Brizjalov thể hiện thái độ cáu kỉnh và không chấp nhận lời xin lỗi kéo dài có ảnh hưởng như thế nào đối với Tcherviakov?",
+    "options": [
+      "Tcherviakov cảm thấy nhẹ nhõm và yên tâm hơn.",
+      "Tcherviakov cảm thấy càng thêm lo lắng và ám ảnh về sự cố.",
+      "Tcherviakov nghĩ rằng lời xin lỗi của mình vẫn chưa được chân thành.",
+      "Tcherviakov trở nên tức giận và muốn trả thù viên tướng."
+    ],
+    "answer": "B",
+    "explanation": "Mỗi lần bị gạt đi hoặc cáu kỉnh, Tcherviakov lại càng tái xanh mặt, lo âu và tiếp tục tìm cách giải thích.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_208",
+    "passage": "CÁI CHẾT CỦA MỘT VIÊN CHỨC (Anton Chekhov)\n\n[1] Vào một buổi tối đẹp trời, Ivan Dmitritch Tcherviakov, một viên chức tư pháp ngồi ở hàng ghế bành thứ hai xem vở “Chuông Corneville”. Bỗng dưng anh khom người xuống và... hách xì! Anh đã hắt hơi.\n[2] Không ai bị cấm hắt hơi, dù ở đâu cũng vậy. Tcherviakov chẳng tỏ ra ngượng ngùng gì, lấy khăn tay ra lau và nhìn quanh xem có làm phiền ai không.\n[3] Ngay lúc đó anh cảm thấy bối rối khi thấy một người có tuổi ngồi hàng ghế đầu vừa càu nhàu vừa lau đầu hói — đó là Brizjalov, quan chức cao cấp ở Tổng cục đường sắt, hàng ngũ cấp tướng. Tcherviakov thì thào:\n- Thưa Ngài, ngài thứ lỗi cho, tôi trót làm bắn nước bọt vào ngài, tôi không cố ý.\n- Không hề gì, không hề gì!\n[4] Đến giờ giải lao, Tcherviakov lại mon men tới xin lỗi lần nữa. Viên tướng bực dọc nói: “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.”\n[5] Về nhà, Tcherviakov kể cho vợ nghe; bà vợ khuyên dù sao cũng nên đến xin lỗi để ông ấy không nghĩ anh cư xử thiếu đúng mực.\n[6] Hôm sau, Tcherviakov mặc lễ phục đến phòng khách chỗ Brizjalov để thanh minh. Viên tướng gắt: “Thật vớ vẩn... Thiệt tình...” rồi quay sang người khác.\n[7] Khi viên tướng định quay vào trong, Tcherviakov lại lắp bắp xin lỗi. Viên tướng cau mặt: “Này anh kia, anh muốn giễu cợt tôi đấy hả?” rồi đi khuất sau cánh cửa.\n[8] Sáng hôm sau nữa anh vẫn đến đích thân xin lỗi.\n- Cút đi! — viên tướng bỗng quát to, mặt tái xanh, người run lên — Cút xéo đi!\nTrong bụng Tcherviakov như có cái gì vừa bung ra. Anh chậm rãi lê gót về nhà, chẳng buồn cởi lễ phục, nằm ngả mình trên ghế dài... và tắt thở.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107890
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Chọn Đúng hoặc Sai về nhân vật Tcherviakov:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hắt hơi vào Brizjalov trong lúc xem vở kịch."
+      },
+      {
+        "id": "b",
+        "text": "Cảm thấy lo lắng ngay lập tức sau khi hắt hơi."
+      },
+      {
+        "id": "c",
+        "text": "Nhận được sự tha thứ ngay lập tức từ Brizjalov khi xin lỗi lần đầu tiên."
+      },
+      {
+        "id": "d",
+        "text": "Chết vì không thể giải tỏa được cảm giác tội lỗi sau sự cố nhỏ."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng; d: Đúng",
+    "explanation": "Lúc mới hắt hơi anh chẳng ngượng ngùng gì, chỉ bối rối khi nhận ra Brizjalov (b Sai). Lần đầu xin lỗi ông tướng đã bỏ qua (c Đúng).",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_208",
+    "passage": "CÁI CHẾT CỦA MỘT VIÊN CHỨC (Anton Chekhov)\n\n[1] Vào một buổi tối đẹp trời, Ivan Dmitritch Tcherviakov, một viên chức tư pháp ngồi ở hàng ghế bành thứ hai xem vở “Chuông Corneville”. Bỗng dưng anh khom người xuống và... hách xì! Anh đã hắt hơi.\n[2] Không ai bị cấm hắt hơi, dù ở đâu cũng vậy. Tcherviakov chẳng tỏ ra ngượng ngùng gì, lấy khăn tay ra lau và nhìn quanh xem có làm phiền ai không.\n[3] Ngay lúc đó anh cảm thấy bối rối khi thấy một người có tuổi ngồi hàng ghế đầu vừa càu nhàu vừa lau đầu hói — đó là Brizjalov, quan chức cao cấp ở Tổng cục đường sắt, hàng ngũ cấp tướng. Tcherviakov thì thào:\n- Thưa Ngài, ngài thứ lỗi cho, tôi trót làm bắn nước bọt vào ngài, tôi không cố ý.\n- Không hề gì, không hề gì!\n[4] Đến giờ giải lao, Tcherviakov lại mon men tới xin lỗi lần nữa. Viên tướng bực dọc nói: “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.”\n[5] Về nhà, Tcherviakov kể cho vợ nghe; bà vợ khuyên dù sao cũng nên đến xin lỗi để ông ấy không nghĩ anh cư xử thiếu đúng mực.\n[6] Hôm sau, Tcherviakov mặc lễ phục đến phòng khách chỗ Brizjalov để thanh minh. Viên tướng gắt: “Thật vớ vẩn... Thiệt tình...” rồi quay sang người khác.\n[7] Khi viên tướng định quay vào trong, Tcherviakov lại lắp bắp xin lỗi. Viên tướng cau mặt: “Này anh kia, anh muốn giễu cợt tôi đấy hả?” rồi đi khuất sau cánh cửa.\n[8] Sáng hôm sau nữa anh vẫn đến đích thân xin lỗi.\n- Cút đi! — viên tướng bỗng quát to, mặt tái xanh, người run lên — Cút xéo đi!\nTrong bụng Tcherviakov như có cái gì vừa bung ra. Anh chậm rãi lê gót về nhà, chẳng buồn cởi lễ phục, nằm ngả mình trên ghế dài... và tắt thở.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107891
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền một cụm từ không quá hai tiếng có trong bài đọc vào chỗ trống: Tcherviakov cảm thấy ___ sau khi nhận ra mình hắt hơi vào Brizjalov.",
+    "answer": "bối rối",
+    "explanation": "Đoạn [3] nêu: “Ngay lúc đó anh cảm thấy bối rối.”",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_208",
+    "passage": "CÁI CHẾT CỦA MỘT VIÊN CHỨC (Anton Chekhov)\n\n[1] Vào một buổi tối đẹp trời, Ivan Dmitritch Tcherviakov, một viên chức tư pháp ngồi ở hàng ghế bành thứ hai xem vở “Chuông Corneville”. Bỗng dưng anh khom người xuống và... hách xì! Anh đã hắt hơi.\n[2] Không ai bị cấm hắt hơi, dù ở đâu cũng vậy. Tcherviakov chẳng tỏ ra ngượng ngùng gì, lấy khăn tay ra lau và nhìn quanh xem có làm phiền ai không.\n[3] Ngay lúc đó anh cảm thấy bối rối khi thấy một người có tuổi ngồi hàng ghế đầu vừa càu nhàu vừa lau đầu hói — đó là Brizjalov, quan chức cao cấp ở Tổng cục đường sắt, hàng ngũ cấp tướng. Tcherviakov thì thào:\n- Thưa Ngài, ngài thứ lỗi cho, tôi trót làm bắn nước bọt vào ngài, tôi không cố ý.\n- Không hề gì, không hề gì!\n[4] Đến giờ giải lao, Tcherviakov lại mon men tới xin lỗi lần nữa. Viên tướng bực dọc nói: “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.”\n[5] Về nhà, Tcherviakov kể cho vợ nghe; bà vợ khuyên dù sao cũng nên đến xin lỗi để ông ấy không nghĩ anh cư xử thiếu đúng mực.\n[6] Hôm sau, Tcherviakov mặc lễ phục đến phòng khách chỗ Brizjalov để thanh minh. Viên tướng gắt: “Thật vớ vẩn... Thiệt tình...” rồi quay sang người khác.\n[7] Khi viên tướng định quay vào trong, Tcherviakov lại lắp bắp xin lỗi. Viên tướng cau mặt: “Này anh kia, anh muốn giễu cợt tôi đấy hả?” rồi đi khuất sau cánh cửa.\n[8] Sáng hôm sau nữa anh vẫn đến đích thân xin lỗi.\n- Cút đi! — viên tướng bỗng quát to, mặt tái xanh, người run lên — Cút xéo đi!\nTrong bụng Tcherviakov như có cái gì vừa bung ra. Anh chậm rãi lê gót về nhà, chẳng buồn cởi lễ phục, nằm ngả mình trên ghế dài... và tắt thở.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107892
+  },
+  {
+    "topic": "Nghe_thuat_Tu_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nhận xét nào sau đây đúng về giọng điệu của văn bản “Cái chết của một viên chức”?",
+    "options": [
+      "Giọng điệu trào phúng, châm biếm nhằm chỉ trích nỗi sợ hãi thái quá của tầng lớp viên chức dưới quyền.",
+      "Giọng điệu bi thương, xúc động để bày tỏ sự đồng cảm với số phận của Tcherviakov.",
+      "Giọng điệu khách quan, trung lập, chỉ đơn thuần thuật lại diễn biến câu chuyện.",
+      "Giọng điệu căng thẳng, kịch tính nhằm tạo cảm giác hồi hộp."
+    ],
+    "answer": "A",
+    "explanation": "Chekhov dùng giọng điệu trào phúng, châm biếm sắc sảo để phê phán thói khúm núm, sợ hãi quyền lực của viên chức nhỏ.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_208",
+    "passage": "CÁI CHẾT CỦA MỘT VIÊN CHỨC (Anton Chekhov)\n\n[1] Vào một buổi tối đẹp trời, Ivan Dmitritch Tcherviakov, một viên chức tư pháp ngồi ở hàng ghế bành thứ hai xem vở “Chuông Corneville”. Bỗng dưng anh khom người xuống và... hách xì! Anh đã hắt hơi.\n[2] Không ai bị cấm hắt hơi, dù ở đâu cũng vậy. Tcherviakov chẳng tỏ ra ngượng ngùng gì, lấy khăn tay ra lau và nhìn quanh xem có làm phiền ai không.\n[3] Ngay lúc đó anh cảm thấy bối rối khi thấy một người có tuổi ngồi hàng ghế đầu vừa càu nhàu vừa lau đầu hói — đó là Brizjalov, quan chức cao cấp ở Tổng cục đường sắt, hàng ngũ cấp tướng. Tcherviakov thì thào:\n- Thưa Ngài, ngài thứ lỗi cho, tôi trót làm bắn nước bọt vào ngài, tôi không cố ý.\n- Không hề gì, không hề gì!\n[4] Đến giờ giải lao, Tcherviakov lại mon men tới xin lỗi lần nữa. Viên tướng bực dọc nói: “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.”\n[5] Về nhà, Tcherviakov kể cho vợ nghe; bà vợ khuyên dù sao cũng nên đến xin lỗi để ông ấy không nghĩ anh cư xử thiếu đúng mực.\n[6] Hôm sau, Tcherviakov mặc lễ phục đến phòng khách chỗ Brizjalov để thanh minh. Viên tướng gắt: “Thật vớ vẩn... Thiệt tình...” rồi quay sang người khác.\n[7] Khi viên tướng định quay vào trong, Tcherviakov lại lắp bắp xin lỗi. Viên tướng cau mặt: “Này anh kia, anh muốn giễu cợt tôi đấy hả?” rồi đi khuất sau cánh cửa.\n[8] Sáng hôm sau nữa anh vẫn đến đích thân xin lỗi.\n- Cút đi! — viên tướng bỗng quát to, mặt tái xanh, người run lên — Cút xéo đi!\nTrong bụng Tcherviakov như có cái gì vừa bung ra. Anh chậm rãi lê gót về nhà, chẳng buồn cởi lễ phục, nằm ngả mình trên ghế dài... và tắt thở.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107893
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền một cụm từ không quá hai tiếng có trong bài đọc vào chỗ trống: Trong lần gặp cuối cùng với viên tướng, khi nghe thấy lời quát mắng, Tcherviakov đã thì thào trong sự ___.",
+    "answer": "khiếp sợ",
+    "explanation": "Đoạn [8] viết: “Tcherviakov thì thào, khiếp sợ.”",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_208",
+    "passage": "CÁI CHẾT CỦA MỘT VIÊN CHỨC (Anton Chekhov)\n\n[1] Vào một buổi tối đẹp trời, Ivan Dmitritch Tcherviakov, một viên chức tư pháp ngồi ở hàng ghế bành thứ hai xem vở “Chuông Corneville”. Bỗng dưng anh khom người xuống và... hách xì! Anh đã hắt hơi.\n[2] Không ai bị cấm hắt hơi, dù ở đâu cũng vậy. Tcherviakov chẳng tỏ ra ngượng ngùng gì, lấy khăn tay ra lau và nhìn quanh xem có làm phiền ai không.\n[3] Ngay lúc đó anh cảm thấy bối rối khi thấy một người có tuổi ngồi hàng ghế đầu vừa càu nhàu vừa lau đầu hói — đó là Brizjalov, quan chức cao cấp ở Tổng cục đường sắt, hàng ngũ cấp tướng. Tcherviakov thì thào:\n- Thưa Ngài, ngài thứ lỗi cho, tôi trót làm bắn nước bọt vào ngài, tôi không cố ý.\n- Không hề gì, không hề gì!\n[4] Đến giờ giải lao, Tcherviakov lại mon men tới xin lỗi lần nữa. Viên tướng bực dọc nói: “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.”\n[5] Về nhà, Tcherviakov kể cho vợ nghe; bà vợ khuyên dù sao cũng nên đến xin lỗi để ông ấy không nghĩ anh cư xử thiếu đúng mực.\n[6] Hôm sau, Tcherviakov mặc lễ phục đến phòng khách chỗ Brizjalov để thanh minh. Viên tướng gắt: “Thật vớ vẩn... Thiệt tình...” rồi quay sang người khác.\n[7] Khi viên tướng định quay vào trong, Tcherviakov lại lắp bắp xin lỗi. Viên tướng cau mặt: “Này anh kia, anh muốn giễu cợt tôi đấy hả?” rồi đi khuất sau cánh cửa.\n[8] Sáng hôm sau nữa anh vẫn đến đích thân xin lỗi.\n- Cút đi! — viên tướng bỗng quát to, mặt tái xanh, người run lên — Cút xéo đi!\nTrong bụng Tcherviakov như có cái gì vừa bung ra. Anh chậm rãi lê gót về nhà, chẳng buồn cởi lễ phục, nằm ngả mình trên ghế dài... và tắt thở.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107894
+  },
+  {
+    "topic": "Y_chinh_Tieu_de",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Mục đích của tác giả khi viết “Cái chết của một viên chức” là:",
+    "options": [
+      "Để phản ánh sự mâu thuẫn giữa sự sợ hãi của Tcherviakov và sự vô cảm của những người có quyền lực.",
+      "Để chỉ trích cách mà xã hội quan liêu xử lý những sai lầm nhỏ và sự thái quá trong việc giải quyết chúng.",
+      "Để miêu tả một tình huống hài hước về sự thiếu hiểu biết của nhân vật chính.",
+      "Để phê phán nỗi sợ hãi không có cơ sở và bi kịch của những cá nhân bị ràng buộc trong hệ thống quyền lực."
+    ],
+    "answer": "D",
+    "explanation": "Tác phẩm phê phán tâm lý nô lệ, nỗi sợ hãi vô căn cứ của con người nhỏ bé bị trói buộc bởi hệ thống quyền lực thứ bậc.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_208",
+    "passage": "CÁI CHẾT CỦA MỘT VIÊN CHỨC (Anton Chekhov)\n\n[1] Vào một buổi tối đẹp trời, Ivan Dmitritch Tcherviakov, một viên chức tư pháp ngồi ở hàng ghế bành thứ hai xem vở “Chuông Corneville”. Bỗng dưng anh khom người xuống và... hách xì! Anh đã hắt hơi.\n[2] Không ai bị cấm hắt hơi, dù ở đâu cũng vậy. Tcherviakov chẳng tỏ ra ngượng ngùng gì, lấy khăn tay ra lau và nhìn quanh xem có làm phiền ai không.\n[3] Ngay lúc đó anh cảm thấy bối rối khi thấy một người có tuổi ngồi hàng ghế đầu vừa càu nhàu vừa lau đầu hói — đó là Brizjalov, quan chức cao cấp ở Tổng cục đường sắt, hàng ngũ cấp tướng. Tcherviakov thì thào:\n- Thưa Ngài, ngài thứ lỗi cho, tôi trót làm bắn nước bọt vào ngài, tôi không cố ý.\n- Không hề gì, không hề gì!\n[4] Đến giờ giải lao, Tcherviakov lại mon men tới xin lỗi lần nữa. Viên tướng bực dọc nói: “Ôi! Đủ rồi! Tôi đã quên chuyện đó mà anh cứ lãi nhãi nhắc lại mãi.”\n[5] Về nhà, Tcherviakov kể cho vợ nghe; bà vợ khuyên dù sao cũng nên đến xin lỗi để ông ấy không nghĩ anh cư xử thiếu đúng mực.\n[6] Hôm sau, Tcherviakov mặc lễ phục đến phòng khách chỗ Brizjalov để thanh minh. Viên tướng gắt: “Thật vớ vẩn... Thiệt tình...” rồi quay sang người khác.\n[7] Khi viên tướng định quay vào trong, Tcherviakov lại lắp bắp xin lỗi. Viên tướng cau mặt: “Này anh kia, anh muốn giễu cợt tôi đấy hả?” rồi đi khuất sau cánh cửa.\n[8] Sáng hôm sau nữa anh vẫn đến đích thân xin lỗi.\n- Cút đi! — viên tướng bỗng quát to, mặt tái xanh, người run lên — Cút xéo đi!\nTrong bụng Tcherviakov như có cái gì vừa bung ra. Anh chậm rãi lê gót về nhà, chẳng buồn cởi lễ phục, nằm ngả mình trên ghế dài... và tắt thở.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107895
+  },
+  {
+    "subject": "SINH",
+    "topic": "Sinh_hoc_Thuc_vat",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Dựa trên đoạn dẫn, đâu là mục đích của nghiên cứu? (Chọn tất cả đáp án đúng)",
+    "options": [
+      "Nghiên cứu ảnh hưởng của mannitol lên cây đậu Hà Lan.",
+      "Tìm hiểu liệu thực vật có thể truyền một số thông tin tín hiệu nhất định cho nhau không.",
+      "Xác định xem thực vật truyền tín hiệu trên hay dưới mặt đất.",
+      "Xác định ảnh hưởng của điều kiện khô hạn lên độ mở khí khổng của đậu Hà Lan."
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "Câu mở đầu nêu rõ hai mục đích: tìm hiểu thực vật có truyền tín hiệu khô hạn cho cây lân cận không và dùng tín hiệu trên hay dưới mặt đất.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_432",
+    "passage": "TRUYỀN TÍN HIỆU THỰC VẬT\n\nĐể tìm hiểu liệu thực vật có thể truyền tín hiệu về tình trạng khô hạn đến các cây lân cận không và bằng con đường trên hay dưới mặt đất, các nhà nghiên cứu trồng $11$ cây đậu Hà Lan thành một hàng. Hệ thống rễ cây $6$ đến $11$ được nối với nhau bằng ống dẫn hóa chất (không qua đất); cây $1$ đến $6$ không kết nối (Hình 1).\nCây số $6$ được gây sốc thẩm thấu bằng mannitol (mô phỏng khô hạn). Độ mở khí khổng được đo sau $15$ và $60$ phút ở cả nhóm xử lý nước (đối chứng) và mannitol (Hình 2).",
+    "images": [
+      "/diagrams/kh_432_peas.svg"
+    ],
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107896
+  },
+  {
+    "subject": "SINH",
+    "topic": "Sinh_hoc_Thuc_vat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tại sao các nhà nghiên cứu phải ngăn không cho các chất hóa học thấm qua đất từ chậu này sang chậu khác?",
+    "options": [
+      "Để đảm bảo chất hóa học không bị hỏng do truyền qua đất.",
+      "Để xác định chất hóa học nào có vai trò truyền thông tin giữa các cây.",
+      "Để tối ưu hóa quá trình truyền hóa chất qua ống nối rễ.",
+      "Để ngăn mannitol thấm qua đất sang chậu cây liền kề."
+    ],
+    "answer": "D",
+    "explanation": "Ngăn mannitol thấm qua đất giúp đảm bảo phản ứng đóng khí khổng ở các cây nối rễ là do tín hiệu sinh học truyền từ cây 6, không phải do mannitol trực tiếp lan qua đất.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_432",
+    "passage": "TRUYỀN TÍN HIỆU THỰC VẬT\n\nĐể tìm hiểu liệu thực vật có thể truyền tín hiệu về tình trạng khô hạn đến các cây lân cận không và bằng con đường trên hay dưới mặt đất, các nhà nghiên cứu trồng $11$ cây đậu Hà Lan thành một hàng. Hệ thống rễ cây $6$ đến $11$ được nối với nhau bằng ống dẫn hóa chất (không qua đất); cây $1$ đến $6$ không kết nối (Hình 1).\nCây số $6$ được gây sốc thẩm thấu bằng mannitol (mô phỏng khô hạn). Độ mở khí khổng được đo sau $15$ và $60$ phút ở cả nhóm xử lý nước (đối chứng) và mannitol (Hình 2).",
+    "images": [
+      "/diagrams/kh_432_peas.svg"
+    ],
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107897
+  },
+  {
+    "subject": "SINH",
+    "topic": "Sinh_hoc_Thuc_vat",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Nhận xét nào sau đây về độ mở khí khổng của các cây đậu Hà Lan trong thí nghiệm là đúng? (Chọn tất cả đáp án đúng)",
+    "options": [
+      "Độ mở khí khổng của tất cả các cây có rễ liên kết với nhau đều giảm sau 15 phút kích ứng bằng mannitol.",
+      "Độ mở khí khổng của tất cả các cây không thay đổi đáng kể khi cây số 6 được kích ứng bằng nước.",
+      "Độ mở khí khổng của các cây gần cây được kích ứng sẽ thay đổi nhanh nhất.",
+      "Độ mở khí khổng giảm dần theo thời gian với tất cả các cây có rễ liên kết với cây kích ứng bằng mannitol."
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "Ở 15 phút, cây 11 chưa giảm (A sai); ở 60 phút, cây 8 tăng nhẹ so với 15 phút (D sai). Đường đối chứng (nước) giữ ổn định (B đúng) và cây gần (6, 7, 8) đóng khí khổng sớm nhất (C đúng).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_432",
+    "passage": "TRUYỀN TÍN HIỆU THỰC VẬT\n\nĐể tìm hiểu liệu thực vật có thể truyền tín hiệu về tình trạng khô hạn đến các cây lân cận không và bằng con đường trên hay dưới mặt đất, các nhà nghiên cứu trồng $11$ cây đậu Hà Lan thành một hàng. Hệ thống rễ cây $6$ đến $11$ được nối với nhau bằng ống dẫn hóa chất (không qua đất); cây $1$ đến $6$ không kết nối (Hình 1).\nCây số $6$ được gây sốc thẩm thấu bằng mannitol (mô phỏng khô hạn). Độ mở khí khổng được đo sau $15$ và $60$ phút ở cả nhóm xử lý nước (đối chứng) và mannitol (Hình 2).",
+    "images": [
+      "/diagrams/kh_432_peas.svg"
+    ],
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107898
+  },
+  {
+    "subject": "SINH",
+    "topic": "Sinh_hoc_Thuc_vat",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Lựa chọn đúng sai cho các nhận định sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Các cây đậu Hà Lan có thể truyền thông tin về tình trạng hạn hán cho nhau nếu rễ của chúng được nối với nhau."
+      },
+      {
+        "id": "b",
+        "text": "Cây càng xa cây được kích ứng thì khả năng nhận thông tin của cây đó càng chậm/kém."
+      },
+      {
+        "id": "c",
+        "text": "Thông tin truyền đi giữa các cây được thực hiện chủ yếu bằng hệ thống dưới mặt đất."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng",
+    "explanation": "Các cây 7–11 nối rễ đều đóng khí khổng sau 60 phút trong khi cây 1–5 không nối rễ không đóng, chứng tỏ tín hiệu truyền qua hệ thống rễ dưới mặt đất và lan dần theo khoảng cách.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_432",
+    "passage": "TRUYỀN TÍN HIỆU THỰC VẬT\n\nĐể tìm hiểu liệu thực vật có thể truyền tín hiệu về tình trạng khô hạn đến các cây lân cận không và bằng con đường trên hay dưới mặt đất, các nhà nghiên cứu trồng $11$ cây đậu Hà Lan thành một hàng. Hệ thống rễ cây $6$ đến $11$ được nối với nhau bằng ống dẫn hóa chất (không qua đất); cây $1$ đến $6$ không kết nối (Hình 1).\nCây số $6$ được gây sốc thẩm thấu bằng mannitol (mô phỏng khô hạn). Độ mở khí khổng được đo sau $15$ và $60$ phút ở cả nhóm xử lý nước (đối chứng) và mannitol (Hình 2).",
+    "images": [
+      "/diagrams/kh_432_peas.svg"
+    ],
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107899
+  },
+  {
+    "subject": "SINH",
+    "topic": "Sinh_hoc_Thuc_vat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Giả sử kích ứng mannitol được thực hiện ở cây số $9$ thay vì cây số $6$, dự đoán sự thay đổi độ mở khí khổng ở cây số $5$ sau $60$ phút:",
+    "options": [
+      "Độ mở khí khổng bé đi đáng kể so với đối chứng.",
+      "Độ mở khí khổng tăng lên không đáng kể so với đối chứng.",
+      "Độ mở khí khổng bé đi không đáng kể so với đối chứng.",
+      "Thay đổi độ mở khí khổng không đáng kể nhưng không thể dự đoán được tăng hay giảm."
+    ],
+    "answer": "D",
+    "explanation": "Cây số $5$ không liên kết rễ với cây số $9$, tương tự nhóm đối chứng không nối rễ (1–5) ở Hình 2 có dao động nhỏ không đáng kể quanh đường đối chứng.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_432",
+    "passage": "TRUYỀN TÍN HIỆU THỰC VẬT\n\nĐể tìm hiểu liệu thực vật có thể truyền tín hiệu về tình trạng khô hạn đến các cây lân cận không và bằng con đường trên hay dưới mặt đất, các nhà nghiên cứu trồng $11$ cây đậu Hà Lan thành một hàng. Hệ thống rễ cây $6$ đến $11$ được nối với nhau bằng ống dẫn hóa chất (không qua đất); cây $1$ đến $6$ không kết nối (Hình 1).\nCây số $6$ được gây sốc thẩm thấu bằng mannitol (mô phỏng khô hạn). Độ mở khí khổng được đo sau $15$ và $60$ phút ở cả nhóm xử lý nước (đối chứng) và mannitol (Hình 2).",
+    "images": [
+      "/diagrams/kh_432_peas.svg"
+    ],
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107900
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Thủy phân hoàn toàn tetrapeptide $\\text{Gly}-\\text{Asp}-\\text{Phe}-\\text{Gly}$ thu được các amino acid gồm glycine, aspartic acid và phenylalanine.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Tetrapeptide gồm $4$ gốc là Gly, Asp, Phe, Gly khi thủy phân hoàn toàn cho đúng $3$ loại $\\alpha$-amino acid tương ứng.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_433",
+    "passage": "PEPTIDE\n\nPeptide là hợp chất chứa từ $2$ đến $50$ gốc $\\alpha$-amino acid liên kết qua liên kết peptide ($-\\text{CO}-\\text{NH}-$), gọi tên từ đầu N sang đuôi C. Oligopeptide có $2 - 10$ gốc; polypeptide có $11 - 50$ gốc.\n- Thủy phân hoàn toàn bằng acid/kiềm thu được hỗn hợp $\\alpha$-amino acid.\n- Thủy phân không hoàn toàn bằng enzyme đặc hiệu: Aminopeptidase cắt amino acid đầu N; Carboxypeptidase cắt amino acid đuôi C; Trypsin cắt sau gốc Lys, Arg; Chymotrypsin cắt sau Phe, Trp, Tyr, Leu, Asp, Glu.\n- Phản ứng màu biuret: Peptide có từ $2$ liên kết peptide trở lên (tripeptide trở lên) tạo phức tím với $\\text{Cu(OH)}_2$ trong kiềm.\n- Phản ứng với DNFB (2,4-dinitrofluorobenzene) ở nhiệt độ phòng đánh dấu amino acid đầu N.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107901
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Các phát biểu sau về peptide đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Enzyme có tác dụng xúc tác đặc hiệu đối với peptide: mỗi loại enzyme chỉ xúc tác phân cắt một số liên kết peptide nhất định."
+      },
+      {
+        "id": "b",
+        "text": "Thủy phân pentapeptide X thu được A, B, C, D, E; thủy phân không hoàn toàn thu được BD, CA, DC, AE và DCA. Trình tự X là BDCAE."
+      },
+      {
+        "id": "c",
+        "text": "Dipeptide là hợp chất chứa các $\\alpha$-amino acid liên kết với nhau bằng $2$ liên kết peptide."
+      },
+      {
+        "id": "d",
+        "text": "Tất cả các peptide đều tác dụng với $\\text{Cu(OH)}_2$ trong môi trường kiềm tạo màu tím."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Sai",
+    "explanation": "Dipeptide chỉ có $1$ liên kết peptide (c Sai) và không cho phản ứng màu biuret (d Sai). Ghép BD, DC, DCA, CA, AE cho trình tự BDCAE (b Đúng).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_433",
+    "passage": "PEPTIDE\n\nPeptide là hợp chất chứa từ $2$ đến $50$ gốc $\\alpha$-amino acid liên kết qua liên kết peptide ($-\\text{CO}-\\text{NH}-$), gọi tên từ đầu N sang đuôi C. Oligopeptide có $2 - 10$ gốc; polypeptide có $11 - 50$ gốc.\n- Thủy phân hoàn toàn bằng acid/kiềm thu được hỗn hợp $\\alpha$-amino acid.\n- Thủy phân không hoàn toàn bằng enzyme đặc hiệu: Aminopeptidase cắt amino acid đầu N; Carboxypeptidase cắt amino acid đuôi C; Trypsin cắt sau gốc Lys, Arg; Chymotrypsin cắt sau Phe, Trp, Tyr, Leu, Asp, Glu.\n- Phản ứng màu biuret: Peptide có từ $2$ liên kết peptide trở lên (tripeptide trở lên) tạo phức tím với $\\text{Cu(OH)}_2$ trong kiềm.\n- Phản ứng với DNFB (2,4-dinitrofluorobenzene) ở nhiệt độ phòng đánh dấu amino acid đầu N.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107902
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo thả ô vào vị trí thích hợp:\n- Enzyme ___(1)___ xúc tác thủy phân thu được amino acid đầu N.\n- Enzyme ___(2)___ xúc tác thủy phân thu được amino acid đuôi C.\n- Enzyme ___(3)___ phân cắt liên kết peptide sau gốc Lysine và Arginine.\n- Enzyme ___(4)___ phân cắt sau gốc Phenylalanine, Glutamic acid...",
+    "wordBank": [
+      "Carboxypeptidase",
+      "Chymotrypsin",
+      "Trypsin",
+      "Aminopeptidase"
+    ],
+    "answer": {
+      "1": "Aminopeptidase",
+      "2": "Carboxypeptidase",
+      "3": "Trypsin",
+      "4": "Chymotrypsin"
+    },
+    "explanation": "Theo ngữ liệu: Aminopeptidase cắt đầu N, Carboxypeptidase cắt đuôi C, Trypsin cắt sau Lys/Arg, Chymotrypsin cắt sau Phe/Trp/Tyr/Leu/Asp/Glu.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_433",
+    "passage": "PEPTIDE\n\nPeptide là hợp chất chứa từ $2$ đến $50$ gốc $\\alpha$-amino acid liên kết qua liên kết peptide ($-\\text{CO}-\\text{NH}-$), gọi tên từ đầu N sang đuôi C. Oligopeptide có $2 - 10$ gốc; polypeptide có $11 - 50$ gốc.\n- Thủy phân hoàn toàn bằng acid/kiềm thu được hỗn hợp $\\alpha$-amino acid.\n- Thủy phân không hoàn toàn bằng enzyme đặc hiệu: Aminopeptidase cắt amino acid đầu N; Carboxypeptidase cắt amino acid đuôi C; Trypsin cắt sau gốc Lys, Arg; Chymotrypsin cắt sau Phe, Trp, Tyr, Leu, Asp, Glu.\n- Phản ứng màu biuret: Peptide có từ $2$ liên kết peptide trở lên (tripeptide trở lên) tạo phức tím với $\\text{Cu(OH)}_2$ trong kiềm.\n- Phản ứng với DNFB (2,4-dinitrofluorobenzene) ở nhiệt độ phòng đánh dấu amino acid đầu N.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107903
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Thủy phân hoàn toàn $1\\text{ mol}$ peptide X sinh ra $2\\text{ Gly}, 1\\text{ Met}, 1\\text{ Lys}, 1\\text{ Phe}, 1\\text{ Ala}$. Đầu N là Met, đuôi C là Phe. Thủy phân từng phần thu được Met–Gly, Ala–Gly, Lys–Ala và Gly–Lys. Trình tự đầy đủ của X là",
+    "options": [
+      "Met – Ala – Lys – Gly – Gly – Phe.",
+      "Met – Gly – Lys – Ala – Gly – Phe.",
+      "Met – Lys – Gly – Ala – Gly – Phe.",
+      "Met – Gly – Gly – Lys – Ala – Phe."
+    ],
+    "answer": "B",
+    "explanation": "Ghép chuỗi từ đầu Met: Met–Gly $\\to$ Gly–Lys $\\to$ Lys–Ala $\\to$ Ala–Gly $\\to$ đuôi Phe, được Met – Gly – Lys – Ala – Gly – Phe.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_433",
+    "passage": "PEPTIDE\n\nPeptide là hợp chất chứa từ $2$ đến $50$ gốc $\\alpha$-amino acid liên kết qua liên kết peptide ($-\\text{CO}-\\text{NH}-$), gọi tên từ đầu N sang đuôi C. Oligopeptide có $2 - 10$ gốc; polypeptide có $11 - 50$ gốc.\n- Thủy phân hoàn toàn bằng acid/kiềm thu được hỗn hợp $\\alpha$-amino acid.\n- Thủy phân không hoàn toàn bằng enzyme đặc hiệu: Aminopeptidase cắt amino acid đầu N; Carboxypeptidase cắt amino acid đuôi C; Trypsin cắt sau gốc Lys, Arg; Chymotrypsin cắt sau Phe, Trp, Tyr, Leu, Asp, Glu.\n- Phản ứng màu biuret: Peptide có từ $2$ liên kết peptide trở lên (tripeptide trở lên) tạo phức tím với $\\text{Cu(OH)}_2$ trong kiềm.\n- Phản ứng với DNFB (2,4-dinitrofluorobenzene) ở nhiệt độ phòng đánh dấu amino acid đầu N.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107904
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Để xác định amino acid đầu N của một peptide T bằng phản ứng với DNFB ($25^\\circ\\text{C}$), quy trình nào sau đây là hợp lý nhất?",
+    "options": [
+      "Cho T phản ứng với DNFB trong nước nóng, thủy phân bằng acid rồi sắc kí cột.",
+      "Cho T phản ứng với DNFB ở nhiệt độ phòng, thủy phân bằng acid và cô lập dẫn xuất bằng phổ khối lượng.",
+      "Cho T phản ứng với DNFB ở nhiệt độ phòng, thủy phân sản phẩm thu được bằng dung dịch acid, cô lập dẫn xuất bằng phương pháp sắc kí cột.",
+      "Cho T thủy phân hoàn toàn bằng dung dịch acid trước, sau đó cho phản ứng với DNFB ở nhiệt độ phòng và sắc kí cột."
+    ],
+    "answer": "C",
+    "explanation": "Phản ứng DNFB tiến hành ở nhiệt độ phòng ($25^\\circ\\text{C}$), sau đó thủy phân hoàn toàn bằng acid và tách cô lập dẫn xuất đầu N bằng sắc kí cột.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_433",
+    "passage": "PEPTIDE\n\nPeptide là hợp chất chứa từ $2$ đến $50$ gốc $\\alpha$-amino acid liên kết qua liên kết peptide ($-\\text{CO}-\\text{NH}-$), gọi tên từ đầu N sang đuôi C. Oligopeptide có $2 - 10$ gốc; polypeptide có $11 - 50$ gốc.\n- Thủy phân hoàn toàn bằng acid/kiềm thu được hỗn hợp $\\alpha$-amino acid.\n- Thủy phân không hoàn toàn bằng enzyme đặc hiệu: Aminopeptidase cắt amino acid đầu N; Carboxypeptidase cắt amino acid đuôi C; Trypsin cắt sau gốc Lys, Arg; Chymotrypsin cắt sau Phe, Trp, Tyr, Leu, Asp, Glu.\n- Phản ứng màu biuret: Peptide có từ $2$ liên kết peptide trở lên (tripeptide trở lên) tạo phức tím với $\\text{Cu(OH)}_2$ trong kiềm.\n- Phản ứng với DNFB (2,4-dinitrofluorobenzene) ở nhiệt độ phòng đánh dấu amino acid đầu N.",
+    "source": "[HS] Đề 6 SHIBA - FULL.pdf",
+    "id": 107905
   }
 ]
