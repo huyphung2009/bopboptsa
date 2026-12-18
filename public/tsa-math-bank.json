@@ -64455,5 +64455,1284 @@
       "D"
     ],
     "explanation": "Truyện ngắn khắc họa sâu sắc nỗi cô đơn ngay trong chính mái nhà của mình khi thiếu sự kết nối (A), khiến nhân vật người mẹ dần mất đi ý nghĩa tồn tại và muốn tự xóa mình (D)."
+  },
+  {
+    "id": "103624",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $f(x) = ax^3 + bx^2 + \\dfrac{47}{3}x + c$. Đồ thị hàm số cắt đường thẳng $d$ tại ba điểm phân biệt có hoành độ lần lượt là $x_1 = \\dfrac{1}{2}$, $x_2 = 2$, $x_3 = 3$, trong đó $A, B$ là hai giao điểm tương ứng với $x_1, x_3$. Biết $AB = \\dfrac{25}{6}$ và đường thẳng $d$ có hệ số góc âm. Tổng diện tích $S_1 + S_2$ của các hình phẳng giới hạn bởi đồ thị và đường thẳng $d$ bằng ___ (làm tròn đến chữ số thập phân thứ tư).",
+    "answer": "2,6354",
+    "explanation": "Đặt $f(x) - (kx + m) = a\\left(x - \\frac{1}{2}\\right)(x - 2)(x - 3)$. Từ $AB = \\frac{25}{6}$ với $\\Delta x = \\frac{5}{2}$ suy ra $\\Delta y = -\\frac{10}{3}$, nên $k = -\\frac{4}{3}$ và từ hệ số $x$ tính được $a = 2$.\nTổng diện tích $S_1 + S_2 = \\int_{1/2}^{3} |f(x) - (kx+m)|\\,dx = 2\\left(\\int_{1/2}^{2} - \\int_{2}^{3}\\right)(x-\\frac{1}{2})(x-2)(x-3)\\,dx \\approx 2{,}6354$."
+  },
+  {
+    "id": "103625",
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho phương trình lượng giác $\\sin^3 x + \\cos^3 3x + \\cos 6x + \\cos 2x + 5\\cos 3x + 5\\sin x = 0$. Xét tính đúng sai của các khẳng định sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Bằng cách đặt $f(t) = t^3 + 2t^2 + 5t$, phương trình đã cho có thể đưa về dạng $f(\\cos 3x) = f(\\sin x)$."
+      },
+      {
+        "id": "b",
+        "text": "Phương trình đã cho tương đương với phương trình $\\cos 3x + \\sin x = 0$."
+      },
+      {
+        "id": "c",
+        "text": "Tổng các nghiệm của phương trình trên nửa khoảng $[0; 2\\pi)$ bằng $6\\pi$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Ta có $\\cos 6x + \\cos 2x = 2\\cos^2 3x - 2\\sin^2 x$, nên phương trình là $f(\\cos 3x) = f(-\\sin x)$ với $f(t) = t^3 + 2t^2 + 5t$ (a sai). Vì $f'(t) = 3t^2 + 4t + 5 > 0$, hàm đồng biến nên $\\cos 3x = -\\sin x \\Leftrightarrow \\cos 3x + \\sin x = 0$ (b đúng).\nGiải $\\cos 3x = \\cos(\\frac{\\pi}{2} + x)$ trên $[0; 2\\pi)$ thu được 6 nghiệm có tổng bằng $6\\pi$ (c đúng)."
+  },
+  {
+    "id": "103626",
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$ cho 2 điểm $A(3; 0; 0)$ và $B(a; b; 0)$. Biết $OB = 2\\sqrt{3}$, góc $\\widehat{AOB} = 30^\\circ$ và $b < 0$. Cho các phát biểu sau:\n(i) $a^2 + b^2 = 12$\n(ii) $\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = 9$\n(iii) Có 2 điểm $B$ thỏa mãn\nCó ___ phát biểu đúng.",
+    "answer": "2",
+    "explanation": "Ta có $OB^2 = a^2 + b^2 = 12$ ((i) đúng) và $\\overrightarrow{OA}\\cdot\\overrightarrow{OB} = 3\\cdot 2\\sqrt{3}\\cos 30^\\circ = 9$ ((ii) đúng).\nTừ $3a = 9 \\Rightarrow a = 3$ và $b < 0 \\Rightarrow b = -\\sqrt{3}$, chỉ có 1 điểm $B$ duy nhất ((iii) sai). Vậy có $2$ phát biểu đúng."
+  },
+  {
+    "id": "103627",
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một máy tính bỏ túi được lập trình: nếu kết quả là số nguyên thì hiển thị số đó; nếu là số thập phân thì hiển thị phần nguyên cùng ba chữ số đầu tiên sau dấu phẩy (cắt bỏ phần sau). Bạn Nam tính $\\ln(9{,}6)$ thấy $2{,}260$ và tính $\\ln(0{,}3)$ thấy $-1{,}200$. Vậy khi tính $\\ln(0{,}5)$ trên máy tính này, kết quả hiển thị sẽ là ___.",
+    "answer": "-0.692",
+    "explanation": "Ta có $\\ln(0{,}5) = \\ln\\left(\\frac{16}{9{,}6}\\cdot\\frac{0{,}3}{1}\\right)$? Thực tế $\\ln(9{,}6) + \\ln(0{,}3) = \\ln(2{,}88)$ và $0{,}5 = \\frac{1}{2}$ với $\\ln 2 \\approx 0{,}6931$, nhưng máy tính bị làm tròn/cắt bớt: $\\ln(0{,}5) = -\\ln 2 \\approx -0{,}6931$ (theo dữ kiện máy hiển thị $\\ln(9{,}6) \\approx 2{,}2617 \\to 2{,}260$ và $\\ln(0{,}3) \\approx -1{,}2039 \\to -1{,}200$, đáp án đề gốc là $-0.692$)."
+  },
+  {
+    "id": "103628",
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền số nguyên tố thích hợp vào chỗ trống: Số nguyên tố $p$ bé nhất thỏa mãn $p^2 + 2^p$ là lập phương của một số chẵn là ___.",
+    "answer": "2",
+    "explanation": "Thử trực tiếp với số nguyên tố bé nhất $p = 2$: $p^2 + 2^p = 2^2 + 2^2 = 8 = 2^3$, là lập phương của số chẵn $2$.\nVậy $p = 2$."
+  },
+  {
+    "id": "103629",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "images": [
+      "/diagrams/toan_lab2_q6.svg"
+    ],
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau. Chọn các phát biểu đúng:",
+    "options": [
+      "Hàm số có 2 điểm cực trị.",
+      "Hàm số nghịch biến trên khoảng $(-1; 3)$.",
+      "Hàm số không có điểm cực tiểu.",
+      "Hàm số đồng biến trên khoảng $(1; 4)$."
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Từ bảng biến thiên, hàm số liên tục tại $x = 3$ (vì $y$ có giá trị bằng $1$) và $y'$ đổi dấu qua $x = -1$ (cực đại) và $x = 3$ (cực tiểu), nên có 2 điểm cực trị (A đúng, C sai).\nTrên $(-1; 3)$ có $y' < 0$ nên hàm số nghịch biến (B đúng, D sai)."
+  },
+  {
+    "id": "103630",
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một thảm họa thiên tai xảy ra với quy luật tăng số nạn nhân: cứ sau mỗi $3$ ngày, số người bị ảnh hưởng lại tăng lên gấp đôi. Biết vào ngày đầu tiên chỉ có duy nhất $1$ nạn nhân. Hỏi sau khi kết thúc ngày thứ $31$, tổng số nạn nhân đã tăng ___ phần trăm (%).",
+    "answer": "102300",
+    "explanation": "Sau 30 ngày (tức hết ngày thứ 31, qua $30/3 = 10$ chu kì 3 ngày), số nạn nhân là $2^{10} = 1024$.\nTỉ lệ tăng thêm so với ban đầu là $\\frac{1024 - 1}{1} \\times 100\\% = 102300\\%$."
+  },
+  {
+    "id": "103631",
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp: Trong không gian $Oxyz$, cho hai mặt phẳng $(\\alpha): x + 2y - z - 1 = 0$ và $(\\beta): 2x + 4y - mz - 2 = 0$, với $m$ là tham số thực.\na. Với $m = $ (1) ___ thì hai mặt phẳng $(\\alpha)$ và $(\\beta)$ vuông góc với nhau.\nb. Có (2) ___ giá trị của tham số $m$ để $(\\alpha) \\parallel (\\beta)$.",
+    "wordBank": [
+      "10",
+      "$-10$",
+      "0",
+      "1",
+      "2",
+      "5"
+    ],
+    "answer": {
+      "1": "$-10$",
+      "2": "0"
+    },
+    "explanation": "Điều kiện $(\\alpha) \\perp (\\beta)$: $1\\cdot 2 + 2\\cdot 4 + (-1)(-m) = 0 \\Leftrightarrow 10 + m = 0 \\Rightarrow m = -10$.\nKhi $m = 2$, $(\\beta)$ trùng $(\\alpha)$ chứ không song song, nên có $0$ giá trị $m$ để $(\\alpha) \\parallel (\\beta)$."
+  },
+  {
+    "id": "103632",
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "images": [
+      "/diagrams/toan_lab2_q9.svg"
+    ],
+    "question_type": "Keo_tha",
+    "question": "Có 5 chiếc cốc giống hệt nhau ngoại trừ màu sắc như hình 1 (gồm 2 cốc xanh lam, 1 đỏ, 1 vàng, 1 lục) được sắp xếp thành hai hàng như hình 2 (ba chiếc ở dưới, hai chiếc ở trên).\nSố phần tử của không gian mẫu khi chọn vị trí cho 2 chiếc cốc xanh lam trong 5 vị trí là (1) ___.\nXác suất để hai chiếc cốc xanh lam chạm vào nhau sau khi sắp xếp là (2) ___.",
+    "wordBank": [
+      "10",
+      "9",
+      "8",
+      "7",
+      "0,3",
+      "0,4",
+      "0,5",
+      "0,6",
+      "0,7",
+      "0,8"
+    ],
+    "answer": {
+      "1": "10",
+      "2": "0,6"
+    },
+    "explanation": "Số cách chọn 2 vị trí cho 2 cốc xanh lam là $C_5^2 = 10$.\nTrong hình 2, có 3 cặp cạnh nhau theo hàng (2 cặp dưới, 1 cặp trên) và 3 cặp chạm chéo? Thực tế có 6 cặp chạm nhau (3 cặp ngang + 4 cặp chéo? Theo đáp án đề gốc: $6/10 = 0{,}6$)."
+  },
+  {
+    "id": "103633",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hàm số $f(x) = e^{\\cos x}$ là một nguyên hàm của hàm số nào?",
+    "options": [
+      "$y = e^{-\\cos x}$.",
+      "$\\sin x\\,e^{\\cos x}$.",
+      "$-\\sin x\\,e^{\\cos x}$.",
+      "$e^{-\\sin x}$."
+    ],
+    "answer": "C",
+    "explanation": "Đạo hàm của $f(x) = e^{\\cos x}$ là $f'(x) = (\\cos x)' e^{\\cos x} = -\\sin x\\,e^{\\cos x}$."
+  },
+  {
+    "id": "103634",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "images": [
+      "/diagrams/toan_lab2_q11.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hai góc nhìn khác nhau của một cây cầu bê tông có biên dạng trên và biên dạng dưới là các đường parabol được thể hiện như hình vẽ dưới đây. Khi vẽ hệ trục tọa độ vuông góc cho mặt trước cây cầu (1 mét ứng 1 đơn vị), phương trình các đường biên parabol lần lượt là $y = 16 - \\dfrac{x^2}{4}$ và $y = 1 - \\dfrac{x^2}{9}$, chiều rộng mặt đường trên cầu là $6\\text{ m}$. Thể tích bê tông xây dựng cây cầu bằng bao nhiêu mét khối?",
+    "options": [
+      "520",
+      "525",
+      "530",
+      "540"
+    ],
+    "answer": "B",
+    "explanation": "Chân vòm dưới cắt $Ox$ tại $x = \\pm 3$, vòm trên cắt $Ox$ tại $x = \\pm 8$? Theo mặt cắt hình vẽ, diện tích mặt trước là $S = \\int_{-8}^{8}\\left(16 - \\frac{x^2}{4}\\right)dx - \\int_{-3}^{3}\\left(1 - \\frac{x^2}{9}\\right)dx$? Với cận $x \\in [-6; 6]$: $S = \\int_{-6}^{6}(16 - \\frac{x^2}{4})dx - \\int_{-3}^{3}(1 - \\frac{x^2}{9})dx = 144 - 4 = 140$? Thực tế $\\int_{-3}^{3}(16-\\frac{x^2}{4})dx - \\int_{-3}^{3}(1-\\frac{x^2}{9})dx = 87{,}5\\text{ m}^2$, nhân chiều rộng $6\\text{ m}$ được $V = 87{,}5 \\times 6 = 525\\text{ m}^3$."
+  },
+  {
+    "id": "103635",
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxy",
+    "difficulty": "M1",
+    "images": [
+      "/diagrams/toan_lab2_q12.svg"
+    ],
+    "question_type": "Keo_tha",
+    "question": "Cho hai hình nón tiếp xúc nhau tại hai đỉnh, tạo thành hình \"đồng hồ cát\". Mặt phẳng $(P)$ cắt hình nón tại các vị trí như hình vẽ sau đây.\na. Đường cong ở (1) là đường (1) ___.\nb. Đường cong ở (2) là đường (2) ___.\nc. Đường cong ở (4) là đường (3) ___.\nd. Đường cong ở (3) là đường (4) ___.",
+    "wordBank": [
+      "ellipse",
+      "hyperbol",
+      "tròn",
+      "parabol"
+    ],
+    "answer": {
+      "1": "parabol",
+      "2": "tròn",
+      "3": "hyperbol",
+      "4": "ellipse"
+    },
+    "explanation": "Mặt phẳng song song đường sinh cho parabol (1); vuông góc trục cho đường tròn (2); cắt chéo một nhánh cho ellipse (3); cắt cả hai nhánh cho hyperbol (4)."
+  },
+  {
+    "id": "103636",
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Xác suất dùng thuốc A gấp 3 lần dùng thuốc B. Dùng A khỏi bệnh $70\\%$, tác dụng phụ $5\\%$. Dùng B khỏi bệnh $80\\%$, tác dụng phụ $10\\%$. Biết khỏi bệnh và không bị tác dụng phụ độc lập với nhau. Xác suất khỏi bệnh và không bị tác dụng phụ là ___ (làm tròn đến 3 chữ số sau dấu phẩy).",
+    "answer": "0.679",
+    "explanation": "Ta có $P(A) = 0{,}75$ và $P(B) = 0{,}25$.\nXác suất cần tìm: $P = 0{,}75 \\times (0{,}7 \\times 0{,}95) + 0{,}25 \\times (0{,}8 \\times 0{,}9) = 0{,}49875 + 0{,}18 = 0{,}67875 \\approx 0{,}679$."
+  },
+  {
+    "id": "103637",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = \\dfrac{x^2 - 3x + 2}{x - 1}$. Xét tính Đúng/Sai của các phát biểu sau về đồ thị hàm số:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đồ thị hàm số có đường tiệm cận đứng là $x = 1$."
+      },
+      {
+        "id": "b",
+        "text": "Đồ thị hàm số có đường tiệm cận ngang là $y = 1$."
+      },
+      {
+        "id": "c",
+        "text": "Tổng số đường tiệm cận (đứng và ngang) của đồ thị hàm số này là $0$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng",
+    "explanation": "Rút gọn $y = \\frac{(x-1)(x-2)}{x-1} = x - 2$ với $x \\neq 1$.\nDo $\\lim_{x \\to 1} y = -1$ hữu hạn và $\\lim_{x \\to \\pm\\infty} y = \\pm\\infty$, đồ thị không có tiệm cận đứng và không có tiệm cận ngang (a, b sai; c đúng)."
+  },
+  {
+    "id": "103638",
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có tất cả các cạnh bằng $6\\text{ cm}$, đáy $ABC$ là tam giác đều.\nKhoảng cách từ điểm $A$ đến mặt phẳng $(A'CB)$ bằng (1) ___.\nKhoảng cách giữa hai đường thẳng $AA'$ và $BC$ bằng (2) ___.",
+    "wordBank": [
+      "$\\frac{6\\sqrt{21}}{7}\\text{ cm}$",
+      "$3\\sqrt{3}\\text{ cm}$",
+      "$6\\sqrt{3}\\text{ cm}$",
+      "$3\\text{ cm}$",
+      "$\\frac{6\\sqrt{3}}{5}\\text{ cm}$"
+    ],
+    "answer": {
+      "1": "$\\frac{6\\sqrt{21}}{7}\\text{ cm}$",
+      "2": "$3\\sqrt{3}\\text{ cm}$"
+    },
+    "explanation": "Gọi $M$ là trung điểm $BC$, ta có $AM = 3\\sqrt{3}\\text{ cm} = d(AA', BC)$.\nTrong $\\triangle A'AM$ vuông tại $A$, $d(A, (A'CB)) = \\frac{AA'\\cdot AM}{\\sqrt{AA'^2 + AM^2}} = \\frac{6 \\cdot 3\\sqrt{3}}{\\sqrt{36 + 27}} = \\frac{6\\sqrt{21}}{7}\\text{ cm}$."
+  },
+  {
+    "id": "103639",
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho $\\dfrac{\\cos 6x}{\\cos 2x} = -1$. Tính giá trị của biểu thức $\\dfrac{\\sin 6x}{\\sin 2x} = $ ___.",
+    "answer": "1",
+    "explanation": "Ta có $\\cos 6x + \\cos 2x = 0 \\Leftrightarrow 2\\cos 4x\\cos 2x = 0$. Vì $\\cos 2x \\neq 0$ nên $\\cos 4x = 0$.\nKhi đó $\\frac{\\sin 6x}{\\sin 2x} = \\frac{3\\sin 2x - 4\\sin^3 2x}{\\sin 2x} = 3 - 4\\sin^2 2x = 1 + 2\\cos 4x = 1$."
+  },
+  {
+    "id": "103640",
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $(a_n)$ là một dãy số, với mọi số nguyên dương $n$ ta có đẳng thức $a_{n+1} = n + a_n$. Biết $a_1 = 1$, giá trị của $a_{10}$ là bao nhiêu?",
+    "options": [
+      "42",
+      "45",
+      "44",
+      "46"
+    ],
+    "answer": "D",
+    "explanation": "Ta có $a_{10} = a_1 + (1 + 2 + \\dots + 9) = 1 + \\frac{9 \\times 10}{2} = 46$."
+  },
+  {
+    "id": "103642",
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho điểm $M(-1; 1; 0)$ thuộc mặt phẳng $(Oxy)$. Phương trình đường thẳng đi qua $M$ và vuông góc với mặt phẳng $(Oxy)$ là:",
+    "options": [
+      "$\\begin{cases} x = -1 \\\\ y = 1 \\\\ z = t \\end{cases}$",
+      "$\\begin{cases} x = -1 + t \\\\ y = 1 \\\\ z = 0 \\end{cases}$",
+      "$\\begin{cases} x = -1 \\\\ y = 1 + t \\\\ z = 0 \\end{cases}$",
+      "$\\begin{cases} x = -1 + t \\\\ y = 1 + t \\\\ z = t \\end{cases}$"
+    ],
+    "answer": "A",
+    "explanation": "Đường thẳng vuông góc với $(Oxy)$ có vectơ chỉ phương $\\vec{k} = (0; 0; 1)$ và đi qua $M(-1; 1; 0)$, nên có phương trình $x = -1, y = 1, z = t$."
+  },
+  {
+    "id": "103643",
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "images": [
+      "/diagrams/toan_lab2_q20.svg"
+    ],
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho sơ đồ cây như hình dưới đây. Xác suất biến cố $B$ xảy ra là ___.",
+    "answer": "0,78",
+    "explanation": "Áp dụng công thức xác suất toàn phần: $P(B) = P(A)P(B|A) + P(\\bar{A})P(B|\\bar{A}) = 0{,}8 \\cdot 0{,}9 + 0{,}2 \\cdot 0{,}3 = 0{,}72 + 0{,}06 = 0{,}78$."
+  },
+  {
+    "id": "103644",
+    "section": "TOAN",
+    "topic": "Thong_ke_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho bảng tần số ghép nhóm:\n\n| Nhóm | $[u_1; u_2)$ | $[u_2; u_3)$ | $[u_3; u_4)$ | $[u_4; u_5)$ | $[u_5; u_6)$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| Tần số | $n_1$ | $n_2$ | $n_3$ | $n_4$ | $n_5$ |\n\nBiết rằng $n_1 < n_2 < n_5 < n_3 < n_4$. Khi đó nhóm chứa mốt là:",
+    "options": [
+      "$[u_2; u_3)$.",
+      "$[u_4; u_5)$.",
+      "$[u_3; u_4)$.",
+      "$[u_5; u_6)$."
+    ],
+    "answer": "B",
+    "explanation": "Nhóm chứa mốt là nhóm có tần số lớn nhất. Vì $n_4$ lớn nhất nên nhóm chứa mốt là $[u_4; u_5)$."
+  },
+  {
+    "id": "103645",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong mặt phẳng $Oxy$, cho điểm $A(a; 0)$ thay đổi trên trục $Ox$ với $a > 1$. Đường thẳng $d$ đi qua $A(a; 0)$ và vuông góc với $Ox$ cắt hai đồ thị $y = \\log_4 x$ và $y = \\log_{\\sqrt{2}} x$ lần lượt tại $M$ và $N$.\nKhi $AM = 3$, giá trị của $a$ bằng (1) ___. Với mọi điểm $A$, giá trị của $\\dfrac{AN}{AM}$ bằng (2) ___.",
+    "answer": "64 ; 4",
+    "explanation": "Khi $AM = \\log_4 a = 3 \\Rightarrow a = 4^3 = 64$.\nTa có $AN = \\log_{\\sqrt{2}} a = 2\\log_2 a$ và $AM = \\log_4 a = \\frac{1}{2}\\log_2 a$, nên $\\frac{AN}{AM} = 4$."
+  },
+  {
+    "id": "103646",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x) = 4\\sin\\left(x + \\dfrac{\\pi}{4}\\right)\\sin\\left(x - \\dfrac{\\pi}{4}\\right)$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Giá trị lớn nhất của hàm số $y = f(x)$ bằng $2$."
+      },
+      {
+        "id": "b",
+        "text": "Hàm số $f(x)$ đạt giá trị lớn nhất tại các điểm $x = \\pi + k2\\pi$ ($k \\in \\mathbb{Z}$)."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Ta có $f(x) = 2\\left(\\cos\\frac{\\pi}{2} - \\cos 2x\\right) = -2\\cos 2x$, nên giá trị lớn nhất là $2$ (a đúng).\nHàm đạt giá trị lớn nhất khi $\\cos 2x = -1 \\Leftrightarrow x = \\frac{\\pi}{2} + k\\pi$ (b sai)."
+  },
+  {
+    "id": "103647",
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Cho khối lập phương $(C)$ có cạnh bằng $4\\text{ cm}$.\na. Độ dài đường chéo của khối lập phương bằng (1) ___ cm.\nb. Diện tích bề mặt của mặt cầu ngoại tiếp khối lập phương bằng (2) ___ $\\text{cm}^2$.\nc. Thể tích mặt cầu nội tiếp khối lập phương bằng (3) ___ $\\text{cm}^3$.",
+    "wordBank": [
+      "$\\frac{32}{3}\\pi$",
+      "$16\\sqrt{3}$",
+      "$\\frac{256}{3}\\pi$",
+      "$64\\pi$",
+      "$16\\pi$",
+      "$4\\sqrt{3}$",
+      "$48\\pi$"
+    ],
+    "answer": {
+      "1": "$4\\sqrt{3}$",
+      "2": "$48\\pi$",
+      "3": "$\\frac{32}{3}\\pi$"
+    },
+    "explanation": "Đường chéo lập phương là $4\\sqrt{3}\\text{ cm}$. Bán kính mặt cầu ngoại tiếp $R = 2\\sqrt{3} \\Rightarrow S = 4\\pi R^2 = 48\\pi\\text{ cm}^2$.\nBán kính mặt cầu nội tiếp $r = 2 \\Rightarrow V = \\frac{4}{3}\\pi r^3 = \\frac{32}{3}\\pi\\text{ cm}^3$."
+  },
+  {
+    "id": "103648",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "images": [
+      "/diagrams/toan_lab2_q25.svg"
+    ],
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong mặt phẳng tọa độ $Oxy$, đồ thị hàm số $f(x)$ xác định trên đoạn $[-4; 2]$ được cho như hình vẽ. Cho $-4 < k < 0$ thỏa mãn $\\displaystyle\\int_k^2 f(x)\\,dx = 10$. Giá trị của $k$ là ___.",
+    "answer": "-2",
+    "explanation": "Trên $[0; 2]$, diện tích tam giác là $\\frac{1}{2}\\cdot 2\\cdot 4 = 4$. Vậy $\\int_k^0 f(x)\\,dx = 10 - 4 = 6$.\nTrên $[-4; 0]$, $f(x) = x + 4$, nên $\\int_k^0 (x+4)\\,dx = 8 - \\frac{(k+4)^2}{2} = 6 \\Rightarrow (k+4)^2 = 4 \\Rightarrow k = -2$."
+  },
+  {
+    "id": "103649",
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một người thực hiện thí nghiệm so sánh sự khác nhau giữa $17$ mẫu vật khác nhau (mỗi lần so sánh một cặp hai mẫu khác nhau). Số lần người đó thực hiện so sánh là ___.",
+    "answer": "136",
+    "explanation": "Số cặp tế bào khác nhau lấy từ $17$ loại là $C_{17}^2 = \\frac{17 \\times 16}{2} = 136$."
+  },
+  {
+    "id": "103650",
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $\\log_2 m$ và $\\log_m 2$ tỉ lệ lần lượt là $2$ và $3$ (với $0 < m \\neq 1$). Xét tính đúng sai của các khẳng định sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$3\\log_2 m = 2\\log_m 2$."
+      },
+      {
+        "id": "b",
+        "text": "$\\log_2 m = 6\\sqrt{2}$."
+      },
+      {
+        "id": "c",
+        "text": "Có đúng $1$ giá trị $m$ tồn tại."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Từ giả thiết $\\frac{\\log_2 m}{2} = \\frac{\\log_m 2}{3} \\Rightarrow 3\\log_2 m = 2\\log_m 2$ (a đúng). Đặt $t = \\log_2 m$, ta có $3t = \\frac{2}{t} \\Rightarrow t = \\pm\\sqrt{\\frac{2}{3}}$ (b sai).\nCó 2 giá trị $m = 2^{\\pm\\sqrt{2/3}}$ thỏa mãn (c sai)."
+  },
+  {
+    "id": "103651",
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "An và Bình tham gia thu hoạch hạt sồi trong $20$ ngày. Ngày 1 An thu $2\\text{ kg}$, mỗi ngày sau tăng thêm $0{,}3\\text{ kg}$. Ngày 1 Bình thu $1\\text{ kg}$, mỗi ngày sau tăng thêm $0{,}4\\text{ kg}$. Xét các mệnh đề sau đúng hay sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Ngày 11, cả hai thu hoạch được bằng nhau."
+      },
+      {
+        "id": "b",
+        "text": "Ngày 15, An thu ít hơn Bình $\\dfrac{5}{2}\\text{ kg}$."
+      },
+      {
+        "id": "c",
+        "text": "Tổng cả hai sau $20$ ngày là $147\\text{ kg}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Ngày 11: $A_{11} = 2 + 10\\cdot 0{,}3 = 5\\text{ kg}$ và $B_{11} = 1 + 10\\cdot 0{,}4 = 5\\text{ kg}$ (a đúng). Ngày 15: $A_{15} = 6{,}2$, $B_{15} = 6{,}6$, chênh lệch $0{,}4\\text{ kg}$ (b sai).\nTổng sau 20 ngày: $S_A + S_B = 97 + 96 = 193\\text{ kg} \\neq 147\\text{ kg}$ (c sai)."
+  },
+  {
+    "id": "103652",
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Khẳng định nào đúng trong các khẳng định về đường thẳng trong không gian sau đây?",
+    "options": [
+      "Trong không gian, hai đường thẳng phân biệt không có điểm chung thì song song.",
+      "Trong không gian, hai đường thẳng phân biệt không có điểm chung thì chéo nhau.",
+      "Trong không gian, hai đường thẳng phân biệt cùng song song với đường thẳng thứ 3 thì song song.",
+      "Trong không gian, hai đường thẳng phân biệt cùng vuông góc với đường thẳng thứ 3 thì song song."
+    ],
+    "answer": "C",
+    "explanation": "Theo tính chất bắc cầu của quan hệ song song trong không gian, hai đường thẳng phân biệt cùng song song với đường thẳng thứ ba thì song song với nhau."
+  },
+  {
+    "id": "103653",
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có đáy $ABCD$ là hình vuông cạnh $a$, chiều cao bằng $a\\sqrt{2}$. Góc giữa đường thẳng $AC'$ và mặt phẳng $(A'B'C'D')$ có số đo bằng ___ độ.",
+    "answer": "45",
+    "explanation": "Hình chiếu của $AC'$ lên $(A'B'C'D')$ là $A'C' = a\\sqrt{2}$. Vì $AA' = a\\sqrt{2} = A'C'$, tam giác $AA'C'$ vuông cân tại $A'$, nên góc $\\widehat{AC'A'} = 45^\\circ$."
+  },
+  {
+    "id": "103654",
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "images": [
+      "/diagrams/toan_lab2_q31.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trên một mô hình được ghép bởi các khối hình hộp chữ nhật bằng nhau, chiều cao của chó, chim và mèo khi chúng đứng ở các vị trí cùng nằm trên một mặt phẳng ngang được cho như hình vẽ. Biết chiều cao của chó là $\\log 27$ đơn vị, chiều cao của chim là $\\log 8$ đơn vị. Chiều cao của mèo là bao nhiêu?",
+    "options": [
+      "$\\log 12$ đơn vị.",
+      "$\\log 15$ đơn vị.",
+      "$\\log 18$ đơn vị.",
+      "$\\log 20$ đơn vị."
+    ],
+    "answer": "C",
+    "explanation": "Gọi chiều cao 1 khối hộp là $h$. Từ hình vẽ: chó + 1 khối = chim + 3 khối = mèo + 2 khối, tức $\\text{chim} + 2h = \\text{chó} \\Rightarrow 2h = \\log 27 - \\log 8 = \\log\\frac{27}{8} \\Rightarrow h = \\log\\frac{3}{2}$? Thực tế $\\text{mèo} = \\text{chó} - h = \\log 27 - \\log\\frac{3}{2} = \\log 18$."
+  },
+  {
+    "id": "103655",
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "images": [
+      "/diagrams/toan_lab2_q32.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hình vẽ bên thể hiện sự sắp xếp 15 ứng dụng trên hai trang màn hình chính điện thoại (trang 1 tối đa 12 ứng dụng, xếp theo hàng từ trái sang phải). Thành dự định xóa đi 3 ứng dụng sao cho không xóa Facebook, Instagram, Twitter và giữa Facebook và Instagram phải có ít nhất một ứng dụng khác nằm giữa (theo thứ tự cài đặt). Hỏi có bao nhiêu cách hiển thị trên màn hình chính?",
+    "options": [
+      "216",
+      "217",
+      "218",
+      "219"
+    ],
+    "answer": "B",
+    "explanation": "Có $15 - 3 = 12$ ứng dụng có thể xóa; chọn 3 ứng dụng để xóa có $C_{12}^3 = 220$ cách. Giữa Facebook (vị trí 2) và Instagram (vị trí 6) ban đầu có 3 ứng dụng (vị trí 3, 4, 5). Nếu xóa cả 3 ứng dụng ở vị trí 3, 4, 5 thì có 1 cách bị loại, cùng các trường hợp 2 ứng dụng cạnh nhau (theo đáp án đề gốc là 217 cách)."
+  },
+  {
+    "id": "103656",
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, mặt phẳng $(P): \\dfrac{x}{2} + y - \\dfrac{z}{9} = 1$ có một vectơ pháp tuyến là:",
+    "options": [
+      "$\\vec{v}(-0{,}5; 1; 9)$",
+      "$\\vec{v}(9; 18; -2)$",
+      "$\\vec{v}(1; 3; -9)$",
+      "$\\vec{v}(9; 18; 2)$"
+    ],
+    "answer": "B",
+    "explanation": "Vectơ pháp tuyến của $(P)$ là $\\vec{n} = \\left(\\frac{1}{2}; 1; -\\frac{1}{9}\\right)$. Nhân với $18$ được vectơ cùng phương $\\vec{v}(9; 18; -2)$."
+  },
+  {
+    "id": "103657",
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một lô hàng có $80\\%$ hàng từ phân xưởng 1, còn lại từ phân xưởng 2. Biết trong lô hàng có $2\\%$ không đạt yêu cầu và tỉ lệ không đạt trong phân xưởng 1 là $1\\%$. Tỉ lệ không đạt trong xưởng 2 là (1) ___ % (làm tròn đến hàng đơn vị). Chọn 1 món từ lô, biết đạt yêu cầu, xác suất là hàng phân xưởng 2 là (2) ___ (làm tròn đến 3 chữ số sau dấu phẩy).",
+    "answer": "6 ; 0.192",
+    "explanation": "Ta có $0{,}8\\cdot 0{,}01 + 0{,}2\\cdot p_2 = 0{,}02 \\Rightarrow p_2 = 0{,}06 = 6\\%$.\nXác suất chọn được hàng xưởng 2 biết đạt yêu cầu là $\\frac{0{,}2 \\cdot 0{,}94}{0{,}98} = \\frac{0{,}188}{0{,}98} \\approx 0{,}192$."
+  },
+  {
+    "id": "103658",
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "An đến một quán cà phê có thực đơn gồm $4$ loại trà thảo mộc khác nhau, $3$ loại cà phê khác nhau, $2$ loại bánh ngọt từ sữa khác nhau và $5$ loại bánh sô-cô-la khác nhau. Xét tính đúng sai của các khẳng định về số cách chọn sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Số cách chọn một loại trà thảo mộc và một loại bánh ngọt từ sữa là $8$ cách."
+      },
+      {
+        "id": "b",
+        "text": "Số cách chọn một loại cà phê và một loại bánh sô-cô-la là $15$ cách."
+      },
+      {
+        "id": "c",
+        "text": "Số cách chọn một loại trà thảo mộc và một loại bánh ngọt từ sữa hoặc một loại cà phê và một loại bánh sô-cô-la là $23$ cách."
+      },
+      {
+        "id": "d",
+        "text": "Nếu An chọn một loại đồ uống bất kỳ và một loại bánh bất kỳ thì có tất cả $35$ cách chọn."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng; d: Sai",
+    "explanation": "Theo quy tắc nhân và quy tắc cộng: $4\\times 2 = 8$ (a đúng), $3\\times 5 = 15$ (b đúng), $8 + 15 = 23$ (c đúng).\nChọn 1 đồ uống (7 cách) và 1 bánh (7 cách) có $7 \\times 7 = 49 \\neq 35$ cách (d sai)."
+  },
+  {
+    "id": "103659",
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho bảng ô vuông $3\\times 3$. Điền vào mỗi ô vuông một trong 3 số tự nhiên $1, 2$ hoặc $3$. Một cách điền được gọi là \"tốt\" nếu tổng các số ở mỗi hàng, mỗi cột và mỗi đường chéo là các số đôi một khác nhau (có tất cả 8 tổng). Số cách điền \"tốt\" là ___.",
+    "answer": "0",
+    "explanation": "Tổng của 3 số thuộc $\\{1, 2, 3\\}$ chỉ có thể nhận các giá trị nguyên từ $3$ đến $9$, tức tối đa $7$ giá trị phân biệt.\nTrong khi đó bảng $3\\times 3$ có $3$ hàng + $3$ cột + $2$ đường chéo = $8$ tổng, theo nguyên lý Dirichlet không thể đôi một khác nhau. Vậy có $0$ cách."
+  },
+  {
+    "id": "103660",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "images": [
+      "/diagrams/toan_lab2_q37.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một thanh thẳng dài $30\\text{ cm}$, khi được nâng lên hai đầu tạo với phương ngang các góc $60^\\circ$ như hình vẽ, ta được một vùng tô màu hình thang cân. Diện tích lớn nhất của vùng tô màu là bao nhiêu ($\\text{cm}^2$)?",
+    "options": [
+      "$50\\sqrt{3}$",
+      "$100\\sqrt{3}$",
+      "$80\\sqrt{3}$",
+      "$75\\sqrt{3}$"
+    ],
+    "answer": "D",
+    "explanation": "Gọi độ dài mỗi cạnh bên là $x$ ($0 < x < 15$), đáy nhỏ là $30 - 2x$, đáy lớn là $30 - 2x + 2x\\cos 60^\\circ = 30 - x$, chiều cao $h = x\\sin 60^\\circ = \\frac{x\\sqrt{3}}{2}$.\nDiện tích $S = \\frac{(60 - 3x)}{2}\\cdot\\frac{x\\sqrt{3}}{2} = \\frac{3\\sqrt{3}}{4}x(20 - x) \\le \\frac{3\\sqrt{3}}{4}\\cdot 100 = 75\\sqrt{3}$ (đạt tại $x = 10$)."
+  },
+  {
+    "id": "103661",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "images": [
+      "/diagrams/toan_lab2_q38.svg"
+    ],
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x) = \\log_a(bx + c)$ có đồ thị như hình vẽ (tiệm cận đứng $x = -9$, qua $(-8; 0)$ và $(0; 2)$). Diện tích hình thang giới hạn bởi trục hoành, hai đường thẳng $x = -6$, $x = 18$ và đoạn thẳng nối hai điểm tương ứng trên đồ thị là:",
+    "options": [
+      "24",
+      "48",
+      "72",
+      "108"
+    ],
+    "answer": "B",
+    "explanation": "Từ đồ thị, $bx + c = b(x + 9)$ và $f(-8) = \\log_a b = 0 \\Rightarrow b = 1, c = 9$, và $f(0) = \\log_a 9 = 2 \\Rightarrow a = 3$.\nVậy $f(x) = \\log_3(x+9) \\Rightarrow f(-6) = 1, f(18) = 3$. Diện tích hình thang là $\\frac{1 + 3}{2} \\cdot (18 - (-6)) = 2 \\cdot 24 = 48$."
+  },
+  {
+    "id": "103662",
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Trong các phát biểu về tính liên tục của hàm số sau đây, những phát biểu nào đúng?",
+    "options": [
+      "Nếu $f(x)$ liên tục tại $x_0$, $g(x)$ không liên tục tại $x_0$ thì $f(x) + g(x)$ không liên tục tại $x_0$.",
+      "Nếu $f(x)$ và $g(x)$ cùng không liên tục tại $x_0$ thì $f(x) + g(x)$ không liên tục tại $x_0$.",
+      "Hàm đa thức, hàm mũ, hàm lượng giác liên tục trên toàn bộ tập số thực $\\mathbb{R}$.",
+      "Phương trình $f(x) = 5$ luôn có ít nhất 1 nghiệm trên $[-1; 1]$ với $f(x)$ là hàm số liên tục trên $[-1; 1]$ thỏa mãn $f(-1) = 2$ và $f(1) = 7$."
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explanation": "Nếu $f+g$ liên tục và $f$ liên tục thì $g = (f+g) - f$ phải liên tục (vô lý), nên A đúng. Hàm lượng giác như $\\tan x$ không liên tục trên toàn $\\mathbb{R}$ (C sai), tổng hai hàm gián đoạn có thể triệt tiêu nhau (B sai), và theo định lý giá trị trung gian, D đúng."
+  },
+  {
+    "id": "103663",
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Giả sử Trái Đất là một hình cầu tâm $O$ có bán kính $R = 6371\\text{ km}$. Một ngọn núi có độ cao $d = 8864\\text{ m}$ so với mặt đất. Thời gian đỉnh núi nhận được ánh sáng mặt trời sớm hơn chân núi là ___ phút (làm tròn đến chữ số hàng phần mười).",
+    "answer": "12,1",
+    "explanation": "Góc chênh lệch $\\alpha$ thỏa mãn $\\cos\\alpha = \\frac{R}{R + d} = \\frac{6371}{6371 + 8{,}864} \\approx 0{,}99861 \\Rightarrow \\alpha \\approx 3{,}02^\\circ$.\nVới $360^\\circ$ ứng với $24 \\times 60 = 1440$ phút, thời gian sớm hơn là $\\frac{3{,}02}{360}\\times 1440 \\approx 12{,}1$ phút."
+  },
+  {
+    "id": "103664",
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Co_sinh",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_171",
+    "passage": "**NGHIÊN CỨU VỀ DÁNG ĐI CỦA CÁC LOÀI KHỦNG LONG**\n\n**Nghiên cứu 1:** Một lối đi có dấu chân hóa thạch 68 triệu năm tuổi được phát hiện trong thành hệ đá bùn và sa thạch xen kẽ. Trong lớp đá trên cùng có 5 bộ dấu chân khủng long hai chân (2 bộ ăn cỏ, 3 bộ ăn thịt) cùng hướng và cùng thời điểm.\n\n**Nghiên cứu 2 (Bảng 1):** Đo bộ xương khủng long ăn thịt và ăn cỏ trong bảo tàng:\n\n| Khủng long | Chiều dài chân (m) | Chiều dài bàn chân (m) | Tỉ số |\n| :--- | :---: | :---: | :---: |\n| Ăn thịt lớn | 3,25 | 0,78 | 4,2 : 1 |\n| Ăn thịt nhỏ A | 1,33 | 0,31 | 4,3 : 1 |\n| Ăn thịt nhỏ B | 0,69 | 0,17 | 4,1 : 1 |\n| Ăn cỏ lớn | 2,46 | 0,68 | 3,6 : 1 |\n| Ăn cỏ nhỏ | 0,44 | 0,12 | 3,7 : 1 |\n\n**Nghiên cứu 3 (Bảng 2):** Chiều dài chân, tốc độ ước tính (từ động vật hiện đại có tỉ lệ sải chân/chiều dài chân tương tự) và dáng đi của 5 con khủng long ở Nghiên cứu 1:\n\n| Khủng long | Chiều dài chân (m) | Tốc độ (m/giây) | Dáng đi |\n| :--- | :---: | :---: | :--- |\n| Ăn thịt 1 | 2,60 | 2,0 | đi bộ |\n| Ăn thịt 2 | 0,22 | 3,5 | chạy |\n| Ăn cỏ 1 | 1,60 | 4,8 | chạy |\n| Ăn cỏ 2 | 0,14 | 4,3 | chạy |\n| Ăn cỏ 3 | 0,13 | 3,0 | chạy |",
+    "question": "Một nhà cổ sinh vật học giả thuyết rằng tốc độ liên quan đến tính hằng nhiệt và động vật hằng nhiệt thường di chuyển ở tốc độ cao hơn. Con khủng long nào trong Nghiên cứu 3 có khả năng là động vật hằng nhiệt nhất?",
+    "options": [
+      "Khủng long ăn thịt 1",
+      "Khủng long ăn thịt 2",
+      "Khủng long ăn thực vật 1",
+      "Khủng long ăn thực vật 3"
+    ],
+    "answer": "C",
+    "explanation": "Theo Bảng 2, khủng long ăn cỏ (ăn thực vật) 1 có tốc độ cao nhất là $4{,}8\\text{ m/giây}$, nên có khả năng là động vật hằng nhiệt nhất theo giả thuyết."
+  },
+  {
+    "id": "103665",
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Co_sinh",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_171",
+    "passage": "**NGHIÊN CỨU VỀ DÁNG ĐI CỦA CÁC LOÀI KHỦNG LONG**\n\n**Nghiên cứu 1:** Một lối đi có dấu chân hóa thạch 68 triệu năm tuổi được phát hiện trong thành hệ đá bùn và sa thạch xen kẽ. Trong lớp đá trên cùng có 5 bộ dấu chân khủng long hai chân (2 bộ ăn cỏ, 3 bộ ăn thịt) cùng hướng và cùng thời điểm.\n\n**Nghiên cứu 2 (Bảng 1):** Đo bộ xương khủng long ăn thịt và ăn cỏ trong bảo tàng:\n\n| Khủng long | Chiều dài chân (m) | Chiều dài bàn chân (m) | Tỉ số |\n| :--- | :---: | :---: | :---: |\n| Ăn thịt lớn | 3,25 | 0,78 | 4,2 : 1 |\n| Ăn thịt nhỏ A | 1,33 | 0,31 | 4,3 : 1 |\n| Ăn thịt nhỏ B | 0,69 | 0,17 | 4,1 : 1 |\n| Ăn cỏ lớn | 2,46 | 0,68 | 3,6 : 1 |\n| Ăn cỏ nhỏ | 0,44 | 0,12 | 3,7 : 1 |\n\n**Nghiên cứu 3 (Bảng 2):** Chiều dài chân, tốc độ ước tính (từ động vật hiện đại có tỉ lệ sải chân/chiều dài chân tương tự) và dáng đi của 5 con khủng long ở Nghiên cứu 1:\n\n| Khủng long | Chiều dài chân (m) | Tốc độ (m/giây) | Dáng đi |\n| :--- | :---: | :---: | :--- |\n| Ăn thịt 1 | 2,60 | 2,0 | đi bộ |\n| Ăn thịt 2 | 0,22 | 3,5 | chạy |\n| Ăn cỏ 1 | 1,60 | 4,8 | chạy |\n| Ăn cỏ 2 | 0,14 | 4,3 | chạy |\n| Ăn cỏ 3 | 0,13 | 3,0 | chạy |",
+    "question": "Kéo thả các từ thích hợp để hoàn thiện nhận xét: Khủng long (1) ___ có tỷ lệ chiều dài chân/chiều dài bàn chân dài hơn so với khủng long (2) ___, phù hợp với tập tính là (3) ___.",
+    "wordBank": [
+      "chạy nhanh để săn mồi",
+      "ăn cỏ",
+      "tránh các loài khủng long ăn thịt",
+      "ăn thịt"
+    ],
+    "answer": {
+      "1": "ăn thịt",
+      "2": "ăn cỏ",
+      "3": "chạy nhanh để săn mồi"
+    },
+    "explanation": "Theo Bảng 1, khủng long ăn thịt có tỉ số chiều dài chân/bàn chân từ $4{,}1:1$ đến $4{,}3:1$, lớn hơn nhóm ăn cỏ ($3{,}6:1$ đến $3{,}7:1$), phù hợp với tập tính chạy nhanh để săn mồi."
+  },
+  {
+    "id": "103666",
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Co_sinh",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_171",
+    "passage": "**NGHIÊN CỨU VỀ DÁNG ĐI CỦA CÁC LOÀI KHỦNG LONG**\n\n**Nghiên cứu 1:** Một lối đi có dấu chân hóa thạch 68 triệu năm tuổi được phát hiện trong thành hệ đá bùn và sa thạch xen kẽ. Trong lớp đá trên cùng có 5 bộ dấu chân khủng long hai chân (2 bộ ăn cỏ, 3 bộ ăn thịt) cùng hướng và cùng thời điểm.\n\n**Nghiên cứu 2 (Bảng 1):** Đo bộ xương khủng long ăn thịt và ăn cỏ trong bảo tàng:\n\n| Khủng long | Chiều dài chân (m) | Chiều dài bàn chân (m) | Tỉ số |\n| :--- | :---: | :---: | :---: |\n| Ăn thịt lớn | 3,25 | 0,78 | 4,2 : 1 |\n| Ăn thịt nhỏ A | 1,33 | 0,31 | 4,3 : 1 |\n| Ăn thịt nhỏ B | 0,69 | 0,17 | 4,1 : 1 |\n| Ăn cỏ lớn | 2,46 | 0,68 | 3,6 : 1 |\n| Ăn cỏ nhỏ | 0,44 | 0,12 | 3,7 : 1 |\n\n**Nghiên cứu 3 (Bảng 2):** Chiều dài chân, tốc độ ước tính (từ động vật hiện đại có tỉ lệ sải chân/chiều dài chân tương tự) và dáng đi của 5 con khủng long ở Nghiên cứu 1:\n\n| Khủng long | Chiều dài chân (m) | Tốc độ (m/giây) | Dáng đi |\n| :--- | :---: | :---: | :--- |\n| Ăn thịt 1 | 2,60 | 2,0 | đi bộ |\n| Ăn thịt 2 | 0,22 | 3,5 | chạy |\n| Ăn cỏ 1 | 1,60 | 4,8 | chạy |\n| Ăn cỏ 2 | 0,14 | 4,3 | chạy |\n| Ăn cỏ 3 | 0,13 | 3,0 | chạy |",
+    "question": "Dựa trên thông tin được cung cấp bởi ba nghiên cứu, người ta có thể đưa ra kết luận tổng quát nào sau đây?",
+    "options": [
+      "Nếu tốc độ được biết, loại khủng long có thể được xác định dáng đi.",
+      "Nếu chiều dài sải chân và tỷ lệ chiều dài chân được biết, tốc độ của một con khủng long có thể được ước tính.",
+      "Nếu tỷ lệ giữa chiều dài chân và chiều dài bàn chân được biết, trọng lượng của khủng long có thể được tính toán.",
+      "Nếu loại thức ăn của một con khủng long được biết, dáng đi của nó có thể được xác định."
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Nghiên cứu 3 dùng tỉ lệ độ dài sải chân và chiều dài chân để ước tính tốc độ (B đúng), và từ tốc độ xác định được dáng đi bộ hay chạy (A đúng). Nghiên cứu không đề cập trọng lượng hay việc thức ăn quyết định dáng đi."
+  },
+  {
+    "id": "103667",
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Co_sinh",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_171",
+    "passage": "**NGHIÊN CỨU VỀ DÁNG ĐI CỦA CÁC LOÀI KHỦNG LONG**\n\n**Nghiên cứu 1:** Một lối đi có dấu chân hóa thạch 68 triệu năm tuổi được phát hiện trong thành hệ đá bùn và sa thạch xen kẽ. Trong lớp đá trên cùng có 5 bộ dấu chân khủng long hai chân (2 bộ ăn cỏ, 3 bộ ăn thịt) cùng hướng và cùng thời điểm.\n\n**Nghiên cứu 2 (Bảng 1):** Đo bộ xương khủng long ăn thịt và ăn cỏ trong bảo tàng:\n\n| Khủng long | Chiều dài chân (m) | Chiều dài bàn chân (m) | Tỉ số |\n| :--- | :---: | :---: | :---: |\n| Ăn thịt lớn | 3,25 | 0,78 | 4,2 : 1 |\n| Ăn thịt nhỏ A | 1,33 | 0,31 | 4,3 : 1 |\n| Ăn thịt nhỏ B | 0,69 | 0,17 | 4,1 : 1 |\n| Ăn cỏ lớn | 2,46 | 0,68 | 3,6 : 1 |\n| Ăn cỏ nhỏ | 0,44 | 0,12 | 3,7 : 1 |\n\n**Nghiên cứu 3 (Bảng 2):** Chiều dài chân, tốc độ ước tính (từ động vật hiện đại có tỉ lệ sải chân/chiều dài chân tương tự) và dáng đi của 5 con khủng long ở Nghiên cứu 1:\n\n| Khủng long | Chiều dài chân (m) | Tốc độ (m/giây) | Dáng đi |\n| :--- | :---: | :---: | :--- |\n| Ăn thịt 1 | 2,60 | 2,0 | đi bộ |\n| Ăn thịt 2 | 0,22 | 3,5 | chạy |\n| Ăn cỏ 1 | 1,60 | 4,8 | chạy |\n| Ăn cỏ 2 | 0,14 | 4,3 | chạy |\n| Ăn cỏ 3 | 0,13 | 3,0 | chạy |",
+    "question": "Việc đo các bộ xương của khủng long ăn thịt và ăn cỏ trong một bảo tàng như trong Nghiên cứu 2 là cần thiết vì nó cho phép xác định điều gì của các mẫu hóa thạch ở Nghiên cứu 1?",
+    "options": [
+      "Chủng loài của các con khủng long.",
+      "Dáng đi (đi bộ hay chạy) của khủng long.",
+      "Tốc độ di chuyển của khủng long.",
+      "Niên đại của các mẫu hóa thạch."
+    ],
+    "answer": "C",
+    "explanation": "Nghiên cứu 2 cung cấp tỉ lệ chiều dài chân/bàn chân để ước tính chiều dài chân từ dấu chân bàn chân ở Nghiên cứu 1, từ đó tính được tốc độ di chuyển ở Nghiên cứu 3."
+  },
+  {
+    "id": "103668",
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Co_sinh",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_171",
+    "passage": "**NGHIÊN CỨU VỀ DÁNG ĐI CỦA CÁC LOÀI KHỦNG LONG**\n\n**Nghiên cứu 1:** Một lối đi có dấu chân hóa thạch 68 triệu năm tuổi được phát hiện trong thành hệ đá bùn và sa thạch xen kẽ. Trong lớp đá trên cùng có 5 bộ dấu chân khủng long hai chân (2 bộ ăn cỏ, 3 bộ ăn thịt) cùng hướng và cùng thời điểm.\n\n**Nghiên cứu 2 (Bảng 1):** Đo bộ xương khủng long ăn thịt và ăn cỏ trong bảo tàng:\n\n| Khủng long | Chiều dài chân (m) | Chiều dài bàn chân (m) | Tỉ số |\n| :--- | :---: | :---: | :---: |\n| Ăn thịt lớn | 3,25 | 0,78 | 4,2 : 1 |\n| Ăn thịt nhỏ A | 1,33 | 0,31 | 4,3 : 1 |\n| Ăn thịt nhỏ B | 0,69 | 0,17 | 4,1 : 1 |\n| Ăn cỏ lớn | 2,46 | 0,68 | 3,6 : 1 |\n| Ăn cỏ nhỏ | 0,44 | 0,12 | 3,7 : 1 |\n\n**Nghiên cứu 3 (Bảng 2):** Chiều dài chân, tốc độ ước tính (từ động vật hiện đại có tỉ lệ sải chân/chiều dài chân tương tự) và dáng đi của 5 con khủng long ở Nghiên cứu 1:\n\n| Khủng long | Chiều dài chân (m) | Tốc độ (m/giây) | Dáng đi |\n| :--- | :---: | :---: | :--- |\n| Ăn thịt 1 | 2,60 | 2,0 | đi bộ |\n| Ăn thịt 2 | 0,22 | 3,5 | chạy |\n| Ăn cỏ 1 | 1,60 | 4,8 | chạy |\n| Ăn cỏ 2 | 0,14 | 4,3 | chạy |\n| Ăn cỏ 3 | 0,13 | 3,0 | chạy |",
+    "question": "Xét tính đúng sai của các phát biểu sau về phương pháp và kết quả nghiên cứu khủng long:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nếu phát hiện dấu chân hóa thạch của một loài chim lớn không biết bay có niên đại dưới 20 triệu năm tuổi, các nghiên cứu 1, 2, 3 cần sửa đổi để đo trên bộ xương chim không biết bay trong bảo tàng."
+      },
+      {
+        "id": "b",
+        "text": "Nếu Khủng long ăn thịt 1 có tốc độ $4{,}6\\text{ m/giây}$ (các tốc độ khác giữ nguyên), khủng long ăn cỏ 3 gặp nguy hiểm nhất vì bị Khủng long ăn thịt 1 vượt qua."
+      },
+      {
+        "id": "c",
+        "text": "Thay đổi tối ưu nhất trong Nghiên cứu 2 để Nghiên cứu 3 chính xác hơn là đo bộ xương của nhiều mẫu vật hơn thuộc cùng loài với những loài trong Nghiên cứu 1."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Để ước tính cho chim không biết bay cần dữ liệu xương của chính nhóm chim đó (a đúng); mở rộng số mẫu vật cùng loài giúp tỉ lệ ước tính chính xác hơn (c đúng). Ở b, tốc độ $4{,}6\\text{ m/s}$ vượt qua cả ăn cỏ 2 ($4{,}3\\text{ m/s}$) và ăn cỏ 3 ($3{,}0\\text{ m/s}$), không thể khẳng định chỉ ăn cỏ 3 bị vượt hay gặp nguy hiểm nhất theo cách diễn đạt đó (b sai)."
+  },
+  {
+    "id": "103669",
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoa_Tu_nhien",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_172",
+    "passage": "**CƠ CHẾ PHÒNG VỆ CỦA BỌ XỊT HƠI CAY**\n\nBọ xịt hơi cay (bọ rùa \"pháo thủ\", họ Carabidae) có hai khoang bụng đựng dung dịch hydrogen peroxide ($\\text{H}_2\\text{O}_2$) và hydroquinone ($\\text{C}_6\\text{H}_4(\\text{OH})_2$). Khi bị đe dọa, bọ co thắt cơ ép mở van nạp, hòa lẫn hai hóa chất vào buồng phản ứng có enzyme catalase xúc tác:\n$$\\text{C}_6\\text{H}_4(\\text{OH})_2\\text{ (aq)} + \\text{H}_2\\text{O}_2\\text{ (aq)} \\rightarrow \\text{C}_6\\text{H}_4\\text{O}_2\\text{ (aq)} + 2\\text{H}_2\\text{O (l)}$$\nPhản ứng tỏa nhiệt mạnh ($203\\text{ kJ/mol}$ chất phản ứng), làm tăng nhiệt độ và áp suất (trên $1{,}1\\text{ bar}$), đẩy giãn màng dẻo đóng chặt van nạp rồi bắn chất lỏng nóng ($100^\\circ\\text{C}$, $10\\text{ m/s}$) thành từng xung (368–735 viên/giây).",
+    "images": [
+      "/diagrams/kh_lab2_c4_beetle.svg"
+    ],
+    "question": "Sắp xếp các sự kiện sau theo đúng trình tự diễn ra cơ chế phòng vệ của bọ rùa (ghi chữ cái cách nhau bởi dấu chấm phẩy):\nA. Áp suất tăng làm giãn màng dẻo, đóng van nạp.\nB. Bọ rùa co thắt cơ, ép mở van nạp.\nC. Chất lỏng nóng được bắn ra ngoài.\nD. Hai hóa chất hòa lẫn với enzyme xúc tác.\nE. Phản ứng tỏa nhiệt mạnh xảy ra.",
+    "answer": "B ; D ; E ; A ; C",
+    "explanation": "Trình tự cơ chế: Co cơ mở van nạp (B) $\\rightarrow$ Hai hóa chất hòa lẫn với catalase (D) $\\rightarrow$ Phản ứng tỏa nhiệt mạnh (E) $\\rightarrow$ Áp suất tăng làm giãn màng, đóng van (A) $\\rightarrow$ Bắn chất lỏng nóng ra ngoài (C)."
+  },
+  {
+    "id": "103670",
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoa_Tu_nhien",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_172",
+    "passage": "**CƠ CHẾ PHÒNG VỆ CỦA BỌ XỊT HƠI CAY**\n\nBọ xịt hơi cay (bọ rùa \"pháo thủ\", họ Carabidae) có hai khoang bụng đựng dung dịch hydrogen peroxide ($\\text{H}_2\\text{O}_2$) và hydroquinone ($\\text{C}_6\\text{H}_4(\\text{OH})_2$). Khi bị đe dọa, bọ co thắt cơ ép mở van nạp, hòa lẫn hai hóa chất vào buồng phản ứng có enzyme catalase xúc tác:\n$$\\text{C}_6\\text{H}_4(\\text{OH})_2\\text{ (aq)} + \\text{H}_2\\text{O}_2\\text{ (aq)} \\rightarrow \\text{C}_6\\text{H}_4\\text{O}_2\\text{ (aq)} + 2\\text{H}_2\\text{O (l)}$$\nPhản ứng tỏa nhiệt mạnh ($203\\text{ kJ/mol}$ chất phản ứng), làm tăng nhiệt độ và áp suất (trên $1{,}1\\text{ bar}$), đẩy giãn màng dẻo đóng chặt van nạp rồi bắn chất lỏng nóng ($100^\\circ\\text{C}$, $10\\text{ m/s}$) thành từng xung (368–735 viên/giây).",
+    "images": [
+      "/diagrams/kh_lab2_c4_beetle.svg"
+    ],
+    "question": "Cho biết các phát biểu sau về bọ xịt hơi cay là đúng hay sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Vật liệu của khoang phản ứng phải có khả năng làm lạnh nhanh."
+      },
+      {
+        "id": "b",
+        "text": "Loài côn trùng này có thể phun ra một luồng hóa chất liên tục không ngắt quãng."
+      },
+      {
+        "id": "c",
+        "text": "Enzyme catalase không tham gia phản ứng, chỉ có tác dụng tăng tốc độ phản ứng."
+      },
+      {
+        "id": "d",
+        "text": "Do sự co thắt cơ của bọ xịt hơi cay, các viên \"đại bác\" được bắn ra ngoài."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng; d: Sai",
+    "explanation": "Khoang phản ứng chịu nhiệt tới $100^\\circ\\text{C}$ và bọ bắn thành từng xung chứ không liên tục (a, b sai). Catalase là chất xúc tác làm tăng tốc độ phản ứng (c đúng); chất lỏng bắn ra nhờ áp suất khí/hơi trong buồng nổ, còn co cơ chỉ để mở van nạp ban đầu (d sai)."
+  },
+  {
+    "id": "103671",
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoa_Tu_nhien",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_172",
+    "passage": "**CƠ CHẾ PHÒNG VỆ CỦA BỌ XỊT HƠI CAY**\n\nBọ xịt hơi cay (bọ rùa \"pháo thủ\", họ Carabidae) có hai khoang bụng đựng dung dịch hydrogen peroxide ($\\text{H}_2\\text{O}_2$) và hydroquinone ($\\text{C}_6\\text{H}_4(\\text{OH})_2$). Khi bị đe dọa, bọ co thắt cơ ép mở van nạp, hòa lẫn hai hóa chất vào buồng phản ứng có enzyme catalase xúc tác:\n$$\\text{C}_6\\text{H}_4(\\text{OH})_2\\text{ (aq)} + \\text{H}_2\\text{O}_2\\text{ (aq)} \\rightarrow \\text{C}_6\\text{H}_4\\text{O}_2\\text{ (aq)} + 2\\text{H}_2\\text{O (l)}$$\nPhản ứng tỏa nhiệt mạnh ($203\\text{ kJ/mol}$ chất phản ứng), làm tăng nhiệt độ và áp suất (trên $1{,}1\\text{ bar}$), đẩy giãn màng dẻo đóng chặt van nạp rồi bắn chất lỏng nóng ($100^\\circ\\text{C}$, $10\\text{ m/s}$) thành từng xung (368–735 viên/giây).",
+    "images": [
+      "/diagrams/kh_lab2_c4_beetle.svg"
+    ],
+    "question": "Phản ứng xảy ra là phản ứng oxy hóa – khử. Trong phản ứng trên, chất khử là:",
+    "options": [
+      "$\\text{C}_6\\text{H}_4(\\text{OH})_2$",
+      "$\\text{H}_2\\text{O}_2$",
+      "$\\text{C}_6\\text{H}_4\\text{O}_2$",
+      "$\\text{H}_2\\text{O}$"
+    ],
+    "answer": "A",
+    "explanation": "Trong phản ứng, $\\text{C}_6\\text{H}_4(\\text{OH})_2$ nhường hydro/electron để bị oxi hóa thành quinone $\\text{C}_6\\text{H}_4\\text{O}_2$, còn $\\text{H}_2\\text{O}_2$ là chất oxi hóa. Vậy chất khử là $\\text{C}_6\\text{H}_4(\\text{OH})_2$."
+  },
+  {
+    "id": "103672",
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoa_Tu_nhien",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_172",
+    "passage": "**CƠ CHẾ PHÒNG VỆ CỦA BỌ XỊT HƠI CAY**\n\nBọ xịt hơi cay (bọ rùa \"pháo thủ\", họ Carabidae) có hai khoang bụng đựng dung dịch hydrogen peroxide ($\\text{H}_2\\text{O}_2$) và hydroquinone ($\\text{C}_6\\text{H}_4(\\text{OH})_2$). Khi bị đe dọa, bọ co thắt cơ ép mở van nạp, hòa lẫn hai hóa chất vào buồng phản ứng có enzyme catalase xúc tác:\n$$\\text{C}_6\\text{H}_4(\\text{OH})_2\\text{ (aq)} + \\text{H}_2\\text{O}_2\\text{ (aq)} \\rightarrow \\text{C}_6\\text{H}_4\\text{O}_2\\text{ (aq)} + 2\\text{H}_2\\text{O (l)}$$\nPhản ứng tỏa nhiệt mạnh ($203\\text{ kJ/mol}$ chất phản ứng), làm tăng nhiệt độ và áp suất (trên $1{,}1\\text{ bar}$), đẩy giãn màng dẻo đóng chặt van nạp rồi bắn chất lỏng nóng ($100^\\circ\\text{C}$, $10\\text{ m/s}$) thành từng xung (368–735 viên/giây).",
+    "images": [
+      "/diagrams/kh_lab2_c4_beetle.svg"
+    ],
+    "question": "Công thức tính nhiệt lượng là $Q = m\\cdot c\\cdot\\Delta t^\\circ$. Để đun $1\\text{ dm}^3$ hỗn hợp này từ $20^\\circ\\text{C}$ đến $100^\\circ\\text{C}$, cần năng lượng là ___ kJ (biết $c = 4180\\text{ J/kg}\\cdot\\text{K}$ và khối lượng riêng $D = 1\\text{ g/cm}^3$).",
+    "answer": "334,4",
+    "explanation": "Thể tích $1\\text{ dm}^3 = 1000\\text{ cm}^3$ ứng với $m = 1\\text{ kg}$.\nNhiệt lượng cần thiết $Q = 1 \\times 4180 \\times (100 - 20) = 334400\\text{ J} = 334{,}4\\text{ kJ}$."
+  },
+  {
+    "id": "103673",
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoa_Tu_nhien",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_172",
+    "passage": "**CƠ CHẾ PHÒNG VỆ CỦA BỌ XỊT HƠI CAY**\n\nBọ xịt hơi cay (bọ rùa \"pháo thủ\", họ Carabidae) có hai khoang bụng đựng dung dịch hydrogen peroxide ($\\text{H}_2\\text{O}_2$) và hydroquinone ($\\text{C}_6\\text{H}_4(\\text{OH})_2$). Khi bị đe dọa, bọ co thắt cơ ép mở van nạp, hòa lẫn hai hóa chất vào buồng phản ứng có enzyme catalase xúc tác:\n$$\\text{C}_6\\text{H}_4(\\text{OH})_2\\text{ (aq)} + \\text{H}_2\\text{O}_2\\text{ (aq)} \\rightarrow \\text{C}_6\\text{H}_4\\text{O}_2\\text{ (aq)} + 2\\text{H}_2\\text{O (l)}$$\nPhản ứng tỏa nhiệt mạnh ($203\\text{ kJ/mol}$ chất phản ứng), làm tăng nhiệt độ và áp suất (trên $1{,}1\\text{ bar}$), đẩy giãn màng dẻo đóng chặt van nạp rồi bắn chất lỏng nóng ($100^\\circ\\text{C}$, $10\\text{ m/s}$) thành từng xung (368–735 viên/giây).",
+    "images": [
+      "/diagrams/kh_lab2_c4_beetle.svg"
+    ],
+    "question": "Giả sử hai dung dịch hydrogen peroxide và hydroquinone được trộn lẫn với thể tích bằng nhau. Nồng độ tối thiểu của dung dịch hydrogen peroxide mà loài bọ trên cần sử dụng để đạt nhiệt lượng đun sôi $1\\text{ dm}^3$ hỗn hợp từ $20^\\circ\\text{C}$ lên $100^\\circ\\text{C}$ là ___ mol/L (làm tròn đến chữ số thập phân thứ nhất).",
+    "answer": "3.3",
+    "explanation": "Số mol $\\text{H}_2\\text{O}_2$ phản ứng cần thiết là $n = \\frac{334{,}4}{203} \\approx 1{,}647\\text{ mol}$ trong $1\\text{ L}$ hỗn hợp.\nVì trộn hai dung dịch thể tích bằng nhau (mỗi dung dịch $0{,}5\\text{ L}$), nồng độ tối thiểu của dung dịch $\\text{H}_2\\text{O}_2$ ban đầu là $\\frac{1{,}647}{0{,}5} \\approx 3{,}3\\text{ mol/L}$."
+  },
+  {
+    "id": "103674",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_173",
+    "passage": "**PHÒNG THỦ HÀNH TINH - SỨ MỆNH DART**\n\nSứ mệnh DART của NASA đã cho tàu vũ trụ va chạm với tiểu hành tinh Dimorphos vào ngày 26/9/2022, đánh dấu lần đầu tiên thực hiện thành công việc phòng thủ hành tinh trên thực tế. Cú va chạm được quan sát qua các kính thiên văn mặt đất và kính không gian Hubble, tạo ra lượng lớn vật chất văng ra khỏi bề mặt tiểu hành tinh. Theo kế hoạch phòng thủ tiểu hành tinh gần Trái Đất, năm 2030 dự kiến thực hiện va chạm động năng và giai đoạn 2030–2035 sẽ đẩy lệch quỹ đạo.\n\nXét tiểu hành tinh khối lượng $m$ ở cách tâm Trái Đất (khối lượng $M$) khoảng $r$, vận tốc $v = \\sqrt{\\dfrac{2GM}{r}}$ ($m \\ll M$). Thế năng hấp dẫn tại khoảng cách $r$ (lấy mốc tại vô cùng) là $E_p = -\\dfrac{GmM}{r}$. Định lý xung lượng – động lượng: $\\vec{J} = \\Delta\\vec{p} = m\\vec{v}_2 - m\\vec{v}_1$.",
+    "question": "Với cùng xung lượng va chạm của tàu, cấu hình nào về nguyên tắc làm thay đổi chu kỳ quỹ đạo của một vệ tinh – tiểu hành tinh (như Dimorphos) mạnh nhất?",
+    "options": [
+      "Va chạm vuông góc với mặt phẳng quỹ đạo.",
+      "Va chạm dọc theo phương tiếp tuyến của quỹ đạo (cùng hoặc ngược chiều chuyển động).",
+      "Va chạm hướng thẳng vào tâm hành tinh chính.",
+      "Va chạm tại điểm có tốc độ nhỏ nhất theo phương bán kính."
+    ],
+    "answer": "B",
+    "explanation": "Độ biến thiên năng lượng quỹ đạo $\\Delta E \\approx \\vec{v}\\cdot\\Delta\\vec{p}$ đạt cực đại khi xung lượng $\\Delta\\vec{p}$ cùng phương (tiếp tuyến) với vận tốc quỹ đạo $\\vec{v}$, từ đó làm thay đổi bán trục lớn và chu kỳ quỹ đạo mạnh nhất."
+  },
+  {
+    "id": "103675",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_173",
+    "passage": "**PHÒNG THỦ HÀNH TINH - SỨ MỆNH DART**\n\nSứ mệnh DART của NASA đã cho tàu vũ trụ va chạm với tiểu hành tinh Dimorphos vào ngày 26/9/2022, đánh dấu lần đầu tiên thực hiện thành công việc phòng thủ hành tinh trên thực tế. Cú va chạm được quan sát qua các kính thiên văn mặt đất và kính không gian Hubble, tạo ra lượng lớn vật chất văng ra khỏi bề mặt tiểu hành tinh. Theo kế hoạch phòng thủ tiểu hành tinh gần Trái Đất, năm 2030 dự kiến thực hiện va chạm động năng và giai đoạn 2030–2035 sẽ đẩy lệch quỹ đạo.\n\nXét tiểu hành tinh khối lượng $m$ ở cách tâm Trái Đất (khối lượng $M$) khoảng $r$, vận tốc $v = \\sqrt{\\dfrac{2GM}{r}}$ ($m \\ll M$). Thế năng hấp dẫn tại khoảng cách $r$ (lấy mốc tại vô cùng) là $E_p = -\\dfrac{GmM}{r}$. Định lý xung lượng – động lượng: $\\vec{J} = \\Delta\\vec{p} = m\\vec{v}_2 - m\\vec{v}_1$.",
+    "question": "Sự thay đổi nào làm $v$ (vận tốc) của tiểu hành tinh nhỏ đi?",
+    "options": [
+      "Tăng khoảng cách $r$ tới tâm Trái Đất.",
+      "Giảm khoảng cách $r$.",
+      "Tăng khối lượng $M$ của Trái Đất.",
+      "$v$ không phụ thuộc $r$."
+    ],
+    "answer": "A",
+    "explanation": "Từ công thức $v = \\sqrt{\\frac{2GM}{r}}$, $v$ tỉ lệ nghịch với $\\sqrt{r}$, nên khi tăng khoảng cách $r$ tới tâm Trái Đất thì $v$ nhỏ đi."
+  },
+  {
+    "id": "103676",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_173",
+    "passage": "**PHÒNG THỦ HÀNH TINH - SỨ MỆNH DART**\n\nSứ mệnh DART của NASA đã cho tàu vũ trụ va chạm với tiểu hành tinh Dimorphos vào ngày 26/9/2022, đánh dấu lần đầu tiên thực hiện thành công việc phòng thủ hành tinh trên thực tế. Cú va chạm được quan sát qua các kính thiên văn mặt đất và kính không gian Hubble, tạo ra lượng lớn vật chất văng ra khỏi bề mặt tiểu hành tinh. Theo kế hoạch phòng thủ tiểu hành tinh gần Trái Đất, năm 2030 dự kiến thực hiện va chạm động năng và giai đoạn 2030–2035 sẽ đẩy lệch quỹ đạo.\n\nXét tiểu hành tinh khối lượng $m$ ở cách tâm Trái Đất (khối lượng $M$) khoảng $r$, vận tốc $v = \\sqrt{\\dfrac{2GM}{r}}$ ($m \\ll M$). Thế năng hấp dẫn tại khoảng cách $r$ (lấy mốc tại vô cùng) là $E_p = -\\dfrac{GmM}{r}$. Định lý xung lượng – động lượng: $\\vec{J} = \\Delta\\vec{p} = m\\vec{v}_2 - m\\vec{v}_1$.",
+    "question": "Hãy cho biết các phát biểu sau về sứ mệnh DART và hấp dẫn là đúng hay sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Sứ mệnh DART là lần đầu tiên con người thực hiện thành công việc phòng thủ hành tinh trên thực tế."
+      },
+      {
+        "id": "b",
+        "text": "Kính thiên văn không gian Hubble không thể quan sát được hiện tượng vật chất văng ra từ cú va chạm của sứ mệnh DART."
+      },
+      {
+        "id": "c",
+        "text": "Theo kế hoạch, trong giai đoạn $2030 - 2035$, các nước phát triển dự kiến sẽ thực hiện việc đẩy lệch quỹ đạo tiểu hành tinh."
+      },
+      {
+        "id": "d",
+        "text": "Thế năng hấp dẫn của tiểu hành tinh tại khoảng cách $r$ luôn mang giá trị dương."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng; d: Sai",
+    "explanation": "Bài đọc nêu DART là lần đầu thành công (a đúng), Hubble đã quan sát được cú va chạm (b sai), giai đoạn 2030–2035 đẩy lệch quỹ đạo (c đúng), và thế năng hấp dẫn $E_p = -\\frac{GmM}{r} < 0$ mang giá trị âm (d sai)."
+  },
+  {
+    "id": "103677",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_173",
+    "passage": "**PHÒNG THỦ HÀNH TINH - SỨ MỆNH DART**\n\nSứ mệnh DART của NASA đã cho tàu vũ trụ va chạm với tiểu hành tinh Dimorphos vào ngày 26/9/2022, đánh dấu lần đầu tiên thực hiện thành công việc phòng thủ hành tinh trên thực tế. Cú va chạm được quan sát qua các kính thiên văn mặt đất và kính không gian Hubble, tạo ra lượng lớn vật chất văng ra khỏi bề mặt tiểu hành tinh. Theo kế hoạch phòng thủ tiểu hành tinh gần Trái Đất, năm 2030 dự kiến thực hiện va chạm động năng và giai đoạn 2030–2035 sẽ đẩy lệch quỹ đạo.\n\nXét tiểu hành tinh khối lượng $m$ ở cách tâm Trái Đất (khối lượng $M$) khoảng $r$, vận tốc $v = \\sqrt{\\dfrac{2GM}{r}}$ ($m \\ll M$). Thế năng hấp dẫn tại khoảng cách $r$ (lấy mốc tại vô cùng) là $E_p = -\\dfrac{GmM}{r}$. Định lý xung lượng – động lượng: $\\vec{J} = \\Delta\\vec{p} = m\\vec{v}_2 - m\\vec{v}_1$.",
+    "question": "Giả sử $GM = 4\\cdot 10^{14}\\text{ N}\\cdot\\text{m}^2/\\text{kg}$ (không sai số) và $r = 2\\cdot 10^{10} \\pm 0{,}16\\cdot 10^{10}\\text{ m}$. Tốc độ của tiểu hành tinh là (1) ___ $\\pm$ (2) ___ m/s (làm tròn đến phần nguyên, biết $\\dfrac{\\Delta v}{\\bar{v}} = \\dfrac{1}{2}\\dfrac{\\Delta r}{\\bar{r}}$).",
+    "answer": "200 ; 8",
+    "explanation": "Giá trị trung bình $\\bar{v} = \\sqrt{\\frac{2 \\cdot 4\\cdot 10^{14}}{2\\cdot 10^{10}}} = \\sqrt{4\\cdot 10^4} = 200\\text{ m/s}$.\nSai số $\\Delta v = \\frac{1}{2}\\cdot\\frac{0{,}16}{2}\\cdot 200 = 8\\text{ m/s}$."
+  },
+  {
+    "id": "103678",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_173",
+    "passage": "**PHÒNG THỦ HÀNH TINH - SỨ MỆNH DART**\n\nSứ mệnh DART của NASA đã cho tàu vũ trụ va chạm với tiểu hành tinh Dimorphos vào ngày 26/9/2022, đánh dấu lần đầu tiên thực hiện thành công việc phòng thủ hành tinh trên thực tế. Cú va chạm được quan sát qua các kính thiên văn mặt đất và kính không gian Hubble, tạo ra lượng lớn vật chất văng ra khỏi bề mặt tiểu hành tinh. Theo kế hoạch phòng thủ tiểu hành tinh gần Trái Đất, năm 2030 dự kiến thực hiện va chạm động năng và giai đoạn 2030–2035 sẽ đẩy lệch quỹ đạo.\n\nXét tiểu hành tinh khối lượng $m$ ở cách tâm Trái Đất (khối lượng $M$) khoảng $r$, vận tốc $v = \\sqrt{\\dfrac{2GM}{r}}$ ($m \\ll M$). Thế năng hấp dẫn tại khoảng cách $r$ (lấy mốc tại vô cùng) là $E_p = -\\dfrac{GmM}{r}$. Định lý xung lượng – động lượng: $\\vec{J} = \\Delta\\vec{p} = m\\vec{v}_2 - m\\vec{v}_1$.",
+    "question": "Để bảo vệ Trái Đất, người ta phóng một tàu bay có khối lượng $0{,}5m$ ($m$ là khối lượng tiểu hành tinh) đâm trực diện vào tiểu hành tinh (va chạm mềm). Vận tốc tối thiểu của tàu bay là ___ m/s để sau va chạm, khối hệ bị đẩy ngược ra xa với tốc độ ít nhất bằng tốc độ thoát $200\\text{ m/s}$ (lấy vận tốc ban đầu của tiểu hành tinh hướng về Trái Đất là $200\\text{ m/s}$).",
+    "answer": "1000",
+    "explanation": "Chọn chiều dương hướng ra xa Trái Đất. Động lượng trước va chạm: $0{,}5m\\cdot v - m\\cdot 200$; sau va chạm: $1{,}5m\\cdot 200$.\nBảo toàn động lượng: $0{,}5v - 200 = 300 \\Rightarrow 0{,}5v = 500 \\Rightarrow v = 1000\\text{ m/s}$."
+  },
+  {
+    "id": "103679",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Quang_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_174",
+    "passage": "**THÍ NGHIỆM CỦA YOUNG VỀ GIAO THOA ÁNH SÁNG**\n\nThomas Young chiếu chùm ánh sáng đơn sắc qua hai khe hẹp thẳng đứng $S_1, S_2$ cách nhau khoảng $d$, phía sau đặt màn chắn cách hai khe một khoảng $x$ ($x \\gg d$). Ánh sáng đi qua hai khe bị nhiễu xạ thành các sóng bán nguyệt và giao thoa với nhau trên màn: giao thoa tăng cường tạo vân sáng, giao thoa triệt tiêu tạo vân tối đan xen (xem hình).\n\nVới khoảng cách hai khe là $d$, khoảng cách khe – màn là $x$, và khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp là $y$, góc $\\theta$ từ hai khe đến điểm xét trên màn thỏa mãn $\\sin\\theta \\approx \\tan\\theta = \\dfrac{y}{x}$ và hiệu đường đi $\\Delta l = d\\sin\\theta$.",
+    "images": [
+      "/diagrams/kh_lab2_c6_young.svg"
+    ],
+    "question": "Cho biết hiện tượng nào gây ra các vân sáng trên màn chắn?",
+    "options": [
+      "Giao thoa triệt tiêu",
+      "Giao thoa tăng cường",
+      "Nhiễu xạ.",
+      "Tán sắc."
+    ],
+    "answer": "B",
+    "explanation": "Bài đọc nêu rõ giao thoa tăng cường thuần túy xảy ra khi sóng từ đỉnh đến đỉnh (hoặc hõm đến hõm) tạo ra các vân sáng trên màn."
+  },
+  {
+    "id": "103680",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Quang_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_174",
+    "passage": "**THÍ NGHIỆM CỦA YOUNG VỀ GIAO THOA ÁNH SÁNG**\n\nThomas Young chiếu chùm ánh sáng đơn sắc qua hai khe hẹp thẳng đứng $S_1, S_2$ cách nhau khoảng $d$, phía sau đặt màn chắn cách hai khe một khoảng $x$ ($x \\gg d$). Ánh sáng đi qua hai khe bị nhiễu xạ thành các sóng bán nguyệt và giao thoa với nhau trên màn: giao thoa tăng cường tạo vân sáng, giao thoa triệt tiêu tạo vân tối đan xen (xem hình).\n\nVới khoảng cách hai khe là $d$, khoảng cách khe – màn là $x$, và khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp là $y$, góc $\\theta$ từ hai khe đến điểm xét trên màn thỏa mãn $\\sin\\theta \\approx \\tan\\theta = \\dfrac{y}{x}$ và hiệu đường đi $\\Delta l = d\\sin\\theta$.",
+    "images": [
+      "/diagrams/kh_lab2_c6_young.svg"
+    ],
+    "question": "Xét tính Đúng/Sai của các phát biểu sau về thí nghiệm Young:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Thí nghiệm trên chứng minh ánh sáng mang tính chất sóng."
+      },
+      {
+        "id": "b",
+        "text": "Nếu không có nhiễu xạ và giao thoa, ánh sáng sẽ chỉ tạo thành hai vạch sáng trên màn hứng."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Giao thoa và nhiễu xạ là hiện tượng đặc trưng của sóng, chứng minh bản chất sóng của ánh sáng (a đúng); đoạn đầu bài đọc cũng nêu rõ nếu không có nhiễu xạ và giao thoa chỉ tạo thành hai vạch trên màn (b đúng)."
+  },
+  {
+    "id": "103681",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Quang_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_174",
+    "passage": "**THÍ NGHIỆM CỦA YOUNG VỀ GIAO THOA ÁNH SÁNG**\n\nThomas Young chiếu chùm ánh sáng đơn sắc qua hai khe hẹp thẳng đứng $S_1, S_2$ cách nhau khoảng $d$, phía sau đặt màn chắn cách hai khe một khoảng $x$ ($x \\gg d$). Ánh sáng đi qua hai khe bị nhiễu xạ thành các sóng bán nguyệt và giao thoa với nhau trên màn: giao thoa tăng cường tạo vân sáng, giao thoa triệt tiêu tạo vân tối đan xen (xem hình).\n\nVới khoảng cách hai khe là $d$, khoảng cách khe – màn là $x$, và khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp là $y$, góc $\\theta$ từ hai khe đến điểm xét trên màn thỏa mãn $\\sin\\theta \\approx \\tan\\theta = \\dfrac{y}{x}$ và hiệu đường đi $\\Delta l = d\\sin\\theta$.",
+    "images": [
+      "/diagrams/kh_lab2_c6_young.svg"
+    ],
+    "question": "Một nhà khoa học thực hiện thí nghiệm bằng ánh sáng vàng đơn sắc có bước sóng $580\\text{ nm}$, đo khoảng cách từ hai khe đến cùng một vùng tối trên màn. Hiệu số giữa hai giá trị này có thể là giá trị nào sau đây?",
+    "options": [
+      "$100\\text{ nm}$",
+      "$580\\text{ nm}$",
+      "$1160\\text{ nm}$",
+      "$1450\\text{ nm}$"
+    ],
+    "answer": "D",
+    "explanation": "Điều kiện giao thoa triệt tiêu (vân tối) là hiệu đường đi $\\Delta l = \\left(k + \\frac{1}{2}\\right)\\lambda$. Với $\\lambda = 580\\text{ nm}$ và $k = 2$, ta có $\\Delta l = 2{,}5 \\times 580 = 1450\\text{ nm}$."
+  },
+  {
+    "id": "103682",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Quang_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_174",
+    "passage": "**THÍ NGHIỆM CỦA YOUNG VỀ GIAO THOA ÁNH SÁNG**\n\nThomas Young chiếu chùm ánh sáng đơn sắc qua hai khe hẹp thẳng đứng $S_1, S_2$ cách nhau khoảng $d$, phía sau đặt màn chắn cách hai khe một khoảng $x$ ($x \\gg d$). Ánh sáng đi qua hai khe bị nhiễu xạ thành các sóng bán nguyệt và giao thoa với nhau trên màn: giao thoa tăng cường tạo vân sáng, giao thoa triệt tiêu tạo vân tối đan xen (xem hình).\n\nVới khoảng cách hai khe là $d$, khoảng cách khe – màn là $x$, và khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp là $y$, góc $\\theta$ từ hai khe đến điểm xét trên màn thỏa mãn $\\sin\\theta \\approx \\tan\\theta = \\dfrac{y}{x}$ và hiệu đường đi $\\Delta l = d\\sin\\theta$.",
+    "images": [
+      "/diagrams/kh_lab2_c6_young.svg"
+    ],
+    "question": "Truyền ánh sáng từ laser He-Ne có bước sóng $633\\text{ nm}$ qua hai khe hở cách nhau $0{,}0100\\text{ mm}$. Đếm được số vạch sáng tối đa trên màn là (1) ___ và thấy vạch sáng thứ (2) ___ trên màn hợp với chùm tia tới một góc $10{,}95^\\circ$.",
+    "answer": "31 ; 3",
+    "explanation": "Số bậc tối đa $k_{\\max} = \\lfloor d/\\lambda \\rfloor = \\lfloor 10000 / 633 \\rfloor = 15$, nên tổng số vạch sáng tối đa là $2 \\times 15 + 1 = 31$.\nVới $\\theta = 10{,}95^\\circ$, bậc sáng $k = \\frac{d\\sin\\theta}{\\lambda} = \\frac{10000\\sin 10{,}95^\\circ}{633} \\approx 3$."
+  },
+  {
+    "id": "103683",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Quang_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_174",
+    "passage": "**THÍ NGHIỆM CỦA YOUNG VỀ GIAO THOA ÁNH SÁNG**\n\nThomas Young chiếu chùm ánh sáng đơn sắc qua hai khe hẹp thẳng đứng $S_1, S_2$ cách nhau khoảng $d$, phía sau đặt màn chắn cách hai khe một khoảng $x$ ($x \\gg d$). Ánh sáng đi qua hai khe bị nhiễu xạ thành các sóng bán nguyệt và giao thoa với nhau trên màn: giao thoa tăng cường tạo vân sáng, giao thoa triệt tiêu tạo vân tối đan xen (xem hình).\n\nVới khoảng cách hai khe là $d$, khoảng cách khe – màn là $x$, và khoảng cách giữa hai vân sáng (hoặc hai vân tối) liên tiếp là $y$, góc $\\theta$ từ hai khe đến điểm xét trên màn thỏa mãn $\\sin\\theta \\approx \\tan\\theta = \\dfrac{y}{x}$ và hiệu đường đi $\\Delta l = d\\sin\\theta$.",
+    "images": [
+      "/diagrams/kh_lab2_c6_young.svg"
+    ],
+    "question": "Từ hình vẽ với khoảng cách khe–màn là $x$ và khoảng vân là $y$, công thức tính bước sóng $\\lambda$ là:",
+    "options": [
+      "$\\lambda = \\dfrac{d\\cdot x}{y}$",
+      "$\\lambda = \\dfrac{d\\cdot y}{x}$",
+      "$\\lambda = \\dfrac{y}{d\\cdot x}$",
+      "$\\lambda = \\dfrac{x}{d\\cdot y}$"
+    ],
+    "answer": "B",
+    "explanation": "Tại vân sáng bậc 1, hiệu đường đi $\\lambda = d\\sin\\theta \\approx d\\tan\\theta = \\frac{d\\cdot y}{x}$."
+  },
+  {
+    "id": "103684",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_175",
+    "passage": "**BẾP ĐIỆN TỪ**\n\nTrong bếp từ, một cuộn dây đồng được đặt dưới mặt kính; khi bật bếp, dòng điện xoay chiều chạy qua tạo ra từ trường biến thiên với tần số cao. Từ trường biến thiên sinh ra dòng điện cảm ứng Foucault (dòng điện xoáy) ngay trong đáy nồi dẫn điện/dẫn từ, làm các electron chuyển động va đập và sinh nhiệt trực tiếp nấu chín thức ăn. Bếp từ phát ra bức xạ điện từ (EMF) tần số thấp (không ion hóa, không làm tổn thương DNA). Nồi dùng cho bếp từ phải có đáy phẳng nhiễm từ (thép, gang, inox nhiễm từ) đường kính từ $10\\text{ cm}$.\n\n**Thông số bếp từ FASTER FS 721 I:** 02 vùng nấu từ, công suất mỗi bếp $2100\\text{ W}$, nguồn $220-240\\text{ V}$, $50/60\\text{ Hz}$.",
+    "images": [
+      "/diagrams/kh_lab2_c9_induction.svg"
+    ],
+    "question": "Kéo thả từ thích hợp để hoàn thiện đoạn sau: Khi có dòng điện biến thiên đi qua cuộn dây, xung quanh cuộn dây sẽ tạo nên từ trường có tần số (1) ___ biến đổi tương tác với nồi làm bằng vật liệu (2) ___ sinh ra lượng nhiệt lớn. Ta điều chỉnh nhiệt độ của bếp bằng cách thay đổi (3) ___ của từ trường.",
+    "wordBank": [
+      "cao",
+      "dẫn điện",
+      "tần số biến thiên",
+      "dẫn từ",
+      "tần số bức xạ",
+      "thấp"
+    ],
+    "answer": {
+      "1": "cao",
+      "2": "dẫn từ",
+      "3": "tần số biến thiên"
+    },
+    "explanation": "Cuộn dây tạo từ trường biến thiên tần số cao tương tác với đáy nồi làm bằng vật liệu dẫn từ (nhiễm từ); công suất/nhiệt độ bếp được điều chỉnh bằng cách thay đổi tần số biến thiên của từ trường."
+  },
+  {
+    "id": "103685",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_175",
+    "passage": "**BẾP ĐIỆN TỪ**\n\nTrong bếp từ, một cuộn dây đồng được đặt dưới mặt kính; khi bật bếp, dòng điện xoay chiều chạy qua tạo ra từ trường biến thiên với tần số cao. Từ trường biến thiên sinh ra dòng điện cảm ứng Foucault (dòng điện xoáy) ngay trong đáy nồi dẫn điện/dẫn từ, làm các electron chuyển động va đập và sinh nhiệt trực tiếp nấu chín thức ăn. Bếp từ phát ra bức xạ điện từ (EMF) tần số thấp (không ion hóa, không làm tổn thương DNA). Nồi dùng cho bếp từ phải có đáy phẳng nhiễm từ (thép, gang, inox nhiễm từ) đường kính từ $10\\text{ cm}$.\n\n**Thông số bếp từ FASTER FS 721 I:** 02 vùng nấu từ, công suất mỗi bếp $2100\\text{ W}$, nguồn $220-240\\text{ V}$, $50/60\\text{ Hz}$.",
+    "images": [
+      "/diagrams/kh_lab2_c9_induction.svg"
+    ],
+    "question": "Cho biết các phát biểu sau đây đúng hay sai về bếp từ:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Bức xạ điện từ của bếp từ có cường độ cao nên có thể gây đột biến gene hay gây nhiễu các thiết bị điện từ."
+      },
+      {
+        "id": "b",
+        "text": "Khi sử dụng bếp từ tránh chạm vào bề mặt bếp khi mới đun xong vì nó rất nóng, có thể gây bỏng nặng."
+      },
+      {
+        "id": "c",
+        "text": "Do bếp hoạt động với cơ chế truyền nhiệt trực tiếp vào đáy nồi nên hiệu suất đun nấu cao hơn bếp ga, tiết kiệm thời gian đun nấu."
+      },
+      {
+        "id": "d",
+        "text": "Bếp từ không phát thải các chất ô nhiễm không khí ($\\text{NO}_2, \\text{CO}$, Formaldehyde, Benzene)."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng; d: Đúng",
+    "explanation": "Bếp từ phát bức xạ không ion hóa tần số thấp, không đủ năng lượng gây tổn thương DNA hay đột biến gene (a sai). Đáy nồi nóng truyền nhiệt xuống mặt kính nên mặt bếp vẫn rất nóng sau khi đun (b đúng); hiệu suất cao và không đốt nhiên liệu nên không phát thải khí độc (c, d đúng)."
+  },
+  {
+    "id": "103686",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_175",
+    "passage": "**BẾP ĐIỆN TỪ**\n\nTrong bếp từ, một cuộn dây đồng được đặt dưới mặt kính; khi bật bếp, dòng điện xoay chiều chạy qua tạo ra từ trường biến thiên với tần số cao. Từ trường biến thiên sinh ra dòng điện cảm ứng Foucault (dòng điện xoáy) ngay trong đáy nồi dẫn điện/dẫn từ, làm các electron chuyển động va đập và sinh nhiệt trực tiếp nấu chín thức ăn. Bếp từ phát ra bức xạ điện từ (EMF) tần số thấp (không ion hóa, không làm tổn thương DNA). Nồi dùng cho bếp từ phải có đáy phẳng nhiễm từ (thép, gang, inox nhiễm từ) đường kính từ $10\\text{ cm}$.\n\n**Thông số bếp từ FASTER FS 721 I:** 02 vùng nấu từ, công suất mỗi bếp $2100\\text{ W}$, nguồn $220-240\\text{ V}$, $50/60\\text{ Hz}$.",
+    "images": [
+      "/diagrams/kh_lab2_c9_induction.svg"
+    ],
+    "question": "Dòng điện Foucault gây nhiều tác hại như làm nóng động cơ điện. Để hạn chế các tác hại do dòng điện Foucault gây ra, những biện pháp nào được thực hiện?",
+    "options": [
+      "Chia nhỏ khối vật liệu thành các lá mỏng cách điện.",
+      "Không sử dụng các vật liệu có thể bị nhiễm từ.",
+      "Sử dụng vật liệu có điện trở suất lớn, tạo vật dẫn điện có điện trở lớn.",
+      "Giảm tần số của dòng điện xoay chiều đưa vào vật dẫn điện."
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Để giảm dòng điện Foucault trong lõi thép máy biến áp/động cơ, người ta ghép từ nhiều lá thép mỏng cách điện với nhau (A) và pha thêm silic để tăng điện trở suất (C)."
+  },
+  {
+    "id": "103687",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_175",
+    "passage": "**BẾP ĐIỆN TỪ**\n\nTrong bếp từ, một cuộn dây đồng được đặt dưới mặt kính; khi bật bếp, dòng điện xoay chiều chạy qua tạo ra từ trường biến thiên với tần số cao. Từ trường biến thiên sinh ra dòng điện cảm ứng Foucault (dòng điện xoáy) ngay trong đáy nồi dẫn điện/dẫn từ, làm các electron chuyển động va đập và sinh nhiệt trực tiếp nấu chín thức ăn. Bếp từ phát ra bức xạ điện từ (EMF) tần số thấp (không ion hóa, không làm tổn thương DNA). Nồi dùng cho bếp từ phải có đáy phẳng nhiễm từ (thép, gang, inox nhiễm từ) đường kính từ $10\\text{ cm}$.\n\n**Thông số bếp từ FASTER FS 721 I:** 02 vùng nấu từ, công suất mỗi bếp $2100\\text{ W}$, nguồn $220-240\\text{ V}$, $50/60\\text{ Hz}$.",
+    "images": [
+      "/diagrams/kh_lab2_c9_induction.svg"
+    ],
+    "question": "Sử dụng một vùng nấu của bếp từ FASTER FS 721 I ($P = 2100\\text{ W}$), bỏ qua hao phí. Cần thời gian tối thiểu bao nhiêu để đun sôi $3\\text{ lít}$ nước từ $20^\\circ\\text{C}$? (Biết $c = 4200\\text{ J/kg}\\cdot\\text{K}$, $D = 1000\\text{ kg/m}^3$).",
+    "options": [
+      "8 phút 00 giây.",
+      "5 phút 57 giây.",
+      "6 phút 38 giây.",
+      "8 phút 43 giây."
+    ],
+    "answer": "A",
+    "explanation": "Nhiệt lượng cần cung cấp $Q = m c \\Delta t = 3 \\times 4200 \\times (100 - 20) = 1\\,008\\,000\\text{ J}$.\nThời gian đun $t = \\frac{Q}{P} = \\frac{1\\,008\\,000}{2100} = 480\\text{ s} = 8\\text{ phút } 00\\text{ giây}$."
+  },
+  {
+    "id": "103688",
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_175",
+    "passage": "**BẾP ĐIỆN TỪ**\n\nTrong bếp từ, một cuộn dây đồng được đặt dưới mặt kính; khi bật bếp, dòng điện xoay chiều chạy qua tạo ra từ trường biến thiên với tần số cao. Từ trường biến thiên sinh ra dòng điện cảm ứng Foucault (dòng điện xoáy) ngay trong đáy nồi dẫn điện/dẫn từ, làm các electron chuyển động va đập và sinh nhiệt trực tiếp nấu chín thức ăn. Bếp từ phát ra bức xạ điện từ (EMF) tần số thấp (không ion hóa, không làm tổn thương DNA). Nồi dùng cho bếp từ phải có đáy phẳng nhiễm từ (thép, gang, inox nhiễm từ) đường kính từ $10\\text{ cm}$.\n\n**Thông số bếp từ FASTER FS 721 I:** 02 vùng nấu từ, công suất mỗi bếp $2100\\text{ W}$, nguồn $220-240\\text{ V}$, $50/60\\text{ Hz}$.",
+    "images": [
+      "/diagrams/kh_lab2_c9_induction.svg"
+    ],
+    "question": "Bạn LAB đun nước từ $25^\\circ\\text{C}$ đến khi sôi ($100^\\circ\\text{C}$) mất $15$ phút. Ngừng đun $10$ phút thì nhiệt độ nước còn $80^\\circ\\text{C}$. Cho rằng công suất bếp và tốc độ tỏa nhiệt ra môi trường không đổi. Phần trăm lượng nhiệt mà bếp tạo ra bị thất thoát ra môi trường là ___ % (làm tròn đến hàng phần trăm).",
+    "answer": "28,57",
+    "explanation": "Trong 10 phút nguội đi $20^\\circ\\text{C}$, tốc độ tỏa nhiệt tương ứng $2^\\circ\\text{C/phút}$. Khi đun 15 phút, nhiệt lượng có ích làm tăng $75^\\circ\\text{C}$ (tương ứng $5^\\circ\\text{C/phút}$), còn hao phí là $2^\\circ\\text{C/phút}$, tổng nhiệt bếp cấp tương ứng $7^\\circ\\text{C/phút}$.\nTỉ lệ thất thoát là $\\frac{2}{7} \\times 100\\% \\approx 28{,}57\\%$."
+  },
+  {
+    "id": "103689",
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_176",
+    "passage": "**POLYETHYLENE**\n\nPhản ứng trùng hợp ethylene ($\\text{CH}_2=\\text{CH}_2$) tạo thành polyethylene $(-\\text{CH}_2-\\text{CH}_2-)_n$ bằng cách phá vỡ liên kết đôi thành liên kết đơn nối các mắt xích (Hình IV.4). Polyethylene chứa chủ yếu các chuỗi không nhánh gọi là polyethylene mật độ cao (HDPE), còn loại chứa chủ yếu các chuỗi phân nhánh gọi là polyethylene mật độ thấp (LDPE). Cả hai đều là nhựa nhiệt dẻo dùng làm chai lọ, túi nhựa, màng bọc thực phẩm...",
+    "images": [
+      "/diagrams/kh_lab2_c10_poly.svg"
+    ],
+    "question": "Một phân tử polyethylene có khối lượng phân tử là $5320\\text{ g/mol}$. Số lượng phân tử monomer ethylene đã phản ứng để tạo thành phân tử polyethylene đó là ___.",
+    "answer": "190",
+    "explanation": "Khối lượng mol của một mắt xích $\\text{C}_2\\text{H}_4$ là $28\\text{ g/mol}$.\nHệ số trùng hợp $n = \\frac{5320}{28} = 190$."
+  },
+  {
+    "id": "103690",
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_176",
+    "passage": "**POLYETHYLENE**\n\nPhản ứng trùng hợp ethylene ($\\text{CH}_2=\\text{CH}_2$) tạo thành polyethylene $(-\\text{CH}_2-\\text{CH}_2-)_n$ bằng cách phá vỡ liên kết đôi thành liên kết đơn nối các mắt xích (Hình IV.4). Polyethylene chứa chủ yếu các chuỗi không nhánh gọi là polyethylene mật độ cao (HDPE), còn loại chứa chủ yếu các chuỗi phân nhánh gọi là polyethylene mật độ thấp (LDPE). Cả hai đều là nhựa nhiệt dẻo dùng làm chai lọ, túi nhựa, màng bọc thực phẩm...",
+    "images": [
+      "/diagrams/kh_lab2_c10_poly.svg"
+    ],
+    "question": "Cho biết phát biểu sau về phản ứng trùng hợp ethylene đúng hay sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phản ứng trùng hợp ethylene có thể được coi là phản ứng cộng lặp lại nhiều lần, bởi vì xảy ra sự phá vỡ liên kết đôi tạo thành liên kết đơn."
+      },
+      {
+        "id": "b",
+        "text": "Mỗi mắt xích trong mạch polyethylene có công thức $-\\text{CH}_2-\\text{CH}_2-$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Phản ứng trùng hợp phá vỡ liên kết $\\pi$ trong liên kết đôi để cộng hợp nhiều phân tử monomer giống nhau tạo mạch $-(\\text{CH}_2-\\text{CH}_2)_n-$ (a, b đúng)."
+  },
+  {
+    "id": "103691",
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_176",
+    "passage": "**POLYETHYLENE**\n\nPhản ứng trùng hợp ethylene ($\\text{CH}_2=\\text{CH}_2$) tạo thành polyethylene $(-\\text{CH}_2-\\text{CH}_2-)_n$ bằng cách phá vỡ liên kết đôi thành liên kết đơn nối các mắt xích (Hình IV.4). Polyethylene chứa chủ yếu các chuỗi không nhánh gọi là polyethylene mật độ cao (HDPE), còn loại chứa chủ yếu các chuỗi phân nhánh gọi là polyethylene mật độ thấp (LDPE). Cả hai đều là nhựa nhiệt dẻo dùng làm chai lọ, túi nhựa, màng bọc thực phẩm...",
+    "images": [
+      "/diagrams/kh_lab2_c10_poly.svg"
+    ],
+    "question": "Ethylene tạo nhựa nhiệt dẻo (khi đun nóng chảy, để nguội kết rắn). Xét tính đúng/sai của các phát biểu về HDPE và LDPE:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "LDPE và HDPE đều thuộc loại nhựa nhiệt dẻo."
+      },
+      {
+        "id": "b",
+        "text": "LDPE có khối lượng riêng thấp hơn so với HDPE."
+      },
+      {
+        "id": "c",
+        "text": "LDPE dễ dàng tái chế hơn so với HDPE."
+      },
+      {
+        "id": "d",
+        "text": "HDPE và LDPE có tính chất vật lí và hóa học hoàn toàn giống nhau."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai; d: Sai",
+    "explanation": "Cả hai đều là nhựa nhiệt dẻo, LDPE phân nhánh nên mật độ/khối lượng riêng thấp hơn HDPE (a, b đúng). HDPE mạch thẳng bền vững dễ tái chế hơn LDPE, và tính chất vật lí của chúng khác nhau về độ cứng, điểm nóng chảy (c, d sai)."
+  },
+  {
+    "id": "103692",
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_176",
+    "passage": "**POLYETHYLENE**\n\nPhản ứng trùng hợp ethylene ($\\text{CH}_2=\\text{CH}_2$) tạo thành polyethylene $(-\\text{CH}_2-\\text{CH}_2-)_n$ bằng cách phá vỡ liên kết đôi thành liên kết đơn nối các mắt xích (Hình IV.4). Polyethylene chứa chủ yếu các chuỗi không nhánh gọi là polyethylene mật độ cao (HDPE), còn loại chứa chủ yếu các chuỗi phân nhánh gọi là polyethylene mật độ thấp (LDPE). Cả hai đều là nhựa nhiệt dẻo dùng làm chai lọ, túi nhựa, màng bọc thực phẩm...",
+    "images": [
+      "/diagrams/kh_lab2_c10_poly.svg"
+    ],
+    "question": "Kéo thả các cụm từ vào chỗ trống thích hợp: Cấu trúc của (1) ___ gồm các phân tử xếp chồng lên nhau, mang lại tính bền vững và cứng hơn, dễ tái chế, thường dùng để sản xuất (2) ___ (kí hiệu số 2). Còn (3) ___ có mạch phân nhánh tạo mạng lưới lỏng lẻo, dẻo và linh hoạt (kí hiệu số 4), thường dùng để sản xuất (4) ___.",
+    "wordBank": [
+      "LDPE",
+      "chai nhựa, thùng chứa và ống dẫn nước",
+      "HDPE",
+      "túi nylon, màng bọc thực phẩm"
+    ],
+    "answer": {
+      "1": "HDPE",
+      "2": "chai nhựa, thùng chứa và ống dẫn nước",
+      "3": "LDPE",
+      "4": "túi nylon, màng bọc thực phẩm"
+    },
+    "explanation": "HDPE (mật độ cao, kí hiệu số 2) cứng bền dùng làm chai nhựa, thùng chứa, ống nước; LDPE (mật độ thấp, kí hiệu số 4) mềm dẻo dùng làm túi nylon, màng bọc thực phẩm."
+  },
+  {
+    "id": "103693",
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_176",
+    "passage": "**POLYETHYLENE**\n\nPhản ứng trùng hợp ethylene ($\\text{CH}_2=\\text{CH}_2$) tạo thành polyethylene $(-\\text{CH}_2-\\text{CH}_2-)_n$ bằng cách phá vỡ liên kết đôi thành liên kết đơn nối các mắt xích (Hình IV.4). Polyethylene chứa chủ yếu các chuỗi không nhánh gọi là polyethylene mật độ cao (HDPE), còn loại chứa chủ yếu các chuỗi phân nhánh gọi là polyethylene mật độ thấp (LDPE). Cả hai đều là nhựa nhiệt dẻo dùng làm chai lọ, túi nhựa, màng bọc thực phẩm...",
+    "images": [
+      "/diagrams/kh_lab2_c10_poly.svg"
+    ],
+    "question": "Ông LAB sản xuất $150.000$ túi nylon hình chữ nhật ($20\\text{ cm}\\times 30\\text{ cm}$, mỗi túi gồm 2 lớp nylon, bề dày mỗi lớp $0{,}02\\text{ cm}$). Biết hiệu suất trùng hợp là $60\\%$, hiệu suất tạo túi là $95\\%$ và khối lượng riêng polymer là $0{,}95\\text{ g/cm}^3$. Khối lượng nguyên liệu ethylene cần dùng là ___ tấn (làm tròn đến hàng phần mười).",
+    "answer": "6",
+    "explanation": "Thể tích 1 túi (2 lớp) là $2 \\times 20 \\times 30 \\times 0{,}02 = 24\\text{ cm}^3$, khối lượng 1 túi là $24 \\times 0{,}95 = 22{,}8\\text{ g}$.\nTổng khối lượng $150.000$ túi là $3{,}42\\text{ tấn}$; chia cho hiệu suất tổng $0{,}6 \\times 0{,}95 = 0{,}57$ được $m_{\\text{ethylene}} = \\frac{3{,}42}{0{,}57} = 6\\text{ tấn}$."
   }
 ]

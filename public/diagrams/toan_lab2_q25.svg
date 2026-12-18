@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200" font-family="Arial, sans-serif" font-size="13" fill="#0f172a">
+  <rect width="280" height="200" fill="#ffffff"/>
+  <defs><marker id="ax4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/></marker></defs>
+  <!-- O at (165, 165), scale 30px per unit -->
+  <line x1="20" y1="165" x2="260" y2="165" stroke="#0f172a" stroke-width="1.4" marker-end="url(#ax4)"/>
+  <line x1="165" y1="185" x2="165" y2="18" stroke="#0f172a" stroke-width="1.4" marker-end="url(#ax4)"/>
+  <text x="256" y="182" font-style="italic">x</text><text x="152" y="22" font-style="italic">y</text>
+  <!-- (-4,0)->(45,165), (0,4)->(165,45), (2,0)->(225,165) -->
+  <polyline points="45,165 165,45 225,165" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <circle cx="45" cy="165" r="3" fill="#0f172a"/><text x="38" y="182">−4</text>
+  <circle cx="165" cy="45" r="3" fill="#0f172a"/><text x="152" y="50">4</text>
+  <circle cx="225" cy="165" r="3" fill="#0f172a"/><text x="222" y="182">2</text>
+  <text x="152" y="182" font-style="italic">O</text>
+  <text x="208" y="102" fill="#1d4ed8" font-style="italic">f(x)</text>
+</svg>
