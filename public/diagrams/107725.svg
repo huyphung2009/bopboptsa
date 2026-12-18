@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240" font-family="Arial, sans-serif">
+  <rect width="360" height="240" fill="#ffffff"/>
+  <defs>
+    <marker id="arr25" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Origin O at (110, 150), scale x: 40px/unit -->
+  <line x1="25" y1="150" x2="335" y2="150" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arr25)"/>
+  <line x1="110" y1="225" x2="110" y2="20" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arr25)"/>
+  <text x="325" y="140" font-size="14" font-style="italic" fill="#1e293b">x</text>
+  <text x="95" y="30" font-size="14" font-style="italic" fill="#1e293b">y</text>
+  <text x="94" y="168" font-size="13" font-style="italic" fill="#1e293b">O</text>
+  <!-- Roots: -1 (70), 1 (150), 2 (190), 4 (270) -->
+  <text x="54" y="168" font-size="13" fill="#1e293b">−1</text>
+  <text x="146" y="168" font-size="13" fill="#1e293b">1</text>
+  <text x="186" y="168" font-size="13" fill="#1e293b">2</text>
+  <text x="266" y="168" font-size="13" fill="#1e293b">4</text>
+  <!-- Curve: crosses -1 (- to +), peak at ~0, crosses 1 (+ to -), min between 1 and 2, crosses 2 (- to +), touches 4 (+ to +) -->
+  <path d="M 52 215 Q 64 170 70 150 Q 86 65 106 65 Q 130 65 150 150 Q 170 175 190 150 Q 225 115 270 150 Q 295 125 315 80" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="70" cy="150" r="3" fill="#dc2626"/>
+  <circle cx="150" cy="150" r="3" fill="#dc2626"/>
+  <circle cx="190" cy="150" r="3" fill="#dc2626"/>
+  <circle cx="270" cy="150" r="3" fill="#dc2626"/>
+</svg>

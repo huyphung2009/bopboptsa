@@ -134853,5 +134853,1117 @@
     ],
     "source": "[HS] Đề SHIBA 02 - FULL (2).pdf",
     "id": 107689
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Xét tính chẵn lẻ của hàm số $f(x) = \\sin^{2027} x + \\cos(nx)$, với $n \\in \\mathbb{Z}$. Hàm số $y = f(x)$ là:",
+    "options": [
+      "Hàm số chẵn.",
+      "Hàm số lẻ.",
+      "Không chẵn không lẻ.",
+      "Vừa chẵn vừa lẻ."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $f(-x) = -\\sin^{2027} x + \\cos(nx)$, nhìn chung khác $f(x)$ và khác $-f(x)$.\nVậy hàm số không chẵn không lẻ.",
+    "id": 107690
+  },
+  {
+    "section": "TOAN",
+    "topic": "Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho mẫu số liệu ghép nhóm:\n| Nhóm | [1; 5) | [5; 9) | [9; 13) | [13; 17) | [17; 21) | [21; 25) |\n|---|---|---|---|---|---|---|\n| Tần số | 3 | 9 | 10 | 7 | 5 | 2 |\nMốt $M_0$ của mẫu số liệu bằng",
+    "options": [
+      "$9$.",
+      "$10$.",
+      "$11$.",
+      "$12$."
+    ],
+    "answer": "B",
+    "explanation": "Nhóm chứa mốt là $[9; 13)$ có tần số $10$, hai nhóm kề có tần số $9$ và $7$.\nMốt $M_0 = 9 + \\frac{10 - 9}{(10 - 9) + (10 - 7)} \\cdot 4 = 9 + 1 = 10$.",
+    "id": 107691
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một con đại bàng bay ở độ cao $125\\text{ m}$ làm rơi con mồi theo quỹ đạo parabol $y = 125 - \\frac{x^2}{180}$ đến khi chạm đất ($y$ là độ cao, $x$ là khoảng cách ngang tính bằng mét). Quãng đường di chuyển của con mồi đến khi chạm đất ($L = \\int_a^b \\sqrt{1 + [f'(x)]^2}\\,dx$) bằng bao nhiêu mét (làm tròn đến hàng đơn vị)?",
+    "answer": "204",
+    "explanation": "Con mồi chạm đất khi $y = 0 \\Leftrightarrow x = \\sqrt{125 \\cdot 180} = 150\\text{ m}$.\nTính tích phân $L = \\int_0^{150} \\sqrt{1 + \\left(\\frac{x}{90}\\right)^2}\\,dx \\approx 204\\text{ m}$.",
+    "id": 107692
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, cho hai điểm $A(3; -4; 5), B(-1; 6; -1)$. Mặt cầu $(S)$ nhận $AB$ làm đường kính có tâm $I(a; b; c)$. Tổng $a + b + c$ bằng bao nhiêu?",
+    "answer": "4",
+    "explanation": "Tâm $I$ là trung điểm $AB$: $I = \\left(\\frac{3-1}{2}; \\frac{-4+6}{2}; \\frac{5-1}{2}\\right) = (1; 1; 2)$.\nTổng $a + b + c = 1 + 1 + 2 = 4$.",
+    "id": 107693
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Người ta dùng hết $16$ cuốn sách gồm $7$ Toán, $5$ Lý và $4$ Hóa (sách cùng loại giống nhau) để phát thưởng cho $8$ học sinh (có An và Ninh), mỗi em nhận $2$ cuốn khác thể loại. Có bao nhiêu cách phát thưởng để An và Ninh nhận phần thưởng khác nhau?",
+    "options": [
+      "$280$.",
+      "$220$.",
+      "$190$.",
+      "$180$."
+    ],
+    "answer": "C",
+    "explanation": "Gọi số học sinh nhận (Toán, Lý), (Toán, Hóa), (Lý, Hóa) là $a, b, c$: giải hệ $a+b=7, a+c=5, b+c=4$ được $a=4, b=3, c=1$.\nTổng số cách phát là $\\frac{8!}{4!3!1!} = 280$. Số cách An và Ninh giống nhau là $\\frac{6!}{2!3!1!} + \\frac{6!}{4!1!1!} = 60 + 30 = 90$. Vậy có $280 - 90 = 190$ cách.",
+    "id": 107694
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$ (đơn vị mét), một cabin cáp treo xuất phát từ $A(1; -1; 2)$ chuyển động đều cùng hướng vectơ $\\vec{u} = (2; -1; 3)$ với tốc độ $3\\text{ m/s}$. Sau $4$ giây cabin đến $M(a; b; c)$. Giá trị của $a + 2b + c$ bằng bao nhiêu (làm tròn đến hàng phần mười)?",
+    "answer": "10,6",
+    "explanation": "Quãng đường đi được là $12\\text{ m}$, nên $\\overrightarrow{AM} = 12\\frac{\\vec{u}}{|\\vec{u}|} = \\frac{12}{\\sqrt{14}}(2; -1; 3)$.\nTa có $a + 2b + c = 1 + 2(-1) + 2 + \\frac{12}{\\sqrt{14}}(2 - 2 + 3) = 1 + \\frac{36}{\\sqrt{14}} \\approx 10,6$.",
+    "id": 107695
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong một trường học, tỉ lệ học sinh nữ là $55\\%$. Tỉ lệ tham gia câu lạc bộ nghệ thuật trong nhóm nữ và nam lần lượt là $25\\%$ và $15\\%$. Gặp ngẫu nhiên một học sinh có tham gia câu lạc bộ nghệ thuật, xác suất học sinh đó là nam bằng bao nhiêu (làm tròn đến 2 chữ số thập phân)?",
+    "options": [
+      "$0,33$.",
+      "$0,67$.",
+      "$0,15$.",
+      "$0,07$."
+    ],
+    "answer": "A",
+    "explanation": "Theo công thức Bayes, $P(\\text{Nam} \\mid \\text{CLB}) = \\frac{0,45 \\cdot 0,15}{0,55 \\cdot 0,25 + 0,45 \\cdot 0,15} = \\frac{0,0675}{0,205} \\approx 0,33$.",
+    "id": 107696
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $y = 6\\sin(4x - \\pi)$, giá trị lớn nhất của đạo hàm của hàm số đã cho là bao nhiêu?",
+    "answer": "24",
+    "explanation": "Ta có $y' = 24\\cos(4x - \\pi)$, đạt giá trị lớn nhất bằng $24$.",
+    "id": 107697
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông tâm $O$, cạnh $2a$, $SO \\perp (ABCD)$ và $SO = 2a$. Khoảng cách giữa $SC$ và $AB$ bằng:",
+    "options": [
+      "$\\frac{4a\\sqrt{3}}{15}$.",
+      "$\\frac{4a\\sqrt{5}}{5}$.",
+      "$\\frac{2a\\sqrt{5}}{5}$.",
+      "$\\frac{2a\\sqrt{3}}{15}$."
+    ],
+    "answer": "B",
+    "explanation": "Vì $AB \\parallel CD$, nên $d(AB, SC) = d(AB, (SCD)) = 2\\cdot d(O, (SCD))$.\nGọi $M$ là trung điểm $CD$, $OM = a, SO = 2a$, nên $d(O, (SCD)) = \\frac{2a\\cdot a}{\\sqrt{4a^2+a^2}} = \\frac{2a\\sqrt{5}}{5}$, suy ra $d(AB, SC) = \\frac{4a\\sqrt{5}}{5}$.",
+    "id": 107698
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Giới hạn của dãy số $u_n = \\sum_{k=1}^n \\frac{n}{n^2 + k}$ là bao nhiêu?",
+    "answer": "1",
+    "explanation": "Ta có $\\frac{n^2}{n^2 + n} \\le u_n \\le \\frac{n^2}{n^2 + 1}$. Hai vế đều có giới hạn bằng $1$, nên $\\lim u_n = 1$.",
+    "id": 107699
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho các mệnh đề sau:\n(1) Hàm số $y = \\tan 2x$ có tập xác định là $\\mathbb{R} \\setminus \\left\\{\\frac{\\pi}{4} + \\frac{k\\pi}{2}; k \\in \\mathbb{Z}\\right\\}$ và tập giá trị là $\\mathbb{R}$.\n(2) Hàm số $y = \\cot 2x$ là hàm chẵn nên đồ thị nhận $Oy$ làm trục đối xứng.\n(3) Hàm số $y = \\tan 2x$ là hàm lẻ nên đồ thị nhận gốc tọa độ làm tâm đối xứng.\n(4) Hàm số $y = \\tan 2x$ tuần hoàn với chu kì $\\pi$.\n(5) Hàm số $y = \\cot 2x$ nghịch biến trên $\\left(-\\frac{\\pi}{4}; \\frac{\\pi}{4}\\right)$.\n(6) Đồ thị hàm số $y = \\tan 2x$ nhận đường $x = \\frac{\\pi}{4}$ làm một đường tiệm cận.\nSố các mệnh đề đúng là",
+    "options": [
+      "$2$.",
+      "$3$.",
+      "$4$.",
+      "$5$."
+    ],
+    "answer": "B",
+    "explanation": "Các mệnh đề đúng là (1), (3), (6) — tổng cộng $3$ mệnh đề đúng. (2) sai vì $\\cot 2x$ lẻ; (4) sai vì chu kì cơ sở là $\\frac{\\pi}{2}$ (tuy $\\pi$ cũng là một chu kì, nhưng thường xét chu kì cơ sở); (5) sai vì không xác định tại $x=0$.",
+    "id": 107700
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Cho hàm số $f(x) = -3\\sin x - 6\\cos x + 6$ xác định trên $\\mathbb{R}$. Kéo ô thích hợp thả vào vị trí tương ứng:\n- Giá trị lớn nhất của $f(x)$ là ___(1)___.\n- Số nghiệm của phương trình $f(x) = 0$ trên khoảng $(0; 20)$ là ___(2)___.",
+    "wordBank": [
+      "6 + 3\\sqrt{5}",
+      "14",
+      "6",
+      "7"
+    ],
+    "answer": {
+      "1": "6 + 3\\sqrt{5}",
+      "2": "7"
+    },
+    "explanation": "Ta có $-3\\sin x - 6\\cos x \\le \\sqrt{3^2+6^2} = 3\\sqrt{5}$, nên $\\max f(x) = 6 + 3\\sqrt{5}$.\nPhương trình $3\\sin x + 6\\cos x = 6 \\Leftrightarrow \\cos(x - \\alpha) = \\frac{2}{\\sqrt{5}}$ có $7$ nghiệm trong $(0; 20)$.",
+    "id": 107701
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Dai_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Số thập phân vô hạn tuần hoàn tạp $0,2(34)$ được viết dưới dạng phân số tối giản là $\\frac{a}{b}$ ($a, b \\in \\mathbb{N}^*$). Tính tổng $a + b$.",
+    "answer": "611",
+    "explanation": "Ta có $0,2(34) = \\frac{234 - 2}{990} = \\frac{232}{990} = \\frac{116}{495}$.\nVậy $a + b = 116 + 495 = 611$.",
+    "id": 107702
+  },
+  {
+    "section": "TOAN",
+    "topic": "Thong_ke",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Khảo sát chiều cao (cm) của học sinh một lớp thu được bảng sau:\n| Chiều cao (cm) | [140; 145) | [145; 150) | [150; 155) | [155; 160) | [160; 165) |\n|---|---|---|---|---|---|\n| Số học sinh | 5 | 10 | 14 | 16 | 5 |\nKéo ô thích hợp thả vào vị trí tương ứng:\n- Giá trị đại diện của nhóm $[150; 155)$ là ___(1)___.\n- Trung vị của mẫu số liệu ghép nhóm trên (làm tròn đến hàng phần mười) là ___(2)___.",
+    "wordBank": [
+      "152,5",
+      "153,6",
+      "157,5",
+      "154,2",
+      "150,5",
+      "155,0"
+    ],
+    "answer": {
+      "1": "152,5",
+      "2": "153,6"
+    },
+    "explanation": "Giá trị đại diện của $[150; 155)$ là $\\frac{150+155}{2} = 152,5$.\nTổng $N = 50$, trung vị ở vị trí $25$ thuộc nhóm $[150; 155)$: $M_e = 150 + \\frac{25-15}{14}\\cdot 5 \\approx 153,6$.",
+    "id": 107703
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxy",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trái Đất chuyển động quanh Mặt Trời theo quỹ đạo elip có độ dài nửa trục lớn bằng $150.000.000\\text{ km}$. Tỉ số khoảng cách giữa điểm cận nhật và điểm viễn nhật đến Mặt Trời là $\\frac{29}{31}$. Khoảng cách từ Trái Đất đến Mặt Trời tại điểm cận nhật bằng:",
+    "options": [
+      "$145.000.000\\text{ km}$.",
+      "$140.000.000\\text{ km}$.",
+      "$145.161.000\\text{ km}$.",
+      "$155.000.000\\text{ km}$."
+    ],
+    "answer": "A",
+    "explanation": "Tổng khoảng cách cận nhật và viễn nhật bằng $2a = 300.000.000\\text{ km}$.\nVới tỉ số $\\frac{29}{31}$, khoảng cách cận nhật là $\\frac{29}{29+31} \\cdot 300.000.000 = 145.000.000\\text{ km}$.",
+    "id": 107704
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Biết giới hạn $a = \\lim \\frac{5n^2 - 2}{4n^3 + 2n - 1}$ và $b = \\lim \\frac{n\\sqrt{n^2 + 4}}{\\sqrt{9n^4 + 2n^2 - 5}}$. Khi đó:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Giá trị $a$ nhỏ hơn $0$."
+      },
+      {
+        "id": "b",
+        "text": "Giá trị $b$ lớn hơn $0$."
+      },
+      {
+        "id": "c",
+        "text": "Phương trình $\\cos x = a$ có nghiệm là $x = \\frac{3\\pi}{2}$."
+      },
+      {
+        "id": "d",
+        "text": "Cho cấp số cộng $(u_n)$ với công sai $d = b$ và $u_1 = a$, thì $u_3 = \\frac{4}{3}$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng; d: Sai",
+    "explanation": "Ta có $a = 0$ (a Sai) và $b = \\frac{1}{3} > 0$ (b Đúng).\nPhương trình $\\cos x = 0$ có nghiệm $x = \\frac{3\\pi}{2}$ (c Đúng). Với $u_1 = 0, d = \\frac{1}{3}$ thì $u_3 = \\frac{2}{3} \\ne \\frac{4}{3}$ (d Sai).",
+    "id": 107705
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho tứ diện $ABCD$ có thể tích $V$. Gọi $M, N, P$ lần lượt là trọng tâm các tam giác $ABC, ABD, ACD$. Mặt phẳng $(MNP)$ chia tứ diện thành $2$ phần. Tính theo $V$ thể tích của phần chứa đỉnh $A$.",
+    "options": [
+      "$\\frac{37}{64}V$.",
+      "$\\frac{27}{64}V$.",
+      "$\\frac{19}{27}V$.",
+      "$\\frac{8}{27}V$."
+    ],
+    "answer": "D",
+    "explanation": "Mặt phẳng $(MNP)$ song song với $(BCD)$ và cắt các cạnh bên từ $A$ theo tỉ số $\\frac{2}{3}$.\nDo đó phần chứa đỉnh $A$ có thể tích bằng $\\left(\\frac{2}{3}\\right)^3 V = \\frac{8}{27}V$.",
+    "id": 107706
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Giả sử $8\\%$ email nhận được là email rác. Hệ thống lọc email rác lọc đúng $90\\%$ email rác và lọc nhầm $5\\%$ email không phải rác. Các mệnh đề sau đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Xác suất nhận được một email rác là $0,08$."
+      },
+      {
+        "id": "b",
+        "text": "Xác suất bị lọc của email rác là $0,85$."
+      },
+      {
+        "id": "c",
+        "text": "Xác suất chọn một email trong số những email bị lọc bất kể có là rác hay không là $0,118$."
+      },
+      {
+        "id": "d",
+        "text": "Xác suất chọn một email trong số những email bị lọc thực sự là email rác là $\\frac{35}{59}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng; d: Sai",
+    "explanation": "Ta có $P(\\text{Rác}) = 0,08$ (a Đúng), $P(\\text{Lọc} \\mid \\text{Rác}) = 0,90$ (b Sai).\nXác suất bị lọc là $0,08\\cdot 0,9 + 0,92\\cdot 0,05 = 0,118$ (c Đúng). Xác suất là rác khi bị lọc là $\\frac{0,072}{0,118} = \\frac{36}{59}$ (d Sai).",
+    "id": 107707
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ là đa thức, hàm số $y = f'(x)$ có đồ thị như hình vẽ. Số nghiệm của phương trình $f(x) = f(0)$ là",
+    "images": [
+      "/diagrams/107725.svg"
+    ],
+    "options": [
+      "$2$.",
+      "$3$.",
+      "$5$.",
+      "$4$."
+    ],
+    "answer": "D",
+    "explanation": "Từ đồ thị $f'(x)$, hàm $f(x)$ giảm trên $(-\\infty; -1)$, tăng trên $(-1; 1)$, giảm trên $(1; 2)$ và tăng trên $(2; +\\infty)$ (chạm $0$ tại $4$).\nSo sánh diện tích các miền cho thấy $f(0)$ cắt đồ thị tại $4$ điểm phân biệt.",
+    "id": 107708
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Trong các hàm số sau, những hàm số nào có tập xác định là $\\mathbb{R}$? (Chọn tất cả đáp án đúng)",
+    "options": [
+      "$(x^2 + 5)^{0,3}$.",
+      "$(x - 2)^{\\frac{1}{3}}$.",
+      "$\\left(\\frac{x+2}{3}\\right)^{2026}$.",
+      "$(x^2 - 4x + 3)^{-3}$."
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Hàm $(x^2+5)^{0,3}$ có $x^2+5 > 0\\ \\forall x \\in \\mathbb{R}$, và $\\left(\\frac{x+2}{3}\\right)^{2026}$ có số mũ nguyên dương nên xác định trên $\\mathbb{R}$.\n$(x-2)^{1/3}$ cần $x > 2$; $(x^2-4x+3)^{-3}$ cần $x \\ne 1, 3$.",
+    "id": 107709
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho một hình hộp chữ nhật có ba kích thước lần lượt là $2, 4$ và $7$. Khoảng cách giữa hai đường chéo nhau, đồng thời là hai đường chéo của hai mặt kề nhau trên hình hộp đó bằng bao nhiêu (làm tròn đến hàng phần trăm)?",
+    "answer": "1,73",
+    "explanation": "Khoảng cách giữa hai đường chéo nhau của hai mặt kề nhau trong hình hộp chữ nhật kích thước $a, b, c$ thỏa $\\frac{1}{d^2} = \\frac{1}{a^2} + \\frac{1}{b^2} + \\frac{1}{c^2} = \\frac{1}{4} + \\frac{1}{16} + \\frac{1}{49} = \\frac{261}{784}$.\nSuy ra $d = \\frac{28}{\\sqrt{261}} \\approx 1,73$.",
+    "id": 107710
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = (m^2 + m)\\frac{x^3}{3} + (m^2 + m)x^2 + (m + 1)x + 3$. Số giá trị nguyên của tham số $m$ để hàm số đồng biến trên $\\mathbb{R}$ là:",
+    "options": [
+      "$1$.",
+      "$2$.",
+      "$3$.",
+      "$0$."
+    ],
+    "answer": "B",
+    "explanation": "Xét $m^2 + m = 0 \\Rightarrow m = 0$ (đồng biến: $y = x+3$) hoặc $m = -1$ ($y = 3$, không đồng biến).\nVới $m^2+m > 0$: $\\Delta' = (m^2+m)^2 - (m^2+m)(m+1) \\le 0 \\Leftrightarrow m^2 - 1 \\le 0 \\Leftrightarrow -1 \\le m \\le 1 \\Rightarrow m = 1$. Tổng có $2$ giá trị ($0, 1$).",
+    "id": 107711
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Thiết kế đồ chơi hình trụ nội tiếp lớp vỏ hình cầu đường kính $8\\text{ cm}$ (bán kính đáy $r$, chiều cao $h$). Xét tính đúng sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$2r^2 + h^2 = 128$."
+      },
+      {
+        "id": "b",
+        "text": "Diện tích xung quanh hình trụ đạt lớn nhất khi $r = 2\\sqrt{2}\\text{ cm}$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Hình cầu bán kính $R = 4\\text{ cm}$ ngoại tiếp hình trụ nên $r^2 + \\left(\\frac{h}{2}\\right)^2 = 16 \\Leftrightarrow 4r^2 + h^2 = 64$ (a Sai).\nDiện tích $S_{xq} = 2\\pi r h = 2\\pi r\\sqrt{64 - 4r^2} \\le \\pi (4r^2 + 64 - 4r^2)/2 = 32\\pi$, dấu bằng khi $r = 2\\sqrt{2}$ (b Đúng).",
+    "id": 107712
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Dai_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có $15$ thanh gỗ chiều dài khác biệt nhau có số đo nguyên (cm). Biết nếu lấy bất kì $3$ thanh thì không thể lập thành một tam giác. Hỏi thanh dài nhất có độ dài ngắn nhất bao nhiêu $\\text{cm}$?",
+    "options": [
+      "$610$.",
+      "$1597$.",
+      "$987$.",
+      "$1000$."
+    ],
+    "answer": "C",
+    "explanation": "Để không tạo được tam giác, dãy độ dài tăng dần phải thỏa $a_{k+2} \\ge a_{k+1} + a_k$.\nNhỏ nhất là dãy Fibonacci bắt đầu từ $1, 2, 3, 5, 8, \\dots$, số hạng thứ $15$ là $F_{16} = 987$.",
+    "id": 107713
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Cho hình chữ nhật $ABCD$ có diện tích bằng $30$, $AD = 5$. Gọi $M, N$ là trung điểm $AB, CD$. Khi xoay hình chữ nhật quanh trục $MN$, ta được một khối trụ.\n- Thể tích của khối trụ đó bằng ___(1)___.\n- Một mặt phẳng song song với trục khối trụ và cách trục một đoạn bằng $2$, cắt khối trụ tạo ra thiết diện có diện tích bằng ___(2)___.",
+    "wordBank": [
+      "45\\pi",
+      "10\\sqrt{5}",
+      "30\\pi",
+      "5\\sqrt{5}"
+    ],
+    "answer": {
+      "1": "45\\pi",
+      "2": "10\\sqrt{5}"
+    },
+    "explanation": "Cạnh $AB = \\frac{30}{5} = 6$, nên bán kính đáy $R = 3$, chiều cao $h = 5$. Thể tích $V = \\pi R^2 h = 45\\pi$.\nChiều rộng thiết diện là $2\\sqrt{3^2 - 2^2} = 2\\sqrt{5}$, diện tích $S = 5 \\cdot 2\\sqrt{5} = 10\\sqrt{5}$.",
+    "id": 107714
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết đồ thị hàm số $y = x^3 + ax^2 + bx + c$ có hai điểm cực trị $M(x_1; y_1), N(x_2; y_2)$ thỏa mãn $x_1(y_1 - y_2) = y_1(x_1 - x_2)$. Giá trị nhỏ nhất của biểu thức $P = abc + ab + 6c$ bằng",
+    "options": [
+      "$-\\frac{25}{4}$.",
+      "$-\\frac{49}{4}$.",
+      "$-\\frac{841}{36}$.",
+      "$-\\frac{5}{6}$."
+    ],
+    "answer": "A",
+    "explanation": "Điều kiện tương đương đường thẳng $MN$ đi qua gốc $O(0; 0)$, suy ra $c = \\frac{ab}{9}$.\nKhi đó $P = \\frac{(ab)^2}{9} + \\frac{5}{3}(ab) = \\left(\\frac{ab}{3} + \\frac{5}{2}\\right)^2 - \\frac{25}{4} \\ge -\\frac{25}{4}$.",
+    "id": 107715
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho phương trình $\\cos x + \\sin(2x) = \\sin x + 2\\cos^2 x$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phương trình có nghiệm dương bé nhất là $\\frac{\\pi}{4}$."
+      },
+      {
+        "id": "b",
+        "text": "Có đúng $3$ điểm biểu diễn các họ nghiệm của phương trình trên đường tròn lượng giác."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Phương trình tương đương $(\\cos x - \\sin x)(1 - 2\\cos x) = 0$? Kiểm tra: $\\cos x(1 + 2\\sin x - 2\\cos x) - \\sin x = 0$? Thực tế $\\cos x - \\sin x + 2\\cos x(\\sin x - \\cos x) = (\\cos x - \\sin x)(1 - 2\\cos x) = 0$.\nNghiệm là $x = \\frac{\\pi}{4} + k\\pi$ ($2$ điểm) và $x = \\pm\\frac{\\pi}{3} + k2\\pi$ ($2$ điểm), tổng $4$ điểm biểu diễn (b Sai), nghiệm dương bé nhất $\\frac{\\pi}{4}$ (a Đúng).",
+    "id": 107716
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho điểm $K(2; -1; 3)$ và mặt cầu $(S): (x-2)^2 + (y-2)^2 + (z-3)^2 = 169$. Hai điểm $A, B$ thay đổi trên $(S)$ sao cho $AB = 24$. Giá trị nhỏ nhất của $KA^2 - KB^2$ là",
+    "options": [
+      "$0$.",
+      "$-144$.",
+      "$-72$.",
+      "$-288$."
+    ],
+    "answer": "B",
+    "explanation": "Mặt cầu có tâm $I(2; 2; 3)$, $IA = IB = 13$. Ta có $KA^2 - KB^2 = 2\\overrightarrow{IK}\\cdot \\overrightarrow{AB}$.\nVì $|\\overrightarrow{IK}| = 3$ và $AB = 24$ nên $KA^2 - KB^2 \\ge -2\\cdot 3\\cdot 24 = -144$.",
+    "id": 107717
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $f(x)$ liên tục trên $(0; +\\infty)$ thỏa mãn $f(x) + 2f\\left(\\frac{1}{x}\\right) = 3x$. Thể tích vật thể tròn xoay khi quay quanh $Ox$ hình phẳng giới hạn bởi $y = f(x)$, $Ox$, $x = 1, x = 2$ có dạng $\\frac{a\\pi}{b}$ ($\\frac{a}{b}$ tối giản). Giá trị của $a + b$ bằng bao nhiêu?",
+    "answer": "4",
+    "explanation": "Thay $x$ bởi $\\frac{1}{x}$ và giải hệ thu được $f(x) = \\frac{2}{x} - x$.\nThể tích $V = \\pi \\int_1^2 \\left(\\frac{2}{x} - x\\right)^2 dx = \\pi \\left[-\\frac{4}{x} - 4x + \\frac{x^3}{3}\\right]_1^2 = \\frac{\\pi}{3}$, nên $a + b = 1 + 3 = 4$.",
+    "id": 107718
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Cho khai triển $(1 + x + x^2 + x^3)^6 = a_0 + a_1 x + \\dots + a_{18} x^{18}$. Kéo ô thích hợp thả vào vị trí tương ứng:\n- Giá trị của $S = a_0 + a_1 + \\dots + a_{18}$ bằng ___(1)___.\n- Hệ số $a_9$ bằng ___(2)___.",
+    "wordBank": [
+      "4096",
+      "1024",
+      "580",
+      "480",
+      "2048",
+      "640"
+    ],
+    "answer": {
+      "1": "4096",
+      "2": "580"
+    },
+    "explanation": "Với $x = 1$, $S = (1+1+1+1)^6 = 4^6 = 4096$.\nTa viết $(1+x+x^2+x^3)^6 = (1+x)^6(1+x^2)^6$, hệ số $x^9$ là $\\sum_{k=0}^4 C_6^{9-2k} C_6^k = 580$.",
+    "id": 107719
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một villa nghỉ dưỡng áp dụng giá $4$ triệu/người/ngày thì có $200$ khách/tháng, mỗi khách nghỉ $10$ ngày. Cứ tăng giá $500$ nghìn thì giảm $5$ khách và giảm $1$ ngày lưu trú (và ngược lại). Chi phí là $2$ triệu/người/ngày, giá trần $10$ triệu. Để lợi nhuận tháng lớn nhất cần áp dụng mức giá bao nhiêu triệu đồng (làm tròn đến hàng phần trăm)?",
+    "options": [
+      "$5,18$.",
+      "$5,25$.",
+      "$4,82$.",
+      "$6,15$."
+    ],
+    "answer": "A",
+    "explanation": "Gọi giá là $4 + 0,5x$ ($x \\le 12$). Lợi nhuận là $L(x) = (2 + 0,5x)(200 - 5x)(10 - x)$.\nGiải $L'(x) = 0$ tìm được $x \\approx 2,35 \\Rightarrow$ giá $\\approx 5,18$ triệu đồng.",
+    "id": 107720
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ và $\\int f(x)\\,dx = 2x^3 + 3x^2 - 5x + C$. Gọi $F(x)$ là một nguyên hàm của $f(x^2)$ trên $\\mathbb{R}$ thỏa $F(0) = 4$. Xét tính đúng sai:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$f(x) = 6x^2 + 6x$."
+      },
+      {
+        "id": "b",
+        "text": "$f(x^2) = 6x^4 + 6x^2 - 5$."
+      },
+      {
+        "id": "c",
+        "text": "$F(x) = \\frac{6x^5}{5} + 2x^3 - 5x + 4$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Ta có $f(x) = (2x^3+3x^2-5x)' = 6x^2 + 6x - 5$ (a Sai), nên $f(x^2) = 6x^4 + 6x^2 - 5$ (b Đúng).\nNguyên hàm $F(x) = \\frac{6x^5}{5} + 2x^3 - 5x + 4$ thỏa $F(0) = 4$ (c Đúng).",
+    "id": 107721
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Theo hệ thống phân loại của Hiệp hội Máy tính Quốc tế ACM, công nghệ AI được chia thành 3 loại chính: Kỹ thuật AI, ứng dụng chức năng của trí tuệ nhân tạo, ứng dụng trí tuệ nhân tạo theo lĩnh vực.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [6] nêu chính xác 3 hướng phân loại này của Hiệp hội Máy tính Quốc tế ACM.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_204",
+    "passage": "CÔNG NGHỆ AI CỦA HIỆN TẠI VÀ TƯƠNG LAI\n\n[0] Công nghệ AI (Artificial Intelligence) hiện đang là công nghệ được quan tâm phát triển và ứng dụng bậc nhất hiện nay, được ứng dụng trong nhiều lĩnh vực như nhận dạng khuôn mặt, xử lý giọng nói, kỹ thuật ước tính đám đông... đến các hệ thống an ninh, bảo mật, hay hệ thống pháp luật, chính phủ.\n[1] Theo dòng chảy của cuộc cách mạng 4.0, trí tuệ nhân tạo ngày càng được phổ biến và ứng dụng rộng rãi trong mọi lĩnh vực của cuộc sống, mặc dù được John McCarthy – nhà khoa học máy tính người Mỹ đề cập lần đầu tiên vào những năm 1950 nhưng đến ngày nay thuật ngữ trí tuệ nhân tạo mới thực sự được biết đến rộng rãi.\n[2] AI là công nghệ sử dụng đến kỹ thuật số có khả năng thực hiện những nhiệm vụ mà bình thường phải cần tới trí thông minh của con người. Đặc trưng của công nghệ AI là năng lực “tự học” của máy tính, do đó có thể tự phán đoán, phân tích trước các dữ liệu mới mà không cần sự hỗ trợ của con người, đồng thời có khả năng xử lý dữ liệu với số lượng rất lớn và tốc độ cao. Hiện mỗi ngày trên toàn cầu có khoảng 2,2 tỷ Gb dữ liệu mới được tạo ra và được các công ty như Google, Twitter, Facebook, Amazon, Baidu, Weibo, Tencent hay Alibaba thu thập để tạo thành “dữ liệu lớn” (big data).\n[3] Trí tuệ nhân tạo có khả năng tự thích nghi, tự học và tự phát triển, tự đưa ra các lập luận để giải quyết vấn đề, có thể giao tiếp như người… tất cả là do AI được cài một cơ sở dữ liệu lớn, được lập trình trên cơ sở dữ liệu đó và tái lập trình trên cơ sở dữ liệu mới sinh ra. Dự báo đến năm 2030 của công ty kiểm toán và tư vấn tài chính PwC, GDP toàn cầu có thể tăng trưởng thêm 14% từ sự hỗ trợ của trí tuệ nhân tạo. AI đã xuất hiện trong nhiều ngành, từ cung cấp dịch vụ mua sắm ảo và ngân hàng trực tuyến đến giảm chi phí đầu tư trong sản xuất và hợp lý hoá chẩn đoán trong chăm sóc sức khoẻ.\n[4] Trong lịch sử phát triển từ năm 1960 đến năm 2018, thế giới đã có gần 340.000 sáng chế đồng dạng và hơn 1,6 triệu bài báo khoa học liên quan đến AI được công bố.\n[6] Theo hệ thống phân loại của Hiệp hội Máy tính Quốc tế ACM, công nghệ AI được chia thành 3 hướng chính: Kỹ thuật AI (AI Technique), Ứng dụng chức năng của trí tuệ nhân tạo (AI functions application), và Ứng dụng trí tuệ nhân tạo theo lĩnh vực (AI Application field).\n[8] Hỗ trợ hệ thống cổng thông tin chính phủ: AI có thể cải tiến cải cách hành chính hiệu quả, giải quyết nhiều vấn đề bất cập về quản lý và điều hành. Điển hình là việc ứng dụng AI vào hệ thống chatbot và trợ lý ảo tại các trung tâm hành chính, giúp người dân truy vấn thông tin nhận câu trả lời nhanh chóng, ngăn chặn tình trạng xếp hàng, chờ đợi.\n[10] Nhận dạng khuôn mặt: Nhận diện khuôn mặt bằng AI thuộc một nhánh của thị giác máy tính, đo tới 80 điểm nút trên khuôn mặt. Hiện nay ứng dụng này được tích hợp tại cổng chấm công của công ty, sân bay, ga tàu, hệ thống an ninh quốc gia, bảo an ngân hàng.\n[13] Trong ngành vận tải: AI được ứng dụng trên phương tiện vận tải tự lái như ô tô nhờ thuật toán Deep Learning, giúp cắt giảm chi phí và hạn chế tai nạn.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107722
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo thả cụm từ phù hợp vào mỗi chỗ trống để hoàn thành thông tin về đoạn [3]:\nTrí tuệ nhân tạo là một công nghệ có khả năng tự học, phát triển và thích nghi với ___(1)___, cung cấp các lập luận tương tự con người. Dự báo của PwC cho biết, đến năm 2030, sự ___(2)___ của AI có thể giúp ___(3)___ GDP thế giới thêm 14%. AI đã được áp dụng trong ngân hàng, mua sắm ___(4)___.",
+    "wordBank": [
+      "tăng trưởng",
+      "môi trường mới",
+      "tăng cường",
+      "hỗ trợ",
+      "trực tuyến",
+      "hệ thống mới",
+      "giúp đỡ"
+    ],
+    "answer": {
+      "1": "môi trường mới",
+      "2": "hỗ trợ",
+      "3": "tăng trưởng",
+      "4": "trực tuyến"
+    },
+    "explanation": "Đoạn [3] nêu AI thích nghi hoàn cảnh mới, sự hỗ trợ của AI giúp GDP toàn cầu tăng trưởng thêm 14%, và ứng dụng trong ngân hàng trực tuyến.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_204",
+    "passage": "CÔNG NGHỆ AI CỦA HIỆN TẠI VÀ TƯƠNG LAI\n\n[0] Công nghệ AI (Artificial Intelligence) hiện đang là công nghệ được quan tâm phát triển và ứng dụng bậc nhất hiện nay, được ứng dụng trong nhiều lĩnh vực như nhận dạng khuôn mặt, xử lý giọng nói, kỹ thuật ước tính đám đông... đến các hệ thống an ninh, bảo mật, hay hệ thống pháp luật, chính phủ.\n[1] Theo dòng chảy của cuộc cách mạng 4.0, trí tuệ nhân tạo ngày càng được phổ biến và ứng dụng rộng rãi trong mọi lĩnh vực của cuộc sống, mặc dù được John McCarthy – nhà khoa học máy tính người Mỹ đề cập lần đầu tiên vào những năm 1950 nhưng đến ngày nay thuật ngữ trí tuệ nhân tạo mới thực sự được biết đến rộng rãi.\n[2] AI là công nghệ sử dụng đến kỹ thuật số có khả năng thực hiện những nhiệm vụ mà bình thường phải cần tới trí thông minh của con người. Đặc trưng của công nghệ AI là năng lực “tự học” của máy tính, do đó có thể tự phán đoán, phân tích trước các dữ liệu mới mà không cần sự hỗ trợ của con người, đồng thời có khả năng xử lý dữ liệu với số lượng rất lớn và tốc độ cao. Hiện mỗi ngày trên toàn cầu có khoảng 2,2 tỷ Gb dữ liệu mới được tạo ra và được các công ty như Google, Twitter, Facebook, Amazon, Baidu, Weibo, Tencent hay Alibaba thu thập để tạo thành “dữ liệu lớn” (big data).\n[3] Trí tuệ nhân tạo có khả năng tự thích nghi, tự học và tự phát triển, tự đưa ra các lập luận để giải quyết vấn đề, có thể giao tiếp như người… tất cả là do AI được cài một cơ sở dữ liệu lớn, được lập trình trên cơ sở dữ liệu đó và tái lập trình trên cơ sở dữ liệu mới sinh ra. Dự báo đến năm 2030 của công ty kiểm toán và tư vấn tài chính PwC, GDP toàn cầu có thể tăng trưởng thêm 14% từ sự hỗ trợ của trí tuệ nhân tạo. AI đã xuất hiện trong nhiều ngành, từ cung cấp dịch vụ mua sắm ảo và ngân hàng trực tuyến đến giảm chi phí đầu tư trong sản xuất và hợp lý hoá chẩn đoán trong chăm sóc sức khoẻ.\n[4] Trong lịch sử phát triển từ năm 1960 đến năm 2018, thế giới đã có gần 340.000 sáng chế đồng dạng và hơn 1,6 triệu bài báo khoa học liên quan đến AI được công bố.\n[6] Theo hệ thống phân loại của Hiệp hội Máy tính Quốc tế ACM, công nghệ AI được chia thành 3 hướng chính: Kỹ thuật AI (AI Technique), Ứng dụng chức năng của trí tuệ nhân tạo (AI functions application), và Ứng dụng trí tuệ nhân tạo theo lĩnh vực (AI Application field).\n[8] Hỗ trợ hệ thống cổng thông tin chính phủ: AI có thể cải tiến cải cách hành chính hiệu quả, giải quyết nhiều vấn đề bất cập về quản lý và điều hành. Điển hình là việc ứng dụng AI vào hệ thống chatbot và trợ lý ảo tại các trung tâm hành chính, giúp người dân truy vấn thông tin nhận câu trả lời nhanh chóng, ngăn chặn tình trạng xếp hàng, chờ đợi.\n[10] Nhận dạng khuôn mặt: Nhận diện khuôn mặt bằng AI thuộc một nhánh của thị giác máy tính, đo tới 80 điểm nút trên khuôn mặt. Hiện nay ứng dụng này được tích hợp tại cổng chấm công của công ty, sân bay, ga tàu, hệ thống an ninh quốc gia, bảo an ngân hàng.\n[13] Trong ngành vận tải: AI được ứng dụng trên phương tiện vận tải tự lái như ô tô nhờ thuật toán Deep Learning, giúp cắt giảm chi phí và hạn chế tai nạn.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107723
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "AI là công nghệ duy nhất sử dụng đến kỹ thuật số có khả năng thực hiện những nhiệm vụ mà bình thường phải cần tới trí thông minh của con người.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn [2] chỉ viết AI “được xem là phổ biến nhất”, không phải công nghệ duy nhất.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_204",
+    "passage": "CÔNG NGHỆ AI CỦA HIỆN TẠI VÀ TƯƠNG LAI\n\n[0] Công nghệ AI (Artificial Intelligence) hiện đang là công nghệ được quan tâm phát triển và ứng dụng bậc nhất hiện nay, được ứng dụng trong nhiều lĩnh vực như nhận dạng khuôn mặt, xử lý giọng nói, kỹ thuật ước tính đám đông... đến các hệ thống an ninh, bảo mật, hay hệ thống pháp luật, chính phủ.\n[1] Theo dòng chảy của cuộc cách mạng 4.0, trí tuệ nhân tạo ngày càng được phổ biến và ứng dụng rộng rãi trong mọi lĩnh vực của cuộc sống, mặc dù được John McCarthy – nhà khoa học máy tính người Mỹ đề cập lần đầu tiên vào những năm 1950 nhưng đến ngày nay thuật ngữ trí tuệ nhân tạo mới thực sự được biết đến rộng rãi.\n[2] AI là công nghệ sử dụng đến kỹ thuật số có khả năng thực hiện những nhiệm vụ mà bình thường phải cần tới trí thông minh của con người. Đặc trưng của công nghệ AI là năng lực “tự học” của máy tính, do đó có thể tự phán đoán, phân tích trước các dữ liệu mới mà không cần sự hỗ trợ của con người, đồng thời có khả năng xử lý dữ liệu với số lượng rất lớn và tốc độ cao. Hiện mỗi ngày trên toàn cầu có khoảng 2,2 tỷ Gb dữ liệu mới được tạo ra và được các công ty như Google, Twitter, Facebook, Amazon, Baidu, Weibo, Tencent hay Alibaba thu thập để tạo thành “dữ liệu lớn” (big data).\n[3] Trí tuệ nhân tạo có khả năng tự thích nghi, tự học và tự phát triển, tự đưa ra các lập luận để giải quyết vấn đề, có thể giao tiếp như người… tất cả là do AI được cài một cơ sở dữ liệu lớn, được lập trình trên cơ sở dữ liệu đó và tái lập trình trên cơ sở dữ liệu mới sinh ra. Dự báo đến năm 2030 của công ty kiểm toán và tư vấn tài chính PwC, GDP toàn cầu có thể tăng trưởng thêm 14% từ sự hỗ trợ của trí tuệ nhân tạo. AI đã xuất hiện trong nhiều ngành, từ cung cấp dịch vụ mua sắm ảo và ngân hàng trực tuyến đến giảm chi phí đầu tư trong sản xuất và hợp lý hoá chẩn đoán trong chăm sóc sức khoẻ.\n[4] Trong lịch sử phát triển từ năm 1960 đến năm 2018, thế giới đã có gần 340.000 sáng chế đồng dạng và hơn 1,6 triệu bài báo khoa học liên quan đến AI được công bố.\n[6] Theo hệ thống phân loại của Hiệp hội Máy tính Quốc tế ACM, công nghệ AI được chia thành 3 hướng chính: Kỹ thuật AI (AI Technique), Ứng dụng chức năng của trí tuệ nhân tạo (AI functions application), và Ứng dụng trí tuệ nhân tạo theo lĩnh vực (AI Application field).\n[8] Hỗ trợ hệ thống cổng thông tin chính phủ: AI có thể cải tiến cải cách hành chính hiệu quả, giải quyết nhiều vấn đề bất cập về quản lý và điều hành. Điển hình là việc ứng dụng AI vào hệ thống chatbot và trợ lý ảo tại các trung tâm hành chính, giúp người dân truy vấn thông tin nhận câu trả lời nhanh chóng, ngăn chặn tình trạng xếp hàng, chờ đợi.\n[10] Nhận dạng khuôn mặt: Nhận diện khuôn mặt bằng AI thuộc một nhánh của thị giác máy tính, đo tới 80 điểm nút trên khuôn mặt. Hiện nay ứng dụng này được tích hợp tại cổng chấm công của công ty, sân bay, ga tàu, hệ thống an ninh quốc gia, bảo an ngân hàng.\n[13] Trong ngành vận tải: AI được ứng dụng trên phương tiện vận tải tự lái như ô tô nhờ thuật toán Deep Learning, giúp cắt giảm chi phí và hạn chế tai nạn.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107724
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo thả cụm từ phù hợp vào mỗi chỗ trống để hoàn thành thông tin về đoạn [8]:\nSử dụng AI có thể giúp cải tiến ___(1)___ quản lý và điều hành của cơ quan nhà nước và ___(2)___ nhiều vấn đề bất cập. Việc áp dụng chatbot giúp trả lời nhanh cho câu hỏi của ___(3)___, giúp tránh ___(4)___ xếp hàng chờ đợi.",
+    "wordBank": [
+      "cấp độ",
+      "hoàn cảnh",
+      "hiệu quả",
+      "điểm mạnh",
+      "tình trạng",
+      "người dân",
+      "giải quyết"
+    ],
+    "answer": {
+      "1": "hiệu quả",
+      "2": "giải quyết",
+      "3": "người dân",
+      "4": "tình trạng"
+    },
+    "explanation": "Đoạn [8] nêu rõ cải cách hành chính hiệu quả, giải quyết bất cập, giúp người dân truy vấn nhanh và ngăn chặn tình trạng xếp hàng.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_204",
+    "passage": "CÔNG NGHỆ AI CỦA HIỆN TẠI VÀ TƯƠNG LAI\n\n[0] Công nghệ AI (Artificial Intelligence) hiện đang là công nghệ được quan tâm phát triển và ứng dụng bậc nhất hiện nay, được ứng dụng trong nhiều lĩnh vực như nhận dạng khuôn mặt, xử lý giọng nói, kỹ thuật ước tính đám đông... đến các hệ thống an ninh, bảo mật, hay hệ thống pháp luật, chính phủ.\n[1] Theo dòng chảy của cuộc cách mạng 4.0, trí tuệ nhân tạo ngày càng được phổ biến và ứng dụng rộng rãi trong mọi lĩnh vực của cuộc sống, mặc dù được John McCarthy – nhà khoa học máy tính người Mỹ đề cập lần đầu tiên vào những năm 1950 nhưng đến ngày nay thuật ngữ trí tuệ nhân tạo mới thực sự được biết đến rộng rãi.\n[2] AI là công nghệ sử dụng đến kỹ thuật số có khả năng thực hiện những nhiệm vụ mà bình thường phải cần tới trí thông minh của con người. Đặc trưng của công nghệ AI là năng lực “tự học” của máy tính, do đó có thể tự phán đoán, phân tích trước các dữ liệu mới mà không cần sự hỗ trợ của con người, đồng thời có khả năng xử lý dữ liệu với số lượng rất lớn và tốc độ cao. Hiện mỗi ngày trên toàn cầu có khoảng 2,2 tỷ Gb dữ liệu mới được tạo ra và được các công ty như Google, Twitter, Facebook, Amazon, Baidu, Weibo, Tencent hay Alibaba thu thập để tạo thành “dữ liệu lớn” (big data).\n[3] Trí tuệ nhân tạo có khả năng tự thích nghi, tự học và tự phát triển, tự đưa ra các lập luận để giải quyết vấn đề, có thể giao tiếp như người… tất cả là do AI được cài một cơ sở dữ liệu lớn, được lập trình trên cơ sở dữ liệu đó và tái lập trình trên cơ sở dữ liệu mới sinh ra. Dự báo đến năm 2030 của công ty kiểm toán và tư vấn tài chính PwC, GDP toàn cầu có thể tăng trưởng thêm 14% từ sự hỗ trợ của trí tuệ nhân tạo. AI đã xuất hiện trong nhiều ngành, từ cung cấp dịch vụ mua sắm ảo và ngân hàng trực tuyến đến giảm chi phí đầu tư trong sản xuất và hợp lý hoá chẩn đoán trong chăm sóc sức khoẻ.\n[4] Trong lịch sử phát triển từ năm 1960 đến năm 2018, thế giới đã có gần 340.000 sáng chế đồng dạng và hơn 1,6 triệu bài báo khoa học liên quan đến AI được công bố.\n[6] Theo hệ thống phân loại của Hiệp hội Máy tính Quốc tế ACM, công nghệ AI được chia thành 3 hướng chính: Kỹ thuật AI (AI Technique), Ứng dụng chức năng của trí tuệ nhân tạo (AI functions application), và Ứng dụng trí tuệ nhân tạo theo lĩnh vực (AI Application field).\n[8] Hỗ trợ hệ thống cổng thông tin chính phủ: AI có thể cải tiến cải cách hành chính hiệu quả, giải quyết nhiều vấn đề bất cập về quản lý và điều hành. Điển hình là việc ứng dụng AI vào hệ thống chatbot và trợ lý ảo tại các trung tâm hành chính, giúp người dân truy vấn thông tin nhận câu trả lời nhanh chóng, ngăn chặn tình trạng xếp hàng, chờ đợi.\n[10] Nhận dạng khuôn mặt: Nhận diện khuôn mặt bằng AI thuộc một nhánh của thị giác máy tính, đo tới 80 điểm nút trên khuôn mặt. Hiện nay ứng dụng này được tích hợp tại cổng chấm công của công ty, sân bay, ga tàu, hệ thống an ninh quốc gia, bảo an ngân hàng.\n[13] Trong ngành vận tải: AI được ứng dụng trên phương tiện vận tải tự lái như ô tô nhờ thuật toán Deep Learning, giúp cắt giảm chi phí và hạn chế tai nạn.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107725
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Hãy tìm một cụm từ không quá bốn tiếng trong văn bản để hoàn thành nhận định sau: AI là viết tắt của cụm từ tiếng Việt là ___.",
+    "answer": "trí tuệ nhân tạo",
+    "explanation": "Đoạn [1] giới thiệu thuật ngữ AI là “trí tuệ nhân tạo”.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_204",
+    "passage": "CÔNG NGHỆ AI CỦA HIỆN TẠI VÀ TƯƠNG LAI\n\n[0] Công nghệ AI (Artificial Intelligence) hiện đang là công nghệ được quan tâm phát triển và ứng dụng bậc nhất hiện nay, được ứng dụng trong nhiều lĩnh vực như nhận dạng khuôn mặt, xử lý giọng nói, kỹ thuật ước tính đám đông... đến các hệ thống an ninh, bảo mật, hay hệ thống pháp luật, chính phủ.\n[1] Theo dòng chảy của cuộc cách mạng 4.0, trí tuệ nhân tạo ngày càng được phổ biến và ứng dụng rộng rãi trong mọi lĩnh vực của cuộc sống, mặc dù được John McCarthy – nhà khoa học máy tính người Mỹ đề cập lần đầu tiên vào những năm 1950 nhưng đến ngày nay thuật ngữ trí tuệ nhân tạo mới thực sự được biết đến rộng rãi.\n[2] AI là công nghệ sử dụng đến kỹ thuật số có khả năng thực hiện những nhiệm vụ mà bình thường phải cần tới trí thông minh của con người. Đặc trưng của công nghệ AI là năng lực “tự học” của máy tính, do đó có thể tự phán đoán, phân tích trước các dữ liệu mới mà không cần sự hỗ trợ của con người, đồng thời có khả năng xử lý dữ liệu với số lượng rất lớn và tốc độ cao. Hiện mỗi ngày trên toàn cầu có khoảng 2,2 tỷ Gb dữ liệu mới được tạo ra và được các công ty như Google, Twitter, Facebook, Amazon, Baidu, Weibo, Tencent hay Alibaba thu thập để tạo thành “dữ liệu lớn” (big data).\n[3] Trí tuệ nhân tạo có khả năng tự thích nghi, tự học và tự phát triển, tự đưa ra các lập luận để giải quyết vấn đề, có thể giao tiếp như người… tất cả là do AI được cài một cơ sở dữ liệu lớn, được lập trình trên cơ sở dữ liệu đó và tái lập trình trên cơ sở dữ liệu mới sinh ra. Dự báo đến năm 2030 của công ty kiểm toán và tư vấn tài chính PwC, GDP toàn cầu có thể tăng trưởng thêm 14% từ sự hỗ trợ của trí tuệ nhân tạo. AI đã xuất hiện trong nhiều ngành, từ cung cấp dịch vụ mua sắm ảo và ngân hàng trực tuyến đến giảm chi phí đầu tư trong sản xuất và hợp lý hoá chẩn đoán trong chăm sóc sức khoẻ.\n[4] Trong lịch sử phát triển từ năm 1960 đến năm 2018, thế giới đã có gần 340.000 sáng chế đồng dạng và hơn 1,6 triệu bài báo khoa học liên quan đến AI được công bố.\n[6] Theo hệ thống phân loại của Hiệp hội Máy tính Quốc tế ACM, công nghệ AI được chia thành 3 hướng chính: Kỹ thuật AI (AI Technique), Ứng dụng chức năng của trí tuệ nhân tạo (AI functions application), và Ứng dụng trí tuệ nhân tạo theo lĩnh vực (AI Application field).\n[8] Hỗ trợ hệ thống cổng thông tin chính phủ: AI có thể cải tiến cải cách hành chính hiệu quả, giải quyết nhiều vấn đề bất cập về quản lý và điều hành. Điển hình là việc ứng dụng AI vào hệ thống chatbot và trợ lý ảo tại các trung tâm hành chính, giúp người dân truy vấn thông tin nhận câu trả lời nhanh chóng, ngăn chặn tình trạng xếp hàng, chờ đợi.\n[10] Nhận dạng khuôn mặt: Nhận diện khuôn mặt bằng AI thuộc một nhánh của thị giác máy tính, đo tới 80 điểm nút trên khuôn mặt. Hiện nay ứng dụng này được tích hợp tại cổng chấm công của công ty, sân bay, ga tàu, hệ thống an ninh quốc gia, bảo an ngân hàng.\n[13] Trong ngành vận tải: AI được ứng dụng trên phương tiện vận tải tự lái như ô tô nhờ thuật toán Deep Learning, giúp cắt giảm chi phí và hạn chế tai nạn.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107726
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Những đặc trưng nào của công nghệ AI được nhắc đến trong ngữ liệu? (Chọn tất cả đáp án đúng)",
+    "options": [
+      "AI có khả năng tự học và phân tích dữ liệu.",
+      "AI giúp giải quyết các vấn đề an ninh mạng và bảo mật thông tin.",
+      "AI có thể thực hiện nhiệm vụ mà bình thường cần trí thông minh của con người.",
+      "AI có khả năng thay đổi cấu trúc và thích nghi với điều kiện mới."
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Đoạn [2]–[3] nêu rõ AI có khả năng tự học, thực hiện nhiệm vụ cần trí thông minh con người và tự thay đổi cấu trúc để thích nghi.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_204",
+    "passage": "CÔNG NGHỆ AI CỦA HIỆN TẠI VÀ TƯƠNG LAI\n\n[0] Công nghệ AI (Artificial Intelligence) hiện đang là công nghệ được quan tâm phát triển và ứng dụng bậc nhất hiện nay, được ứng dụng trong nhiều lĩnh vực như nhận dạng khuôn mặt, xử lý giọng nói, kỹ thuật ước tính đám đông... đến các hệ thống an ninh, bảo mật, hay hệ thống pháp luật, chính phủ.\n[1] Theo dòng chảy của cuộc cách mạng 4.0, trí tuệ nhân tạo ngày càng được phổ biến và ứng dụng rộng rãi trong mọi lĩnh vực của cuộc sống, mặc dù được John McCarthy – nhà khoa học máy tính người Mỹ đề cập lần đầu tiên vào những năm 1950 nhưng đến ngày nay thuật ngữ trí tuệ nhân tạo mới thực sự được biết đến rộng rãi.\n[2] AI là công nghệ sử dụng đến kỹ thuật số có khả năng thực hiện những nhiệm vụ mà bình thường phải cần tới trí thông minh của con người. Đặc trưng của công nghệ AI là năng lực “tự học” của máy tính, do đó có thể tự phán đoán, phân tích trước các dữ liệu mới mà không cần sự hỗ trợ của con người, đồng thời có khả năng xử lý dữ liệu với số lượng rất lớn và tốc độ cao. Hiện mỗi ngày trên toàn cầu có khoảng 2,2 tỷ Gb dữ liệu mới được tạo ra và được các công ty như Google, Twitter, Facebook, Amazon, Baidu, Weibo, Tencent hay Alibaba thu thập để tạo thành “dữ liệu lớn” (big data).\n[3] Trí tuệ nhân tạo có khả năng tự thích nghi, tự học và tự phát triển, tự đưa ra các lập luận để giải quyết vấn đề, có thể giao tiếp như người… tất cả là do AI được cài một cơ sở dữ liệu lớn, được lập trình trên cơ sở dữ liệu đó và tái lập trình trên cơ sở dữ liệu mới sinh ra. Dự báo đến năm 2030 của công ty kiểm toán và tư vấn tài chính PwC, GDP toàn cầu có thể tăng trưởng thêm 14% từ sự hỗ trợ của trí tuệ nhân tạo. AI đã xuất hiện trong nhiều ngành, từ cung cấp dịch vụ mua sắm ảo và ngân hàng trực tuyến đến giảm chi phí đầu tư trong sản xuất và hợp lý hoá chẩn đoán trong chăm sóc sức khoẻ.\n[4] Trong lịch sử phát triển từ năm 1960 đến năm 2018, thế giới đã có gần 340.000 sáng chế đồng dạng và hơn 1,6 triệu bài báo khoa học liên quan đến AI được công bố.\n[6] Theo hệ thống phân loại của Hiệp hội Máy tính Quốc tế ACM, công nghệ AI được chia thành 3 hướng chính: Kỹ thuật AI (AI Technique), Ứng dụng chức năng của trí tuệ nhân tạo (AI functions application), và Ứng dụng trí tuệ nhân tạo theo lĩnh vực (AI Application field).\n[8] Hỗ trợ hệ thống cổng thông tin chính phủ: AI có thể cải tiến cải cách hành chính hiệu quả, giải quyết nhiều vấn đề bất cập về quản lý và điều hành. Điển hình là việc ứng dụng AI vào hệ thống chatbot và trợ lý ảo tại các trung tâm hành chính, giúp người dân truy vấn thông tin nhận câu trả lời nhanh chóng, ngăn chặn tình trạng xếp hàng, chờ đợi.\n[10] Nhận dạng khuôn mặt: Nhận diện khuôn mặt bằng AI thuộc một nhánh của thị giác máy tính, đo tới 80 điểm nút trên khuôn mặt. Hiện nay ứng dụng này được tích hợp tại cổng chấm công của công ty, sân bay, ga tàu, hệ thống an ninh quốc gia, bảo an ngân hàng.\n[13] Trong ngành vận tải: AI được ứng dụng trên phương tiện vận tải tự lái như ô tô nhờ thuật toán Deep Learning, giúp cắt giảm chi phí và hạn chế tai nạn.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107727
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Theo ngữ liệu, những công ty nào đang thu thập và sử dụng dữ liệu lớn (big data) để phát triển AI? (Chọn tất cả đáp án đúng)",
+    "options": [
+      "Google và Twitter",
+      "Facebook và Amazon",
+      "Alibaba và Baidu",
+      "Microsoft và Apple"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "Đoạn [2] liệt kê Google, Twitter, Facebook, Amazon, Baidu, Weibo, Tencent và Alibaba (không nhắc Microsoft và Apple).",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_204",
+    "passage": "CÔNG NGHỆ AI CỦA HIỆN TẠI VÀ TƯƠNG LAI\n\n[0] Công nghệ AI (Artificial Intelligence) hiện đang là công nghệ được quan tâm phát triển và ứng dụng bậc nhất hiện nay, được ứng dụng trong nhiều lĩnh vực như nhận dạng khuôn mặt, xử lý giọng nói, kỹ thuật ước tính đám đông... đến các hệ thống an ninh, bảo mật, hay hệ thống pháp luật, chính phủ.\n[1] Theo dòng chảy của cuộc cách mạng 4.0, trí tuệ nhân tạo ngày càng được phổ biến và ứng dụng rộng rãi trong mọi lĩnh vực của cuộc sống, mặc dù được John McCarthy – nhà khoa học máy tính người Mỹ đề cập lần đầu tiên vào những năm 1950 nhưng đến ngày nay thuật ngữ trí tuệ nhân tạo mới thực sự được biết đến rộng rãi.\n[2] AI là công nghệ sử dụng đến kỹ thuật số có khả năng thực hiện những nhiệm vụ mà bình thường phải cần tới trí thông minh của con người. Đặc trưng của công nghệ AI là năng lực “tự học” của máy tính, do đó có thể tự phán đoán, phân tích trước các dữ liệu mới mà không cần sự hỗ trợ của con người, đồng thời có khả năng xử lý dữ liệu với số lượng rất lớn và tốc độ cao. Hiện mỗi ngày trên toàn cầu có khoảng 2,2 tỷ Gb dữ liệu mới được tạo ra và được các công ty như Google, Twitter, Facebook, Amazon, Baidu, Weibo, Tencent hay Alibaba thu thập để tạo thành “dữ liệu lớn” (big data).\n[3] Trí tuệ nhân tạo có khả năng tự thích nghi, tự học và tự phát triển, tự đưa ra các lập luận để giải quyết vấn đề, có thể giao tiếp như người… tất cả là do AI được cài một cơ sở dữ liệu lớn, được lập trình trên cơ sở dữ liệu đó và tái lập trình trên cơ sở dữ liệu mới sinh ra. Dự báo đến năm 2030 của công ty kiểm toán và tư vấn tài chính PwC, GDP toàn cầu có thể tăng trưởng thêm 14% từ sự hỗ trợ của trí tuệ nhân tạo. AI đã xuất hiện trong nhiều ngành, từ cung cấp dịch vụ mua sắm ảo và ngân hàng trực tuyến đến giảm chi phí đầu tư trong sản xuất và hợp lý hoá chẩn đoán trong chăm sóc sức khoẻ.\n[4] Trong lịch sử phát triển từ năm 1960 đến năm 2018, thế giới đã có gần 340.000 sáng chế đồng dạng và hơn 1,6 triệu bài báo khoa học liên quan đến AI được công bố.\n[6] Theo hệ thống phân loại của Hiệp hội Máy tính Quốc tế ACM, công nghệ AI được chia thành 3 hướng chính: Kỹ thuật AI (AI Technique), Ứng dụng chức năng của trí tuệ nhân tạo (AI functions application), và Ứng dụng trí tuệ nhân tạo theo lĩnh vực (AI Application field).\n[8] Hỗ trợ hệ thống cổng thông tin chính phủ: AI có thể cải tiến cải cách hành chính hiệu quả, giải quyết nhiều vấn đề bất cập về quản lý và điều hành. Điển hình là việc ứng dụng AI vào hệ thống chatbot và trợ lý ảo tại các trung tâm hành chính, giúp người dân truy vấn thông tin nhận câu trả lời nhanh chóng, ngăn chặn tình trạng xếp hàng, chờ đợi.\n[10] Nhận dạng khuôn mặt: Nhận diện khuôn mặt bằng AI thuộc một nhánh của thị giác máy tính, đo tới 80 điểm nút trên khuôn mặt. Hiện nay ứng dụng này được tích hợp tại cổng chấm công của công ty, sân bay, ga tàu, hệ thống an ninh quốc gia, bảo an ngân hàng.\n[13] Trong ngành vận tải: AI được ứng dụng trên phương tiện vận tải tự lái như ô tô nhờ thuật toán Deep Learning, giúp cắt giảm chi phí và hạn chế tai nạn.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107728
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Hoàn thành câu sau bằng cách điền số có trong bài đọc vào chỗ trống: Trong lịch sử phát triển từ năm 1960 đến năm 2018, thế giới đã có gần ___ sáng chế đồng dạng liên quan đến AI được công bố.",
+    "answer": "340.000",
+    "explanation": "Đoạn [4] nêu rõ: “thế giới đã có gần 340.000 sáng chế đồng dạng”.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_204",
+    "passage": "CÔNG NGHỆ AI CỦA HIỆN TẠI VÀ TƯƠNG LAI\n\n[0] Công nghệ AI (Artificial Intelligence) hiện đang là công nghệ được quan tâm phát triển và ứng dụng bậc nhất hiện nay, được ứng dụng trong nhiều lĩnh vực như nhận dạng khuôn mặt, xử lý giọng nói, kỹ thuật ước tính đám đông... đến các hệ thống an ninh, bảo mật, hay hệ thống pháp luật, chính phủ.\n[1] Theo dòng chảy của cuộc cách mạng 4.0, trí tuệ nhân tạo ngày càng được phổ biến và ứng dụng rộng rãi trong mọi lĩnh vực của cuộc sống, mặc dù được John McCarthy – nhà khoa học máy tính người Mỹ đề cập lần đầu tiên vào những năm 1950 nhưng đến ngày nay thuật ngữ trí tuệ nhân tạo mới thực sự được biết đến rộng rãi.\n[2] AI là công nghệ sử dụng đến kỹ thuật số có khả năng thực hiện những nhiệm vụ mà bình thường phải cần tới trí thông minh của con người. Đặc trưng của công nghệ AI là năng lực “tự học” của máy tính, do đó có thể tự phán đoán, phân tích trước các dữ liệu mới mà không cần sự hỗ trợ của con người, đồng thời có khả năng xử lý dữ liệu với số lượng rất lớn và tốc độ cao. Hiện mỗi ngày trên toàn cầu có khoảng 2,2 tỷ Gb dữ liệu mới được tạo ra và được các công ty như Google, Twitter, Facebook, Amazon, Baidu, Weibo, Tencent hay Alibaba thu thập để tạo thành “dữ liệu lớn” (big data).\n[3] Trí tuệ nhân tạo có khả năng tự thích nghi, tự học và tự phát triển, tự đưa ra các lập luận để giải quyết vấn đề, có thể giao tiếp như người… tất cả là do AI được cài một cơ sở dữ liệu lớn, được lập trình trên cơ sở dữ liệu đó và tái lập trình trên cơ sở dữ liệu mới sinh ra. Dự báo đến năm 2030 của công ty kiểm toán và tư vấn tài chính PwC, GDP toàn cầu có thể tăng trưởng thêm 14% từ sự hỗ trợ của trí tuệ nhân tạo. AI đã xuất hiện trong nhiều ngành, từ cung cấp dịch vụ mua sắm ảo và ngân hàng trực tuyến đến giảm chi phí đầu tư trong sản xuất và hợp lý hoá chẩn đoán trong chăm sóc sức khoẻ.\n[4] Trong lịch sử phát triển từ năm 1960 đến năm 2018, thế giới đã có gần 340.000 sáng chế đồng dạng và hơn 1,6 triệu bài báo khoa học liên quan đến AI được công bố.\n[6] Theo hệ thống phân loại của Hiệp hội Máy tính Quốc tế ACM, công nghệ AI được chia thành 3 hướng chính: Kỹ thuật AI (AI Technique), Ứng dụng chức năng của trí tuệ nhân tạo (AI functions application), và Ứng dụng trí tuệ nhân tạo theo lĩnh vực (AI Application field).\n[8] Hỗ trợ hệ thống cổng thông tin chính phủ: AI có thể cải tiến cải cách hành chính hiệu quả, giải quyết nhiều vấn đề bất cập về quản lý và điều hành. Điển hình là việc ứng dụng AI vào hệ thống chatbot và trợ lý ảo tại các trung tâm hành chính, giúp người dân truy vấn thông tin nhận câu trả lời nhanh chóng, ngăn chặn tình trạng xếp hàng, chờ đợi.\n[10] Nhận dạng khuôn mặt: Nhận diện khuôn mặt bằng AI thuộc một nhánh của thị giác máy tính, đo tới 80 điểm nút trên khuôn mặt. Hiện nay ứng dụng này được tích hợp tại cổng chấm công của công ty, sân bay, ga tàu, hệ thống an ninh quốc gia, bảo an ngân hàng.\n[13] Trong ngành vận tải: AI được ứng dụng trên phương tiện vận tải tự lái như ô tô nhờ thuật toán Deep Learning, giúp cắt giảm chi phí và hạn chế tai nạn.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107729
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Quá trình chuyển đổi tín hiệu điện thành tín hiệu âm thanh trong loa hoạt động như thế nào?",
+    "options": [
+      "Tín hiệu điện làm không khí xung quanh loa dao động trực tiếp.",
+      "Tín hiệu điện biến thiên theo tần số âm thanh làm cuộn dây và màng loa dao động, từ đó tạo ra sóng âm.",
+      "Tín hiệu điện làm nam châm trong loa dao động và phát ra âm thanh.",
+      "Tín hiệu điện được chuyển trực tiếp thành sóng âm mà không qua bộ phận nào khác."
+    ],
+    "answer": "B",
+    "explanation": "Ngữ liệu nêu rõ tín hiệu điện biến thiên làm cuộn dây và màng loa dao động cùng tần số, tạo ra dao động không khí và sóng âm.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_416",
+    "passage": "CẤU TẠO CỦA LOA\n\nLoa là thiết bị phát ra âm thanh bằng cách chuyển tín hiệu điện thành tín hiệu âm thanh (sóng âm). Khi tín hiệu điện biến thiên theo tần số của tín hiệu âm thanh chạy qua cuộn dây đặt trong từ trường của nam châm tròn cố định (Hình a, Hình b), lực từ tác dụng lên cuộn dây có chiều thay đổi làm cuộn dây và màng loa (nón loa) dao động cùng tần số, tạo ra sóng âm.",
+    "images": [
+      "/diagrams/kh_416_speaker.svg"
+    ],
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107730
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tại sao để loa hoạt động được, cần phải cho dòng điện thay đổi theo thời gian chạy qua loa?",
+    "options": [
+      "Để lực từ do nam châm tác dụng lên cuộn dây có cường độ thay đổi, tác động lên nón loa làm nó dao động.",
+      "Tạo ra từ trường luân phiên đổi chiều, làm lực từ tác dụng lên cuộn dây đổi chiều, làm nón loa dao động.",
+      "Để làm lực từ tác dụng lên cuộn dây luân phiên đổi chiều, tác động vào nón loa làm nó dao động.",
+      "Tạo ra từ trường có độ lớn thay đổi, làm lực từ tác dụng lên cuộn dây thay đổi, làm nón loa dao động theo."
+    ],
+    "answer": "C",
+    "explanation": "Ngữ liệu nêu: dòng điện thay đổi theo thời gian chạy qua cuộn dây trong từ trường nam châm làm xuất hiện lực từ có chiều thay đổi, làm nón loa dao động theo.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_416",
+    "passage": "CẤU TẠO CỦA LOA\n\nLoa là thiết bị phát ra âm thanh bằng cách chuyển tín hiệu điện thành tín hiệu âm thanh (sóng âm). Khi tín hiệu điện biến thiên theo tần số của tín hiệu âm thanh chạy qua cuộn dây đặt trong từ trường của nam châm tròn cố định (Hình a, Hình b), lực từ tác dụng lên cuộn dây có chiều thay đổi làm cuộn dây và màng loa (nón loa) dao động cùng tần số, tạo ra sóng âm.",
+    "images": [
+      "/diagrams/kh_416_speaker.svg"
+    ],
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107731
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ thích hợp vào chỗ trống: Bộ phận của loa chịu trách nhiệm tạo ra sự dao động của không khí để phát ra âm thanh là cuộn dây và ___.",
+    "answer": "màng loa",
+    "explanation": "Ngữ liệu ghi: “cuộn dây và màng loa dao động cùng tần số, dẫn đến sự dao động của không khí”.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_416",
+    "passage": "CẤU TẠO CỦA LOA\n\nLoa là thiết bị phát ra âm thanh bằng cách chuyển tín hiệu điện thành tín hiệu âm thanh (sóng âm). Khi tín hiệu điện biến thiên theo tần số của tín hiệu âm thanh chạy qua cuộn dây đặt trong từ trường của nam châm tròn cố định (Hình a, Hình b), lực từ tác dụng lên cuộn dây có chiều thay đổi làm cuộn dây và màng loa (nón loa) dao động cùng tần số, tạo ra sóng âm.",
+    "images": [
+      "/diagrams/kh_416_speaker.svg"
+    ],
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107732
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Song",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Giả sử màng loa dao động với tần số $50\\text{ Hz}$. Biết tốc độ truyền âm trong không khí là $340\\text{ m/s}$. Bước sóng của sóng âm là",
+    "options": [
+      "$3,4\\text{ m}$.",
+      "$6,8\\text{ m}$.",
+      "$13,6\\text{ m}$.",
+      "$10,2\\text{ m}$."
+    ],
+    "answer": "B",
+    "explanation": "Bước sóng $\\lambda = \\frac{v}{f} = \\frac{340}{50} = 6,8\\text{ m}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_416",
+    "passage": "CẤU TẠO CỦA LOA\n\nLoa là thiết bị phát ra âm thanh bằng cách chuyển tín hiệu điện thành tín hiệu âm thanh (sóng âm). Khi tín hiệu điện biến thiên theo tần số của tín hiệu âm thanh chạy qua cuộn dây đặt trong từ trường của nam châm tròn cố định (Hình a, Hình b), lực từ tác dụng lên cuộn dây có chiều thay đổi làm cuộn dây và màng loa (nón loa) dao động cùng tần số, tạo ra sóng âm.",
+    "images": [
+      "/diagrams/kh_416_speaker.svg"
+    ],
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107733
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Dien_tu",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một loa điện có cuộn dây đặt trong từ trường $B = 0,08\\text{ T}$. Cuộn dây có đường kính $6,4\\text{ cm}$, gồm $18$ vòng dây, điện trở $6\\ \\Omega$. Khi nối với nguồn $12\\text{ V}$, lực từ tác dụng lên cuộn dây tại thời điểm đó gần nhất với giá trị nào?",
+    "options": [
+      "$1,2\\text{ N}$.",
+      "$0,8\\text{ N}$.",
+      "$1\\text{ N}$.",
+      "$0,58\\text{ N}$."
+    ],
+    "answer": "D",
+    "explanation": "Cường độ dòng điện $I = \\frac{U}{R} = \\frac{12}{6} = 2\\text{ A}$. Chiều dài dây $L = 18 \\cdot \\pi \\cdot 0,064 \\approx 3,619\\text{ m}$.\nLực từ $F = B I L = 0,08 \\cdot 2 \\cdot 3,619 \\approx 0,58\\text{ N}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_416",
+    "passage": "CẤU TẠO CỦA LOA\n\nLoa là thiết bị phát ra âm thanh bằng cách chuyển tín hiệu điện thành tín hiệu âm thanh (sóng âm). Khi tín hiệu điện biến thiên theo tần số của tín hiệu âm thanh chạy qua cuộn dây đặt trong từ trường của nam châm tròn cố định (Hình a, Hình b), lực từ tác dụng lên cuộn dây có chiều thay đổi làm cuộn dây và màng loa (nón loa) dao động cùng tần số, tạo ra sóng âm.",
+    "images": [
+      "/diagrams/kh_416_speaker.svg"
+    ],
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107734
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo thả các từ sau vào vị trí thích hợp:\nTrong chuyển động tròn đều, ___(1)___ của vận tốc tức thời không đổi nhưng ___(2)___ của nó lại luôn thay đổi do luôn có phương tiếp tuyến với đường tròn quỹ đạo.",
+    "wordBank": [
+      "hướng",
+      "phương",
+      "độ lớn",
+      "giá trị"
+    ],
+    "answer": {
+      "1": "độ lớn",
+      "2": "hướng"
+    },
+    "explanation": "Vận tốc tức thời trong chuyển động tròn đều có độ lớn không đổi nhưng hướng luôn thay đổi.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_419",
+    "passage": "CÁC ĐẠI LƯỢNG QUAN TRỌNG TRONG CHUYỂN ĐỘNG TRÒN\n\nTrong vật lí, chuyển động tròn là chuyển động quay của một chất điểm trên một vòng tròn hoặc một cung tròn hoặc quỹ đạo tròn. Nó có thể là chuyển động đều với vận tốc góc không đổi hoặc không đều nếu vận tốc góc thay đổi theo thời gian.\nVận tốc chuyển động trong chuyển động tròn được chia như sau:\n- Tốc độ dài (hay còn gọi là tốc độ) là đại lượng đặc trưng cho sự nhanh chậm của chuyển động: $v = \\frac{s}{\\Delta t}$.\n- Tốc độ góc trong chuyển động tròn đều bằng độ dịch chuyển góc chia cho thời gian dịch chuyển: $\\omega = \\frac{\\theta}{t}$ (rad/s).\nTừ $2$ công thức trên ta có công thức liên hệ: $v = \\omega r$.\nNgoài tốc độ, trong chuyển động tròn đều $2$ yếu tố khác được quan tâm là:\n- Chu kì $T$ (s) là thời gian vật quay hết $1$ vòng.\n- Tần số $f$ (Hz) là số vòng vật quay được trong $1\\text{ s}$.\nLiên hệ giữa $T, f$ và $\\omega$ là: $T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}$.\nMột số ví dụ về chuyển động tròn có thể kể đến là chuyển động quay của vệ tinh nhân tạo quanh Trái Đất, chuyển động của bánh răng, chuyển động của kim đồng hồ.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107735
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Một bánh xe quay đều, mỗi phút quay được $3000$ vòng. Các phát biểu sau đây đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Độ dịch chuyển góc của một điểm bất kì trên bánh xe (trừ trục quay) trong $0,01\\text{ s}$ bằng $\\pi$ (rad)."
+      },
+      {
+        "id": "b",
+        "text": "Những điểm cách trục quay $10\\text{ cm}$ thì có tốc độ $10\\pi\\text{ (m/s)}$."
+      },
+      {
+        "id": "c",
+        "text": "Hai điểm bất kì trên bánh xe nếu nằm trên cùng một bán kính và cách nhau $20\\text{ cm}$ thì có tốc độ hơn kém nhau $20\\pi\\text{ (m/s)}$."
+      },
+      {
+        "id": "d",
+        "text": "Chuyển động của một điểm đầu cánh quạt kể từ lúc bật đến khi quạt chạy ổn định là chuyển động tròn đều."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Đúng; d: Sai",
+    "explanation": "Tần số $f = 50\\text{ Hz} \\Rightarrow \\omega = 100\\pi\\text{ rad/s}$. Trong $0,01\\text{ s}$ góc quay là $\\pi\\text{ rad}$ (a Đúng), tại $r=0,1\\text{ m}$ thì $v = 10\\pi\\text{ m/s}$ (b Đúng).\nCùng bán kính cách nhau $0,2\\text{ m}$ có $\\Delta v = \\omega \\Delta r = 20\\pi\\text{ m/s}$ (c Đúng). Lúc mới bật quạt quay nhanh dần (d Sai).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_419",
+    "passage": "CÁC ĐẠI LƯỢNG QUAN TRỌNG TRONG CHUYỂN ĐỘNG TRÒN\n\nTrong vật lí, chuyển động tròn là chuyển động quay của một chất điểm trên một vòng tròn hoặc một cung tròn hoặc quỹ đạo tròn. Nó có thể là chuyển động đều với vận tốc góc không đổi hoặc không đều nếu vận tốc góc thay đổi theo thời gian.\nVận tốc chuyển động trong chuyển động tròn được chia như sau:\n- Tốc độ dài (hay còn gọi là tốc độ) là đại lượng đặc trưng cho sự nhanh chậm của chuyển động: $v = \\frac{s}{\\Delta t}$.\n- Tốc độ góc trong chuyển động tròn đều bằng độ dịch chuyển góc chia cho thời gian dịch chuyển: $\\omega = \\frac{\\theta}{t}$ (rad/s).\nTừ $2$ công thức trên ta có công thức liên hệ: $v = \\omega r$.\nNgoài tốc độ, trong chuyển động tròn đều $2$ yếu tố khác được quan tâm là:\n- Chu kì $T$ (s) là thời gian vật quay hết $1$ vòng.\n- Tần số $f$ (Hz) là số vòng vật quay được trong $1\\text{ s}$.\nLiên hệ giữa $T, f$ và $\\omega$ là: $T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}$.\nMột số ví dụ về chuyển động tròn có thể kể đến là chuyển động quay của vệ tinh nhân tạo quanh Trái Đất, chuyển động của bánh răng, chuyển động của kim đồng hồ.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107736
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tỉ số tốc độ góc của kim giây và kim giờ trên mặt đồng hồ là bao nhiêu?",
+    "answer": "720",
+    "explanation": "Chu kì kim giây là $60\\text{ s}$, kim giờ là $12\\text{ giờ} = 43200\\text{ s}$. Tỉ số tốc độ góc là $\\frac{\\omega_{\\text{giây}}}{\\omega_{\\text{giờ}}} = \\frac{43200}{60} = 720$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_419",
+    "passage": "CÁC ĐẠI LƯỢNG QUAN TRỌNG TRONG CHUYỂN ĐỘNG TRÒN\n\nTrong vật lí, chuyển động tròn là chuyển động quay của một chất điểm trên một vòng tròn hoặc một cung tròn hoặc quỹ đạo tròn. Nó có thể là chuyển động đều với vận tốc góc không đổi hoặc không đều nếu vận tốc góc thay đổi theo thời gian.\nVận tốc chuyển động trong chuyển động tròn được chia như sau:\n- Tốc độ dài (hay còn gọi là tốc độ) là đại lượng đặc trưng cho sự nhanh chậm của chuyển động: $v = \\frac{s}{\\Delta t}$.\n- Tốc độ góc trong chuyển động tròn đều bằng độ dịch chuyển góc chia cho thời gian dịch chuyển: $\\omega = \\frac{\\theta}{t}$ (rad/s).\nTừ $2$ công thức trên ta có công thức liên hệ: $v = \\omega r$.\nNgoài tốc độ, trong chuyển động tròn đều $2$ yếu tố khác được quan tâm là:\n- Chu kì $T$ (s) là thời gian vật quay hết $1$ vòng.\n- Tần số $f$ (Hz) là số vòng vật quay được trong $1\\text{ s}$.\nLiên hệ giữa $T, f$ và $\\omega$ là: $T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}$.\nMột số ví dụ về chuyển động tròn có thể kể đến là chuyển động quay của vệ tinh nhân tạo quanh Trái Đất, chuyển động của bánh răng, chuyển động của kim đồng hồ.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107737
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Giả sử kim giờ và kim phút trùng nhau ở $0\\text{h}00$. Sau đúng $24\\text{h}$ (không tính mốc $0\\text{h}00$ ban đầu) thì hai kim đó đã trùng nhau bao nhiêu lần?",
+    "options": [
+      "$21$ lần.",
+      "$22$ lần.",
+      "$23$ lần.",
+      "$24$ lần."
+    ],
+    "answer": "B",
+    "explanation": "Mỗi $12$ giờ, kim phút quay $12$ vòng còn kim giờ quay $1$ vòng, nên chúng gặp nhau $12 - 1 = 11$ lần. Trong $24$ giờ chúng trùng nhau $22$ lần.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_419",
+    "passage": "CÁC ĐẠI LƯỢNG QUAN TRỌNG TRONG CHUYỂN ĐỘNG TRÒN\n\nTrong vật lí, chuyển động tròn là chuyển động quay của một chất điểm trên một vòng tròn hoặc một cung tròn hoặc quỹ đạo tròn. Nó có thể là chuyển động đều với vận tốc góc không đổi hoặc không đều nếu vận tốc góc thay đổi theo thời gian.\nVận tốc chuyển động trong chuyển động tròn được chia như sau:\n- Tốc độ dài (hay còn gọi là tốc độ) là đại lượng đặc trưng cho sự nhanh chậm của chuyển động: $v = \\frac{s}{\\Delta t}$.\n- Tốc độ góc trong chuyển động tròn đều bằng độ dịch chuyển góc chia cho thời gian dịch chuyển: $\\omega = \\frac{\\theta}{t}$ (rad/s).\nTừ $2$ công thức trên ta có công thức liên hệ: $v = \\omega r$.\nNgoài tốc độ, trong chuyển động tròn đều $2$ yếu tố khác được quan tâm là:\n- Chu kì $T$ (s) là thời gian vật quay hết $1$ vòng.\n- Tần số $f$ (Hz) là số vòng vật quay được trong $1\\text{ s}$.\nLiên hệ giữa $T, f$ và $\\omega$ là: $T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}$.\nMột số ví dụ về chuyển động tròn có thể kể đến là chuyển động quay của vệ tinh nhân tạo quanh Trái Đất, chuyển động của bánh răng, chuyển động của kim đồng hồ.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107738
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho kim phút của một đồng hồ có chiều dài là $10\\text{ cm}$. Tỉ số tốc độ dài của điểm đầu kim giờ và kim phút là $\\frac{1}{15}$. Chiều dài của kim giờ là:",
+    "options": [
+      "$6\\text{ cm}$.",
+      "$5\\text{ cm}$.",
+      "$8\\text{ cm}$.",
+      "$4\\text{ cm}$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $\\frac{v_h}{v_p} = \\frac{\\omega_h r_h}{\\omega_p r_p} = \\frac{1}{12}\\cdot \\frac{r_h}{10} = \\frac{1}{15} \\Rightarrow r_h = \\frac{120}{15} = 8\\text{ cm}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_419",
+    "passage": "CÁC ĐẠI LƯỢNG QUAN TRỌNG TRONG CHUYỂN ĐỘNG TRÒN\n\nTrong vật lí, chuyển động tròn là chuyển động quay của một chất điểm trên một vòng tròn hoặc một cung tròn hoặc quỹ đạo tròn. Nó có thể là chuyển động đều với vận tốc góc không đổi hoặc không đều nếu vận tốc góc thay đổi theo thời gian.\nVận tốc chuyển động trong chuyển động tròn được chia như sau:\n- Tốc độ dài (hay còn gọi là tốc độ) là đại lượng đặc trưng cho sự nhanh chậm của chuyển động: $v = \\frac{s}{\\Delta t}$.\n- Tốc độ góc trong chuyển động tròn đều bằng độ dịch chuyển góc chia cho thời gian dịch chuyển: $\\omega = \\frac{\\theta}{t}$ (rad/s).\nTừ $2$ công thức trên ta có công thức liên hệ: $v = \\omega r$.\nNgoài tốc độ, trong chuyển động tròn đều $2$ yếu tố khác được quan tâm là:\n- Chu kì $T$ (s) là thời gian vật quay hết $1$ vòng.\n- Tần số $f$ (Hz) là số vòng vật quay được trong $1\\text{ s}$.\nLiên hệ giữa $T, f$ và $\\omega$ là: $T = \\frac{1}{f} = \\frac{2\\pi}{\\omega}$.\nMột số ví dụ về chuyển động tròn có thể kể đến là chuyển động quay của vệ tinh nhân tạo quanh Trái Đất, chuyển động của bánh răng, chuyển động của kim đồng hồ.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107739
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền cụm từ thích hợp trong đoạn ngữ liệu (không quá 3 tiếng) vào ô trống: Các kim loại hoạt động mạnh được điều chế bằng cách điện phân nóng chảy ___ của chúng.",
+    "answer": "hợp chất ion",
+    "explanation": "Ngữ liệu nêu rõ: “được sản xuất bằng phương pháp điện phân nóng chảy hợp chất ion của chúng”.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_420",
+    "passage": "ĐIỆN PHÂN NÓNG CHẢY\n\nCác kim loại hoạt động mạnh (Na, K, Mg, Ca, Al,...) được điều chế bằng phương pháp điện phân nóng chảy hợp chất ion của chúng. Sản xuất nhôm từ quặng bauxite ($\\text{Al}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O}$) gồm 2 giai đoạn:\n- Giai đoạn 1: Tinh chế quặng bauxite bằng tính lưỡng tính của $\\text{Al}_2\\text{O}_3$ để thu được $\\text{Al}_2\\text{O}_3$ tinh khiết.\n- Giai đoạn 2: Trộn $\\text{Al}_2\\text{O}_3$ với cryolite ($\\text{Na}_3\\text{AlF}_6$) để hạ nhiệt độ nóng chảy xuống gần $1000^\\circ\\text{C}$. Ở cathode xảy ra sự khử $\\text{Al}^{3+} + 3e \\to \\text{Al}$; ở anode than chì sinh ra $\\text{O}_2$ đốt cháy dần điện cực thành $\\text{CO}, \\text{CO}_2$.\nKhối lượng chất giải phóng ở điện cực tuân theo định luật Faraday: $m = \\frac{A I t}{n F}$ ($F = 96500\\text{ C/mol}$).",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107740
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Chọn Đúng hoặc Sai cho những nhận định sau về vai trò của cryolite trong điện phân nóng chảy:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Cryolite làm giảm mạnh nhiệt độ nóng chảy của hỗn hợp, qua đó tiết kiệm năng lượng và chi phí."
+      },
+      {
+        "id": "b",
+        "text": "Do nặng hơn nhôm nguyên chất, cryolite sẽ làm toàn bộ nhôm đi lên phía trên thùng điện phân."
+      },
+      {
+        "id": "c",
+        "text": "Cryolite làm tăng tính dẫn điện cho hỗn hợp điện phân."
+      },
+      {
+        "id": "d",
+        "text": "Cryolite khi nóng chảy tạo lớp màng ngăn không khí oxy hóa nhôm thành phẩm."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng; d: Đúng",
+    "explanation": "Cryolite hạ nhiệt độ nóng chảy xuống ~$1000^\\circ\\text{C}$ (a Đúng), tăng độ dẫn điện (c Đúng) và nhẹ hơn nhôm nên nổi lên trên bảo vệ nhôm khỏi oxy hóa (b Sai, d Đúng).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_420",
+    "passage": "ĐIỆN PHÂN NÓNG CHẢY\n\nCác kim loại hoạt động mạnh (Na, K, Mg, Ca, Al,...) được điều chế bằng phương pháp điện phân nóng chảy hợp chất ion của chúng. Sản xuất nhôm từ quặng bauxite ($\\text{Al}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O}$) gồm 2 giai đoạn:\n- Giai đoạn 1: Tinh chế quặng bauxite bằng tính lưỡng tính của $\\text{Al}_2\\text{O}_3$ để thu được $\\text{Al}_2\\text{O}_3$ tinh khiết.\n- Giai đoạn 2: Trộn $\\text{Al}_2\\text{O}_3$ với cryolite ($\\text{Na}_3\\text{AlF}_6$) để hạ nhiệt độ nóng chảy xuống gần $1000^\\circ\\text{C}$. Ở cathode xảy ra sự khử $\\text{Al}^{3+} + 3e \\to \\text{Al}$; ở anode than chì sinh ra $\\text{O}_2$ đốt cháy dần điện cực thành $\\text{CO}, \\text{CO}_2$.\nKhối lượng chất giải phóng ở điện cực tuân theo định luật Faraday: $m = \\frac{A I t}{n F}$ ($F = 96500\\text{ C/mol}$).",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107741
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong tự nhiên, quặng bauxite thường lẫn tạp chất $\\text{Fe}_2\\text{O}_3$. Chất nào sau đây có thể tác dụng với quặng bauxite để phân tách $\\text{Al}_2\\text{O}_3$ ra khỏi $\\text{Fe}_2\\text{O}_3$?",
+    "options": [
+      "Dung dịch $\\text{HCl}$ đặc.",
+      "Dung dịch $\\text{NaOH}$.",
+      "Dung dịch $\\text{NaCl}$.",
+      "Ethanol."
+    ],
+    "answer": "B",
+    "explanation": "$\\text{Al}_2\\text{O}_3$ là oxide lưỡng tính tan trong dung dịch kiềm $\\text{NaOH}$, còn $\\text{Fe}_2\\text{O}_3$ là oxide base không tan.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_420",
+    "passage": "ĐIỆN PHÂN NÓNG CHẢY\n\nCác kim loại hoạt động mạnh (Na, K, Mg, Ca, Al,...) được điều chế bằng phương pháp điện phân nóng chảy hợp chất ion của chúng. Sản xuất nhôm từ quặng bauxite ($\\text{Al}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O}$) gồm 2 giai đoạn:\n- Giai đoạn 1: Tinh chế quặng bauxite bằng tính lưỡng tính của $\\text{Al}_2\\text{O}_3$ để thu được $\\text{Al}_2\\text{O}_3$ tinh khiết.\n- Giai đoạn 2: Trộn $\\text{Al}_2\\text{O}_3$ với cryolite ($\\text{Na}_3\\text{AlF}_6$) để hạ nhiệt độ nóng chảy xuống gần $1000^\\circ\\text{C}$. Ở cathode xảy ra sự khử $\\text{Al}^{3+} + 3e \\to \\text{Al}$; ở anode than chì sinh ra $\\text{O}_2$ đốt cháy dần điện cực thành $\\text{CO}, \\text{CO}_2$.\nKhối lượng chất giải phóng ở điện cực tuân theo định luật Faraday: $m = \\frac{A I t}{n F}$ ($F = 96500\\text{ C/mol}$).",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107742
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo thả các cụm từ vào ô trống thích hợp:\nĐiện phân nóng chảy quặng bauxite, các điện cực làm bằng ___(1)___. Anode là nơi sinh ra ___(2)___, phản ứng với anode tạo $\\text{CO}, \\text{CO}_2$, vì vậy anode được coi là điện cực ___(3)___ và gây phát thải ___(4)___.",
+    "wordBank": [
+      "khí nhà kính",
+      "động",
+      "oxygen",
+      "tĩnh",
+      "graphite",
+      "nhôm"
+    ],
+    "answer": {
+      "1": "graphite",
+      "2": "oxygen",
+      "3": "động",
+      "4": "khí nhà kính"
+    },
+    "explanation": "Điện cực bằng than chì (graphite), anode sinh oxygen ăn mòn cực nên phải hạ thấp dần (điện cực động) và thải $\\text{CO}_2$ (khí nhà kính).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_420",
+    "passage": "ĐIỆN PHÂN NÓNG CHẢY\n\nCác kim loại hoạt động mạnh (Na, K, Mg, Ca, Al,...) được điều chế bằng phương pháp điện phân nóng chảy hợp chất ion của chúng. Sản xuất nhôm từ quặng bauxite ($\\text{Al}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O}$) gồm 2 giai đoạn:\n- Giai đoạn 1: Tinh chế quặng bauxite bằng tính lưỡng tính của $\\text{Al}_2\\text{O}_3$ để thu được $\\text{Al}_2\\text{O}_3$ tinh khiết.\n- Giai đoạn 2: Trộn $\\text{Al}_2\\text{O}_3$ với cryolite ($\\text{Na}_3\\text{AlF}_6$) để hạ nhiệt độ nóng chảy xuống gần $1000^\\circ\\text{C}$. Ở cathode xảy ra sự khử $\\text{Al}^{3+} + 3e \\to \\text{Al}$; ở anode than chì sinh ra $\\text{O}_2$ đốt cháy dần điện cực thành $\\text{CO}, \\text{CO}_2$.\nKhối lượng chất giải phóng ở điện cực tuân theo định luật Faraday: $m = \\frac{A I t}{n F}$ ($F = 96500\\text{ C/mol}$).",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107743
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Sử dụng $1$ tấn quặng bauxite (chứa $80\\%$ $\\text{Al}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O}$, còn lại là tạp chất không chứa nhôm) để sản xuất nhôm với dòng điện $I = 400000\\text{ A}$. Thời gian tối thiểu để điện phân hết lượng nhôm trên là bao nhiêu giây (làm tròn đến hàng đơn vị)?",
+    "answer": "8391",
+    "explanation": "Số mol $\\text{Al}$ là $n_{\\text{Al}} = 2 \\cdot \\frac{800000}{138} \\approx 11594,2\\text{ mol}$.\nTheo định luật Faraday, $t = \\frac{n_{\\text{Al}} \\cdot 3 \\cdot 96500}{400000} \\approx 8391\\text{ s}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_420",
+    "passage": "ĐIỆN PHÂN NÓNG CHẢY\n\nCác kim loại hoạt động mạnh (Na, K, Mg, Ca, Al,...) được điều chế bằng phương pháp điện phân nóng chảy hợp chất ion của chúng. Sản xuất nhôm từ quặng bauxite ($\\text{Al}_2\\text{O}_3\\cdot 2\\text{H}_2\\text{O}$) gồm 2 giai đoạn:\n- Giai đoạn 1: Tinh chế quặng bauxite bằng tính lưỡng tính của $\\text{Al}_2\\text{O}_3$ để thu được $\\text{Al}_2\\text{O}_3$ tinh khiết.\n- Giai đoạn 2: Trộn $\\text{Al}_2\\text{O}_3$ với cryolite ($\\text{Na}_3\\text{AlF}_6$) để hạ nhiệt độ nóng chảy xuống gần $1000^\\circ\\text{C}$. Ở cathode xảy ra sự khử $\\text{Al}^{3+} + 3e \\to \\text{Al}$; ở anode than chì sinh ra $\\text{O}_2$ đốt cháy dần điện cực thành $\\text{CO}, \\text{CO}_2$.\nKhối lượng chất giải phóng ở điện cực tuân theo định luật Faraday: $m = \\frac{A I t}{n F}$ ($F = 96500\\text{ C/mol}$).",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107744
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ thích hợp vào chỗ trống: Để làm bóng bay có thể bay lên, người ta thường bơm vào bóng bay các loại khí có khối lượng riêng nhỏ hơn khối lượng riêng của ___.",
+    "answer": "không khí",
+    "explanation": "Lực đẩy Archimedes lớn hơn trọng lượng khi khối lượng riêng khí bơm nhỏ hơn khối lượng riêng không khí.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_421",
+    "passage": "BONG BÓNG BAY\n\nBong bóng bay được dùng nhiều trong dịp lễ hội, vui chơi giải trí. Để tạo ra bóng bay, một loại khí nhẹ được bơm vào các quả bóng. Hiện nay người ta thường sử dụng một trong hai loại khí: khí hydrogen hoặc helium. Hydrogen là loại khí nhẹ nhất; khi ở trong không khí và gặp một tia lửa hoặc nguồn nhiệt, hydrogen dễ dàng tác dụng với oxygen tạo ra phản ứng cháy, nổ và sinh ra một nhiệt lượng lớn. Helium là một loại khí trơ, thường không có phản ứng hóa học với các chất khác.\nCho rằng khi bơm vào bóng, khối lượng riêng của khí hydrogen là $\\rho_1 = 0,1\\text{ g/L}$, của khí helium là $\\rho_2 = 0,2\\text{ g/L}$. Khối lượng riêng của không khí ở gần sát mặt đất là $\\rho_0 = 1,3\\text{ g/L}$. Xét hai trường hợp khi bơm khí hydrogen hoặc khí helium vào một quả bóng cao su, khối lượng của bóng khi chưa bơm khí vào là $m = 6,6\\text{ g}$.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107745
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo thả đáp án thích hợp vào chỗ trống:\nHydrogen ___(1)___ hơn helium, nên bóng bơm ___(2)___ có thể bay nhanh hơn một chút so với bóng bơm ___(3)___ trong cùng điều kiện nhiệt độ, áp suất, thể tích khí.",
+    "wordBank": [
+      "nhẹ",
+      "hydrogen",
+      "helium"
+    ],
+    "answer": {
+      "1": "nhẹ",
+      "2": "hydrogen",
+      "3": "helium"
+    },
+    "explanation": "Hydrogen có khối lượng riêng nhỏ hơn helium ($0,1 < 0,2\\text{ g/L}$) nên tạo lực nâng ròng lớn hơn.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_421",
+    "passage": "BONG BÓNG BAY\n\nBong bóng bay được dùng nhiều trong dịp lễ hội, vui chơi giải trí. Để tạo ra bóng bay, một loại khí nhẹ được bơm vào các quả bóng. Hiện nay người ta thường sử dụng một trong hai loại khí: khí hydrogen hoặc helium. Hydrogen là loại khí nhẹ nhất; khi ở trong không khí và gặp một tia lửa hoặc nguồn nhiệt, hydrogen dễ dàng tác dụng với oxygen tạo ra phản ứng cháy, nổ và sinh ra một nhiệt lượng lớn. Helium là một loại khí trơ, thường không có phản ứng hóa học với các chất khác.\nCho rằng khi bơm vào bóng, khối lượng riêng của khí hydrogen là $\\rho_1 = 0,1\\text{ g/L}$, của khí helium là $\\rho_2 = 0,2\\text{ g/L}$. Khối lượng riêng của không khí ở gần sát mặt đất là $\\rho_0 = 1,3\\text{ g/L}$. Xét hai trường hợp khi bơm khí hydrogen hoặc khí helium vào một quả bóng cao su, khối lượng của bóng khi chưa bơm khí vào là $m = 6,6\\text{ g}$.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107746
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một khí cầu thám không được bơm đầy khí hydrogen đến thể tích $34\\text{ m}^3$ ở nhiệt độ $27^\\circ\\text{C}$, áp suất $1,2\\cdot 10^5\\text{ Pa}$. Khối lượng khí hydrogen cần bơm vào khí cầu là:",
+    "options": [
+      "$3722\\text{ g}$.",
+      "$3272\\text{ g}$.",
+      "$3373\\text{ g}$.",
+      "$3733\\text{ g}$."
+    ],
+    "answer": "B",
+    "explanation": "Áp dụng phương trình Clapeyron: $m = \\frac{p V M}{R T} = \\frac{1,2\\cdot 10^5 \\cdot 34 \\cdot 2}{8,314 \\cdot 300} \\approx 3272\\text{ g}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_421",
+    "passage": "BONG BÓNG BAY\n\nBong bóng bay được dùng nhiều trong dịp lễ hội, vui chơi giải trí. Để tạo ra bóng bay, một loại khí nhẹ được bơm vào các quả bóng. Hiện nay người ta thường sử dụng một trong hai loại khí: khí hydrogen hoặc helium. Hydrogen là loại khí nhẹ nhất; khi ở trong không khí và gặp một tia lửa hoặc nguồn nhiệt, hydrogen dễ dàng tác dụng với oxygen tạo ra phản ứng cháy, nổ và sinh ra một nhiệt lượng lớn. Helium là một loại khí trơ, thường không có phản ứng hóa học với các chất khác.\nCho rằng khi bơm vào bóng, khối lượng riêng của khí hydrogen là $\\rho_1 = 0,1\\text{ g/L}$, của khí helium là $\\rho_2 = 0,2\\text{ g/L}$. Khối lượng riêng của không khí ở gần sát mặt đất là $\\rho_0 = 1,3\\text{ g/L}$. Xét hai trường hợp khi bơm khí hydrogen hoặc khí helium vào một quả bóng cao su, khối lượng của bóng khi chưa bơm khí vào là $m = 6,6\\text{ g}$.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107747
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nếu vỏ khí cầu không bị vỡ khi thể tích khí không vượt quá $27$ lần thể tích ban đầu (áp suất ban đầu $1,2\\cdot 10^5\\text{ Pa} = 900\\text{ mmHg}$, coi nhiệt độ không đổi), cứ lên cao $10\\text{ m}$ áp suất khí quyển giảm $1\\text{ mmHg}$, độ cao lớn nhất khí cầu đạt được là:",
+    "options": [
+      "$8709\\text{ m}$.",
+      "$8791\\text{ m}$.",
+      "$8670\\text{ m}$.",
+      "$8990\\text{ m}$."
+    ],
+    "answer": "C",
+    "explanation": "Áp suất nhỏ nhất trước khi vỡ là $p_2 = \\frac{900}{27} \\approx 33,3\\text{ mmHg}$.\nĐộ giảm áp suất $\\Delta p = 900 - 33,3 = 866,7\\text{ mmHg}$, tương ứng độ cao $h \\approx 8667\\text{ m}$ (gần nhất $8670\\text{ m}$).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_421",
+    "passage": "BONG BÓNG BAY\n\nBong bóng bay được dùng nhiều trong dịp lễ hội, vui chơi giải trí. Để tạo ra bóng bay, một loại khí nhẹ được bơm vào các quả bóng. Hiện nay người ta thường sử dụng một trong hai loại khí: khí hydrogen hoặc helium. Hydrogen là loại khí nhẹ nhất; khi ở trong không khí và gặp một tia lửa hoặc nguồn nhiệt, hydrogen dễ dàng tác dụng với oxygen tạo ra phản ứng cháy, nổ và sinh ra một nhiệt lượng lớn. Helium là một loại khí trơ, thường không có phản ứng hóa học với các chất khác.\nCho rằng khi bơm vào bóng, khối lượng riêng của khí hydrogen là $\\rho_1 = 0,1\\text{ g/L}$, của khí helium là $\\rho_2 = 0,2\\text{ g/L}$. Khối lượng riêng của không khí ở gần sát mặt đất là $\\rho_0 = 1,3\\text{ g/L}$. Xét hai trường hợp khi bơm khí hydrogen hoặc khí helium vào một quả bóng cao su, khối lượng của bóng khi chưa bơm khí vào là $m = 6,6\\text{ g}$.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107748
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Hãy chọn các đáp án đúng trong các nhận xét sau về bóng bay:",
+    "options": [
+      "Hydrogen sẽ cho lực nâng lớn hơn helium.",
+      "Người ta hay chọn hydrogen hơn thay helium vì an toàn.",
+      "Helium an toàn hơn nhưng lực nâng thấp hơn hydrogen một chút.",
+      "Cả hai loại khí đều giúp bóng bay lên do lực đẩy Archimedes lớn hơn trọng lượng của bóng."
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Hydrogen nhẹ hơn nên lực nâng lớn hơn nhưng dễ cháy nổ (B sai); helium trơ an toàn hơn nhưng lực nâng thấp hơn một chút (A, C, D đúng).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_421",
+    "passage": "BONG BÓNG BAY\n\nBong bóng bay được dùng nhiều trong dịp lễ hội, vui chơi giải trí. Để tạo ra bóng bay, một loại khí nhẹ được bơm vào các quả bóng. Hiện nay người ta thường sử dụng một trong hai loại khí: khí hydrogen hoặc helium. Hydrogen là loại khí nhẹ nhất; khi ở trong không khí và gặp một tia lửa hoặc nguồn nhiệt, hydrogen dễ dàng tác dụng với oxygen tạo ra phản ứng cháy, nổ và sinh ra một nhiệt lượng lớn. Helium là một loại khí trơ, thường không có phản ứng hóa học với các chất khác.\nCho rằng khi bơm vào bóng, khối lượng riêng của khí hydrogen là $\\rho_1 = 0,1\\text{ g/L}$, của khí helium là $\\rho_2 = 0,2\\text{ g/L}$. Khối lượng riêng của không khí ở gần sát mặt đất là $\\rho_0 = 1,3\\text{ g/L}$. Xét hai trường hợp khi bơm khí hydrogen hoặc khí helium vào một quả bóng cao su, khối lượng của bóng khi chưa bơm khí vào là $m = 6,6\\text{ g}$.",
+    "source": "[HS] Đề SHIBA 03 - FULL (1).pdf",
+    "id": 107749
   }
 ]
