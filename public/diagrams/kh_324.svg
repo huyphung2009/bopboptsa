@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190" font-family="Arial, sans-serif">
+  <rect width="460" height="190" fill="#ffffff"/>
+  <defs>
+    <marker id="arf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/></marker>
+    <marker id="arrd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/></marker>
+  </defs>
+  <!-- Left: block with F_mst and v -->
+  <line x1="15" y1="125" x2="145" y2="125" stroke="#0f172a" stroke-width="2"/>
+  <rect x="55" y="88" width="45" height="37" fill="#fde047" stroke="#ca8a04" stroke-width="1.5"/>
+  <line x1="100" y1="106" x2="138" y2="106" stroke="#2563eb" stroke-width="2" marker-end="url(#arf)"/>
+  <text x="125" y="96" font-size="12" font-style="italic">v</text>
+  <line x1="70" y1="125" x2="22" y2="125" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arrd)"/>
+  <text x="20" y="108" font-size="11" font-style="italic">F_mst</text>
+  <text x="80" y="168" text-anchor="middle" font-size="11" font-weight="bold">Ma sát trượt</text>
+  <!-- Middle: Walking foot forces 1..5 -->
+  <line x1="175" y1="110" x2="315" y2="110" stroke="#94a3b8" stroke-width="4"/>
+  <path d="M 245 40 L 235 88 Q 232 108 258 106 L 285 95 L 270 40 Z" fill="#fed7aa" stroke="#ea580c" stroke-width="1.4"/>
+  <rect x="215" y="70" width="30" height="40" fill="none" stroke="#dc2626" stroke-dasharray="3,2"/>
+  <rect x="245" y="110" width="30" height="40" fill="none" stroke="#1e3a8a" stroke-dasharray="3,2"/>
+  <line x1="245" y1="110" x2="215" y2="70" stroke="#dc2626" stroke-width="2" marker-end="url(#arrd)"/>
+  <line x1="245" y1="110" x2="245" y2="70" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="3,2" marker-end="url(#arrd)"/>
+  <line x1="245" y1="110" x2="215" y2="110" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="3,2" marker-end="url(#arrd)"/>
+  <line x1="245" y1="110" x2="275" y2="150" stroke="#2563eb" stroke-width="2" marker-end="url(#arf)"/>
+  <line x1="245" y1="110" x2="245" y2="150" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="3,2" marker-end="url(#arf)"/>
+  <line x1="245" y1="110" x2="275" y2="110" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="3,2" marker-end="url(#arf)"/>
+  <text x="195" y="72" font-size="11" font-weight="bold">1</text>
+  <text x="242" y="62" font-size="11" font-weight="bold">2</text>
+  <text x="290" y="106" font-size="11" font-weight="bold">3</text>
+  <text x="242" y="164" font-size="11" font-weight="bold">4</text>
+  <text x="200" y="114" font-size="11" font-weight="bold">5</text>
+  <text x="245" y="180" text-anchor="middle" font-size="11" font-weight="bold">Lực khi đi bộ</text>
+  <!-- Right: Glass on paper on table -->
+  <polygon points="340,75 445,75 430,115 325,115" fill="#f8fafc" stroke="#0f172a" stroke-width="1.4"/>
+  <polygon points="360,82 425,82 415,128 350,128" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.2"/>
+  <ellipse cx="385" cy="96" rx="10" ry="4" fill="#fff" stroke="#0f172a"/>
+  <line x1="385" y1="72" x2="385" y2="96" stroke="#0f172a" stroke-width="2"/>
+  <polygon points="375,48 395,48 390,72 380,72" fill="#e0f2fe" stroke="#0f172a" stroke-width="1.4"/>
+  <text x="385" y="168" text-anchor="middle" font-size="11" font-weight="bold">Kéo giấy dưới li</text>
+</svg>
