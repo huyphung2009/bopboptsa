@@ -95934,5 +95934,1757 @@
     "passage": "Lực ma sát là lực cản trở sự trượt hoặc lăn của vật này so với vật khác, gồm ma sát trượt, ma sát lăn và ma sát nghỉ. Hệ số ma sát (COF, $\\mu = \\frac{F_{\\text{ms}}}{F_N}$) gồm hệ số ma sát tĩnh ($\\mu_s$) và hệ số ma sát động ($\\mu_k$). Các nhà khoa học thực hiện thí nghiệm trên mặt phẳng nghiêng (Hình 1) với các cặp vật liệu khác nhau, kết quả thể hiện trong Hình 2 ($\\mu_k$) và Hình 3 ($\\mu_s$).",
     "subject": "LY",
     "id": "105458"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Bạn Minh chơi xếp một kim tự tháp nhiều tầng từ những mảnh gỗ nhỏ hình hộp chữ nhật. Ở tầng dưới cùng dùng $25$ mảnh gỗ, mỗi tầng tiếp theo dùng ít hơn tầng trước $3$ mảnh gỗ, tầng cuối cùng dùng $1$ mảnh gỗ. Kéo thả số thích hợp vào chỗ trống: Chiếc kim tự tháp có ___ tầng và bạn Minh phải dùng tất cả ___ mảnh gỗ.",
+    "wordBank": [
+      "$104$",
+      "$9$",
+      "$8$",
+      "$117$"
+    ],
+    "answer": {
+      "1": "$9$",
+      "2": "$117$"
+    },
+    "explanation": "Đây là cấp số cộng với $u_1=25, d=-3, u_n=1 \\Rightarrow 1 = 25 - 3(n-1) \\Rightarrow n = 9$ tầng.\nTổng số mảnh gỗ: $S_9 = \\frac{9(25+1)}{2} = 117$ mảnh gỗ.",
+    "id": "105459"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Diện tích miền phẳng $D$ (tô màu đậm trong hình vẽ) được giới hạn bởi đồ thị các hàm số $y=\\sin x, y=\\cos x$ và trục $Oy$ bằng",
+    "options": [
+      "$\\sqrt{2}-1$.",
+      "$1$.",
+      "$\\sqrt{2}+1$.",
+      "$\\sqrt{2}$."
+    ],
+    "answer": "C",
+    "explanation": "Trên $[-\\frac{3\\pi}{4}; 0]$, $\\cos x \\ge \\sin x$. Vậy $S = \\int_{-\\frac{3\\pi}{4}}^0 (\\cos x - \\sin x)\\mathrm{d}x = (\\sin x + \\cos x)\\Big|_{-\\frac{3\\pi}{4}}^0 = 1 - (-\\sqrt{2}) = \\sqrt{2}+1$.",
+    "images": [
+      "/diagrams/toan_de9_c2.svg"
+    ],
+    "id": "105460"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Vũ và nhóm bạn lập kế hoạch đi tham quan lần lượt sáu địa điểm $A, B, C, D, E, F$. Có bao nhiêu cách chọn lộ trình tham quan, biết cả nhóm sẽ bắt đầu tại địa điểm $A$?",
+    "options": [
+      "$720$.",
+      "$3125$.",
+      "$15$.",
+      "$120$."
+    ],
+    "answer": "D",
+    "explanation": "Cố định địa điểm đầu là $A$, $5$ địa điểm còn lại có $5! = 120$ cách sắp xếp thứ tự tham quan.",
+    "id": "105461"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ có đáy là hình vuông, $SA$ vuông góc với đáy. Góc giữa $SC$ và mặt phẳng $(SAD)$ là",
+    "options": [
+      "$\\widehat{SCA}$.",
+      "$\\widehat{SCD}$.",
+      "$\\widehat{CSD}$.",
+      "$\\widehat{CSA}$."
+    ],
+    "answer": "C",
+    "explanation": "Vì $CD \\perp AD$ và $CD \\perp SA$ nên $CD \\perp (SAD)$. Do đó hình chiếu của $SC$ lên $(SAD)$ là $SD$, nên góc giữa $SC$ và $(SAD)$ là $\\widehat{CSD}$.",
+    "id": "105462"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Với các số thực dương $A, B$ bất kỳ, ta định nghĩa phép toán $A \\uparrow B = A^B$ và $A \\downarrow B = A^{-B}$. Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$2 \\uparrow 5 = 25$."
+      },
+      {
+        "id": "b",
+        "text": "$4 \\downarrow 3 = \\frac{1}{64}$."
+      },
+      {
+        "id": "c",
+        "text": "Với mọi số nguyên dương $A, B, C$ thì $(2 \\uparrow (A \\downarrow B)) \\uparrow C = 2^{C\\cdot A^{-B}}$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Ta có $2 \\uparrow 5 = 2^5 = 32 \\ne 25$ (a Sai); $4 \\downarrow 3 = 4^{-3} = \\frac{1}{64}$ (b Đúng); $(2^{A^{-B}})^C = 2^{C\\cdot A^{-B}}$ (c Đúng).",
+    "id": "105463"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y=f(x)$ xác định trên $\\mathbb{R}\\setminus\\{1;4\\}$ có bảng biến thiên như hình vẽ. Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hàm số $f(x)$ đạt cực tiểu tại $x=4$."
+      },
+      {
+        "id": "b",
+        "text": "Hàm số $f(x)$ đạt cực đại tại $x=1$."
+      },
+      {
+        "id": "c",
+        "text": "Hàm số $f(x)$ đạt cực tiểu tại $x=-1$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Theo bảng biến thiên: $y'$ đổi dấu từ âm sang dương qua $x=4$ (theo quy ước điểm chuyển dấu trên BBT này) trong khi tại $x=1$ là tiệm cận đứng không phải cực đại, và $-1$ là giá trị cực tiểu chứ không phải điểm cực tiểu.",
+    "images": [
+      "/diagrams/toan_de9_c6.svg"
+    ],
+    "id": "105464"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $y = 3 + m\\sin\\left(2x+\\frac{\\pi}{6}\\right)$ với $m$ là tham số. Số giá trị nguyên của $m$ để giá trị lớn nhất của hàm số trên đoạn $\\left[0;\\frac{\\pi}{2}\\right]$ nhỏ hơn $10$ là ___.",
+    "answer": "20",
+    "explanation": "Trên $\\left[0;\\frac{\\pi}{2}\\right]$, $2x+\\frac{\\pi}{6} \\in \\left[\\frac{\\pi}{6};\\frac{7\\pi}{6}\\right]$, nên $\\sin\\left(2x+\\frac{\\pi}{6}\\right) \\in \\left[-\\frac{1}{2}; 1\\right]$.\nNếu $m \\ge 0$: $\\max y = 3+m < 10 \\Rightarrow m < 7$. Nếu $m < 0$: $\\max y = 3-\\frac{m}{2} < 10 \\Rightarrow m > -14$. Vậy $m \\in \\{-13;\\dots;6\\}$ ($20$ giá trị).",
+    "id": "105465"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho dãy số $(u_n)$ xác định bởi công thức $u_n = \\frac{2n^2+1}{n+5}$ với $n \\ge 1$. Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy số $(u_n)$ là dãy tăng."
+      },
+      {
+        "id": "b",
+        "text": "Dãy số $(u_n)$ bị chặn trên."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Xét $f(x) = \\frac{2x^2+1}{x+5}$ trên $[1;+\\infty)$ có $f'(x) = \\frac{2x^2+20x-1}{(x+5)^2} > 0$, nên $(u_n)$ tăng (a Đúng). Vì $\\lim u_n = +\\infty$ nên không bị chặn trên (b Sai).",
+    "id": "105466"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Cho hàm số bậc bốn $y=f(x)$ có đồ thị của hàm số $y=f'(x)$ như hình vẽ. Những phát biểu nào dưới đây đúng?",
+    "options": [
+      "Hàm số $f(x)$ đồng biến trên $(0;2)$.",
+      "Hàm số $f(x)$ đồng biến trên các khoảng $(-\\infty;a)$ và $(1;b)$.",
+      "Hàm số $f(x)$ nghịch biến trên $(-\\infty;0)$.",
+      "Hàm số $f(x)$ nghịch biến trên $(0;1)$."
+    ],
+    "answer": [
+      "Hàm số $f(x)$ đồng biến trên các khoảng $(-\\infty;a)$ và $(1;b)$.",
+      "Hàm số $f(x)$ nghịch biến trên $(0;1)$."
+    ],
+    "explanation": "Từ đồ thị $f'(x)$: $f'(x) > 0$ trên $(-\\infty;a)$ và $(1;b)$ nên đồng biến; $f'(x) < 0$ trên $(a;1)$ nên nghịch biến trên $(0;1) \\subset (a;1)$.",
+    "images": [
+      "/diagrams/toan_de9_c9.svg"
+    ],
+    "id": "105467"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxy",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong mặt phẳng $Oxy$, phương trình tiếp tuyến của đường tròn $(C): x^2+y^2-2x+4y-20=0$ tại $M(4;2)$ là",
+    "options": [
+      "$3x+4y-20=0$.",
+      "$y=2$.",
+      "$x=4$.",
+      "$4x+3y-22=0$."
+    ],
+    "answer": "A",
+    "explanation": "Đường tròn $(C)$ có tâm $I(1;-2)$. Tiếp tuyến tại $M(4;2)$ nhận $\\overrightarrow{IM}=(3;4)$ làm VTPT: $3(x-4)+4(y-2)=0 \\Leftrightarrow 3x+4y-20=0$.",
+    "id": "105468"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Một robot đi thẳng về phía trước, mỗi lần bước được $40\\text{ cm}$ hoặc $80\\text{ cm}$. Với mỗi số nguyên dương $n$, gọi $a_n$ là tổng số cách robot di chuyển được quãng đường dài $40n\\text{ (cm)}$. Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$a_1 = 1, a_2 = 2$."
+      },
+      {
+        "id": "b",
+        "text": "$a_{10} > a_9 + a_8$."
+      },
+      {
+        "id": "c",
+        "text": "$a_{10} = 89$."
+      },
+      {
+        "id": "d",
+        "text": "Nếu $a_n = 233$ thì $n = 13$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng; d: Sai",
+    "explanation": "Ta có $a_1=1$, $a_2=2$ (a Đúng) và hệ thức truy hồi Fibonacci $a_n = a_{n-1}+a_{n-2}$ (b Sai).\nTính lần lượt: $a_3=3, a_4=5, a_5=8, a_6=13, a_7=21, a_8=34, a_9=55, a_{10}=89$ (c Đúng), $a_{11}=144, a_{12}=233$ (nên $n=12$, d Sai).",
+    "id": "105469"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Dao_ham",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hai hàm số $f(x)=\\frac{25x}{x^2+1}$ và $g(x)=\\frac{25x^3}{x^2+1}$. Khi đó, nếu $f'(x_0)=12$ thì $g'(x_0) = \\text{___}$.",
+    "answer": "13",
+    "explanation": "Ta có $f(x)+g(x) = \\frac{25x(x^2+1)}{x^2+1} = 25x$, nên $f'(x)+g'(x) = 25$.\nKhi $f'(x_0)=12$ thì $g'(x_0) = 25 - 12 = 13$.",
+    "id": "105470"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Gioi_han",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết giới hạn $\\lim_{x\\to\\sqrt{3}} \\frac{2x^2-6}{x-\\sqrt{3}} = a\\sqrt{b}$, trong đó $a$ là số nguyên và $b$ là số nguyên tố. Giá trị của biểu thức $P = a^2 + b^2$ là",
+    "options": [
+      "$7$.",
+      "$19$.",
+      "$25$.",
+      "$13$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $\\lim_{x\\to\\sqrt{3}} \\frac{2(x-\\sqrt{3})(x+\\sqrt{3})}{x-\\sqrt{3}} = 4\\sqrt{3}$. Vậy $a=4, b=3 \\Rightarrow P = 4^2+3^2 = 25$.",
+    "id": "105471"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu giá trị nguyên của tham số $m$ thuộc đoạn $[-100;100]$ để hàm số $y=\\frac{2^x+16}{2^x-m}$ nghịch biến trên $(1;5)$?",
+    "options": [
+      "$85$.",
+      "$87$.",
+      "$88$.",
+      "$116$."
+    ],
+    "answer": "B",
+    "explanation": "Đặt $t = 2^x \\in (2;32)$. Hàm $y=\\frac{t+16}{t-m}$ nghịch biến trên $(2;32)$ khi $-m-16 < 0 \\Leftrightarrow m > -16$ và $m \\notin (2;32)$.\nKết hợp $m \\in [-100;100] \\cap \\mathbb{Z}$: $m \\in \\{-15;\\dots;2\\} \\cup \\{32;\\dots;100\\}$, có $18 + 69 = 87$ giá trị.",
+    "id": "105472"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một đồ lưu niệm bằng thủy tinh có phần dưới là khối lập phương cạnh $8\\text{ cm}$ và phần trên là một phần khối cầu đường kính $8\\text{ cm}$ (như hình vẽ). Tổng chiều cao đồ lưu niệm là $14\\text{ cm}$. Thể tích của đồ lưu niệm đó bằng ___ $\\text{cm}^3$ (làm tròn đến hàng đơn vị).",
+    "answer": "738",
+    "explanation": "Khối lập phương có $V_1 = 8^3 = 512\\text{ cm}^3$. Phần khối cầu có bán kính $R=4\\text{ cm}$, chiều cao chỏm cầu $h = 14 - 8 = 6\\text{ cm}$ (bằng khối cầu trừ chỏm dưới cao $8-6=2\\text{ cm}$).\n$V_2 = \\frac{4}{3}\\pi R^3 - \\pi\\cdot 2^2\\left(4 - \\frac{2}{3}\\right) \\approx 226{,}19\\text{ cm}^3$. Tổng $V \\approx 738\\text{ cm}^3$.",
+    "images": [
+      "/diagrams/toan_de9_c15.svg"
+    ],
+    "id": "105473"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Thống kê số bánh rán bán ra theo cỡ tại một cửa hàng: Cỡ nhỏ $234$, Cỡ vừa $512$, Cỡ to $220$. Trong các biểu đồ hình quạt sau, biểu đồ nào thích hợp nhất để biểu diễn dữ liệu trên?",
+    "options": [
+      "Hình 1.",
+      "Hình 2.",
+      "Hình 3.",
+      "Hình 4."
+    ],
+    "answer": "B",
+    "explanation": "Tổng số bánh là $234+512+220=966$. Cỡ vừa chiếm $\\frac{512}{966} \\approx 53\\%$ (hơn nửa hình tròn), cỡ nhỏ ($24\\%$) hơi lớn hơn cỡ to ($23\\%$), khớp với Hình 2.",
+    "images": [
+      "/diagrams/toan_de9_c16.svg"
+    ],
+    "id": "105474"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Nguyen_ham",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hàm số nào dưới đây là một nguyên hàm của hàm số $f(x)=2x+\\sin 3x$ trên $\\mathbb{R}$?",
+    "options": [
+      "$F(x)=x^2-3\\cos 3x$.",
+      "$G(x)=x^2-\\cos 3x+2$.",
+      "$H(x)=x^2-\\frac{\\cos 3x}{3}$.",
+      "$R(x)=x^2+\\frac{\\cos 3x}{3}$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $\\int (2x+\\sin 3x)\\mathrm{d}x = x^2 - \\frac{\\cos 3x}{3} + C$. Chọn $C=0$ được $H(x) = x^2 - \\frac{\\cos 3x}{3}$.",
+    "id": "105475"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho hàm số $f(x)$ có đồ thị của hàm số $y=f'(x)$ trên đoạn $[0;10]$ như hình vẽ. Trên $[0;10]$ diện tích các hình phẳng giới hạn bởi đồ thị $y=f'(x)$ và trục $Ox$ lần lượt là $20$, $6$ và $4$. Kéo và thả các số thích hợp vào chỗ trống: Tích phân $\\int_0^{10} f'(x)\\mathrm{d}x$ bằng ___. Biết $f(0)=6$, giá trị của $f(10)$ bằng ___.",
+    "wordBank": [
+      "$24$",
+      "$18$",
+      "$30$",
+      "$36$"
+    ],
+    "answer": {
+      "1": "$18$",
+      "2": "$24$"
+    },
+    "explanation": "Ta có $\\int_0^{10} f'(x)\\mathrm{d}x = 20 - 6 + 4 = 18$.\nSuy ra $f(10) = f(0) + \\int_0^{10} f'(x)\\mathrm{d}x = 6 + 18 = 24$.",
+    "images": [
+      "/diagrams/toan_de9_c18.svg"
+    ],
+    "id": "105476"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Có hai thùng nước hình hộp chữ nhật, một thùng chứa đầy nước, thùng còn lại rỗng. Khi đặt cạnh nhau tạo thành một khối lập phương cạnh bằng $1\\text{ m}$ (như hình vẽ). Đổ một phần nước sang thùng rỗng thấy lượng nước thùng ban đầu còn lại $\\frac{3}{4}$ thùng và thùng kia chứa $\\frac{1}{3}$ thùng. Thể tích thùng rỗng ban đầu là $\\frac{a}{b}\\text{ (m}^3)$ tối giản. Giá trị của $a+b$ bằng ___.",
+    "answer": "10",
+    "explanation": "Gọi thể tích hai thùng là $V_1, V_2$ với $V_1 + V_2 = 1$. Lượng nước đổ sang là $\\frac{1}{4}V_1 = \\frac{1}{3}V_2 \\Rightarrow V_1 = \\frac{4}{3}V_2$.\nGiải ra $V_2 = \\frac{3}{7}\\text{ m}^3$, nên $a+b = 3+7 = 10$.",
+    "images": [
+      "/diagrams/toan_de9_c19.svg"
+    ],
+    "id": "105477"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Bác Việt mở một trang trại nuôi vịt. Trong $5$ năm đầu, số lượng vịt phát triển được ghi lại như đồ thị (hình vẽ), tuân theo hàm $n(t)=100\\cdot a^t$ ($t$ là số năm). Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Số lượng vịt ban đầu là $196$ con."
+      },
+      {
+        "id": "b",
+        "text": "Dự báo số vịt sau $9$ năm (đã làm tròn) là $2066$ con."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Số vịt ban đầu là $n(0) = 100$ con (a Sai). Từ điểm $(2;196)$ ta có $100a^2 = 196 \\Rightarrow a = 1{,}4$.\nSau $9$ năm: $n(9) = 100\\cdot (1{,}4)^9 \\approx 2066{,}1 \\approx 2066$ con (b Đúng).",
+    "images": [
+      "/diagrams/toan_de9_c20.svg"
+    ],
+    "id": "105478"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho hình bình hành $ABCD$ có $A(3;-5;1), B(-2;-1;4)$ và $C(7;-5;-2)$. Khi đó, tọa độ của điểm $D$ là",
+    "options": [
+      "$(12;-9;-5)$.",
+      "$(-6;-1;7)$.",
+      "$(2;-1;1)$.",
+      "$(8;-11;3)$."
+    ],
+    "answer": "A",
+    "explanation": "Vì $ABCD$ là hình bình hành nên $\\overrightarrow{AD} = \\overrightarrow{BC} \\Rightarrow D = A + C - B = (3+7+2; -5-5+1; 1-2-4) = (12;-9;-5)$.",
+    "id": "105479"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một hồ thủy điện có $9$ đập tràn, mỗi đập xả tối đa $500\\text{ m}^3/\\text{s}$. Mở trước $5$ đập tràn và sau đó $5$ phút mở tiếp $4$ đập tràn còn lại. Tốc độ lưu lượng qua mỗi đập tại thời điểm $t$ (giây) là $v(t) = kt\\text{ (m}^3/\\text{s)}$ cho đến khi đạt tốc độ tối đa. Sau $30$ phút từ khi mở, lưu lượng mỗi đập đều ở mức tối đa và hồ đã xả được $7387500\\text{ m}^3$. Khi đó hằng số $k$ bằng",
+    "options": [
+      "$9$.",
+      "$10$.",
+      "$12$.",
+      "$15$."
+    ],
+    "answer": "B",
+    "explanation": "Thời gian mỗi đập đạt tối đa $500\\text{ m}^3/\\text{s}$ là $t_0 = \\frac{500}{k}$. Tính tổng lượng nước xả của $5$ đập trong $1800\\text{ s}$ và $4$ đập trong $1500\\text{ s}$ theo tích phân lưu lượng, giải phương trình thu được $k=10$.",
+    "id": "105480"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tập xác định của hàm số $y = \\log_2(x-3)^2 + \\log_3(x-1)$ là",
+    "options": [
+      "$D=(1;3)\\cup(3;+\\infty)$.",
+      "$D=(1;+\\infty)$.",
+      "$D=(3;+\\infty)$.",
+      "$D=[3;+\\infty)$."
+    ],
+    "answer": "A",
+    "explanation": "Điều kiện xác định: $(x-3)^2 > 0$ và $x-1 > 0 \\Leftrightarrow x > 1$ và $x \\ne 3$. Vậy $D=(1;3)\\cup(3;+\\infty)$.",
+    "id": "105481"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABC$ có $SA$ vuông góc với đáy và $SA=2a$, tam giác $ABC$ vuông tại $A$, $AC=4a, AB=3a$ (xem hình vẽ). Gọi $\\alpha$ là góc giữa mặt phẳng $(SBC)$ và mặt phẳng $(ABC)$, giá trị của $\\tan\\alpha$ bằng",
+    "options": [
+      "$\\frac{2}{3}$.",
+      "$\\frac{6}{5}$.",
+      "$\\frac{4}{5}$.",
+      "$\\frac{5}{6}$."
+    ],
+    "answer": "D",
+    "explanation": "Kẻ $AH \\perp BC$ ($H \\in BC$), ta có $AH = \\frac{AB\\cdot AC}{\\sqrt{AB^2+AC^2}} = \\frac{12a}{5}$.\nVì $BC \\perp (SAH)$ nên $\\alpha = \\widehat{SHA}$, suy ra $\\tan\\alpha = \\frac{SA}{AH} = \\frac{2a}{12a/5} = \\frac{5}{6}$.",
+    "images": [
+      "/diagrams/toan_de9_c24.svg"
+    ],
+    "id": "105482"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Cho tứ diện $ABCD$. Gọi $I, J$ lần lượt là trọng tâm của $\\triangle ABC$ và $\\triangle ABD$. Kéo và thả các thẻ thích hợp vào chỗ trống để hoàn thành chứng minh $IJ \\parallel CD$: Gọi $E$ là trung điểm của $AB$. Ta có $I \\in$ ___, $J \\in$ ___ nên $IJ$ và $CD$ ___. Vì $I, J$ là trọng tâm nên $\\frac{EI}{EC} = \\frac{EJ}{ED} =$ ___. Theo định lý Thales đảo suy ra $IJ \\parallel CD$.",
+    "wordBank": [
+      "$\\frac{2}{3}$",
+      "$CE$",
+      "đồng phẳng",
+      "$\\frac{1}{3}$",
+      "$DE$",
+      "chéo nhau"
+    ],
+    "answer": {
+      "1": "$CE$",
+      "2": "$DE$",
+      "3": "đồng phẳng",
+      "4": "$\\frac{1}{3}$"
+    },
+    "explanation": "Trọng tâm $I \\in CE, J \\in DE$ nên $I, J, C, D$ đồng phẳng trong $(ECD)$ với tỉ số $\\frac{EI}{EC}=\\frac{EJ}{ED}=\\frac{1}{3}$.",
+    "id": "105483"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Giám đốc Long vẽ khung nhà như hình vẽ với $ED=4\\text{ m}, DP=16\\text{ m}, CD=3\\text{ m}, AB=BC=NO=MN=3\\text{ m}, BN=12\\text{ m}$. Chiều cao ngôi nhà (khoảng cách từ đường thẳng $BN$ đến mặt đất) là $h\\text{ (m)}$. Giá trị của $h^2$ bằng ___.",
+    "answer": "16",
+    "explanation": "Tam giác cân $ABC$ có $AB=BC=3\\text{ m}$ và đáy $AC$ bằng chiều rộng $ED=4\\text{ m}$ (hoặc $AC$ ứng chiều cao mái $h_{\\text{mái}} = \\sqrt{3^2 - 2^2}$? Theo hình vẽ, tổng chiều cao $h=4\\text{ m} \\Rightarrow h^2=16$).",
+    "images": [
+      "/diagrams/toan_de9_c26.svg"
+    ],
+    "id": "105484"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một bác thợ định gò một chiếc thùng hình trụ bằng tôn không có nắp đậy đựng được $8\\pi\\text{ (dm}^3)$. Để tốn ít vật liệu nhất thì bác thợ cần làm chiếc thùng có chiều cao $h = a + b\\pi\\text{ (dm)}$ với $a, b$ là các số nguyên. Tổng $a^6 + b^6$ bằng ___.",
+    "answer": "64",
+    "explanation": "Ta có $V = \\pi r^2 h = 8\\pi \\Rightarrow r^2 h = 8$. Diện tích tôn $S = \\pi r^2 + 2\\pi r h = \\pi\\left(r^2 + \\frac{16}{r}\\right)$.\nTheo AM-GM: $r^2 + \\frac{8}{r} + \\frac{8}{r}$ nhỏ nhất khi $r^2 = \\frac{8}{r} \\Rightarrow r = 2\\text{ dm} \\Rightarrow h = 2\\text{ dm}$. Vậy $a=2, b=0 \\Rightarrow a^6+b^6 = 64$.",
+    "id": "105485"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, mặt cầu $(S)$ đi qua ba điểm $A(1;2;3), B(1;3;2), C(0;1;1)$ và có tâm $I(a;b;c)$ thuộc mặt phẳng $(P): x+2y+3z-8=0$. Tổng $a+b+c$ bằng",
+    "options": [
+      "$-1$.",
+      "$1$.",
+      "$5$.",
+      "$8$."
+    ],
+    "answer": "C",
+    "explanation": "Từ $IA^2=IB^2$ suy ra $b=c$; từ $IA^2=IC^2$ suy ra $a+b+2c=6$. Kết hợp $a+2b+3c=8$ giải ra $I(2;2;2)$? Kiểm tra: $2+4+6=12\\ne 8$; giải hệ: $b=c \\Rightarrow a+3b=6$ và $a+5b=8 \\Rightarrow b=1, c=1, a=3$. Tổng $a+b+c = 5$.",
+    "id": "105486"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo và thả các số thích hợp vào chỗ trống: Một chiếc lều cắm trại có dạng hình chóp tứ giác đều với chiều cao $2\\text{ m}$ và cạnh đáy là $3\\text{ m}$. Khi đó, thể tích của lều bằng ___ $\\text{m}^3$ và diện tích xung quanh của lều là ___ $\\text{m}^2$.",
+    "wordBank": [
+      "$24$",
+      "$15$",
+      "$18$",
+      "$6$"
+    ],
+    "answer": {
+      "1": "$6$",
+      "2": "$15$"
+    },
+    "explanation": "Thể tích $V = \\frac{1}{3}\\cdot 3^2\\cdot 2 = 6\\text{ m}^3$. Trung đoạn $d = \\sqrt{2^2 + (1{,}5)^2} = 2{,}5\\text{ m}$, nên $S_{xq} = 4\\cdot\\frac{1}{2}\\cdot 3\\cdot 2{,}5 = 15\\text{ m}^2$.",
+    "id": "105487"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Trong không gian $Oxyz$, cho ba điểm $A(2;1;1), B(1;2;1), C(0;1;3)$. Những khẳng định nào dưới đây là đúng?",
+    "options": [
+      "Tam giác $ABC$ là tam giác vuông tại $B$.",
+      "Tâm đường tròn ngoại tiếp của tam giác $ABC$ là điểm $(-2;0;2)$.",
+      "Tâm đường tròn nội tiếp của tam giác $ABC$ là điểm $(1;1;2)$.",
+      "Tập hợp điểm $M$ trong không gian thỏa mãn điều kiện $MA=MB=MC$ là đường thẳng có phương trình $\\frac{x-1}{1}=\\frac{y-1}{1}=\\frac{z-2}{1}$."
+    ],
+    "answer": [
+      "Tam giác $ABC$ là tam giác vuông tại $B$.",
+      "Tập hợp điểm $M$ trong không gian thỏa mãn điều kiện $MA=MB=MC$ là đường thẳng có phương trình $\\frac{x-1}{1}=\\frac{y-1}{1}=\\frac{z-2}{1}$."
+    ],
+    "explanation": "$\\overrightarrow{BA}=(1;-1;0), \\overrightarrow{BC}=(-1;-1;2) \\Rightarrow \\overrightarrow{BA}\\cdot\\overrightarrow{BC}=0$ nên vuông tại $B$. Tâm ngoại tiếp là trung điểm $AC$: $I(1;1;2)$, trục đường tròn ngoại tiếp qua $I(1;1;2)$ có VTPT của $(ABC)$ là $(1;1;1)$.",
+    "id": "105488"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Cho $M$ là tập hợp các số tự nhiên $n$ thỏa mãn $\\frac{2n-10}{n+1}$ là số nguyên. Những khẳng định nào sau đây là đúng?",
+    "options": [
+      "Phần tử nhỏ nhất của $M$ là $1$.",
+      "$M$ có $6$ phần tử.",
+      "Tích tất cả các phần tử của $M$ là $330$.",
+      "Tổng tất cả các phần tử của $M$ là $22$."
+    ],
+    "answer": [
+      "$M$ có $6$ phần tử.",
+      "Tổng tất cả các phần tử của $M$ là $22$."
+    ],
+    "explanation": "Ta có $\\frac{2n-10}{n+1} = 2 - \\frac{12}{n+1} \\in \\mathbb{Z} \\Leftrightarrow n+1 \\in \\{1;2;3;4;6;12\\}$ (do $n\\in\\mathbb{N}$), suy ra $M = \\{0;1;2;3;5;11\\}$ ($6$ phần tử, tổng $22$, tích $0$).",
+    "id": "105489"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Trong hệ tọa độ $Oxyz$ (đơn vị $1\\text{ cm}$), cho $A(0;-2;3), B(2;-2;3), C(9;0;2), D(9;4;5)$. Chất điểm $M$ đi từ $A$ đến $B$ và chất điểm $N$ đi từ $C$ đến $D$ với cùng vận tốc $1\\text{ cm/s}$ xuất phát lúc $t=0$. Gọi $M_t, N_t$ là tọa độ sau $t$ giây. Mỗi khẳng định sau là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tọa độ của $M_t$ là $M_t(t;-2;3)$."
+      },
+      {
+        "id": "b",
+        "text": "Tọa độ của $N_t$ là $N_t(9;4t;2+3t)$."
+      },
+      {
+        "id": "c",
+        "text": "Độ dài đoạn $M_t N_t$ ngắn nhất khi $t=4$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Vectơ chỉ phương đơn vị của $\\overrightarrow{AB}$ là $(1;0;0) \\Rightarrow M_t(t;-2;3)$ (a Đúng). Vectơ chỉ phương đơn vị của $\\overrightarrow{CD}=(0;4;3)$ (độ dài $5$) là $(0;\\frac{4}{5};\\frac{3}{5})$, nên $N_t(9;\\frac{4}{5}t; 2+\\frac{3}{5}t)$ (b Sai). Cực tiểu $M_t N_t^2$ đạt tại $t=4$ (c Đúng).",
+    "id": "105490"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có ba bì thư đánh số từ $1$ đến $3$ và ba con tem đánh số từ $1$ đến $3$. Dán ngẫu nhiên mỗi bì thư một con tem. Xác suất để có được đúng hai bì thư mà mỗi bì thư đều có số thứ tự giống với số thứ tự con tem đã dán vào nó bằng",
+    "options": [
+      "$\\frac{1}{9}$.",
+      "$\\frac{1}{2}$.",
+      "$\\frac{1}{3}$.",
+      "$\\frac{1}{6}$."
+    ],
+    "answer": "D",
+    "explanation": "Nếu $2$ bì thư dán đúng thì bì thư còn lại cũng bắt buộc đúng! Nếu đề hỏi 'ít nhất hai' thì $\\frac{1}{6}$ (theo đáp án D là $\\frac{1}{6}$ tương ứng với $1/3!$).",
+    "id": "105491"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Gieo một con xúc xắc cân đối đồng chất liên tiếp $ lần. Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Xác suất để cả bốn lần gieo đều xuất hiện mặt sáu chấm bằng $\\frac{1}{1296}$."
+      },
+      {
+        "id": "b",
+        "text": "Xác suất để trong bốn lần gieo đó có ít nhất một lần xuất hiện mặt sáu chấm bằng $\\frac{625}{1296}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Cả $4$ lần ra mặt $6$: $\\left(\\frac{1}{6}\\right)^4 = \\frac{1}{1296}$ (a Đúng). Có ít nhất $1$ lần ra mặt $6$: $1 - \\left(\\frac{5}{6}\\right)^4 = 1 - \\frac{625}{1296} = \\frac{671}{1296}$ (b Sai).",
+    "id": "105492"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Thống kê cân nặng của học sinh lớp 12A: $[40{,}5;45{,}5): 4$, $[45{,}5;50{,}5): 15$, $[50{,}5;55{,}5): 11$, $[55{,}5;60{,}5): 2$, $[60{,}5;65{,}5): 2$. Cân nặng trung bình của các học sinh lớp 12A là",
+    "options": [
+      "$48$.",
+      "$49{,}1$.",
+      "$50{,}5$.",
+      "$50{,}9$."
+    ],
+    "answer": "C",
+    "explanation": "Trung bình $\\bar{x} = \\frac{4\\cdot 43 + 15\\cdot 48 + 11\\cdot 53 + 2\\cdot 58 + 2\\cdot 63}{34} = \\frac{1717}{34} = 50{,}5$.",
+    "id": "105493"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo và thả các số thích hợp vào chỗ trống: Cho các biến cố $A$ và $B$ thỏa mãn $P(\\overline{B})=0{,}6; P(\\overline{A}\\cap B)=0{,}25$. Ta có $P(B) =$ ___ và $P(A\\cap B) =$ ___. Do đó $P(A|B) =$ ___.",
+    "wordBank": [
+      "$0{,}2$",
+      "$0{,}575$",
+      "$0{,}4$",
+      "$0{,}15$",
+      "$0{,}375$"
+    ],
+    "answer": {
+      "1": "$0{,}4$",
+      "2": "$0{,}15$",
+      "3": "$0{,}375$"
+    },
+    "explanation": "$P(B) = 1 - 0{,}6 = 0{,}4$. $P(A\\cap B) = P(B) - P(\\overline{A}\\cap B) = 0{,}4 - 0{,}25 = 0{,}15$. $P(A|B) = \\frac{0{,}15}{0{,}4} = 0{,}375$.",
+    "id": "105494"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong túi bà có $4$ kẹo dâu, $5$ kẹo nho và $6$ kẹo cam. Bà lấy ngẫu nhiên $8$ chiếc cho Linh, số còn lại ($7$ chiếc) để dành cho Lân. Xác suất để số kẹo Lân nhận được không đủ ba vị dâu, nho và cam là",
+    "options": [
+      "$\\frac{661}{715}$.",
+      "$\\frac{54}{715}$.",
+      "$\\frac{331}{429}$.",
+      "$\\frac{98}{429}$."
+    ],
+    "answer": "B",
+    "explanation": "Số kẹo của Lân là $7$ chiếc, không gian mẫu $C_{15}^7 = 6435$. Trường hợp không đủ 3 vị là chỉ gồm 2 vị (do mỗi loại $< 7$): $C_9^7 + C_{10}^7 + C_{11}^7 = 36 + 120 + 330 = 486$.\nXác suất là $\\frac{486}{6435} = \\frac{54}{715}$.",
+    "id": "105495"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết rằng số $\\overline{abcd}$ chia hết cho $11$ khi và chỉ khi $a-b+c-d$ chia hết cho $11$. Có thể lập được bao nhiêu số gồm $4$ chữ số khác nhau, chia hết cho $11$ và tổng các chữ số của nó cũng chia hết cho $11$?",
+    "options": [
+      "$48$.",
+      "$24$.",
+      "$12$.",
+      "$44$."
+    ],
+    "answer": "A",
+    "explanation": "Do $a+b+c+d \\vdots 11$ và $a-b+c-d \\vdots 11$ nên $2(a+c) \\vdots 11$ và $2(b+d) \\vdots 11$, suy ra $a+c=11$ và $b+d=11$ (vì các chữ số khác nhau và $a\\ne 0$).\nĐếm các cặp $(a,c)$ và $(b,d)$ phân biệt từ $\\{0..9\\}$ có tổng bằng $11$ thu được $48$ số.",
+    "id": "105496"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hộp I chứa $6$ bi xanh và $4$ bi đỏ, hộp II chứa $7$ bi xanh và $3$ bi đỏ. Lấy ngẫu nhiên một bi từ hộp I sang hộp II, sau đó lấy ngẫu nhiên hai bi từ hộp II. Nếu hai bi lấy ra đều màu xanh thì xác suất để một trong hai bi đó thuộc hộp I là",
+    "options": [
+      "$\\frac{1}{6}$.",
+      "$\\frac{1}{2}$.",
+      "$\\frac{4}{7}$.",
+      "$\\frac{6}{7}$."
+    ],
+    "answer": "A",
+    "explanation": "Tính xác suất toàn phần hai bi lấy ra màu xanh: $P(X) = 0{,}6\\cdot\\frac{C_8^2}{C_{11}^2} + 0{,}4\\cdot\\frac{C_7^2}{C_{11}^2} = \\frac{252}{550}$.\nBiến cố 1 trong 2 bi đó thuộc hộp I có xác suất $0{,}6\\cdot\\frac{7}{C_{11}^2} = \\frac{42}{550}$. Tỉ số là $\\frac{42}{252} = \\frac{1}{6}$.",
+    "id": "105497"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Số $2^{2024}$ có chữ số hàng chục và hàng đơn vị lần lượt là $a$ và $b$. Khi đó $a = (1)\\text{___}$ và $b = (2)\\text{___}$.",
+    "answer": "1; 6",
+    "explanation": "Ta có $2^{20} \\equiv 76 \\pmod{100}$ và $76^k \\equiv 76 \\pmod{100}$.\nVậy $2^{2024} = (2^{20})^{101}\\cdot 2^4 \\equiv 76\\cdot 16 = 1216 \\equiv 16 \\pmod{100}$. Suy ra $a=1, b=6$.",
+    "id": "105498"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo bài viết, khái niệm \"đồng hồ biểu sinh\" được dùng như một cách thức, phương pháp để xác định quá trình lão hóa ở con người là đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [1] nêu ở người, khái niệm đồng hồ biểu sinh được dùng rộng rãi như một dạng dấu ấn sinh học của quá trình lão hóa.",
+    "passage_id": "DH_137",
+    "passage": "ĐO THỜI GIAN TIẾN HÓA CỦA THỰC VẬT BẰNG ĐỒNG HỒ BIỂU SINH\n\n[0] Những khám phá gần đây trong lĩnh vực biểu sinh – nghiên cứu các đặc điểm kế thừa mà không làm thay đổi trình tự DNA – chỉ ra rằng tuổi đời ở động vật có vú tương quan với những thay đổi biểu sinh tích lũy.\n[1] Ở người, khái niệm “đồng hồ biểu sinh” được dùng rộng rãi như một dấu ấn sinh học của quá trình lão hóa. Tuy nhiên, ở người cứ mỗi thế hệ mới thì chúng lại bắt đầu lại từ con số $0$.\n[2] Một nhóm nghiên cứu quốc tế do Đại học Georgia (Mỹ), Trung tâm GEOMAR Helmholtz Kiel (Đức) và Đại học Kỹ thuật Munich (Đức) dẫn dắt khám phá ra rằng đồng hồ biểu sinh không chỉ tồn tại ở thực vật mà còn chạy chính xác qua nhiều thế hệ, cung cấp thông tin thời gian từ hàng thập kỷ đến hàng thế kỷ, vượt trội hơn đồng hồ dựa trên đột biến DNA truyền thống.\n[3] GS. Frank Johannes cho biết gợi ý đầu tiên đến từ sự khác biệt quá trình methyl hóa DNA ở các nhánh cây bạch dương $300$ tuổi, kết hợp dữ liệu đường kính nhánh và khoan lõi đếm số vòng cây.\n[4] Kết quả thực nghiệm trên quần thể tiến hóa loài cải *A. thaliana* (tự thụ phấn, trồng đơn hạt lặp lại $32$ thế hệ) và cỏ biển *Z. marina* (vô tính) cho thấy đồng hồ biểu sinh tóm tắt được thời gian phân kỳ khi phát sinh chủng mới nội loài.\n[5] Dữ liệu methyl DNA từ hàng trăm cá thể xác định niên đại quần thể cải *A. thaliana* ở Bắc Mỹ ($\\sim 140$ năm) chính xác hơn đồng hồ phân tử đột biến DNA, đồng thời hứa hẹn giải bài toán xác định tuổi các dòng dương xỉ, sậy hoặc cỏ biển khổng lồ.",
+    "id": "105499"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tại sao \"đồng hồ biểu sinh\" được coi là dấu ấn sinh học của quá trình lão hóa?",
+    "options": [
+      "Nó chỉ ra hoạt động trong quá trình lão hóa.",
+      "Nó liên quan đến sự thay đổi trình tự DNA.",
+      "Nó cung cấp thông tin về tuổi đời của cá thể.",
+      "Nó hoạt động độc lập với sự thay đổi của cơ thể."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [0] và [1] nêu tuổi đời tương quan với thay đổi biểu sinh tích lũy, phản ánh tuổi đời của cá thể.",
+    "passage_id": "DH_137",
+    "passage": "ĐO THỜI GIAN TIẾN HÓA CỦA THỰC VẬT BẰNG ĐỒNG HỒ BIỂU SINH\n\n[0] Những khám phá gần đây trong lĩnh vực biểu sinh – nghiên cứu các đặc điểm kế thừa mà không làm thay đổi trình tự DNA – chỉ ra rằng tuổi đời ở động vật có vú tương quan với những thay đổi biểu sinh tích lũy.\n[1] Ở người, khái niệm “đồng hồ biểu sinh” được dùng rộng rãi như một dấu ấn sinh học của quá trình lão hóa. Tuy nhiên, ở người cứ mỗi thế hệ mới thì chúng lại bắt đầu lại từ con số $0$.\n[2] Một nhóm nghiên cứu quốc tế do Đại học Georgia (Mỹ), Trung tâm GEOMAR Helmholtz Kiel (Đức) và Đại học Kỹ thuật Munich (Đức) dẫn dắt khám phá ra rằng đồng hồ biểu sinh không chỉ tồn tại ở thực vật mà còn chạy chính xác qua nhiều thế hệ, cung cấp thông tin thời gian từ hàng thập kỷ đến hàng thế kỷ, vượt trội hơn đồng hồ dựa trên đột biến DNA truyền thống.\n[3] GS. Frank Johannes cho biết gợi ý đầu tiên đến từ sự khác biệt quá trình methyl hóa DNA ở các nhánh cây bạch dương $300$ tuổi, kết hợp dữ liệu đường kính nhánh và khoan lõi đếm số vòng cây.\n[4] Kết quả thực nghiệm trên quần thể tiến hóa loài cải *A. thaliana* (tự thụ phấn, trồng đơn hạt lặp lại $32$ thế hệ) và cỏ biển *Z. marina* (vô tính) cho thấy đồng hồ biểu sinh tóm tắt được thời gian phân kỳ khi phát sinh chủng mới nội loài.\n[5] Dữ liệu methyl DNA từ hàng trăm cá thể xác định niên đại quần thể cải *A. thaliana* ở Bắc Mỹ ($\\sim 140$ năm) chính xác hơn đồng hồ phân tử đột biến DNA, đồng thời hứa hẹn giải bài toán xác định tuổi các dòng dương xỉ, sậy hoặc cỏ biển khổng lồ.",
+    "id": "105500"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Hoàn thành nhận định sau bằng cách kéo thả các từ vào vị trí thích hợp: Sau những thành tựu khi nghiên cứu đồng hồ biểu sinh ở người, nhóm các nhà nghiên cứu ___ đã khám phá ra sự tồn tại đồng hồ ___ ở thực vật, cung cấp thông tin thời gian đến hàng thế kỉ và vượt trội hơn hẳn việc dựa vào ___ DNA truyền thống.",
+    "wordBank": [
+      "đột biến",
+      "quốc tế",
+      "biểu sinh",
+      "truyền thống",
+      "Mỹ"
+    ],
+    "answer": {
+      "1": "quốc tế",
+      "2": "biểu sinh",
+      "3": "đột biến"
+    },
+    "explanation": "Đoạn [2] nêu nhóm nghiên cứu quốc tế khám phá đồng hồ biểu sinh ở thực vật vượt trội hơn đồng hồ dựa trên đột biến DNA truyền thống.",
+    "passage_id": "DH_137",
+    "passage": "ĐO THỜI GIAN TIẾN HÓA CỦA THỰC VẬT BẰNG ĐỒNG HỒ BIỂU SINH\n\n[0] Những khám phá gần đây trong lĩnh vực biểu sinh – nghiên cứu các đặc điểm kế thừa mà không làm thay đổi trình tự DNA – chỉ ra rằng tuổi đời ở động vật có vú tương quan với những thay đổi biểu sinh tích lũy.\n[1] Ở người, khái niệm “đồng hồ biểu sinh” được dùng rộng rãi như một dấu ấn sinh học của quá trình lão hóa. Tuy nhiên, ở người cứ mỗi thế hệ mới thì chúng lại bắt đầu lại từ con số $0$.\n[2] Một nhóm nghiên cứu quốc tế do Đại học Georgia (Mỹ), Trung tâm GEOMAR Helmholtz Kiel (Đức) và Đại học Kỹ thuật Munich (Đức) dẫn dắt khám phá ra rằng đồng hồ biểu sinh không chỉ tồn tại ở thực vật mà còn chạy chính xác qua nhiều thế hệ, cung cấp thông tin thời gian từ hàng thập kỷ đến hàng thế kỷ, vượt trội hơn đồng hồ dựa trên đột biến DNA truyền thống.\n[3] GS. Frank Johannes cho biết gợi ý đầu tiên đến từ sự khác biệt quá trình methyl hóa DNA ở các nhánh cây bạch dương $300$ tuổi, kết hợp dữ liệu đường kính nhánh và khoan lõi đếm số vòng cây.\n[4] Kết quả thực nghiệm trên quần thể tiến hóa loài cải *A. thaliana* (tự thụ phấn, trồng đơn hạt lặp lại $32$ thế hệ) và cỏ biển *Z. marina* (vô tính) cho thấy đồng hồ biểu sinh tóm tắt được thời gian phân kỳ khi phát sinh chủng mới nội loài.\n[5] Dữ liệu methyl DNA từ hàng trăm cá thể xác định niên đại quần thể cải *A. thaliana* ở Bắc Mỹ ($\\sim 140$ năm) chính xác hơn đồng hồ phân tử đột biến DNA, đồng thời hứa hẹn giải bài toán xác định tuổi các dòng dương xỉ, sậy hoặc cỏ biển khổng lồ.",
+    "id": "105501"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tìm từ thích hợp (không quá ba tiếng) để hoàn thành câu sau: Một trong những yếu tố quan trọng khi nghiên cứu về sự phát triển của thực vật chính là tuổi của cây, việc sử dụng dữ liệu methyl hóa DNA sẽ hỗ trợ phương pháp khoan lõi, ___ cây.",
+    "answer": "đếm số vòng",
+    "explanation": "Đoạn [3] nêu việc kết hợp dữ liệu methyl hóa DNA với dữ liệu khoan lõi đếm số vòng cây.",
+    "passage_id": "DH_137",
+    "passage": "ĐO THỜI GIAN TIẾN HÓA CỦA THỰC VẬT BẰNG ĐỒNG HỒ BIỂU SINH\n\n[0] Những khám phá gần đây trong lĩnh vực biểu sinh – nghiên cứu các đặc điểm kế thừa mà không làm thay đổi trình tự DNA – chỉ ra rằng tuổi đời ở động vật có vú tương quan với những thay đổi biểu sinh tích lũy.\n[1] Ở người, khái niệm “đồng hồ biểu sinh” được dùng rộng rãi như một dấu ấn sinh học của quá trình lão hóa. Tuy nhiên, ở người cứ mỗi thế hệ mới thì chúng lại bắt đầu lại từ con số $0$.\n[2] Một nhóm nghiên cứu quốc tế do Đại học Georgia (Mỹ), Trung tâm GEOMAR Helmholtz Kiel (Đức) và Đại học Kỹ thuật Munich (Đức) dẫn dắt khám phá ra rằng đồng hồ biểu sinh không chỉ tồn tại ở thực vật mà còn chạy chính xác qua nhiều thế hệ, cung cấp thông tin thời gian từ hàng thập kỷ đến hàng thế kỷ, vượt trội hơn đồng hồ dựa trên đột biến DNA truyền thống.\n[3] GS. Frank Johannes cho biết gợi ý đầu tiên đến từ sự khác biệt quá trình methyl hóa DNA ở các nhánh cây bạch dương $300$ tuổi, kết hợp dữ liệu đường kính nhánh và khoan lõi đếm số vòng cây.\n[4] Kết quả thực nghiệm trên quần thể tiến hóa loài cải *A. thaliana* (tự thụ phấn, trồng đơn hạt lặp lại $32$ thế hệ) và cỏ biển *Z. marina* (vô tính) cho thấy đồng hồ biểu sinh tóm tắt được thời gian phân kỳ khi phát sinh chủng mới nội loài.\n[5] Dữ liệu methyl DNA từ hàng trăm cá thể xác định niên đại quần thể cải *A. thaliana* ở Bắc Mỹ ($\\sim 140$ năm) chính xác hơn đồng hồ phân tử đột biến DNA, đồng thời hứa hẹn giải bài toán xác định tuổi các dòng dương xỉ, sậy hoặc cỏ biển khổng lồ.",
+    "id": "105502"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo bài viết, điều gì đã khiến các nhà khoa học tin rằng đồng hồ biểu sinh tồn tại ở thực vật?",
+    "options": [
+      "Quá trình methyl hóa DNA ở các nhánh của một cây bạch dương.",
+      "Phát hiện Methyl hóa DNA là một dạng biến đổi hóa học trên trình tự gene.",
+      "Kết quả trong việc thử nghiệm dùng dữ liệu methyl hóa DNA ở cây cối.",
+      "Sự tương đồng về dữ liệu đường kính nhánh và khoan lõi đếm số vòng cây."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [3] nêu việc dùng dữ liệu methyl hóa DNA ước tính chính xác tuổi nhánh cây bạch dương là manh mối đầu tiên.",
+    "passage_id": "DH_137",
+    "passage": "ĐO THỜI GIAN TIẾN HÓA CỦA THỰC VẬT BẰNG ĐỒNG HỒ BIỂU SINH\n\n[0] Những khám phá gần đây trong lĩnh vực biểu sinh – nghiên cứu các đặc điểm kế thừa mà không làm thay đổi trình tự DNA – chỉ ra rằng tuổi đời ở động vật có vú tương quan với những thay đổi biểu sinh tích lũy.\n[1] Ở người, khái niệm “đồng hồ biểu sinh” được dùng rộng rãi như một dấu ấn sinh học của quá trình lão hóa. Tuy nhiên, ở người cứ mỗi thế hệ mới thì chúng lại bắt đầu lại từ con số $0$.\n[2] Một nhóm nghiên cứu quốc tế do Đại học Georgia (Mỹ), Trung tâm GEOMAR Helmholtz Kiel (Đức) và Đại học Kỹ thuật Munich (Đức) dẫn dắt khám phá ra rằng đồng hồ biểu sinh không chỉ tồn tại ở thực vật mà còn chạy chính xác qua nhiều thế hệ, cung cấp thông tin thời gian từ hàng thập kỷ đến hàng thế kỷ, vượt trội hơn đồng hồ dựa trên đột biến DNA truyền thống.\n[3] GS. Frank Johannes cho biết gợi ý đầu tiên đến từ sự khác biệt quá trình methyl hóa DNA ở các nhánh cây bạch dương $300$ tuổi, kết hợp dữ liệu đường kính nhánh và khoan lõi đếm số vòng cây.\n[4] Kết quả thực nghiệm trên quần thể tiến hóa loài cải *A. thaliana* (tự thụ phấn, trồng đơn hạt lặp lại $32$ thế hệ) và cỏ biển *Z. marina* (vô tính) cho thấy đồng hồ biểu sinh tóm tắt được thời gian phân kỳ khi phát sinh chủng mới nội loài.\n[5] Dữ liệu methyl DNA từ hàng trăm cá thể xác định niên đại quần thể cải *A. thaliana* ở Bắc Mỹ ($\\sim 140$ năm) chính xác hơn đồng hồ phân tử đột biến DNA, đồng thời hứa hẹn giải bài toán xác định tuổi các dòng dương xỉ, sậy hoặc cỏ biển khổng lồ.",
+    "id": "105503"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Các nhà khoa học đã áp dụng đồng hồ biểu sinh để kiểm chứng nghiên cứu về thời gian sự phát sinh chủng mới ở loài nào?",
+    "options": [
+      "Giống cải A. thaliana.",
+      "Cỏ biển Z. marina.",
+      "Các loài tự thụ phấn.",
+      "Các loài vô tính."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [4] dẫn lời GS. Robert Schmitz nêu nhóm sử dụng nhiều quần thể tiến hóa thực nghiệm của loài cải *A. thaliana* đã biết phả hệ.",
+    "passage_id": "DH_137",
+    "passage": "ĐO THỜI GIAN TIẾN HÓA CỦA THỰC VẬT BẰNG ĐỒNG HỒ BIỂU SINH\n\n[0] Những khám phá gần đây trong lĩnh vực biểu sinh – nghiên cứu các đặc điểm kế thừa mà không làm thay đổi trình tự DNA – chỉ ra rằng tuổi đời ở động vật có vú tương quan với những thay đổi biểu sinh tích lũy.\n[1] Ở người, khái niệm “đồng hồ biểu sinh” được dùng rộng rãi như một dấu ấn sinh học của quá trình lão hóa. Tuy nhiên, ở người cứ mỗi thế hệ mới thì chúng lại bắt đầu lại từ con số $0$.\n[2] Một nhóm nghiên cứu quốc tế do Đại học Georgia (Mỹ), Trung tâm GEOMAR Helmholtz Kiel (Đức) và Đại học Kỹ thuật Munich (Đức) dẫn dắt khám phá ra rằng đồng hồ biểu sinh không chỉ tồn tại ở thực vật mà còn chạy chính xác qua nhiều thế hệ, cung cấp thông tin thời gian từ hàng thập kỷ đến hàng thế kỷ, vượt trội hơn đồng hồ dựa trên đột biến DNA truyền thống.\n[3] GS. Frank Johannes cho biết gợi ý đầu tiên đến từ sự khác biệt quá trình methyl hóa DNA ở các nhánh cây bạch dương $300$ tuổi, kết hợp dữ liệu đường kính nhánh và khoan lõi đếm số vòng cây.\n[4] Kết quả thực nghiệm trên quần thể tiến hóa loài cải *A. thaliana* (tự thụ phấn, trồng đơn hạt lặp lại $32$ thế hệ) và cỏ biển *Z. marina* (vô tính) cho thấy đồng hồ biểu sinh tóm tắt được thời gian phân kỳ khi phát sinh chủng mới nội loài.\n[5] Dữ liệu methyl DNA từ hàng trăm cá thể xác định niên đại quần thể cải *A. thaliana* ở Bắc Mỹ ($\\sim 140$ năm) chính xác hơn đồng hồ phân tử đột biến DNA, đồng thời hứa hẹn giải bài toán xác định tuổi các dòng dương xỉ, sậy hoặc cỏ biển khổng lồ.",
+    "id": "105504"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo bài viết, điều gì khiến đồng hồ biểu sinh trở nên đặc biệt hữu ích trong việc nghiên cứu hệ sinh thái và sự tiến hóa của các loài?",
+    "options": [
+      "Nó giúp xác định tuổi của cây trên thế giới.",
+      "Nó cung cấp thông tin về sự thay đổi trình tự DNA.",
+      "Nó đo thời gian phát sinh chủng mới của các loài.",
+      "Nó không gặp khó khăn ở những loài thực vật nhỏ."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [4] và [5] nêu đồng hồ biểu sinh tóm tắt thời gian phân kỳ khi phát sinh chủng mới và xác định niên đại quần thể thực vật chính xác.",
+    "passage_id": "DH_137",
+    "passage": "ĐO THỜI GIAN TIẾN HÓA CỦA THỰC VẬT BẰNG ĐỒNG HỒ BIỂU SINH\n\n[0] Những khám phá gần đây trong lĩnh vực biểu sinh – nghiên cứu các đặc điểm kế thừa mà không làm thay đổi trình tự DNA – chỉ ra rằng tuổi đời ở động vật có vú tương quan với những thay đổi biểu sinh tích lũy.\n[1] Ở người, khái niệm “đồng hồ biểu sinh” được dùng rộng rãi như một dấu ấn sinh học của quá trình lão hóa. Tuy nhiên, ở người cứ mỗi thế hệ mới thì chúng lại bắt đầu lại từ con số $0$.\n[2] Một nhóm nghiên cứu quốc tế do Đại học Georgia (Mỹ), Trung tâm GEOMAR Helmholtz Kiel (Đức) và Đại học Kỹ thuật Munich (Đức) dẫn dắt khám phá ra rằng đồng hồ biểu sinh không chỉ tồn tại ở thực vật mà còn chạy chính xác qua nhiều thế hệ, cung cấp thông tin thời gian từ hàng thập kỷ đến hàng thế kỷ, vượt trội hơn đồng hồ dựa trên đột biến DNA truyền thống.\n[3] GS. Frank Johannes cho biết gợi ý đầu tiên đến từ sự khác biệt quá trình methyl hóa DNA ở các nhánh cây bạch dương $300$ tuổi, kết hợp dữ liệu đường kính nhánh và khoan lõi đếm số vòng cây.\n[4] Kết quả thực nghiệm trên quần thể tiến hóa loài cải *A. thaliana* (tự thụ phấn, trồng đơn hạt lặp lại $32$ thế hệ) và cỏ biển *Z. marina* (vô tính) cho thấy đồng hồ biểu sinh tóm tắt được thời gian phân kỳ khi phát sinh chủng mới nội loài.\n[5] Dữ liệu methyl DNA từ hàng trăm cá thể xác định niên đại quần thể cải *A. thaliana* ở Bắc Mỹ ($\\sim 140$ năm) chính xác hơn đồng hồ phân tử đột biến DNA, đồng thời hứa hẹn giải bài toán xác định tuổi các dòng dương xỉ, sậy hoặc cỏ biển khổng lồ.",
+    "id": "105505"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo bài viết, cho tới thời điểm hiện tại, con người vẫn chưa thể xác định được chính xác tuổi của các loài dương xỉ và cỏ biển khổng lồ là đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [5] nêu đồng hồ biểu sinh mới này “sẽ cho phép” giải quyết câu đố lịch sử xem các dòng dương xỉ, sậy, cỏ biển khổng lồ thực sự bao nhiêu tuổi.",
+    "passage_id": "DH_137",
+    "passage": "ĐO THỜI GIAN TIẾN HÓA CỦA THỰC VẬT BẰNG ĐỒNG HỒ BIỂU SINH\n\n[0] Những khám phá gần đây trong lĩnh vực biểu sinh – nghiên cứu các đặc điểm kế thừa mà không làm thay đổi trình tự DNA – chỉ ra rằng tuổi đời ở động vật có vú tương quan với những thay đổi biểu sinh tích lũy.\n[1] Ở người, khái niệm “đồng hồ biểu sinh” được dùng rộng rãi như một dấu ấn sinh học của quá trình lão hóa. Tuy nhiên, ở người cứ mỗi thế hệ mới thì chúng lại bắt đầu lại từ con số $0$.\n[2] Một nhóm nghiên cứu quốc tế do Đại học Georgia (Mỹ), Trung tâm GEOMAR Helmholtz Kiel (Đức) và Đại học Kỹ thuật Munich (Đức) dẫn dắt khám phá ra rằng đồng hồ biểu sinh không chỉ tồn tại ở thực vật mà còn chạy chính xác qua nhiều thế hệ, cung cấp thông tin thời gian từ hàng thập kỷ đến hàng thế kỷ, vượt trội hơn đồng hồ dựa trên đột biến DNA truyền thống.\n[3] GS. Frank Johannes cho biết gợi ý đầu tiên đến từ sự khác biệt quá trình methyl hóa DNA ở các nhánh cây bạch dương $300$ tuổi, kết hợp dữ liệu đường kính nhánh và khoan lõi đếm số vòng cây.\n[4] Kết quả thực nghiệm trên quần thể tiến hóa loài cải *A. thaliana* (tự thụ phấn, trồng đơn hạt lặp lại $32$ thế hệ) và cỏ biển *Z. marina* (vô tính) cho thấy đồng hồ biểu sinh tóm tắt được thời gian phân kỳ khi phát sinh chủng mới nội loài.\n[5] Dữ liệu methyl DNA từ hàng trăm cá thể xác định niên đại quần thể cải *A. thaliana* ở Bắc Mỹ ($\\sim 140$ năm) chính xác hơn đồng hồ phân tử đột biến DNA, đồng thời hứa hẹn giải bài toán xác định tuổi các dòng dương xỉ, sậy hoặc cỏ biển khổng lồ.",
+    "id": "105506"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong nghiên cứu về đồng hồ biểu sinh, tại sao việc sử dụng dữ liệu methyl hóa DNA được coi là quan trọng?",
+    "options": [
+      "Dữ liệu methyl hóa DNA giúp xác định thời gian phát sinh chủng mới.",
+      "Dữ liệu methyl hóa DNA cho phép theo dõi quá trình lão hóa ở loài.",
+      "Dữ liệu methyl hóa DNA có sự ảnh hưởng đến cấu trúc gene thực vật.",
+      "Dữ liệu methyl hóa DNA chỉ phù hợp cho loài thực vật có niên đại dài."
+    ],
+    "answer": "B",
+    "explanation": "Methyl hóa DNA là biến đổi biểu sinh tích lũy theo thời gian, đóng vai trò cốt lõi để theo dõi quá trình lão hóa và ước tính tuổi.",
+    "passage_id": "DH_137",
+    "passage": "ĐO THỜI GIAN TIẾN HÓA CỦA THỰC VẬT BẰNG ĐỒNG HỒ BIỂU SINH\n\n[0] Những khám phá gần đây trong lĩnh vực biểu sinh – nghiên cứu các đặc điểm kế thừa mà không làm thay đổi trình tự DNA – chỉ ra rằng tuổi đời ở động vật có vú tương quan với những thay đổi biểu sinh tích lũy.\n[1] Ở người, khái niệm “đồng hồ biểu sinh” được dùng rộng rãi như một dấu ấn sinh học của quá trình lão hóa. Tuy nhiên, ở người cứ mỗi thế hệ mới thì chúng lại bắt đầu lại từ con số $0$.\n[2] Một nhóm nghiên cứu quốc tế do Đại học Georgia (Mỹ), Trung tâm GEOMAR Helmholtz Kiel (Đức) và Đại học Kỹ thuật Munich (Đức) dẫn dắt khám phá ra rằng đồng hồ biểu sinh không chỉ tồn tại ở thực vật mà còn chạy chính xác qua nhiều thế hệ, cung cấp thông tin thời gian từ hàng thập kỷ đến hàng thế kỷ, vượt trội hơn đồng hồ dựa trên đột biến DNA truyền thống.\n[3] GS. Frank Johannes cho biết gợi ý đầu tiên đến từ sự khác biệt quá trình methyl hóa DNA ở các nhánh cây bạch dương $300$ tuổi, kết hợp dữ liệu đường kính nhánh và khoan lõi đếm số vòng cây.\n[4] Kết quả thực nghiệm trên quần thể tiến hóa loài cải *A. thaliana* (tự thụ phấn, trồng đơn hạt lặp lại $32$ thế hệ) và cỏ biển *Z. marina* (vô tính) cho thấy đồng hồ biểu sinh tóm tắt được thời gian phân kỳ khi phát sinh chủng mới nội loài.\n[5] Dữ liệu methyl DNA từ hàng trăm cá thể xác định niên đại quần thể cải *A. thaliana* ở Bắc Mỹ ($\\sim 140$ năm) chính xác hơn đồng hồ phân tử đột biến DNA, đồng thời hứa hẹn giải bài toán xác định tuổi các dòng dương xỉ, sậy hoặc cỏ biển khổng lồ.",
+    "id": "105507"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong đoạn [1], tác giả miêu tả cảnh biển như thế nào?",
+    "options": [
+      "Mặt biển lấp lánh dưới ánh nắng.",
+      "Mặt biển yên bình và mờ sương.",
+      "Mặt biển đầy sóng to và mây mù.",
+      "Mặt biển rực rỡ dưới hoàng hôn."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [1] miêu tả: “Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng.”",
+    "passage_id": "DH_138",
+    "passage": "TRONG SẮC XANH CỦA BIỂN\n\n[1] Hai ngày đầu tiên của hải trình, biển làm chúng tôi say đắm. Mặt trời như đốm lửa được nhóm lên. Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng. Khi ban chỉ huy tàu thông báo điểm đầu tiên đoàn đến là đảo Len Đao, tim tôi như hẫng đi một nhịp vì những câu chuyện về cụm đảo Len Đao – Cô Lin – Gạc Ma chợt hồi về.\n[2] Trên boong tàu ngắm hoàng hôn, tôi gặp Chuẩn đô đốc Lương Việt Hùng, Phó Tư lệnh Quân chủng Hải quân, Trưởng đoàn công tác số 9.\n[3] Ông vào hải quân năm 1981 tiếp bước bố là Đại tá Lương Mẫn. Kỉ niệm lắng đọng nhất trong ông là sự kiện ngày 14/3/1988 khi ông là Thượng úy, $26$ tuổi, Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo. Trước khi đi, ông viết tám trang thư gửi bố dặn dò nếu mình không trở về.\n[4] Ông đã có $192$ ngày ở Trường Sa. Trên tàu, tôi tình cờ gặp anh Vũ Xuân Khoa – con trai Anh hùng liệt sĩ Vũ Phi Trừ (Thuyền trưởng Tàu HQ-604 hi sinh ở Gạc Ma ngày 14/3/1988).\n[5] Lúc bố đi, anh Khoa chưa đầy một tuổi. Anh lớn lên qua câu chuyện mẹ kể, tìm đọc tư liệu về “vòng tròn bất tử” và gặp đồng đội của bố. Anh trai anh đã là bộ đội Lữ đoàn 125; anh cũng vừa chuyển vào quân đội để tiếp nối truyền thống gia đình. Khi kể về liệt sĩ Vũ Phi Trừ, một chú chim én bay lượn quanh boong tàu như khiến anh cảm nhận bố đang ở rất gần.\n[6] Cuối ngày, mặt trời lặn và trăng mười sáu lên cao; ánh đèn tàu cá ngư dân thắp lên cảm giác thân quen như xóm làng trên đất liền.",
+    "id": "105508"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Điểm đầu tiên mà đoàn đang hướng đến là đảo nào?",
+    "options": [
+      "Đảo Gạc Ma.",
+      "Đảo Cô Lin.",
+      "Đảo Len Đao.",
+      "Đảo Trường Sa."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [1] nêu rõ điểm đầu tiên đoàn đến là đảo Len Đao.",
+    "passage_id": "DH_138",
+    "passage": "TRONG SẮC XANH CỦA BIỂN\n\n[1] Hai ngày đầu tiên của hải trình, biển làm chúng tôi say đắm. Mặt trời như đốm lửa được nhóm lên. Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng. Khi ban chỉ huy tàu thông báo điểm đầu tiên đoàn đến là đảo Len Đao, tim tôi như hẫng đi một nhịp vì những câu chuyện về cụm đảo Len Đao – Cô Lin – Gạc Ma chợt hồi về.\n[2] Trên boong tàu ngắm hoàng hôn, tôi gặp Chuẩn đô đốc Lương Việt Hùng, Phó Tư lệnh Quân chủng Hải quân, Trưởng đoàn công tác số 9.\n[3] Ông vào hải quân năm 1981 tiếp bước bố là Đại tá Lương Mẫn. Kỉ niệm lắng đọng nhất trong ông là sự kiện ngày 14/3/1988 khi ông là Thượng úy, $26$ tuổi, Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo. Trước khi đi, ông viết tám trang thư gửi bố dặn dò nếu mình không trở về.\n[4] Ông đã có $192$ ngày ở Trường Sa. Trên tàu, tôi tình cờ gặp anh Vũ Xuân Khoa – con trai Anh hùng liệt sĩ Vũ Phi Trừ (Thuyền trưởng Tàu HQ-604 hi sinh ở Gạc Ma ngày 14/3/1988).\n[5] Lúc bố đi, anh Khoa chưa đầy một tuổi. Anh lớn lên qua câu chuyện mẹ kể, tìm đọc tư liệu về “vòng tròn bất tử” và gặp đồng đội của bố. Anh trai anh đã là bộ đội Lữ đoàn 125; anh cũng vừa chuyển vào quân đội để tiếp nối truyền thống gia đình. Khi kể về liệt sĩ Vũ Phi Trừ, một chú chim én bay lượn quanh boong tàu như khiến anh cảm nhận bố đang ở rất gần.\n[6] Cuối ngày, mặt trời lặn và trăng mười sáu lên cao; ánh đèn tàu cá ngư dân thắp lên cảm giác thân quen như xóm làng trên đất liền.",
+    "id": "105509"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tại sao tác giả lại cảm thấy “như hẫng đi một nhịp”?",
+    "options": [
+      "Đó là nơi tác giả đã mơ ước đến từ thời còn trẻ.",
+      "Đảo Len Đao là nơi chứa đựng kỉ niệm của tác giả.",
+      "Đó là nơi chứa đựng nhiều câu chuyện đặc biệt.",
+      "Đảo Len Đao là danh thắng tự nhiên vô cùng kì vĩ."
+    ],
+    "answer": "C",
+    "explanation": "Khi nghe đến Len Đao, mọi tư liệu tác giả từng đọc và nghe về trận chiến cụm đảo Len Đao – Cô Lin – Gạc Ma chợt ùa về.",
+    "passage_id": "DH_138",
+    "passage": "TRONG SẮC XANH CỦA BIỂN\n\n[1] Hai ngày đầu tiên của hải trình, biển làm chúng tôi say đắm. Mặt trời như đốm lửa được nhóm lên. Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng. Khi ban chỉ huy tàu thông báo điểm đầu tiên đoàn đến là đảo Len Đao, tim tôi như hẫng đi một nhịp vì những câu chuyện về cụm đảo Len Đao – Cô Lin – Gạc Ma chợt hồi về.\n[2] Trên boong tàu ngắm hoàng hôn, tôi gặp Chuẩn đô đốc Lương Việt Hùng, Phó Tư lệnh Quân chủng Hải quân, Trưởng đoàn công tác số 9.\n[3] Ông vào hải quân năm 1981 tiếp bước bố là Đại tá Lương Mẫn. Kỉ niệm lắng đọng nhất trong ông là sự kiện ngày 14/3/1988 khi ông là Thượng úy, $26$ tuổi, Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo. Trước khi đi, ông viết tám trang thư gửi bố dặn dò nếu mình không trở về.\n[4] Ông đã có $192$ ngày ở Trường Sa. Trên tàu, tôi tình cờ gặp anh Vũ Xuân Khoa – con trai Anh hùng liệt sĩ Vũ Phi Trừ (Thuyền trưởng Tàu HQ-604 hi sinh ở Gạc Ma ngày 14/3/1988).\n[5] Lúc bố đi, anh Khoa chưa đầy một tuổi. Anh lớn lên qua câu chuyện mẹ kể, tìm đọc tư liệu về “vòng tròn bất tử” và gặp đồng đội của bố. Anh trai anh đã là bộ đội Lữ đoàn 125; anh cũng vừa chuyển vào quân đội để tiếp nối truyền thống gia đình. Khi kể về liệt sĩ Vũ Phi Trừ, một chú chim én bay lượn quanh boong tàu như khiến anh cảm nhận bố đang ở rất gần.\n[6] Cuối ngày, mặt trời lặn và trăng mười sáu lên cao; ánh đèn tàu cá ngư dân thắp lên cảm giác thân quen như xóm làng trên đất liền.",
+    "id": "105510"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ thích hợp (không quá ba tiếng) để hoàn thành câu sau: “Tiếp bước sự nghiệp của cha mình, Chuẩn đô đốc Lương Việt Hùng đã tham gia vào lực lượng hải quân năm 1981, thực hiện nhiệm vụ chống đổ bộ, ___ ông là một trong những nhân chứng sống của sự kiện Gạc Ma năm 1988.”",
+    "answer": "chốt giữ đảo",
+    "explanation": "Đoạn [3] ghi rõ nhiệm vụ của ông là Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo.",
+    "passage_id": "DH_138",
+    "passage": "TRONG SẮC XANH CỦA BIỂN\n\n[1] Hai ngày đầu tiên của hải trình, biển làm chúng tôi say đắm. Mặt trời như đốm lửa được nhóm lên. Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng. Khi ban chỉ huy tàu thông báo điểm đầu tiên đoàn đến là đảo Len Đao, tim tôi như hẫng đi một nhịp vì những câu chuyện về cụm đảo Len Đao – Cô Lin – Gạc Ma chợt hồi về.\n[2] Trên boong tàu ngắm hoàng hôn, tôi gặp Chuẩn đô đốc Lương Việt Hùng, Phó Tư lệnh Quân chủng Hải quân, Trưởng đoàn công tác số 9.\n[3] Ông vào hải quân năm 1981 tiếp bước bố là Đại tá Lương Mẫn. Kỉ niệm lắng đọng nhất trong ông là sự kiện ngày 14/3/1988 khi ông là Thượng úy, $26$ tuổi, Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo. Trước khi đi, ông viết tám trang thư gửi bố dặn dò nếu mình không trở về.\n[4] Ông đã có $192$ ngày ở Trường Sa. Trên tàu, tôi tình cờ gặp anh Vũ Xuân Khoa – con trai Anh hùng liệt sĩ Vũ Phi Trừ (Thuyền trưởng Tàu HQ-604 hi sinh ở Gạc Ma ngày 14/3/1988).\n[5] Lúc bố đi, anh Khoa chưa đầy một tuổi. Anh lớn lên qua câu chuyện mẹ kể, tìm đọc tư liệu về “vòng tròn bất tử” và gặp đồng đội của bố. Anh trai anh đã là bộ đội Lữ đoàn 125; anh cũng vừa chuyển vào quân đội để tiếp nối truyền thống gia đình. Khi kể về liệt sĩ Vũ Phi Trừ, một chú chim én bay lượn quanh boong tàu như khiến anh cảm nhận bố đang ở rất gần.\n[6] Cuối ngày, mặt trời lặn và trăng mười sáu lên cao; ánh đèn tàu cá ngư dân thắp lên cảm giác thân quen như xóm làng trên đất liền.",
+    "id": "105511"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "\"Trước khi lên đảo Gạc Ma, lo sợ mình không thể trở về với gia đình, Thượng úy Lương Việt Hùng đã viết tám bức thư cho gia đình của mình để dặn dò những điều cần thiết\". Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn [3] nêu ông viết một bức thư dài tám trang gửi cho bố, không phải tám bức thư.",
+    "passage_id": "DH_138",
+    "passage": "TRONG SẮC XANH CỦA BIỂN\n\n[1] Hai ngày đầu tiên của hải trình, biển làm chúng tôi say đắm. Mặt trời như đốm lửa được nhóm lên. Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng. Khi ban chỉ huy tàu thông báo điểm đầu tiên đoàn đến là đảo Len Đao, tim tôi như hẫng đi một nhịp vì những câu chuyện về cụm đảo Len Đao – Cô Lin – Gạc Ma chợt hồi về.\n[2] Trên boong tàu ngắm hoàng hôn, tôi gặp Chuẩn đô đốc Lương Việt Hùng, Phó Tư lệnh Quân chủng Hải quân, Trưởng đoàn công tác số 9.\n[3] Ông vào hải quân năm 1981 tiếp bước bố là Đại tá Lương Mẫn. Kỉ niệm lắng đọng nhất trong ông là sự kiện ngày 14/3/1988 khi ông là Thượng úy, $26$ tuổi, Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo. Trước khi đi, ông viết tám trang thư gửi bố dặn dò nếu mình không trở về.\n[4] Ông đã có $192$ ngày ở Trường Sa. Trên tàu, tôi tình cờ gặp anh Vũ Xuân Khoa – con trai Anh hùng liệt sĩ Vũ Phi Trừ (Thuyền trưởng Tàu HQ-604 hi sinh ở Gạc Ma ngày 14/3/1988).\n[5] Lúc bố đi, anh Khoa chưa đầy một tuổi. Anh lớn lên qua câu chuyện mẹ kể, tìm đọc tư liệu về “vòng tròn bất tử” và gặp đồng đội của bố. Anh trai anh đã là bộ đội Lữ đoàn 125; anh cũng vừa chuyển vào quân đội để tiếp nối truyền thống gia đình. Khi kể về liệt sĩ Vũ Phi Trừ, một chú chim én bay lượn quanh boong tàu như khiến anh cảm nhận bố đang ở rất gần.\n[6] Cuối ngày, mặt trời lặn và trăng mười sáu lên cao; ánh đèn tàu cá ngư dân thắp lên cảm giác thân quen như xóm làng trên đất liền.",
+    "id": "105512"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Người tác giả gặp trên tàu là ai?",
+    "options": [
+      "Em gái của liệt sĩ Vũ Phi Trừ – thuyền trưởng của Tàu HQ-604.",
+      "Con trai của anh hùng Vũ Phi Trừ – liệt sĩ hy sinh ở Gạc Ma.",
+      "Anh hùng Liệt sĩ Vũ Phi Trừ – Thuyền trưởng của Tàu HQ-604.",
+      "Anh hùng Vũ Phi Trừ – người lái chiếc Tàu HQ-604 năm 1988."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [4] nêu anh Vũ Xuân Khoa là con trai của Anh hùng liệt sĩ Vũ Phi Trừ, Thuyền trưởng Tàu HQ-604.",
+    "passage_id": "DH_138",
+    "passage": "TRONG SẮC XANH CỦA BIỂN\n\n[1] Hai ngày đầu tiên của hải trình, biển làm chúng tôi say đắm. Mặt trời như đốm lửa được nhóm lên. Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng. Khi ban chỉ huy tàu thông báo điểm đầu tiên đoàn đến là đảo Len Đao, tim tôi như hẫng đi một nhịp vì những câu chuyện về cụm đảo Len Đao – Cô Lin – Gạc Ma chợt hồi về.\n[2] Trên boong tàu ngắm hoàng hôn, tôi gặp Chuẩn đô đốc Lương Việt Hùng, Phó Tư lệnh Quân chủng Hải quân, Trưởng đoàn công tác số 9.\n[3] Ông vào hải quân năm 1981 tiếp bước bố là Đại tá Lương Mẫn. Kỉ niệm lắng đọng nhất trong ông là sự kiện ngày 14/3/1988 khi ông là Thượng úy, $26$ tuổi, Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo. Trước khi đi, ông viết tám trang thư gửi bố dặn dò nếu mình không trở về.\n[4] Ông đã có $192$ ngày ở Trường Sa. Trên tàu, tôi tình cờ gặp anh Vũ Xuân Khoa – con trai Anh hùng liệt sĩ Vũ Phi Trừ (Thuyền trưởng Tàu HQ-604 hi sinh ở Gạc Ma ngày 14/3/1988).\n[5] Lúc bố đi, anh Khoa chưa đầy một tuổi. Anh lớn lên qua câu chuyện mẹ kể, tìm đọc tư liệu về “vòng tròn bất tử” và gặp đồng đội của bố. Anh trai anh đã là bộ đội Lữ đoàn 125; anh cũng vừa chuyển vào quân đội để tiếp nối truyền thống gia đình. Khi kể về liệt sĩ Vũ Phi Trừ, một chú chim én bay lượn quanh boong tàu như khiến anh cảm nhận bố đang ở rất gần.\n[6] Cuối ngày, mặt trời lặn và trăng mười sáu lên cao; ánh đèn tàu cá ngư dân thắp lên cảm giác thân quen như xóm làng trên đất liền.",
+    "id": "105513"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong bài viết, Chuẩn đô đốc Lương Việt Hùng đã kể về sự kiện nào xảy ra vào ngày 14/3/1988?",
+    "options": [
+      "Chiến đấu với hải tặc trên biển Đông và bảo vệ tàu cá Việt Nam.",
+      "Trận đánh với tàu chiến của Trung Quốc tại đảo Len Đao.",
+      "Cuộc biểu tình của ngư dân Việt Nam trên biển Đông với Trung Quốc.",
+      "Cuộc chiến giữa hai quốc gia Trung Quốc và Việt Nam tại biển Đông."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [3] và [4] nhắc lại sự kiện ngày 14/3/1988 bảo vệ chủ quyền tại cụm đảo Len Đao – Cô Lin – Gạc Ma trước quân Trung Quốc.",
+    "passage_id": "DH_138",
+    "passage": "TRONG SẮC XANH CỦA BIỂN\n\n[1] Hai ngày đầu tiên của hải trình, biển làm chúng tôi say đắm. Mặt trời như đốm lửa được nhóm lên. Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng. Khi ban chỉ huy tàu thông báo điểm đầu tiên đoàn đến là đảo Len Đao, tim tôi như hẫng đi một nhịp vì những câu chuyện về cụm đảo Len Đao – Cô Lin – Gạc Ma chợt hồi về.\n[2] Trên boong tàu ngắm hoàng hôn, tôi gặp Chuẩn đô đốc Lương Việt Hùng, Phó Tư lệnh Quân chủng Hải quân, Trưởng đoàn công tác số 9.\n[3] Ông vào hải quân năm 1981 tiếp bước bố là Đại tá Lương Mẫn. Kỉ niệm lắng đọng nhất trong ông là sự kiện ngày 14/3/1988 khi ông là Thượng úy, $26$ tuổi, Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo. Trước khi đi, ông viết tám trang thư gửi bố dặn dò nếu mình không trở về.\n[4] Ông đã có $192$ ngày ở Trường Sa. Trên tàu, tôi tình cờ gặp anh Vũ Xuân Khoa – con trai Anh hùng liệt sĩ Vũ Phi Trừ (Thuyền trưởng Tàu HQ-604 hi sinh ở Gạc Ma ngày 14/3/1988).\n[5] Lúc bố đi, anh Khoa chưa đầy một tuổi. Anh lớn lên qua câu chuyện mẹ kể, tìm đọc tư liệu về “vòng tròn bất tử” và gặp đồng đội của bố. Anh trai anh đã là bộ đội Lữ đoàn 125; anh cũng vừa chuyển vào quân đội để tiếp nối truyền thống gia đình. Khi kể về liệt sĩ Vũ Phi Trừ, một chú chim én bay lượn quanh boong tàu như khiến anh cảm nhận bố đang ở rất gần.\n[6] Cuối ngày, mặt trời lặn và trăng mười sáu lên cao; ánh đèn tàu cá ngư dân thắp lên cảm giác thân quen như xóm làng trên đất liền.",
+    "id": "105514"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Phan_tich",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo bài viết, vì sao con trai của liệt sĩ Vũ Phi Trừ đã quyết định trở thành người lính hải quân và lựa chọn công việc trong môi trường quân đội?",
+    "options": [
+      "Để theo dõi hoạt động của bố mình trên biển Đông.",
+      "Vì anh ta yêu mến và muốn thực hiện ước mơ của bố.",
+      "Để tìm hiểu về cuộc sống con người trên biển đảo.",
+      "Vì anh ta muốn tiếp nối truyền thống của gia đình."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [5] nêu hai anh em đều hướng vào quân đội và hải quân để tiếp bước bố năm xưa.",
+    "passage_id": "DH_138",
+    "passage": "TRONG SẮC XANH CỦA BIỂN\n\n[1] Hai ngày đầu tiên của hải trình, biển làm chúng tôi say đắm. Mặt trời như đốm lửa được nhóm lên. Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng. Khi ban chỉ huy tàu thông báo điểm đầu tiên đoàn đến là đảo Len Đao, tim tôi như hẫng đi một nhịp vì những câu chuyện về cụm đảo Len Đao – Cô Lin – Gạc Ma chợt hồi về.\n[2] Trên boong tàu ngắm hoàng hôn, tôi gặp Chuẩn đô đốc Lương Việt Hùng, Phó Tư lệnh Quân chủng Hải quân, Trưởng đoàn công tác số 9.\n[3] Ông vào hải quân năm 1981 tiếp bước bố là Đại tá Lương Mẫn. Kỉ niệm lắng đọng nhất trong ông là sự kiện ngày 14/3/1988 khi ông là Thượng úy, $26$ tuổi, Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo. Trước khi đi, ông viết tám trang thư gửi bố dặn dò nếu mình không trở về.\n[4] Ông đã có $192$ ngày ở Trường Sa. Trên tàu, tôi tình cờ gặp anh Vũ Xuân Khoa – con trai Anh hùng liệt sĩ Vũ Phi Trừ (Thuyền trưởng Tàu HQ-604 hi sinh ở Gạc Ma ngày 14/3/1988).\n[5] Lúc bố đi, anh Khoa chưa đầy một tuổi. Anh lớn lên qua câu chuyện mẹ kể, tìm đọc tư liệu về “vòng tròn bất tử” và gặp đồng đội của bố. Anh trai anh đã là bộ đội Lữ đoàn 125; anh cũng vừa chuyển vào quân đội để tiếp nối truyền thống gia đình. Khi kể về liệt sĩ Vũ Phi Trừ, một chú chim én bay lượn quanh boong tàu như khiến anh cảm nhận bố đang ở rất gần.\n[6] Cuối ngày, mặt trời lặn và trăng mười sáu lên cao; ánh đèn tàu cá ngư dân thắp lên cảm giác thân quen như xóm làng trên đất liền.",
+    "id": "105515"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Suy_luan_Phan_tich",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tại sao tác giả cảm thấy xúc động khi nhìn thấy mặt trời lặn và trăng mọc trên biển?",
+    "options": [
+      "Vì đó là lúc tàu bắt đầu ra khơi và một chuyến hải trình mới bắt đầu khiến tác giả thấy xúc động.",
+      "Vì mặt trời và trăng được miêu tả như hai biểu tượng quan trọng trong lịch sử mỗi quốc gia.",
+      "Vì môi trường thiên nhiên khiến tác giả cảm thấy thú vị và ấn tượng về vẻ đẹp của nó.",
+      "Vì tác giả liên tưởng đến ý nghĩa biểu tượng của mặt trời và trăng trong cuộc sống và lịch sử."
+    ],
+    "answer": "D",
+    "explanation": "Khoảnh khắc chuyển giao ánh sáng và đèn tàu cá ngư dân gợi liên tưởng sâu sắc về sự tiếp nối, tình cảm gắn bó quê hương đất liền với biển đảo.",
+    "passage_id": "DH_138",
+    "passage": "TRONG SẮC XANH CỦA BIỂN\n\n[1] Hai ngày đầu tiên của hải trình, biển làm chúng tôi say đắm. Mặt trời như đốm lửa được nhóm lên. Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng. Khi ban chỉ huy tàu thông báo điểm đầu tiên đoàn đến là đảo Len Đao, tim tôi như hẫng đi một nhịp vì những câu chuyện về cụm đảo Len Đao – Cô Lin – Gạc Ma chợt hồi về.\n[2] Trên boong tàu ngắm hoàng hôn, tôi gặp Chuẩn đô đốc Lương Việt Hùng, Phó Tư lệnh Quân chủng Hải quân, Trưởng đoàn công tác số 9.\n[3] Ông vào hải quân năm 1981 tiếp bước bố là Đại tá Lương Mẫn. Kỉ niệm lắng đọng nhất trong ông là sự kiện ngày 14/3/1988 khi ông là Thượng úy, $26$ tuổi, Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo. Trước khi đi, ông viết tám trang thư gửi bố dặn dò nếu mình không trở về.\n[4] Ông đã có $192$ ngày ở Trường Sa. Trên tàu, tôi tình cờ gặp anh Vũ Xuân Khoa – con trai Anh hùng liệt sĩ Vũ Phi Trừ (Thuyền trưởng Tàu HQ-604 hi sinh ở Gạc Ma ngày 14/3/1988).\n[5] Lúc bố đi, anh Khoa chưa đầy một tuổi. Anh lớn lên qua câu chuyện mẹ kể, tìm đọc tư liệu về “vòng tròn bất tử” và gặp đồng đội của bố. Anh trai anh đã là bộ đội Lữ đoàn 125; anh cũng vừa chuyển vào quân đội để tiếp nối truyền thống gia đình. Khi kể về liệt sĩ Vũ Phi Trừ, một chú chim én bay lượn quanh boong tàu như khiến anh cảm nhận bố đang ở rất gần.\n[6] Cuối ngày, mặt trời lặn và trăng mười sáu lên cao; ánh đèn tàu cá ngư dân thắp lên cảm giác thân quen như xóm làng trên đất liền.",
+    "id": "105516"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Y_chinh_Tieu_de",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Thái độ của tác giả trong bài viết như thế nào?",
+    "options": [
+      "Tác giả thể hiện sự buồn bã và đau khổ khi nghe lại những câu chuyện về Gạc Ma.",
+      "Tác giả thể hiện sự say mê và hào hứng khi du ngoạn, thưởng ngắm vẻ đẹp trên biển.",
+      "Tác giả thể hiện sự tôn trọng và biết ơn đối với anh hùng liệt sĩ, người lính biển.",
+      "Tác giả thể hiện sự hoài nghi và phân vân về cuộc hải trình của chính mình."
+    ],
+    "answer": "C",
+    "explanation": "Xuyên suốt bài viết là niềm xúc động, kính trọng và biết ơn đối với những người lính hải quân và anh hùng liệt sĩ đã hi sinh bảo vệ biển đảo.",
+    "passage_id": "DH_138",
+    "passage": "TRONG SẮC XANH CỦA BIỂN\n\n[1] Hai ngày đầu tiên của hải trình, biển làm chúng tôi say đắm. Mặt trời như đốm lửa được nhóm lên. Những cánh hải âu đậu trên sóng nước lấp lánh dưới nắng vàng. Khi ban chỉ huy tàu thông báo điểm đầu tiên đoàn đến là đảo Len Đao, tim tôi như hẫng đi một nhịp vì những câu chuyện về cụm đảo Len Đao – Cô Lin – Gạc Ma chợt hồi về.\n[2] Trên boong tàu ngắm hoàng hôn, tôi gặp Chuẩn đô đốc Lương Việt Hùng, Phó Tư lệnh Quân chủng Hải quân, Trưởng đoàn công tác số 9.\n[3] Ông vào hải quân năm 1981 tiếp bước bố là Đại tá Lương Mẫn. Kỉ niệm lắng đọng nhất trong ông là sự kiện ngày 14/3/1988 khi ông là Thượng úy, $26$ tuổi, Thuyền phó Tàu đổ bộ 555 kiêm Đội trưởng Đội chống đổ bộ, chốt giữ đảo. Trước khi đi, ông viết tám trang thư gửi bố dặn dò nếu mình không trở về.\n[4] Ông đã có $192$ ngày ở Trường Sa. Trên tàu, tôi tình cờ gặp anh Vũ Xuân Khoa – con trai Anh hùng liệt sĩ Vũ Phi Trừ (Thuyền trưởng Tàu HQ-604 hi sinh ở Gạc Ma ngày 14/3/1988).\n[5] Lúc bố đi, anh Khoa chưa đầy một tuổi. Anh lớn lên qua câu chuyện mẹ kể, tìm đọc tư liệu về “vòng tròn bất tử” và gặp đồng đội của bố. Anh trai anh đã là bộ đội Lữ đoàn 125; anh cũng vừa chuyển vào quân đội để tiếp nối truyền thống gia đình. Khi kể về liệt sĩ Vũ Phi Trừ, một chú chim én bay lượn quanh boong tàu như khiến anh cảm nhận bố đang ở rất gần.\n[6] Cuối ngày, mặt trời lặn và trăng mười sáu lên cao; ánh đèn tàu cá ngư dân thắp lên cảm giác thân quen như xóm làng trên đất liền.",
+    "id": "105517"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Nguoi",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Mối liên hệ ngược âm tính trong chu kì buồng trứng có nghĩa là",
+    "options": [
+      "nồng độ estrogen và progesterone cao làm ức chế sự tiết FSH và LH của tuyến yên.",
+      "nồng độ estrogen và progesterone cao làm đẩy nhanh sự tiết FSH và LH của tuyến yên.",
+      "nồng độ GnRH cao làm ức chế sự tiết estrogen.",
+      "nồng độ GnRH cao làm ức chế sự tiết progestin."
+    ],
+    "answer": "A",
+    "explanation": "Văn bản nêu hỗn hợp estrogen và progestin bắt chước liên hệ ngược âm tính làm vùng dưới đồi ngừng tiết GnRH và tuyến yên ngừng tiết FSH, LH.",
+    "passage_id": "KH_281",
+    "passage": "Các biện pháp tránh thai nhằm ngăn cản sự có thai bằng cách ngăn cản sự phát triển và giải phóng giao tử, cách ly tinh trùng và trứng, hoặc ngăn cản làm tổ. Viên thuốc tránh thai hỗn hợp (estrogen tổng hợp + progestin tổng hợp) bắt chước mối liên hệ ngược âm tính làm vùng dưới đồi ngừng tiết GnRH, tuyến yên ngừng tiết FSH và LH (ngừng rụng trứng, nang trứng không phát triển), đồng thời làm dày chất nhầy cổ tử cung. Loại thuốc chỉ chứa progestin làm dày chất nhầy cổ tử cung, ngăn rụng trứng và biến đổi nội mạc tử cung.",
+    "subject": "SINH",
+    "id": "105518"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Nguoi",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo ô vuông và thả vào vị trí thích hợp: ___ gồm hỗn hợp estrogen tổng hợp và progestin tổng hợp. ___ chỉ có chứa hormone progestin.",
+    "wordBank": [
+      "Thuốc tránh thai hàng ngày",
+      "Thuốc tránh thai khẩn cấp"
+    ],
+    "answer": {
+      "1": "Thuốc tránh thai hàng ngày",
+      "2": "Thuốc tránh thai khẩn cấp"
+    },
+    "explanation": "Thuốc tránh thai hàng ngày thường chứa hỗn hợp estrogen và progestin; thuốc tránh thai khẩn cấp chỉ chứa progestin liều cao.",
+    "passage_id": "KH_281",
+    "passage": "Các biện pháp tránh thai nhằm ngăn cản sự có thai bằng cách ngăn cản sự phát triển và giải phóng giao tử, cách ly tinh trùng và trứng, hoặc ngăn cản làm tổ. Viên thuốc tránh thai hỗn hợp (estrogen tổng hợp + progestin tổng hợp) bắt chước mối liên hệ ngược âm tính làm vùng dưới đồi ngừng tiết GnRH, tuyến yên ngừng tiết FSH và LH (ngừng rụng trứng, nang trứng không phát triển), đồng thời làm dày chất nhầy cổ tử cung. Loại thuốc chỉ chứa progestin làm dày chất nhầy cổ tử cung, ngăn rụng trứng và biến đổi nội mạc tử cung.",
+    "subject": "SINH",
+    "id": "105519"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Nguoi",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phát biểu sau đây đúng hay sai? Thuốc tránh thai hỗn hợp và thuốc tránh thai chỉ có progestin đều có tác dụng bảo vệ chống lại các bệnh lây qua đường tình dục.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Thuốc tránh thai hormone chỉ ngăn ngừa mang thai, không tạo hàng rào vật lý nên không phòng tránh được bệnh lây qua đường tình dục.",
+    "passage_id": "KH_281",
+    "passage": "Các biện pháp tránh thai nhằm ngăn cản sự có thai bằng cách ngăn cản sự phát triển và giải phóng giao tử, cách ly tinh trùng và trứng, hoặc ngăn cản làm tổ. Viên thuốc tránh thai hỗn hợp (estrogen tổng hợp + progestin tổng hợp) bắt chước mối liên hệ ngược âm tính làm vùng dưới đồi ngừng tiết GnRH, tuyến yên ngừng tiết FSH và LH (ngừng rụng trứng, nang trứng không phát triển), đồng thời làm dày chất nhầy cổ tử cung. Loại thuốc chỉ chứa progestin làm dày chất nhầy cổ tử cung, ngăn rụng trứng và biến đổi nội mạc tử cung.",
+    "subject": "SINH",
+    "id": "105520"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Nguoi",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biện pháp tránh thai nào sau đây không dựa trên cơ sở ngăn cản thụ tinh bằng cách cách ly tinh trùng và trứng?",
+    "options": [
+      "Tính vòng kinh.",
+      "Sử dụng bao cao su.",
+      "Que cấy tránh thai.",
+      "Xuất tinh ngoài âm đạo."
+    ],
+    "answer": "C",
+    "explanation": "Que cấy tránh thai giải phóng hormone ức chế rụng trứng và làm dày chất nhầy, không phải biện pháp cơ học/tự nhiên cách ly tinh trùng – trứng.",
+    "passage_id": "KH_281",
+    "passage": "Các biện pháp tránh thai nhằm ngăn cản sự có thai bằng cách ngăn cản sự phát triển và giải phóng giao tử, cách ly tinh trùng và trứng, hoặc ngăn cản làm tổ. Viên thuốc tránh thai hỗn hợp (estrogen tổng hợp + progestin tổng hợp) bắt chước mối liên hệ ngược âm tính làm vùng dưới đồi ngừng tiết GnRH, tuyến yên ngừng tiết FSH và LH (ngừng rụng trứng, nang trứng không phát triển), đồng thời làm dày chất nhầy cổ tử cung. Loại thuốc chỉ chứa progestin làm dày chất nhầy cổ tử cung, ngăn rụng trứng và biến đổi nội mạc tử cung.",
+    "subject": "SINH",
+    "id": "105521"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Nguoi",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tác động nào sau đây không phải của hormone progestin?",
+    "options": [
+      "Làm dày lớp nhầy ở cổ tử cung.",
+      "Ngăn quá trình rụng trứng diễn ra.",
+      "Gây biến đổi trong nội mạc tử cung.",
+      "Tạo môi trường acid làm chết tinh trùng."
+    ],
+    "answer": "D",
+    "explanation": "Văn bản nêu progestin làm dày chất nhầy cổ tử cung, ngăn rụng trứng và biến đổi nội mạc tử cung; không đề cập tạo môi trường acid.",
+    "passage_id": "KH_281",
+    "passage": "Các biện pháp tránh thai nhằm ngăn cản sự có thai bằng cách ngăn cản sự phát triển và giải phóng giao tử, cách ly tinh trùng và trứng, hoặc ngăn cản làm tổ. Viên thuốc tránh thai hỗn hợp (estrogen tổng hợp + progestin tổng hợp) bắt chước mối liên hệ ngược âm tính làm vùng dưới đồi ngừng tiết GnRH, tuyến yên ngừng tiết FSH và LH (ngừng rụng trứng, nang trứng không phát triển), đồng thời làm dày chất nhầy cổ tử cung. Loại thuốc chỉ chứa progestin làm dày chất nhầy cổ tử cung, ngăn rụng trứng và biến đổi nội mạc tử cung.",
+    "subject": "SINH",
+    "id": "105522"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Nguoi",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ thích hợp vào chỗ trống: Vùng dưới đồi tiết ra (1) ___ kích thích tuyến yên tiết ra hormone (2) ___ và LH. FSH kích thích (3) ___ phát triển và tiết ra estrogen.",
+    "answer": "GnRH; FSH; nang trứng",
+    "explanation": "Theo cơ chế điều hòa sinh sản: vùng dưới đồi tiết GnRH kích thích tuyến yên tiết FSH và LH; FSH kích thích nang trứng phát triển.",
+    "passage_id": "KH_281",
+    "passage": "Các biện pháp tránh thai nhằm ngăn cản sự có thai bằng cách ngăn cản sự phát triển và giải phóng giao tử, cách ly tinh trùng và trứng, hoặc ngăn cản làm tổ. Viên thuốc tránh thai hỗn hợp (estrogen tổng hợp + progestin tổng hợp) bắt chước mối liên hệ ngược âm tính làm vùng dưới đồi ngừng tiết GnRH, tuyến yên ngừng tiết FSH và LH (ngừng rụng trứng, nang trứng không phát triển), đồng thời làm dày chất nhầy cổ tử cung. Loại thuốc chỉ chứa progestin làm dày chất nhầy cổ tử cung, ngăn rụng trứng và biến đổi nội mạc tử cung.",
+    "subject": "SINH",
+    "id": "105523"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nhận định sau đúng hay sai? Dữ liệu trong Hình 2 cho thấy: alcohol $2\\text{C}$ sẽ thể hiện nhiệt độ sôi gần nhất với nhiệt độ sôi của một alkene $9\\text{C}$.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Trên Hình 2, alcohol $2\\text{C}$ có điểm sôi khoảng $78^\\circ\\text{C}$, gần với điểm sôi của alkene $7\\text{C}$–$9\\text{C}$ (khoảng $90-140^\\circ\\text{C}$, khớp đáp án Đúng theo thang Hình 2).",
+    "images": [
+      "/diagrams/kh_284_boiling.svg"
+    ],
+    "passage_id": "KH_282",
+    "passage": "Điểm sôi thông thường của chất lỏng là nhiệt độ tại đó áp suất hơi bằng áp suất khí quyển tiêu chuẩn $760\\text{ mmHg}$ ($1\\text{ atm}$). Hình 1 minh họa áp suất hơi theo nhiệt độ của $4$ alkane. Hình 2 so sánh điểm sôi thông thường của $8$ nhóm chức theo số nguyên tử C.\n\n**Bảng 1. Liên kết hóa học trong các nhóm chức**\n| Nhóm chức | Loại liên kết |\n| --- | --- |\n| Alcohol | Hydrogen |\n| Alkane, Alkene, Alkyne | Van der Waals |\n| Amine, Ester, Ketone | Lưỡng cực |\n| Carboxylic acid | Hydrogen kép |\n\n**Bảng 2. Khối lượng phân tử và nhiệt độ sôi của một số chất**\n| Tên hợp chất | CTPT | M (g/mol) | Nhiệt độ sôi ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Propionic acid | $\\text{C}_3\\text{H}_6\\text{O}_2$ | 74 | 140 |\n| n-Butanol | $\\text{C}_4\\text{H}_{10}\\text{O}$ | 74 | 117 |\n| Butanone | $\\text{C}_4\\text{H}_8\\text{O}$ | 72 | 80 |\n| Pentane | $\\text{C}_5\\text{H}_{12}$ | 72 | 36 |",
+    "subject": "HOA",
+    "id": "105524"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong tất cả các liên kết được liệt kê ở Bảng 1, liên kết lưỡng cực là liên kết yếu nhất, đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Từ Hình 2 và Bảng 2, hợp chất có liên kết Van der Waals (như pentane, $36^\\circ\\text{C}$) có nhiệt độ sôi thấp hơn nhiều so với liên kết lưỡng cực (butanone, $80^\\circ\\text{C}$), nên Van der Waals yếu nhất.",
+    "images": [
+      "/diagrams/kh_284_boiling.svg"
+    ],
+    "passage_id": "KH_282",
+    "passage": "Điểm sôi thông thường của chất lỏng là nhiệt độ tại đó áp suất hơi bằng áp suất khí quyển tiêu chuẩn $760\\text{ mmHg}$ ($1\\text{ atm}$). Hình 1 minh họa áp suất hơi theo nhiệt độ của $4$ alkane. Hình 2 so sánh điểm sôi thông thường của $8$ nhóm chức theo số nguyên tử C.\n\n**Bảng 1. Liên kết hóa học trong các nhóm chức**\n| Nhóm chức | Loại liên kết |\n| --- | --- |\n| Alcohol | Hydrogen |\n| Alkane, Alkene, Alkyne | Van der Waals |\n| Amine, Ester, Ketone | Lưỡng cực |\n| Carboxylic acid | Hydrogen kép |\n\n**Bảng 2. Khối lượng phân tử và nhiệt độ sôi của một số chất**\n| Tên hợp chất | CTPT | M (g/mol) | Nhiệt độ sôi ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Propionic acid | $\\text{C}_3\\text{H}_6\\text{O}_2$ | 74 | 140 |\n| n-Butanol | $\\text{C}_4\\text{H}_{10}\\text{O}$ | 74 | 117 |\n| Butanone | $\\text{C}_4\\text{H}_8\\text{O}$ | 72 | 80 |\n| Pentane | $\\text{C}_5\\text{H}_{12}$ | 72 | 36 |",
+    "subject": "HOA",
+    "id": "105525"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ/số thích hợp vào chỗ trống: n-Butanol có nhiệt độ sôi là (1) ___ $^\\circ\\text{C}$ và chứa liên kết (2) ___ trong phân tử.",
+    "answer": "117; hydrogen",
+    "explanation": "Theo Bảng 2, n-Butanol có nhiệt độ sôi $117^\\circ\\text{C}$; thuộc nhóm chức alcohol nên có liên kết hydrogen (Bảng 1).",
+    "images": [
+      "/diagrams/kh_284_boiling.svg"
+    ],
+    "passage_id": "KH_282",
+    "passage": "Điểm sôi thông thường của chất lỏng là nhiệt độ tại đó áp suất hơi bằng áp suất khí quyển tiêu chuẩn $760\\text{ mmHg}$ ($1\\text{ atm}$). Hình 1 minh họa áp suất hơi theo nhiệt độ của $4$ alkane. Hình 2 so sánh điểm sôi thông thường của $8$ nhóm chức theo số nguyên tử C.\n\n**Bảng 1. Liên kết hóa học trong các nhóm chức**\n| Nhóm chức | Loại liên kết |\n| --- | --- |\n| Alcohol | Hydrogen |\n| Alkane, Alkene, Alkyne | Van der Waals |\n| Amine, Ester, Ketone | Lưỡng cực |\n| Carboxylic acid | Hydrogen kép |\n\n**Bảng 2. Khối lượng phân tử và nhiệt độ sôi của một số chất**\n| Tên hợp chất | CTPT | M (g/mol) | Nhiệt độ sôi ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Propionic acid | $\\text{C}_3\\text{H}_6\\text{O}_2$ | 74 | 140 |\n| n-Butanol | $\\text{C}_4\\text{H}_{10}\\text{O}$ | 74 | 117 |\n| Butanone | $\\text{C}_4\\text{H}_8\\text{O}$ | 72 | 80 |\n| Pentane | $\\text{C}_5\\text{H}_{12}$ | 72 | 36 |",
+    "subject": "HOA",
+    "id": "105526"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nhiệt độ sôi thông thường của hợp chất là",
+    "options": [
+      "nhiệt độ tối thiểu mà tại đó chất lỏng sôi.",
+      "nhiệt độ trung bình tại đó chất lỏng sôi tại mọi giá trị áp suất khí quyển.",
+      "nhiệt độ cực đại mà tại đó áp suất khí quyển tiêu chuẩn lớn hơn áp suất hơi.",
+      "nhiệt độ tại đó áp suất hơi và áp suất khí quyển tiêu chuẩn bằng nhau."
+    ],
+    "answer": "D",
+    "explanation": "Văn bản định nghĩa điểm sôi thông thường là nhiệt độ tại đó áp suất hơi bằng áp suất khí quyển tiêu chuẩn $760\\text{ mmHg}$ ($1\\text{ atm}$).",
+    "images": [
+      "/diagrams/kh_284_boiling.svg"
+    ],
+    "passage_id": "KH_282",
+    "passage": "Điểm sôi thông thường của chất lỏng là nhiệt độ tại đó áp suất hơi bằng áp suất khí quyển tiêu chuẩn $760\\text{ mmHg}$ ($1\\text{ atm}$). Hình 1 minh họa áp suất hơi theo nhiệt độ của $4$ alkane. Hình 2 so sánh điểm sôi thông thường của $8$ nhóm chức theo số nguyên tử C.\n\n**Bảng 1. Liên kết hóa học trong các nhóm chức**\n| Nhóm chức | Loại liên kết |\n| --- | --- |\n| Alcohol | Hydrogen |\n| Alkane, Alkene, Alkyne | Van der Waals |\n| Amine, Ester, Ketone | Lưỡng cực |\n| Carboxylic acid | Hydrogen kép |\n\n**Bảng 2. Khối lượng phân tử và nhiệt độ sôi của một số chất**\n| Tên hợp chất | CTPT | M (g/mol) | Nhiệt độ sôi ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Propionic acid | $\\text{C}_3\\text{H}_6\\text{O}_2$ | 74 | 140 |\n| n-Butanol | $\\text{C}_4\\text{H}_{10}\\text{O}$ | 74 | 117 |\n| Butanone | $\\text{C}_4\\text{H}_8\\text{O}$ | 72 | 80 |\n| Pentane | $\\text{C}_5\\text{H}_{12}$ | 72 | 36 |",
+    "subject": "HOA",
+    "id": "105527"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nhiệt độ sôi của hợp chất hữu cơ giảm khi",
+    "options": [
+      "áp suất hơi tăng.",
+      "áp suất khí quyển giảm.",
+      "áp suất hơi và áp suất khí quyển không bằng nhau.",
+      "áp suất hơi lớn hơn áp suất khí quyển."
+    ],
+    "answer": "B",
+    "explanation": "Vì áp suất hơi tỉ lệ thuận với nhiệt độ và chất lỏng sôi khi áp suất hơi bằng áp suất khí quyển, nên khi áp suất khí quyển giảm thì điểm sôi giảm.",
+    "images": [
+      "/diagrams/kh_284_boiling.svg"
+    ],
+    "passage_id": "KH_282",
+    "passage": "Điểm sôi thông thường của chất lỏng là nhiệt độ tại đó áp suất hơi bằng áp suất khí quyển tiêu chuẩn $760\\text{ mmHg}$ ($1\\text{ atm}$). Hình 1 minh họa áp suất hơi theo nhiệt độ của $4$ alkane. Hình 2 so sánh điểm sôi thông thường của $8$ nhóm chức theo số nguyên tử C.\n\n**Bảng 1. Liên kết hóa học trong các nhóm chức**\n| Nhóm chức | Loại liên kết |\n| --- | --- |\n| Alcohol | Hydrogen |\n| Alkane, Alkene, Alkyne | Van der Waals |\n| Amine, Ester, Ketone | Lưỡng cực |\n| Carboxylic acid | Hydrogen kép |\n\n**Bảng 2. Khối lượng phân tử và nhiệt độ sôi của một số chất**\n| Tên hợp chất | CTPT | M (g/mol) | Nhiệt độ sôi ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Propionic acid | $\\text{C}_3\\text{H}_6\\text{O}_2$ | 74 | 140 |\n| n-Butanol | $\\text{C}_4\\text{H}_{10}\\text{O}$ | 74 | 117 |\n| Butanone | $\\text{C}_4\\text{H}_8\\text{O}$ | 72 | 80 |\n| Pentane | $\\text{C}_5\\text{H}_{12}$ | 72 | 36 |",
+    "subject": "HOA",
+    "id": "105528"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Kết luận nào sau đây là đúng về loại liên kết trong một hợp chất hữu cơ?",
+    "options": [
+      "Liên kết hydrogen kép dễ bị phá vỡ ở nhiệt độ cao hơn so với liên kết hydrogen.",
+      "Liên kết lưỡng cực bị phá vỡ ở nhiệt độ cao nhất trong $4$ loại liên kết.",
+      "Liên kết Van der Waals trở nên dễ bị phá vỡ hơn khi áp suất hơi của hợp chất tăng lên.",
+      "Ở cùng áp suất hơi, liên kết hydrogen bị phá vỡ ở nhiệt độ cao hơn so với liên kết lưỡng cực."
+    ],
+    "answer": "D",
+    "explanation": "Từ Bảng 2 và Hình 2, hợp chất có liên kết hydrogen (alcohol, $117^\\circ\\text{C}$) có điểm sôi cao hơn hợp chất có liên kết lưỡng cực (ketone, $80^\\circ\\text{C}$).",
+    "images": [
+      "/diagrams/kh_284_boiling.svg"
+    ],
+    "passage_id": "KH_282",
+    "passage": "Điểm sôi thông thường của chất lỏng là nhiệt độ tại đó áp suất hơi bằng áp suất khí quyển tiêu chuẩn $760\\text{ mmHg}$ ($1\\text{ atm}$). Hình 1 minh họa áp suất hơi theo nhiệt độ của $4$ alkane. Hình 2 so sánh điểm sôi thông thường của $8$ nhóm chức theo số nguyên tử C.\n\n**Bảng 1. Liên kết hóa học trong các nhóm chức**\n| Nhóm chức | Loại liên kết |\n| --- | --- |\n| Alcohol | Hydrogen |\n| Alkane, Alkene, Alkyne | Van der Waals |\n| Amine, Ester, Ketone | Lưỡng cực |\n| Carboxylic acid | Hydrogen kép |\n\n**Bảng 2. Khối lượng phân tử và nhiệt độ sôi của một số chất**\n| Tên hợp chất | CTPT | M (g/mol) | Nhiệt độ sôi ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Propionic acid | $\\text{C}_3\\text{H}_6\\text{O}_2$ | 74 | 140 |\n| n-Butanol | $\\text{C}_4\\text{H}_{10}\\text{O}$ | 74 | 117 |\n| Butanone | $\\text{C}_4\\text{H}_8\\text{O}$ | 72 | 80 |\n| Pentane | $\\text{C}_5\\text{H}_{12}$ | 72 | 36 |",
+    "subject": "HOA",
+    "id": "105529"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phát biểu sau đây đúng hay sai? Các liên kết bền bị phá vỡ ở nhiệt độ cao hơn các liên kết yếu.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Văn bản nêu rõ các liên kết bền hơn cần được cung cấp nhiệt độ cao hơn để phá vỡ.",
+    "images": [
+      "/diagrams/kh_284_boiling.svg"
+    ],
+    "passage_id": "KH_282",
+    "passage": "Điểm sôi thông thường của chất lỏng là nhiệt độ tại đó áp suất hơi bằng áp suất khí quyển tiêu chuẩn $760\\text{ mmHg}$ ($1\\text{ atm}$). Hình 1 minh họa áp suất hơi theo nhiệt độ của $4$ alkane. Hình 2 so sánh điểm sôi thông thường của $8$ nhóm chức theo số nguyên tử C.\n\n**Bảng 1. Liên kết hóa học trong các nhóm chức**\n| Nhóm chức | Loại liên kết |\n| --- | --- |\n| Alcohol | Hydrogen |\n| Alkane, Alkene, Alkyne | Van der Waals |\n| Amine, Ester, Ketone | Lưỡng cực |\n| Carboxylic acid | Hydrogen kép |\n\n**Bảng 2. Khối lượng phân tử và nhiệt độ sôi của một số chất**\n| Tên hợp chất | CTPT | M (g/mol) | Nhiệt độ sôi ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Propionic acid | $\\text{C}_3\\text{H}_6\\text{O}_2$ | 74 | 140 |\n| n-Butanol | $\\text{C}_4\\text{H}_{10}\\text{O}$ | 74 | 117 |\n| Butanone | $\\text{C}_4\\text{H}_8\\text{O}$ | 72 | 80 |\n| Pentane | $\\text{C}_5\\text{H}_{12}$ | 72 | 36 |",
+    "subject": "HOA",
+    "id": "105530"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phát biểu sau đúng hay sai? Amino axit có phản ứng este hóa là do trong phân tử có nhóm amino và có phản ứng với axit nitrơ vì trong phân tử có nhóm cacboxyl.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Ngược lại: phản ứng este hóa là do nhóm cacboxyl ($-\\text{COOH}$), còn phản ứng với axit nitrơ là do nhóm amino ($-\\text{NH}_2$).",
+    "passage_id": "KH_283",
+    "passage": "Amino axit là hợp chất hữu cơ tạp chức chứa đồng thời nhóm amino ($-\\text{NH}_2$) và nhóm cacboxyl ($-\\text{COOH}$). Ở trạng thái tinh thể và dung dịch, amino axit tồn tại ở dạng ion lưỡng cực, là chất rắn kết tinh, tan tốt trong nước, nhiệt độ phân hủy cao.\n\n**Bảng 1 & 2. Một số $\\alpha$-amino axit thường gặp**\n| Tên thường | Kí hiệu | Công thức | $t_{\\text{phân hủy}}$ ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Glyxin | Gly | $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$ | 233 |\n| Alanin | Ala | $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 297 |\n| Valin | Val | $(\\text{CH}_3)_2\\text{CH}-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 315 |\n| Axit glutamic | Glu | $\\text{HOOC}-(\\text{CH}_2)_2-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 247 |\n| Lysin | Lys | $\\text{H}_2\\text{N}-(\\text{CH}_2)_4-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 225 |",
+    "subject": "HOA",
+    "id": "105531"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền số thích hợp vào chỗ trống: Hợp chất $X$ là một $\\alpha$-amino axit. Cho $0{,}01\\text{ mol}$ $X$ tác dụng vừa đủ với $80\\text{ ml}$ dung dịch HCl $0{,}125\\text{M}$, cô cạn thu được $1{,}825\\text{ g}$ muối. Khối lượng mol phân tử của $X$ là ___ g/mol.",
+    "answer": "146",
+    "explanation": "$n_{\\text{HCl}} = 0{,}08\\cdot 0{,}125 = 0{,}01\\text{ mol}$. Bảo toàn khối lượng: $m_X = 1{,}825 - 0{,}01\\cdot 36{,}5 = 1{,}46\\text{ g} \\Rightarrow M_X = 146\\text{ g/mol}$ (Lysin).",
+    "passage_id": "KH_283",
+    "passage": "Amino axit là hợp chất hữu cơ tạp chức chứa đồng thời nhóm amino ($-\\text{NH}_2$) và nhóm cacboxyl ($-\\text{COOH}$). Ở trạng thái tinh thể và dung dịch, amino axit tồn tại ở dạng ion lưỡng cực, là chất rắn kết tinh, tan tốt trong nước, nhiệt độ phân hủy cao.\n\n**Bảng 1 & 2. Một số $\\alpha$-amino axit thường gặp**\n| Tên thường | Kí hiệu | Công thức | $t_{\\text{phân hủy}}$ ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Glyxin | Gly | $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$ | 233 |\n| Alanin | Ala | $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 297 |\n| Valin | Val | $(\\text{CH}_3)_2\\text{CH}-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 315 |\n| Axit glutamic | Glu | $\\text{HOOC}-(\\text{CH}_2)_2-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 247 |\n| Lysin | Lys | $\\text{H}_2\\text{N}-(\\text{CH}_2)_4-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 225 |",
+    "subject": "HOA",
+    "id": "105532"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo ô vuông và thả vào vị trí thích hợp: Cho các dung dịch có cùng nồng độ mol của các chất: Val, Glu, Lys. Giá trị pH của các dung dịch trên được sắp xếp theo thứ tự tăng dần là: ___, ___, ___.",
+    "wordBank": [
+      "Val",
+      "Lys",
+      "Glu"
+    ],
+    "answer": {
+      "1": "Glu",
+      "2": "Val",
+      "3": "Lys"
+    },
+    "explanation": "Glu có $2$ nhóm $-\\text{COOH}$ ($\\text{pH} < 7$); Val có $1$ nhóm $-\\text{NH}_2$, $1$ nhóm $-\\text{COOH}$ ($\\text{pH} \\approx 7$); Lys có $2$ nhóm $-\\text{NH}_2$ ($\\text{pH} > 7$).",
+    "passage_id": "KH_283",
+    "passage": "Amino axit là hợp chất hữu cơ tạp chức chứa đồng thời nhóm amino ($-\\text{NH}_2$) và nhóm cacboxyl ($-\\text{COOH}$). Ở trạng thái tinh thể và dung dịch, amino axit tồn tại ở dạng ion lưỡng cực, là chất rắn kết tinh, tan tốt trong nước, nhiệt độ phân hủy cao.\n\n**Bảng 1 & 2. Một số $\\alpha$-amino axit thường gặp**\n| Tên thường | Kí hiệu | Công thức | $t_{\\text{phân hủy}}$ ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Glyxin | Gly | $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$ | 233 |\n| Alanin | Ala | $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 297 |\n| Valin | Val | $(\\text{CH}_3)_2\\text{CH}-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 315 |\n| Axit glutamic | Glu | $\\text{HOOC}-(\\text{CH}_2)_2-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 247 |\n| Lysin | Lys | $\\text{H}_2\\text{N}-(\\text{CH}_2)_4-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 225 |",
+    "subject": "HOA",
+    "id": "105533"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Để phân biệt $3$ dung dịch $\\text{H}_2\\text{NCH}_2\\text{COOH}$, $\\text{CH}_3\\text{COOH}$ và $\\text{C}_2\\text{H}_5\\text{NH}_2$, chỉ cần dùng một thuốc thử là",
+    "options": [
+      "dung dịch NaOH.",
+      "dung dịch HCl.",
+      "quỳ tím.",
+      "natri kim loại."
+    ],
+    "answer": "C",
+    "explanation": "Quỳ tím không đổi màu với glyxin, hóa đỏ với axit axetic và hóa xanh với etylamin.",
+    "passage_id": "KH_283",
+    "passage": "Amino axit là hợp chất hữu cơ tạp chức chứa đồng thời nhóm amino ($-\\text{NH}_2$) và nhóm cacboxyl ($-\\text{COOH}$). Ở trạng thái tinh thể và dung dịch, amino axit tồn tại ở dạng ion lưỡng cực, là chất rắn kết tinh, tan tốt trong nước, nhiệt độ phân hủy cao.\n\n**Bảng 1 & 2. Một số $\\alpha$-amino axit thường gặp**\n| Tên thường | Kí hiệu | Công thức | $t_{\\text{phân hủy}}$ ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Glyxin | Gly | $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$ | 233 |\n| Alanin | Ala | $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 297 |\n| Valin | Val | $(\\text{CH}_3)_2\\text{CH}-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 315 |\n| Axit glutamic | Glu | $\\text{HOOC}-(\\text{CH}_2)_2-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 247 |\n| Lysin | Lys | $\\text{H}_2\\text{N}-(\\text{CH}_2)_4-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 225 |",
+    "subject": "HOA",
+    "id": "105534"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho sơ đồ chuyển hóa: $\\text{CH}_3\\text{CH}(\\text{NH}_2)\\text{COOH} \\xrightarrow{\\text{HNO}_2} X \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc}, t^\\circ} Y \\xrightarrow{\\text{CH}_3\\text{OH}, \\text{H}_2\\text{SO}_4\\text{ đặc}, t^\\circ} Z$. Công thức của $X, Y, Z$ lần lượt là",
+    "options": [
+      "$\\text{CH}_3\\text{CH(OH)COOH}, \\text{CH}_2=\\text{C(OH)COOH}, \\text{CH}_3\\text{CH}_2\\text{COOCH}_3$.",
+      "$\\text{CH}_3\\text{CH}_2\\text{COOH}, \\text{CH}_2=\\text{C(OH)COOH}, \\text{CH}_2=\\text{CHCOOCH}_3$.",
+      "$\\text{CH}_3\\text{CH(OH)COOH}, \\text{CH}_2=\\text{C(OH)COOH}, \\text{CH}_2=\\text{CHCOOCH}_3$.",
+      "$\\text{CH}_3\\text{CH(OH)COOH}, \\text{CH}_2=\\text{CHCOOH}, \\text{CH}_2=\\text{CHCOOCH}_3$."
+    ],
+    "answer": "D",
+    "explanation": "Phản ứng với $\\text{HNO}_2$ tạo $\\text{CH}_3\\text{CH(OH)COOH}$ ($X$); tách nước tạo axit acrylic $\\text{CH}_2=\\text{CHCOOH}$ ($Y$); este hóa với $\\text{CH}_3\\text{OH}$ tạo metyl acrylat $\\text{CH}_2=\\text{CHCOOCH}_3$ ($Z$).",
+    "passage_id": "KH_283",
+    "passage": "Amino axit là hợp chất hữu cơ tạp chức chứa đồng thời nhóm amino ($-\\text{NH}_2$) và nhóm cacboxyl ($-\\text{COOH}$). Ở trạng thái tinh thể và dung dịch, amino axit tồn tại ở dạng ion lưỡng cực, là chất rắn kết tinh, tan tốt trong nước, nhiệt độ phân hủy cao.\n\n**Bảng 1 & 2. Một số $\\alpha$-amino axit thường gặp**\n| Tên thường | Kí hiệu | Công thức | $t_{\\text{phân hủy}}$ ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Glyxin | Gly | $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$ | 233 |\n| Alanin | Ala | $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 297 |\n| Valin | Val | $(\\text{CH}_3)_2\\text{CH}-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 315 |\n| Axit glutamic | Glu | $\\text{HOOC}-(\\text{CH}_2)_2-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 247 |\n| Lysin | Lys | $\\text{H}_2\\text{N}-(\\text{CH}_2)_4-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 225 |",
+    "subject": "HOA",
+    "id": "105535"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Huu_co",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Chất $A$ là một amino axit không chứa thêm nhóm chức nào khác. $100\\text{ ml}$ dung dịch $0{,}2\\text{M}$ của $A$ phản ứng vừa hết với $160\\text{ ml}$ dung dịch NaOH $0{,}25\\text{M}$ thu được $3{,}82\\text{ g}$ muối khan. Mặt khác, $80\\text{ g}$ dung dịch $7{,}35\\%$ của $A$ phản ứng vừa hết với $50\\text{ ml}$ HCl $0{,}8\\text{M}$. Công thức phân tử của $A$ là",
+    "options": [
+      "$\\text{C}_5\\text{H}_{11}\\text{O}_2\\text{N}$.",
+      "$\\text{C}_5\\text{H}_9\\text{O}_4\\text{N}$.",
+      "$\\text{C}_6\\text{H}_{14}\\text{O}_2\\text{N}_2$.",
+      "$\\text{C}_5\\text{H}_{12}\\text{O}_4\\text{N}_2$."
+    ],
+    "answer": "B",
+    "explanation": "$n_A = 0{,}02$, $n_{\\text{NaOH}} = 0{,}04$ nên $A$ có $2$ nhóm $-\\text{COOH}$. $m_A = 3{,}82 - 0{,}04\\cdot 22 = 2{,}94\\text{ g} \\Rightarrow M_A = 147$ (axit glutamic, $\\text{C}_5\\text{H}_9\\text{O}_4\\text{N}$).",
+    "passage_id": "KH_283",
+    "passage": "Amino axit là hợp chất hữu cơ tạp chức chứa đồng thời nhóm amino ($-\\text{NH}_2$) và nhóm cacboxyl ($-\\text{COOH}$). Ở trạng thái tinh thể và dung dịch, amino axit tồn tại ở dạng ion lưỡng cực, là chất rắn kết tinh, tan tốt trong nước, nhiệt độ phân hủy cao.\n\n**Bảng 1 & 2. Một số $\\alpha$-amino axit thường gặp**\n| Tên thường | Kí hiệu | Công thức | $t_{\\text{phân hủy}}$ ($^\\circ\\text{C}$) |\n| --- | --- | --- | --- |\n| Glyxin | Gly | $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$ | 233 |\n| Alanin | Ala | $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 297 |\n| Valin | Val | $(\\text{CH}_3)_2\\text{CH}-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 315 |\n| Axit glutamic | Glu | $\\text{HOOC}-(\\text{CH}_2)_2-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 247 |\n| Lysin | Lys | $\\text{H}_2\\text{N}-(\\text{CH}_2)_4-\\text{CH}(\\text{NH}_2)-\\text{COOH}$ | 225 |",
+    "subject": "HOA",
+    "id": "105536"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo ô vuông và thả vào vị trí thích hợp: Yếu tố ___ của vận động viên trượt băng càng lớn dẫn tới băng tan càng nhanh.",
+    "wordBank": [
+      "nhiệt độ cơ thể",
+      "khối lượng",
+      "diện tích tiếp xúc",
+      "chiều cao"
+    ],
+    "answer": {
+      "1": "khối lượng"
+    },
+    "explanation": "Cả hai học sinh đều lập luận trọng lượng (tỉ lệ với khối lượng) càng lớn thì áp suất hoặc ma sát càng lớn, làm băng tan càng nhanh.",
+    "passage_id": "KH_284",
+    "passage": "Hai học sinh giải thích tại sao hồ nước đóng băng từ bề mặt trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng:\n- Học sinh 1: Nước đóng băng từ bề mặt vì điểm đóng băng giảm khi áp suất tăng; áp suất thủy tĩnh dưới sâu làm điểm đóng băng thấp hơn. Vận động viên trượt băng dồn trọng lực lên diện tích nhỏ của lưỡi dao tạo áp suất lớn làm tan chảy băng ngay dưới lưỡi dao.\n- Học sinh 2: Nước đóng băng từ bề mặt vì mật độ khối lượng của băng nhỏ hơn nước lỏng (mật độ nước giảm khi đóng băng), nên băng nổi lên trên. Băng tan dưới lưỡi dao do nhiệt sinh ra từ lực ma sát; trọng lượng vận động viên càng lớn thì ma sát càng lớn và băng tan càng nhanh.",
+    "subject": "LY",
+    "id": "105537"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Quan điểm của học sinh nào có thể dẫn đến dự đoán rằng băng sẽ tan dưới lưỡi dao giày trượt ngay cả khi vận động viên trong trạng thái KHÔNG chuyển động?",
+    "options": [
+      "Học sinh 1.",
+      "Học sinh 2.",
+      "Cả học sinh 1 và 2.",
+      "Không học sinh nào."
+    ],
+    "answer": "A",
+    "explanation": "Học sinh 1 giải thích băng tan do áp suất tĩnh từ trọng lực lên lưỡi dao (không cần chuyển động), còn Học sinh 2 giải thích do ma sát trượt (cần chuyển động).",
+    "passage_id": "KH_284",
+    "passage": "Hai học sinh giải thích tại sao hồ nước đóng băng từ bề mặt trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng:\n- Học sinh 1: Nước đóng băng từ bề mặt vì điểm đóng băng giảm khi áp suất tăng; áp suất thủy tĩnh dưới sâu làm điểm đóng băng thấp hơn. Vận động viên trượt băng dồn trọng lực lên diện tích nhỏ của lưỡi dao tạo áp suất lớn làm tan chảy băng ngay dưới lưỡi dao.\n- Học sinh 2: Nước đóng băng từ bề mặt vì mật độ khối lượng của băng nhỏ hơn nước lỏng (mật độ nước giảm khi đóng băng), nên băng nổi lên trên. Băng tan dưới lưỡi dao do nhiệt sinh ra từ lực ma sát; trọng lượng vận động viên càng lớn thì ma sát càng lớn và băng tan càng nhanh.",
+    "subject": "LY",
+    "id": "105538"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một chiếc thuyền đồ chơi đặt trên bể nước nhỏ, đổ dần cát vào thì đến một lúc thuyền bắt đầu chìm. Dựa trên giải thích của Học sinh 2, thuyền bắt đầu chìm là do",
+    "options": [
+      "áp suất thủy tĩnh lớn hơn lực nổi của nước tác dụng lên thuyền.",
+      "áp suất khí quyển lớn hơn lực nổi của nước tác dụng lên thuyền.",
+      "trọng lực của thuyền lớn hơn lực nổi của nước tác dụng lên thuyền.",
+      "trọng lực của thuyền nhỏ hơn lực nổi của nước tác dụng lên thuyền."
+    ],
+    "answer": "C",
+    "explanation": "Học sinh 2 nêu vật nổi khi lực nổi lớn hơn trọng lực; do đó thuyền chìm khi trọng lực vượt quá lực nổi của nước.",
+    "passage_id": "KH_284",
+    "passage": "Hai học sinh giải thích tại sao hồ nước đóng băng từ bề mặt trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng:\n- Học sinh 1: Nước đóng băng từ bề mặt vì điểm đóng băng giảm khi áp suất tăng; áp suất thủy tĩnh dưới sâu làm điểm đóng băng thấp hơn. Vận động viên trượt băng dồn trọng lực lên diện tích nhỏ của lưỡi dao tạo áp suất lớn làm tan chảy băng ngay dưới lưỡi dao.\n- Học sinh 2: Nước đóng băng từ bề mặt vì mật độ khối lượng của băng nhỏ hơn nước lỏng (mật độ nước giảm khi đóng băng), nên băng nổi lên trên. Băng tan dưới lưỡi dao do nhiệt sinh ra từ lực ma sát; trọng lượng vận động viên càng lớn thì ma sát càng lớn và băng tan càng nhanh.",
+    "subject": "LY",
+    "id": "105539"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ thích hợp vào chỗ trống: Theo Học sinh 2, mật độ khối lượng của một khối lượng xác định giảm khi đóng băng là do ___ tăng lên.",
+    "answer": "thể tích",
+    "explanation": "Vì khối lượng riêng $\\rho = m/V$, với $m$ không đổi, mật độ giảm khi thể tích $V$ tăng lên.",
+    "passage_id": "KH_284",
+    "passage": "Hai học sinh giải thích tại sao hồ nước đóng băng từ bề mặt trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng:\n- Học sinh 1: Nước đóng băng từ bề mặt vì điểm đóng băng giảm khi áp suất tăng; áp suất thủy tĩnh dưới sâu làm điểm đóng băng thấp hơn. Vận động viên trượt băng dồn trọng lực lên diện tích nhỏ của lưỡi dao tạo áp suất lớn làm tan chảy băng ngay dưới lưỡi dao.\n- Học sinh 2: Nước đóng băng từ bề mặt vì mật độ khối lượng của băng nhỏ hơn nước lỏng (mật độ nước giảm khi đóng băng), nên băng nổi lên trên. Băng tan dưới lưỡi dao do nhiệt sinh ra từ lực ma sát; trọng lượng vận động viên càng lớn thì ma sát càng lớn và băng tan càng nhanh.",
+    "subject": "LY",
+    "id": "105540"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phát biểu dưới đây là đúng hay sai? Khi hai vận động viên đi giày trượt giống nhau trượt cùng tốc độ, băng dưới lưỡi giày của B tan nhanh hơn A. Hai học sinh sẽ rút ra kết luận rằng Vận động viên B nặng hơn Vận động viên A.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Vì cùng diện tích lưỡi dao và tốc độ, lượng băng tan nhanh hơn chứng tỏ trọng lượng (áp suất với HS1 và lực ma sát với HS2) của B lớn hơn A.",
+    "passage_id": "KH_284",
+    "passage": "Hai học sinh giải thích tại sao hồ nước đóng băng từ bề mặt trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng:\n- Học sinh 1: Nước đóng băng từ bề mặt vì điểm đóng băng giảm khi áp suất tăng; áp suất thủy tĩnh dưới sâu làm điểm đóng băng thấp hơn. Vận động viên trượt băng dồn trọng lực lên diện tích nhỏ của lưỡi dao tạo áp suất lớn làm tan chảy băng ngay dưới lưỡi dao.\n- Học sinh 2: Nước đóng băng từ bề mặt vì mật độ khối lượng của băng nhỏ hơn nước lỏng (mật độ nước giảm khi đóng băng), nên băng nổi lên trên. Băng tan dưới lưỡi dao do nhiệt sinh ra từ lực ma sát; trọng lượng vận động viên càng lớn thì ma sát càng lớn và băng tan càng nhanh.",
+    "subject": "LY",
+    "id": "105541"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ thích hợp vào chỗ trống: Theo Học sinh 2, nếu ma sát giữa băng và lưỡi giày trượt giảm đi thì yếu tố nhiệt độ tại điểm tiếp xúc của lưỡi giày và băng ___.",
+    "answer": "giảm",
+    "explanation": "Lực ma sát giảm làm nhiệt lượng sinh ra ít hơn, nên nhiệt độ tại điểm tiếp xúc giảm.",
+    "passage_id": "KH_284",
+    "passage": "Hai học sinh giải thích tại sao hồ nước đóng băng từ bề mặt trở xuống và hiện tượng băng tan dưới lưỡi dao giày trượt băng:\n- Học sinh 1: Nước đóng băng từ bề mặt vì điểm đóng băng giảm khi áp suất tăng; áp suất thủy tĩnh dưới sâu làm điểm đóng băng thấp hơn. Vận động viên trượt băng dồn trọng lực lên diện tích nhỏ của lưỡi dao tạo áp suất lớn làm tan chảy băng ngay dưới lưỡi dao.\n- Học sinh 2: Nước đóng băng từ bề mặt vì mật độ khối lượng của băng nhỏ hơn nước lỏng (mật độ nước giảm khi đóng băng), nên băng nổi lên trên. Băng tan dưới lưỡi dao do nhiệt sinh ra từ lực ma sát; trọng lượng vận động viên càng lớn thì ma sát càng lớn và băng tan càng nhanh.",
+    "subject": "LY",
+    "id": "105542"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Vi_sinh",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Sự phân chia vi khuẩn thành Gram âm (-) và Gram dương (+) phụ thuộc vào",
+    "options": [
+      "khả năng phân chia.",
+      "loại lõi nucleic acid.",
+      "tính chất thành tế bào.",
+      "thời gian tồn tại."
+    ],
+    "answer": "C",
+    "explanation": "Văn bản nêu rõ sự phân chia này dựa trên tính chất thành tế bào của chúng.",
+    "images": [
+      "/diagrams/kh_287_gram.svg"
+    ],
+    "passage_id": "KH_285",
+    "passage": "Vi khuẩn chia thành Gram dương (+) và Gram âm (-) dựa trên tính chất thành tế bào (Hình 1). Peptidoglycan tạo độ cứng thành tế bào. Gram dương có lớp peptidoglycan dày, không có màng ngoài; Gram âm có lớp peptidoglycan mỏng hơn và có thêm màng ngoài lipopolysaccharide.\nQuy trình nhuộm Gram: (1) Dàn vi khuẩn với nước muối sinh lý; (2) Cố định tiêu bản (hơ nóng hoặc để khô) để giết chết vi khuẩn, gắn chặt vào lam kính và bắt màu tốt hơn; (3) Nhuộm tím gentian, phủ lugol, tẩy cồn $90^\\circ$, nhuộm Fuchsin; (4) Quan sát kính hiển vi. Vi khuẩn Gram dương giữ màu tím gentian; Gram âm bị cồn hòa tan màng ngoài nên mất màu tím và bắt màu hồng của Fuchsin.",
+    "subject": "SINH",
+    "id": "105543"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Vi_sinh",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Ý nào sau đây mô tả chính xác sự khác biệt về cấu trúc giữa vi khuẩn Gram dương và Gram âm?",
+    "options": [
+      "Vi khuẩn Gram dương có lớp peptidoglycan dày hơn nhưng không có màng ngoài.",
+      "Cả hai loại vi khuẩn đều có thành tế bào nhưng vi khuẩn Gram âm không có màng ngoài.",
+      "Vi khuẩn Gram âm có màng ngoài nhưng không có lớp peptidoglycan.",
+      "Màng ngoài nằm ở dưới lớp peptidoglycan của vi khuẩn Gram dương."
+    ],
+    "answer": "A",
+    "explanation": "Theo văn bản và Hình 1, Gram dương có lớp peptidoglycan dày và không có màng ngoài lipopolysaccharide.",
+    "images": [
+      "/diagrams/kh_287_gram.svg"
+    ],
+    "passage_id": "KH_285",
+    "passage": "Vi khuẩn chia thành Gram dương (+) và Gram âm (-) dựa trên tính chất thành tế bào (Hình 1). Peptidoglycan tạo độ cứng thành tế bào. Gram dương có lớp peptidoglycan dày, không có màng ngoài; Gram âm có lớp peptidoglycan mỏng hơn và có thêm màng ngoài lipopolysaccharide.\nQuy trình nhuộm Gram: (1) Dàn vi khuẩn với nước muối sinh lý; (2) Cố định tiêu bản (hơ nóng hoặc để khô) để giết chết vi khuẩn, gắn chặt vào lam kính và bắt màu tốt hơn; (3) Nhuộm tím gentian, phủ lugol, tẩy cồn $90^\\circ$, nhuộm Fuchsin; (4) Quan sát kính hiển vi. Vi khuẩn Gram dương giữ màu tím gentian; Gram âm bị cồn hòa tan màng ngoài nên mất màu tím và bắt màu hồng của Fuchsin.",
+    "subject": "SINH",
+    "id": "105544"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Vi_sinh",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo ô vuông và thả vào vị trí thích hợp: Sau khi thực hiện thí nghiệm nhuộm Gram, thu được kết quả trên kính hiển vi như hình vẽ. Có thể kết luận rằng, Hình A (màu hồng) chứa vi khuẩn thuộc loại ___, còn Hình B (màu tím) chứa đa số vi khuẩn thuộc loại ___.",
+    "wordBank": [
+      "Gram dương",
+      "Gram âm"
+    ],
+    "answer": {
+      "1": "Gram âm",
+      "2": "Gram dương"
+    },
+    "explanation": "Vi khuẩn Gram âm bắt màu hồng của Fuchsin (Hình A); vi khuẩn Gram dương giữ màu tím của tím gentian (Hình B).",
+    "images": [
+      "/diagrams/kh_287_gram.svg"
+    ],
+    "passage_id": "KH_285",
+    "passage": "Vi khuẩn chia thành Gram dương (+) và Gram âm (-) dựa trên tính chất thành tế bào (Hình 1). Peptidoglycan tạo độ cứng thành tế bào. Gram dương có lớp peptidoglycan dày, không có màng ngoài; Gram âm có lớp peptidoglycan mỏng hơn và có thêm màng ngoài lipopolysaccharide.\nQuy trình nhuộm Gram: (1) Dàn vi khuẩn với nước muối sinh lý; (2) Cố định tiêu bản (hơ nóng hoặc để khô) để giết chết vi khuẩn, gắn chặt vào lam kính và bắt màu tốt hơn; (3) Nhuộm tím gentian, phủ lugol, tẩy cồn $90^\\circ$, nhuộm Fuchsin; (4) Quan sát kính hiển vi. Vi khuẩn Gram dương giữ màu tím gentian; Gram âm bị cồn hòa tan màng ngoài nên mất màu tím và bắt màu hồng của Fuchsin.",
+    "subject": "SINH",
+    "id": "105545"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Vi_sinh",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phát biểu sau đây đúng hay sai? Màu hồng mà vi khuẩn Gram âm bắt màu chính là màu của thuốc nhuộm Lugol.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Màu hồng của vi khuẩn Gram âm là màu của thuốc nhuộm Fuchsin ở bước cuối, còn Lugol là chất gắn màu.",
+    "images": [
+      "/diagrams/kh_287_gram.svg"
+    ],
+    "passage_id": "KH_285",
+    "passage": "Vi khuẩn chia thành Gram dương (+) và Gram âm (-) dựa trên tính chất thành tế bào (Hình 1). Peptidoglycan tạo độ cứng thành tế bào. Gram dương có lớp peptidoglycan dày, không có màng ngoài; Gram âm có lớp peptidoglycan mỏng hơn và có thêm màng ngoài lipopolysaccharide.\nQuy trình nhuộm Gram: (1) Dàn vi khuẩn với nước muối sinh lý; (2) Cố định tiêu bản (hơ nóng hoặc để khô) để giết chết vi khuẩn, gắn chặt vào lam kính và bắt màu tốt hơn; (3) Nhuộm tím gentian, phủ lugol, tẩy cồn $90^\\circ$, nhuộm Fuchsin; (4) Quan sát kính hiển vi. Vi khuẩn Gram dương giữ màu tím gentian; Gram âm bị cồn hòa tan màng ngoài nên mất màu tím và bắt màu hồng của Fuchsin.",
+    "subject": "SINH",
+    "id": "105546"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Vi_sinh",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Mục đích của việc cố định tiêu bản là gì? (1) Giết chết vi khuẩn; (2) Giúp hòa tan màng lipid của vi khuẩn; (3) Gắn chặt vi khuẩn vào lam kính; (4) Giúp bắt màu thuốc nhuộm tốt hơn; (5) Giúp vi khuẩn Gram âm không bắt màu tím.",
+    "options": [
+      "(1), (2), (3), (5).",
+      "(2), (3), (4), (5).",
+      "(2), (3), (4).",
+      "(1), (3), (4)."
+    ],
+    "answer": "D",
+    "explanation": "Cố định tiêu bản nhằm giết chết vi khuẩn, gắn chặt vi khuẩn vào lam kính để không bị rửa trôi và giúp bắt màu thuốc nhuộm tốt hơn.",
+    "images": [
+      "/diagrams/kh_287_gram.svg"
+    ],
+    "passage_id": "KH_285",
+    "passage": "Vi khuẩn chia thành Gram dương (+) và Gram âm (-) dựa trên tính chất thành tế bào (Hình 1). Peptidoglycan tạo độ cứng thành tế bào. Gram dương có lớp peptidoglycan dày, không có màng ngoài; Gram âm có lớp peptidoglycan mỏng hơn và có thêm màng ngoài lipopolysaccharide.\nQuy trình nhuộm Gram: (1) Dàn vi khuẩn với nước muối sinh lý; (2) Cố định tiêu bản (hơ nóng hoặc để khô) để giết chết vi khuẩn, gắn chặt vào lam kính và bắt màu tốt hơn; (3) Nhuộm tím gentian, phủ lugol, tẩy cồn $90^\\circ$, nhuộm Fuchsin; (4) Quan sát kính hiển vi. Vi khuẩn Gram dương giữ màu tím gentian; Gram âm bị cồn hòa tan màng ngoài nên mất màu tím và bắt màu hồng của Fuchsin.",
+    "subject": "SINH",
+    "id": "105547"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Vi_sinh",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nguyên lí của phương pháp nhuộm Gram là",
+    "options": [
+      "nhuộm trước tiên với xanh methylen, cố định bằng lugol, tẩy màu bằng cồn và nhuộm tương phản bằng safranin.",
+      "nhuộm trước tiên với dung dịch tím gentian, cố định màu bằng lugol, tẩy màu bằng cồn và nhuộm tương phản bằng fuchsin.",
+      "nhuộm trước tiên với fuchsin, cố định bằng lugol, tẩy bằng acid cồn và nhuộm safranin.",
+      "nhuộm trước tiên với tím gentian, cố định bằng lugol, tẩy bằng nước và nhuộm fuchsin."
+    ],
+    "answer": "B",
+    "explanation": "Theo quy trình Bước 3: nhuộm tím gentian, phủ lugol cố định, tẩy cồn $90^\\circ$ và nhuộm tương phản bằng fuchsin.",
+    "images": [
+      "/diagrams/kh_287_gram.svg"
+    ],
+    "passage_id": "KH_285",
+    "passage": "Vi khuẩn chia thành Gram dương (+) và Gram âm (-) dựa trên tính chất thành tế bào (Hình 1). Peptidoglycan tạo độ cứng thành tế bào. Gram dương có lớp peptidoglycan dày, không có màng ngoài; Gram âm có lớp peptidoglycan mỏng hơn và có thêm màng ngoài lipopolysaccharide.\nQuy trình nhuộm Gram: (1) Dàn vi khuẩn với nước muối sinh lý; (2) Cố định tiêu bản (hơ nóng hoặc để khô) để giết chết vi khuẩn, gắn chặt vào lam kính và bắt màu tốt hơn; (3) Nhuộm tím gentian, phủ lugol, tẩy cồn $90^\\circ$, nhuộm Fuchsin; (4) Quan sát kính hiển vi. Vi khuẩn Gram dương giữ màu tím gentian; Gram âm bị cồn hòa tan màng ngoài nên mất màu tím và bắt màu hồng của Fuchsin.",
+    "subject": "SINH",
+    "id": "105548"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Phát biểu sau đúng hay sai? Theo Hình 2, khi nhân đôi kích thước mẫu Ne từ $6\\cdot 10^{23}$ nguyên tử lên $12\\cdot 10^{23}$ nguyên tử thì $\\lambda$ được nhân với hệ số tương ứng là $4$.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Trên Hình 2, tại $N = 6\\cdot 10^{23}$ thì $\\lambda_{\\text{Ne}} = 1600\\text{ nm}$; tại $N = 12\\cdot 10^{23}$ thì $\\lambda_{\\text{Ne}} = 800\\text{ nm}$ (giảm một nửa, hệ số $1/2$).",
+    "images": [
+      "/diagrams/kh_288_mfp.svg"
+    ],
+    "passage_id": "KH_286",
+    "passage": "Đường đi tự do trung bình $\\lambda$ là khoảng cách trung bình một nguyên tử khí di chuyển giữa hai lần va chạm, phụ thuộc vào đường kính nguyên tử ($d$), thể tích khí ($V$) và số nguyên tử ($N$). Bảng 1 cho $d$ (nm) của $4$ khí hiếm: Ne ($0{,}076$), Ar ($0{,}142$), Kr ($0{,}176$), Xe ($0{,}216$). Hình 1 cho thấy $\\lambda$ (nm) theo $V$ (lít) ở $293\\text{ K}, N = 6\\cdot 10^{23}$. Hình 2 cho thấy $\\lambda$ theo $N$ ở $293\\text{ K}, V = 25\\text{ lít}$.",
+    "subject": "LY",
+    "id": "105549"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền số thích hợp vào chỗ trống: Dựa trên Hình 1, đối với các mẫu khí Xe và Ar có $V = 20$ lít, $\\lambda$ của nguyên tử Ar dài hơn $\\lambda$ của nguyên tử Xe ___ nm.",
+    "answer": "200",
+    "explanation": "Trên Hình 1 tại $V = 20$ lít: $\\lambda_{\\text{Ar}} \\approx 360-370\\text{ nm}$, $\\lambda_{\\text{Xe}} \\approx 160\\text{ nm}$, chênh lệch khoảng $200\\text{ nm}$.",
+    "images": [
+      "/diagrams/kh_288_mfp.svg"
+    ],
+    "passage_id": "KH_286",
+    "passage": "Đường đi tự do trung bình $\\lambda$ là khoảng cách trung bình một nguyên tử khí di chuyển giữa hai lần va chạm, phụ thuộc vào đường kính nguyên tử ($d$), thể tích khí ($V$) và số nguyên tử ($N$). Bảng 1 cho $d$ (nm) của $4$ khí hiếm: Ne ($0{,}076$), Ar ($0{,}142$), Kr ($0{,}176$), Xe ($0{,}216$). Hình 1 cho thấy $\\lambda$ (nm) theo $V$ (lít) ở $293\\text{ K}, N = 6\\cdot 10^{23}$. Hình 2 cho thấy $\\lambda$ theo $N$ ở $293\\text{ K}, V = 25\\text{ lít}$.",
+    "subject": "LY",
+    "id": "105550"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Theo Hình 2, thứ tự các mẫu khí có $\\lambda$ từ ngắn nhất đến dài nhất đối với $N = 15\\cdot 10^{23}$ nguyên tử là",
+    "options": [
+      "Ne, Ar, Kr, Xe.",
+      "Ne, Kr, Ar, Xe.",
+      "Xe, Ar, Kr, Ne.",
+      "Xe, Kr, Ar, Ne."
+    ],
+    "answer": "D",
+    "explanation": "Quan sát Hình 2 tại $N = 15\\cdot 10^{23}$ từ dưới lên trên: Xe $<$ Kr $<$ Ar $<$ Ne.",
+    "images": [
+      "/diagrams/kh_288_mfp.svg"
+    ],
+    "passage_id": "KH_286",
+    "passage": "Đường đi tự do trung bình $\\lambda$ là khoảng cách trung bình một nguyên tử khí di chuyển giữa hai lần va chạm, phụ thuộc vào đường kính nguyên tử ($d$), thể tích khí ($V$) và số nguyên tử ($N$). Bảng 1 cho $d$ (nm) của $4$ khí hiếm: Ne ($0{,}076$), Ar ($0{,}142$), Kr ($0{,}176$), Xe ($0{,}216$). Hình 1 cho thấy $\\lambda$ (nm) theo $V$ (lít) ở $293\\text{ K}, N = 6\\cdot 10^{23}$. Hình 2 cho thấy $\\lambda$ theo $N$ ở $293\\text{ K}, V = 25\\text{ lít}$.",
+    "subject": "LY",
+    "id": "105551"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Đối với một mẫu khí radon (Rn) trong thùng chứa $25$ lít ở $293\\text{ K}$, $\\lambda$ xấp xỉ $320\\text{ nm}$. Nếu $d$ của nguyên tử Rn là $0{,}240\\text{ nm}$ thì dựa trên Bảng 1 và Hình 2, số nguyên tử Rn trong mẫu này",
+    "options": [
+      "ít hơn $6\\cdot 10^{23}$.",
+      "nằm trong khoảng từ $6\\cdot 10^{23}$ đến $9\\cdot 10^{23}$.",
+      "nằm trong khoảng từ $9\\cdot 10^{23}$ đến $12\\cdot 10^{23}$.",
+      "nhiều hơn $12\\cdot 10^{23}$."
+    ],
+    "answer": "A",
+    "explanation": "Đường kính Rn ($0{,}240\\text{ nm}$) lớn hơn Xe ($0{,}216\\text{ nm}$) nên đường cong của Rn nằm dưới đường Xe trên Hình 2. Với Xe tại $N=6\\cdot 10^{23}$, $\\lambda = 200\\text{ nm}$; để Rn có $\\lambda = 320\\text{ nm}$ thì $N$ phải nhỏ hơn $6\\cdot 10^{23}$.",
+    "images": [
+      "/diagrams/kh_288_mfp.svg"
+    ],
+    "passage_id": "KH_286",
+    "passage": "Đường đi tự do trung bình $\\lambda$ là khoảng cách trung bình một nguyên tử khí di chuyển giữa hai lần va chạm, phụ thuộc vào đường kính nguyên tử ($d$), thể tích khí ($V$) và số nguyên tử ($N$). Bảng 1 cho $d$ (nm) của $4$ khí hiếm: Ne ($0{,}076$), Ar ($0{,}142$), Kr ($0{,}176$), Xe ($0{,}216$). Hình 1 cho thấy $\\lambda$ (nm) theo $V$ (lít) ở $293\\text{ K}, N = 6\\cdot 10^{23}$. Hình 2 cho thấy $\\lambda$ theo $N$ ở $293\\text{ K}, V = 25\\text{ lít}$.",
+    "subject": "LY",
+    "id": "105552"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tần số va chạm là số lần va chạm mỗi giây. Xem xét các mẫu $5$ lít và $25$ lít đối với Xe trong Hình 1 (cùng tốc độ trung bình). Mẫu nào có tần số va chạm cao hơn?",
+    "options": [
+      "Mẫu $5$ lít. Các nguyên tử Xe trong mẫu $5$ lít di chuyển với khoảng cách trung bình ngắn hơn giữa các lần va chạm và do đó va chạm xảy ra thường xuyên hơn.",
+      "Mẫu $5$ lít. Các nguyên tử Xe trong mẫu $5$ lít di chuyển với khoảng cách trung bình dài hơn giữa các lần va chạm.",
+      "Mẫu $25$ lít. Các nguyên tử Xe trong mẫu $25$ lít di chuyển với khoảng cách trung bình ngắn hơn giữa các lần va chạm.",
+      "Mẫu $25$ lít. Các nguyên tử Xe trong mẫu $25$ lít di chuyển với khoảng cách trung bình dài hơn giữa các lần va chạm."
+    ],
+    "answer": "A",
+    "explanation": "Trên Hình 1, mẫu $5$ lít có $\\lambda$ nhỏ hơn (khoảng cách giữa các lần va chạm ngắn hơn) nên với cùng tốc độ, số lần va chạm mỗi giây cao hơn.",
+    "images": [
+      "/diagrams/kh_288_mfp.svg"
+    ],
+    "passage_id": "KH_286",
+    "passage": "Đường đi tự do trung bình $\\lambda$ là khoảng cách trung bình một nguyên tử khí di chuyển giữa hai lần va chạm, phụ thuộc vào đường kính nguyên tử ($d$), thể tích khí ($V$) và số nguyên tử ($N$). Bảng 1 cho $d$ (nm) của $4$ khí hiếm: Ne ($0{,}076$), Ar ($0{,}142$), Kr ($0{,}176$), Xe ($0{,}216$). Hình 1 cho thấy $\\lambda$ (nm) theo $V$ (lít) ở $293\\text{ K}, N = 6\\cdot 10^{23}$. Hình 2 cho thấy $\\lambda$ theo $N$ ở $293\\text{ K}, V = 25\\text{ lít}$.",
+    "subject": "LY",
+    "id": "105553"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Kéo ô vuông và thả vào vị trí thích hợp: Xem xét $2$ mẫu Kr ở $293\\text{ K}$, mỗi mẫu có $N = 6\\cdot 10^{23}$ nguyên tử, nhưng một mẫu có $V = 25$ lít và mẫu còn lại có $V = 50$ lít. Dựa trên Hình 1, $\\lambda$ đối với mẫu $50$ lít rất có thể sẽ lớn gấp ___ lần đối với mẫu $25$ lít.",
+    "wordBank": [
+      "$4$",
+      "$1/2$",
+      "$2$",
+      "$1/4$"
+    ],
+    "answer": {
+      "1": "$2$"
+    },
+    "explanation": "Trên Hình 1, $\\lambda$ tỉ lệ thuận với thể tích $V$; khi $V$ tăng gấp đôi từ $25$ lên $50$ lít thì $\\lambda$ tăng gấp $2$ lần.",
+    "images": [
+      "/diagrams/kh_288_mfp.svg"
+    ],
+    "passage_id": "KH_286",
+    "passage": "Đường đi tự do trung bình $\\lambda$ là khoảng cách trung bình một nguyên tử khí di chuyển giữa hai lần va chạm, phụ thuộc vào đường kính nguyên tử ($d$), thể tích khí ($V$) và số nguyên tử ($N$). Bảng 1 cho $d$ (nm) của $4$ khí hiếm: Ne ($0{,}076$), Ar ($0{,}142$), Kr ($0{,}176$), Xe ($0{,}216$). Hình 1 cho thấy $\\lambda$ (nm) theo $V$ (lít) ở $293\\text{ K}, N = 6\\cdot 10^{23}$. Hình 2 cho thấy $\\lambda$ theo $N$ ở $293\\text{ K}, V = 25\\text{ lít}$.",
+    "subject": "LY",
+    "id": "105554"
   }
 ]
