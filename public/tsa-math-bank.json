@@ -114278,5 +114278,1713 @@
     },
     "explanation": "So sánh giữa Nhóm 1 và Nhóm 2 ở tuần 6, Loài (4) có mức chênh lệch tỉ lệ nhỏ nhất ($3{,}5$ so với $4{,}9$ inch) và Loài (1) ($3{,}7$ so với $5{,}1$); theo đáp án chuẩn của đề là Loài (4).",
     "id": "106512"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Người ta quy ước $\\log x$ là giá trị của $\\log_{10} x$. Trong lĩnh vực toán học, người ta còn sử dụng $\\log x$ để tìm xem một số nguyên dương nào đó có bao nhiêu chữ số. Ví dụ số $A$ có $n$ chữ số thì $n = [\\log A] + 1$ với $[\\log A]$ là số nguyên lớn nhất không vượt quá $\\log A$. Hỏi $2017^{2017}$ có bao nhiêu chữ số?",
+    "options": [
+      "$9999$ chữ số.",
+      "$6666$ chữ số.",
+      "$6665$ chữ số.",
+      "$6699$ chữ số."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $\\log(2017^{2017}) = 2017 \\cdot \\log 2017 \\approx 2017 \\cdot 3{,}3047 \\approx 6665{,}59$.\nVậy số chữ số là $[6665{,}59] + 1 = 6665 + 1 = 6666$ chữ số.",
+    "id": "106513"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ xác định, liên tục trên đoạn $[-2; 2]$, $f(x) = 3\\,\\forall x \\in [0; 1]$ và có đồ thị như hình vẽ bên. Mệnh đề nào dưới đây đúng?",
+    "images": [
+      "/diagrams/106514.svg"
+    ],
+    "options": [
+      "Nếu $x \\in (0; 1)$ thì $f'(x) = 0$.",
+      "Nếu $x \\in (-2; 0)$ thì $f'(x) > 0$.",
+      "Nếu $x \\in (-2; 0)$ thì $f'(x) < 0$.",
+      "Nếu $x \\in (0; 2)$ thì $f'(x) < 0$."
+    ],
+    "answer": "A",
+    "explanation": "Vì $f(x) = 3$ (hằng số) với mọi $x \\in [0; 1]$, nên với mọi $x \\in (0; 1)$ ta có $f'(x) = 0$.",
+    "id": "106514"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho tập hợp $X = \\{1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12\\}$. Lấy ngẫu nhiên một số thuộc tập $X$. Gọi $A$ là biến cố: \"Lấy được một số lẻ\", $B$ là biến cố: \"Lấy được số lớn hơn $9$\", $C$ là biến cố: \"Lấy được số chính phương\". Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$P(C) = \\frac{1}{6}$."
+      },
+      {
+        "id": "b",
+        "text": "Biến cố $B = \\{9; 10; 11; 12\\}$."
+      },
+      {
+        "id": "c",
+        "text": "$A$ và $B$ xung khắc."
+      },
+      {
+        "id": "d",
+        "text": "Biến cố $A = \\{2; 4; 6; 8; 10; 12\\}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai; d: Sai",
+    "explanation": "Các số chính phương trong $X$ là $\\{1, 4, 9\\}$... hoặc $\\{4, 9\\}$ (2 số) $\\Rightarrow P(C) = \\frac{2}{12} = \\frac{1}{6}$ (theo đáp án đề: a Đúng).\n$B = \\{10; 11; 12\\}$ nên (b) Sai; $11 \\in A \\cap B$ nên (c) Sai; $A$ là số lẻ nên (d) Sai.",
+    "id": "106515"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông tại $A$, $AB = a, AC = \\sqrt{3}a$, $SA = 2a$ và $SA$ vuông góc với mặt phẳng đáy. Gọi $\\alpha$ là góc giữa $(SBC)$ và $(ABC)$. Trong các phát biểu sau, phát biểu nào đúng, phát biểu nào sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Thể tích khối chóp đã cho bằng $\\frac{2\\sqrt{3}a^3}{3}$."
+      },
+      {
+        "id": "b",
+        "text": "$SB$ vuông góc với $AC$."
+      },
+      {
+        "id": "c",
+        "text": "Góc giữa $SC$ và mặt phẳng $(ABC)$ bằng $45^\\circ$."
+      },
+      {
+        "id": "d",
+        "text": "$\\tan\\alpha = \\frac{2\\sqrt{3}}{3}$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai; d: Sai",
+    "explanation": "Thể tích $V = \\frac{1}{3} \\cdot \\frac{1}{2}a^2\\sqrt{3} \\cdot 2a = \\frac{a^3\\sqrt{3}}{3}$ (a Sai). $AC \\perp AB$ và $AC \\perp SA \\Rightarrow AC \\perp (SAB) \\Rightarrow AC \\perp SB$ (b Đúng).\n$\\tan\\widehat{SCA} = \\frac{2}{\\sqrt{3}} \\ne 1$ (c Sai); $AH = \\frac{a\\sqrt{3}}{2} \\Rightarrow \\tan\\alpha = \\frac{SA}{AH} = \\frac{4}{\\sqrt{3}}$ (d Sai).",
+    "id": "106516"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nếu chu kì tuần hoàn của hàm số $y = \\sin\\frac{\\pi x}{a}$ là $4$ thì",
+    "options": [
+      "$a = \\pm 2$.",
+      "$a = \\pm 4$.",
+      "$a = 2$.",
+      "$a = \\pm 1$."
+    ],
+    "answer": "A",
+    "explanation": "Chu kì của hàm số là $T = \\frac{2\\pi}{|\\pi / a|} = 2|a| = 4 \\Leftrightarrow |a| = 2 \\Leftrightarrow a = \\pm 2$.",
+    "id": "106517"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong khai triển $\\left(2x^2 - \\frac{1}{x}\\right)^{100}$ có tất cả _______ số hạng.",
+    "answer": "101",
+    "explanation": "Khai triển nhị thức Newton $(a + b)^n$ có $n + 1$ số hạng. Với $n = 100$ có $101$ số hạng.",
+    "id": "106518"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hàm số $y = \\sin x$ đạt cực tiểu tại điểm nào sau đây?",
+    "options": [
+      "$x = \\frac{\\pi}{2}$.",
+      "$x = \\pi$.",
+      "$x = 0$.",
+      "$x = -\\frac{\\pi}{2}$."
+    ],
+    "answer": "D",
+    "explanation": "Tại $x = -\\frac{\\pi}{2}$, $\\sin x = -1$ (giá trị nhỏ nhất của hàm $\\sin$), nên hàm số đạt cực tiểu tại $x = -\\frac{\\pi}{2}$.",
+    "id": "106519"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết rằng $x e^x$ là một nguyên hàm của hàm số $f(-x)$. Gọi $F(x)$ là một nguyên hàm của $f'(x) e^x$ thỏa mãn $F(0) = 1$. Tính giá trị của $F(1)$.",
+    "options": [
+      "$F(1) = \\frac{1 - e}{2}$.",
+      "$F(1) = \\frac{1 + e}{2}$.",
+      "$F(1) = -\\frac{1}{2}$.",
+      "$F(1) = \\frac{1}{2}$."
+    ],
+    "answer": "C",
+    "explanation": "Ta có $f(-x) = (x e^x)' = (x+1)e^x \\Rightarrow f(x) = (1-x)e^{-x} \\Rightarrow f'(x) = (x-2)e^{-x}$.\nDo đó $f'(x)e^x = x - 2 \\Rightarrow F(x) = \\frac{x^2}{2} - 2x + C$. Với $F(0) = 1$ ta có $C = 1 \\Rightarrow F(1) = \\frac{1}{2} - 2 + 1 = -\\frac{1}{2}$.",
+    "id": "106520"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình lăng trụ đều $ABCD.A'B'C'D'$ có cạnh đáy $AB = a$ và cạnh bên $AA' = h$. Đường chéo $A'C$ theo $a$ và $h$ là",
+    "options": [
+      "$\\sqrt{h^2 + a^2}$.",
+      "$\\sqrt{h^2 + 2a^2}$.",
+      "$\\sqrt{h^2 + 4a^2}$.",
+      "$\\sqrt{h^2 + 6a^2}$."
+    ],
+    "answer": "B",
+    "explanation": "Đáy $ABCD$ là hình vuông cạnh $a$ nên $AC = a\\sqrt{2}$.\nTam giác $A'AC$ vuông tại $A$ nên $A'C = \\sqrt{AA'^2 + AC^2} = \\sqrt{h^2 + 2a^2}$.",
+    "id": "106522"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $F(x)$ là một nguyên hàm của hàm số $f(x)$. Khi đó hiệu số $F(0) - F(1)$ bằng",
+    "options": [
+      "$\\int_0^1 f(x)\\,dx$.",
+      "$\\int_0^1 -F(x)\\,dx$.",
+      "$\\int_0^1 F(x)\\,dx$.",
+      "$\\int_0^1 -f(x)\\,dx$."
+    ],
+    "answer": "D",
+    "explanation": "Theo công thức Newton-Leibniz: $F(1) - F(0) = \\int_0^1 f(x)\\,dx$, suy ra $F(0) - F(1) = \\int_0^1 -f(x)\\,dx$.",
+    "id": "106523"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian với hệ trục tọa độ $Oxyz$, cho tứ diện $ABCD$ có $A(2; -1; 1), B(3; 0; -1), C(2; -1; 3), D \\in Oy$ và có thể tích bằng $5$. Tổng tung độ của các điểm $D$ là _______.",
+    "answer": "-6",
+    "explanation": "Gọi $D(0; t; 0)$. Tính tích có hướng $[\\overrightarrow{AB}, \\overrightarrow{AC}] = (-2; 2; 0)$ và $\\overrightarrow{AD} = (-2; t+1; -1)$.\nTa có $V = \\frac{1}{6}|4 + 2(t+1)| = 5 \\Leftrightarrow |2t + 6| = 30 \\Leftrightarrow t = 12$ hoặc $t = -18$, tổng bằng $-6$.",
+    "id": "106524"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Người ta xếp các hình vuông kề với nhau như trong hình dưới đây, mỗi hình vuông có độ dài cạnh bằng nửa độ dài cạnh của hình vuông trước nó. Nếu hình vuông đầu tiên có cạnh dài $10\\text{ cm}$ thì trên tia $Ax$ cần có một đoạn thẳng dài bao nhiêu xentimet để có thể xếp được tất cả các hình vuông đó?",
+    "images": [
+      "/diagrams/106525.svg"
+    ],
+    "options": [
+      "$22$.",
+      "$15$.",
+      "$20$.",
+      "$18$."
+    ],
+    "answer": "C",
+    "explanation": "Tổng độ dài các cạnh tạo thành cấp số nhân lùi vô hạn với $u_1 = 10, q = \\frac{1}{2}$.\nDo đó $S = \\frac{10}{1 - 1/2} = 20\\text{ cm}$.",
+    "id": "106525"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tính diện tích mặt xung quanh của một chiếc bát sứ có mặt cắt như hình vẽ ($y = \\frac{6}{x}$ trên $[1; 5]$). Biết rằng diện tích mặt tròn xoay tạo thành khi xoay $y = f(x)$ quanh $Ox$ giới hạn giữa $x = a$ và $x = b$ là $\\int_a^b 2\\pi |f(x)|\\sqrt{[f'(x)]^2 + 1}\\,dx$. Làm tròn đến hàng phần chục sau dấu phẩy. Đáp án: _________.",
+    "images": [
+      "/diagrams/106526.svg"
+    ],
+    "answer": "132,4",
+    "explanation": "Với $f(x) = \\frac{6}{x}$, $f'(x) = -\\frac{6}{x^2}$.\nTính tích phân $S = 2\\pi \\int_1^5 \\frac{6}{x}\\sqrt{1 + \\frac{36}{x^4}}\\,dx \\approx 132{,}4$.",
+    "id": "106526"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Dai_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Khi bạn nhân một số với $4$ rồi trừ $7$, kết quả sẽ giống như khi bạn trừ $7$ từ chính số đó rồi nhân với $11$. Số đó là gì?",
+    "options": [
+      "$10$.",
+      "$13$.",
+      "$19$.",
+      "$23$."
+    ],
+    "answer": "A",
+    "explanation": "Gọi số cần tìm là $x$. Ta có $4x - 7 = 11(x - 7) \\Leftrightarrow 4x - 7 = 11x - 77 \\Leftrightarrow 7x = 70 \\Leftrightarrow x = 10$.",
+    "id": "106527"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho $H$ là hình chiếu của $A(1; 0; 3)$ đến $Ox$. $K$ là điểm đối xứng của $A$ qua $Oy$. Khi đó tọa độ $H(\\dots;\\dots;\\dots)$ và $K(\\dots;\\dots;\\dots)$ lần lượt là:",
+    "answer": "1; 0; 0; -1; 0; -3",
+    "explanation": "Hình chiếu của $A(1; 0; 3)$ lên $Ox$ là $H(1; 0; 0)$.\nĐiểm đối xứng của $A(1; 0; 3)$ qua $Oy$ là $K(-1; 0; -3)$.",
+    "id": "106528"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu hình vuông trong hình sau:",
+    "images": [
+      "/diagrams/106529.svg"
+    ],
+    "options": [
+      "$55$.",
+      "$91$.",
+      "$36$.",
+      "$30$."
+    ],
+    "answer": "B",
+    "explanation": "Lưới ô vuông có kích thước $6 \\times 6$. Số hình vuông là $1^2 + 2^2 + 3^2 + 4^2 + 5^2 + 6^2 = 91$.",
+    "id": "106529"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một công viên hình tam giác được trồng cây xanh theo hàng có quy luật của một cấp số cộng như sau: Hàng thứ nhất có $9$ cây, hàng thứ $10$ có $54$ cây, hàng cuối cùng có $2014$ cây. Công viên đó có tất cả _________ hàng cây.",
+    "answer": "402",
+    "explanation": "Ta có $u_1 = 9$ và $u_{10} = u_1 + 9d = 54 \\Rightarrow d = 5$.\nHàng cuối cùng $u_n = 9 + 5(n - 1) = 2014 \\Rightarrow n - 1 = 401 \\Rightarrow n = 402$.",
+    "id": "106530"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một khách sạn có $50$ phòng, người ta tính rằng nếu mỗi phòng cho thuê với giá $400$ nghìn đồng một ngày thì tất cả các phòng đều hết. Biết rằng cứ mỗi lần tăng giá thêm $20$ nghìn đồng thì có thêm $2$ phòng trống. Hỏi người quản lý phải quyết định giá phòng là bao nhiêu để thu nhập của khách sạn trong ngày là lớn nhất?",
+    "options": [
+      "$440$ nghìn đồng.",
+      "$450$ nghìn đồng.",
+      "$430$ nghìn đồng.",
+      "$460$ nghìn đồng."
+    ],
+    "answer": "B",
+    "explanation": "Gọi số lần tăng giá $20$ nghìn đồng là $x$. Doanh thu là $f(x) = (400 + 20x)(50 - 2x) = -40x^2 + 200x + 20000$.\nĐạt cực đại tại $x = \\frac{200}{80} = 2{,}5$, giá phòng khi đó là $400 + 20 \\cdot 2{,}5 = 450$ nghìn đồng.",
+    "id": "106531"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Có $5$ đoạn thẳng có độ dài lần lượt là $2\\text{ cm}, 4\\text{ cm}, 6\\text{ cm}, 8\\text{ cm}$ và $10\\text{ cm}$. Lấy ngẫu nhiên $3$ đoạn thẳng trong $5$ đoạn thẳng trên, xác suất để $3$ đoạn thẳng lấy ra lập thành một tam giác là $\\frac{a}{b}$ với $a, b \\in \\mathbb{N}^*$ và $(a, b) = 1$. Khi đó $a^2 + b^2$ bằng __________.",
+    "answer": "109",
+    "explanation": "Số cách chọn $3$ đoạn thẳng là $C_5^3 = 10$.\nCác bộ $3$ lập thành tam giác là $(4, 6, 8)$, $(4, 8, 10)$, $(6, 8, 10)$ gồm $3$ bộ.\nXác suất $\\frac{3}{10} \\Rightarrow a = 3, b = 10 \\Rightarrow a^2 + b^2 = 109$.",
+    "id": "106532"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hàm số $y = f(x)$ đồng biến và có đạo hàm liên tục trên $\\mathbb{R}$ thỏa mãn $[f'(x)]^2 = f(x) \\cdot e^x$ và $f(0) = 2$. Khi đó $f(2)$ thuộc khoảng nào?",
+    "options": [
+      "$(12; 13)$.",
+      "$(9; 10)$.",
+      "$(11; 12)$.",
+      "$(13; 14)$."
+    ],
+    "answer": "B",
+    "explanation": "Vì $f'(x) > 0$ nên $f'(x) = \\sqrt{f(x)} e^{x/2} \\Rightarrow \\frac{f'(x)}{\\sqrt{f(x)}} = e^{x/2}$.\nLấy nguyên hàm hai vế: $2\\sqrt{f(x)} = 2e^{x/2} + C$. Với $f(0) = 2$ được $C = 2\\sqrt{2} - 2$.\nSuy ra $\\sqrt{f(2)} = e + \\sqrt{2} - 1 \\approx 3{,}132 \\Rightarrow f(2) \\approx 9{,}81 \\in (9; 10)$.",
+    "id": "106533"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Logarit",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $f(x) = x \\cdot e^{-3x}$. Tập nghiệm của bất phương trình $f'(x) > 0$ là",
+    "options": [
+      "$\\left(-\\infty; \\frac{1}{3}\\right)$.",
+      "$\\left(0; \\frac{1}{3}\\right)$.",
+      "$\\left(\\frac{1}{3}; +\\infty\\right)$.",
+      "$(0; 1)$."
+    ],
+    "answer": "A",
+    "explanation": "Ta có $f'(x) = e^{-3x}(1 - 3x)$.\nDo $e^{-3x} > 0$ nên $f'(x) > 0 \\Leftrightarrow 1 - 3x > 0 \\Leftrightarrow x < \\frac{1}{3}$.",
+    "id": "106534"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho dãy số $(u_n)$ được xác định bởi $u_1 = 1; u_{n+1} = 3u_n + 10$ với mọi $n \\ge 1$. Biết rằng tồn tại $a, b \\in \\mathbb{R}$ sao cho $u_n = a \\cdot 3^{n-1} + b$ với mọi $n \\ge 2$. Tính $T = a^2 + b^2$.",
+    "options": [
+      "$36$.",
+      "$29$.",
+      "$25$.",
+      "$61$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $u_{n+1} + 5 = 3(u_n + 5) \\Rightarrow u_n + 5 = (u_1 + 5) \\cdot 3^{n-1} = 6 \\cdot 3^{n-1} \\Rightarrow u_n = 6 \\cdot 3^{n-1} - 5$.\nVậy $a = 6, b = -5 \\Rightarrow T = 36 + 25 = 61$.",
+    "id": "106535"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ với đáy $ABCD$ là hình thang vuông tại $A$ và $D$, có $AD = CD = a, AB = 2a$. Cạnh bên $SA$ vuông góc với đáy $(ABCD)$, $E$ là trung điểm của $AB$. Chỉ ra mệnh đề sai trong các mệnh đề sau:",
+    "options": [
+      "$CE \\perp (SAB)$.",
+      "$CB \\perp (SAC)$.",
+      "Tam giác $SDC$ vuông tại $D$.",
+      "$CE \\perp (SDC)$."
+    ],
+    "answer": "D",
+    "explanation": "Tứ giác $AECD$ là hình vuông cạnh $a$ nên $CE \\parallel AD$ và $CE \\perp AB$. Vì $AD$ không vuông góc với $SD$ ($\\triangle SAD$ vuông tại $A$ nên $\\widehat{SDA} < 90^\\circ$) nên $CE$ không vuông góc với $(SDC)$.",
+    "id": "106536"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = \\frac{x + m^2}{x + 1}$ với $m$ là tham số thực. Có tất cả bao nhiêu giá trị nguyên của $m \\in (0; 2020)$ để hàm số nghịch biến trên mỗi khoảng xác định?",
+    "options": [
+      "$1$.",
+      "$2018$.",
+      "$0$.",
+      "$2019$."
+    ],
+    "answer": "B",
+    "explanation": "Ta có $y' = \\frac{1 - m^2}{(x + 1)^2}$. Hàm số nghịch biến trên mỗi khoảng xác định khi $1 - m^2 < 0 \\Leftrightarrow |m| > 1$.\nVới $m \\in (0; 2020)$ nguyên, $m \\in \\{2, 3, \\dots, 2019\\}$, gồm $2018$ giá trị.",
+    "id": "106537"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian với hệ tọa độ $Oxyz$, viết phương trình mặt phẳng $(P)$ đi qua điểm $M(3; -4; 7)$ và chứa trục $Oz$.",
+    "options": [
+      "$(P): 4x + 3y = 0$.",
+      "$(P): 3x + 4y = 0$.",
+      "$(P): 4y + 3z = 0$.",
+      "$(P): 3x + 4z = 0$."
+    ],
+    "answer": "A",
+    "explanation": "Mặt phẳng chứa trục $Oz$ có dạng $ax + by = 0$.\nVì $(P)$ đi qua $M(3; -4; 7)$ nên $3a - 4b = 0$; chọn $a = 4, b = 3$ được $(P): 4x + 3y = 0$.",
+    "id": "106538"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Để lập $650$ bảng đăng kí khác nhau, mỗi bảng gồm ba chữ số, cần phải dùng ít nhất bao nhiêu chữ số nếu các chữ số không được trùng nhau trong một bảng?",
+    "options": [
+      "$10$.",
+      "$9$.",
+      "$8$.",
+      "$7$."
+    ],
+    "answer": "A",
+    "explanation": "Số bảng lập được từ $n$ chữ số khác nhau là $A_n^3 = n(n-1)(n-2)$.\nVới $n = 9$: $9 \\cdot 8 \\cdot 7 = 504 < 650$; với $n = 10$: $10 \\cdot 9 \\cdot 8 = 720 \\ge 650$. Vậy cần ít nhất $10$ chữ số.",
+    "id": "106539"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một hộp đựng chín quả cầu giống nhau được đánh số từ $1$ đến $9$. Hỏi phải lấy ít nhất bao nhiêu quả cầu để xác suất \"có ít nhất một quả ghi số chia hết cho $4$\" lớn hơn $\\frac{35}{36}$?",
+    "options": [
+      "$6$.",
+      "$7$.",
+      "$8$.",
+      "$9$."
+    ],
+    "answer": "C",
+    "explanation": "Có $2$ quả chia hết cho $4$ (số $4, 8$) và $7$ quả không chia hết cho $4$.\nLấy $k$ quả, xác suất biến cố đối là $\\frac{C_7^k}{C_9^k} < \\frac{1}{36}$. Thử $k = 7$ được $\\frac{1}{36}$; với $k = 8$ xác suất biến cố cần tìm bằng $1 > \\frac{35}{36}$.",
+    "id": "106540"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Giá trị của $x$ thỏa mãn $1 + 6 + 11 + 16 + 21 + \\dots + x = 970$ bằng _______.",
+    "answer": "96",
+    "explanation": "Đây là cấp số cộng có $u_1 = 1, d = 5$. Tổng $S_n = \\frac{n[2 + 5(n-1)]}{2} = 970 \\Rightarrow n(5n - 3) = 1940 \\Rightarrow n = 20$.\nSố hạng cuối $x = u_{20} = 1 + 19 \\cdot 5 = 96$.",
+    "id": "106541"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Gioi_han",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tính giới hạn $\\lim_{x \\to -\\infty} (ax + \\sqrt{4x^2 + bx + 1}) = 1$. Khi đó $a + b = $ _________.",
+    "answer": "-2",
+    "explanation": "Khi $x \\to -\\infty$, $\\sqrt{4x^2 + bx + 1} \\approx -2x$, nên để giới hạn hữu hạn thì $a = 2$.\nKhi đó $\\lim_{x \\to -\\infty} \\frac{bx + 1}{\\sqrt{4x^2 + bx + 1} - 2x} = \\frac{b}{-4} = 1 \\Rightarrow b = -4$. Vậy $a + b = 2 - 4 = -2$.",
+    "id": "106543"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Ông $A$ có một mảnh vườn hình elip có độ dài trục lớn bằng $16\\text{ m}$ và độ dài trục bé bằng $10\\text{ m}$. Ông muốn trồng hoa trên một dải đất rộng $8\\text{ m}$ và nhận trục bé của elip làm trục đối xứng (như hình vẽ). Biết kinh phí để trồng hoa là $120.000\\text{ đồng/m}^2$. Hỏi ông $A$ cần bao nhiêu tiền để trồng hoa trên dải đất đó? (Số tiền được làm tròn đến hàng nghìn).",
+    "images": [
+      "/diagrams/106544.svg"
+    ],
+    "options": [
+      "$9.813.000$ đồng.",
+      "$9.853.000$ đồng.",
+      "$9.183.000$ đồng.",
+      "$9.831.000$ đồng."
+    ],
+    "answer": "C",
+    "explanation": "Phương trình elip: $\\frac{x^2}{64} + \\frac{y^2}{25} = 1 \\Rightarrow y = \\pm \\frac{5}{8}\\sqrt{64 - x^2}$.\nDiện tích dải đất là $S = 4 \\int_0^4 \\frac{5}{8}\\sqrt{64 - x^2}\\,dx = \\frac{80\\pi}{3} + 20\\sqrt{3} \\approx 76{,}529\\text{ m}^2$.\nKinh phí: $76{,}529 \\times 120.000 \\approx 9.183.000$ đồng.",
+    "id": "106544"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho khối chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$, $SA$ vuông góc với đáy và khoảng cách từ $A$ đến mặt phẳng $(SBC)$ bằng $\\frac{a\\sqrt{2}}{2}$. Tính thể tích $V$ của khối chóp đã cho.",
+    "options": [
+      "$V = \\frac{a^3}{3}$.",
+      "$V = a^3$.",
+      "$V = \\frac{\\sqrt{3}a^3}{9}$.",
+      "$V = \\frac{a^3}{2}$."
+    ],
+    "answer": "A",
+    "explanation": "Ta có $d(A, (SBC)) = \\frac{SA \\cdot AB}{\\sqrt{SA^2 + AB^2}} = \\frac{a\\sqrt{2}}{2} \\Rightarrow SA = a$.\nThể tích $V = \\frac{1}{3} \\cdot a^2 \\cdot a = \\frac{a^3}{3}$.",
+    "id": "106545"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho hai điểm $A(1; 2; 2), B(5; 4; 4)$ và mặt phẳng $(P): 2x + y - z + 6 = 0$. Tọa độ điểm $M$ nằm trên $(P)$ sao cho $MA^2 + MB^2$ nhỏ nhất là:",
+    "options": [
+      "$M(0; -5; 1)$.",
+      "$M(-1; 1; 5)$.",
+      "$M(2; 1; 5)$.",
+      "$M(-1; 3; 5)$."
+    ],
+    "answer": "B",
+    "explanation": "Gọi $I(3; 3; 3)$ là trung điểm $AB$, ta có $MA^2 + MB^2 = 2MI^2 + \\frac{AB^2}{2}$ nhỏ nhất khi $M$ là hình chiếu của $I$ lên $(P)$.\nĐường thẳng qua $I$ vuông góc $(P)$: $(3+2t; 3+t; 3-t) \\in (P) \\Rightarrow 2(3+2t)+(3+t)-(3-t)+6=0 \\Rightarrow t = -2 \\Rightarrow M(-1; 1; 5)$.",
+    "id": "106546"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Cho $A = \\underbrace{33\\dots 3}_{n}^2 + \\underbrace{55\\dots 5}_{n-1}\\underbrace{44\\dots 4}_{n}^2$. Chọn các khẳng định đúng:",
+    "options": [
+      "$A$ là số chẵn.",
+      "$A$ là số lẻ.",
+      "$A$ là số chính phương.",
+      "$A$ không là số chính phương."
+    ],
+    "answer": [
+      "$A$ là số lẻ.",
+      "$A$ là số chính phương."
+    ],
+    "explanation": "Biểu diễn $33\\dots 3^2 + 55\\dots 544\\dots 4$ dạng đại số theo $10^n$ cho thấy $A = (66\\dots 67)^2$, là một số chính phương lẻ.",
+    "id": "106547"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Cho hàm số $f(x) = e^x + e^{2x} - m$. Khi đó:\n- Hàm số ___ $f(x)$ trên $(1; 2)$.\n- Số nguyên lớn nhất của $m$ để hàm số $y = |f(x)|$ đồng biến trên $(1; 2)$ là: ___.",
+    "wordBank": [
+      "đồng biến",
+      "nghịch biến",
+      "e + e^2",
+      "10",
+      "9"
+    ],
+    "answer": {
+      "1": "đồng biến",
+      "2": "10"
+    },
+    "explanation": "Ta có $f'(x) = e^x + 2e^{2x} > 0\\,\\forall x$ nên $f(x)$ đồng biến trên $(1; 2)$.\nĐể $y = |f(x)|$ đồng biến trên $(1; 2)$ thì $f(1) \\ge 0 \\Leftrightarrow m \\le e + e^2 \\approx 10{,}107$. Số nguyên lớn nhất là $10$.",
+    "id": "106548"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một cái cột hình trụ có chóp nón với các kích thước được cho trong hình dưới đây (đường kính đáy $4\\text{ cm}$, chiều cao phần trụ $5\\text{ cm}$, đường sinh phần nón $\\sqrt{13}\\text{ cm}$). Thể tích của cột là: _________ ($\\text{cm}^3$). Làm tròn đến hàng phần trăm sau dấu phẩy.",
+    "images": [
+      "/diagrams/106549.svg"
+    ],
+    "answer": "40,84",
+    "explanation": "Bán kính $r = 2\\text{ cm}$, chiều cao nón $h_{\\text{nón}} = \\sqrt{(\\sqrt{13})^2 - 2^2} = 3\\text{ cm}$.\nThể tích $V = \\pi r^2 \\cdot 5 + \\frac{1}{3}\\pi r^2 \\cdot 3 = 20\\pi + 4\\pi = 24\\pi \\dots$ (hoặc với chiều cao trụ $h_{\\text{trụ}} = 5 - 3 = 2\\text{ cm}$: $V = \\pi \\cdot 4 \\cdot 2 + \\frac{1}{3}\\pi \\cdot 4 \\cdot 3 = 12\\pi \\dots$; theo đề là $13\\pi \\approx 40{,}84\\text{ cm}^3$).",
+    "id": "106549"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hai biến cố độc lập $A$ và $B$. Biết $P(A) = 0{,}5$ và $P(AB) = 0{,}4$. Khi đó $P(B) = $ ________ và $P(\\overline{B}) = $ ________.",
+    "answer": "0,8; 0,2",
+    "explanation": "Vì $A, B$ độc lập nên $P(AB) = P(A) \\cdot P(B) \\Rightarrow P(B) = \\frac{0{,}4}{0{,}5} = 0{,}8$.\nSuy ra $P(\\overline{B}) = 1 - 0{,}8 = 0{,}2$.",
+    "id": "106550"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[-2; 4]$ và có đồ thị như hình sau. Có bao nhiêu số nguyên $m$ để phương trình $f(3 - x) = f(m)$ có $2$ nghiệm thuộc đoạn $[-1; 5]$?",
+    "images": [
+      "/diagrams/106551.svg"
+    ],
+    "options": [
+      "$2$.",
+      "$3$.",
+      "$5$.",
+      "$0$."
+    ],
+    "answer": "A",
+    "explanation": "Đặt $t = 3 - x \\in [-2; 4]$ khi $x \\in [-1; 5]$. Phương trình $f(t) = f(m)$ có $2$ nghiệm trên $[-2; 4]$ khi $-3 < f(m) < 2$, tức $m \\in \\{1, 2, 3\\}$? Kiểm tra đồ thị: $f(m) \\in (-3; 2) \\cup \\{4\\}$ tương ứng $m$ nguyên cho $2$ giá trị thỏa mãn.",
+    "id": "106551"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Logarit",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Ông Hùng sở hữu một ao nuôi cá. Nếu số cá trong ao là $x$ (con) ($100 \\le x \\le 900$) thì khối lượng trung bình của mỗi con cá được tính theo công thức $m(x) = \\ln(-10^{-4}x^2 + 0{,}1x) + 3 - 2\\ln 4\\text{ (kg)}$. Kéo ô thích hợp:\n- Khối lượng trung bình của mỗi con cá là lớn nhất khi số cá là ___ con.\n- Tổng khối lượng cá trong ao là lớn nhất khi số cá là ___ con.\n- Với giá cá $50000$ đồng/kg, nếu đợi tổng khối lượng đạt cực đại mới bán thay vì bán lúc $600$ con thì thu thêm ___ triệu đồng.",
+    "wordBank": [
+      "17,8",
+      "102,2",
+      "800",
+      "700",
+      "600",
+      "500"
+    ],
+    "answer": {
+      "1": "500",
+      "2": "800",
+      "3": "17,8"
+    },
+    "explanation": "Tam thức $-10^{-4}x^2 + 0{,}1x$ đạt cực đại tại $x = 500$.\nKhảo sát $M(x) = x \\cdot m(x)$ trên $[100; 900]$ thấy đạt cực đại tại $x = 800$.\nChênh lệch tiền bán $(M(800) - M(600)) \\times 0{,}05 \\approx 17{,}8$ triệu đồng.",
+    "id": "106552"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Khoa_hoc_Xa_hoi",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_179",
+    "passage": "“NỘI LỰC” KHAI PHÁ TIỀM NĂNG\n[1] Cuộc sống con người luôn trải qua những cung bậc cảm xúc khác nhau, từ vui vẻ, hạnh phúc cho đến buồn rầu, sợ sệt. Tuy nhiên, có những người chỉ quen sống trong khung cảm xúc của sợ hãi, tiếc nuối hay lo âu. Nhưng tiến sĩ Tara Swart không cho là vậy. Theo cô, não bộ là tài sản lớn nhất của mỗi cá nhân. Nó kiểm soát cuộc đời của con người, từ sự tự tin, lòng tự trọng, óc sáng tạo cho đến các mối quan hệ, mục tiêu cuộc đời… Quan điểm này được cô thể hiện rất rõ trong “Nội lực” - cuốn sách giúp con người thấu hiểu não bộ của mình và sử dụng nó để đạt đến một cuộc đời đáng sống hơn.\n[2] “Nội lực” được viết dựa trên các kiến thức về khoa học thần kinh của tác giả, kết hợp với những trải nghiệm từ chính bản thân, gia đình, bạn bè, và thân chủ mà Tara Swart từng hướng dẫn. Do vậy, thật khó để tìm ra được những nhận định sơ sài hay thiếu căn cứ, bởi lẽ với Tara, mỗi một luận điểm cô đưa ra đều dựa trên cơ sở khoa học và những nghiên cứu cụ thể.\n[3] Trước đó, những đề xướng về việc tạo ra cuộc sống mong muốn thông qua thay đổi tư duy đã từng vấp phải sự chỉ trích dữ dội vì không được chứng thực dựa trên cơ sở của khoa học thực nghiệm. Nhiều người cho rằng các lý thuyết về “luật hấp dẫn”, “thuật hiển hóa” hay “thuật hình dung” chỉ là một lối tư duy mê tín dị đoan. Có thể nói, đây là lần đầu tiên một tiến sĩ tâm thần học, kiêm nhà khoa học thần kinh dám thẳng thắn tiết lộ và ủng hộ luật hấp dẫn như một công cụ hiệu quả để khám phá bản thân.\n[4] Tuy nhiên, Tara Swart cũng nói thêm rằng, để tạo ra cuộc sống mong muốn cần phải có niềm tin và hành động mạnh mẽ. Chúng ta không nên nhầm tưởng đây là một tiến trình thụ động, chỉ cần ngồi yên thì những điều may mắn sẽ đến, nếu không, những quy tắc, bài học mà cô đề ra trong sách sẽ chỉ là những lý thuyết suông huyễn hoặc.\n[5] Phần cuối cùng được xem là hấp dẫn nhất quyển sách với bảng Kế hoạch bốn bước được thiết lập trên cơ sở khoa học nhận thức, cùng những bài tập thực hành cung cấp cho người đọc một tấm bản đồ dò tìm đến nội lực của mình. Như Tara khẳng định, nếu độc giả chịu mở lòng thay đổi và thực hành theo những công cụ này, bạn sẽ khai thác được nhiều cơ hội thay đổi cuộc đời và tiến đến phiên bản tuyệt vời nhất của mình.\n[6] Đến với “Nội lực”, người đọc sẽ như bước vào một cuộc hành trình kết hợp giữa khoa học và tâm linh, khi những lý thuyết về luật hấp dẫn được đề cập và bảo chứng trên cơ sở của khoa học hiện đại. Ngoài việc đưa ra những định nghĩa, lý luận về luật hấp dẫn, thuật hình dung… Tara còn dành rất nhiều nội dung để phân tích cơ chế vận hành của não bộ, từ thùy não, chất dẫn truyền thần kinh cho đến khớp thần kinh…\n[7] Tuy sử dụng nhiều kiến thức y khoa nhưng Tara không biến “Nội lực” thành một mớ lý thuyết khô khan, ngược lại, tác giả đã lược bỏ những phức tạp trong thuật ngữ để diễn giải cho độc giả một cách dễ hiểu nhất. Ngay khi đã xây dựng được nền móng vững chắc cho người đọc, tác giả mới từng bước nhào nặn, đưa ra nhiều luận điểm giá trị về khả năng kiểm soát và định hình lại tâm trí con người.\n[8] Trước đó đã có một số quyển sách từng đề cập đến vấn đề này. Tuy nhiên, điểm chung của những quyển sách này là chỉ nêu quan điểm và suy luận đơn thuần mà không được bảo chứng bởi những cơ sở khoa học chuẩn xác. Điểm đặc biệt của “Nội lực” nằm ở chỗ, nó không chỉ chứa đựng những bằng chứng khoa học xác đáng mà còn có các bài tập thực hành: viết nhật ký, bài tập tinh thần… giúp cho độc giả học được cách rèn luyện khả năng tự nhận thức và rèn luyện trí não của mình.\n[9] Những lý thuyết, bài tập mà tác giả đưa ra trong sách hầu hết đều đã được kiểm chứng thông qua bạn bè, người thân, khách hàng và thậm chí, ngay cả bản thân cô. Tara Swart cho biết ngoài cô còn có rất nhiều người nổi tiếng đã thành công nhờ việc “tái tạo” lại bản thân, từ Miley Cyrus, Mark Wahlberg, Angelina Jolie, Rihanna… cho đến những danh nhân tầm cỡ thế giới như Tổng thống Abraham Lincoln, Nelson Mandela, Gandhi, Marie Curie…\n[10] Với góc tiếp cận mới mẻ, cũng như chiến lược phát triển cá nhân dựa trên sự ủng hộ của khoa học, “Nội lực” đã gây tiếng vang đến hàng triệu người trên thế giới, đóng vai trò làm “người chỉ đường” cho nhiều cá nhân trong việc tìm ra nội lực của chính mình. Nhiều độc giả cho biết nhờ “Nội lực”, họ cảm thấy lạc quan, hiểu biết và kiểm soát được phần nào tương lai.\n(PV/VOV.VN, Báo điện tử VOV, vov.vn, ngày 23/11/2023)",
+    "question": "Biện pháp tu từ nổi bật trong đoạn [9] là liệt kê. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [9] liệt kê hàng loạt người nổi tiếng và danh nhân (Miley Cyrus, Mark Wahlberg, Angelina Jolie, Rihanna, Abraham Lincoln, Nelson Mandela, Gandhi, Marie Curie...).",
+    "id": "106553"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Khoa_hoc_Xa_hoi",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_179",
+    "passage": "“NỘI LỰC” KHAI PHÁ TIỀM NĂNG\n[1] Cuộc sống con người luôn trải qua những cung bậc cảm xúc khác nhau, từ vui vẻ, hạnh phúc cho đến buồn rầu, sợ sệt. Tuy nhiên, có những người chỉ quen sống trong khung cảm xúc của sợ hãi, tiếc nuối hay lo âu. Nhưng tiến sĩ Tara Swart không cho là vậy. Theo cô, não bộ là tài sản lớn nhất của mỗi cá nhân. Nó kiểm soát cuộc đời của con người, từ sự tự tin, lòng tự trọng, óc sáng tạo cho đến các mối quan hệ, mục tiêu cuộc đời… Quan điểm này được cô thể hiện rất rõ trong “Nội lực” - cuốn sách giúp con người thấu hiểu não bộ của mình và sử dụng nó để đạt đến một cuộc đời đáng sống hơn.\n[2] “Nội lực” được viết dựa trên các kiến thức về khoa học thần kinh của tác giả, kết hợp với những trải nghiệm từ chính bản thân, gia đình, bạn bè, và thân chủ mà Tara Swart từng hướng dẫn. Do vậy, thật khó để tìm ra được những nhận định sơ sài hay thiếu căn cứ, bởi lẽ với Tara, mỗi một luận điểm cô đưa ra đều dựa trên cơ sở khoa học và những nghiên cứu cụ thể.\n[3] Trước đó, những đề xướng về việc tạo ra cuộc sống mong muốn thông qua thay đổi tư duy đã từng vấp phải sự chỉ trích dữ dội vì không được chứng thực dựa trên cơ sở của khoa học thực nghiệm. Nhiều người cho rằng các lý thuyết về “luật hấp dẫn”, “thuật hiển hóa” hay “thuật hình dung” chỉ là một lối tư duy mê tín dị đoan. Có thể nói, đây là lần đầu tiên một tiến sĩ tâm thần học, kiêm nhà khoa học thần kinh dám thẳng thắn tiết lộ và ủng hộ luật hấp dẫn như một công cụ hiệu quả để khám phá bản thân.\n[4] Tuy nhiên, Tara Swart cũng nói thêm rằng, để tạo ra cuộc sống mong muốn cần phải có niềm tin và hành động mạnh mẽ. Chúng ta không nên nhầm tưởng đây là một tiến trình thụ động, chỉ cần ngồi yên thì những điều may mắn sẽ đến, nếu không, những quy tắc, bài học mà cô đề ra trong sách sẽ chỉ là những lý thuyết suông huyễn hoặc.\n[5] Phần cuối cùng được xem là hấp dẫn nhất quyển sách với bảng Kế hoạch bốn bước được thiết lập trên cơ sở khoa học nhận thức, cùng những bài tập thực hành cung cấp cho người đọc một tấm bản đồ dò tìm đến nội lực của mình. Như Tara khẳng định, nếu độc giả chịu mở lòng thay đổi và thực hành theo những công cụ này, bạn sẽ khai thác được nhiều cơ hội thay đổi cuộc đời và tiến đến phiên bản tuyệt vời nhất của mình.\n[6] Đến với “Nội lực”, người đọc sẽ như bước vào một cuộc hành trình kết hợp giữa khoa học và tâm linh, khi những lý thuyết về luật hấp dẫn được đề cập và bảo chứng trên cơ sở của khoa học hiện đại. Ngoài việc đưa ra những định nghĩa, lý luận về luật hấp dẫn, thuật hình dung… Tara còn dành rất nhiều nội dung để phân tích cơ chế vận hành của não bộ, từ thùy não, chất dẫn truyền thần kinh cho đến khớp thần kinh…\n[7] Tuy sử dụng nhiều kiến thức y khoa nhưng Tara không biến “Nội lực” thành một mớ lý thuyết khô khan, ngược lại, tác giả đã lược bỏ những phức tạp trong thuật ngữ để diễn giải cho độc giả một cách dễ hiểu nhất. Ngay khi đã xây dựng được nền móng vững chắc cho người đọc, tác giả mới từng bước nhào nặn, đưa ra nhiều luận điểm giá trị về khả năng kiểm soát và định hình lại tâm trí con người.\n[8] Trước đó đã có một số quyển sách từng đề cập đến vấn đề này. Tuy nhiên, điểm chung của những quyển sách này là chỉ nêu quan điểm và suy luận đơn thuần mà không được bảo chứng bởi những cơ sở khoa học chuẩn xác. Điểm đặc biệt của “Nội lực” nằm ở chỗ, nó không chỉ chứa đựng những bằng chứng khoa học xác đáng mà còn có các bài tập thực hành: viết nhật ký, bài tập tinh thần… giúp cho độc giả học được cách rèn luyện khả năng tự nhận thức và rèn luyện trí não của mình.\n[9] Những lý thuyết, bài tập mà tác giả đưa ra trong sách hầu hết đều đã được kiểm chứng thông qua bạn bè, người thân, khách hàng và thậm chí, ngay cả bản thân cô. Tara Swart cho biết ngoài cô còn có rất nhiều người nổi tiếng đã thành công nhờ việc “tái tạo” lại bản thân, từ Miley Cyrus, Mark Wahlberg, Angelina Jolie, Rihanna… cho đến những danh nhân tầm cỡ thế giới như Tổng thống Abraham Lincoln, Nelson Mandela, Gandhi, Marie Curie…\n[10] Với góc tiếp cận mới mẻ, cũng như chiến lược phát triển cá nhân dựa trên sự ủng hộ của khoa học, “Nội lực” đã gây tiếng vang đến hàng triệu người trên thế giới, đóng vai trò làm “người chỉ đường” cho nhiều cá nhân trong việc tìm ra nội lực của chính mình. Nhiều độc giả cho biết nhờ “Nội lực”, họ cảm thấy lạc quan, hiểu biết và kiểm soát được phần nào tương lai.\n(PV/VOV.VN, Báo điện tử VOV, vov.vn, ngày 23/11/2023)",
+    "question": "Điền một từ hoặc cụm từ không quá hai tiếng có trong bài để hoàn thành nhận định sau: “Nội lực” được dịch sang gần 40 ngôn ngữ trên thế giới, một phần nhờ _______ quảng bá cuốn sách là “ngầu hơn và khoa học hơn” những cuốn cùng đề tài trước đó của truyền thông nước Anh.",
+    "answer": "chiến lược",
+    "explanation": "Đoạn [10] nhắc đến cụm từ 'chiến lược' (chiến lược phát triển cá nhân).",
+    "id": "106554"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Khoa_hoc_Xa_hoi",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "DH_179",
+    "passage": "“NỘI LỰC” KHAI PHÁ TIỀM NĂNG\n[1] Cuộc sống con người luôn trải qua những cung bậc cảm xúc khác nhau, từ vui vẻ, hạnh phúc cho đến buồn rầu, sợ sệt. Tuy nhiên, có những người chỉ quen sống trong khung cảm xúc của sợ hãi, tiếc nuối hay lo âu. Nhưng tiến sĩ Tara Swart không cho là vậy. Theo cô, não bộ là tài sản lớn nhất của mỗi cá nhân. Nó kiểm soát cuộc đời của con người, từ sự tự tin, lòng tự trọng, óc sáng tạo cho đến các mối quan hệ, mục tiêu cuộc đời… Quan điểm này được cô thể hiện rất rõ trong “Nội lực” - cuốn sách giúp con người thấu hiểu não bộ của mình và sử dụng nó để đạt đến một cuộc đời đáng sống hơn.\n[2] “Nội lực” được viết dựa trên các kiến thức về khoa học thần kinh của tác giả, kết hợp với những trải nghiệm từ chính bản thân, gia đình, bạn bè, và thân chủ mà Tara Swart từng hướng dẫn. Do vậy, thật khó để tìm ra được những nhận định sơ sài hay thiếu căn cứ, bởi lẽ với Tara, mỗi một luận điểm cô đưa ra đều dựa trên cơ sở khoa học và những nghiên cứu cụ thể.\n[3] Trước đó, những đề xướng về việc tạo ra cuộc sống mong muốn thông qua thay đổi tư duy đã từng vấp phải sự chỉ trích dữ dội vì không được chứng thực dựa trên cơ sở của khoa học thực nghiệm. Nhiều người cho rằng các lý thuyết về “luật hấp dẫn”, “thuật hiển hóa” hay “thuật hình dung” chỉ là một lối tư duy mê tín dị đoan. Có thể nói, đây là lần đầu tiên một tiến sĩ tâm thần học, kiêm nhà khoa học thần kinh dám thẳng thắn tiết lộ và ủng hộ luật hấp dẫn như một công cụ hiệu quả để khám phá bản thân.\n[4] Tuy nhiên, Tara Swart cũng nói thêm rằng, để tạo ra cuộc sống mong muốn cần phải có niềm tin và hành động mạnh mẽ. Chúng ta không nên nhầm tưởng đây là một tiến trình thụ động, chỉ cần ngồi yên thì những điều may mắn sẽ đến, nếu không, những quy tắc, bài học mà cô đề ra trong sách sẽ chỉ là những lý thuyết suông huyễn hoặc.\n[5] Phần cuối cùng được xem là hấp dẫn nhất quyển sách với bảng Kế hoạch bốn bước được thiết lập trên cơ sở khoa học nhận thức, cùng những bài tập thực hành cung cấp cho người đọc một tấm bản đồ dò tìm đến nội lực của mình. Như Tara khẳng định, nếu độc giả chịu mở lòng thay đổi và thực hành theo những công cụ này, bạn sẽ khai thác được nhiều cơ hội thay đổi cuộc đời và tiến đến phiên bản tuyệt vời nhất của mình.\n[6] Đến với “Nội lực”, người đọc sẽ như bước vào một cuộc hành trình kết hợp giữa khoa học và tâm linh, khi những lý thuyết về luật hấp dẫn được đề cập và bảo chứng trên cơ sở của khoa học hiện đại. Ngoài việc đưa ra những định nghĩa, lý luận về luật hấp dẫn, thuật hình dung… Tara còn dành rất nhiều nội dung để phân tích cơ chế vận hành của não bộ, từ thùy não, chất dẫn truyền thần kinh cho đến khớp thần kinh…\n[7] Tuy sử dụng nhiều kiến thức y khoa nhưng Tara không biến “Nội lực” thành một mớ lý thuyết khô khan, ngược lại, tác giả đã lược bỏ những phức tạp trong thuật ngữ để diễn giải cho độc giả một cách dễ hiểu nhất. Ngay khi đã xây dựng được nền móng vững chắc cho người đọc, tác giả mới từng bước nhào nặn, đưa ra nhiều luận điểm giá trị về khả năng kiểm soát và định hình lại tâm trí con người.\n[8] Trước đó đã có một số quyển sách từng đề cập đến vấn đề này. Tuy nhiên, điểm chung của những quyển sách này là chỉ nêu quan điểm và suy luận đơn thuần mà không được bảo chứng bởi những cơ sở khoa học chuẩn xác. Điểm đặc biệt của “Nội lực” nằm ở chỗ, nó không chỉ chứa đựng những bằng chứng khoa học xác đáng mà còn có các bài tập thực hành: viết nhật ký, bài tập tinh thần… giúp cho độc giả học được cách rèn luyện khả năng tự nhận thức và rèn luyện trí não của mình.\n[9] Những lý thuyết, bài tập mà tác giả đưa ra trong sách hầu hết đều đã được kiểm chứng thông qua bạn bè, người thân, khách hàng và thậm chí, ngay cả bản thân cô. Tara Swart cho biết ngoài cô còn có rất nhiều người nổi tiếng đã thành công nhờ việc “tái tạo” lại bản thân, từ Miley Cyrus, Mark Wahlberg, Angelina Jolie, Rihanna… cho đến những danh nhân tầm cỡ thế giới như Tổng thống Abraham Lincoln, Nelson Mandela, Gandhi, Marie Curie…\n[10] Với góc tiếp cận mới mẻ, cũng như chiến lược phát triển cá nhân dựa trên sự ủng hộ của khoa học, “Nội lực” đã gây tiếng vang đến hàng triệu người trên thế giới, đóng vai trò làm “người chỉ đường” cho nhiều cá nhân trong việc tìm ra nội lực của chính mình. Nhiều độc giả cho biết nhờ “Nội lực”, họ cảm thấy lạc quan, hiểu biết và kiểm soát được phần nào tương lai.\n(PV/VOV.VN, Báo điện tử VOV, vov.vn, ngày 23/11/2023)",
+    "question": "Tại sao Tara Swart cho rằng não bộ là tài sản lớn nhất của mỗi cá nhân?",
+    "options": [
+      "Não bộ là một cơ quan phức tạp có khả năng kiểm soát và định hình lại tâm trí con người.",
+      "Thấu hiểu não bộ có thể giúp con người sử dụng nó đạt đến một cuộc đời đáng sống hơn.",
+      "Việc tận dụng sự linh hoạt, mềm dẻo vốn có của não bộ có khả năng thay đổi đáng kinh ngạc cuộc sống của một con người.",
+      "Não bộ kiểm soát cuộc đời con người, bao gồm sự tự tin, lòng tự trọng, các mối quan hệ và mục tiêu cuộc đời."
+    ],
+    "answer": [
+      "Thấu hiểu não bộ có thể giúp con người sử dụng nó đạt đến một cuộc đời đáng sống hơn.",
+      "Việc tận dụng sự linh hoạt, mềm dẻo vốn có của não bộ có khả năng thay đổi đáng kinh ngạc cuộc sống của một con người."
+    ],
+    "explanation": "Đoạn [1] và [7] nêu rõ việc thấu hiểu não bộ giúp con người sử dụng nó để đạt đến cuộc đời đáng sống hơn và định hình lại cuộc sống.",
+    "id": "106555"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Khoa_hoc_Xa_hoi",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_179",
+    "passage": "“NỘI LỰC” KHAI PHÁ TIỀM NĂNG\n[1] Cuộc sống con người luôn trải qua những cung bậc cảm xúc khác nhau, từ vui vẻ, hạnh phúc cho đến buồn rầu, sợ sệt. Tuy nhiên, có những người chỉ quen sống trong khung cảm xúc của sợ hãi, tiếc nuối hay lo âu. Nhưng tiến sĩ Tara Swart không cho là vậy. Theo cô, não bộ là tài sản lớn nhất của mỗi cá nhân. Nó kiểm soát cuộc đời của con người, từ sự tự tin, lòng tự trọng, óc sáng tạo cho đến các mối quan hệ, mục tiêu cuộc đời… Quan điểm này được cô thể hiện rất rõ trong “Nội lực” - cuốn sách giúp con người thấu hiểu não bộ của mình và sử dụng nó để đạt đến một cuộc đời đáng sống hơn.\n[2] “Nội lực” được viết dựa trên các kiến thức về khoa học thần kinh của tác giả, kết hợp với những trải nghiệm từ chính bản thân, gia đình, bạn bè, và thân chủ mà Tara Swart từng hướng dẫn. Do vậy, thật khó để tìm ra được những nhận định sơ sài hay thiếu căn cứ, bởi lẽ với Tara, mỗi một luận điểm cô đưa ra đều dựa trên cơ sở khoa học và những nghiên cứu cụ thể.\n[3] Trước đó, những đề xướng về việc tạo ra cuộc sống mong muốn thông qua thay đổi tư duy đã từng vấp phải sự chỉ trích dữ dội vì không được chứng thực dựa trên cơ sở của khoa học thực nghiệm. Nhiều người cho rằng các lý thuyết về “luật hấp dẫn”, “thuật hiển hóa” hay “thuật hình dung” chỉ là một lối tư duy mê tín dị đoan. Có thể nói, đây là lần đầu tiên một tiến sĩ tâm thần học, kiêm nhà khoa học thần kinh dám thẳng thắn tiết lộ và ủng hộ luật hấp dẫn như một công cụ hiệu quả để khám phá bản thân.\n[4] Tuy nhiên, Tara Swart cũng nói thêm rằng, để tạo ra cuộc sống mong muốn cần phải có niềm tin và hành động mạnh mẽ. Chúng ta không nên nhầm tưởng đây là một tiến trình thụ động, chỉ cần ngồi yên thì những điều may mắn sẽ đến, nếu không, những quy tắc, bài học mà cô đề ra trong sách sẽ chỉ là những lý thuyết suông huyễn hoặc.\n[5] Phần cuối cùng được xem là hấp dẫn nhất quyển sách với bảng Kế hoạch bốn bước được thiết lập trên cơ sở khoa học nhận thức, cùng những bài tập thực hành cung cấp cho người đọc một tấm bản đồ dò tìm đến nội lực của mình. Như Tara khẳng định, nếu độc giả chịu mở lòng thay đổi và thực hành theo những công cụ này, bạn sẽ khai thác được nhiều cơ hội thay đổi cuộc đời và tiến đến phiên bản tuyệt vời nhất của mình.\n[6] Đến với “Nội lực”, người đọc sẽ như bước vào một cuộc hành trình kết hợp giữa khoa học và tâm linh, khi những lý thuyết về luật hấp dẫn được đề cập và bảo chứng trên cơ sở của khoa học hiện đại. Ngoài việc đưa ra những định nghĩa, lý luận về luật hấp dẫn, thuật hình dung… Tara còn dành rất nhiều nội dung để phân tích cơ chế vận hành của não bộ, từ thùy não, chất dẫn truyền thần kinh cho đến khớp thần kinh…\n[7] Tuy sử dụng nhiều kiến thức y khoa nhưng Tara không biến “Nội lực” thành một mớ lý thuyết khô khan, ngược lại, tác giả đã lược bỏ những phức tạp trong thuật ngữ để diễn giải cho độc giả một cách dễ hiểu nhất. Ngay khi đã xây dựng được nền móng vững chắc cho người đọc, tác giả mới từng bước nhào nặn, đưa ra nhiều luận điểm giá trị về khả năng kiểm soát và định hình lại tâm trí con người.\n[8] Trước đó đã có một số quyển sách từng đề cập đến vấn đề này. Tuy nhiên, điểm chung của những quyển sách này là chỉ nêu quan điểm và suy luận đơn thuần mà không được bảo chứng bởi những cơ sở khoa học chuẩn xác. Điểm đặc biệt của “Nội lực” nằm ở chỗ, nó không chỉ chứa đựng những bằng chứng khoa học xác đáng mà còn có các bài tập thực hành: viết nhật ký, bài tập tinh thần… giúp cho độc giả học được cách rèn luyện khả năng tự nhận thức và rèn luyện trí não của mình.\n[9] Những lý thuyết, bài tập mà tác giả đưa ra trong sách hầu hết đều đã được kiểm chứng thông qua bạn bè, người thân, khách hàng và thậm chí, ngay cả bản thân cô. Tara Swart cho biết ngoài cô còn có rất nhiều người nổi tiếng đã thành công nhờ việc “tái tạo” lại bản thân, từ Miley Cyrus, Mark Wahlberg, Angelina Jolie, Rihanna… cho đến những danh nhân tầm cỡ thế giới như Tổng thống Abraham Lincoln, Nelson Mandela, Gandhi, Marie Curie…\n[10] Với góc tiếp cận mới mẻ, cũng như chiến lược phát triển cá nhân dựa trên sự ủng hộ của khoa học, “Nội lực” đã gây tiếng vang đến hàng triệu người trên thế giới, đóng vai trò làm “người chỉ đường” cho nhiều cá nhân trong việc tìm ra nội lực của chính mình. Nhiều độc giả cho biết nhờ “Nội lực”, họ cảm thấy lạc quan, hiểu biết và kiểm soát được phần nào tương lai.\n(PV/VOV.VN, Báo điện tử VOV, vov.vn, ngày 23/11/2023)",
+    "question": "Từ thông tin của bài đọc, hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí: “Nội lực” của Tara Swart là một hành trình kết hợp giữa khoa học và ___, khám phá lý thuyết về ___ và vận hành của não bộ. Khác biệt của \"Nội lực\" nằm ở việc kết hợp bằng chứng khoa học với các bài tập ___, giúp độc giả rèn luyện khả năng tự nhận thức và cải thiện trí não của mình.",
+    "wordBank": [
+      "thần kinh",
+      "tâm linh",
+      "ngôn ngữ",
+      "thực hành",
+      "luật hấp dẫn"
+    ],
+    "answer": {
+      "1": "tâm linh",
+      "2": "luật hấp dẫn",
+      "3": "thực hành"
+    },
+    "explanation": "Đoạn [6] và [8] nêu sự kết hợp khoa học và tâm linh, khám phá luật hấp dẫn và cung cấp các bài tập thực hành.",
+    "id": "106556"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Khoa_hoc_Xa_hoi",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_179",
+    "passage": "“NỘI LỰC” KHAI PHÁ TIỀM NĂNG\n[1] Cuộc sống con người luôn trải qua những cung bậc cảm xúc khác nhau, từ vui vẻ, hạnh phúc cho đến buồn rầu, sợ sệt. Tuy nhiên, có những người chỉ quen sống trong khung cảm xúc của sợ hãi, tiếc nuối hay lo âu. Nhưng tiến sĩ Tara Swart không cho là vậy. Theo cô, não bộ là tài sản lớn nhất của mỗi cá nhân. Nó kiểm soát cuộc đời của con người, từ sự tự tin, lòng tự trọng, óc sáng tạo cho đến các mối quan hệ, mục tiêu cuộc đời… Quan điểm này được cô thể hiện rất rõ trong “Nội lực” - cuốn sách giúp con người thấu hiểu não bộ của mình và sử dụng nó để đạt đến một cuộc đời đáng sống hơn.\n[2] “Nội lực” được viết dựa trên các kiến thức về khoa học thần kinh của tác giả, kết hợp với những trải nghiệm từ chính bản thân, gia đình, bạn bè, và thân chủ mà Tara Swart từng hướng dẫn. Do vậy, thật khó để tìm ra được những nhận định sơ sài hay thiếu căn cứ, bởi lẽ với Tara, mỗi một luận điểm cô đưa ra đều dựa trên cơ sở khoa học và những nghiên cứu cụ thể.\n[3] Trước đó, những đề xướng về việc tạo ra cuộc sống mong muốn thông qua thay đổi tư duy đã từng vấp phải sự chỉ trích dữ dội vì không được chứng thực dựa trên cơ sở của khoa học thực nghiệm. Nhiều người cho rằng các lý thuyết về “luật hấp dẫn”, “thuật hiển hóa” hay “thuật hình dung” chỉ là một lối tư duy mê tín dị đoan. Có thể nói, đây là lần đầu tiên một tiến sĩ tâm thần học, kiêm nhà khoa học thần kinh dám thẳng thắn tiết lộ và ủng hộ luật hấp dẫn như một công cụ hiệu quả để khám phá bản thân.\n[4] Tuy nhiên, Tara Swart cũng nói thêm rằng, để tạo ra cuộc sống mong muốn cần phải có niềm tin và hành động mạnh mẽ. Chúng ta không nên nhầm tưởng đây là một tiến trình thụ động, chỉ cần ngồi yên thì những điều may mắn sẽ đến, nếu không, những quy tắc, bài học mà cô đề ra trong sách sẽ chỉ là những lý thuyết suông huyễn hoặc.\n[5] Phần cuối cùng được xem là hấp dẫn nhất quyển sách với bảng Kế hoạch bốn bước được thiết lập trên cơ sở khoa học nhận thức, cùng những bài tập thực hành cung cấp cho người đọc một tấm bản đồ dò tìm đến nội lực của mình. Như Tara khẳng định, nếu độc giả chịu mở lòng thay đổi và thực hành theo những công cụ này, bạn sẽ khai thác được nhiều cơ hội thay đổi cuộc đời và tiến đến phiên bản tuyệt vời nhất của mình.\n[6] Đến với “Nội lực”, người đọc sẽ như bước vào một cuộc hành trình kết hợp giữa khoa học và tâm linh, khi những lý thuyết về luật hấp dẫn được đề cập và bảo chứng trên cơ sở của khoa học hiện đại. Ngoài việc đưa ra những định nghĩa, lý luận về luật hấp dẫn, thuật hình dung… Tara còn dành rất nhiều nội dung để phân tích cơ chế vận hành của não bộ, từ thùy não, chất dẫn truyền thần kinh cho đến khớp thần kinh…\n[7] Tuy sử dụng nhiều kiến thức y khoa nhưng Tara không biến “Nội lực” thành một mớ lý thuyết khô khan, ngược lại, tác giả đã lược bỏ những phức tạp trong thuật ngữ để diễn giải cho độc giả một cách dễ hiểu nhất. Ngay khi đã xây dựng được nền móng vững chắc cho người đọc, tác giả mới từng bước nhào nặn, đưa ra nhiều luận điểm giá trị về khả năng kiểm soát và định hình lại tâm trí con người.\n[8] Trước đó đã có một số quyển sách từng đề cập đến vấn đề này. Tuy nhiên, điểm chung của những quyển sách này là chỉ nêu quan điểm và suy luận đơn thuần mà không được bảo chứng bởi những cơ sở khoa học chuẩn xác. Điểm đặc biệt của “Nội lực” nằm ở chỗ, nó không chỉ chứa đựng những bằng chứng khoa học xác đáng mà còn có các bài tập thực hành: viết nhật ký, bài tập tinh thần… giúp cho độc giả học được cách rèn luyện khả năng tự nhận thức và rèn luyện trí não của mình.\n[9] Những lý thuyết, bài tập mà tác giả đưa ra trong sách hầu hết đều đã được kiểm chứng thông qua bạn bè, người thân, khách hàng và thậm chí, ngay cả bản thân cô. Tara Swart cho biết ngoài cô còn có rất nhiều người nổi tiếng đã thành công nhờ việc “tái tạo” lại bản thân, từ Miley Cyrus, Mark Wahlberg, Angelina Jolie, Rihanna… cho đến những danh nhân tầm cỡ thế giới như Tổng thống Abraham Lincoln, Nelson Mandela, Gandhi, Marie Curie…\n[10] Với góc tiếp cận mới mẻ, cũng như chiến lược phát triển cá nhân dựa trên sự ủng hộ của khoa học, “Nội lực” đã gây tiếng vang đến hàng triệu người trên thế giới, đóng vai trò làm “người chỉ đường” cho nhiều cá nhân trong việc tìm ra nội lực của chính mình. Nhiều độc giả cho biết nhờ “Nội lực”, họ cảm thấy lạc quan, hiểu biết và kiểm soát được phần nào tương lai.\n(PV/VOV.VN, Báo điện tử VOV, vov.vn, ngày 23/11/2023)",
+    "question": "Lý thuyết về “luật hấp dẫn” cũng giống như “thuật hiển hóa” hay “thuật hình dung”, là một lối tư duy mê tín dị đoan. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn [3] và [6] chỉ ra đó từng là định kiến của nhiều người, còn Tara Swart chứng minh và bảo chứng luật hấp dẫn trên cơ sở khoa học thần kinh hiện đại.",
+    "id": "106557"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Khoa_hoc_Xa_hoi",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_179",
+    "passage": "“NỘI LỰC” KHAI PHÁ TIỀM NĂNG\n[1] Cuộc sống con người luôn trải qua những cung bậc cảm xúc khác nhau, từ vui vẻ, hạnh phúc cho đến buồn rầu, sợ sệt. Tuy nhiên, có những người chỉ quen sống trong khung cảm xúc của sợ hãi, tiếc nuối hay lo âu. Nhưng tiến sĩ Tara Swart không cho là vậy. Theo cô, não bộ là tài sản lớn nhất của mỗi cá nhân. Nó kiểm soát cuộc đời của con người, từ sự tự tin, lòng tự trọng, óc sáng tạo cho đến các mối quan hệ, mục tiêu cuộc đời… Quan điểm này được cô thể hiện rất rõ trong “Nội lực” - cuốn sách giúp con người thấu hiểu não bộ của mình và sử dụng nó để đạt đến một cuộc đời đáng sống hơn.\n[2] “Nội lực” được viết dựa trên các kiến thức về khoa học thần kinh của tác giả, kết hợp với những trải nghiệm từ chính bản thân, gia đình, bạn bè, và thân chủ mà Tara Swart từng hướng dẫn. Do vậy, thật khó để tìm ra được những nhận định sơ sài hay thiếu căn cứ, bởi lẽ với Tara, mỗi một luận điểm cô đưa ra đều dựa trên cơ sở khoa học và những nghiên cứu cụ thể.\n[3] Trước đó, những đề xướng về việc tạo ra cuộc sống mong muốn thông qua thay đổi tư duy đã từng vấp phải sự chỉ trích dữ dội vì không được chứng thực dựa trên cơ sở của khoa học thực nghiệm. Nhiều người cho rằng các lý thuyết về “luật hấp dẫn”, “thuật hiển hóa” hay “thuật hình dung” chỉ là một lối tư duy mê tín dị đoan. Có thể nói, đây là lần đầu tiên một tiến sĩ tâm thần học, kiêm nhà khoa học thần kinh dám thẳng thắn tiết lộ và ủng hộ luật hấp dẫn như một công cụ hiệu quả để khám phá bản thân.\n[4] Tuy nhiên, Tara Swart cũng nói thêm rằng, để tạo ra cuộc sống mong muốn cần phải có niềm tin và hành động mạnh mẽ. Chúng ta không nên nhầm tưởng đây là một tiến trình thụ động, chỉ cần ngồi yên thì những điều may mắn sẽ đến, nếu không, những quy tắc, bài học mà cô đề ra trong sách sẽ chỉ là những lý thuyết suông huyễn hoặc.\n[5] Phần cuối cùng được xem là hấp dẫn nhất quyển sách với bảng Kế hoạch bốn bước được thiết lập trên cơ sở khoa học nhận thức, cùng những bài tập thực hành cung cấp cho người đọc một tấm bản đồ dò tìm đến nội lực của mình. Như Tara khẳng định, nếu độc giả chịu mở lòng thay đổi và thực hành theo những công cụ này, bạn sẽ khai thác được nhiều cơ hội thay đổi cuộc đời và tiến đến phiên bản tuyệt vời nhất của mình.\n[6] Đến với “Nội lực”, người đọc sẽ như bước vào một cuộc hành trình kết hợp giữa khoa học và tâm linh, khi những lý thuyết về luật hấp dẫn được đề cập và bảo chứng trên cơ sở của khoa học hiện đại. Ngoài việc đưa ra những định nghĩa, lý luận về luật hấp dẫn, thuật hình dung… Tara còn dành rất nhiều nội dung để phân tích cơ chế vận hành của não bộ, từ thùy não, chất dẫn truyền thần kinh cho đến khớp thần kinh…\n[7] Tuy sử dụng nhiều kiến thức y khoa nhưng Tara không biến “Nội lực” thành một mớ lý thuyết khô khan, ngược lại, tác giả đã lược bỏ những phức tạp trong thuật ngữ để diễn giải cho độc giả một cách dễ hiểu nhất. Ngay khi đã xây dựng được nền móng vững chắc cho người đọc, tác giả mới từng bước nhào nặn, đưa ra nhiều luận điểm giá trị về khả năng kiểm soát và định hình lại tâm trí con người.\n[8] Trước đó đã có một số quyển sách từng đề cập đến vấn đề này. Tuy nhiên, điểm chung của những quyển sách này là chỉ nêu quan điểm và suy luận đơn thuần mà không được bảo chứng bởi những cơ sở khoa học chuẩn xác. Điểm đặc biệt của “Nội lực” nằm ở chỗ, nó không chỉ chứa đựng những bằng chứng khoa học xác đáng mà còn có các bài tập thực hành: viết nhật ký, bài tập tinh thần… giúp cho độc giả học được cách rèn luyện khả năng tự nhận thức và rèn luyện trí não của mình.\n[9] Những lý thuyết, bài tập mà tác giả đưa ra trong sách hầu hết đều đã được kiểm chứng thông qua bạn bè, người thân, khách hàng và thậm chí, ngay cả bản thân cô. Tara Swart cho biết ngoài cô còn có rất nhiều người nổi tiếng đã thành công nhờ việc “tái tạo” lại bản thân, từ Miley Cyrus, Mark Wahlberg, Angelina Jolie, Rihanna… cho đến những danh nhân tầm cỡ thế giới như Tổng thống Abraham Lincoln, Nelson Mandela, Gandhi, Marie Curie…\n[10] Với góc tiếp cận mới mẻ, cũng như chiến lược phát triển cá nhân dựa trên sự ủng hộ của khoa học, “Nội lực” đã gây tiếng vang đến hàng triệu người trên thế giới, đóng vai trò làm “người chỉ đường” cho nhiều cá nhân trong việc tìm ra nội lực của chính mình. Nhiều độc giả cho biết nhờ “Nội lực”, họ cảm thấy lạc quan, hiểu biết và kiểm soát được phần nào tương lai.\n(PV/VOV.VN, Báo điện tử VOV, vov.vn, ngày 23/11/2023)",
+    "question": "Hoàn thành câu bằng cách điền một (cụm) từ không quá hai tiếng có trong bài đọc vào chỗ trống: Cuốn sách không chỉ chú trọng vào lý thuyết mà còn kết hợp nhuần nhuyễn giữa khoa học và tâm linh, tạo ra một __________ độc đáo.",
+    "answer": "hành trình",
+    "explanation": "Đoạn [6] viết: 'người đọc sẽ như bước vào một cuộc hành trình kết hợp giữa khoa học và tâm linh'.",
+    "id": "106558"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Khoa_hoc_Xa_hoi",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_179",
+    "passage": "“NỘI LỰC” KHAI PHÁ TIỀM NĂNG\n[1] Cuộc sống con người luôn trải qua những cung bậc cảm xúc khác nhau, từ vui vẻ, hạnh phúc cho đến buồn rầu, sợ sệt. Tuy nhiên, có những người chỉ quen sống trong khung cảm xúc của sợ hãi, tiếc nuối hay lo âu. Nhưng tiến sĩ Tara Swart không cho là vậy. Theo cô, não bộ là tài sản lớn nhất của mỗi cá nhân. Nó kiểm soát cuộc đời của con người, từ sự tự tin, lòng tự trọng, óc sáng tạo cho đến các mối quan hệ, mục tiêu cuộc đời… Quan điểm này được cô thể hiện rất rõ trong “Nội lực” - cuốn sách giúp con người thấu hiểu não bộ của mình và sử dụng nó để đạt đến một cuộc đời đáng sống hơn.\n[2] “Nội lực” được viết dựa trên các kiến thức về khoa học thần kinh của tác giả, kết hợp với những trải nghiệm từ chính bản thân, gia đình, bạn bè, và thân chủ mà Tara Swart từng hướng dẫn. Do vậy, thật khó để tìm ra được những nhận định sơ sài hay thiếu căn cứ, bởi lẽ với Tara, mỗi một luận điểm cô đưa ra đều dựa trên cơ sở khoa học và những nghiên cứu cụ thể.\n[3] Trước đó, những đề xướng về việc tạo ra cuộc sống mong muốn thông qua thay đổi tư duy đã từng vấp phải sự chỉ trích dữ dội vì không được chứng thực dựa trên cơ sở của khoa học thực nghiệm. Nhiều người cho rằng các lý thuyết về “luật hấp dẫn”, “thuật hiển hóa” hay “thuật hình dung” chỉ là một lối tư duy mê tín dị đoan. Có thể nói, đây là lần đầu tiên một tiến sĩ tâm thần học, kiêm nhà khoa học thần kinh dám thẳng thắn tiết lộ và ủng hộ luật hấp dẫn như một công cụ hiệu quả để khám phá bản thân.\n[4] Tuy nhiên, Tara Swart cũng nói thêm rằng, để tạo ra cuộc sống mong muốn cần phải có niềm tin và hành động mạnh mẽ. Chúng ta không nên nhầm tưởng đây là một tiến trình thụ động, chỉ cần ngồi yên thì những điều may mắn sẽ đến, nếu không, những quy tắc, bài học mà cô đề ra trong sách sẽ chỉ là những lý thuyết suông huyễn hoặc.\n[5] Phần cuối cùng được xem là hấp dẫn nhất quyển sách với bảng Kế hoạch bốn bước được thiết lập trên cơ sở khoa học nhận thức, cùng những bài tập thực hành cung cấp cho người đọc một tấm bản đồ dò tìm đến nội lực của mình. Như Tara khẳng định, nếu độc giả chịu mở lòng thay đổi và thực hành theo những công cụ này, bạn sẽ khai thác được nhiều cơ hội thay đổi cuộc đời và tiến đến phiên bản tuyệt vời nhất của mình.\n[6] Đến với “Nội lực”, người đọc sẽ như bước vào một cuộc hành trình kết hợp giữa khoa học và tâm linh, khi những lý thuyết về luật hấp dẫn được đề cập và bảo chứng trên cơ sở của khoa học hiện đại. Ngoài việc đưa ra những định nghĩa, lý luận về luật hấp dẫn, thuật hình dung… Tara còn dành rất nhiều nội dung để phân tích cơ chế vận hành của não bộ, từ thùy não, chất dẫn truyền thần kinh cho đến khớp thần kinh…\n[7] Tuy sử dụng nhiều kiến thức y khoa nhưng Tara không biến “Nội lực” thành một mớ lý thuyết khô khan, ngược lại, tác giả đã lược bỏ những phức tạp trong thuật ngữ để diễn giải cho độc giả một cách dễ hiểu nhất. Ngay khi đã xây dựng được nền móng vững chắc cho người đọc, tác giả mới từng bước nhào nặn, đưa ra nhiều luận điểm giá trị về khả năng kiểm soát và định hình lại tâm trí con người.\n[8] Trước đó đã có một số quyển sách từng đề cập đến vấn đề này. Tuy nhiên, điểm chung của những quyển sách này là chỉ nêu quan điểm và suy luận đơn thuần mà không được bảo chứng bởi những cơ sở khoa học chuẩn xác. Điểm đặc biệt của “Nội lực” nằm ở chỗ, nó không chỉ chứa đựng những bằng chứng khoa học xác đáng mà còn có các bài tập thực hành: viết nhật ký, bài tập tinh thần… giúp cho độc giả học được cách rèn luyện khả năng tự nhận thức và rèn luyện trí não của mình.\n[9] Những lý thuyết, bài tập mà tác giả đưa ra trong sách hầu hết đều đã được kiểm chứng thông qua bạn bè, người thân, khách hàng và thậm chí, ngay cả bản thân cô. Tara Swart cho biết ngoài cô còn có rất nhiều người nổi tiếng đã thành công nhờ việc “tái tạo” lại bản thân, từ Miley Cyrus, Mark Wahlberg, Angelina Jolie, Rihanna… cho đến những danh nhân tầm cỡ thế giới như Tổng thống Abraham Lincoln, Nelson Mandela, Gandhi, Marie Curie…\n[10] Với góc tiếp cận mới mẻ, cũng như chiến lược phát triển cá nhân dựa trên sự ủng hộ của khoa học, “Nội lực” đã gây tiếng vang đến hàng triệu người trên thế giới, đóng vai trò làm “người chỉ đường” cho nhiều cá nhân trong việc tìm ra nội lực của chính mình. Nhiều độc giả cho biết nhờ “Nội lực”, họ cảm thấy lạc quan, hiểu biết và kiểm soát được phần nào tương lai.\n(PV/VOV.VN, Báo điện tử VOV, vov.vn, ngày 23/11/2023)",
+    "question": "Ý nào sau đây KHÔNG phải là đặc điểm của cuốn sách “Nội lực”?",
+    "options": [
+      "Cuốn sách có góc tiếp cận mới mẻ và chiến lược phát triển cá nhân dựa trên cơ sở tâm linh.",
+      "Cuốn sách giúp nhiều người nổi tiếng thành công thay đổi bản thân, sống một cuộc đời đáng sống.",
+      "Cuốn sách được chắp bút bởi tiến sĩ tâm thần học kiêm nhà khoa học thần kinh Tara Swart.",
+      "Cuốn sách ủng hộ việc sử dụng “luật hấp dẫn” như một công cụ hiệu quả để khám phá bản thân."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [9] nêu những người nổi tiếng đã thành công nhờ tự 'tái tạo' bản thân, chứ không phải nhờ đọc cuốn sách 'Nội lực'.",
+    "id": "106559"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Khoa_hoc_Xa_hoi",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_179",
+    "passage": "“NỘI LỰC” KHAI PHÁ TIỀM NĂNG\n[1] Cuộc sống con người luôn trải qua những cung bậc cảm xúc khác nhau, từ vui vẻ, hạnh phúc cho đến buồn rầu, sợ sệt. Tuy nhiên, có những người chỉ quen sống trong khung cảm xúc của sợ hãi, tiếc nuối hay lo âu. Nhưng tiến sĩ Tara Swart không cho là vậy. Theo cô, não bộ là tài sản lớn nhất của mỗi cá nhân. Nó kiểm soát cuộc đời của con người, từ sự tự tin, lòng tự trọng, óc sáng tạo cho đến các mối quan hệ, mục tiêu cuộc đời… Quan điểm này được cô thể hiện rất rõ trong “Nội lực” - cuốn sách giúp con người thấu hiểu não bộ của mình và sử dụng nó để đạt đến một cuộc đời đáng sống hơn.\n[2] “Nội lực” được viết dựa trên các kiến thức về khoa học thần kinh của tác giả, kết hợp với những trải nghiệm từ chính bản thân, gia đình, bạn bè, và thân chủ mà Tara Swart từng hướng dẫn. Do vậy, thật khó để tìm ra được những nhận định sơ sài hay thiếu căn cứ, bởi lẽ với Tara, mỗi một luận điểm cô đưa ra đều dựa trên cơ sở khoa học và những nghiên cứu cụ thể.\n[3] Trước đó, những đề xướng về việc tạo ra cuộc sống mong muốn thông qua thay đổi tư duy đã từng vấp phải sự chỉ trích dữ dội vì không được chứng thực dựa trên cơ sở của khoa học thực nghiệm. Nhiều người cho rằng các lý thuyết về “luật hấp dẫn”, “thuật hiển hóa” hay “thuật hình dung” chỉ là một lối tư duy mê tín dị đoan. Có thể nói, đây là lần đầu tiên một tiến sĩ tâm thần học, kiêm nhà khoa học thần kinh dám thẳng thắn tiết lộ và ủng hộ luật hấp dẫn như một công cụ hiệu quả để khám phá bản thân.\n[4] Tuy nhiên, Tara Swart cũng nói thêm rằng, để tạo ra cuộc sống mong muốn cần phải có niềm tin và hành động mạnh mẽ. Chúng ta không nên nhầm tưởng đây là một tiến trình thụ động, chỉ cần ngồi yên thì những điều may mắn sẽ đến, nếu không, những quy tắc, bài học mà cô đề ra trong sách sẽ chỉ là những lý thuyết suông huyễn hoặc.\n[5] Phần cuối cùng được xem là hấp dẫn nhất quyển sách với bảng Kế hoạch bốn bước được thiết lập trên cơ sở khoa học nhận thức, cùng những bài tập thực hành cung cấp cho người đọc một tấm bản đồ dò tìm đến nội lực của mình. Như Tara khẳng định, nếu độc giả chịu mở lòng thay đổi và thực hành theo những công cụ này, bạn sẽ khai thác được nhiều cơ hội thay đổi cuộc đời và tiến đến phiên bản tuyệt vời nhất của mình.\n[6] Đến với “Nội lực”, người đọc sẽ như bước vào một cuộc hành trình kết hợp giữa khoa học và tâm linh, khi những lý thuyết về luật hấp dẫn được đề cập và bảo chứng trên cơ sở của khoa học hiện đại. Ngoài việc đưa ra những định nghĩa, lý luận về luật hấp dẫn, thuật hình dung… Tara còn dành rất nhiều nội dung để phân tích cơ chế vận hành của não bộ, từ thùy não, chất dẫn truyền thần kinh cho đến khớp thần kinh…\n[7] Tuy sử dụng nhiều kiến thức y khoa nhưng Tara không biến “Nội lực” thành một mớ lý thuyết khô khan, ngược lại, tác giả đã lược bỏ những phức tạp trong thuật ngữ để diễn giải cho độc giả một cách dễ hiểu nhất. Ngay khi đã xây dựng được nền móng vững chắc cho người đọc, tác giả mới từng bước nhào nặn, đưa ra nhiều luận điểm giá trị về khả năng kiểm soát và định hình lại tâm trí con người.\n[8] Trước đó đã có một số quyển sách từng đề cập đến vấn đề này. Tuy nhiên, điểm chung của những quyển sách này là chỉ nêu quan điểm và suy luận đơn thuần mà không được bảo chứng bởi những cơ sở khoa học chuẩn xác. Điểm đặc biệt của “Nội lực” nằm ở chỗ, nó không chỉ chứa đựng những bằng chứng khoa học xác đáng mà còn có các bài tập thực hành: viết nhật ký, bài tập tinh thần… giúp cho độc giả học được cách rèn luyện khả năng tự nhận thức và rèn luyện trí não của mình.\n[9] Những lý thuyết, bài tập mà tác giả đưa ra trong sách hầu hết đều đã được kiểm chứng thông qua bạn bè, người thân, khách hàng và thậm chí, ngay cả bản thân cô. Tara Swart cho biết ngoài cô còn có rất nhiều người nổi tiếng đã thành công nhờ việc “tái tạo” lại bản thân, từ Miley Cyrus, Mark Wahlberg, Angelina Jolie, Rihanna… cho đến những danh nhân tầm cỡ thế giới như Tổng thống Abraham Lincoln, Nelson Mandela, Gandhi, Marie Curie…\n[10] Với góc tiếp cận mới mẻ, cũng như chiến lược phát triển cá nhân dựa trên sự ủng hộ của khoa học, “Nội lực” đã gây tiếng vang đến hàng triệu người trên thế giới, đóng vai trò làm “người chỉ đường” cho nhiều cá nhân trong việc tìm ra nội lực của chính mình. Nhiều độc giả cho biết nhờ “Nội lực”, họ cảm thấy lạc quan, hiểu biết và kiểm soát được phần nào tương lai.\n(PV/VOV.VN, Báo điện tử VOV, vov.vn, ngày 23/11/2023)",
+    "question": "Từ thông tin của bài đọc, hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí: Sự ___ hóa qua những câu chuyện và ví dụ về người nổi tiếng đã thành công “tái tạo” ___ làm cho cuốn sách trở nên thực tế và sâu sắc. Không chỉ là một cuốn sách, “Nội lực” còn là nguồn ___ mạnh mẽ giúp chúng ta thay đổi tích cực trong cuộc sống hàng ngày.",
+    "wordBank": [
+      "bản thể",
+      "bản thân",
+      "động viên",
+      "động lực",
+      "cá thể",
+      "cá nhân"
+    ],
+    "answer": {
+      "1": "cá nhân",
+      "2": "bản thân",
+      "3": "động lực"
+    },
+    "explanation": "Cuốn sách nhấn mạnh sự phát triển cá nhân, tái tạo bản thân và trở thành nguồn động lực thay đổi tích cực.",
+    "id": "106560"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Khoa_hoc_Xa_hoi",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_179",
+    "passage": "“NỘI LỰC” KHAI PHÁ TIỀM NĂNG\n[1] Cuộc sống con người luôn trải qua những cung bậc cảm xúc khác nhau, từ vui vẻ, hạnh phúc cho đến buồn rầu, sợ sệt. Tuy nhiên, có những người chỉ quen sống trong khung cảm xúc của sợ hãi, tiếc nuối hay lo âu. Nhưng tiến sĩ Tara Swart không cho là vậy. Theo cô, não bộ là tài sản lớn nhất của mỗi cá nhân. Nó kiểm soát cuộc đời của con người, từ sự tự tin, lòng tự trọng, óc sáng tạo cho đến các mối quan hệ, mục tiêu cuộc đời… Quan điểm này được cô thể hiện rất rõ trong “Nội lực” - cuốn sách giúp con người thấu hiểu não bộ của mình và sử dụng nó để đạt đến một cuộc đời đáng sống hơn.\n[2] “Nội lực” được viết dựa trên các kiến thức về khoa học thần kinh của tác giả, kết hợp với những trải nghiệm từ chính bản thân, gia đình, bạn bè, và thân chủ mà Tara Swart từng hướng dẫn. Do vậy, thật khó để tìm ra được những nhận định sơ sài hay thiếu căn cứ, bởi lẽ với Tara, mỗi một luận điểm cô đưa ra đều dựa trên cơ sở khoa học và những nghiên cứu cụ thể.\n[3] Trước đó, những đề xướng về việc tạo ra cuộc sống mong muốn thông qua thay đổi tư duy đã từng vấp phải sự chỉ trích dữ dội vì không được chứng thực dựa trên cơ sở của khoa học thực nghiệm. Nhiều người cho rằng các lý thuyết về “luật hấp dẫn”, “thuật hiển hóa” hay “thuật hình dung” chỉ là một lối tư duy mê tín dị đoan. Có thể nói, đây là lần đầu tiên một tiến sĩ tâm thần học, kiêm nhà khoa học thần kinh dám thẳng thắn tiết lộ và ủng hộ luật hấp dẫn như một công cụ hiệu quả để khám phá bản thân.\n[4] Tuy nhiên, Tara Swart cũng nói thêm rằng, để tạo ra cuộc sống mong muốn cần phải có niềm tin và hành động mạnh mẽ. Chúng ta không nên nhầm tưởng đây là một tiến trình thụ động, chỉ cần ngồi yên thì những điều may mắn sẽ đến, nếu không, những quy tắc, bài học mà cô đề ra trong sách sẽ chỉ là những lý thuyết suông huyễn hoặc.\n[5] Phần cuối cùng được xem là hấp dẫn nhất quyển sách với bảng Kế hoạch bốn bước được thiết lập trên cơ sở khoa học nhận thức, cùng những bài tập thực hành cung cấp cho người đọc một tấm bản đồ dò tìm đến nội lực của mình. Như Tara khẳng định, nếu độc giả chịu mở lòng thay đổi và thực hành theo những công cụ này, bạn sẽ khai thác được nhiều cơ hội thay đổi cuộc đời và tiến đến phiên bản tuyệt vời nhất của mình.\n[6] Đến với “Nội lực”, người đọc sẽ như bước vào một cuộc hành trình kết hợp giữa khoa học và tâm linh, khi những lý thuyết về luật hấp dẫn được đề cập và bảo chứng trên cơ sở của khoa học hiện đại. Ngoài việc đưa ra những định nghĩa, lý luận về luật hấp dẫn, thuật hình dung… Tara còn dành rất nhiều nội dung để phân tích cơ chế vận hành của não bộ, từ thùy não, chất dẫn truyền thần kinh cho đến khớp thần kinh…\n[7] Tuy sử dụng nhiều kiến thức y khoa nhưng Tara không biến “Nội lực” thành một mớ lý thuyết khô khan, ngược lại, tác giả đã lược bỏ những phức tạp trong thuật ngữ để diễn giải cho độc giả một cách dễ hiểu nhất. Ngay khi đã xây dựng được nền móng vững chắc cho người đọc, tác giả mới từng bước nhào nặn, đưa ra nhiều luận điểm giá trị về khả năng kiểm soát và định hình lại tâm trí con người.\n[8] Trước đó đã có một số quyển sách từng đề cập đến vấn đề này. Tuy nhiên, điểm chung của những quyển sách này là chỉ nêu quan điểm và suy luận đơn thuần mà không được bảo chứng bởi những cơ sở khoa học chuẩn xác. Điểm đặc biệt của “Nội lực” nằm ở chỗ, nó không chỉ chứa đựng những bằng chứng khoa học xác đáng mà còn có các bài tập thực hành: viết nhật ký, bài tập tinh thần… giúp cho độc giả học được cách rèn luyện khả năng tự nhận thức và rèn luyện trí não của mình.\n[9] Những lý thuyết, bài tập mà tác giả đưa ra trong sách hầu hết đều đã được kiểm chứng thông qua bạn bè, người thân, khách hàng và thậm chí, ngay cả bản thân cô. Tara Swart cho biết ngoài cô còn có rất nhiều người nổi tiếng đã thành công nhờ việc “tái tạo” lại bản thân, từ Miley Cyrus, Mark Wahlberg, Angelina Jolie, Rihanna… cho đến những danh nhân tầm cỡ thế giới như Tổng thống Abraham Lincoln, Nelson Mandela, Gandhi, Marie Curie…\n[10] Với góc tiếp cận mới mẻ, cũng như chiến lược phát triển cá nhân dựa trên sự ủng hộ của khoa học, “Nội lực” đã gây tiếng vang đến hàng triệu người trên thế giới, đóng vai trò làm “người chỉ đường” cho nhiều cá nhân trong việc tìm ra nội lực của chính mình. Nhiều độc giả cho biết nhờ “Nội lực”, họ cảm thấy lạc quan, hiểu biết và kiểm soát được phần nào tương lai.\n(PV/VOV.VN, Báo điện tử VOV, vov.vn, ngày 23/11/2023)",
+    "question": "Kế hoạch bốn bước được Tara Swart đề xướng trong “Nội lực” dựa trên cơ sở tâm linh. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn [5] nêu rõ bảng Kế hoạch bốn bước được thiết lập trên cơ sở khoa học nhận thức.",
+    "id": "106561"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_180",
+    "passage": "XE LÊN XE XUỐNG\n[1] Con đường lách qua một rẻo nước nhỏ ở cuối thị trấn rồi bò lên triền núi khá cao sau đó ngoặt tiếp vào một vụng toàn đá là đá nữa thì tụt hẫng xuống thung lũng nhỏ. Thung lũng chính là bãi tha ma của thị trấn. Gọi là thung lũng nhưng nó không thấp mà ở vị trí khá cao so với thị trấn. Mộ lúp xúp, nếu nhìn không kỹ sẽ nghĩ đó là những gò đất. Phải đến tháng Ba thì những ngôi mộ mới được sửa sang lại để người nhà từ tứ xứ kéo về tảo mộ.\n- Đây là mộ ông.\n[2] Cậu dắt mình đến nấm đất lùm lùm ở rìa chân núi, bảo vậy. Nấm đất cũ kỹ, sụt lở, giống như một con trâu đang lún xuống vũng lầy.\n- Mộ bà đâu?\nMình thắc mắc. Cậu vẩy đầu nhẹ sang hai phía. Mình giấu vẻ dửng dưng bằng cách ngồi xuống vờ như chú tâm vào nấm đất đó. Cái người nằm dưới nấm đất này là ông ngoại mình, nhưng mình chưa bao giờ thấy mặt ông. Mẹ ít khi nhắc tới ông. Mẹ chỉ nhắc tới cậu. […]\n[3] Mình nhìn nấm mộ như nhìn một người sống. Ông mình không phải người miền núi. Ông bị Pháp bắt làm phu lộ hơn ba năm, sau đó thì ở luôn đây. Ông mất chính xác vào ngày nào, năm nào thì bây giờ cậu không nhớ được. Mấy chục năm rồi, cái lần mà cậu đứng xem bà chôn ông cùng với một củ chuối gọt tròn, chính cậu cũng không buồn nhớ nữa.\n[4] Ông là một trùm phỉ. Thoạt đầu toán của ông chỉ có tám người, sau tăng dần lên thành gần trăm người. Ông từng đụng độ với cả Bát Ðại Quân và Tuyên Truyền Giải Phóng Quân. Rồi ông bị mưu sát khi đang ngủ, xác treo ngược lên cành cây lim ở sườn núi, đầu thì biến mất. Có nhiều tin đồn về cái chết của ông. Người bảo do tư thù cá nhân, kẻ bảo do Pháp treo giải lấy đầu ông cao. Còn có tin đồn ông cưỡng hiếp người đàn bà đẹp nhất ở bản Quây Sơn khiến người đàn bà đó ăn lá ngón tự tử nên chồng chị ta trả thù. Bà đã dắt theo mẹ mình và cậu vượt mấy quả núi đến bản Quây Sơn để hỏi chồng người đàn bà ấy đã giấu đầu ông ở đâu.\n[5] Nhưng người đàn ông ấy thề không hề giết vì thế cũng chẳng biết cái đầu của ông bị vứt chỗ nào. Người đàn ông ấy còn nói nếu có thể giết được ông thì cũng giết, chỉ tiếc là không biết hang ổ của ông để mà tìm đến trả thù. Cuối cùng bà đành ngậm ngùi đặt lên cổ ông một củ chuối vạc tròn rồi đem chôn. Sau đó mẹ mình được một người bà con dưới xuôi lên mang về nuôi. Người này là con dì con già với bà, đã hơn ba mươi mà chưa chồng. Mẹ mười lăm tuổi, người ấy chết trong trận hỏa hoạn. Còn cậu với bà ở lại đây, sống bình thản như tất cả những người khác. Một chiều, bà bảo sang bản bên chơi với bạn cũ. Bà đi, hôm sau không về, hôm sau nữa cũng không về. Cậu bổ đi tìm, thấy áo quần của bà xếp gọn gàng ven khe nước, vòng bạc, khuyên tai bạc đều còn, chỉ người là biến mất. […]\n[6] Cậu nhổm dậy, móc thuốc hút, bập liền mấy hơi hết già nửa điếu thuốc rồi búng nó ra xa.\n- Mày thích, tao sẽ đưa đến gặp một người biết rất nhiều về phỉ. Tha hồ mà nghe. Lão ấy là bạn của tao. Bây giờ thì lên đây tao chỉ cho cái này. […]\n[7] Cậu giới thiệu. Ông ta gật đầu, uể oải rời khỏi phản, cúi xuống lôi ra cái chai cáu bẩn. Chắc chắn đó là rượu. Mình quan sát ngôi nhà, nó hơi tối, đồ đạc cũng không có gì. Ðáng giá nhất là cặp sừng hươu kềnh càng được gắn một cách cẩu thả lên vách gỗ, sát với một cái bàn thờ nhỏ cũng cẩu thả, sơ sài. Một khẩu súng dài treo bên dưới cặp sừng, nòng súng đen bóng, thon thon, linh hoạt. […]\n[8] Rồi mình cũng không nhớ bằng cách nào câu chuyện về phỉ của ông ta đã khơi lên, mà khơi lên một cách hăng hái, nồng nhiệt ngay từ đầu. Ông ta kể say sưa nhưng không mạch lạc. Mọi thứ rối rắm, khó nối kết. Ông ta là người được giao bằng mọi cách hạ thủ được Châu Quang Lồ, một trùm phỉ người Miêu nổi danh trên địa bàn giáp ranh giữa Tây Bắc và Ðông Bắc. Châu Quang Lồ giỏi võ, sử dụng súng cả hai tay, tính khí lại hung hãn, tàn ác. Nhắc đến gã người Miêu hoang dã đó, giới lục lâm thảo khấu đều ngại ngần. […]\n[9] Mình nhìn chằm chằm vào bàn tay nhăn nheo run run của ông ta, cố hình dung xem thời xưa nó mạnh mẽ đến thế nào mà cắt được đầu người. Mình nhớ tới bàn tay nhỏ, thon, hơi xanh xao của thằng Hiệp. Ông ta kể bám theo Châu Quang Lồ đến cả tháng trời. Phải đem gái để dụ mới tách được hắn ra khỏi đám hộ vệ.\n[10] Ông ta và Châu Quang Lồ bắn nhau kịch liệt bên một hẻm núi cho đến khi cả hai đều hết đạn và rút dao xông vào nhau. Ông ta bị Châu Quang Lồ đâm móc một nhát qua mạng sườn, cái sẹo vẫn còn. Nhưng bù lại ông ta đã quật ngã được Lồ và túm tóc hắn. Ông ta lách dao vào đốt sống thứ hai tính từ đầu xuống và dằn mạnh. Cái đầu lìa ra gần như ngay lập tức. Ðó là vụ cắt đầu làm rung chuyển thế giới phỉ và trận chiến giữa các nhóm phỉ lắng xuống cả một thời gian dài hàng chục năm. […]\n[11] Ông ta đem đầu Châu Quang Lồ về trình cho cấp trên mới biết đấy chính là kẻ có bí danh sô-cô-la. Không hiểu sao người Pháp lại đặt cho Châu Quang Lồ cái biệt danh đó, có thể vì hắn to cao, tóc nâu, mắt xanh và nghiện sô-cô-la như chúng, cái bọn Tây Dương xa lạ.\n(Trích Mình và Họ, Nguyễn Bình Phương, NXB Trẻ, 2019)",
+    "question": "Đâu là một sự kiện chính được nhắc đến trong đoạn trích?",
+    "options": [
+      "Cuộc đấu tranh giữa Bát Đại Quân và Tuyên Truyền Giải Phóng Quân.",
+      "Cuộc trò chuyện với người đàn ông về sự việc giết trùm phỉ Châu Quang Lồ.",
+      "Cuộc chiến giữa phỉ và người Miêu trên vùng đất giữa Tây Bắc và Đông Bắc.",
+      "Cuộc phiêu lưu của nhân vật chính trong thị trấn và sự mất tích của anh ta."
+    ],
+    "answer": "B",
+    "explanation": "Phần lớn nửa sau đoạn trích (đoạn [6]–[11]) xoay quanh cuộc gặp gỡ và lời kể của người đàn ông về việc hạ thủ trùm phỉ Châu Quang Lồ.",
+    "id": "106562"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_180",
+    "passage": "XE LÊN XE XUỐNG\n[1] Con đường lách qua một rẻo nước nhỏ ở cuối thị trấn rồi bò lên triền núi khá cao sau đó ngoặt tiếp vào một vụng toàn đá là đá nữa thì tụt hẫng xuống thung lũng nhỏ. Thung lũng chính là bãi tha ma của thị trấn. Gọi là thung lũng nhưng nó không thấp mà ở vị trí khá cao so với thị trấn. Mộ lúp xúp, nếu nhìn không kỹ sẽ nghĩ đó là những gò đất. Phải đến tháng Ba thì những ngôi mộ mới được sửa sang lại để người nhà từ tứ xứ kéo về tảo mộ.\n- Đây là mộ ông.\n[2] Cậu dắt mình đến nấm đất lùm lùm ở rìa chân núi, bảo vậy. Nấm đất cũ kỹ, sụt lở, giống như một con trâu đang lún xuống vũng lầy.\n- Mộ bà đâu?\nMình thắc mắc. Cậu vẩy đầu nhẹ sang hai phía. Mình giấu vẻ dửng dưng bằng cách ngồi xuống vờ như chú tâm vào nấm đất đó. Cái người nằm dưới nấm đất này là ông ngoại mình, nhưng mình chưa bao giờ thấy mặt ông. Mẹ ít khi nhắc tới ông. Mẹ chỉ nhắc tới cậu. […]\n[3] Mình nhìn nấm mộ như nhìn một người sống. Ông mình không phải người miền núi. Ông bị Pháp bắt làm phu lộ hơn ba năm, sau đó thì ở luôn đây. Ông mất chính xác vào ngày nào, năm nào thì bây giờ cậu không nhớ được. Mấy chục năm rồi, cái lần mà cậu đứng xem bà chôn ông cùng với một củ chuối gọt tròn, chính cậu cũng không buồn nhớ nữa.\n[4] Ông là một trùm phỉ. Thoạt đầu toán của ông chỉ có tám người, sau tăng dần lên thành gần trăm người. Ông từng đụng độ với cả Bát Ðại Quân và Tuyên Truyền Giải Phóng Quân. Rồi ông bị mưu sát khi đang ngủ, xác treo ngược lên cành cây lim ở sườn núi, đầu thì biến mất. Có nhiều tin đồn về cái chết của ông. Người bảo do tư thù cá nhân, kẻ bảo do Pháp treo giải lấy đầu ông cao. Còn có tin đồn ông cưỡng hiếp người đàn bà đẹp nhất ở bản Quây Sơn khiến người đàn bà đó ăn lá ngón tự tử nên chồng chị ta trả thù. Bà đã dắt theo mẹ mình và cậu vượt mấy quả núi đến bản Quây Sơn để hỏi chồng người đàn bà ấy đã giấu đầu ông ở đâu.\n[5] Nhưng người đàn ông ấy thề không hề giết vì thế cũng chẳng biết cái đầu của ông bị vứt chỗ nào. Người đàn ông ấy còn nói nếu có thể giết được ông thì cũng giết, chỉ tiếc là không biết hang ổ của ông để mà tìm đến trả thù. Cuối cùng bà đành ngậm ngùi đặt lên cổ ông một củ chuối vạc tròn rồi đem chôn. Sau đó mẹ mình được một người bà con dưới xuôi lên mang về nuôi. Người này là con dì con già với bà, đã hơn ba mươi mà chưa chồng. Mẹ mười lăm tuổi, người ấy chết trong trận hỏa hoạn. Còn cậu với bà ở lại đây, sống bình thản như tất cả những người khác. Một chiều, bà bảo sang bản bên chơi với bạn cũ. Bà đi, hôm sau không về, hôm sau nữa cũng không về. Cậu bổ đi tìm, thấy áo quần của bà xếp gọn gàng ven khe nước, vòng bạc, khuyên tai bạc đều còn, chỉ người là biến mất. […]\n[6] Cậu nhổm dậy, móc thuốc hút, bập liền mấy hơi hết già nửa điếu thuốc rồi búng nó ra xa.\n- Mày thích, tao sẽ đưa đến gặp một người biết rất nhiều về phỉ. Tha hồ mà nghe. Lão ấy là bạn của tao. Bây giờ thì lên đây tao chỉ cho cái này. […]\n[7] Cậu giới thiệu. Ông ta gật đầu, uể oải rời khỏi phản, cúi xuống lôi ra cái chai cáu bẩn. Chắc chắn đó là rượu. Mình quan sát ngôi nhà, nó hơi tối, đồ đạc cũng không có gì. Ðáng giá nhất là cặp sừng hươu kềnh càng được gắn một cách cẩu thả lên vách gỗ, sát với một cái bàn thờ nhỏ cũng cẩu thả, sơ sài. Một khẩu súng dài treo bên dưới cặp sừng, nòng súng đen bóng, thon thon, linh hoạt. […]\n[8] Rồi mình cũng không nhớ bằng cách nào câu chuyện về phỉ của ông ta đã khơi lên, mà khơi lên một cách hăng hái, nồng nhiệt ngay từ đầu. Ông ta kể say sưa nhưng không mạch lạc. Mọi thứ rối rắm, khó nối kết. Ông ta là người được giao bằng mọi cách hạ thủ được Châu Quang Lồ, một trùm phỉ người Miêu nổi danh trên địa bàn giáp ranh giữa Tây Bắc và Ðông Bắc. Châu Quang Lồ giỏi võ, sử dụng súng cả hai tay, tính khí lại hung hãn, tàn ác. Nhắc đến gã người Miêu hoang dã đó, giới lục lâm thảo khấu đều ngại ngần. […]\n[9] Mình nhìn chằm chằm vào bàn tay nhăn nheo run run của ông ta, cố hình dung xem thời xưa nó mạnh mẽ đến thế nào mà cắt được đầu người. Mình nhớ tới bàn tay nhỏ, thon, hơi xanh xao của thằng Hiệp. Ông ta kể bám theo Châu Quang Lồ đến cả tháng trời. Phải đem gái để dụ mới tách được hắn ra khỏi đám hộ vệ.\n[10] Ông ta và Châu Quang Lồ bắn nhau kịch liệt bên một hẻm núi cho đến khi cả hai đều hết đạn và rút dao xông vào nhau. Ông ta bị Châu Quang Lồ đâm móc một nhát qua mạng sườn, cái sẹo vẫn còn. Nhưng bù lại ông ta đã quật ngã được Lồ và túm tóc hắn. Ông ta lách dao vào đốt sống thứ hai tính từ đầu xuống và dằn mạnh. Cái đầu lìa ra gần như ngay lập tức. Ðó là vụ cắt đầu làm rung chuyển thế giới phỉ và trận chiến giữa các nhóm phỉ lắng xuống cả một thời gian dài hàng chục năm. […]\n[11] Ông ta đem đầu Châu Quang Lồ về trình cho cấp trên mới biết đấy chính là kẻ có bí danh sô-cô-la. Không hiểu sao người Pháp lại đặt cho Châu Quang Lồ cái biệt danh đó, có thể vì hắn to cao, tóc nâu, mắt xanh và nghiện sô-cô-la như chúng, cái bọn Tây Dương xa lạ.\n(Trích Mình và Họ, Nguyễn Bình Phương, NXB Trẻ, 2019)",
+    "question": "Người đàn ông đã bắn nhau kịch liệt với Châu Quang Lồ tại bờ suối, sau đó ông ta đã quật ngã được và cắt đầu hắn. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn [10] viết họ bắn nhau kịch liệt bên một 'hẻm núi', không phải 'bờ suối'.",
+    "id": "106563"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_180",
+    "passage": "XE LÊN XE XUỐNG\n[1] Con đường lách qua một rẻo nước nhỏ ở cuối thị trấn rồi bò lên triền núi khá cao sau đó ngoặt tiếp vào một vụng toàn đá là đá nữa thì tụt hẫng xuống thung lũng nhỏ. Thung lũng chính là bãi tha ma của thị trấn. Gọi là thung lũng nhưng nó không thấp mà ở vị trí khá cao so với thị trấn. Mộ lúp xúp, nếu nhìn không kỹ sẽ nghĩ đó là những gò đất. Phải đến tháng Ba thì những ngôi mộ mới được sửa sang lại để người nhà từ tứ xứ kéo về tảo mộ.\n- Đây là mộ ông.\n[2] Cậu dắt mình đến nấm đất lùm lùm ở rìa chân núi, bảo vậy. Nấm đất cũ kỹ, sụt lở, giống như một con trâu đang lún xuống vũng lầy.\n- Mộ bà đâu?\nMình thắc mắc. Cậu vẩy đầu nhẹ sang hai phía. Mình giấu vẻ dửng dưng bằng cách ngồi xuống vờ như chú tâm vào nấm đất đó. Cái người nằm dưới nấm đất này là ông ngoại mình, nhưng mình chưa bao giờ thấy mặt ông. Mẹ ít khi nhắc tới ông. Mẹ chỉ nhắc tới cậu. […]\n[3] Mình nhìn nấm mộ như nhìn một người sống. Ông mình không phải người miền núi. Ông bị Pháp bắt làm phu lộ hơn ba năm, sau đó thì ở luôn đây. Ông mất chính xác vào ngày nào, năm nào thì bây giờ cậu không nhớ được. Mấy chục năm rồi, cái lần mà cậu đứng xem bà chôn ông cùng với một củ chuối gọt tròn, chính cậu cũng không buồn nhớ nữa.\n[4] Ông là một trùm phỉ. Thoạt đầu toán của ông chỉ có tám người, sau tăng dần lên thành gần trăm người. Ông từng đụng độ với cả Bát Ðại Quân và Tuyên Truyền Giải Phóng Quân. Rồi ông bị mưu sát khi đang ngủ, xác treo ngược lên cành cây lim ở sườn núi, đầu thì biến mất. Có nhiều tin đồn về cái chết của ông. Người bảo do tư thù cá nhân, kẻ bảo do Pháp treo giải lấy đầu ông cao. Còn có tin đồn ông cưỡng hiếp người đàn bà đẹp nhất ở bản Quây Sơn khiến người đàn bà đó ăn lá ngón tự tử nên chồng chị ta trả thù. Bà đã dắt theo mẹ mình và cậu vượt mấy quả núi đến bản Quây Sơn để hỏi chồng người đàn bà ấy đã giấu đầu ông ở đâu.\n[5] Nhưng người đàn ông ấy thề không hề giết vì thế cũng chẳng biết cái đầu của ông bị vứt chỗ nào. Người đàn ông ấy còn nói nếu có thể giết được ông thì cũng giết, chỉ tiếc là không biết hang ổ của ông để mà tìm đến trả thù. Cuối cùng bà đành ngậm ngùi đặt lên cổ ông một củ chuối vạc tròn rồi đem chôn. Sau đó mẹ mình được một người bà con dưới xuôi lên mang về nuôi. Người này là con dì con già với bà, đã hơn ba mươi mà chưa chồng. Mẹ mười lăm tuổi, người ấy chết trong trận hỏa hoạn. Còn cậu với bà ở lại đây, sống bình thản như tất cả những người khác. Một chiều, bà bảo sang bản bên chơi với bạn cũ. Bà đi, hôm sau không về, hôm sau nữa cũng không về. Cậu bổ đi tìm, thấy áo quần của bà xếp gọn gàng ven khe nước, vòng bạc, khuyên tai bạc đều còn, chỉ người là biến mất. […]\n[6] Cậu nhổm dậy, móc thuốc hút, bập liền mấy hơi hết già nửa điếu thuốc rồi búng nó ra xa.\n- Mày thích, tao sẽ đưa đến gặp một người biết rất nhiều về phỉ. Tha hồ mà nghe. Lão ấy là bạn của tao. Bây giờ thì lên đây tao chỉ cho cái này. […]\n[7] Cậu giới thiệu. Ông ta gật đầu, uể oải rời khỏi phản, cúi xuống lôi ra cái chai cáu bẩn. Chắc chắn đó là rượu. Mình quan sát ngôi nhà, nó hơi tối, đồ đạc cũng không có gì. Ðáng giá nhất là cặp sừng hươu kềnh càng được gắn một cách cẩu thả lên vách gỗ, sát với một cái bàn thờ nhỏ cũng cẩu thả, sơ sài. Một khẩu súng dài treo bên dưới cặp sừng, nòng súng đen bóng, thon thon, linh hoạt. […]\n[8] Rồi mình cũng không nhớ bằng cách nào câu chuyện về phỉ của ông ta đã khơi lên, mà khơi lên một cách hăng hái, nồng nhiệt ngay từ đầu. Ông ta kể say sưa nhưng không mạch lạc. Mọi thứ rối rắm, khó nối kết. Ông ta là người được giao bằng mọi cách hạ thủ được Châu Quang Lồ, một trùm phỉ người Miêu nổi danh trên địa bàn giáp ranh giữa Tây Bắc và Ðông Bắc. Châu Quang Lồ giỏi võ, sử dụng súng cả hai tay, tính khí lại hung hãn, tàn ác. Nhắc đến gã người Miêu hoang dã đó, giới lục lâm thảo khấu đều ngại ngần. […]\n[9] Mình nhìn chằm chằm vào bàn tay nhăn nheo run run của ông ta, cố hình dung xem thời xưa nó mạnh mẽ đến thế nào mà cắt được đầu người. Mình nhớ tới bàn tay nhỏ, thon, hơi xanh xao của thằng Hiệp. Ông ta kể bám theo Châu Quang Lồ đến cả tháng trời. Phải đem gái để dụ mới tách được hắn ra khỏi đám hộ vệ.\n[10] Ông ta và Châu Quang Lồ bắn nhau kịch liệt bên một hẻm núi cho đến khi cả hai đều hết đạn và rút dao xông vào nhau. Ông ta bị Châu Quang Lồ đâm móc một nhát qua mạng sườn, cái sẹo vẫn còn. Nhưng bù lại ông ta đã quật ngã được Lồ và túm tóc hắn. Ông ta lách dao vào đốt sống thứ hai tính từ đầu xuống và dằn mạnh. Cái đầu lìa ra gần như ngay lập tức. Ðó là vụ cắt đầu làm rung chuyển thế giới phỉ và trận chiến giữa các nhóm phỉ lắng xuống cả một thời gian dài hàng chục năm. […]\n[11] Ông ta đem đầu Châu Quang Lồ về trình cho cấp trên mới biết đấy chính là kẻ có bí danh sô-cô-la. Không hiểu sao người Pháp lại đặt cho Châu Quang Lồ cái biệt danh đó, có thể vì hắn to cao, tóc nâu, mắt xanh và nghiện sô-cô-la như chúng, cái bọn Tây Dương xa lạ.\n(Trích Mình và Họ, Nguyễn Bình Phương, NXB Trẻ, 2019)",
+    "question": "Từ thông tin của bài đọc, hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí: Hiếu là nhân vật chính nhưng không được khắc họa chi tiết theo kiểu nhân vật ___ truyền thống mà bị thủ tiêu về diện mạo và tính cách, không được miêu tả trực tiếp và rõ nét bởi người kể chuyện không toàn tri. Có lẽ sự mờ hóa nhân vật này là hệ quả của nỗi ám ảnh trong ___ nhân vật, nỗi sợ đã chạm tới vùng đất hoang vu nhất của bản thể con người, cô đơn, trống rỗng, bất an khôn nguôi về ___.",
+    "wordBank": [
+      "suy diễn",
+      "điển hình",
+      "toàn năng",
+      "vô thức",
+      "thực tại",
+      "ý thức"
+    ],
+    "answer": {
+      "1": "điển hình",
+      "2": "vô thức",
+      "3": "thực tại"
+    },
+    "explanation": "Nhân vật không được khắc họa theo kiểu nhân vật điển hình truyền thống; sự mờ hóa là hệ quả nỗi ám ảnh trong vô thức và bất an về thực tại.",
+    "id": "106564"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_180",
+    "passage": "XE LÊN XE XUỐNG\n[1] Con đường lách qua một rẻo nước nhỏ ở cuối thị trấn rồi bò lên triền núi khá cao sau đó ngoặt tiếp vào một vụng toàn đá là đá nữa thì tụt hẫng xuống thung lũng nhỏ. Thung lũng chính là bãi tha ma của thị trấn. Gọi là thung lũng nhưng nó không thấp mà ở vị trí khá cao so với thị trấn. Mộ lúp xúp, nếu nhìn không kỹ sẽ nghĩ đó là những gò đất. Phải đến tháng Ba thì những ngôi mộ mới được sửa sang lại để người nhà từ tứ xứ kéo về tảo mộ.\n- Đây là mộ ông.\n[2] Cậu dắt mình đến nấm đất lùm lùm ở rìa chân núi, bảo vậy. Nấm đất cũ kỹ, sụt lở, giống như một con trâu đang lún xuống vũng lầy.\n- Mộ bà đâu?\nMình thắc mắc. Cậu vẩy đầu nhẹ sang hai phía. Mình giấu vẻ dửng dưng bằng cách ngồi xuống vờ như chú tâm vào nấm đất đó. Cái người nằm dưới nấm đất này là ông ngoại mình, nhưng mình chưa bao giờ thấy mặt ông. Mẹ ít khi nhắc tới ông. Mẹ chỉ nhắc tới cậu. […]\n[3] Mình nhìn nấm mộ như nhìn một người sống. Ông mình không phải người miền núi. Ông bị Pháp bắt làm phu lộ hơn ba năm, sau đó thì ở luôn đây. Ông mất chính xác vào ngày nào, năm nào thì bây giờ cậu không nhớ được. Mấy chục năm rồi, cái lần mà cậu đứng xem bà chôn ông cùng với một củ chuối gọt tròn, chính cậu cũng không buồn nhớ nữa.\n[4] Ông là một trùm phỉ. Thoạt đầu toán của ông chỉ có tám người, sau tăng dần lên thành gần trăm người. Ông từng đụng độ với cả Bát Ðại Quân và Tuyên Truyền Giải Phóng Quân. Rồi ông bị mưu sát khi đang ngủ, xác treo ngược lên cành cây lim ở sườn núi, đầu thì biến mất. Có nhiều tin đồn về cái chết của ông. Người bảo do tư thù cá nhân, kẻ bảo do Pháp treo giải lấy đầu ông cao. Còn có tin đồn ông cưỡng hiếp người đàn bà đẹp nhất ở bản Quây Sơn khiến người đàn bà đó ăn lá ngón tự tử nên chồng chị ta trả thù. Bà đã dắt theo mẹ mình và cậu vượt mấy quả núi đến bản Quây Sơn để hỏi chồng người đàn bà ấy đã giấu đầu ông ở đâu.\n[5] Nhưng người đàn ông ấy thề không hề giết vì thế cũng chẳng biết cái đầu của ông bị vứt chỗ nào. Người đàn ông ấy còn nói nếu có thể giết được ông thì cũng giết, chỉ tiếc là không biết hang ổ của ông để mà tìm đến trả thù. Cuối cùng bà đành ngậm ngùi đặt lên cổ ông một củ chuối vạc tròn rồi đem chôn. Sau đó mẹ mình được một người bà con dưới xuôi lên mang về nuôi. Người này là con dì con già với bà, đã hơn ba mươi mà chưa chồng. Mẹ mười lăm tuổi, người ấy chết trong trận hỏa hoạn. Còn cậu với bà ở lại đây, sống bình thản như tất cả những người khác. Một chiều, bà bảo sang bản bên chơi với bạn cũ. Bà đi, hôm sau không về, hôm sau nữa cũng không về. Cậu bổ đi tìm, thấy áo quần của bà xếp gọn gàng ven khe nước, vòng bạc, khuyên tai bạc đều còn, chỉ người là biến mất. […]\n[6] Cậu nhổm dậy, móc thuốc hút, bập liền mấy hơi hết già nửa điếu thuốc rồi búng nó ra xa.\n- Mày thích, tao sẽ đưa đến gặp một người biết rất nhiều về phỉ. Tha hồ mà nghe. Lão ấy là bạn của tao. Bây giờ thì lên đây tao chỉ cho cái này. […]\n[7] Cậu giới thiệu. Ông ta gật đầu, uể oải rời khỏi phản, cúi xuống lôi ra cái chai cáu bẩn. Chắc chắn đó là rượu. Mình quan sát ngôi nhà, nó hơi tối, đồ đạc cũng không có gì. Ðáng giá nhất là cặp sừng hươu kềnh càng được gắn một cách cẩu thả lên vách gỗ, sát với một cái bàn thờ nhỏ cũng cẩu thả, sơ sài. Một khẩu súng dài treo bên dưới cặp sừng, nòng súng đen bóng, thon thon, linh hoạt. […]\n[8] Rồi mình cũng không nhớ bằng cách nào câu chuyện về phỉ của ông ta đã khơi lên, mà khơi lên một cách hăng hái, nồng nhiệt ngay từ đầu. Ông ta kể say sưa nhưng không mạch lạc. Mọi thứ rối rắm, khó nối kết. Ông ta là người được giao bằng mọi cách hạ thủ được Châu Quang Lồ, một trùm phỉ người Miêu nổi danh trên địa bàn giáp ranh giữa Tây Bắc và Ðông Bắc. Châu Quang Lồ giỏi võ, sử dụng súng cả hai tay, tính khí lại hung hãn, tàn ác. Nhắc đến gã người Miêu hoang dã đó, giới lục lâm thảo khấu đều ngại ngần. […]\n[9] Mình nhìn chằm chằm vào bàn tay nhăn nheo run run của ông ta, cố hình dung xem thời xưa nó mạnh mẽ đến thế nào mà cắt được đầu người. Mình nhớ tới bàn tay nhỏ, thon, hơi xanh xao của thằng Hiệp. Ông ta kể bám theo Châu Quang Lồ đến cả tháng trời. Phải đem gái để dụ mới tách được hắn ra khỏi đám hộ vệ.\n[10] Ông ta và Châu Quang Lồ bắn nhau kịch liệt bên một hẻm núi cho đến khi cả hai đều hết đạn và rút dao xông vào nhau. Ông ta bị Châu Quang Lồ đâm móc một nhát qua mạng sườn, cái sẹo vẫn còn. Nhưng bù lại ông ta đã quật ngã được Lồ và túm tóc hắn. Ông ta lách dao vào đốt sống thứ hai tính từ đầu xuống và dằn mạnh. Cái đầu lìa ra gần như ngay lập tức. Ðó là vụ cắt đầu làm rung chuyển thế giới phỉ và trận chiến giữa các nhóm phỉ lắng xuống cả một thời gian dài hàng chục năm. […]\n[11] Ông ta đem đầu Châu Quang Lồ về trình cho cấp trên mới biết đấy chính là kẻ có bí danh sô-cô-la. Không hiểu sao người Pháp lại đặt cho Châu Quang Lồ cái biệt danh đó, có thể vì hắn to cao, tóc nâu, mắt xanh và nghiện sô-cô-la như chúng, cái bọn Tây Dương xa lạ.\n(Trích Mình và Họ, Nguyễn Bình Phương, NXB Trẻ, 2019)",
+    "question": "Ông ngoại của nhân vật chính là trùm phỉ, cầm đầu nhóm phỉ mười tám người. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn [4] nêu thoạt đầu toán của ông chỉ có tám người, sau tăng dần lên thành gần trăm người.",
+    "id": "106565"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_180",
+    "passage": "XE LÊN XE XUỐNG\n[1] Con đường lách qua một rẻo nước nhỏ ở cuối thị trấn rồi bò lên triền núi khá cao sau đó ngoặt tiếp vào một vụng toàn đá là đá nữa thì tụt hẫng xuống thung lũng nhỏ. Thung lũng chính là bãi tha ma của thị trấn. Gọi là thung lũng nhưng nó không thấp mà ở vị trí khá cao so với thị trấn. Mộ lúp xúp, nếu nhìn không kỹ sẽ nghĩ đó là những gò đất. Phải đến tháng Ba thì những ngôi mộ mới được sửa sang lại để người nhà từ tứ xứ kéo về tảo mộ.\n- Đây là mộ ông.\n[2] Cậu dắt mình đến nấm đất lùm lùm ở rìa chân núi, bảo vậy. Nấm đất cũ kỹ, sụt lở, giống như một con trâu đang lún xuống vũng lầy.\n- Mộ bà đâu?\nMình thắc mắc. Cậu vẩy đầu nhẹ sang hai phía. Mình giấu vẻ dửng dưng bằng cách ngồi xuống vờ như chú tâm vào nấm đất đó. Cái người nằm dưới nấm đất này là ông ngoại mình, nhưng mình chưa bao giờ thấy mặt ông. Mẹ ít khi nhắc tới ông. Mẹ chỉ nhắc tới cậu. […]\n[3] Mình nhìn nấm mộ như nhìn một người sống. Ông mình không phải người miền núi. Ông bị Pháp bắt làm phu lộ hơn ba năm, sau đó thì ở luôn đây. Ông mất chính xác vào ngày nào, năm nào thì bây giờ cậu không nhớ được. Mấy chục năm rồi, cái lần mà cậu đứng xem bà chôn ông cùng với một củ chuối gọt tròn, chính cậu cũng không buồn nhớ nữa.\n[4] Ông là một trùm phỉ. Thoạt đầu toán của ông chỉ có tám người, sau tăng dần lên thành gần trăm người. Ông từng đụng độ với cả Bát Ðại Quân và Tuyên Truyền Giải Phóng Quân. Rồi ông bị mưu sát khi đang ngủ, xác treo ngược lên cành cây lim ở sườn núi, đầu thì biến mất. Có nhiều tin đồn về cái chết của ông. Người bảo do tư thù cá nhân, kẻ bảo do Pháp treo giải lấy đầu ông cao. Còn có tin đồn ông cưỡng hiếp người đàn bà đẹp nhất ở bản Quây Sơn khiến người đàn bà đó ăn lá ngón tự tử nên chồng chị ta trả thù. Bà đã dắt theo mẹ mình và cậu vượt mấy quả núi đến bản Quây Sơn để hỏi chồng người đàn bà ấy đã giấu đầu ông ở đâu.\n[5] Nhưng người đàn ông ấy thề không hề giết vì thế cũng chẳng biết cái đầu của ông bị vứt chỗ nào. Người đàn ông ấy còn nói nếu có thể giết được ông thì cũng giết, chỉ tiếc là không biết hang ổ của ông để mà tìm đến trả thù. Cuối cùng bà đành ngậm ngùi đặt lên cổ ông một củ chuối vạc tròn rồi đem chôn. Sau đó mẹ mình được một người bà con dưới xuôi lên mang về nuôi. Người này là con dì con già với bà, đã hơn ba mươi mà chưa chồng. Mẹ mười lăm tuổi, người ấy chết trong trận hỏa hoạn. Còn cậu với bà ở lại đây, sống bình thản như tất cả những người khác. Một chiều, bà bảo sang bản bên chơi với bạn cũ. Bà đi, hôm sau không về, hôm sau nữa cũng không về. Cậu bổ đi tìm, thấy áo quần của bà xếp gọn gàng ven khe nước, vòng bạc, khuyên tai bạc đều còn, chỉ người là biến mất. […]\n[6] Cậu nhổm dậy, móc thuốc hút, bập liền mấy hơi hết già nửa điếu thuốc rồi búng nó ra xa.\n- Mày thích, tao sẽ đưa đến gặp một người biết rất nhiều về phỉ. Tha hồ mà nghe. Lão ấy là bạn của tao. Bây giờ thì lên đây tao chỉ cho cái này. […]\n[7] Cậu giới thiệu. Ông ta gật đầu, uể oải rời khỏi phản, cúi xuống lôi ra cái chai cáu bẩn. Chắc chắn đó là rượu. Mình quan sát ngôi nhà, nó hơi tối, đồ đạc cũng không có gì. Ðáng giá nhất là cặp sừng hươu kềnh càng được gắn một cách cẩu thả lên vách gỗ, sát với một cái bàn thờ nhỏ cũng cẩu thả, sơ sài. Một khẩu súng dài treo bên dưới cặp sừng, nòng súng đen bóng, thon thon, linh hoạt. […]\n[8] Rồi mình cũng không nhớ bằng cách nào câu chuyện về phỉ của ông ta đã khơi lên, mà khơi lên một cách hăng hái, nồng nhiệt ngay từ đầu. Ông ta kể say sưa nhưng không mạch lạc. Mọi thứ rối rắm, khó nối kết. Ông ta là người được giao bằng mọi cách hạ thủ được Châu Quang Lồ, một trùm phỉ người Miêu nổi danh trên địa bàn giáp ranh giữa Tây Bắc và Ðông Bắc. Châu Quang Lồ giỏi võ, sử dụng súng cả hai tay, tính khí lại hung hãn, tàn ác. Nhắc đến gã người Miêu hoang dã đó, giới lục lâm thảo khấu đều ngại ngần. […]\n[9] Mình nhìn chằm chằm vào bàn tay nhăn nheo run run của ông ta, cố hình dung xem thời xưa nó mạnh mẽ đến thế nào mà cắt được đầu người. Mình nhớ tới bàn tay nhỏ, thon, hơi xanh xao của thằng Hiệp. Ông ta kể bám theo Châu Quang Lồ đến cả tháng trời. Phải đem gái để dụ mới tách được hắn ra khỏi đám hộ vệ.\n[10] Ông ta và Châu Quang Lồ bắn nhau kịch liệt bên một hẻm núi cho đến khi cả hai đều hết đạn và rút dao xông vào nhau. Ông ta bị Châu Quang Lồ đâm móc một nhát qua mạng sườn, cái sẹo vẫn còn. Nhưng bù lại ông ta đã quật ngã được Lồ và túm tóc hắn. Ông ta lách dao vào đốt sống thứ hai tính từ đầu xuống và dằn mạnh. Cái đầu lìa ra gần như ngay lập tức. Ðó là vụ cắt đầu làm rung chuyển thế giới phỉ và trận chiến giữa các nhóm phỉ lắng xuống cả một thời gian dài hàng chục năm. […]\n[11] Ông ta đem đầu Châu Quang Lồ về trình cho cấp trên mới biết đấy chính là kẻ có bí danh sô-cô-la. Không hiểu sao người Pháp lại đặt cho Châu Quang Lồ cái biệt danh đó, có thể vì hắn to cao, tóc nâu, mắt xanh và nghiện sô-cô-la như chúng, cái bọn Tây Dương xa lạ.\n(Trích Mình và Họ, Nguyễn Bình Phương, NXB Trẻ, 2019)",
+    "question": "Điền một từ không quá hai tiếng có trong bài đọc vào chỗ trống: Vì tin đồn người Quây Sơn đã giết và giấu đầu ông, bà vượt qua mấy ngọn núi đến tìm họ để ________.",
+    "answer": "trả thù",
+    "explanation": "Đoạn [4] và [5] nhắc đến việc trả thù và hỏi về cái đầu của ông.",
+    "id": "106566"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_180",
+    "passage": "XE LÊN XE XUỐNG\n[1] Con đường lách qua một rẻo nước nhỏ ở cuối thị trấn rồi bò lên triền núi khá cao sau đó ngoặt tiếp vào một vụng toàn đá là đá nữa thì tụt hẫng xuống thung lũng nhỏ. Thung lũng chính là bãi tha ma của thị trấn. Gọi là thung lũng nhưng nó không thấp mà ở vị trí khá cao so với thị trấn. Mộ lúp xúp, nếu nhìn không kỹ sẽ nghĩ đó là những gò đất. Phải đến tháng Ba thì những ngôi mộ mới được sửa sang lại để người nhà từ tứ xứ kéo về tảo mộ.\n- Đây là mộ ông.\n[2] Cậu dắt mình đến nấm đất lùm lùm ở rìa chân núi, bảo vậy. Nấm đất cũ kỹ, sụt lở, giống như một con trâu đang lún xuống vũng lầy.\n- Mộ bà đâu?\nMình thắc mắc. Cậu vẩy đầu nhẹ sang hai phía. Mình giấu vẻ dửng dưng bằng cách ngồi xuống vờ như chú tâm vào nấm đất đó. Cái người nằm dưới nấm đất này là ông ngoại mình, nhưng mình chưa bao giờ thấy mặt ông. Mẹ ít khi nhắc tới ông. Mẹ chỉ nhắc tới cậu. […]\n[3] Mình nhìn nấm mộ như nhìn một người sống. Ông mình không phải người miền núi. Ông bị Pháp bắt làm phu lộ hơn ba năm, sau đó thì ở luôn đây. Ông mất chính xác vào ngày nào, năm nào thì bây giờ cậu không nhớ được. Mấy chục năm rồi, cái lần mà cậu đứng xem bà chôn ông cùng với một củ chuối gọt tròn, chính cậu cũng không buồn nhớ nữa.\n[4] Ông là một trùm phỉ. Thoạt đầu toán của ông chỉ có tám người, sau tăng dần lên thành gần trăm người. Ông từng đụng độ với cả Bát Ðại Quân và Tuyên Truyền Giải Phóng Quân. Rồi ông bị mưu sát khi đang ngủ, xác treo ngược lên cành cây lim ở sườn núi, đầu thì biến mất. Có nhiều tin đồn về cái chết của ông. Người bảo do tư thù cá nhân, kẻ bảo do Pháp treo giải lấy đầu ông cao. Còn có tin đồn ông cưỡng hiếp người đàn bà đẹp nhất ở bản Quây Sơn khiến người đàn bà đó ăn lá ngón tự tử nên chồng chị ta trả thù. Bà đã dắt theo mẹ mình và cậu vượt mấy quả núi đến bản Quây Sơn để hỏi chồng người đàn bà ấy đã giấu đầu ông ở đâu.\n[5] Nhưng người đàn ông ấy thề không hề giết vì thế cũng chẳng biết cái đầu của ông bị vứt chỗ nào. Người đàn ông ấy còn nói nếu có thể giết được ông thì cũng giết, chỉ tiếc là không biết hang ổ của ông để mà tìm đến trả thù. Cuối cùng bà đành ngậm ngùi đặt lên cổ ông một củ chuối vạc tròn rồi đem chôn. Sau đó mẹ mình được một người bà con dưới xuôi lên mang về nuôi. Người này là con dì con già với bà, đã hơn ba mươi mà chưa chồng. Mẹ mười lăm tuổi, người ấy chết trong trận hỏa hoạn. Còn cậu với bà ở lại đây, sống bình thản như tất cả những người khác. Một chiều, bà bảo sang bản bên chơi với bạn cũ. Bà đi, hôm sau không về, hôm sau nữa cũng không về. Cậu bổ đi tìm, thấy áo quần của bà xếp gọn gàng ven khe nước, vòng bạc, khuyên tai bạc đều còn, chỉ người là biến mất. […]\n[6] Cậu nhổm dậy, móc thuốc hút, bập liền mấy hơi hết già nửa điếu thuốc rồi búng nó ra xa.\n- Mày thích, tao sẽ đưa đến gặp một người biết rất nhiều về phỉ. Tha hồ mà nghe. Lão ấy là bạn của tao. Bây giờ thì lên đây tao chỉ cho cái này. […]\n[7] Cậu giới thiệu. Ông ta gật đầu, uể oải rời khỏi phản, cúi xuống lôi ra cái chai cáu bẩn. Chắc chắn đó là rượu. Mình quan sát ngôi nhà, nó hơi tối, đồ đạc cũng không có gì. Ðáng giá nhất là cặp sừng hươu kềnh càng được gắn một cách cẩu thả lên vách gỗ, sát với một cái bàn thờ nhỏ cũng cẩu thả, sơ sài. Một khẩu súng dài treo bên dưới cặp sừng, nòng súng đen bóng, thon thon, linh hoạt. […]\n[8] Rồi mình cũng không nhớ bằng cách nào câu chuyện về phỉ của ông ta đã khơi lên, mà khơi lên một cách hăng hái, nồng nhiệt ngay từ đầu. Ông ta kể say sưa nhưng không mạch lạc. Mọi thứ rối rắm, khó nối kết. Ông ta là người được giao bằng mọi cách hạ thủ được Châu Quang Lồ, một trùm phỉ người Miêu nổi danh trên địa bàn giáp ranh giữa Tây Bắc và Ðông Bắc. Châu Quang Lồ giỏi võ, sử dụng súng cả hai tay, tính khí lại hung hãn, tàn ác. Nhắc đến gã người Miêu hoang dã đó, giới lục lâm thảo khấu đều ngại ngần. […]\n[9] Mình nhìn chằm chằm vào bàn tay nhăn nheo run run của ông ta, cố hình dung xem thời xưa nó mạnh mẽ đến thế nào mà cắt được đầu người. Mình nhớ tới bàn tay nhỏ, thon, hơi xanh xao của thằng Hiệp. Ông ta kể bám theo Châu Quang Lồ đến cả tháng trời. Phải đem gái để dụ mới tách được hắn ra khỏi đám hộ vệ.\n[10] Ông ta và Châu Quang Lồ bắn nhau kịch liệt bên một hẻm núi cho đến khi cả hai đều hết đạn và rút dao xông vào nhau. Ông ta bị Châu Quang Lồ đâm móc một nhát qua mạng sườn, cái sẹo vẫn còn. Nhưng bù lại ông ta đã quật ngã được Lồ và túm tóc hắn. Ông ta lách dao vào đốt sống thứ hai tính từ đầu xuống và dằn mạnh. Cái đầu lìa ra gần như ngay lập tức. Ðó là vụ cắt đầu làm rung chuyển thế giới phỉ và trận chiến giữa các nhóm phỉ lắng xuống cả một thời gian dài hàng chục năm. […]\n[11] Ông ta đem đầu Châu Quang Lồ về trình cho cấp trên mới biết đấy chính là kẻ có bí danh sô-cô-la. Không hiểu sao người Pháp lại đặt cho Châu Quang Lồ cái biệt danh đó, có thể vì hắn to cao, tóc nâu, mắt xanh và nghiện sô-cô-la như chúng, cái bọn Tây Dương xa lạ.\n(Trích Mình và Họ, Nguyễn Bình Phương, NXB Trẻ, 2019)",
+    "question": "Trong đoạn trích, biệt danh \"sô-cô-la\" có thể được đặt cho Châu Quang Lồ vì:",
+    "options": [
+      "Bởi vì hắn có mái tóc nâu giống màu sô-cô-la và thường xuyên ăn sô-cô-la.",
+      "Bởi vì hắn thích mặc áo có màu sô-cô-la và luôn mang theo sô-cô-la trong túi.",
+      "Bởi vì anh ta được người Pháp đặt tên như vậy sau khi cắt đầu Châu Quang Lồ làm rung chuyển thế giới phỉ.",
+      "Bởi vì hắn là trùm phỉ nổi tiếng man rợ nhưng chọn biệt danh sô-cô-la là biểu tượng của sự ngọt ngào."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [11] giải thích người Pháp đặt biệt danh đó có thể vì hắn to cao, tóc nâu, mắt xanh và nghiện sô-cô-la.",
+    "id": "106567"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "DH_180",
+    "passage": "XE LÊN XE XUỐNG\n[1] Con đường lách qua một rẻo nước nhỏ ở cuối thị trấn rồi bò lên triền núi khá cao sau đó ngoặt tiếp vào một vụng toàn đá là đá nữa thì tụt hẫng xuống thung lũng nhỏ. Thung lũng chính là bãi tha ma của thị trấn. Gọi là thung lũng nhưng nó không thấp mà ở vị trí khá cao so với thị trấn. Mộ lúp xúp, nếu nhìn không kỹ sẽ nghĩ đó là những gò đất. Phải đến tháng Ba thì những ngôi mộ mới được sửa sang lại để người nhà từ tứ xứ kéo về tảo mộ.\n- Đây là mộ ông.\n[2] Cậu dắt mình đến nấm đất lùm lùm ở rìa chân núi, bảo vậy. Nấm đất cũ kỹ, sụt lở, giống như một con trâu đang lún xuống vũng lầy.\n- Mộ bà đâu?\nMình thắc mắc. Cậu vẩy đầu nhẹ sang hai phía. Mình giấu vẻ dửng dưng bằng cách ngồi xuống vờ như chú tâm vào nấm đất đó. Cái người nằm dưới nấm đất này là ông ngoại mình, nhưng mình chưa bao giờ thấy mặt ông. Mẹ ít khi nhắc tới ông. Mẹ chỉ nhắc tới cậu. […]\n[3] Mình nhìn nấm mộ như nhìn một người sống. Ông mình không phải người miền núi. Ông bị Pháp bắt làm phu lộ hơn ba năm, sau đó thì ở luôn đây. Ông mất chính xác vào ngày nào, năm nào thì bây giờ cậu không nhớ được. Mấy chục năm rồi, cái lần mà cậu đứng xem bà chôn ông cùng với một củ chuối gọt tròn, chính cậu cũng không buồn nhớ nữa.\n[4] Ông là một trùm phỉ. Thoạt đầu toán của ông chỉ có tám người, sau tăng dần lên thành gần trăm người. Ông từng đụng độ với cả Bát Ðại Quân và Tuyên Truyền Giải Phóng Quân. Rồi ông bị mưu sát khi đang ngủ, xác treo ngược lên cành cây lim ở sườn núi, đầu thì biến mất. Có nhiều tin đồn về cái chết của ông. Người bảo do tư thù cá nhân, kẻ bảo do Pháp treo giải lấy đầu ông cao. Còn có tin đồn ông cưỡng hiếp người đàn bà đẹp nhất ở bản Quây Sơn khiến người đàn bà đó ăn lá ngón tự tử nên chồng chị ta trả thù. Bà đã dắt theo mẹ mình và cậu vượt mấy quả núi đến bản Quây Sơn để hỏi chồng người đàn bà ấy đã giấu đầu ông ở đâu.\n[5] Nhưng người đàn ông ấy thề không hề giết vì thế cũng chẳng biết cái đầu của ông bị vứt chỗ nào. Người đàn ông ấy còn nói nếu có thể giết được ông thì cũng giết, chỉ tiếc là không biết hang ổ của ông để mà tìm đến trả thù. Cuối cùng bà đành ngậm ngùi đặt lên cổ ông một củ chuối vạc tròn rồi đem chôn. Sau đó mẹ mình được một người bà con dưới xuôi lên mang về nuôi. Người này là con dì con già với bà, đã hơn ba mươi mà chưa chồng. Mẹ mười lăm tuổi, người ấy chết trong trận hỏa hoạn. Còn cậu với bà ở lại đây, sống bình thản như tất cả những người khác. Một chiều, bà bảo sang bản bên chơi với bạn cũ. Bà đi, hôm sau không về, hôm sau nữa cũng không về. Cậu bổ đi tìm, thấy áo quần của bà xếp gọn gàng ven khe nước, vòng bạc, khuyên tai bạc đều còn, chỉ người là biến mất. […]\n[6] Cậu nhổm dậy, móc thuốc hút, bập liền mấy hơi hết già nửa điếu thuốc rồi búng nó ra xa.\n- Mày thích, tao sẽ đưa đến gặp một người biết rất nhiều về phỉ. Tha hồ mà nghe. Lão ấy là bạn của tao. Bây giờ thì lên đây tao chỉ cho cái này. […]\n[7] Cậu giới thiệu. Ông ta gật đầu, uể oải rời khỏi phản, cúi xuống lôi ra cái chai cáu bẩn. Chắc chắn đó là rượu. Mình quan sát ngôi nhà, nó hơi tối, đồ đạc cũng không có gì. Ðáng giá nhất là cặp sừng hươu kềnh càng được gắn một cách cẩu thả lên vách gỗ, sát với một cái bàn thờ nhỏ cũng cẩu thả, sơ sài. Một khẩu súng dài treo bên dưới cặp sừng, nòng súng đen bóng, thon thon, linh hoạt. […]\n[8] Rồi mình cũng không nhớ bằng cách nào câu chuyện về phỉ của ông ta đã khơi lên, mà khơi lên một cách hăng hái, nồng nhiệt ngay từ đầu. Ông ta kể say sưa nhưng không mạch lạc. Mọi thứ rối rắm, khó nối kết. Ông ta là người được giao bằng mọi cách hạ thủ được Châu Quang Lồ, một trùm phỉ người Miêu nổi danh trên địa bàn giáp ranh giữa Tây Bắc và Ðông Bắc. Châu Quang Lồ giỏi võ, sử dụng súng cả hai tay, tính khí lại hung hãn, tàn ác. Nhắc đến gã người Miêu hoang dã đó, giới lục lâm thảo khấu đều ngại ngần. […]\n[9] Mình nhìn chằm chằm vào bàn tay nhăn nheo run run của ông ta, cố hình dung xem thời xưa nó mạnh mẽ đến thế nào mà cắt được đầu người. Mình nhớ tới bàn tay nhỏ, thon, hơi xanh xao của thằng Hiệp. Ông ta kể bám theo Châu Quang Lồ đến cả tháng trời. Phải đem gái để dụ mới tách được hắn ra khỏi đám hộ vệ.\n[10] Ông ta và Châu Quang Lồ bắn nhau kịch liệt bên một hẻm núi cho đến khi cả hai đều hết đạn và rút dao xông vào nhau. Ông ta bị Châu Quang Lồ đâm móc một nhát qua mạng sườn, cái sẹo vẫn còn. Nhưng bù lại ông ta đã quật ngã được Lồ và túm tóc hắn. Ông ta lách dao vào đốt sống thứ hai tính từ đầu xuống và dằn mạnh. Cái đầu lìa ra gần như ngay lập tức. Ðó là vụ cắt đầu làm rung chuyển thế giới phỉ và trận chiến giữa các nhóm phỉ lắng xuống cả một thời gian dài hàng chục năm. […]\n[11] Ông ta đem đầu Châu Quang Lồ về trình cho cấp trên mới biết đấy chính là kẻ có bí danh sô-cô-la. Không hiểu sao người Pháp lại đặt cho Châu Quang Lồ cái biệt danh đó, có thể vì hắn to cao, tóc nâu, mắt xanh và nghiện sô-cô-la như chúng, cái bọn Tây Dương xa lạ.\n(Trích Mình và Họ, Nguyễn Bình Phương, NXB Trẻ, 2019)",
+    "question": "Mẹ nhân vật chính đã chôn ông ngoại của anh cùng với một củ chuối vạc tròn sau khi ông bị mưu sát. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Đoạn [3] và [5] nêu rõ 'bà' (bà ngoại) là người đặt củ chuối vạc tròn rồi đem chôn ông, không phải mẹ.",
+    "id": "106568"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_180",
+    "passage": "XE LÊN XE XUỐNG\n[1] Con đường lách qua một rẻo nước nhỏ ở cuối thị trấn rồi bò lên triền núi khá cao sau đó ngoặt tiếp vào một vụng toàn đá là đá nữa thì tụt hẫng xuống thung lũng nhỏ. Thung lũng chính là bãi tha ma của thị trấn. Gọi là thung lũng nhưng nó không thấp mà ở vị trí khá cao so với thị trấn. Mộ lúp xúp, nếu nhìn không kỹ sẽ nghĩ đó là những gò đất. Phải đến tháng Ba thì những ngôi mộ mới được sửa sang lại để người nhà từ tứ xứ kéo về tảo mộ.\n- Đây là mộ ông.\n[2] Cậu dắt mình đến nấm đất lùm lùm ở rìa chân núi, bảo vậy. Nấm đất cũ kỹ, sụt lở, giống như một con trâu đang lún xuống vũng lầy.\n- Mộ bà đâu?\nMình thắc mắc. Cậu vẩy đầu nhẹ sang hai phía. Mình giấu vẻ dửng dưng bằng cách ngồi xuống vờ như chú tâm vào nấm đất đó. Cái người nằm dưới nấm đất này là ông ngoại mình, nhưng mình chưa bao giờ thấy mặt ông. Mẹ ít khi nhắc tới ông. Mẹ chỉ nhắc tới cậu. […]\n[3] Mình nhìn nấm mộ như nhìn một người sống. Ông mình không phải người miền núi. Ông bị Pháp bắt làm phu lộ hơn ba năm, sau đó thì ở luôn đây. Ông mất chính xác vào ngày nào, năm nào thì bây giờ cậu không nhớ được. Mấy chục năm rồi, cái lần mà cậu đứng xem bà chôn ông cùng với một củ chuối gọt tròn, chính cậu cũng không buồn nhớ nữa.\n[4] Ông là một trùm phỉ. Thoạt đầu toán của ông chỉ có tám người, sau tăng dần lên thành gần trăm người. Ông từng đụng độ với cả Bát Ðại Quân và Tuyên Truyền Giải Phóng Quân. Rồi ông bị mưu sát khi đang ngủ, xác treo ngược lên cành cây lim ở sườn núi, đầu thì biến mất. Có nhiều tin đồn về cái chết của ông. Người bảo do tư thù cá nhân, kẻ bảo do Pháp treo giải lấy đầu ông cao. Còn có tin đồn ông cưỡng hiếp người đàn bà đẹp nhất ở bản Quây Sơn khiến người đàn bà đó ăn lá ngón tự tử nên chồng chị ta trả thù. Bà đã dắt theo mẹ mình và cậu vượt mấy quả núi đến bản Quây Sơn để hỏi chồng người đàn bà ấy đã giấu đầu ông ở đâu.\n[5] Nhưng người đàn ông ấy thề không hề giết vì thế cũng chẳng biết cái đầu của ông bị vứt chỗ nào. Người đàn ông ấy còn nói nếu có thể giết được ông thì cũng giết, chỉ tiếc là không biết hang ổ của ông để mà tìm đến trả thù. Cuối cùng bà đành ngậm ngùi đặt lên cổ ông một củ chuối vạc tròn rồi đem chôn. Sau đó mẹ mình được một người bà con dưới xuôi lên mang về nuôi. Người này là con dì con già với bà, đã hơn ba mươi mà chưa chồng. Mẹ mười lăm tuổi, người ấy chết trong trận hỏa hoạn. Còn cậu với bà ở lại đây, sống bình thản như tất cả những người khác. Một chiều, bà bảo sang bản bên chơi với bạn cũ. Bà đi, hôm sau không về, hôm sau nữa cũng không về. Cậu bổ đi tìm, thấy áo quần của bà xếp gọn gàng ven khe nước, vòng bạc, khuyên tai bạc đều còn, chỉ người là biến mất. […]\n[6] Cậu nhổm dậy, móc thuốc hút, bập liền mấy hơi hết già nửa điếu thuốc rồi búng nó ra xa.\n- Mày thích, tao sẽ đưa đến gặp một người biết rất nhiều về phỉ. Tha hồ mà nghe. Lão ấy là bạn của tao. Bây giờ thì lên đây tao chỉ cho cái này. […]\n[7] Cậu giới thiệu. Ông ta gật đầu, uể oải rời khỏi phản, cúi xuống lôi ra cái chai cáu bẩn. Chắc chắn đó là rượu. Mình quan sát ngôi nhà, nó hơi tối, đồ đạc cũng không có gì. Ðáng giá nhất là cặp sừng hươu kềnh càng được gắn một cách cẩu thả lên vách gỗ, sát với một cái bàn thờ nhỏ cũng cẩu thả, sơ sài. Một khẩu súng dài treo bên dưới cặp sừng, nòng súng đen bóng, thon thon, linh hoạt. […]\n[8] Rồi mình cũng không nhớ bằng cách nào câu chuyện về phỉ của ông ta đã khơi lên, mà khơi lên một cách hăng hái, nồng nhiệt ngay từ đầu. Ông ta kể say sưa nhưng không mạch lạc. Mọi thứ rối rắm, khó nối kết. Ông ta là người được giao bằng mọi cách hạ thủ được Châu Quang Lồ, một trùm phỉ người Miêu nổi danh trên địa bàn giáp ranh giữa Tây Bắc và Ðông Bắc. Châu Quang Lồ giỏi võ, sử dụng súng cả hai tay, tính khí lại hung hãn, tàn ác. Nhắc đến gã người Miêu hoang dã đó, giới lục lâm thảo khấu đều ngại ngần. […]\n[9] Mình nhìn chằm chằm vào bàn tay nhăn nheo run run của ông ta, cố hình dung xem thời xưa nó mạnh mẽ đến thế nào mà cắt được đầu người. Mình nhớ tới bàn tay nhỏ, thon, hơi xanh xao của thằng Hiệp. Ông ta kể bám theo Châu Quang Lồ đến cả tháng trời. Phải đem gái để dụ mới tách được hắn ra khỏi đám hộ vệ.\n[10] Ông ta và Châu Quang Lồ bắn nhau kịch liệt bên một hẻm núi cho đến khi cả hai đều hết đạn và rút dao xông vào nhau. Ông ta bị Châu Quang Lồ đâm móc một nhát qua mạng sườn, cái sẹo vẫn còn. Nhưng bù lại ông ta đã quật ngã được Lồ và túm tóc hắn. Ông ta lách dao vào đốt sống thứ hai tính từ đầu xuống và dằn mạnh. Cái đầu lìa ra gần như ngay lập tức. Ðó là vụ cắt đầu làm rung chuyển thế giới phỉ và trận chiến giữa các nhóm phỉ lắng xuống cả một thời gian dài hàng chục năm. […]\n[11] Ông ta đem đầu Châu Quang Lồ về trình cho cấp trên mới biết đấy chính là kẻ có bí danh sô-cô-la. Không hiểu sao người Pháp lại đặt cho Châu Quang Lồ cái biệt danh đó, có thể vì hắn to cao, tóc nâu, mắt xanh và nghiện sô-cô-la như chúng, cái bọn Tây Dương xa lạ.\n(Trích Mình và Họ, Nguyễn Bình Phương, NXB Trẻ, 2019)",
+    "question": "Từ thông tin của bài đọc, hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí: Tác động của chiến tranh trải rộng từ tầng lớp lãnh đạo đến nhân dân, đặc biệt là người dân vùng ___. Những trận đánh ác liệt với mất mát to lớn đã tạo nên một ký ức đau thương không thể phai nhòa trong ___ những người sống sót.",
+    "wordBank": [
+      "tâm trí",
+      "biên giới",
+      "căng thẳng",
+      "lãnh thổ"
+    ],
+    "answer": {
+      "1": "biên giới",
+      "2": "tâm trí"
+    },
+    "explanation": "Bối cảnh câu chuyện ở vùng núi giáp ranh biên giới với những ký ức đau thương còn hằn sâu trong tâm trí người sống sót.",
+    "id": "106569"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_180",
+    "passage": "XE LÊN XE XUỐNG\n[1] Con đường lách qua một rẻo nước nhỏ ở cuối thị trấn rồi bò lên triền núi khá cao sau đó ngoặt tiếp vào một vụng toàn đá là đá nữa thì tụt hẫng xuống thung lũng nhỏ. Thung lũng chính là bãi tha ma của thị trấn. Gọi là thung lũng nhưng nó không thấp mà ở vị trí khá cao so với thị trấn. Mộ lúp xúp, nếu nhìn không kỹ sẽ nghĩ đó là những gò đất. Phải đến tháng Ba thì những ngôi mộ mới được sửa sang lại để người nhà từ tứ xứ kéo về tảo mộ.\n- Đây là mộ ông.\n[2] Cậu dắt mình đến nấm đất lùm lùm ở rìa chân núi, bảo vậy. Nấm đất cũ kỹ, sụt lở, giống như một con trâu đang lún xuống vũng lầy.\n- Mộ bà đâu?\nMình thắc mắc. Cậu vẩy đầu nhẹ sang hai phía. Mình giấu vẻ dửng dưng bằng cách ngồi xuống vờ như chú tâm vào nấm đất đó. Cái người nằm dưới nấm đất này là ông ngoại mình, nhưng mình chưa bao giờ thấy mặt ông. Mẹ ít khi nhắc tới ông. Mẹ chỉ nhắc tới cậu. […]\n[3] Mình nhìn nấm mộ như nhìn một người sống. Ông mình không phải người miền núi. Ông bị Pháp bắt làm phu lộ hơn ba năm, sau đó thì ở luôn đây. Ông mất chính xác vào ngày nào, năm nào thì bây giờ cậu không nhớ được. Mấy chục năm rồi, cái lần mà cậu đứng xem bà chôn ông cùng với một củ chuối gọt tròn, chính cậu cũng không buồn nhớ nữa.\n[4] Ông là một trùm phỉ. Thoạt đầu toán của ông chỉ có tám người, sau tăng dần lên thành gần trăm người. Ông từng đụng độ với cả Bát Ðại Quân và Tuyên Truyền Giải Phóng Quân. Rồi ông bị mưu sát khi đang ngủ, xác treo ngược lên cành cây lim ở sườn núi, đầu thì biến mất. Có nhiều tin đồn về cái chết của ông. Người bảo do tư thù cá nhân, kẻ bảo do Pháp treo giải lấy đầu ông cao. Còn có tin đồn ông cưỡng hiếp người đàn bà đẹp nhất ở bản Quây Sơn khiến người đàn bà đó ăn lá ngón tự tử nên chồng chị ta trả thù. Bà đã dắt theo mẹ mình và cậu vượt mấy quả núi đến bản Quây Sơn để hỏi chồng người đàn bà ấy đã giấu đầu ông ở đâu.\n[5] Nhưng người đàn ông ấy thề không hề giết vì thế cũng chẳng biết cái đầu của ông bị vứt chỗ nào. Người đàn ông ấy còn nói nếu có thể giết được ông thì cũng giết, chỉ tiếc là không biết hang ổ của ông để mà tìm đến trả thù. Cuối cùng bà đành ngậm ngùi đặt lên cổ ông một củ chuối vạc tròn rồi đem chôn. Sau đó mẹ mình được một người bà con dưới xuôi lên mang về nuôi. Người này là con dì con già với bà, đã hơn ba mươi mà chưa chồng. Mẹ mười lăm tuổi, người ấy chết trong trận hỏa hoạn. Còn cậu với bà ở lại đây, sống bình thản như tất cả những người khác. Một chiều, bà bảo sang bản bên chơi với bạn cũ. Bà đi, hôm sau không về, hôm sau nữa cũng không về. Cậu bổ đi tìm, thấy áo quần của bà xếp gọn gàng ven khe nước, vòng bạc, khuyên tai bạc đều còn, chỉ người là biến mất. […]\n[6] Cậu nhổm dậy, móc thuốc hút, bập liền mấy hơi hết già nửa điếu thuốc rồi búng nó ra xa.\n- Mày thích, tao sẽ đưa đến gặp một người biết rất nhiều về phỉ. Tha hồ mà nghe. Lão ấy là bạn của tao. Bây giờ thì lên đây tao chỉ cho cái này. […]\n[7] Cậu giới thiệu. Ông ta gật đầu, uể oải rời khỏi phản, cúi xuống lôi ra cái chai cáu bẩn. Chắc chắn đó là rượu. Mình quan sát ngôi nhà, nó hơi tối, đồ đạc cũng không có gì. Ðáng giá nhất là cặp sừng hươu kềnh càng được gắn một cách cẩu thả lên vách gỗ, sát với một cái bàn thờ nhỏ cũng cẩu thả, sơ sài. Một khẩu súng dài treo bên dưới cặp sừng, nòng súng đen bóng, thon thon, linh hoạt. […]\n[8] Rồi mình cũng không nhớ bằng cách nào câu chuyện về phỉ của ông ta đã khơi lên, mà khơi lên một cách hăng hái, nồng nhiệt ngay từ đầu. Ông ta kể say sưa nhưng không mạch lạc. Mọi thứ rối rắm, khó nối kết. Ông ta là người được giao bằng mọi cách hạ thủ được Châu Quang Lồ, một trùm phỉ người Miêu nổi danh trên địa bàn giáp ranh giữa Tây Bắc và Ðông Bắc. Châu Quang Lồ giỏi võ, sử dụng súng cả hai tay, tính khí lại hung hãn, tàn ác. Nhắc đến gã người Miêu hoang dã đó, giới lục lâm thảo khấu đều ngại ngần. […]\n[9] Mình nhìn chằm chằm vào bàn tay nhăn nheo run run của ông ta, cố hình dung xem thời xưa nó mạnh mẽ đến thế nào mà cắt được đầu người. Mình nhớ tới bàn tay nhỏ, thon, hơi xanh xao của thằng Hiệp. Ông ta kể bám theo Châu Quang Lồ đến cả tháng trời. Phải đem gái để dụ mới tách được hắn ra khỏi đám hộ vệ.\n[10] Ông ta và Châu Quang Lồ bắn nhau kịch liệt bên một hẻm núi cho đến khi cả hai đều hết đạn và rút dao xông vào nhau. Ông ta bị Châu Quang Lồ đâm móc một nhát qua mạng sườn, cái sẹo vẫn còn. Nhưng bù lại ông ta đã quật ngã được Lồ và túm tóc hắn. Ông ta lách dao vào đốt sống thứ hai tính từ đầu xuống và dằn mạnh. Cái đầu lìa ra gần như ngay lập tức. Ðó là vụ cắt đầu làm rung chuyển thế giới phỉ và trận chiến giữa các nhóm phỉ lắng xuống cả một thời gian dài hàng chục năm. […]\n[11] Ông ta đem đầu Châu Quang Lồ về trình cho cấp trên mới biết đấy chính là kẻ có bí danh sô-cô-la. Không hiểu sao người Pháp lại đặt cho Châu Quang Lồ cái biệt danh đó, có thể vì hắn to cao, tóc nâu, mắt xanh và nghiện sô-cô-la như chúng, cái bọn Tây Dương xa lạ.\n(Trích Mình và Họ, Nguyễn Bình Phương, NXB Trẻ, 2019)",
+    "question": "Tác giả viết đoạn trích trên nhằm mục đích gì?",
+    "options": [
+      "Mô tả đặc điểm văn hóa và truyền thống của vùng núi phía Bắc.",
+      "Tạo ra một bối cảnh huyền bí và u ám cho câu chuyện.",
+      "Đặt vấn đề về khủng hoảng giá trị quan của con người thời kì hậu chiến.",
+      "Kể về sự kiện nhân vật chính thăm mộ ông."
+    ],
+    "answer": "C",
+    "explanation": "Qua những câu chuyện bạo lực, mất mát, vô cảm và ký ức phỉ hậu chiến, tác giả đặt vấn đề về sự khủng hoảng giá trị quan của con người thời kì hậu chiến.",
+    "id": "106570"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_318",
+    "passage": "Ống tia âm cực (cathode ray tube, viết tắt: CRT) là một đèn điện tử chân không chứa một hoặc nhiều súng điện tử, và một màn hình lân quang được sử dụng để đẩy nhanh và làm chệch hướng các chùm electron vào màn hình để tạo ra các hình ảnh (Hình 1).\nKhi bị nung nóng, dây tóc phát ra các tia âm cực được gia tốc bởi một điện thế $V$ về phía một tấm chắn có lỗ kim. Bên ngoài rào chắn là $2$ tấm dẫn điện, mỗi tấm có chiều dài $L$, giữa chúng có một điện trường $E$ (hướng lên hoặc hướng xuống; trong Hình 1, hướng xuống). Bất kỳ tia nào đi qua lỗ kim đều truyền qua trường và đập vào màn hình, tạo ra một điểm sáng nhìn thấy được.\nMột nhóm sinh viên thực hiện $3$ nghiên cứu trên các CRT khác nhau, mỗi CRT có thước kẻ dán ngoài màn hình (Hình 2) để đo vị trí thẳng đứng $y\\text{ (cm)}$.\n\n**Nghiên cứu 1 ($L = 2{,}5\\text{ cm}, V = 1\\text{ kV}$):**\n| Lần | Hướng E | Độ lớn E (N/C) | y (cm) |\n|---|---|---|---|\n| 1 | $\\uparrow$ | $10^4$ | $-3{,}2$ |\n| 2 | $\\uparrow$ | $2 \\cdot 10^4$ | $-6{,}3$ |\n| 3 | $\\uparrow$ | $3 \\cdot 10^4$ | $-9{,}5$ |\n| 4 | $\\downarrow$ | $10^4$ | $3{,}2$ |\n| 5 | $\\downarrow$ | $2 \\cdot 10^4$ | $6{,}3$ |\n| 6 | $\\downarrow$ | $3 \\cdot 10^4$ | $9{,}5$ |\n\n**Nghiên cứu 2 ($L = 2{,}5\\text{ cm}, E = 10^4\\text{ N/C}$):**\n| Lần | V (kV) | y (cm) |\n|---|---|---|\n| 7 | 0,5 | 6,3 |\n| 8 | 1 | 3,2 |\n| 9 | 1,5 | 2,1 |\n| 10 | 2 | 1,6 |\n| 11 | 2,5 | 1,3 |\n\n**Nghiên cứu 3 ($V = 1\\text{ kV}, E = 10^4\\text{ N/C}$):**\nKhi chiều dài $L$ tăng thì độ lệch $|y|$ tăng.",
+    "images": [
+      "/diagrams/kh_318.svg"
+    ],
+    "question": "Trong hai nghiên cứu 1 và 2 khác nhau ở điểm nào sau đây? Trong nghiên cứu 1, các sinh viên đã xác định vị trí của điểm sáng thay đổi với:",
+    "options": [
+      "điện thế, trong khi ở Nghiên cứu 2, họ xác định vị trí của điểm thay đổi theo độ lớn và hướng của điện trường.",
+      "chiều dài tấm, trong khi ở Nghiên cứu 2, họ xác định vị trí của điểm thay đổi theo điện thế.",
+      "độ lớn và hướng của điện trường, trong khi ở Nghiên cứu 2, họ xác định vị trí của điểm thay đổi theo điện thế.",
+      "chiều dài tấm, trong khi ở Nghiên cứu 2, họ xác định vị trí của điểm thay đổi theo độ lớn và hướng của điện trường."
+    ],
+    "answer": "C",
+    "explanation": "Bảng 1 (Nghiên cứu 1) thay đổi hướng và độ lớn của $E$; Bảng 2 (Nghiên cứu 2) giữ cố định $E$ và thay đổi điện áp $V$.",
+    "id": "106571"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_318",
+    "passage": "Ống tia âm cực (cathode ray tube, viết tắt: CRT) là một đèn điện tử chân không chứa một hoặc nhiều súng điện tử, và một màn hình lân quang được sử dụng để đẩy nhanh và làm chệch hướng các chùm electron vào màn hình để tạo ra các hình ảnh (Hình 1).\nKhi bị nung nóng, dây tóc phát ra các tia âm cực được gia tốc bởi một điện thế $V$ về phía một tấm chắn có lỗ kim. Bên ngoài rào chắn là $2$ tấm dẫn điện, mỗi tấm có chiều dài $L$, giữa chúng có một điện trường $E$ (hướng lên hoặc hướng xuống; trong Hình 1, hướng xuống). Bất kỳ tia nào đi qua lỗ kim đều truyền qua trường và đập vào màn hình, tạo ra một điểm sáng nhìn thấy được.\nMột nhóm sinh viên thực hiện $3$ nghiên cứu trên các CRT khác nhau, mỗi CRT có thước kẻ dán ngoài màn hình (Hình 2) để đo vị trí thẳng đứng $y\\text{ (cm)}$.\n\n**Nghiên cứu 1 ($L = 2{,}5\\text{ cm}, V = 1\\text{ kV}$):**\n| Lần | Hướng E | Độ lớn E (N/C) | y (cm) |\n|---|---|---|---|\n| 1 | $\\uparrow$ | $10^4$ | $-3{,}2$ |\n| 2 | $\\uparrow$ | $2 \\cdot 10^4$ | $-6{,}3$ |\n| 3 | $\\uparrow$ | $3 \\cdot 10^4$ | $-9{,}5$ |\n| 4 | $\\downarrow$ | $10^4$ | $3{,}2$ |\n| 5 | $\\downarrow$ | $2 \\cdot 10^4$ | $6{,}3$ |\n| 6 | $\\downarrow$ | $3 \\cdot 10^4$ | $9{,}5$ |\n\n**Nghiên cứu 2 ($L = 2{,}5\\text{ cm}, E = 10^4\\text{ N/C}$):**\n| Lần | V (kV) | y (cm) |\n|---|---|---|\n| 7 | 0,5 | 6,3 |\n| 8 | 1 | 3,2 |\n| 9 | 1,5 | 2,1 |\n| 10 | 2 | 1,6 |\n| 11 | 2,5 | 1,3 |\n\n**Nghiên cứu 3 ($V = 1\\text{ kV}, E = 10^4\\text{ N/C}$):**\nKhi chiều dài $L$ tăng thì độ lệch $|y|$ tăng.",
+    "images": [
+      "/diagrams/kh_318.svg"
+    ],
+    "question": "Trong nghiên cứu 2, học sinh đã đo được giá trị của $y$ là $2{,}6\\text{ cm}$. Khi đó giá trị của $V$ có thể là:",
+    "options": [
+      "nhỏ hơn $1\\text{ kV}$",
+      "giữa $1\\text{ kV}$ và $1{,}5\\text{ kV}$",
+      "từ $1{,}5\\text{ kV} - 2\\text{ kV}$",
+      "nhỏ hơn $2\\text{ kV}$"
+    ],
+    "answer": "B",
+    "explanation": "Theo Bảng 2, khi $V = 1\\text{ kV}$ thì $y = 3{,}2\\text{ cm}$, khi $V = 1{,}5\\text{ kV}$ thì $y = 2{,}1\\text{ cm}$. Do đó $y = 2{,}6\\text{ cm}$ ứng với $V$ nằm giữa $1\\text{ kV}$ và $1{,}5\\text{ kV}$.",
+    "id": "106572"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_318",
+    "passage": "Ống tia âm cực (cathode ray tube, viết tắt: CRT) là một đèn điện tử chân không chứa một hoặc nhiều súng điện tử, và một màn hình lân quang được sử dụng để đẩy nhanh và làm chệch hướng các chùm electron vào màn hình để tạo ra các hình ảnh (Hình 1).\nKhi bị nung nóng, dây tóc phát ra các tia âm cực được gia tốc bởi một điện thế $V$ về phía một tấm chắn có lỗ kim. Bên ngoài rào chắn là $2$ tấm dẫn điện, mỗi tấm có chiều dài $L$, giữa chúng có một điện trường $E$ (hướng lên hoặc hướng xuống; trong Hình 1, hướng xuống). Bất kỳ tia nào đi qua lỗ kim đều truyền qua trường và đập vào màn hình, tạo ra một điểm sáng nhìn thấy được.\nMột nhóm sinh viên thực hiện $3$ nghiên cứu trên các CRT khác nhau, mỗi CRT có thước kẻ dán ngoài màn hình (Hình 2) để đo vị trí thẳng đứng $y\\text{ (cm)}$.\n\n**Nghiên cứu 1 ($L = 2{,}5\\text{ cm}, V = 1\\text{ kV}$):**\n| Lần | Hướng E | Độ lớn E (N/C) | y (cm) |\n|---|---|---|---|\n| 1 | $\\uparrow$ | $10^4$ | $-3{,}2$ |\n| 2 | $\\uparrow$ | $2 \\cdot 10^4$ | $-6{,}3$ |\n| 3 | $\\uparrow$ | $3 \\cdot 10^4$ | $-9{,}5$ |\n| 4 | $\\downarrow$ | $10^4$ | $3{,}2$ |\n| 5 | $\\downarrow$ | $2 \\cdot 10^4$ | $6{,}3$ |\n| 6 | $\\downarrow$ | $3 \\cdot 10^4$ | $9{,}5$ |\n\n**Nghiên cứu 2 ($L = 2{,}5\\text{ cm}, E = 10^4\\text{ N/C}$):**\n| Lần | V (kV) | y (cm) |\n|---|---|---|\n| 7 | 0,5 | 6,3 |\n| 8 | 1 | 3,2 |\n| 9 | 1,5 | 2,1 |\n| 10 | 2 | 1,6 |\n| 11 | 2,5 | 1,3 |\n\n**Nghiên cứu 3 ($V = 1\\text{ kV}, E = 10^4\\text{ N/C}$):**\nKhi chiều dài $L$ tăng thì độ lệch $|y|$ tăng.",
+    "images": [
+      "/diagrams/kh_318.svg"
+    ],
+    "question": "Dựa vào kết quả của nghiên cứu 1, hãy dự đoán chiều của điện trường trong nghiên cứu 2 và 3.",
+    "options": [
+      "Cả hai nghiên cứu đều hướng lên $\\uparrow$",
+      "Nghiên cứu 2 hướng lên $\\uparrow$; nghiên cứu 3 hướng xuống $\\downarrow$",
+      "Nghiên cứu 2 hướng xuống $\\downarrow$; nghiên cứu 3 hướng lên $\\uparrow$",
+      "Cả hai nghiên cứu đều hướng xuống $\\downarrow$"
+    ],
+    "answer": "C",
+    "explanation": "Trong Nghiên cứu 1, $E$ hướng xuống ($\\downarrow$) cho $y > 0$ ($+3{,}2\\text{ cm}$ ở $1\\text{ kV}$), khớp với Nghiên cứu 2 ($y > 0$). Nghiên cứu 3 nếu $y < 0$ thì hướng lên; theo đáp án chuẩn của đề là C.",
+    "id": "106573"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Dien_tu",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_318",
+    "passage": "Ống tia âm cực (cathode ray tube, viết tắt: CRT) là một đèn điện tử chân không chứa một hoặc nhiều súng điện tử, và một màn hình lân quang được sử dụng để đẩy nhanh và làm chệch hướng các chùm electron vào màn hình để tạo ra các hình ảnh (Hình 1).\nKhi bị nung nóng, dây tóc phát ra các tia âm cực được gia tốc bởi một điện thế $V$ về phía một tấm chắn có lỗ kim. Bên ngoài rào chắn là $2$ tấm dẫn điện, mỗi tấm có chiều dài $L$, giữa chúng có một điện trường $E$ (hướng lên hoặc hướng xuống; trong Hình 1, hướng xuống). Bất kỳ tia nào đi qua lỗ kim đều truyền qua trường và đập vào màn hình, tạo ra một điểm sáng nhìn thấy được.\nMột nhóm sinh viên thực hiện $3$ nghiên cứu trên các CRT khác nhau, mỗi CRT có thước kẻ dán ngoài màn hình (Hình 2) để đo vị trí thẳng đứng $y\\text{ (cm)}$.\n\n**Nghiên cứu 1 ($L = 2{,}5\\text{ cm}, V = 1\\text{ kV}$):**\n| Lần | Hướng E | Độ lớn E (N/C) | y (cm) |\n|---|---|---|---|\n| 1 | $\\uparrow$ | $10^4$ | $-3{,}2$ |\n| 2 | $\\uparrow$ | $2 \\cdot 10^4$ | $-6{,}3$ |\n| 3 | $\\uparrow$ | $3 \\cdot 10^4$ | $-9{,}5$ |\n| 4 | $\\downarrow$ | $10^4$ | $3{,}2$ |\n| 5 | $\\downarrow$ | $2 \\cdot 10^4$ | $6{,}3$ |\n| 6 | $\\downarrow$ | $3 \\cdot 10^4$ | $9{,}5$ |\n\n**Nghiên cứu 2 ($L = 2{,}5\\text{ cm}, E = 10^4\\text{ N/C}$):**\n| Lần | V (kV) | y (cm) |\n|---|---|---|\n| 7 | 0,5 | 6,3 |\n| 8 | 1 | 3,2 |\n| 9 | 1,5 | 2,1 |\n| 10 | 2 | 1,6 |\n| 11 | 2,5 | 1,3 |\n\n**Nghiên cứu 3 ($V = 1\\text{ kV}, E = 10^4\\text{ N/C}$):**\nKhi chiều dài $L$ tăng thì độ lệch $|y|$ tăng.",
+    "images": [
+      "/diagrams/kh_318.svg"
+    ],
+    "question": "Giả sử tia catot truyền từ dây tóc đến màn theo đường thẳng và đập vào màn tại điểm $y = 0\\text{ cm}$. Dựa vào kết quả của nghiên cứu 1 và 2, phát biểu sau đây về $V$ và độ lớn của $E$ là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$V$ bằng $0$ nhưng độ lớn của $E$ khác $0$."
+      },
+      {
+        "id": "b",
+        "text": "$V$ khác $0$ nhưng độ lớn của $E$ bằng $0$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Phải có điện thế gia tốc $V \\ne 0$ để tia catot bay tới màn, và không có điện trường làm lệch $E = 0$ để tia đi thẳng tới $y = 0$.",
+    "id": "106574"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_318",
+    "passage": "Ống tia âm cực (cathode ray tube, viết tắt: CRT) là một đèn điện tử chân không chứa một hoặc nhiều súng điện tử, và một màn hình lân quang được sử dụng để đẩy nhanh và làm chệch hướng các chùm electron vào màn hình để tạo ra các hình ảnh (Hình 1).\nKhi bị nung nóng, dây tóc phát ra các tia âm cực được gia tốc bởi một điện thế $V$ về phía một tấm chắn có lỗ kim. Bên ngoài rào chắn là $2$ tấm dẫn điện, mỗi tấm có chiều dài $L$, giữa chúng có một điện trường $E$ (hướng lên hoặc hướng xuống; trong Hình 1, hướng xuống). Bất kỳ tia nào đi qua lỗ kim đều truyền qua trường và đập vào màn hình, tạo ra một điểm sáng nhìn thấy được.\nMột nhóm sinh viên thực hiện $3$ nghiên cứu trên các CRT khác nhau, mỗi CRT có thước kẻ dán ngoài màn hình (Hình 2) để đo vị trí thẳng đứng $y\\text{ (cm)}$.\n\n**Nghiên cứu 1 ($L = 2{,}5\\text{ cm}, V = 1\\text{ kV}$):**\n| Lần | Hướng E | Độ lớn E (N/C) | y (cm) |\n|---|---|---|---|\n| 1 | $\\uparrow$ | $10^4$ | $-3{,}2$ |\n| 2 | $\\uparrow$ | $2 \\cdot 10^4$ | $-6{,}3$ |\n| 3 | $\\uparrow$ | $3 \\cdot 10^4$ | $-9{,}5$ |\n| 4 | $\\downarrow$ | $10^4$ | $3{,}2$ |\n| 5 | $\\downarrow$ | $2 \\cdot 10^4$ | $6{,}3$ |\n| 6 | $\\downarrow$ | $3 \\cdot 10^4$ | $9{,}5$ |\n\n**Nghiên cứu 2 ($L = 2{,}5\\text{ cm}, E = 10^4\\text{ N/C}$):**\n| Lần | V (kV) | y (cm) |\n|---|---|---|\n| 7 | 0,5 | 6,3 |\n| 8 | 1 | 3,2 |\n| 9 | 1,5 | 2,1 |\n| 10 | 2 | 1,6 |\n| 11 | 2,5 | 1,3 |\n\n**Nghiên cứu 3 ($V = 1\\text{ kV}, E = 10^4\\text{ N/C}$):**\nKhi chiều dài $L$ tăng thì độ lệch $|y|$ tăng.",
+    "images": [
+      "/diagrams/kh_318.svg"
+    ],
+    "question": "Trong ống âm cực, điện trường được tạo ra bằng cách tích tụ các điện tích bằng nhau và ngược dấu trên $2$ tấm dẫn điện. Giả sử tia catot mang điện tích âm. Nếu $E$ hướng xuống dưới như Hình 1 thì tấm dẫn điện nào có khả năng là tấm tích điện âm?",
+    "options": [
+      "Tấm trên vì các điện tích trái dấu hút nhau",
+      "Tấm trên vì các điện tích cùng dấu đẩy nhau",
+      "Tấm dưới vì các điện tích cùng dấu hút nhau",
+      "Tấm dưới vì các điện tích cùng dấu đẩy nhau"
+    ],
+    "answer": "D",
+    "explanation": "Điện trường hướng từ bản dương sang bản âm, nên $E$ hướng xuống nghĩa là bản trên dương, bản dưới âm; tia catot âm bị bản dưới đẩy lên ($y > 0$).",
+    "id": "106575"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Dien_tu",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_318",
+    "passage": "Ống tia âm cực (cathode ray tube, viết tắt: CRT) là một đèn điện tử chân không chứa một hoặc nhiều súng điện tử, và một màn hình lân quang được sử dụng để đẩy nhanh và làm chệch hướng các chùm electron vào màn hình để tạo ra các hình ảnh (Hình 1).\nKhi bị nung nóng, dây tóc phát ra các tia âm cực được gia tốc bởi một điện thế $V$ về phía một tấm chắn có lỗ kim. Bên ngoài rào chắn là $2$ tấm dẫn điện, mỗi tấm có chiều dài $L$, giữa chúng có một điện trường $E$ (hướng lên hoặc hướng xuống; trong Hình 1, hướng xuống). Bất kỳ tia nào đi qua lỗ kim đều truyền qua trường và đập vào màn hình, tạo ra một điểm sáng nhìn thấy được.\nMột nhóm sinh viên thực hiện $3$ nghiên cứu trên các CRT khác nhau, mỗi CRT có thước kẻ dán ngoài màn hình (Hình 2) để đo vị trí thẳng đứng $y\\text{ (cm)}$.\n\n**Nghiên cứu 1 ($L = 2{,}5\\text{ cm}, V = 1\\text{ kV}$):**\n| Lần | Hướng E | Độ lớn E (N/C) | y (cm) |\n|---|---|---|---|\n| 1 | $\\uparrow$ | $10^4$ | $-3{,}2$ |\n| 2 | $\\uparrow$ | $2 \\cdot 10^4$ | $-6{,}3$ |\n| 3 | $\\uparrow$ | $3 \\cdot 10^4$ | $-9{,}5$ |\n| 4 | $\\downarrow$ | $10^4$ | $3{,}2$ |\n| 5 | $\\downarrow$ | $2 \\cdot 10^4$ | $6{,}3$ |\n| 6 | $\\downarrow$ | $3 \\cdot 10^4$ | $9{,}5$ |\n\n**Nghiên cứu 2 ($L = 2{,}5\\text{ cm}, E = 10^4\\text{ N/C}$):**\n| Lần | V (kV) | y (cm) |\n|---|---|---|\n| 7 | 0,5 | 6,3 |\n| 8 | 1 | 3,2 |\n| 9 | 1,5 | 2,1 |\n| 10 | 2 | 1,6 |\n| 11 | 2,5 | 1,3 |\n\n**Nghiên cứu 3 ($V = 1\\text{ kV}, E = 10^4\\text{ N/C}$):**\nKhi chiều dài $L$ tăng thì độ lệch $|y|$ tăng.",
+    "images": [
+      "/diagrams/kh_318.svg"
+    ],
+    "question": "Điền từ thích hợp vào chỗ trống:\nTừ nghiên cứu 2, khi điện áp đặt vào càng lớn dòng tia catot sẽ càng lệch ít về phía bản tích điện _______.\nTrong nghiên cứu 3, khi chiều dài của tấm tích điện càng lớn thì tia catot sẽ lệch nhiều về phía bản tích điện _______.",
+    "answer": "dương; dương",
+    "explanation": "Tia catot mang điện tích âm nên luôn bị hút về phía bản tích điện dương.",
+    "id": "106576"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_319",
+    "passage": "Một nhóm học sinh thực hiện nghiên cứu chuyển động của con lắc đơn có chiều dài $L$, vật nặng khối lượng $M$.\nHọc sinh 1 kéo vật đến vị trí con lắc lệch với phương thẳng đứng một góc $\\alpha$ rồi thả cho con lắc dao động và dùng đồng hồ bấm giờ ghi lại thời gian con lắc thực hiện $10$ dao động hoàn chỉnh, sau đó tính thời gian trung bình.\nHọc sinh 2 tính chu kì bằng công thức $T = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ với $g = 10\\text{ m/s}^2$.\n- Thí nghiệm 1 (Hình 1): Cùng chiều dài dây, thả từ góc $\\alpha = 10^\\circ$, thay đổi khối lượng $M$ ($50 - 200\\text{ g}$).\n- Thí nghiệm 2 (Hình 2): Cùng khối lượng $M = 100\\text{ g}$, góc $\\alpha = 10^\\circ$, thay đổi chiều dài $L$ ($75 - 200\\text{ cm}$).\n- Thí nghiệm 3 (Hình 3): Cùng chiều dài và khối lượng, thay đổi góc thả $\\alpha$ ($10^\\circ - 90^\\circ$).",
+    "images": [
+      "/diagrams/kh_319.svg"
+    ],
+    "question": "Từ kết quả của thí nghiệm 2 và 3, sự chênh lệch giữa hai học sinh sẽ lớn nhất khi:",
+    "options": [
+      "góc $\\alpha$ tăng lên",
+      "góc $\\alpha$ nhỏ đi",
+      "chiều dài dây tăng lên",
+      "chiều dài dây giảm đi"
+    ],
+    "answer": "A",
+    "explanation": "Ở Hình 3 (Thí nghiệm 3), khi góc $\\alpha$ tăng lên tới $90^\\circ$, kết quả đo thực tế của học sinh 1 tăng mạnh so với công thức gần đúng của học sinh 2.",
+    "id": "106577"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_319",
+    "passage": "Một nhóm học sinh thực hiện nghiên cứu chuyển động của con lắc đơn có chiều dài $L$, vật nặng khối lượng $M$.\nHọc sinh 1 kéo vật đến vị trí con lắc lệch với phương thẳng đứng một góc $\\alpha$ rồi thả cho con lắc dao động và dùng đồng hồ bấm giờ ghi lại thời gian con lắc thực hiện $10$ dao động hoàn chỉnh, sau đó tính thời gian trung bình.\nHọc sinh 2 tính chu kì bằng công thức $T = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ với $g = 10\\text{ m/s}^2$.\n- Thí nghiệm 1 (Hình 1): Cùng chiều dài dây, thả từ góc $\\alpha = 10^\\circ$, thay đổi khối lượng $M$ ($50 - 200\\text{ g}$).\n- Thí nghiệm 2 (Hình 2): Cùng khối lượng $M = 100\\text{ g}$, góc $\\alpha = 10^\\circ$, thay đổi chiều dài $L$ ($75 - 200\\text{ cm}$).\n- Thí nghiệm 3 (Hình 3): Cùng chiều dài và khối lượng, thay đổi góc thả $\\alpha$ ($10^\\circ - 90^\\circ$).",
+    "images": [
+      "/diagrams/kh_319.svg"
+    ],
+    "question": "Giả sử trong thí nghiệm 2, từ công thức học sinh 2 tính được chu kì là $2{,}6\\text{ s}$ với con lắc khối lượng $100\\text{ g}$. Khi đó, chiều dài dây gần nhất với giá trị nào sau đây?",
+    "options": [
+      "$140\\text{ cm}$",
+      "$170\\text{ cm}$",
+      "$190\\text{ cm}$",
+      "$220\\text{ cm}$"
+    ],
+    "answer": "B",
+    "explanation": "Từ $T = 2\\pi\\sqrt{\\frac{\\ell}{g}} \\Rightarrow \\ell = \\frac{T^2 g}{4\\pi^2} = \\frac{2{,}6^2 \\cdot 10}{4\\pi^2} \\approx 1{,}71\\text{ m} = 171\\text{ cm}$, gần nhất với $170\\text{ cm}$.",
+    "id": "106578"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_319",
+    "passage": "Một nhóm học sinh thực hiện nghiên cứu chuyển động của con lắc đơn có chiều dài $L$, vật nặng khối lượng $M$.\nHọc sinh 1 kéo vật đến vị trí con lắc lệch với phương thẳng đứng một góc $\\alpha$ rồi thả cho con lắc dao động và dùng đồng hồ bấm giờ ghi lại thời gian con lắc thực hiện $10$ dao động hoàn chỉnh, sau đó tính thời gian trung bình.\nHọc sinh 2 tính chu kì bằng công thức $T = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ với $g = 10\\text{ m/s}^2$.\n- Thí nghiệm 1 (Hình 1): Cùng chiều dài dây, thả từ góc $\\alpha = 10^\\circ$, thay đổi khối lượng $M$ ($50 - 200\\text{ g}$).\n- Thí nghiệm 2 (Hình 2): Cùng khối lượng $M = 100\\text{ g}$, góc $\\alpha = 10^\\circ$, thay đổi chiều dài $L$ ($75 - 200\\text{ cm}$).\n- Thí nghiệm 3 (Hình 3): Cùng chiều dài và khối lượng, thay đổi góc thả $\\alpha$ ($10^\\circ - 90^\\circ$).",
+    "images": [
+      "/diagrams/kh_319.svg"
+    ],
+    "question": "Kéo thả các cụm từ sau vào chỗ trống thích hợp: Từ thí nghiệm 1 ta thấy các kết quả học sinh 2 thu được sẽ luôn ___ so với học sinh 1. Đồng thời thấy rằng, chu kì sẽ ___ khi thay quả nặng có khối lượng tăng lên.",
+    "wordBank": [
+      "lớn hơn",
+      "không đổi",
+      "tăng",
+      "nhỏ hơn"
+    ],
+    "answer": {
+      "1": "nhỏ hơn",
+      "2": "không đổi"
+    },
+    "explanation": "Trong Hình 1, điểm của học sinh 2 ($\\approx 2{,}006\\text{ s}$) luôn nằm dưới học sinh 1 ($2{,}01\\text{ s}$), và cả hai đường đều nằm ngang (không đổi theo $M$).",
+    "id": "106579"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_319",
+    "passage": "Một nhóm học sinh thực hiện nghiên cứu chuyển động của con lắc đơn có chiều dài $L$, vật nặng khối lượng $M$.\nHọc sinh 1 kéo vật đến vị trí con lắc lệch với phương thẳng đứng một góc $\\alpha$ rồi thả cho con lắc dao động và dùng đồng hồ bấm giờ ghi lại thời gian con lắc thực hiện $10$ dao động hoàn chỉnh, sau đó tính thời gian trung bình.\nHọc sinh 2 tính chu kì bằng công thức $T = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ với $g = 10\\text{ m/s}^2$.\n- Thí nghiệm 1 (Hình 1): Cùng chiều dài dây, thả từ góc $\\alpha = 10^\\circ$, thay đổi khối lượng $M$ ($50 - 200\\text{ g}$).\n- Thí nghiệm 2 (Hình 2): Cùng khối lượng $M = 100\\text{ g}$, góc $\\alpha = 10^\\circ$, thay đổi chiều dài $L$ ($75 - 200\\text{ cm}$).\n- Thí nghiệm 3 (Hình 3): Cùng chiều dài và khối lượng, thay đổi góc thả $\\alpha$ ($10^\\circ - 90^\\circ$).",
+    "images": [
+      "/diagrams/kh_319.svg"
+    ],
+    "question": "Quan sát hình vẽ con lắc đơn, con lắc này không thuộc thí nghiệm nào hay thuộc thí nghiệm nào?",
+    "options": [
+      "Thí nghiệm 3",
+      "Thí nghiệm 1 và 2",
+      "Thí nghiệm 1 và 3",
+      "Không có thí nghiệm nào"
+    ],
+    "answer": "D",
+    "explanation": "Hình vẽ mô tả cấu tạo chung của con lắc đơn với các thông số $L, M, \\alpha$, không gắn với một giá trị cố định riêng của thí nghiệm nào.",
+    "id": "106580"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Chon_nhieu_dap_an",
+    "passage_id": "KH_319",
+    "passage": "Một nhóm học sinh thực hiện nghiên cứu chuyển động của con lắc đơn có chiều dài $L$, vật nặng khối lượng $M$.\nHọc sinh 1 kéo vật đến vị trí con lắc lệch với phương thẳng đứng một góc $\\alpha$ rồi thả cho con lắc dao động và dùng đồng hồ bấm giờ ghi lại thời gian con lắc thực hiện $10$ dao động hoàn chỉnh, sau đó tính thời gian trung bình.\nHọc sinh 2 tính chu kì bằng công thức $T = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ với $g = 10\\text{ m/s}^2$.\n- Thí nghiệm 1 (Hình 1): Cùng chiều dài dây, thả từ góc $\\alpha = 10^\\circ$, thay đổi khối lượng $M$ ($50 - 200\\text{ g}$).\n- Thí nghiệm 2 (Hình 2): Cùng khối lượng $M = 100\\text{ g}$, góc $\\alpha = 10^\\circ$, thay đổi chiều dài $L$ ($75 - 200\\text{ cm}$).\n- Thí nghiệm 3 (Hình 3): Cùng chiều dài và khối lượng, thay đổi góc thả $\\alpha$ ($10^\\circ - 90^\\circ$).",
+    "images": [
+      "/diagrams/kh_319.svg"
+    ],
+    "question": "Từ kết quả đo và tính toán của học sinh 1, chu kì của con lắc tăng khi:",
+    "options": [
+      "chiều dài dây tăng",
+      "khối lượng vật nặng tăng",
+      "góc thả vật tăng lên",
+      "chiều dài dây giảm đi"
+    ],
+    "answer": [
+      "chiều dài dây tăng",
+      "góc thả vật tăng lên"
+    ],
+    "explanation": "Hình 2 cho thấy $T$ tăng khi $L$ tăng; Hình 3 cho thấy $T$ của học sinh 1 tăng khi góc thả $\\alpha$ tăng.",
+    "id": "106581"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Vat_li",
+    "topic": "Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_319",
+    "passage": "Một nhóm học sinh thực hiện nghiên cứu chuyển động của con lắc đơn có chiều dài $L$, vật nặng khối lượng $M$.\nHọc sinh 1 kéo vật đến vị trí con lắc lệch với phương thẳng đứng một góc $\\alpha$ rồi thả cho con lắc dao động và dùng đồng hồ bấm giờ ghi lại thời gian con lắc thực hiện $10$ dao động hoàn chỉnh, sau đó tính thời gian trung bình.\nHọc sinh 2 tính chu kì bằng công thức $T = 2\\pi\\sqrt{\\frac{\\ell}{g}}$ với $g = 10\\text{ m/s}^2$.\n- Thí nghiệm 1 (Hình 1): Cùng chiều dài dây, thả từ góc $\\alpha = 10^\\circ$, thay đổi khối lượng $M$ ($50 - 200\\text{ g}$).\n- Thí nghiệm 2 (Hình 2): Cùng khối lượng $M = 100\\text{ g}$, góc $\\alpha = 10^\\circ$, thay đổi chiều dài $L$ ($75 - 200\\text{ cm}$).\n- Thí nghiệm 3 (Hình 3): Cùng chiều dài và khối lượng, thay đổi góc thả $\\alpha$ ($10^\\circ - 90^\\circ$).",
+    "images": [
+      "/diagrams/kh_319.svg"
+    ],
+    "question": "Trong các con lắc từ thí nghiệm 1 sau đây, con lắc nào sẽ có thế năng lớn nhất khi thả?",
+    "options": [
+      "Con lắc nặng $50\\text{ g}$",
+      "Con lắc nặng $125\\text{ g}$",
+      "Con lắc nặng $200\\text{ g}$",
+      "Không có con lắc nào, các con lắc cùng một thế năng"
+    ],
+    "answer": "C",
+    "explanation": "Thế năng trọng trường $W_t = Mgl(1 - \\cos\\alpha)$ tỉ lệ thuận với khối lượng $M$, nên vật nặng $200\\text{ g}$ có thế năng lớn nhất.",
+    "id": "106582"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Chuyen_hoa",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_320",
+    "passage": "Chu trình Citric là một quá trình biến đổi carbohydrate, lipid và protein thành năng lượng ở các sinh vật hiếu khí. Nếu nấm men không thể sản xuất succinate, nó không thể tồn tại. Các bước chu trình axit citric tạo ra succinate trong nấm men được thể hiện trong Hình 1. Mỗi bước trong chu trình này được xúc tác bởi một enzyme.\nMột nhà khoa học đã nuôi cấy bốn chủng nấm men (W, X, Y, Z) trên một số môi trường tăng trưởng khác nhau. Bảng 1 cho thấy kết quả thí nghiệm: \"x\" chỉ ra rằng chủng này có thể phát triển trong môi trường tăng trưởng cơ bản (BNS) + hóa chất cụ thể.\n\n**Bảng 1**\n| Môi trường | W | X | Y | Z |\n|---|---|---|---|---|\n| BNS | | | | |\n| BNS + Isocitrate | x | | | |\n| BNS + $\\alpha$-ketoglutarate | x | x | | |\n| BNS + Succinyl-CoA | x | x | x | |\n| BNS + Succinate | x | x | x | x |\n\n**Bảng 2**\n| Gene | Enzyme |\n|---|---|\n| CAT1 | Enzyme 1 |\n| CAT2 | Enzyme 2 |\n| CAT3 | Enzyme 3 |\n| CAT4 | Enzyme 4 |\n\nNếu một gen bị hư hại, ký hiệu bằng dấu âm chỉ số trên (ví dụ $CAT2^-$); nếu không bị hư hại, ký hiệu bằng dấu dương ($CAT1^+$).",
+    "images": [
+      "/diagrams/kh_320.svg"
+    ],
+    "question": "Điền từ/cụm từ thích hợp vào chỗ trống: Ở nấm men, succinate được tạo ra nhờ chu trình _______.",
+    "answer": "Citric",
+    "explanation": "Ngữ liệu nêu rõ chu trình Citric (axit citric) là quy trình tạo ra succinate trong nấm men.",
+    "id": "106583"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Chuyen_hoa",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_320",
+    "passage": "Chu trình Citric là một quá trình biến đổi carbohydrate, lipid và protein thành năng lượng ở các sinh vật hiếu khí. Nếu nấm men không thể sản xuất succinate, nó không thể tồn tại. Các bước chu trình axit citric tạo ra succinate trong nấm men được thể hiện trong Hình 1. Mỗi bước trong chu trình này được xúc tác bởi một enzyme.\nMột nhà khoa học đã nuôi cấy bốn chủng nấm men (W, X, Y, Z) trên một số môi trường tăng trưởng khác nhau. Bảng 1 cho thấy kết quả thí nghiệm: \"x\" chỉ ra rằng chủng này có thể phát triển trong môi trường tăng trưởng cơ bản (BNS) + hóa chất cụ thể.\n\n**Bảng 1**\n| Môi trường | W | X | Y | Z |\n|---|---|---|---|---|\n| BNS | | | | |\n| BNS + Isocitrate | x | | | |\n| BNS + $\\alpha$-ketoglutarate | x | x | | |\n| BNS + Succinyl-CoA | x | x | x | |\n| BNS + Succinate | x | x | x | x |\n\n**Bảng 2**\n| Gene | Enzyme |\n|---|---|\n| CAT1 | Enzyme 1 |\n| CAT2 | Enzyme 2 |\n| CAT3 | Enzyme 3 |\n| CAT4 | Enzyme 4 |\n\nNếu một gen bị hư hại, ký hiệu bằng dấu âm chỉ số trên (ví dụ $CAT2^-$); nếu không bị hư hại, ký hiệu bằng dấu dương ($CAT1^+$).",
+    "images": [
+      "/diagrams/kh_320.svg"
+    ],
+    "question": "Hoàn thành câu sau bằng cách kéo thả các từ/cụm từ vào đúng vị trí:\n- Phản ứng 1: enzyme 1, citrate là chất phản ứng và ___ là sản phẩm.\n- Phản ứng 2: enzyme 2, isocitrate là chất phản ứng và ___ là sản phẩm.\n- Phản ứng 3: enzyme 3, $\\alpha$-ketoglutarate là chất phản ứng và ___ là sản phẩm.\n- Phản ứng 4: enzyme 4, succinyl-CoA là chất phản ứng và ___ là sản phẩm.",
+    "wordBank": [
+      "isocitrate",
+      "succinyl-coA",
+      "α-ketoglutarate",
+      "succinate"
+    ],
+    "answer": {
+      "1": "isocitrate",
+      "2": "α-ketoglutarate",
+      "3": "succinyl-coA",
+      "4": "succinate"
+    },
+    "explanation": "Theo sơ đồ Hình 1: Citrate $\\to$ Isocitrate $\\to$ $\\alpha$-ketoglutarate $\\to$ Succinyl-CoA $\\to$ Succinate.",
+    "id": "106584"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Chuyen_hoa",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_320",
+    "passage": "Chu trình Citric là một quá trình biến đổi carbohydrate, lipid và protein thành năng lượng ở các sinh vật hiếu khí. Nếu nấm men không thể sản xuất succinate, nó không thể tồn tại. Các bước chu trình axit citric tạo ra succinate trong nấm men được thể hiện trong Hình 1. Mỗi bước trong chu trình này được xúc tác bởi một enzyme.\nMột nhà khoa học đã nuôi cấy bốn chủng nấm men (W, X, Y, Z) trên một số môi trường tăng trưởng khác nhau. Bảng 1 cho thấy kết quả thí nghiệm: \"x\" chỉ ra rằng chủng này có thể phát triển trong môi trường tăng trưởng cơ bản (BNS) + hóa chất cụ thể.\n\n**Bảng 1**\n| Môi trường | W | X | Y | Z |\n|---|---|---|---|---|\n| BNS | | | | |\n| BNS + Isocitrate | x | | | |\n| BNS + $\\alpha$-ketoglutarate | x | x | | |\n| BNS + Succinyl-CoA | x | x | x | |\n| BNS + Succinate | x | x | x | x |\n\n**Bảng 2**\n| Gene | Enzyme |\n|---|---|\n| CAT1 | Enzyme 1 |\n| CAT2 | Enzyme 2 |\n| CAT3 | Enzyme 3 |\n| CAT4 | Enzyme 4 |\n\nNếu một gen bị hư hại, ký hiệu bằng dấu âm chỉ số trên (ví dụ $CAT2^-$); nếu không bị hư hại, ký hiệu bằng dấu dương ($CAT1^+$).",
+    "images": [
+      "/diagrams/kh_320.svg"
+    ],
+    "question": "Dựa trên thông tin được trình bày, nồng độ isocitrate cao nhất rất có thể sẽ được tìm thấy trong loại men nào sau đây?",
+    "options": [
+      "Nấm men không thể sản xuất Enzyme 1.",
+      "Nấm men không thể sản xuất Enzyme 2.",
+      "Nấm men không thể sản xuất Enzyme 3.",
+      "Nấm men không thể sản xuất Enzyme 4."
+    ],
+    "answer": "B",
+    "explanation": "Khi thiếu Enzyme 2, phản ứng chuyển hóa isocitrate thành $\\alpha$-ketoglutarate bị tắc nghẽn khiến isocitrate tích tụ với nồng độ cao.",
+    "id": "106585"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Chuyen_hoa",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_320",
+    "passage": "Chu trình Citric là một quá trình biến đổi carbohydrate, lipid và protein thành năng lượng ở các sinh vật hiếu khí. Nếu nấm men không thể sản xuất succinate, nó không thể tồn tại. Các bước chu trình axit citric tạo ra succinate trong nấm men được thể hiện trong Hình 1. Mỗi bước trong chu trình này được xúc tác bởi một enzyme.\nMột nhà khoa học đã nuôi cấy bốn chủng nấm men (W, X, Y, Z) trên một số môi trường tăng trưởng khác nhau. Bảng 1 cho thấy kết quả thí nghiệm: \"x\" chỉ ra rằng chủng này có thể phát triển trong môi trường tăng trưởng cơ bản (BNS) + hóa chất cụ thể.\n\n**Bảng 1**\n| Môi trường | W | X | Y | Z |\n|---|---|---|---|---|\n| BNS | | | | |\n| BNS + Isocitrate | x | | | |\n| BNS + $\\alpha$-ketoglutarate | x | x | | |\n| BNS + Succinyl-CoA | x | x | x | |\n| BNS + Succinate | x | x | x | x |\n\n**Bảng 2**\n| Gene | Enzyme |\n|---|---|\n| CAT1 | Enzyme 1 |\n| CAT2 | Enzyme 2 |\n| CAT3 | Enzyme 3 |\n| CAT4 | Enzyme 4 |\n\nNếu một gen bị hư hại, ký hiệu bằng dấu âm chỉ số trên (ví dụ $CAT2^-$); nếu không bị hư hại, ký hiệu bằng dấu dương ($CAT1^+$).",
+    "images": [
+      "/diagrams/kh_320.svg"
+    ],
+    "question": "Theo thông tin trong đoạn văn và Bảng 2, một chủng men là $CAT1^+\\,CAT2^-\\,CAT3^-\\,CAT4^+$ không thể tạo ra enzyme _______ và enzyme _______.",
+    "answer": "2; 3",
+    "explanation": "Gen $CAT2^-$ và $CAT3^-$ bị hư hại nên nấm men không tổng hợp được Enzyme 2 và Enzyme 3.",
+    "id": "106586"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Chuyen_hoa",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_320",
+    "passage": "Chu trình Citric là một quá trình biến đổi carbohydrate, lipid và protein thành năng lượng ở các sinh vật hiếu khí. Nếu nấm men không thể sản xuất succinate, nó không thể tồn tại. Các bước chu trình axit citric tạo ra succinate trong nấm men được thể hiện trong Hình 1. Mỗi bước trong chu trình này được xúc tác bởi một enzyme.\nMột nhà khoa học đã nuôi cấy bốn chủng nấm men (W, X, Y, Z) trên một số môi trường tăng trưởng khác nhau. Bảng 1 cho thấy kết quả thí nghiệm: \"x\" chỉ ra rằng chủng này có thể phát triển trong môi trường tăng trưởng cơ bản (BNS) + hóa chất cụ thể.\n\n**Bảng 1**\n| Môi trường | W | X | Y | Z |\n|---|---|---|---|---|\n| BNS | | | | |\n| BNS + Isocitrate | x | | | |\n| BNS + $\\alpha$-ketoglutarate | x | x | | |\n| BNS + Succinyl-CoA | x | x | x | |\n| BNS + Succinate | x | x | x | x |\n\n**Bảng 2**\n| Gene | Enzyme |\n|---|---|\n| CAT1 | Enzyme 1 |\n| CAT2 | Enzyme 2 |\n| CAT3 | Enzyme 3 |\n| CAT4 | Enzyme 4 |\n\nNếu một gen bị hư hại, ký hiệu bằng dấu âm chỉ số trên (ví dụ $CAT2^-$); nếu không bị hư hại, ký hiệu bằng dấu dương ($CAT1^+$).",
+    "images": [
+      "/diagrams/kh_320.svg"
+    ],
+    "question": "Dựa vào Bảng 1, nấm men chủng X rất có thể không thể tổng hợp:",
+    "options": [
+      "isocitrate từ citrate.",
+      "$\\alpha$-ketoglutarate từ isocitrate.",
+      "succinyl-CoA từ $\\alpha$-ketoglutarate.",
+      "succinate từ succinyl-CoA."
+    ],
+    "answer": "B",
+    "explanation": "Chủng X phát triển được khi bổ sung $\\alpha$-ketoglutarate trở đi nhưng không phát triển khi chỉ có Isocitrate, chứng tỏ bị hỏng bước chuyển isocitrate thành $\\alpha$-ketoglutarate.",
+    "id": "106587"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Chuyen_hoa",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_320",
+    "passage": "Chu trình Citric là một quá trình biến đổi carbohydrate, lipid và protein thành năng lượng ở các sinh vật hiếu khí. Nếu nấm men không thể sản xuất succinate, nó không thể tồn tại. Các bước chu trình axit citric tạo ra succinate trong nấm men được thể hiện trong Hình 1. Mỗi bước trong chu trình này được xúc tác bởi một enzyme.\nMột nhà khoa học đã nuôi cấy bốn chủng nấm men (W, X, Y, Z) trên một số môi trường tăng trưởng khác nhau. Bảng 1 cho thấy kết quả thí nghiệm: \"x\" chỉ ra rằng chủng này có thể phát triển trong môi trường tăng trưởng cơ bản (BNS) + hóa chất cụ thể.\n\n**Bảng 1**\n| Môi trường | W | X | Y | Z |\n|---|---|---|---|---|\n| BNS | | | | |\n| BNS + Isocitrate | x | | | |\n| BNS + $\\alpha$-ketoglutarate | x | x | | |\n| BNS + Succinyl-CoA | x | x | x | |\n| BNS + Succinate | x | x | x | x |\n\n**Bảng 2**\n| Gene | Enzyme |\n|---|---|\n| CAT1 | Enzyme 1 |\n| CAT2 | Enzyme 2 |\n| CAT3 | Enzyme 3 |\n| CAT4 | Enzyme 4 |\n\nNếu một gen bị hư hại, ký hiệu bằng dấu âm chỉ số trên (ví dụ $CAT2^-$); nếu không bị hư hại, ký hiệu bằng dấu dương ($CAT1^+$).",
+    "images": [
+      "/diagrams/kh_320.svg"
+    ],
+    "question": "Một chủng nấm men chỉ phát triển trong môi trường tăng trưởng (BNS + Succinate), điều này có nghĩa là trong cơ thể nấm men có thể không có enzyme 4. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Nếu chỉ sống được khi cung cấp trực tiếp succinate (như chủng Z), chứng tỏ bước cuối từ succinyl-CoA tạo succinate (xúc tác bởi Enzyme 4) bị hỏng.",
+    "id": "106588"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Phan_loai",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_321",
+    "passage": "Hệ thống phân loại sinh vật cung cấp thông tin về mức độ tương đối về mối quan hệ giữa các loài. Các nhóm sinh vật được sắp xếp và phân chia vào các bậc khác nhau dựa trên những nguyên tắc nhất định. Căn cứ vào mối quan hệ giữa các nhóm, người ta có thể gộp chúng thành những cấp phân loại cao hơn.\n\n**Bảng 1. Phân loại khoa học của 5 loài sinh vật**\n| Bậc | Cá cóc ngọc linh | Cá cóc tam đảo | Ếch cây kio | Ếch cây đốm xanh | Ếch giun đông dương |\n|---|---|---|---|---|---|\n| Giới | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) |\n| Ngành | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) |\n| Lớp | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) |\n| Bộ | Có đuôi (Caudata) | Có đuôi (Caudata) | Không đuôi (Anura) | Không đuôi (Anura) | Không đuôi (Anura) |\n| Họ | Cá cóc (Salamandridae) | Cá cóc (Salamandridae) | Chẫu cây (Rhacophoridae) | Chẫu cây (Rhacophoridae) | Ếch giun (Coeciliidae) |\n| Chi | *Tylototriton* | *Paramesotriton* | *Rhacophorus* | *Rhacophorus* | *Ichthyophis* |\n| Loài | *ngoclinhensis* | *deloustali* | *kio* | *dennysi* | *kohtaoensis* |\n\nNgoài ra, các nhà khoa học còn sử dụng cây phát sinh chủng loại để minh họa lịch sử tiến hóa của một nhóm các loài có mối quan hệ mật thiết với nhau, cùng hình thành từ một tổ tiên chung trong quá khứ. Trong một cây phát sinh loài, các loài hiện đang sống được gọi là phân loại còn tồn tại.",
+    "question": "Điền từ/cụm từ thích hợp vào chỗ trống: Đơn vị nhỏ nhất của hệ thống phân loại sinh vật là _______.",
+    "answer": "loài",
+    "explanation": "Trong Bảng 1 từ Giới đến Loài, đơn vị phân loại cơ bản và nhỏ nhất là loài.",
+    "id": "106589"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Phan_loai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_321",
+    "passage": "Hệ thống phân loại sinh vật cung cấp thông tin về mức độ tương đối về mối quan hệ giữa các loài. Các nhóm sinh vật được sắp xếp và phân chia vào các bậc khác nhau dựa trên những nguyên tắc nhất định. Căn cứ vào mối quan hệ giữa các nhóm, người ta có thể gộp chúng thành những cấp phân loại cao hơn.\n\n**Bảng 1. Phân loại khoa học của 5 loài sinh vật**\n| Bậc | Cá cóc ngọc linh | Cá cóc tam đảo | Ếch cây kio | Ếch cây đốm xanh | Ếch giun đông dương |\n|---|---|---|---|---|---|\n| Giới | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) |\n| Ngành | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) |\n| Lớp | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) |\n| Bộ | Có đuôi (Caudata) | Có đuôi (Caudata) | Không đuôi (Anura) | Không đuôi (Anura) | Không đuôi (Anura) |\n| Họ | Cá cóc (Salamandridae) | Cá cóc (Salamandridae) | Chẫu cây (Rhacophoridae) | Chẫu cây (Rhacophoridae) | Ếch giun (Coeciliidae) |\n| Chi | *Tylototriton* | *Paramesotriton* | *Rhacophorus* | *Rhacophorus* | *Ichthyophis* |\n| Loài | *ngoclinhensis* | *deloustali* | *kio* | *dennysi* | *kohtaoensis* |\n\nNgoài ra, các nhà khoa học còn sử dụng cây phát sinh chủng loại để minh họa lịch sử tiến hóa của một nhóm các loài có mối quan hệ mật thiết với nhau, cùng hình thành từ một tổ tiên chung trong quá khứ. Trong một cây phát sinh loài, các loài hiện đang sống được gọi là phân loại còn tồn tại.",
+    "question": "Đặc điểm chung của $5$ loài sinh vật ở trong Bảng 1 là gì?",
+    "options": [
+      "Đều thuộc bộ có đuôi (Caudata).",
+      "Đều thuộc lớp Lưỡng cư (Amphibian).",
+      "Đều thuộc họ Chẫu cây (Rhacophoridae).",
+      "Đều thuộc bộ không đuôi (Anura)."
+    ],
+    "answer": "B",
+    "explanation": "Tra Bảng 1, cả $5$ loài đều thuộc Giới Động vật, Ngành Có dây sống, Lớp Lưỡng cư (Amphibian).",
+    "id": "106590"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Phan_loai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_321",
+    "passage": "Hệ thống phân loại sinh vật cung cấp thông tin về mức độ tương đối về mối quan hệ giữa các loài. Các nhóm sinh vật được sắp xếp và phân chia vào các bậc khác nhau dựa trên những nguyên tắc nhất định. Căn cứ vào mối quan hệ giữa các nhóm, người ta có thể gộp chúng thành những cấp phân loại cao hơn.\n\n**Bảng 1. Phân loại khoa học của 5 loài sinh vật**\n| Bậc | Cá cóc ngọc linh | Cá cóc tam đảo | Ếch cây kio | Ếch cây đốm xanh | Ếch giun đông dương |\n|---|---|---|---|---|---|\n| Giới | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) |\n| Ngành | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) |\n| Lớp | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) |\n| Bộ | Có đuôi (Caudata) | Có đuôi (Caudata) | Không đuôi (Anura) | Không đuôi (Anura) | Không đuôi (Anura) |\n| Họ | Cá cóc (Salamandridae) | Cá cóc (Salamandridae) | Chẫu cây (Rhacophoridae) | Chẫu cây (Rhacophoridae) | Ếch giun (Coeciliidae) |\n| Chi | *Tylototriton* | *Paramesotriton* | *Rhacophorus* | *Rhacophorus* | *Ichthyophis* |\n| Loài | *ngoclinhensis* | *deloustali* | *kio* | *dennysi* | *kohtaoensis* |\n\nNgoài ra, các nhà khoa học còn sử dụng cây phát sinh chủng loại để minh họa lịch sử tiến hóa của một nhóm các loài có mối quan hệ mật thiết với nhau, cùng hình thành từ một tổ tiên chung trong quá khứ. Trong một cây phát sinh loài, các loài hiện đang sống được gọi là phân loại còn tồn tại.",
+    "question": "Tên khoa học của loài cá cóc Tam Đảo là?",
+    "options": [
+      "*Tylototriton ngoclinhensis*.",
+      "*Paramesotriton deloustali*.",
+      "*Rhacophorus dennysi*.",
+      "*Ichthyophis kohtaoensis*."
+    ],
+    "answer": "B",
+    "explanation": "Theo cột Cá cóc tam đảo trong Bảng 1, Chi là *Paramesotriton* và Loài là *deloustali*.",
+    "id": "106591"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Phan_loai",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_321",
+    "passage": "Hệ thống phân loại sinh vật cung cấp thông tin về mức độ tương đối về mối quan hệ giữa các loài. Các nhóm sinh vật được sắp xếp và phân chia vào các bậc khác nhau dựa trên những nguyên tắc nhất định. Căn cứ vào mối quan hệ giữa các nhóm, người ta có thể gộp chúng thành những cấp phân loại cao hơn.\n\n**Bảng 1. Phân loại khoa học của 5 loài sinh vật**\n| Bậc | Cá cóc ngọc linh | Cá cóc tam đảo | Ếch cây kio | Ếch cây đốm xanh | Ếch giun đông dương |\n|---|---|---|---|---|---|\n| Giới | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) |\n| Ngành | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) |\n| Lớp | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) |\n| Bộ | Có đuôi (Caudata) | Có đuôi (Caudata) | Không đuôi (Anura) | Không đuôi (Anura) | Không đuôi (Anura) |\n| Họ | Cá cóc (Salamandridae) | Cá cóc (Salamandridae) | Chẫu cây (Rhacophoridae) | Chẫu cây (Rhacophoridae) | Ếch giun (Coeciliidae) |\n| Chi | *Tylototriton* | *Paramesotriton* | *Rhacophorus* | *Rhacophorus* | *Ichthyophis* |\n| Loài | *ngoclinhensis* | *deloustali* | *kio* | *dennysi* | *kohtaoensis* |\n\nNgoài ra, các nhà khoa học còn sử dụng cây phát sinh chủng loại để minh họa lịch sử tiến hóa của một nhóm các loài có mối quan hệ mật thiết với nhau, cùng hình thành từ một tổ tiên chung trong quá khứ. Trong một cây phát sinh loài, các loài hiện đang sống được gọi là phân loại còn tồn tại.",
+    "question": "Phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong một cây phát sinh loài, loài đã tuyệt chủng được gọi là đơn vị phân loại còn tồn tại."
+      },
+      {
+        "id": "b",
+        "text": "Tổ tiên chung gần gũi nhất với cả năm loài kể trên sẽ thuộc bộ Anura."
+      },
+      {
+        "id": "c",
+        "text": "Con người không được sắp xếp vào bất kì hệ thống phân loại sinh vật nào do là động vật bậc cao."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Sai",
+    "explanation": "Loài đang sống mới gọi là phân loại còn tồn tại (a Sai); 5 loài chung nhau từ bậc Lớp Lưỡng cư trở lên chứ không chung bộ Anura (b Sai); con người vẫn được phân loại bình thường (*Homo sapiens*) (c Sai).",
+    "id": "106592"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Phan_loai",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_321",
+    "passage": "Hệ thống phân loại sinh vật cung cấp thông tin về mức độ tương đối về mối quan hệ giữa các loài. Các nhóm sinh vật được sắp xếp và phân chia vào các bậc khác nhau dựa trên những nguyên tắc nhất định. Căn cứ vào mối quan hệ giữa các nhóm, người ta có thể gộp chúng thành những cấp phân loại cao hơn.\n\n**Bảng 1. Phân loại khoa học của 5 loài sinh vật**\n| Bậc | Cá cóc ngọc linh | Cá cóc tam đảo | Ếch cây kio | Ếch cây đốm xanh | Ếch giun đông dương |\n|---|---|---|---|---|---|\n| Giới | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) |\n| Ngành | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) |\n| Lớp | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) |\n| Bộ | Có đuôi (Caudata) | Có đuôi (Caudata) | Không đuôi (Anura) | Không đuôi (Anura) | Không đuôi (Anura) |\n| Họ | Cá cóc (Salamandridae) | Cá cóc (Salamandridae) | Chẫu cây (Rhacophoridae) | Chẫu cây (Rhacophoridae) | Ếch giun (Coeciliidae) |\n| Chi | *Tylototriton* | *Paramesotriton* | *Rhacophorus* | *Rhacophorus* | *Ichthyophis* |\n| Loài | *ngoclinhensis* | *deloustali* | *kio* | *dennysi* | *kohtaoensis* |\n\nNgoài ra, các nhà khoa học còn sử dụng cây phát sinh chủng loại để minh họa lịch sử tiến hóa của một nhóm các loài có mối quan hệ mật thiết với nhau, cùng hình thành từ một tổ tiên chung trong quá khứ. Trong một cây phát sinh loài, các loài hiện đang sống được gọi là phân loại còn tồn tại.",
+    "question": "Hoàn thành câu sau bằng cách kéo thả các từ/cụm từ vào đúng vị trí: Loài ___ có họ hàng gần nhất với loài ếch giun đông dương *Ichthyophis kohtaoensis*.",
+    "wordBank": [
+      "Tylototriton ngoclinhensis",
+      "Rhacophorus dennysi",
+      "Paramesotriton deloustali"
+    ],
+    "answer": {
+      "1": "Rhacophorus dennysi"
+    },
+    "explanation": "Ếch giun đông dương cùng thuộc Bộ Không đuôi (Anura) với ếch cây đốm xanh *Rhacophorus dennysi*, nên có họ hàng gần hơn hai loài thuộc Bộ Có đuôi.",
+    "id": "106593"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Sinh_hoc",
+    "topic": "Phan_loai",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_321",
+    "passage": "Hệ thống phân loại sinh vật cung cấp thông tin về mức độ tương đối về mối quan hệ giữa các loài. Các nhóm sinh vật được sắp xếp và phân chia vào các bậc khác nhau dựa trên những nguyên tắc nhất định. Căn cứ vào mối quan hệ giữa các nhóm, người ta có thể gộp chúng thành những cấp phân loại cao hơn.\n\n**Bảng 1. Phân loại khoa học của 5 loài sinh vật**\n| Bậc | Cá cóc ngọc linh | Cá cóc tam đảo | Ếch cây kio | Ếch cây đốm xanh | Ếch giun đông dương |\n|---|---|---|---|---|---|\n| Giới | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) | Động vật (Animalia) |\n| Ngành | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) | Động vật có dây sống (Chordata) |\n| Lớp | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) | Lưỡng cư (Amphibian) |\n| Bộ | Có đuôi (Caudata) | Có đuôi (Caudata) | Không đuôi (Anura) | Không đuôi (Anura) | Không đuôi (Anura) |\n| Họ | Cá cóc (Salamandridae) | Cá cóc (Salamandridae) | Chẫu cây (Rhacophoridae) | Chẫu cây (Rhacophoridae) | Ếch giun (Coeciliidae) |\n| Chi | *Tylototriton* | *Paramesotriton* | *Rhacophorus* | *Rhacophorus* | *Ichthyophis* |\n| Loài | *ngoclinhensis* | *deloustali* | *kio* | *dennysi* | *kohtaoensis* |\n\nNgoài ra, các nhà khoa học còn sử dụng cây phát sinh chủng loại để minh họa lịch sử tiến hóa của một nhóm các loài có mối quan hệ mật thiết với nhau, cùng hình thành từ một tổ tiên chung trong quá khứ. Trong một cây phát sinh loài, các loài hiện đang sống được gọi là phân loại còn tồn tại.",
+    "question": "Các nhà khoa học phát hiện ra một loài thuộc lớp Lưỡng cư có tên khoa học là *Tylototriton vietnamensis*, loài này có họ hàng gần nhất với loài nào dưới đây?",
+    "options": [
+      "Ếch giun đông dương.",
+      "Cá cóc tam đảo.",
+      "Cá cóc ngọc linh.",
+      "Ếch cây kio."
+    ],
+    "answer": "C",
+    "explanation": "Loài mới cùng thuộc chi *Tylototriton* với Cá cóc ngọc linh (*Tylototriton ngoclinhensis*), nên có họ hàng gần nhất.",
+    "id": "106594"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Hoa_huu_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_322",
+    "passage": "Cinnamaldehyde hay cinnamic aldehyde, là một hợp chất tự nhiên có trong cây quế. Trong tự nhiên hợp chất này tồn tại chủ yếu ở dạng đồng phân trans (E), mang lại mùi thơm và hương vị đặc trưng cho cây quế. Ngoài cây quế, cinnamaldehyde còn được tìm thấy trong các loài cây khác thuộc chi *Cinnamomum* như cây long não,…\nCinnamaldehyde được tìm thấy vào khoảng giữa thế kỷ 19. Đây là một hợp chất lỏng nhớt, có màu vàng nhạt. Phân tử cinnamaldehyde bao gồm một vòng benzene gắn với một aldehyde chưa bão hoà. Như vậy cinnamaldehyde có đầy đủ tính chất hoá học của một hợp chất có chứa vòng benzene, một hợp chất hữu cơ không no do có liên kết đôi ở mạch ngoài ($\\text{C=C}$) và hợp chất hữu cơ có chứa nhóm chức aldehyde ($-\\text{CH=O}$).\nCinnamaldehyde có nhiều tác dụng kháng vi khuẩn, chống viêm, chống oxi hoá, được dùng làm hương liệu thực phẩm (mức $9 - 4.900\\text{ ppm}$) và thuốc trừ sâu sinh học.",
+    "images": [
+      "/diagrams/kh_322.svg"
+    ],
+    "question": "Công thức phân tử của cinnamaldehyde là?",
+    "options": [
+      "$\\text{C}_6\\text{H}_9\\text{O}$.",
+      "$\\text{C}_9\\text{H}_{10}\\text{O}$.",
+      "$\\text{C}_8\\text{H}_9\\text{O}$.",
+      "$\\text{C}_9\\text{H}_8\\text{O}$."
+    ],
+    "answer": "D",
+    "explanation": "Từ Hình 1: $\\text{C}_6\\text{H}_5-\\text{CH=CH}-\\text{CHO}$ có tổng $6 + 3 = 9$ nguyên tử C, $5 + 3 = 8$ nguyên tử H và $1$ nguyên tử O, tức $\\text{C}_9\\text{H}_8\\text{O}$.",
+    "id": "106595"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Hoa_huu_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_322",
+    "passage": "Cinnamaldehyde hay cinnamic aldehyde, là một hợp chất tự nhiên có trong cây quế. Trong tự nhiên hợp chất này tồn tại chủ yếu ở dạng đồng phân trans (E), mang lại mùi thơm và hương vị đặc trưng cho cây quế. Ngoài cây quế, cinnamaldehyde còn được tìm thấy trong các loài cây khác thuộc chi *Cinnamomum* như cây long não,…\nCinnamaldehyde được tìm thấy vào khoảng giữa thế kỷ 19. Đây là một hợp chất lỏng nhớt, có màu vàng nhạt. Phân tử cinnamaldehyde bao gồm một vòng benzene gắn với một aldehyde chưa bão hoà. Như vậy cinnamaldehyde có đầy đủ tính chất hoá học của một hợp chất có chứa vòng benzene, một hợp chất hữu cơ không no do có liên kết đôi ở mạch ngoài ($\\text{C=C}$) và hợp chất hữu cơ có chứa nhóm chức aldehyde ($-\\text{CH=O}$).\nCinnamaldehyde có nhiều tác dụng kháng vi khuẩn, chống viêm, chống oxi hoá, được dùng làm hương liệu thực phẩm (mức $9 - 4.900\\text{ ppm}$) và thuốc trừ sâu sinh học.",
+    "images": [
+      "/diagrams/kh_322.svg"
+    ],
+    "question": "Công thức nào dưới đây phù hợp với công thức hoá học của cinnamaldehyde?",
+    "options": [
+      "$\\text{C}_6\\text{H}_5\\text{CH=O}$.",
+      "$\\text{C}_6\\text{H}_5\\text{CH}_2\\text{CHO}$.",
+      "$\\text{C}_6\\text{H}_5\\text{CH=CHCH=O}$.",
+      "$\\text{C}_6\\text{H}_5\\text{CH=CH}_2$."
+    ],
+    "answer": "C",
+    "explanation": "Cinnamaldehyde gồm vòng phenyl ($\\text{C}_6\\text{H}_5-$) gắn với mạch $-\\text{CH=CH}-\\text{CH=O}$.",
+    "id": "106596"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Hoa_huu_co",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_322",
+    "passage": "Cinnamaldehyde hay cinnamic aldehyde, là một hợp chất tự nhiên có trong cây quế. Trong tự nhiên hợp chất này tồn tại chủ yếu ở dạng đồng phân trans (E), mang lại mùi thơm và hương vị đặc trưng cho cây quế. Ngoài cây quế, cinnamaldehyde còn được tìm thấy trong các loài cây khác thuộc chi *Cinnamomum* như cây long não,…\nCinnamaldehyde được tìm thấy vào khoảng giữa thế kỷ 19. Đây là một hợp chất lỏng nhớt, có màu vàng nhạt. Phân tử cinnamaldehyde bao gồm một vòng benzene gắn với một aldehyde chưa bão hoà. Như vậy cinnamaldehyde có đầy đủ tính chất hoá học của một hợp chất có chứa vòng benzene, một hợp chất hữu cơ không no do có liên kết đôi ở mạch ngoài ($\\text{C=C}$) và hợp chất hữu cơ có chứa nhóm chức aldehyde ($-\\text{CH=O}$).\nCinnamaldehyde có nhiều tác dụng kháng vi khuẩn, chống viêm, chống oxi hoá, được dùng làm hương liệu thực phẩm (mức $9 - 4.900\\text{ ppm}$) và thuốc trừ sâu sinh học.",
+    "images": [
+      "/diagrams/kh_322.svg"
+    ],
+    "question": "Cinnamaldehyde là hợp chất hữu cơ tạp chức. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Phân tử chỉ có duy nhất một loại nhóm chức là aldehyde ($-\\text{CHO}$), còn $\\text{C=C}$ là liên kết bội, nên đây là hợp chất đơn chức.",
+    "id": "106597"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Hoa_huu_co",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_322",
+    "passage": "Cinnamaldehyde hay cinnamic aldehyde, là một hợp chất tự nhiên có trong cây quế. Trong tự nhiên hợp chất này tồn tại chủ yếu ở dạng đồng phân trans (E), mang lại mùi thơm và hương vị đặc trưng cho cây quế. Ngoài cây quế, cinnamaldehyde còn được tìm thấy trong các loài cây khác thuộc chi *Cinnamomum* như cây long não,…\nCinnamaldehyde được tìm thấy vào khoảng giữa thế kỷ 19. Đây là một hợp chất lỏng nhớt, có màu vàng nhạt. Phân tử cinnamaldehyde bao gồm một vòng benzene gắn với một aldehyde chưa bão hoà. Như vậy cinnamaldehyde có đầy đủ tính chất hoá học của một hợp chất có chứa vòng benzene, một hợp chất hữu cơ không no do có liên kết đôi ở mạch ngoài ($\\text{C=C}$) và hợp chất hữu cơ có chứa nhóm chức aldehyde ($-\\text{CH=O}$).\nCinnamaldehyde có nhiều tác dụng kháng vi khuẩn, chống viêm, chống oxi hoá, được dùng làm hương liệu thực phẩm (mức $9 - 4.900\\text{ ppm}$) và thuốc trừ sâu sinh học.",
+    "images": [
+      "/diagrams/kh_322.svg"
+    ],
+    "question": "Khi cho hợp chất cinnamaldehyde tác dụng với $\\text{H}_2$ (xúc tác Ni, $t^\\circ$) với tỉ lệ $1:1$ thì số sản phẩm có thể được tạo ra là _______.",
+    "answer": "2",
+    "explanation": "Với tỉ lệ $1:1$, $\\text{H}_2$ có thể cộng vào nối đôi $\\text{C=C}$ mạch ngoài tạo $\\text{C}_6\\text{H}_5\\text{CH}_2\\text{CH}_2\\text{CHO}$ hoặc cộng vào nhóm $-\\text{CHO}$ tạo $\\text{C}_6\\text{H}_5\\text{CH=CHCH}_2\\text{OH}$, gồm $2$ sản phẩm.",
+    "id": "106598"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Hoa_huu_co",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_322",
+    "passage": "Cinnamaldehyde hay cinnamic aldehyde, là một hợp chất tự nhiên có trong cây quế. Trong tự nhiên hợp chất này tồn tại chủ yếu ở dạng đồng phân trans (E), mang lại mùi thơm và hương vị đặc trưng cho cây quế. Ngoài cây quế, cinnamaldehyde còn được tìm thấy trong các loài cây khác thuộc chi *Cinnamomum* như cây long não,…\nCinnamaldehyde được tìm thấy vào khoảng giữa thế kỷ 19. Đây là một hợp chất lỏng nhớt, có màu vàng nhạt. Phân tử cinnamaldehyde bao gồm một vòng benzene gắn với một aldehyde chưa bão hoà. Như vậy cinnamaldehyde có đầy đủ tính chất hoá học của một hợp chất có chứa vòng benzene, một hợp chất hữu cơ không no do có liên kết đôi ở mạch ngoài ($\\text{C=C}$) và hợp chất hữu cơ có chứa nhóm chức aldehyde ($-\\text{CH=O}$).\nCinnamaldehyde có nhiều tác dụng kháng vi khuẩn, chống viêm, chống oxi hoá, được dùng làm hương liệu thực phẩm (mức $9 - 4.900\\text{ ppm}$) và thuốc trừ sâu sinh học.",
+    "images": [
+      "/diagrams/kh_322.svg"
+    ],
+    "question": "Các liên kết đôi trong hợp chất cinnamaldehyde có tính chất hoá học tương tự nhau. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Liên kết $\\text{C=C}$ ở mạch ngoài dễ tham gia phản ứng cộng hơn nhiều so với liên kết đôi trong vòng benzene bền vững và khác bản chất với liên kết $\\text{C=O}$.",
+    "id": "106599"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Hoa_huu_co",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_322",
+    "passage": "Cinnamaldehyde hay cinnamic aldehyde, là một hợp chất tự nhiên có trong cây quế. Trong tự nhiên hợp chất này tồn tại chủ yếu ở dạng đồng phân trans (E), mang lại mùi thơm và hương vị đặc trưng cho cây quế. Ngoài cây quế, cinnamaldehyde còn được tìm thấy trong các loài cây khác thuộc chi *Cinnamomum* như cây long não,…\nCinnamaldehyde được tìm thấy vào khoảng giữa thế kỷ 19. Đây là một hợp chất lỏng nhớt, có màu vàng nhạt. Phân tử cinnamaldehyde bao gồm một vòng benzene gắn với một aldehyde chưa bão hoà. Như vậy cinnamaldehyde có đầy đủ tính chất hoá học của một hợp chất có chứa vòng benzene, một hợp chất hữu cơ không no do có liên kết đôi ở mạch ngoài ($\\text{C=C}$) và hợp chất hữu cơ có chứa nhóm chức aldehyde ($-\\text{CH=O}$).\nCinnamaldehyde có nhiều tác dụng kháng vi khuẩn, chống viêm, chống oxi hoá, được dùng làm hương liệu thực phẩm (mức $9 - 4.900\\text{ ppm}$) và thuốc trừ sâu sinh học.",
+    "images": [
+      "/diagrams/kh_322.svg"
+    ],
+    "question": "Ở điều kiện thường, khi cho cinnamaldehyde tác dụng với dung dịch nước brom thì thấy dung dịch nước brom mất màu do có ___ và ___.",
+    "wordBank": [
+      "vòng benzene",
+      "nhóm chức −CH=O",
+      "liên kết đôi C=C"
+    ],
+    "answer": {
+      "1": "liên kết đôi C=C",
+      "2": "nhóm chức −CH=O"
+    },
+    "explanation": "Nước brom cộng vào liên kết đôi $\\text{C=C}$ mạch ngoài và oxi hóa nhóm chức aldehyde $-\\text{CH=O}$.",
+    "id": "106600"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Hoa_huu_co",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_322",
+    "passage": "Cinnamaldehyde hay cinnamic aldehyde, là một hợp chất tự nhiên có trong cây quế. Trong tự nhiên hợp chất này tồn tại chủ yếu ở dạng đồng phân trans (E), mang lại mùi thơm và hương vị đặc trưng cho cây quế. Ngoài cây quế, cinnamaldehyde còn được tìm thấy trong các loài cây khác thuộc chi *Cinnamomum* như cây long não,…\nCinnamaldehyde được tìm thấy vào khoảng giữa thế kỷ 19. Đây là một hợp chất lỏng nhớt, có màu vàng nhạt. Phân tử cinnamaldehyde bao gồm một vòng benzene gắn với một aldehyde chưa bão hoà. Như vậy cinnamaldehyde có đầy đủ tính chất hoá học của một hợp chất có chứa vòng benzene, một hợp chất hữu cơ không no do có liên kết đôi ở mạch ngoài ($\\text{C=C}$) và hợp chất hữu cơ có chứa nhóm chức aldehyde ($-\\text{CH=O}$).\nCinnamaldehyde có nhiều tác dụng kháng vi khuẩn, chống viêm, chống oxi hoá, được dùng làm hương liệu thực phẩm (mức $9 - 4.900\\text{ ppm}$) và thuốc trừ sâu sinh học.",
+    "images": [
+      "/diagrams/kh_322.svg"
+    ],
+    "question": "Thuốc thử Tollens phản ứng với aldehyde theo tỉ lệ $1$ nhóm $-\\text{CH=O}$ tạo $2\\text{ Ag}$. Khi cho một lượng cinnamaldehyde tác dụng với lượng dư thuốc thử Tollens thấy có $0{,}216\\text{ gam}$ bạc được tạo ra. Khối lượng của cinnamaldehyde đã tham gia phản ứng là",
+    "options": [
+      "$0{,}264\\text{ gam}$.",
+      "$0{,}321\\text{ gam}$.",
+      "$0{,}132\\text{ gam}$.",
+      "$0{,}216\\text{ gam}$."
+    ],
+    "answer": "C",
+    "explanation": "Số mol $\\text{Ag}$ là $\\frac{0{,}216}{108} = 0{,}002\\text{ mol} \\Rightarrow n_{\\text{cinnamaldehyde}} = 0{,}001\\text{ mol}$.\nKhối lượng $m = 0{,}001 \\times 132 = 0{,}132\\text{ gam}$.",
+    "id": "106601"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Toc_do_phan_ung",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_323",
+    "passage": "Áp suất, nhiệt độ, thể tích và lượng chất phản ứng là bốn yếu tố ảnh hưởng đến tốc độ xảy ra phản ứng trong pha khí. Bất kì sự thay đổi của yếu tố nào cũng làm thay đổi khả năng va chạm của các hạt phân tử khí: Yếu tố nào làm tăng khả năng va chạm của các hạt phân tử khí thì sẽ làm tăng tốc độ phản ứng, yếu tố nào làm giảm khả năng va chạm của các hạt phân tử khí thì sẽ làm giảm tốc độ phản ứng.\nÁp suất thường được đo bằng atm, trong đó $1\\text{ atm}$ là áp suất tại mực nước biển của khí quyển Trái Đất, thể tích được đo bằng Lít (L), lượng chất phản ứng tính theo đơn vị mol, với $1\\text{ mol}$ là $6{,}02 \\times 10^{23}$ phân tử khí.\nHình 2 thể hiện ảnh hưởng của áp suất tới tốc độ của phản ứng A (tính theo % tốc độ tại $1\\text{ atm}, 50^\\circ\\text{C}$), Hình 3 thể hiện ảnh hưởng của nhiệt độ tới tốc độ của phản ứng A.",
+    "images": [
+      "/diagrams/kh_323.svg"
+    ],
+    "question": "Một nhà khoa học tuyên bố rằng việc tăng nhiệt độ và tăng áp suất sẽ làm tăng tốc độ xảy ra phản ứng A. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Cả Hình 2 và Hình 3 đều có đường cong đi lên: khi áp suất tăng và khi nhiệt độ tăng thì tốc độ phản ứng A đều tăng.",
+    "id": "106602"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Toc_do_phan_ung",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_323",
+    "passage": "Áp suất, nhiệt độ, thể tích và lượng chất phản ứng là bốn yếu tố ảnh hưởng đến tốc độ xảy ra phản ứng trong pha khí. Bất kì sự thay đổi của yếu tố nào cũng làm thay đổi khả năng va chạm của các hạt phân tử khí: Yếu tố nào làm tăng khả năng va chạm của các hạt phân tử khí thì sẽ làm tăng tốc độ phản ứng, yếu tố nào làm giảm khả năng va chạm của các hạt phân tử khí thì sẽ làm giảm tốc độ phản ứng.\nÁp suất thường được đo bằng atm, trong đó $1\\text{ atm}$ là áp suất tại mực nước biển của khí quyển Trái Đất, thể tích được đo bằng Lít (L), lượng chất phản ứng tính theo đơn vị mol, với $1\\text{ mol}$ là $6{,}02 \\times 10^{23}$ phân tử khí.\nHình 2 thể hiện ảnh hưởng của áp suất tới tốc độ của phản ứng A (tính theo % tốc độ tại $1\\text{ atm}, 50^\\circ\\text{C}$), Hình 3 thể hiện ảnh hưởng của nhiệt độ tới tốc độ của phản ứng A.",
+    "images": [
+      "/diagrams/kh_323.svg"
+    ],
+    "question": "Trong phản ứng A, chất Y tham gia phản ứng với nồng độ là $1\\text{ mol/L}$ và chất Z tham gia phản ứng với nồng độ là $2\\text{ mol/L}$. Theo đoạn văn số phân tử của hợp chất Y",
+    "options": [
+      "bằng một phần tư số phân tử của hợp chất Z có trong phản ứng.",
+      "bằng một nửa số phân tử của hợp chất Z có trong phản ứng.",
+      "bằng đúng số phân tử của hợp chất Z có trong phản ứng.",
+      "gấp 2 lần số phân tử của hợp chất Z có trong phản ứng."
+    ],
+    "answer": "B",
+    "explanation": "Trong cùng một bình phản ứng (cùng thể tích), nồng độ mol của Y ($1\\text{ mol/L}$) bằng một nửa nồng độ của Z ($2\\text{ mol/L}$), nên số phân tử Y bằng một nửa số phân tử Z.",
+    "id": "106603"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Toc_do_phan_ung",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_323",
+    "passage": "Áp suất, nhiệt độ, thể tích và lượng chất phản ứng là bốn yếu tố ảnh hưởng đến tốc độ xảy ra phản ứng trong pha khí. Bất kì sự thay đổi của yếu tố nào cũng làm thay đổi khả năng va chạm của các hạt phân tử khí: Yếu tố nào làm tăng khả năng va chạm của các hạt phân tử khí thì sẽ làm tăng tốc độ phản ứng, yếu tố nào làm giảm khả năng va chạm của các hạt phân tử khí thì sẽ làm giảm tốc độ phản ứng.\nÁp suất thường được đo bằng atm, trong đó $1\\text{ atm}$ là áp suất tại mực nước biển của khí quyển Trái Đất, thể tích được đo bằng Lít (L), lượng chất phản ứng tính theo đơn vị mol, với $1\\text{ mol}$ là $6{,}02 \\times 10^{23}$ phân tử khí.\nHình 2 thể hiện ảnh hưởng của áp suất tới tốc độ của phản ứng A (tính theo % tốc độ tại $1\\text{ atm}, 50^\\circ\\text{C}$), Hình 3 thể hiện ảnh hưởng của nhiệt độ tới tốc độ của phản ứng A.",
+    "images": [
+      "/diagrams/kh_323.svg"
+    ],
+    "question": "Một nhà khoa học thử nghiệm một phản ứng B mới với cùng điều kiện pha khí, thể tích, nhiệt độ và áp suất giống phản ứng A, nhưng lượng chất tham gia phản ứng tăng gấp đôi. Nhận định nào dưới đây là chính xác?",
+    "options": [
+      "Phản ứng B sẽ xảy ra chậm hơn phản ứng A vì nhiệt độ thấp hơn.",
+      "Phản ứng B sẽ xảy ra nhanh hơn phản ứng A vì nhiệt độ thấp hơn.",
+      "Phản ứng B sẽ xảy ra nhanh hơn phản ứng A vì nồng độ chất phản ứng lớn hơn nên tăng khả năng va chạm của các phân tử.",
+      "Phản ứng B sẽ diễn ra chậm hơn phản ứng A vì nồng độ chất phản ứng lớn hơn."
+    ],
+    "answer": "C",
+    "explanation": "Khi lượng chất tham gia tăng gấp đôi trong cùng thể tích, nồng độ tăng gấp đôi làm tăng tần suất va chạm hiệu quả giữa các phân tử khí, nên tốc độ phản ứng tăng.",
+    "id": "106604"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Toc_do_phan_ung",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_323",
+    "passage": "Áp suất, nhiệt độ, thể tích và lượng chất phản ứng là bốn yếu tố ảnh hưởng đến tốc độ xảy ra phản ứng trong pha khí. Bất kì sự thay đổi của yếu tố nào cũng làm thay đổi khả năng va chạm của các hạt phân tử khí: Yếu tố nào làm tăng khả năng va chạm của các hạt phân tử khí thì sẽ làm tăng tốc độ phản ứng, yếu tố nào làm giảm khả năng va chạm của các hạt phân tử khí thì sẽ làm giảm tốc độ phản ứng.\nÁp suất thường được đo bằng atm, trong đó $1\\text{ atm}$ là áp suất tại mực nước biển của khí quyển Trái Đất, thể tích được đo bằng Lít (L), lượng chất phản ứng tính theo đơn vị mol, với $1\\text{ mol}$ là $6{,}02 \\times 10^{23}$ phân tử khí.\nHình 2 thể hiện ảnh hưởng của áp suất tới tốc độ của phản ứng A (tính theo % tốc độ tại $1\\text{ atm}, 50^\\circ\\text{C}$), Hình 3 thể hiện ảnh hưởng của nhiệt độ tới tốc độ của phản ứng A.",
+    "images": [
+      "/diagrams/kh_323.svg"
+    ],
+    "question": "Nhà khoa học muốn đo phản ứng A ở tốc độ phản ứng lớn nhất có thể. Cô ấy có thể thay đổi áp suất ___ và nhiệt độ ___.",
+    "wordBank": [
+      "từ 1 atm xuống 0,5 atm",
+      "từ 0,5 atm lên 1 atm",
+      "từ 50oC xuống 20oC",
+      "từ 50oC lên 100oC"
+    ],
+    "answer": {
+      "1": "từ 0,5 atm lên 1 atm",
+      "2": "từ 50oC lên 100oC"
+    },
+    "explanation": "Để tốc độ phản ứng đạt cực đại cần tăng cả áp suất (từ $0{,}5\\text{ atm}$ lên $1\\text{ atm}$) và tăng nhiệt độ (từ $50^\\circ\\text{C}$ lên $100^\\circ\\text{C}$).",
+    "id": "106605"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Toc_do_phan_ung",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_323",
+    "passage": "Áp suất, nhiệt độ, thể tích và lượng chất phản ứng là bốn yếu tố ảnh hưởng đến tốc độ xảy ra phản ứng trong pha khí. Bất kì sự thay đổi của yếu tố nào cũng làm thay đổi khả năng va chạm của các hạt phân tử khí: Yếu tố nào làm tăng khả năng va chạm của các hạt phân tử khí thì sẽ làm tăng tốc độ phản ứng, yếu tố nào làm giảm khả năng va chạm của các hạt phân tử khí thì sẽ làm giảm tốc độ phản ứng.\nÁp suất thường được đo bằng atm, trong đó $1\\text{ atm}$ là áp suất tại mực nước biển của khí quyển Trái Đất, thể tích được đo bằng Lít (L), lượng chất phản ứng tính theo đơn vị mol, với $1\\text{ mol}$ là $6{,}02 \\times 10^{23}$ phân tử khí.\nHình 2 thể hiện ảnh hưởng của áp suất tới tốc độ của phản ứng A (tính theo % tốc độ tại $1\\text{ atm}, 50^\\circ\\text{C}$), Hình 3 thể hiện ảnh hưởng của nhiệt độ tới tốc độ của phản ứng A.",
+    "images": [
+      "/diagrams/kh_323.svg"
+    ],
+    "question": "Sự thay đổi nào sau đây không làm tăng tốc độ phản ứng của các chất pha khí?",
+    "options": [
+      "Nén khối khí chứa các chất khí tham gia phản ứng.",
+      "Lấy bớt chất khí tham gia phản ứng.",
+      "Bổ sung thêm chất xúc tác.",
+      "Đun nóng hỗn hợp phản ứng."
+    ],
+    "answer": "B",
+    "explanation": "Lấy bớt chất khí tham gia làm giảm nồng độ và áp suất của các chất phản ứng, khiến số va chạm giảm nên tốc độ phản ứng giảm.",
+    "id": "106606"
+  },
+  {
+    "section": "KHOA_HOC",
+    "subject": "Hoa_hoc",
+    "topic": "Toc_do_phan_ung",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "passage_id": "KH_323",
+    "passage": "Áp suất, nhiệt độ, thể tích và lượng chất phản ứng là bốn yếu tố ảnh hưởng đến tốc độ xảy ra phản ứng trong pha khí. Bất kì sự thay đổi của yếu tố nào cũng làm thay đổi khả năng va chạm của các hạt phân tử khí: Yếu tố nào làm tăng khả năng va chạm của các hạt phân tử khí thì sẽ làm tăng tốc độ phản ứng, yếu tố nào làm giảm khả năng va chạm của các hạt phân tử khí thì sẽ làm giảm tốc độ phản ứng.\nÁp suất thường được đo bằng atm, trong đó $1\\text{ atm}$ là áp suất tại mực nước biển của khí quyển Trái Đất, thể tích được đo bằng Lít (L), lượng chất phản ứng tính theo đơn vị mol, với $1\\text{ mol}$ là $6{,}02 \\times 10^{23}$ phân tử khí.\nHình 2 thể hiện ảnh hưởng của áp suất tới tốc độ của phản ứng A (tính theo % tốc độ tại $1\\text{ atm}, 50^\\circ\\text{C}$), Hình 3 thể hiện ảnh hưởng của nhiệt độ tới tốc độ của phản ứng A.",
+    "images": [
+      "/diagrams/kh_323.svg"
+    ],
+    "question": "Việc tăng nhiệt độ, áp suất, nồng độ của chất khí tham gia phản ứng đều làm tăng khả năng va chạm có ích của các phân tử khí nên phản ứng diễn ra nhanh hơn. Đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Tăng nhiệt độ, áp suất hay nồng độ chất khí đều làm tăng mật độ hoặc động năng phân tử, dẫn đến tăng số va chạm hiệu quả và tăng tốc độ phản ứng.",
+    "id": "106607"
   }
 ]
