@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" width="460" height="280" font-family="Arial, sans-serif" font-size="10">
+  <rect width="460" height="280" fill="#ffffff"/>
+  <!-- Đồ thị 1 (Vận tốc máu: II cao -> III thấp -> I tăng nhẹ) -->
+  <g transform="translate(30,15)">
+    <line x1="25" y1="90" x2="185" y2="90" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="25" y1="90" x2="25" y2="10" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 30,22 Q 70,22 95,82 Q 120,38 175,38" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4,3"/>
+    <text x="50" y="104">II</text><text x="95" y="104">III</text><text x="145" y="104">I</text>
+    <text x="105" y="120" text-anchor="middle" font-weight="bold">Đồ thị 1</text>
+  </g>
+  <!-- Đồ thị 2 (Tổng tiết diện: II thấp -> III cao nhất -> I thấp) -->
+  <g transform="translate(245,15)">
+    <line x1="25" y1="90" x2="185" y2="90" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="25" y1="90" x2="25" y2="10" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 30,78 Q 95,5 175,70" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4,3"/>
+    <text x="50" y="104">II</text><text x="95" y="104">III</text><text x="145" y="104">I</text>
+    <text x="105" y="120" text-anchor="middle" font-weight="bold">Đồ thị 2</text>
+  </g>
+  <!-- Đồ thị 3 (Huyết áp: II cao -> III trung bình -> I thấp) -->
+  <g transform="translate(30,150)">
+    <line x1="25" y1="90" x2="185" y2="90" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="25" y1="90" x2="25" y2="10" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 30,18 Q 75,76 175,84" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4,3"/>
+    <text x="50" y="104">II</text><text x="95" y="104">III</text><text x="145" y="104">I</text>
+    <text x="105" y="120" text-anchor="middle" font-weight="bold">Đồ thị 3</text>
+  </g>
+  <!-- Đồ thị 4 (Sai: III -> I -> II tăng dần) -->
+  <g transform="translate(245,150)">
+    <line x1="25" y1="90" x2="185" y2="90" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="25" y1="90" x2="25" y2="10" stroke="#1e293b" stroke-width="1.5"/>
+    <path d="M 30,84 Q 130,76 175,20" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="4,3"/>
+    <text x="50" y="104">III</text><text x="95" y="104">I</text><text x="145" y="104">II</text>
+    <text x="105" y="120" text-anchor="middle" font-weight="bold">Đồ thị 4</text>
+  </g>
+</svg>

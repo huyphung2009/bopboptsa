@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220" font-family="Arial, sans-serif" font-size="11">
+  <rect width="420" height="220" fill="#ffffff"/>
+  <!-- State 1: Before collision -->
+  <g transform="translate(30,25)">
+    <line x1="20" y1="45" x2="260" y2="45" stroke="#b91c1c" stroke-width="1.8"/>
+    <line x1="260" y1="10" x2="260" y2="45" stroke="#b91c1c" stroke-width="1.8"/>
+    <path d="M 35,28 L 58,28 Q 66,28 66,34 Q 66,40 58,40 L 35,40 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+    <line x1="74" y1="34" x2="112" y2="34" stroke="#b91c1c" stroke-width="1.5"/>
+    <polygon points="116,34 108,30 108,38" fill="#b91c1c"/>
+    <text x="93" y="27" text-anchor="middle" font-style="italic">v</text>
+    <rect x="135" y="15" width="36" height="30" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+    <path d="M 171,30 L 185,30 C 190,15 198,45 203,30 C 208,15 216,45 221,30 C 226,15 234,45 239,30 L 260,30" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+    <text x="50" y="6" text-anchor="middle" font-weight="bold">viên đạn</text>
+    <text x="153" y="6" text-anchor="middle" font-weight="bold">vật</text>
+    <text x="212" y="6" text-anchor="middle" font-weight="bold">lò xo</text>
+  </g>
+  <!-- State 2: Max compression -->
+  <g transform="translate(30,125)">
+    <line x1="20" y1="45" x2="260" y2="45" stroke="#b91c1c" stroke-width="1.8"/>
+    <line x1="260" y1="10" x2="260" y2="45" stroke="#b91c1c" stroke-width="1.8"/>
+    <rect x="175" y="15" width="36" height="30" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+    <path d="M 165,24 L 188,24 Q 196,24 196,30 Q 196,36 188,36 L 165,36 Z" fill="#fecaca" stroke="#b91c1c" stroke-width="1.5"/>
+    <path d="M 211,30 L 220,30 C 223,15 227,45 230,30 C 233,15 237,45 240,30 C 243,15 247,45 250,30 L 260,30" fill="none" stroke="#b91c1c" stroke-width="1.6"/>
+    <!-- Compression x -->
+    <line x1="135" y1="45" x2="135" y2="62" stroke="#64748b" stroke-dasharray="3,2"/>
+    <line x1="175" y1="45" x2="175" y2="62" stroke="#64748b" stroke-dasharray="3,2"/>
+    <line x1="135" y1="58" x2="175" y2="58" stroke="#1e293b" stroke-width="1.2"/>
+    <text x="155" y="72" text-anchor="middle" font-style="italic" font-weight="bold">x</text>
+    <text x="275" y="34" font-weight="bold">Lò xo nén cực đại</text>
+  </g>
+</svg>
