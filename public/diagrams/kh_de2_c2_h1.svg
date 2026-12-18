@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#ffffff"/>
+  <text x="320" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e293b">Hình 1. Đồ thị động năng, thế năng đàn hồi, thế năng hấp dẫn theo thời gian</text>
+  <!-- Plot area: x from 75 to 495 (width 420, t=0..2.0 => 210px/s), y from 295 down to 45 (height 250, E=0..5000 => 0.05px/J) -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3">
+    <!-- Horizontal grid lines every 500 J -->
+    <line x1="75" y1="270" x2="495" y2="270"/>
+    <line x1="75" y1="245" x2="495" y2="245"/>
+    <line x1="75" y1="220" x2="495" y2="220"/>
+    <line x1="75" y1="195" x2="495" y2="195"/>
+    <line x1="75" y1="170" x2="495" y2="170"/>
+    <line x1="75" y1="145" x2="495" y2="145"/>
+    <line x1="75" y1="120" x2="495" y2="120"/>
+    <line x1="75" y1="95" x2="495" y2="95"/>
+    <line x1="75" y1="70" x2="495" y2="70"/>
+    <!-- Vertical grid lines every 0.2 s -->
+    <line x1="117" y1="45" x2="117" y2="295"/>
+    <line x1="159" y1="45" x2="159" y2="295"/>
+    <line x1="201" y1="45" x2="201" y2="295"/>
+    <line x1="243" y1="45" x2="243" y2="295"/>
+    <line x1="285" y1="45" x2="285" y2="295"/>
+    <line x1="327" y1="45" x2="327" y2="295"/>
+    <line x1="369" y1="45" x2="369" y2="295"/>
+    <line x1="411" y1="45" x2="411" y2="295"/>
+    <line x1="453" y1="45" x2="453" y2="295"/>
+  </g>
+  <!-- Axes box -->
+  <rect x="75" y="45" width="420" height="250" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Y ticks & labels -->
+  <g font-family="Arial, sans-serif" font-size="11" fill="#334155" text-anchor="end">
+    <text x="68" y="299">0</text>
+    <text x="68" y="249">1000</text>
+    <text x="68" y="199">2000</text>
+    <text x="68" y="149">3000</text>
+    <text x="68" y="99">4000</text>
+    <text x="68" y="49">5000</text>
+  </g>
+  <text x="22" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1e293b" transform="rotate(-90 22 170)">Các năng lượng (J)</text>
+  <!-- X ticks & labels -->
+  <g font-family="Arial, sans-serif" font-size="10.5" fill="#334155" text-anchor="middle">
+    <text x="75" y="312">0</text>
+    <text x="117" y="312">0.2</text>
+    <text x="159" y="312">0.4</text>
+    <text x="201" y="312">0.6</text>
+    <text x="243" y="312">0.8</text>
+    <text x="285" y="312">1.0</text>
+    <text x="327" y="312">1.2</text>
+    <text x="369" y="312">1.4</text>
+    <text x="411" y="312">1.6</text>
+    <text x="453" y="312">1.8</text>
+    <text x="495" y="312">2.0</text>
+  </g>
+  <text x="285" y="335" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#1e293b">Thời gian (s)</text>
+
+  <!-- Đường A (Động năng - squares): (0,4000),(0.1,3550),(0.2,2900),(0.3,2100),(0.4,1620),(0.5,1250),(0.6,1020),(0.7,850),(0.8,700),(0.9,550),(1.0,450),(1.1,460),(1.2,520),(1.3,620),(1.4,700),(1.5,1050),(1.6,1350),(1.7,1380),(1.8,1000),(1.9,500),(2.0,150) -->
+  <g fill="#2563eb">
+    <rect x="72" y="92" width="6" height="6"/><rect x="93" y="114.5" width="6" height="6"/><rect x="114" y="147" width="6" height="6"/>
+    <rect x="135" y="187" width="6" height="6"/><rect x="156" y="211" width="6" height="6"/><rect x="177" y="229.5" width="6" height="6"/>
+    <rect x="198" y="241" width="6" height="6"/><rect x="219" y="249.5" width="6" height="6"/><rect x="240" y="257" width="6" height="6"/>
+    <rect x="261" y="264.5" width="6" height="6"/><rect x="282" y="269.5" width="6" height="6"/><rect x="303" y="269" width="6" height="6"/>
+    <rect x="324" y="266" width="6" height="6"/><rect x="345" y="261" width="6" height="6"/><rect x="366" y="257" width="6" height="6"/>
+    <rect x="387" y="239.5" width="6" height="6"/><rect x="408" y="224.5" width="6" height="6"/><rect x="429" y="223" width="6" height="6"/>
+    <rect x="450" y="242" width="6" height="6"/><rect x="471" y="267" width="6" height="6"/><rect x="492" y="284.5" width="6" height="6"/>
+  </g>
+
+  <!-- Đường B (Thế năng trọng trường - circles): (0,750),(0.1,800),(0.2,850),(0.3,900),(0.4,1000),(0.5,1120),(0.6,1250),(0.7,1400),(0.8,1500),(0.9,1650),(1.0,1750),(1.1,1880),(1.2,2050),(1.3,2250),(1.4,2500),(1.5,2780),(1.6,3150),(1.7,3550),(1.8,4050),(1.9,4650),(2.0,4750) -->
+  <g fill="#dc2626">
+    <circle cx="75" cy="257.5" r="3"/><circle cx="96" cy="255" r="3"/><circle cx="117" cy="252.5" r="3"/>
+    <circle cx="138" cy="250" r="3"/><circle cx="159" cy="245" r="3"/><circle cx="180" cy="239" r="3"/>
+    <circle cx="201" cy="232.5" r="3"/><circle cx="222" cy="225" r="3"/><circle cx="243" cy="220" r="3"/>
+    <circle cx="264" cy="212.5" r="3"/><circle cx="285" cy="207.5" r="3"/><circle cx="306" cy="201" r="3"/>
+    <circle cx="327" cy="192.5" r="3"/><circle cx="348" cy="182.5" r="3"/><circle cx="369" cy="170" r="3"/>
+    <circle cx="390" cy="156" r="3"/><circle cx="411" cy="137.5" r="3"/><circle cx="432" cy="117.5" r="3"/>
+    <circle cx="453" cy="92.5" r="3"/><circle cx="474" cy="62.5" r="3"/><circle cx="495" cy="57.5" r="3"/>
+  </g>
+
+  <!-- Đường C (Thế năng đàn hồi - triangles): (0,0),(0.1,420),(0.2,1100),(0.3,1820),(0.4,2050),(0.5,2280),(0.6,2450),(0.7,2520),(0.8,2620),(0.9,2640),(1.0,2580),(1.1,2400),(1.2,2120),(1.3,1800),(1.4,1400),(1.5,820),(1.6,350),(1.7,50),(1.8,0),(1.9,0),(2.0,0) -->
+  <g fill="#059669">
+    <polygon points="75,291 71.5,297 78.5,297"/>
+    <polygon points="96,270 92.5,276 99.5,276"/>
+    <polygon points="117,236 113.5,242 120.5,242"/>
+    <polygon points="138,200 134.5,206 141.5,206"/>
+    <polygon points="159,188.5 155.5,194.5 162.5,194.5"/>
+    <polygon points="180,177 176.5,183 183.5,183"/>
+    <polygon points="201,168.5 197.5,174.5 204.5,174.5"/>
+    <polygon points="222,165 218.5,171 225.5,171"/>
+    <polygon points="243,160 239.5,166 246.5,166"/>
+    <polygon points="264,159 260.5,165 267.5,165"/>
+    <polygon points="285,162 281.5,168 288.5,168"/>
+    <polygon points="306,171 302.5,177 309.5,177"/>
+    <polygon points="327,185 323.5,191 330.5,191"/>
+    <polygon points="348,201 344.5,207 351.5,207"/>
+    <polygon points="369,221 365.5,227 372.5,227"/>
+    <polygon points="390,250 386.5,256 393.5,256"/>
+    <polygon points="411,273.5 407.5,279.5 414.5,279.5"/>
+    <polygon points="432,288.5 428.5,294.5 435.5,294.5"/>
+    <polygon points="453,291 449.5,297 456.5,297"/>
+    <polygon points="474,291 470.5,297 477.5,297"/>
+    <polygon points="495,291 491.5,297 498.5,297"/>
+  </g>
+
+  <!-- Legend -->
+  <rect x="515" y="135" width="110" height="78" fill="#f8fafc" stroke="#475569" stroke-width="1" rx="4"/>
+  <rect x="526" y="150" width="7" height="7" fill="#2563eb"/>
+  <text x="540" y="157" font-family="Arial, sans-serif" font-size="11.5" fill="#1e293b">Đường A</text>
+  <circle cx="529.5" cy="174" r="3.5" fill="#dc2626"/>
+  <text x="540" y="178" font-family="Arial, sans-serif" font-size="11.5" fill="#1e293b">Đường B</text>
+  <polygon points="529.5,191 525.5,198 533.5,198" fill="#059669"/>
+  <text x="540" y="199" font-family="Arial, sans-serif" font-size="11.5" fill="#1e293b">Đường C</text>
+</svg>

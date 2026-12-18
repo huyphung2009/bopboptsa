@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" width="460" height="320">
+  <rect width="460" height="320" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Plot background -->
+  <rect x="85" y="45" width="320" height="215" fill="#f1f5f9"/>
+  <!-- Axes -->
+  <line x1="85" y1="260" x2="420" y2="260" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="85" y1="260" x2="85" y2="30" stroke="#1e293b" stroke-width="2" marker-end="url(#arrow)"/>
+  <!-- Y ticks: 0 at 260, 1250 at 55 => 205px / 1250 = 0.164 px/unit => 250 units = 41px -->
+  <g stroke="#1e293b" stroke-width="1.5">
+    <line x1="81" y1="219" x2="89" y2="219"/>
+    <line x1="81" y1="178" x2="89" y2="178"/>
+    <line x1="81" y1="137" x2="89" y2="137"/>
+    <line x1="81" y1="96" x2="89" y2="96"/>
+    <line x1="81" y1="55" x2="89" y2="55"/>
+    <!-- X ticks: 0 at 85, 10 at 175, 20 at 265, 30 at 355 -->
+    <line x1="175" y1="256" x2="175" y2="264"/>
+    <line x1="265" y1="256" x2="265" y2="264"/>
+    <line x1="355" y1="256" x2="355" y2="264"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="end">
+    <text x="76" y="264">0</text>
+    <text x="76" y="223">250</text>
+    <text x="76" y="182">500</text>
+    <text x="76" y="141">750</text>
+    <text x="76" y="100">1000</text>
+    <text x="76" y="59">1250</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">
+    <text x="85" y="280">0</text>
+    <text x="175" y="280">10</text>
+    <text x="265" y="280">20</text>
+    <text x="355" y="280">30</text>
+  </g>
+  <text x="85" y="20" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">Số mắt đơn</text>
+  <text x="375" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#1e293b">Nhiệt độ (°C)</text>
+  <!-- Curve: from (15°C, ~1080) => (220, 82.9) to (30°C, 750) => (355, 137) -->
+  <line x1="220" y1="83" x2="355" y2="137" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="220" cy="83" r="3.5" fill="#1d4ed8"/>
+  <circle cx="355" cy="137" r="3.5" fill="#1d4ed8"/>
+</svg>
