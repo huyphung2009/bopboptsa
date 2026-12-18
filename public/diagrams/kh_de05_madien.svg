@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" width="460" height="280" font-family="Arial, sans-serif">
+  <rect width="460" height="280" fill="#ffffff"/>
+  <defs>
+    <marker id="arr2" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L6,3 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+  <!-- Beaker -->
+  <path d="M85,95 L85,245 Q85,255 95,255 L365,255 Q375,255 375,245 L375,95" fill="none" stroke="#334155" stroke-width="2.5"/>
+  <!-- Electrolyte -->
+  <rect x="87" y="130" width="286" height="123" fill="#bae6fd" fill-opacity="0.55"/>
+  <text x="230" y="238" font-size="13" font-weight="bold" text-anchor="middle" fill="#0369a1">Dung dịch CuSO₄</text>
+  <!-- DC Source -->
+  <rect x="195" y="18" width="70" height="32" rx="4" fill="#f8fafc" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="230" y="39" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">DC</text>
+  <text x="180" y="32" font-size="14" font-weight="bold" fill="#dc2626">+</text>
+  <text x="272" y="32" font-size="14" font-weight="bold" fill="#2563eb">−</text>
+  <!-- Wires -->
+  <polyline fill="none" stroke="#0f172a" stroke-width="2" points="195,34 140,34 140,105"/>
+  <polyline fill="none" stroke="#0f172a" stroke-width="2" points="265,34 320,34 320,105"/>
+  <!-- Anode (Cu) -->
+  <rect x="125" y="105" width="30" height="105" fill="#d97706" stroke="#92400e" stroke-width="1.5"/>
+  <text x="140" y="96" font-size="12" font-weight="bold" text-anchor="middle" fill="#92400e">Anode (+)</text>
+  <text x="140" y="160" font-size="12" font-weight="bold" text-anchor="middle" fill="#ffffff">Cu</text>
+  <!-- Cathode (Object) -->
+  <rect x="305" y="105" width="30" height="105" rx="3" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+  <text x="320" y="96" font-size="12" font-weight="bold" text-anchor="middle" fill="#334155">Cathode (−)</text>
+  <text x="320" y="155" font-size="11" font-weight="bold" text-anchor="middle" fill="#ffffff">Vật</text>
+  <text x="320" y="170" font-size="11" font-weight="bold" text-anchor="middle" fill="#ffffff">cần mạ</text>
+  <!-- Ion movement -->
+  <line x1="175" y1="175" x2="285" y2="175" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr2)"/>
+  <text x="230" y="166" font-size="13" font-weight="bold" text-anchor="middle" fill="#1d4ed8">Cu²⁺</text>
+</svg>

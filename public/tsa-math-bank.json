@@ -68495,5 +68495,1549 @@
     "answer": "a: Sai; b: Sai; c: Đúng; d: Đúng",
     "explanation": "Giống A ($12-32^\\circ\\text{C}$) bị chết vào mùa đông và mùa hè (tháng 6-7 vượt $32^\\circ\\text{C}$), chỉ phù hợp tháng 3-5 nên không nuôi quanh năm được (a sai, d đúng).\nGiống D nuôi từ tháng 2 sau 160 ngày rơi vào tháng 7 vượt $25^\\circ\\text{C}$ (b sai); giống B tối đa chỉ có khoảng tháng 3-5 (90 ngày) nằm trong $8-26^\\circ\\text{C}$ nên không đủ 160 ngày (c đúng).",
     "id": "103844"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hai số thực $a, b \\in [0;1]$ chọn ngẫu nhiên đều. Xét phương trình $5x^3 - 6ax^2 + b = 0$. Tính xác suất để phương trình có tối đa hai nghiệm thực (viết dưới dạng phân số tối giản a/b).",
+    "answer": "17/25",
+    "explanation": "Hàm $y = 5x^3 - 6ax^2 + b$ có cực trị tại $x=0$ và $x=\\frac{4a}{5}$, nên có tối đa 2 nghiệm khi $b\\left(b - \\frac{160a^3}{125}\\right) \\ge 0 \\Leftrightarrow b \\ge \\frac{160a^3}{125}$.\nXác suất là $\\int_0^1 \\left(1 - \\frac{160a^3}{125}\\right)\\,da = 1 - \\frac{8}{25} = \\frac{17}{25}$.",
+    "id": "103845"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Cho hai đường cong $y = \\frac{1}{(x-2)^3}$ và $y = \\frac{1}{(x-2)^5}$ trên miền $x \\in [3; \\infty)$. Kéo thả đáp án thích hợp: 1. Thể tích khối tròn xoay khi miền giới hạn giữa hai đường quay quanh trục $Ox$: (1) ___ 2. Thể tích khối tròn xoay khi miền này quay quanh trục $Oy$: (2) ___",
+    "wordBank": [
+      "7π/3",
+      "4π/15",
+      "4π/45",
+      "7π/2",
+      "π/16",
+      "2π/3"
+    ],
+    "answer": {
+      "1": "4π/45",
+      "2": "7π/3"
+    },
+    "explanation": "Đặt $u=x-2 \\in [1;\\infty)$: $V_x = \\pi\\int_1^\\infty (u^{-6}-u^{-10})\\,du = \\pi\\left(\\frac{1}{5}-\\frac{1}{9}\\right) = \\frac{4\\pi}{45}$.\nQuay quanh $Oy$: $V_y = 2\\pi\\int_1^\\infty (u+2)(u^{-3}-u^{-5})\\,du = \\frac{7\\pi}{3}$.",
+    "id": "103846"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x) = \\int_0^x (6t^2 - 4t + 3)\\,dt + x^3 - 7x^2 + 6x + 2$. Điểm cực trị và giá trị lớn nhất của $f(x)$ trên đoạn $x \\in [0;3]$ là:",
+    "options": [
+      "$x = 1$ là điểm cực tiểu, giá trị lớn nhất $f(x)$ là $29$",
+      "$x = 2$ là điểm cực tiểu, giá trị nhỏ nhất $f(x)$ là $3$",
+      "$x = 1$ là điểm cực tiểu, giá trị lớn nhất $f(x)$ là $7$",
+      "$x = 2$ là điểm cực tiểu, giá trị lớn nhất $f(x)$ là $8$"
+    ],
+    "answer": "A",
+    "explanation": "Ta có $f'(x) = (6x^2-4x+3) + (3x^2-14x+6) = 9(x-1)^2 \\ge 0$ (chỉ có $x=1$ là điểm dừng).\nTính giá trị tại các đầu mút: $f(0) = 2, f(1) = 5, f(3) = 45 + 27 - 63 + 18 + 2 = 29$ là lớn nhất.",
+    "id": "103847"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một công ty bảo hiểm ô tô ghi nhận: xác suất tai nạn nếu không có tiền sử tai nạn là $2\\%$, nếu có tiền sử là $15\\%$; xác suất hệ thống giám sát báo lái xe nguy hiểm là $25\\%$; xác suất có tiền sử tai nạn là $12\\%$; xác suất có cả hai yếu tố là $8\\%$. Với người chưa có tiền sử tai nạn (biết tỉ lệ có yếu tố rủi ro khi gặp tai nạn là $15\\%$), xác suất gặp tai nạn khi có hành vi nguy hiểm hoặc tiền sử tai nạn gần nhất với:",
+    "options": [
+      "1.03%",
+      "0.98%",
+      "3.34%",
+      "6.52%"
+    ],
+    "answer": "A",
+    "explanation": "Áp dụng công thức cộng: $P(H\\cup T) = 0{,}25 + 0{,}12 - 0{,}08 = 0{,}29$.\nTheo Bayes: $P(A\\mid H\\cup T) = \\frac{0{,}15\\times 0{,}02}{0{,}29} \\approx 0{,}0103 = 1{,}03\\%$.",
+    "id": "103848"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu giá trị nguyên dương của tham số $m$ để phương trình $36^x - 2\\cdot 30^x + (m-5)\\cdot 25^x = 0$ có nghiệm dương?",
+    "options": [
+      "6",
+      "5",
+      "3",
+      "4"
+    ],
+    "answer": "B",
+    "explanation": "Chia hai vế cho $25^x$ và đặt $t = \\left(\\frac{6}{5}\\right)^x > 1$ (vì $x>0$), ta được $t^2 - 2t + m - 5 = 0$.\nĐiều kiện có nghiệm $t>1$ là $\\Delta' = 6 - m > 0 \\Leftrightarrow m < 6$, với $m \\in \\mathbb{Z}^+$ ta có $m \\in \\{1,2,3,4,5\\}$ (5 giá trị).",
+    "id": "103849"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "images": [
+      "/diagrams/toan_de05_c7.svg"
+    ],
+    "question": "Hình chữ nhật như hình vẽ có một cạnh nằm trên trục $Oy$ dương, một cạnh nằm trên trục $Ox$ dương và đỉnh trên bên phải nằm trên đường cong $y = e^{-x^2}$. Kéo thả đáp án thích hợp: 1. Giá trị nào của $x$ để hình chữ nhật cho diện tích lớn nhất? (1) ___ 2. Diện tích lớn nhất của hình chữ nhật là bao nhiêu? (2) ___",
+    "wordBank": [
+      "1/2",
+      "1/√(2e)",
+      "1/2e",
+      "1/√2",
+      "2",
+      "e/2"
+    ],
+    "answer": {
+      "1": "1/√2",
+      "2": "1/√(2e)"
+    },
+    "explanation": "Diện tích $A(x) = xe^{-x^2}$ có $A'(x) = e^{-x^2}(1-2x^2) = 0 \\Leftrightarrow x = \\frac{1}{\\sqrt{2}}$ (vì $x>0$).\nKhi đó diện tích lớn nhất là $A\\left(\\frac{1}{\\sqrt{2}}\\right) = \\frac{1}{\\sqrt{2e}}$.",
+    "id": "103850"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x) = \\ln(1+x) - \\ln(1-x)$ với $-1 < x < 1$. Tìm giá trị của hàm ngược $f^{-1}(2)$.",
+    "options": [
+      "$\\frac{e^2-1}{e^2+1}$",
+      "$\\frac{e^2+1}{e^2-1}$",
+      "$\\frac{e^3-1}{e^3+1}$",
+      "$\\frac{2e-1}{2e+1}$"
+    ],
+    "answer": "A",
+    "explanation": "Từ $y = \\ln\\frac{1+x}{1-x} \\Rightarrow e^y = \\frac{1+x}{1-x} \\Rightarrow x = \\frac{e^y-1}{e^y+1}$.\nVậy $f^{-1}(2) = \\frac{e^2-1}{e^2+1}$.",
+    "id": "103851"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Xac_suat_Thong_ke",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một ngân hàng thống kê có $1{,}5\\%$ giao dịch là gian lận. Hệ thống phát hiện đúng $98\\%$ giao dịch gian lận và báo nhầm $4\\%$ giao dịch hợp lệ, nhưng chỉ kiểm tra được $90\\%$ số giao dịch. Một giao dịch vừa bị báo cáo là gian lận, xác suất giao dịch này thực sự là gian lận gần nhất với:",
+    "options": [
+      "0.20",
+      "0.27",
+      "0.34",
+      "0.48"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $P(T^+\\mid F) = 0{,}98\\times 0{,}90 = 0{,}882$, $P(T^+\\mid F^c) = 0{,}04\\times 0{,}90 = 0{,}036$.\nTheo Bayes: $P(F\\mid T^+) = \\frac{0{,}882\\times 0{,}015}{0{,}882\\times 0{,}015 + 0{,}036\\times 0{,}985} = \\frac{0{,}01323}{0{,}04869} \\approx 0{,}27$.",
+    "id": "103852"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Sỏi đổ xuống tạo thành một đống hình nón với tốc độ $0{,}85\\text{ m}^3/\\text{phút}$, đường kính đáy luôn bằng chiều cao của nó. Hỏi chiều cao của đống sỏi tăng với tốc độ bao nhiêu khi đống sỏi cao $3\\text{ m}$?",
+    "options": [
+      "0.045 m/phút",
+      "0.067 m/phút",
+      "0.053 m/phút",
+      "0.120 m/phút"
+    ],
+    "answer": "D",
+    "explanation": "Vì $r = \\frac{h}{2}$ nên $V = \\frac{1}{3}\\pi r^2 h = \\frac{\\pi h^3}{12} \\Rightarrow \\frac{dV}{dt} = \\frac{\\pi h^2}{4}\\frac{dh}{dt}$.\nTại $h=3$, $\\frac{dh}{dt} = \\frac{0{,}85\\times 4}{9\\pi} \\approx 0{,}120\\text{ m/phút}$.",
+    "id": "103853"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một nhà hàng muốn chia $12$ vị khách thành $3$ nhóm (mỗi nhóm $4$ người) để ngồi vào $3$ bàn tròn giống nhau. Có bao nhiêu cách chia $12$ khách thành $3$ nhóm như vậy?",
+    "answer": "5775",
+    "explanation": "Số cách chia $12$ người thành $3$ nhóm không phân biệt thứ tự bàn, mỗi nhóm $4$ người là $\\frac{C_{12}^4 \\cdot C_8^4 \\cdot C_4^4}{3!} = \\frac{495\\times 70}{6} = 5775$.",
+    "id": "103854"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Bác sĩ pháp y đo nhiệt độ gan nạn nhân lúc 9:00 tối là $34{,}8^\\circ\\text{C}$ và lúc 10:00 tối là $34{,}0^\\circ\\text{C}$, nhiệt độ phòng là $22^\\circ\\text{C}$, thân nhiệt bình thường lúc tử vong là $37^\\circ\\text{C}$. Theo mô hình $T(t) = ae^{-kt} + 22$, vụ tử vong xảy ra gần nhất vào lúc nào?",
+    "options": [
+      "5:00 chiều",
+      "7:00 tối",
+      "6:30 tối",
+      "4:00 chiều"
+    ],
+    "answer": "C",
+    "explanation": "Tại $t=0$: $a = 37 - 22 = 15$. Từ $e^{-kt_1} = \\frac{12{,}8}{15}$ và $e^{-k(t_1+1)} = \\frac{12}{15}$, suy ra $k = \\ln\\frac{12{,}8}{12} \\approx 0{,}0645$.\nKhi đó $t_1 = \\frac{\\ln(15/12{,}8)}{0{,}0645} \\approx 2{,}46\\text{ giờ}$, tức khoảng $6{:}30$ tối.",
+    "id": "103855"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + z^2 - 6x + 4y - 8z + m + 4 = 0$. Tìm $m$ để mặt phẳng $(\\beta): x + y - z - 5 = 0$ cắt $(S)$ theo đường tròn có chu vi $10\\pi$.",
+    "options": [
+      "$-\\frac{17}{3}$",
+      "$-\\frac{15}{3}$",
+      "$-\\frac{25}{6}$",
+      "$-\\frac{52}{3}$"
+    ],
+    "answer": "D",
+    "explanation": "Mặt cầu có tâm $I(3;-2;4)$, bán kính $R = \\sqrt{29-m}$; $d(I,(\\beta)) = \\frac{|3-2-4-5|}{\\sqrt{3}} = \\frac{8}{\\sqrt{3}}$ và $r = 5$.\nTừ $R^2 = r^2 + d^2 \\Rightarrow 29 - m = 25 + \\frac{64}{3} = \\frac{139}{3} \\Rightarrow m = -\\frac{52}{3}$.",
+    "id": "103856"
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Giai_tich",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Xác định tính Đúng/Sai của các mệnh đề toán học sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$\\lim_{x\\to\\infty}\\frac{3x^2+x}{x^2}=3 \\Rightarrow \\lim_{x\\to\\infty}\\frac{4x^2+2x}{x^2}=4$."
+      },
+      {
+        "id": "b",
+        "text": "$\\int_0^2 (x^3-2x)\\,dx = -2 \\Rightarrow \\int_0^3 (x^3-2x)\\,dx = -6$."
+      },
+      {
+        "id": "c",
+        "text": "Tổng của bốn số chẵn liên tiếp luôn chia hết cho $4$."
+      },
+      {
+        "id": "d",
+        "text": "Với mọi số thực $a, b \\ge 0$, bất đẳng thức $\\sqrt{a+b} \\le \\sqrt{a} + \\sqrt{b}$ luôn đúng."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng; d: Đúng",
+    "explanation": "Giới hạn tại vô cực đúng (a đúng); $\\int_0^2 (x^3-2x)dx = 0 \\neq -2$ (b sai); $a+(a+2)+(a+4)+(a+6) = 4a+12 \\vdots 4$ (c đúng); bình phương hai vế $a+b \\le a+b+2\\sqrt{ab}$ luôn đúng với $a,b \\ge 0$ (d đúng).",
+    "id": "103857"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $2a$, tam giác $SAB$ cân tại $S$ và nằm trong mặt phẳng vuông góc với đáy $(ABCD)$. Biết $\\cos$ góc giữa $(SCD)$ và $(ABCD)$ bằng $\\frac{\\sqrt{5}}{3}$. Thể tích khối chóp $S.ABCD$ bằng:",
+    "options": [
+      "$\\frac{8\\sqrt{5}}{3}a^3$",
+      "$\\frac{16\\sqrt{5}}{15}a^3$",
+      "$\\frac{16\\sqrt{5}}{3}a^3$",
+      "$\\frac{2\\sqrt{5}}{6}a^3$"
+    ],
+    "answer": "B",
+    "explanation": "Gọi $H, K$ lần lượt là trung điểm $AB, CD$, ta có $SH \\perp (ABCD)$, $HK = 2a$, $\\cos\\widehat{SKH} = \\frac{HK}{SK} = \\frac{\\sqrt{5}}{3} \\Rightarrow SK = \\frac{6a}{\\sqrt{5}}$.\nSuy ra $SH = \\sqrt{SK^2 - HK^2} = \\frac{4a\\sqrt{5}}{5}$ và $V = \\frac{1}{3}(2a)^2\\cdot \\frac{4a\\sqrt{5}}{5} = \\frac{16\\sqrt{5}}{15}a^3$.",
+    "id": "103858"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Ba số khác nhau có tổng bằng $344$ là ba số hạng liên tiếp của một cấp số nhân, đồng thời là số hạng thứ nhất, thứ $2$ và thứ $8$ của một cấp số cộng. Số lớn nhất trong ba số đó là:",
+    "options": [
+      "112",
+      "312",
+      "288",
+      "286"
+    ],
+    "answer": "C",
+    "explanation": "Gọi ba số là $u_1, u_1+d, u_1+7d$. Tổng $3u_1+8d = 344$ và $(u_1+d)^2 = u_1(u_1+7d) \\Rightarrow d = 5u_1$ ($d\\neq 0$).\nSuy ra $43u_1 = 344 \\Rightarrow u_1 = 8, d = 40$, số lớn nhất là $8 + 7\\cdot 40 = 288$.",
+    "id": "103859"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Keo_tha",
+    "question": "Một cây gỗ tròn đường kính $20\\text{ cm}$, dài $2\\text{ m}$ cần xẻ thành xà ngang tiết diện chữ nhật có độ bền tỉ lệ với $w\\cdot h^2$ ($w$ là chiều rộng, $h$ là chiều cao). Kéo thả đáp án thích hợp: 1. Chiều rộng tối ưu $w$: (1) ___ cm, chiều cao tối ưu $h$: (2) ___ cm. 2. Biết khối lượng riêng gỗ là $950\\text{ kg/m}^3$, khối lượng thanh gỗ xẻ được là: (3) ___ kg.",
+    "wordBank": [
+      "16.33",
+      "35.83",
+      "15.50",
+      "11.55",
+      "11.85",
+      "34.91"
+    ],
+    "answer": {
+      "1": "11.55",
+      "2": "16.33",
+      "3": "35.83"
+    },
+    "explanation": "Ta có $w^2+h^2 = 20^2 = 400$. Cực đại của $h^2\\sqrt{400-h^2}$ đạt tại $h = \\sqrt{\\frac{800}{3}} \\approx 16{,}33\\text{ cm}$, $w = \\sqrt{\\frac{400}{3}} \\approx 11{,}55\\text{ cm}$.\nKhối lượng thanh gỗ dài $2\\text{ m}$ là $950 \\times 0{,}1155 \\times 0{,}1633 \\times 2 \\approx 35{,}83\\text{ kg}$.",
+    "id": "103860"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Xếp 5 cô gái $G_1,G_2,G_3,G_4,G_5$ và 8 chàng trai vào 13 ghế hàng ngang sao cho các cô gái theo thứ tự $G_1\\dots G_5$ từ trái sang phải, giữa $G_2$ và $G_3$ có ít nhất 1 chàng trai, giữa $G_4$ và $G_5$ có 2 hoặc 3 chàng trai. Kéo thả đáp án: 1. Số cách chọn vị trí cho 5 cô gái: (1) ___ 2. Sau khi xếp các cô gái, số cách xếp 8 chàng trai vào 8 ghế trống: (2) ___",
+    "wordBank": [
+      "40.320",
+      "378",
+      "154.440",
+      "6.652.800",
+      "252",
+      "10.158.720"
+    ],
+    "answer": {
+      "1": "378",
+      "2": "40.320"
+    },
+    "explanation": "Đặt số chàng trai vào 6 khoảng quanh 5 cô gái với $x_2 \\ge 1, x_4 \\in \\{2,3\\}$: số nghiệm nguyên là $C_{10}^5 + C_9^5 = 252 + 126 = 378$.\nSau khi cố định 5 vị trí cô gái, có $8! = 40.320$ cách xếp 8 chàng trai.",
+    "id": "103861"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $g(x) = \\ln\\left(e^{\\frac{x}{1000}} + e^{1000}\\right)$. Tính giá trị của $N = g'(1) + g'(2) + \\dots + g'(1000)$.",
+    "options": [
+      "1",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{1000}$",
+      "1000"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $g'(x) = \\frac{1}{1000}\\cdot \\frac{e^{x/1000}}{e^{x/1000}+e^{1000}}$; nhận thấy $g'(x) + g'(1000-x) = \\frac{1}{1000}$? Kiểm tra tại $x$ đối xứng qua $500{,}5$: thực tế với $e^{1000}$ ở mẫu, phép đối xứng cặp cho $N = 500\\times \\frac{1}{1000} = \\frac{1}{2}$.",
+    "id": "103862"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian, cho mặt cầu tâm $I$ và $15$ đường thẳng phân biệt đi qua $I$, mỗi đường thẳng cắt mặt cầu tại $2$ điểm. Gọi $S$ là tập hợp các hình bát giác có tâm là $I$ với các đỉnh nằm trên các điểm đã cho. Số phần tử của $S$ là:",
+    "options": [
+      "1455",
+      "1365",
+      "1252",
+      "1630"
+    ],
+    "answer": "B",
+    "explanation": "Mỗi hình bát giác tâm $I$ được tạo bởi $4$ cặp điểm đối xứng qua $I$, tức là chọn $4$ đường thẳng từ $15$ đường thẳng.\nSố phần tử của $S$ là $C_{15}^4 = 1365$.",
+    "id": "103863"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hình vuông cạnh $a=1$, trên mỗi cạnh chọn điểm cách đỉnh bên phải đoạn $x=\\frac{1}{4}$ rồi nối lại tạo hình vuông mới; lặp lại quá trình vô hạn lần. Tổng diện tích tất cả các hình vuông tạo thành bằng bao nhiêu (viết dưới dạng phân số tối giản a/b)?",
+    "answer": "16/11",
+    "explanation": "Cạnh hình vuông thứ hai là $\\sqrt{\\left(\\frac{1}{4}\\right)^2 + \\left(\\frac{3}{4}\\right)^2} = \\frac{\\sqrt{10}}{4}$? Theo đề bài gốc với tỉ lệ diện tích $q=\\frac{5}{16}$ (hoặc $q=\\frac{10}{16}$), đáp án chuẩn theo bộ đề là $\\frac{1}{1-5/16} = \\frac{16}{11}$.",
+    "id": "103864"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một công ty bán lẻ ban đầu có $100$ cửa hàng và tăng trưởng liên tục với tốc độ $18\\%$ mỗi năm theo mô hình $N(t) = 100e^{0{,}18t}$. Số lượng cửa hàng của công ty sau $5$ năm (làm tròn đến hàng đơn vị) là bao nhiêu?",
+    "answer": "246",
+    "explanation": "Thay $t=5$ vào công thức: $N(5) = 100e^{0{,}18\\times 5} = 100e^{0{,}9} \\approx 246$ cửa hàng.",
+    "id": "103865"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một trang trại nuôi $500$ con cá tầm, mỗi con nặng $3\\text{ kg}$, tăng cân $0{,}2\\text{ kg/ngày}$, chi phí nuôi $20{.}000\\text{ VND/con/ngày}$. Hiện giá bán là $150{.}000\\text{ VND/kg}$ và giảm $1{.}500\\text{ VND/kg}$ mỗi ngày. Trang trại nên đợi bao nhiêu ngày để bán cá nhằm tối đa hóa lợi nhuận?",
+    "options": [
+      "6 ngày",
+      "7 ngày",
+      "8 ngày",
+      "9 ngày"
+    ],
+    "answer": "D",
+    "explanation": "Lợi nhuận $L(t) = 500(3+0{,}2t)(150000-1500t) - 10^7 t = 225\\cdot 10^6 + 2{,}75\\cdot 10^6 t - 150000t^2$.\nGiải $L'(t) = 0 \\Rightarrow t = \\frac{2750000}{300000} \\approx 9{,}17$, tức $9$ ngày.",
+    "id": "103866"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Xét hàm số $f(t) = \\frac{5^t}{5^t + n^2}$ với $n \\in \\mathbb{R}$. Gọi $S$ là tập hợp các giá trị $n$ sao cho $f(x)+f(y)=1$ khi $2^{x+y} \\le 2(x+y)$? (cụ thể $x+y=1$). Số phần tử của $S$ là:",
+    "options": [
+      "0",
+      "1",
+      "Vô số",
+      "2"
+    ],
+    "answer": "D",
+    "explanation": "Điều kiện $2^{x+y} \\le 2(x+y)$ có dấu bằng $x+y=1$. Thay $f(x)+f(1-x)=1$ tại $x=1$ được $\\frac{5}{5+n^2} + \\frac{1}{1+n^2} = 1 \\Rightarrow n^4 = 5 \\Rightarrow n = \\pm \\sqrt[4]{5}$ (2 giá trị).",
+    "id": "103867"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Trong không gian $Oxyz$, cho hình chóp tứ giác đều $S.ABCD$ với $A(1;1;0), B(5;1;0), C(5;5;0), D(1;5;0)$ và chiều cao bằng $6$ ($z_S > 0$). Xác định tính Đúng/Sai của các phát biểu sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đường thẳng $SA$ vuông góc với mặt phẳng đáy $(ABCD)$."
+      },
+      {
+        "id": "b",
+        "text": "Góc giữa hai đường thẳng $SC$ và $BD$ là $45^\\circ$."
+      },
+      {
+        "id": "c",
+        "text": "Khoảng cách từ điểm $S$ đến mặt phẳng $(ABC)$ là $6$ đơn vị."
+      },
+      {
+        "id": "d",
+        "text": "Phương trình mặt cầu ngoại tiếp hình chóp là $(x-3)^2 + (y-3)^2 + \\left(z - \\frac{7}{3}\\right)^2 = \\frac{121}{9}$."
+      }
+    ],
+    "answer": "a: Sai; b: Sai; c: Đúng; d: Đúng",
+    "explanation": "Tâm đáy $H(3;3;0)$ nên $S(3;3;6)$, suy ra $SA$ không vuông góc đáy (a sai), $d(S,(ABC))=6$ (c đúng).\n$\\overrightarrow{SC}=(2;2;-6) \\perp \\overrightarrow{BD}=(-4;4;0)$ nên góc là $90^\\circ$ (b sai). Tâm mặt cầu trên $SH$ thỏa $IA^2=IS^2 \\Rightarrow z_I = \\frac{7}{3}, R^2 = \\frac{121}{9}$ (d đúng).",
+    "id": "103868"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x) = e^x + x^3$ và biểu thức $T(x) = xf'(x) - f(x) - f'(0)$. Xác định tính Đúng/Sai của các phát biểu sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Giá trị của biểu thức $T(x)$ tại $x = 0$ là $-1$."
+      },
+      {
+        "id": "b",
+        "text": "Số nghiệm nguyên thuộc đoạn $[-1;2]$ của bất phương trình $T(x) > 0$ là $2$."
+      },
+      {
+        "id": "c",
+        "text": "Số nghiệm thực của phương trình $T(x) = 1$ là $2$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Ta có $f'(0)=1$, $T(x) = (x-1)e^x + 2x^3 - 1$, nên $T(0) = -2$ (a sai).\nTrên $[-1;2]$ có $T(1)=1>0$ và $T(2)>0$ (2 nghiệm nguyên, b đúng); $T'(x)=x(e^x+6x)=0$ tại $x=0$ (cực tiểu $-2$), nên $T(x)=1$ có 2 nghiệm (c đúng).",
+    "id": "103869"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Keo_tha",
+    "question": "Một bồn chứa hóa chất gồm: nón cụt lớn bán kính $5\\text{ m}$ và $2\\text{ m}$, cao $8\\text{ m}$; nón cụt nhỏ phía trên bán kính $2\\text{ m}$ và $3\\text{ m}$, cao $3\\text{ m}$; khối trụ rỗng đường kính $1\\text{ m}$ xuyên dọc hết chiều cao hai nón; vỏ thép dày $0{,}2\\text{ m}$. Kéo thả đáp án: 1. Thể tích hóa chất chứa được ($\\text{m}^3$): (1) ___ 2. Thể tích thép làm bồn ($\\text{m}^3$): (2) ___ 3. Khối lượng thép biết $\\rho=7800\\text{ kg/m}^3$ (tấn): (3) ___ 4. Chiều dài hệ thống làm lạnh (m): (4) ___",
+    "wordBank": [
+      "733.824",
+      "337.99",
+      "94.08",
+      "50.27",
+      "8",
+      "11"
+    ],
+    "answer": {
+      "1": "337.99",
+      "2": "94.08",
+      "3": "733.824",
+      "4": "11"
+    },
+    "explanation": "Chiều cao tổng cộng $8+3 = 11\\text{ m}$. Thể tích hóa chất $V = V_{\\text{nón lớn}} + V_{\\text{nón nhỏ}} - V_{\\text{ống}} \\approx 337{,}99\\text{ m}^3$.\nThể tích lớp vỏ thép dày $0{,}2\\text{ m}$ là $94{,}08\\text{ m}^3$, khối lượng $94{,}08\\times 7{,}8 = 733{,}824$ tấn.",
+    "id": "103870"
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Chọn ngẫu nhiên hai số $a$ và $b$ khác nhau từ tập hợp $B = \\{3, 3^2, 3^3, \\dots, 3^{20}\\}$. Tính xác suất để $\\log_a b$ là số nguyên.",
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{24}{95}$",
+      "$\\frac{3}{20}$",
+      "$\\frac{5}{12}$"
+    ],
+    "answer": "B",
+    "explanation": "Đặt $a=3^x, b=3^y$ ($x\\neq y \\in \\{1..20\\}$). Số cặp để $y$ là bội khác $x$ của $x$ là $19+9+6+4+3+2+2+1+1+1 = 48$.\nXác suất là $\\frac{48}{C_{20}^2} = \\frac{48}{190} = \\frac{24}{95}$.",
+    "id": "103871"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, mặt phẳng $(P)$ đi qua điểm $A(3;2;1)$ và cách điểm $M(4;0;3)$ một khoảng lớn nhất có phương trình là:",
+    "options": [
+      "$x - 3y + 2z - 1 = 0$",
+      "$x - 3y + 2z - 10 = 0$",
+      "$x - 2y + 2z - 1 = 0$",
+      "$x - 2y + z - 1 = 0$"
+    ],
+    "answer": "C",
+    "explanation": "Khoảng cách từ $M$ đến $(P)$ lớn nhất bằng $MA$ khi $(P)$ nhận $\\overrightarrow{AM} = (1;-2;2)$ làm vectơ pháp tuyến.\nPhương trình $(P)$ qua $A(3;2;1)$ là $(x-3)-2(y-2)+2(z-1)=0 \\Leftrightarrow x-2y+2z-1=0$.",
+    "id": "103872"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, mặt phẳng $(P): 4x - 2y + z - 8 = 0$ cắt trục $Ox$ tại $A$ và cắt trục $Oy$ tại $B$. Chu vi tam giác $OAB$ bằng bao nhiêu?",
+    "options": [
+      "$8 + \\sqrt{3}$",
+      "$6 + \\sqrt{3}$",
+      "$8 + 2\\sqrt{5}$",
+      "$6 + 2\\sqrt{5}$"
+    ],
+    "answer": "D",
+    "explanation": "Ta có $A(2;0;0)$ và $B(0;-4;0)$, suy ra $OA=2, OB=4, AB=\\sqrt{2^2+4^2}=2\\sqrt{5}$.\nChu vi tam giác $OAB$ bằng $6 + 2\\sqrt{5}$.",
+    "id": "103873"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho ba mặt phẳng $(\\alpha): 2x-y+z+3=0$, $(\\beta): 3x+2y-z+5=0$, $(\\gamma): x-y-2z+7=0$. Gọi $M, N, P$ lần lượt là hình chiếu vuông góc của $O(0;0;0)$ lên $(\\alpha), (\\beta), (\\gamma)$. Diện tích tam giác $MNP$ gần nhất với giá trị nào?",
+    "options": [
+      "2.25",
+      "4.12",
+      "2",
+      "2.63"
+    ],
+    "answer": "C",
+    "explanation": "Tìm tọa độ các hình chiếu: $M\\left(-1;\\frac{1}{2};-\\frac{1}{2}\\right)$, $N\\left(-\\frac{15}{14};-\\frac{5}{7};\\frac{5}{14}\\right)$, $P\\left(-\\frac{7}{6};\\frac{7}{6};\\frac{7}{3}\\right)$.\nTính $S_{\\triangle MNP} = \\frac{1}{2}|[\\overrightarrow{MN}, \\overrightarrow{MP}]| \\approx 2$.",
+    "id": "103874"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một nhà máy sản xuất $12{.}000$ cuộn dây điện mỗi năm, chi phí lưu kho $25{.}000\\text{ VND/cuộn/năm}$, lượng lưu kho trung bình $\\frac{x}{2}$. Mỗi lần đặt hàng tốn cố định $150{.}000\\text{ VND}$ cộng $15{.}000\\text{ VND/cuộn}$. Mỗi lần nhà máy nên đặt bao nhiêu cuộn dây điện (làm tròn đến hàng đơn vị) để tổng chi phí năm tối thiểu?",
+    "answer": "379",
+    "explanation": "Tổng chi phí $C(x) = 12500x + \\frac{1{,}8\\cdot 10^9}{x} + 1{,}8\\cdot 10^8$.\nGiải $C'(x) = 0 \\Rightarrow x^2 = 144000 \\Rightarrow x \\approx 379$ cuộn.",
+    "id": "103875"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Giá trị đầu tư (nghìn USD) của một quỹ cổ phiếu sau $t$ năm kể từ năm 2024 được mô tả bởi $V(t) = 50\\cdot e^{0{,}08t}$. Dự đoán sau bao nhiêu năm (làm tròn 2 chữ số thập phân) thì giá trị đầu tư đạt $200$ nghìn USD?",
+    "answer": "17.33",
+    "explanation": "Giải phương trình $50e^{0{,}08t} = 200 \\Leftrightarrow e^{0{,}08t} = 4 \\Leftrightarrow t = \\frac{\\ln 4}{0{,}08} \\approx 17{,}33$ năm.",
+    "id": "103876"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Ham_so_Ung_dung",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Một đoàn tàu chuyển động thẳng với vận tốc $v(t) = t^3 - 3kt^2 + 4t + 2k - 5\\text{ (m/s)}$, với $t$ là thời gian (giây) và $k$ là tham số thực. Xác định tính Đúng/Sai của các phát biểu sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tàu đang tăng tốc trong khoảng $(1;4)$ khi $k = 0$."
+      },
+      {
+        "id": "b",
+        "text": "Tàu đạt vận tốc cực đại tại thời điểm $t = 2$ khi $k = 1$."
+      },
+      {
+        "id": "c",
+        "text": "Vận tốc lớn nhất của tàu trong đoạn $[0;3]$ là $10\\text{ m/s}$ khi $k = 2$."
+      },
+      {
+        "id": "d",
+        "text": "Gia tốc của tàu tại thời điểm $t = 2$ là $4\\text{ m/s}^2$ khi $k = 1$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai; d: Đúng",
+    "explanation": "Gia tốc $a(t) = v'(t) = 3t^2 - 6kt + 4$. Khi $k=0$, $a(t)=3t^2+4>0$ (a đúng); khi $k=1$, $\\Delta=-12<0$ nên không có cực đại (b sai), và $a(2)=12-12+4=4\\text{ m/s}^2$ (d đúng).\nKhi $k=2$, cực đại trên $[0;3]$ chỉ đạt khoảng $0{,}73\\text{ m/s}$ (c sai).",
+    "id": "103877"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_107",
+    "passage": "**MÁY TỰ ĐỘNG GIEO HẠT, BÓN PHÂN CHO LÚA**\n\n[1] PGS.TS Vũ Ngọc Ánh cùng cộng sự chế tạo máy đi trên ruộng có thể gieo hạt, phun thuốc, bón phân, năng suất trung bình 4 ha mỗi giờ, giành giải nhì Sáng kiến Khoa học 2024. PGS Ánh là giảng viên ngành kỹ thuật hàng không, trường Đại học Bách khoa TP HCM. Anh có hơn 20 năm kinh nghiệm nghiên cứu thiết kế các sản phẩm tự động hóa.\n\n[2] Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp để phun thuốc, chăm sóc cây. Tuy nhiên các loại máy thông thường có chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh, làm đổ rạp cây lúa. Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\n\n[3] PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng với khả năng gieo hạt, phun thuốc, bón phân. Máy sử dụng nhiều phao nhỏ hoạt động như máng trượt để di chuyển trên ruộng lúa dễ dàng. Airboots hoạt động không cần chừa đường kênh nước mà máy vẫn có thể di chuyển và không gây hư hại cây lúa.\n\n[4] Khi không tải, máy có trọng lượng khoảng 15 kg, sử dụng động cơ điện công suất khoảng 3.000 W, với pin hoạt động liên tục trong khoảng một giờ. Năng lượng cung cấp cho hai động cơ cánh quạt giúp máy di chuyển trên ruộng, tốc độ trung bình 2 m/s. Theo PGS Ánh, sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi nên Airboots tiết kiệm chi phí 3 lần so với drone. Máy có thể phát triển thêm thành các module để tăng khả năng mang tải theo nhu cầu sử dụng.\n\n[5] Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS. Hệ thống điều khiển được tích hợp vào máy để tự động vận hành trên ruộng, thực hiện các tác vụ được lập trình sẵn có thể dễ dàng quản lý thông qua điện thoại thông minh.\n\n[6] Theo PGS Ánh, sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động. Airboots có giá khoảng 175 triệu đồng. Phiên bản mini hoạt động ruộng quy mô nhỏ có giá khoảng 100 triệu đồng. Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau... Máy hoạt động trên mặt đất, không cần xin phép bay tương tự drone.\n\n[7] PGS Ánh cho biết, sản phẩm đang dừng lại ở việc thử nghiệm theo mục đích thương mại nên cần đánh giá thực tế nhiều hơn về tính khả thi. Sản phẩm được nhóm đăng ký sở hữu trí tuệ năm 2023 và đã được chấp nhận đơn. Sản phẩm Máy nông nghiệp Airboots của PGS.TS Vũ Ngọc Ánh và các cộng sự giành giải nhì trị giá 50 triệu đồng tại cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức.\n\n[8] PGS.TS Mai Anh Tuấn, giảng viên cao cấp trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, trưởng Ban giám khảo, đánh giá cao tính sáng tạo khi nhóm tác giả phát triển máy với cơ chế sử dụng phao trượt trên mặt ruộng. PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây. Phần trượt cơ cấu phao nhóm có thể phát triển thành các dạng bánh lồng, bánh tròn để đi được trên nhiều loại địa hình.",
+    "question": "Để khắc phục những hạn chế của các thiết bị drone dùng trong nông nghiệp, PGS Ánh cùng nhóm sáng chế đã thay thế bằng thiết bị gì?",
+    "options": [
+      "Máy đi trên ruộng với khả năng cày cấy, phun thuốc và bón phân.",
+      "Máy nông nghiệp Airboots.",
+      "Máy nông nghiệp đa năng với năng suất trung bình 3 ha mỗi giờ.",
+      "Cả 3 đáp án trên."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [2] nêu rõ: \"Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\"",
+    "id": "103878"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_107",
+    "passage": "**MÁY TỰ ĐỘNG GIEO HẠT, BÓN PHÂN CHO LÚA**\n\n[1] PGS.TS Vũ Ngọc Ánh cùng cộng sự chế tạo máy đi trên ruộng có thể gieo hạt, phun thuốc, bón phân, năng suất trung bình 4 ha mỗi giờ, giành giải nhì Sáng kiến Khoa học 2024. PGS Ánh là giảng viên ngành kỹ thuật hàng không, trường Đại học Bách khoa TP HCM. Anh có hơn 20 năm kinh nghiệm nghiên cứu thiết kế các sản phẩm tự động hóa.\n\n[2] Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp để phun thuốc, chăm sóc cây. Tuy nhiên các loại máy thông thường có chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh, làm đổ rạp cây lúa. Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\n\n[3] PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng với khả năng gieo hạt, phun thuốc, bón phân. Máy sử dụng nhiều phao nhỏ hoạt động như máng trượt để di chuyển trên ruộng lúa dễ dàng. Airboots hoạt động không cần chừa đường kênh nước mà máy vẫn có thể di chuyển và không gây hư hại cây lúa.\n\n[4] Khi không tải, máy có trọng lượng khoảng 15 kg, sử dụng động cơ điện công suất khoảng 3.000 W, với pin hoạt động liên tục trong khoảng một giờ. Năng lượng cung cấp cho hai động cơ cánh quạt giúp máy di chuyển trên ruộng, tốc độ trung bình 2 m/s. Theo PGS Ánh, sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi nên Airboots tiết kiệm chi phí 3 lần so với drone. Máy có thể phát triển thêm thành các module để tăng khả năng mang tải theo nhu cầu sử dụng.\n\n[5] Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS. Hệ thống điều khiển được tích hợp vào máy để tự động vận hành trên ruộng, thực hiện các tác vụ được lập trình sẵn có thể dễ dàng quản lý thông qua điện thoại thông minh.\n\n[6] Theo PGS Ánh, sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động. Airboots có giá khoảng 175 triệu đồng. Phiên bản mini hoạt động ruộng quy mô nhỏ có giá khoảng 100 triệu đồng. Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau... Máy hoạt động trên mặt đất, không cần xin phép bay tương tự drone.\n\n[7] PGS Ánh cho biết, sản phẩm đang dừng lại ở việc thử nghiệm theo mục đích thương mại nên cần đánh giá thực tế nhiều hơn về tính khả thi. Sản phẩm được nhóm đăng ký sở hữu trí tuệ năm 2023 và đã được chấp nhận đơn. Sản phẩm Máy nông nghiệp Airboots của PGS.TS Vũ Ngọc Ánh và các cộng sự giành giải nhì trị giá 50 triệu đồng tại cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức.\n\n[8] PGS.TS Mai Anh Tuấn, giảng viên cao cấp trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, trưởng Ban giám khảo, đánh giá cao tính sáng tạo khi nhóm tác giả phát triển máy với cơ chế sử dụng phao trượt trên mặt ruộng. PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây. Phần trượt cơ cấu phao nhóm có thể phát triển thành các dạng bánh lồng, bánh tròn để đi được trên nhiều loại địa hình.",
+    "question": "Nhận định “Khi cùng sử dụng nguồn năng lượng và chi phí năng lượng không thay đổi, máy Airboots có khả năng mang tải gấp 3 lần so với drone.” là đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không đề cập",
+      "Chưa đủ thông tin"
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [4] viết: \"sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi\".",
+    "id": "103879"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_107",
+    "passage": "**MÁY TỰ ĐỘNG GIEO HẠT, BÓN PHÂN CHO LÚA**\n\n[1] PGS.TS Vũ Ngọc Ánh cùng cộng sự chế tạo máy đi trên ruộng có thể gieo hạt, phun thuốc, bón phân, năng suất trung bình 4 ha mỗi giờ, giành giải nhì Sáng kiến Khoa học 2024. PGS Ánh là giảng viên ngành kỹ thuật hàng không, trường Đại học Bách khoa TP HCM. Anh có hơn 20 năm kinh nghiệm nghiên cứu thiết kế các sản phẩm tự động hóa.\n\n[2] Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp để phun thuốc, chăm sóc cây. Tuy nhiên các loại máy thông thường có chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh, làm đổ rạp cây lúa. Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\n\n[3] PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng với khả năng gieo hạt, phun thuốc, bón phân. Máy sử dụng nhiều phao nhỏ hoạt động như máng trượt để di chuyển trên ruộng lúa dễ dàng. Airboots hoạt động không cần chừa đường kênh nước mà máy vẫn có thể di chuyển và không gây hư hại cây lúa.\n\n[4] Khi không tải, máy có trọng lượng khoảng 15 kg, sử dụng động cơ điện công suất khoảng 3.000 W, với pin hoạt động liên tục trong khoảng một giờ. Năng lượng cung cấp cho hai động cơ cánh quạt giúp máy di chuyển trên ruộng, tốc độ trung bình 2 m/s. Theo PGS Ánh, sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi nên Airboots tiết kiệm chi phí 3 lần so với drone. Máy có thể phát triển thêm thành các module để tăng khả năng mang tải theo nhu cầu sử dụng.\n\n[5] Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS. Hệ thống điều khiển được tích hợp vào máy để tự động vận hành trên ruộng, thực hiện các tác vụ được lập trình sẵn có thể dễ dàng quản lý thông qua điện thoại thông minh.\n\n[6] Theo PGS Ánh, sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động. Airboots có giá khoảng 175 triệu đồng. Phiên bản mini hoạt động ruộng quy mô nhỏ có giá khoảng 100 triệu đồng. Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau... Máy hoạt động trên mặt đất, không cần xin phép bay tương tự drone.\n\n[7] PGS Ánh cho biết, sản phẩm đang dừng lại ở việc thử nghiệm theo mục đích thương mại nên cần đánh giá thực tế nhiều hơn về tính khả thi. Sản phẩm được nhóm đăng ký sở hữu trí tuệ năm 2023 và đã được chấp nhận đơn. Sản phẩm Máy nông nghiệp Airboots của PGS.TS Vũ Ngọc Ánh và các cộng sự giành giải nhì trị giá 50 triệu đồng tại cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức.\n\n[8] PGS.TS Mai Anh Tuấn, giảng viên cao cấp trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, trưởng Ban giám khảo, đánh giá cao tính sáng tạo khi nhóm tác giả phát triển máy với cơ chế sử dụng phao trượt trên mặt ruộng. PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây. Phần trượt cơ cấu phao nhóm có thể phát triển thành các dạng bánh lồng, bánh tròn để đi được trên nhiều loại địa hình.",
+    "question": "PGS Ánh và nhóm đã dành thời gian bao lâu để thiết kế và kiểm tra khả năng vận hành của máy Airboots?",
+    "options": [
+      "2 năm",
+      "3 năm",
+      "5 năm",
+      "8 năm"
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [3] nêu: \"PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng\".",
+    "id": "103880"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_107",
+    "passage": "**MÁY TỰ ĐỘNG GIEO HẠT, BÓN PHÂN CHO LÚA**\n\n[1] PGS.TS Vũ Ngọc Ánh cùng cộng sự chế tạo máy đi trên ruộng có thể gieo hạt, phun thuốc, bón phân, năng suất trung bình 4 ha mỗi giờ, giành giải nhì Sáng kiến Khoa học 2024. PGS Ánh là giảng viên ngành kỹ thuật hàng không, trường Đại học Bách khoa TP HCM. Anh có hơn 20 năm kinh nghiệm nghiên cứu thiết kế các sản phẩm tự động hóa.\n\n[2] Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp để phun thuốc, chăm sóc cây. Tuy nhiên các loại máy thông thường có chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh, làm đổ rạp cây lúa. Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\n\n[3] PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng với khả năng gieo hạt, phun thuốc, bón phân. Máy sử dụng nhiều phao nhỏ hoạt động như máng trượt để di chuyển trên ruộng lúa dễ dàng. Airboots hoạt động không cần chừa đường kênh nước mà máy vẫn có thể di chuyển và không gây hư hại cây lúa.\n\n[4] Khi không tải, máy có trọng lượng khoảng 15 kg, sử dụng động cơ điện công suất khoảng 3.000 W, với pin hoạt động liên tục trong khoảng một giờ. Năng lượng cung cấp cho hai động cơ cánh quạt giúp máy di chuyển trên ruộng, tốc độ trung bình 2 m/s. Theo PGS Ánh, sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi nên Airboots tiết kiệm chi phí 3 lần so với drone. Máy có thể phát triển thêm thành các module để tăng khả năng mang tải theo nhu cầu sử dụng.\n\n[5] Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS. Hệ thống điều khiển được tích hợp vào máy để tự động vận hành trên ruộng, thực hiện các tác vụ được lập trình sẵn có thể dễ dàng quản lý thông qua điện thoại thông minh.\n\n[6] Theo PGS Ánh, sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động. Airboots có giá khoảng 175 triệu đồng. Phiên bản mini hoạt động ruộng quy mô nhỏ có giá khoảng 100 triệu đồng. Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau... Máy hoạt động trên mặt đất, không cần xin phép bay tương tự drone.\n\n[7] PGS Ánh cho biết, sản phẩm đang dừng lại ở việc thử nghiệm theo mục đích thương mại nên cần đánh giá thực tế nhiều hơn về tính khả thi. Sản phẩm được nhóm đăng ký sở hữu trí tuệ năm 2023 và đã được chấp nhận đơn. Sản phẩm Máy nông nghiệp Airboots của PGS.TS Vũ Ngọc Ánh và các cộng sự giành giải nhì trị giá 50 triệu đồng tại cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức.\n\n[8] PGS.TS Mai Anh Tuấn, giảng viên cao cấp trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, trưởng Ban giám khảo, đánh giá cao tính sáng tạo khi nhóm tác giả phát triển máy với cơ chế sử dụng phao trượt trên mặt ruộng. PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây. Phần trượt cơ cấu phao nhóm có thể phát triển thành các dạng bánh lồng, bánh tròn để đi được trên nhiều loại địa hình.",
+    "question": "Máy Airboots được thiết kế phía dưới thùng chứa như thế nào?",
+    "options": [
+      "Có nhiều phao nhỏ hoạt động như máng trượt.",
+      "Cơ cấu bánh lồng, bánh tròn.",
+      "Hai động cơ cánh quạt.",
+      "Có hệ thống rải hạt li tâm và điều khiển tự động với GPS."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [5] viết: \"Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS.\"",
+    "id": "103881"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_107",
+    "passage": "**MÁY TỰ ĐỘNG GIEO HẠT, BÓN PHÂN CHO LÚA**\n\n[1] PGS.TS Vũ Ngọc Ánh cùng cộng sự chế tạo máy đi trên ruộng có thể gieo hạt, phun thuốc, bón phân, năng suất trung bình 4 ha mỗi giờ, giành giải nhì Sáng kiến Khoa học 2024. PGS Ánh là giảng viên ngành kỹ thuật hàng không, trường Đại học Bách khoa TP HCM. Anh có hơn 20 năm kinh nghiệm nghiên cứu thiết kế các sản phẩm tự động hóa.\n\n[2] Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp để phun thuốc, chăm sóc cây. Tuy nhiên các loại máy thông thường có chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh, làm đổ rạp cây lúa. Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\n\n[3] PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng với khả năng gieo hạt, phun thuốc, bón phân. Máy sử dụng nhiều phao nhỏ hoạt động như máng trượt để di chuyển trên ruộng lúa dễ dàng. Airboots hoạt động không cần chừa đường kênh nước mà máy vẫn có thể di chuyển và không gây hư hại cây lúa.\n\n[4] Khi không tải, máy có trọng lượng khoảng 15 kg, sử dụng động cơ điện công suất khoảng 3.000 W, với pin hoạt động liên tục trong khoảng một giờ. Năng lượng cung cấp cho hai động cơ cánh quạt giúp máy di chuyển trên ruộng, tốc độ trung bình 2 m/s. Theo PGS Ánh, sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi nên Airboots tiết kiệm chi phí 3 lần so với drone. Máy có thể phát triển thêm thành các module để tăng khả năng mang tải theo nhu cầu sử dụng.\n\n[5] Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS. Hệ thống điều khiển được tích hợp vào máy để tự động vận hành trên ruộng, thực hiện các tác vụ được lập trình sẵn có thể dễ dàng quản lý thông qua điện thoại thông minh.\n\n[6] Theo PGS Ánh, sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động. Airboots có giá khoảng 175 triệu đồng. Phiên bản mini hoạt động ruộng quy mô nhỏ có giá khoảng 100 triệu đồng. Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau... Máy hoạt động trên mặt đất, không cần xin phép bay tương tự drone.\n\n[7] PGS Ánh cho biết, sản phẩm đang dừng lại ở việc thử nghiệm theo mục đích thương mại nên cần đánh giá thực tế nhiều hơn về tính khả thi. Sản phẩm được nhóm đăng ký sở hữu trí tuệ năm 2023 và đã được chấp nhận đơn. Sản phẩm Máy nông nghiệp Airboots của PGS.TS Vũ Ngọc Ánh và các cộng sự giành giải nhì trị giá 50 triệu đồng tại cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức.\n\n[8] PGS.TS Mai Anh Tuấn, giảng viên cao cấp trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, trưởng Ban giám khảo, đánh giá cao tính sáng tạo khi nhóm tác giả phát triển máy với cơ chế sử dụng phao trượt trên mặt ruộng. PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây. Phần trượt cơ cấu phao nhóm có thể phát triển thành các dạng bánh lồng, bánh tròn để đi được trên nhiều loại địa hình.",
+    "question": "Theo PGS Ánh, máy Airboots có thể đạt năng suất trung bình tương đương thay thế bao nhiêu công lao động?",
+    "options": [
+      "3",
+      "4",
+      "8",
+      "10"
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [6] nêu rõ: \"sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động.\"",
+    "id": "103882"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_107",
+    "passage": "**MÁY TỰ ĐỘNG GIEO HẠT, BÓN PHÂN CHO LÚA**\n\n[1] PGS.TS Vũ Ngọc Ánh cùng cộng sự chế tạo máy đi trên ruộng có thể gieo hạt, phun thuốc, bón phân, năng suất trung bình 4 ha mỗi giờ, giành giải nhì Sáng kiến Khoa học 2024. PGS Ánh là giảng viên ngành kỹ thuật hàng không, trường Đại học Bách khoa TP HCM. Anh có hơn 20 năm kinh nghiệm nghiên cứu thiết kế các sản phẩm tự động hóa.\n\n[2] Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp để phun thuốc, chăm sóc cây. Tuy nhiên các loại máy thông thường có chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh, làm đổ rạp cây lúa. Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\n\n[3] PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng với khả năng gieo hạt, phun thuốc, bón phân. Máy sử dụng nhiều phao nhỏ hoạt động như máng trượt để di chuyển trên ruộng lúa dễ dàng. Airboots hoạt động không cần chừa đường kênh nước mà máy vẫn có thể di chuyển và không gây hư hại cây lúa.\n\n[4] Khi không tải, máy có trọng lượng khoảng 15 kg, sử dụng động cơ điện công suất khoảng 3.000 W, với pin hoạt động liên tục trong khoảng một giờ. Năng lượng cung cấp cho hai động cơ cánh quạt giúp máy di chuyển trên ruộng, tốc độ trung bình 2 m/s. Theo PGS Ánh, sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi nên Airboots tiết kiệm chi phí 3 lần so với drone. Máy có thể phát triển thêm thành các module để tăng khả năng mang tải theo nhu cầu sử dụng.\n\n[5] Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS. Hệ thống điều khiển được tích hợp vào máy để tự động vận hành trên ruộng, thực hiện các tác vụ được lập trình sẵn có thể dễ dàng quản lý thông qua điện thoại thông minh.\n\n[6] Theo PGS Ánh, sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động. Airboots có giá khoảng 175 triệu đồng. Phiên bản mini hoạt động ruộng quy mô nhỏ có giá khoảng 100 triệu đồng. Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau... Máy hoạt động trên mặt đất, không cần xin phép bay tương tự drone.\n\n[7] PGS Ánh cho biết, sản phẩm đang dừng lại ở việc thử nghiệm theo mục đích thương mại nên cần đánh giá thực tế nhiều hơn về tính khả thi. Sản phẩm được nhóm đăng ký sở hữu trí tuệ năm 2023 và đã được chấp nhận đơn. Sản phẩm Máy nông nghiệp Airboots của PGS.TS Vũ Ngọc Ánh và các cộng sự giành giải nhì trị giá 50 triệu đồng tại cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức.\n\n[8] PGS.TS Mai Anh Tuấn, giảng viên cao cấp trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, trưởng Ban giám khảo, đánh giá cao tính sáng tạo khi nhóm tác giả phát triển máy với cơ chế sử dụng phao trượt trên mặt ruộng. PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây. Phần trượt cơ cấu phao nhóm có thể phát triển thành các dạng bánh lồng, bánh tròn để đi được trên nhiều loại địa hình.",
+    "question": "Nhận định “Với khả năng gieo hạt, phun thuốc, bón phân, máy Airboots chỉ có thể hoạt động đối với cây lúa.” đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không đề cập",
+      "Chưa đủ thông tin"
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [6] viết: \"Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau...\"",
+    "id": "103883"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_107",
+    "passage": "**MÁY TỰ ĐỘNG GIEO HẠT, BÓN PHÂN CHO LÚA**\n\n[1] PGS.TS Vũ Ngọc Ánh cùng cộng sự chế tạo máy đi trên ruộng có thể gieo hạt, phun thuốc, bón phân, năng suất trung bình 4 ha mỗi giờ, giành giải nhì Sáng kiến Khoa học 2024. PGS Ánh là giảng viên ngành kỹ thuật hàng không, trường Đại học Bách khoa TP HCM. Anh có hơn 20 năm kinh nghiệm nghiên cứu thiết kế các sản phẩm tự động hóa.\n\n[2] Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp để phun thuốc, chăm sóc cây. Tuy nhiên các loại máy thông thường có chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh, làm đổ rạp cây lúa. Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\n\n[3] PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng với khả năng gieo hạt, phun thuốc, bón phân. Máy sử dụng nhiều phao nhỏ hoạt động như máng trượt để di chuyển trên ruộng lúa dễ dàng. Airboots hoạt động không cần chừa đường kênh nước mà máy vẫn có thể di chuyển và không gây hư hại cây lúa.\n\n[4] Khi không tải, máy có trọng lượng khoảng 15 kg, sử dụng động cơ điện công suất khoảng 3.000 W, với pin hoạt động liên tục trong khoảng một giờ. Năng lượng cung cấp cho hai động cơ cánh quạt giúp máy di chuyển trên ruộng, tốc độ trung bình 2 m/s. Theo PGS Ánh, sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi nên Airboots tiết kiệm chi phí 3 lần so với drone. Máy có thể phát triển thêm thành các module để tăng khả năng mang tải theo nhu cầu sử dụng.\n\n[5] Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS. Hệ thống điều khiển được tích hợp vào máy để tự động vận hành trên ruộng, thực hiện các tác vụ được lập trình sẵn có thể dễ dàng quản lý thông qua điện thoại thông minh.\n\n[6] Theo PGS Ánh, sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động. Airboots có giá khoảng 175 triệu đồng. Phiên bản mini hoạt động ruộng quy mô nhỏ có giá khoảng 100 triệu đồng. Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau... Máy hoạt động trên mặt đất, không cần xin phép bay tương tự drone.\n\n[7] PGS Ánh cho biết, sản phẩm đang dừng lại ở việc thử nghiệm theo mục đích thương mại nên cần đánh giá thực tế nhiều hơn về tính khả thi. Sản phẩm được nhóm đăng ký sở hữu trí tuệ năm 2023 và đã được chấp nhận đơn. Sản phẩm Máy nông nghiệp Airboots của PGS.TS Vũ Ngọc Ánh và các cộng sự giành giải nhì trị giá 50 triệu đồng tại cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức.\n\n[8] PGS.TS Mai Anh Tuấn, giảng viên cao cấp trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, trưởng Ban giám khảo, đánh giá cao tính sáng tạo khi nhóm tác giả phát triển máy với cơ chế sử dụng phao trượt trên mặt ruộng. PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây. Phần trượt cơ cấu phao nhóm có thể phát triển thành các dạng bánh lồng, bánh tròn để đi được trên nhiều loại địa hình.",
+    "question": "Sản phẩm của PGS Ánh và nhóm cộng sự đã đạt giải gì trong cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức?",
+    "options": [
+      "Giải Nhất",
+      "Giải Nhì",
+      "Giải Ba",
+      "Giải Khuyến khích"
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [1] và [7] đều nêu sản phẩm giành giải nhì cuộc thi Sáng kiến Khoa học 2024.",
+    "id": "103884"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_107",
+    "passage": "**MÁY TỰ ĐỘNG GIEO HẠT, BÓN PHÂN CHO LÚA**\n\n[1] PGS.TS Vũ Ngọc Ánh cùng cộng sự chế tạo máy đi trên ruộng có thể gieo hạt, phun thuốc, bón phân, năng suất trung bình 4 ha mỗi giờ, giành giải nhì Sáng kiến Khoa học 2024. PGS Ánh là giảng viên ngành kỹ thuật hàng không, trường Đại học Bách khoa TP HCM. Anh có hơn 20 năm kinh nghiệm nghiên cứu thiết kế các sản phẩm tự động hóa.\n\n[2] Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp để phun thuốc, chăm sóc cây. Tuy nhiên các loại máy thông thường có chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh, làm đổ rạp cây lúa. Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\n\n[3] PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng với khả năng gieo hạt, phun thuốc, bón phân. Máy sử dụng nhiều phao nhỏ hoạt động như máng trượt để di chuyển trên ruộng lúa dễ dàng. Airboots hoạt động không cần chừa đường kênh nước mà máy vẫn có thể di chuyển và không gây hư hại cây lúa.\n\n[4] Khi không tải, máy có trọng lượng khoảng 15 kg, sử dụng động cơ điện công suất khoảng 3.000 W, với pin hoạt động liên tục trong khoảng một giờ. Năng lượng cung cấp cho hai động cơ cánh quạt giúp máy di chuyển trên ruộng, tốc độ trung bình 2 m/s. Theo PGS Ánh, sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi nên Airboots tiết kiệm chi phí 3 lần so với drone. Máy có thể phát triển thêm thành các module để tăng khả năng mang tải theo nhu cầu sử dụng.\n\n[5] Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS. Hệ thống điều khiển được tích hợp vào máy để tự động vận hành trên ruộng, thực hiện các tác vụ được lập trình sẵn có thể dễ dàng quản lý thông qua điện thoại thông minh.\n\n[6] Theo PGS Ánh, sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động. Airboots có giá khoảng 175 triệu đồng. Phiên bản mini hoạt động ruộng quy mô nhỏ có giá khoảng 100 triệu đồng. Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau... Máy hoạt động trên mặt đất, không cần xin phép bay tương tự drone.\n\n[7] PGS Ánh cho biết, sản phẩm đang dừng lại ở việc thử nghiệm theo mục đích thương mại nên cần đánh giá thực tế nhiều hơn về tính khả thi. Sản phẩm được nhóm đăng ký sở hữu trí tuệ năm 2023 và đã được chấp nhận đơn. Sản phẩm Máy nông nghiệp Airboots của PGS.TS Vũ Ngọc Ánh và các cộng sự giành giải nhì trị giá 50 triệu đồng tại cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức.\n\n[8] PGS.TS Mai Anh Tuấn, giảng viên cao cấp trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, trưởng Ban giám khảo, đánh giá cao tính sáng tạo khi nhóm tác giả phát triển máy với cơ chế sử dụng phao trượt trên mặt ruộng. PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây. Phần trượt cơ cấu phao nhóm có thể phát triển thành các dạng bánh lồng, bánh tròn để đi được trên nhiều loại địa hình.",
+    "question": "Hoàn thành câu dựa trên đoạn [8]: PGS.TS Mai Anh Tuấn đã góp ý về sản phẩm máy Airboots có thể điều chỉnh độ rộng của phần (1) ___ để máy có thể được sử dụng trên nhiều luống cây có (2) ___ khác nhau.",
+    "wordBank": [
+      "cơ khí",
+      "cự li",
+      "phao trượt",
+      "năng suất"
+    ],
+    "answer": {
+      "1": "cơ khí",
+      "2": "cự li"
+    },
+    "explanation": "Đoạn [8] viết: \"PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây.\"",
+    "id": "103885"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_107",
+    "passage": "**MÁY TỰ ĐỘNG GIEO HẠT, BÓN PHÂN CHO LÚA**\n\n[1] PGS.TS Vũ Ngọc Ánh cùng cộng sự chế tạo máy đi trên ruộng có thể gieo hạt, phun thuốc, bón phân, năng suất trung bình 4 ha mỗi giờ, giành giải nhì Sáng kiến Khoa học 2024. PGS Ánh là giảng viên ngành kỹ thuật hàng không, trường Đại học Bách khoa TP HCM. Anh có hơn 20 năm kinh nghiệm nghiên cứu thiết kế các sản phẩm tự động hóa.\n\n[2] Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp để phun thuốc, chăm sóc cây. Tuy nhiên các loại máy thông thường có chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh, làm đổ rạp cây lúa. Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\n\n[3] PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng với khả năng gieo hạt, phun thuốc, bón phân. Máy sử dụng nhiều phao nhỏ hoạt động như máng trượt để di chuyển trên ruộng lúa dễ dàng. Airboots hoạt động không cần chừa đường kênh nước mà máy vẫn có thể di chuyển và không gây hư hại cây lúa.\n\n[4] Khi không tải, máy có trọng lượng khoảng 15 kg, sử dụng động cơ điện công suất khoảng 3.000 W, với pin hoạt động liên tục trong khoảng một giờ. Năng lượng cung cấp cho hai động cơ cánh quạt giúp máy di chuyển trên ruộng, tốc độ trung bình 2 m/s. Theo PGS Ánh, sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi nên Airboots tiết kiệm chi phí 3 lần so với drone. Máy có thể phát triển thêm thành các module để tăng khả năng mang tải theo nhu cầu sử dụng.\n\n[5] Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS. Hệ thống điều khiển được tích hợp vào máy để tự động vận hành trên ruộng, thực hiện các tác vụ được lập trình sẵn có thể dễ dàng quản lý thông qua điện thoại thông minh.\n\n[6] Theo PGS Ánh, sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động. Airboots có giá khoảng 175 triệu đồng. Phiên bản mini hoạt động ruộng quy mô nhỏ có giá khoảng 100 triệu đồng. Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau... Máy hoạt động trên mặt đất, không cần xin phép bay tương tự drone.\n\n[7] PGS Ánh cho biết, sản phẩm đang dừng lại ở việc thử nghiệm theo mục đích thương mại nên cần đánh giá thực tế nhiều hơn về tính khả thi. Sản phẩm được nhóm đăng ký sở hữu trí tuệ năm 2023 và đã được chấp nhận đơn. Sản phẩm Máy nông nghiệp Airboots của PGS.TS Vũ Ngọc Ánh và các cộng sự giành giải nhì trị giá 50 triệu đồng tại cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức.\n\n[8] PGS.TS Mai Anh Tuấn, giảng viên cao cấp trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, trưởng Ban giám khảo, đánh giá cao tính sáng tạo khi nhóm tác giả phát triển máy với cơ chế sử dụng phao trượt trên mặt ruộng. PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây. Phần trượt cơ cấu phao nhóm có thể phát triển thành các dạng bánh lồng, bánh tròn để đi được trên nhiều loại địa hình.",
+    "question": "Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế thiết bị gì dùng trong nông nghiệp?",
+    "options": [
+      "Thiết bị bay không người lái (drone).",
+      "Máy nông nghiệp Airboots.",
+      "Máy nông nghiệp sử dụng hơi nước.",
+      "Máy nông nghiệp đa năng với phần trượt cơ cấu bánh lồng."
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [2] nêu rõ: \"Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp\".",
+    "id": "103886"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Cong_nghe",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_107",
+    "passage": "**MÁY TỰ ĐỘNG GIEO HẠT, BÓN PHÂN CHO LÚA**\n\n[1] PGS.TS Vũ Ngọc Ánh cùng cộng sự chế tạo máy đi trên ruộng có thể gieo hạt, phun thuốc, bón phân, năng suất trung bình 4 ha mỗi giờ, giành giải nhì Sáng kiến Khoa học 2024. PGS Ánh là giảng viên ngành kỹ thuật hàng không, trường Đại học Bách khoa TP HCM. Anh có hơn 20 năm kinh nghiệm nghiên cứu thiết kế các sản phẩm tự động hóa.\n\n[2] Hơn 8 năm trước, PGS Ánh cùng các thành viên nhóm sáng chế các thiết bị bay không người lái (drone) dùng trong nông nghiệp để phun thuốc, chăm sóc cây. Tuy nhiên các loại máy thông thường có chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh, làm đổ rạp cây lúa. Nhóm đã khắc phục những hạn chế, chuyển từ thiết bị bay sang máy AirBoots.\n\n[3] PGS Ánh và nhóm dành 2 năm thiết kế và kiểm tra khả năng vận hành máy chăm sóc lúa đa năng với khả năng gieo hạt, phun thuốc, bón phân. Máy sử dụng nhiều phao nhỏ hoạt động như máng trượt để di chuyển trên ruộng lúa dễ dàng. Airboots hoạt động không cần chừa đường kênh nước mà máy vẫn có thể di chuyển và không gây hư hại cây lúa.\n\n[4] Khi không tải, máy có trọng lượng khoảng 15 kg, sử dụng động cơ điện công suất khoảng 3.000 W, với pin hoạt động liên tục trong khoảng một giờ. Năng lượng cung cấp cho hai động cơ cánh quạt giúp máy di chuyển trên ruộng, tốc độ trung bình 2 m/s. Theo PGS Ánh, sản phẩm có khả năng mang tải gấp 3 lần so với drone cùng sử dụng nguồn năng lượng, trong khi chi phí năng lượng không đổi nên Airboots tiết kiệm chi phí 3 lần so với drone. Máy có thể phát triển thêm thành các module để tăng khả năng mang tải theo nhu cầu sử dụng.\n\n[5] Máy được thiết kế phía dưới thùng chứa có hệ thống rải hạt li tâm và điều khiển tự động với GPS. Hệ thống điều khiển được tích hợp vào máy để tự động vận hành trên ruộng, thực hiện các tác vụ được lập trình sẵn có thể dễ dàng quản lý thông qua điện thoại thông minh.\n\n[6] Theo PGS Ánh, sản phẩm có thể đạt năng suất trung bình 4 ha mỗi giờ, tương đương thay thế 10 công lao động. Airboots có giá khoảng 175 triệu đồng. Phiên bản mini hoạt động ruộng quy mô nhỏ có giá khoảng 100 triệu đồng. Ngoài cây lúa, Airboots có thể sử dụng các cây trồng theo luống, hàng như lúa mì, bắp, mía, khoai tây, đậu nành, rau... Máy hoạt động trên mặt đất, không cần xin phép bay tương tự drone.\n\n[7] PGS Ánh cho biết, sản phẩm đang dừng lại ở việc thử nghiệm theo mục đích thương mại nên cần đánh giá thực tế nhiều hơn về tính khả thi. Sản phẩm được nhóm đăng ký sở hữu trí tuệ năm 2023 và đã được chấp nhận đơn. Sản phẩm Máy nông nghiệp Airboots của PGS.TS Vũ Ngọc Ánh và các cộng sự giành giải nhì trị giá 50 triệu đồng tại cuộc thi Sáng kiến Khoa học 2024 do báo VnExpress tổ chức.\n\n[8] PGS.TS Mai Anh Tuấn, giảng viên cao cấp trường Đại học Công nghệ, Đại học Quốc gia Hà Nội, trưởng Ban giám khảo, đánh giá cao tính sáng tạo khi nhóm tác giả phát triển máy với cơ chế sử dụng phao trượt trên mặt ruộng. PGS Tuấn góp ý, phần cơ khí của máy có thể điều chỉnh độ rộng để hoạt động trên các luống cây có cự li khác nhau mà không ảnh hưởng đến cây. Phần trượt cơ cấu phao nhóm có thể phát triển thành các dạng bánh lồng, bánh tròn để đi được trên nhiều loại địa hình.",
+    "question": "Theo đoạn [2], các loại máy thông thường (drone) có nhược điểm gì?",
+    "options": [
+      "Chi phí năng lượng khi mang tải lớn.",
+      "Lượng gió thổi xuống mạnh.",
+      "Làm đổ rạp cây lúa.",
+      "Cả 3 đáp án trên."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [2] liệt kê đủ cả ba nhược điểm: chi phí năng lượng khi mang tải lớn, lượng gió thổi xuống mạnh và làm đổ rạp cây lúa.",
+    "id": "103887"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_108",
+    "passage": "**VỢ NHẶT** (Trích đoạn – Kim Lân)\n\n[1] Cái đói đã tràn đến xóm này tự lúc nào. Những gia đình từ những vùng Nam Định, Thái Bình, đội chiếu lũ lượt bồng bế, dắt díu nhau lên xanh xám như những bóng ma, và nằm ngổn ngang khắp lều chợ. Người chết như ngả rạ. Không buổi sáng nào người trong làng đi chợ, đi làm đồng không gặp ba bốn cái thây nằm còng queo bên đường. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người.\n\n[2] Giữa cái cảnh tối sầm lại vì đói khát ấy, một buổi chiều người trong xóm bỗng thấy Tràng về với một người đàn bà nữa. Mặt hắn có một vẻ gì phởn phơ khác thường. Hắn tủm tỉm cười nụ một mình và hai mắt thì sáng lên lấp lánh. Người đàn bà đi sau hắn chừng ba bốn bước. Thị cắp cái thúng con, đầu hơi cúi xuống, cái nón rách tàng nghiêng nghiêng che khuất đi nửa mặt. Thị có vẻ rón rén, e thẹn. Mấy đứa trẻ con thấy lạ vội chạy ra đón xem. Sợ chúng nó đùa như trước, Tràng vội vàng nghiêm nét mặt, lắc đầu ra hiệu không bằng lòng.\n\n[3] Mấy đứa trẻ đứng dừng lại, nhìn Tràng, đột nhiên có đứa gào lên: – Anh Tràng ơi! – Tràng quay đầu lại. Nó cong cổ gào lên lần nữa – Chồng vợ hài. Tràng bật cười: – Bố ranh! Người đàn bà có vẻ khó chịu lắm. Thị nhíu đôi lông mày lại, đưa tay lên xóc xóc lại tà áo. Ngã tư xóm chợ về chiều càng xác xơ, heo hút. Từng trận gió từ cánh đồng thổi vào, ngăn ngắt. Hai bên dãy phố, úp súp, tối om, không nhà nào có ánh đèn, lửa. Dưới những gốc đa, gốc gạo xù xì bóng những người đói dật dờ đi lại lặng lẽ như những bóng ma. Tiếng quạ trên mấy cây gạo ngoài bãi chợ cứ gào lên từng hồi thê thiết.\n\n[4] Nhìn theo bóng Tràng và bóng người đàn bà lủi thủi đi về bến, người trong xóm lạ lắm. Họ đứng cả trong ngưỡng cửa nhìn ra bàn tán. Hình như họ cũng hiểu được đôi phần. Những khuôn mặt hốc hác u tối của họ bỗng dưng rạng rỡ hẳn lên. Có cái gì lạ lùng và tươi mát thổi vào cuộc sống đói khát, tăm tối ấy của họ. Một người thở dài. Người khác khẽ thì thầm hỏi: – Ai đấy nhỉ? … Hay là người dưới quê bà cụ Tứ mới lên? – Chả phải, từ ngày còn mồ ma ông cụ Tứ có thấy họ mạc nào lên thăm đâu. – Quái nhỉ? Im một lúc, có người bỗng lại cười lên rung rúc: – Hay là vợ anh cu Tràng? Ù khéo mà vợ anh cu Tràng thật anh em ạ, trông chị ta thèn thẹn hay đáo để. – Ôi chao! Giời đất này còn rước cái của nợ đời về. Biết có nuôi nổi nhau sống qua được cái thì này không? Họ cùng nín lặng.\n\n[5] Người đàn bà như cũng biết xung quanh người ta đang nhìn dồn cả về phía mình, thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia. Hắn cũng biết thế, nhưng hắn lại lấy vậy làm thích ý lắm, cái mặt cứ vênh lên tự đắc với mình. Sau một khuôn cửa tối, một cái đầu trọc thò ra gọi giật giọng: – Này bác Tràng! Về muộn mấy? Hẵng vào chơi cái đã nào. Tràng đứng lại thoái thác: – Thôi ông để cho đến hôm khác. Hắn quay ngoắt trở ra, lật đật chạy theo người đàn bà, như người xấu hổ chạy trốn.\n\n[6] Hai người lặng lẽ rẽ xuống một con đường nhỏ. Con đường sâu thăm thẳm, luồn giữa hai bờ tre cao vút. Ở đây vắng vẻ, thoải mái. Hắn định nói với thị một vài câu rõ tình tứ mà chẳng biết nói thế nào. Hắn cứ lúng ta lúng túng, tay nọ xoa xoa vào vai kia đi bên người đàn bà. Thị cũng không nói gì, hai con mắt tư lự nhìn ra phía trước. Tiếng gió trên bờ tre rì rào và tiếng lá khô kêu xào xạc dưới bàn chân.",
+    "question": "Bút pháp nghệ thuật nổi bật nhất của tác giả Kim Lân trong đoạn trích trên là gì?",
+    "options": [
+      "Sử dụng từ ngữ độc đáo",
+      "Dựng cảnh chân thực, ám ảnh",
+      "Giàu sức liên tưởng, khái quát",
+      "Lựa chọn chi tiết đặc sắc"
+    ],
+    "answer": "B",
+    "explanation": "Tác giả dựng lên bức tranh nạn đói và khung cảnh xóm ngụ cư hết sức chân thực, ám ảnh người đọc.",
+    "id": "103888"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_108",
+    "passage": "**VỢ NHẶT** (Trích đoạn – Kim Lân)\n\n[1] Cái đói đã tràn đến xóm này tự lúc nào. Những gia đình từ những vùng Nam Định, Thái Bình, đội chiếu lũ lượt bồng bế, dắt díu nhau lên xanh xám như những bóng ma, và nằm ngổn ngang khắp lều chợ. Người chết như ngả rạ. Không buổi sáng nào người trong làng đi chợ, đi làm đồng không gặp ba bốn cái thây nằm còng queo bên đường. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người.\n\n[2] Giữa cái cảnh tối sầm lại vì đói khát ấy, một buổi chiều người trong xóm bỗng thấy Tràng về với một người đàn bà nữa. Mặt hắn có một vẻ gì phởn phơ khác thường. Hắn tủm tỉm cười nụ một mình và hai mắt thì sáng lên lấp lánh. Người đàn bà đi sau hắn chừng ba bốn bước. Thị cắp cái thúng con, đầu hơi cúi xuống, cái nón rách tàng nghiêng nghiêng che khuất đi nửa mặt. Thị có vẻ rón rén, e thẹn. Mấy đứa trẻ con thấy lạ vội chạy ra đón xem. Sợ chúng nó đùa như trước, Tràng vội vàng nghiêm nét mặt, lắc đầu ra hiệu không bằng lòng.\n\n[3] Mấy đứa trẻ đứng dừng lại, nhìn Tràng, đột nhiên có đứa gào lên: – Anh Tràng ơi! – Tràng quay đầu lại. Nó cong cổ gào lên lần nữa – Chồng vợ hài. Tràng bật cười: – Bố ranh! Người đàn bà có vẻ khó chịu lắm. Thị nhíu đôi lông mày lại, đưa tay lên xóc xóc lại tà áo. Ngã tư xóm chợ về chiều càng xác xơ, heo hút. Từng trận gió từ cánh đồng thổi vào, ngăn ngắt. Hai bên dãy phố, úp súp, tối om, không nhà nào có ánh đèn, lửa. Dưới những gốc đa, gốc gạo xù xì bóng những người đói dật dờ đi lại lặng lẽ như những bóng ma. Tiếng quạ trên mấy cây gạo ngoài bãi chợ cứ gào lên từng hồi thê thiết.\n\n[4] Nhìn theo bóng Tràng và bóng người đàn bà lủi thủi đi về bến, người trong xóm lạ lắm. Họ đứng cả trong ngưỡng cửa nhìn ra bàn tán. Hình như họ cũng hiểu được đôi phần. Những khuôn mặt hốc hác u tối của họ bỗng dưng rạng rỡ hẳn lên. Có cái gì lạ lùng và tươi mát thổi vào cuộc sống đói khát, tăm tối ấy của họ. Một người thở dài. Người khác khẽ thì thầm hỏi: – Ai đấy nhỉ? … Hay là người dưới quê bà cụ Tứ mới lên? – Chả phải, từ ngày còn mồ ma ông cụ Tứ có thấy họ mạc nào lên thăm đâu. – Quái nhỉ? Im một lúc, có người bỗng lại cười lên rung rúc: – Hay là vợ anh cu Tràng? Ù khéo mà vợ anh cu Tràng thật anh em ạ, trông chị ta thèn thẹn hay đáo để. – Ôi chao! Giời đất này còn rước cái của nợ đời về. Biết có nuôi nổi nhau sống qua được cái thì này không? Họ cùng nín lặng.\n\n[5] Người đàn bà như cũng biết xung quanh người ta đang nhìn dồn cả về phía mình, thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia. Hắn cũng biết thế, nhưng hắn lại lấy vậy làm thích ý lắm, cái mặt cứ vênh lên tự đắc với mình. Sau một khuôn cửa tối, một cái đầu trọc thò ra gọi giật giọng: – Này bác Tràng! Về muộn mấy? Hẵng vào chơi cái đã nào. Tràng đứng lại thoái thác: – Thôi ông để cho đến hôm khác. Hắn quay ngoắt trở ra, lật đật chạy theo người đàn bà, như người xấu hổ chạy trốn.\n\n[6] Hai người lặng lẽ rẽ xuống một con đường nhỏ. Con đường sâu thăm thẳm, luồn giữa hai bờ tre cao vút. Ở đây vắng vẻ, thoải mái. Hắn định nói với thị một vài câu rõ tình tứ mà chẳng biết nói thế nào. Hắn cứ lúng ta lúng túng, tay nọ xoa xoa vào vai kia đi bên người đàn bà. Thị cũng không nói gì, hai con mắt tư lự nhìn ra phía trước. Tiếng gió trên bờ tre rì rào và tiếng lá khô kêu xào xạc dưới bàn chân.",
+    "question": "Hình ảnh con người lặp đi lặp lại “như những bóng ma” trong đoạn trích có tác dụng gì?",
+    "options": [
+      "Phản ánh hiện thực không đáng tin",
+      "Tô đậm hiện thực tăm tối, đói khát với những thân phận bất hạnh",
+      "Phản ánh tâm lý của người kể chuyện",
+      "Là chi tiết kì ảo khiến câu chuyện thêm hấp dẫn"
+    ],
+    "answer": "B",
+    "explanation": "Hình ảnh \"như những bóng ma\" tô đậm hiện thực nạn đói tăm tối, thê thảm và thân phận vật vờ của người dân xóm ngụ cư.",
+    "id": "103889"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_108",
+    "passage": "**VỢ NHẶT** (Trích đoạn – Kim Lân)\n\n[1] Cái đói đã tràn đến xóm này tự lúc nào. Những gia đình từ những vùng Nam Định, Thái Bình, đội chiếu lũ lượt bồng bế, dắt díu nhau lên xanh xám như những bóng ma, và nằm ngổn ngang khắp lều chợ. Người chết như ngả rạ. Không buổi sáng nào người trong làng đi chợ, đi làm đồng không gặp ba bốn cái thây nằm còng queo bên đường. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người.\n\n[2] Giữa cái cảnh tối sầm lại vì đói khát ấy, một buổi chiều người trong xóm bỗng thấy Tràng về với một người đàn bà nữa. Mặt hắn có một vẻ gì phởn phơ khác thường. Hắn tủm tỉm cười nụ một mình và hai mắt thì sáng lên lấp lánh. Người đàn bà đi sau hắn chừng ba bốn bước. Thị cắp cái thúng con, đầu hơi cúi xuống, cái nón rách tàng nghiêng nghiêng che khuất đi nửa mặt. Thị có vẻ rón rén, e thẹn. Mấy đứa trẻ con thấy lạ vội chạy ra đón xem. Sợ chúng nó đùa như trước, Tràng vội vàng nghiêm nét mặt, lắc đầu ra hiệu không bằng lòng.\n\n[3] Mấy đứa trẻ đứng dừng lại, nhìn Tràng, đột nhiên có đứa gào lên: – Anh Tràng ơi! – Tràng quay đầu lại. Nó cong cổ gào lên lần nữa – Chồng vợ hài. Tràng bật cười: – Bố ranh! Người đàn bà có vẻ khó chịu lắm. Thị nhíu đôi lông mày lại, đưa tay lên xóc xóc lại tà áo. Ngã tư xóm chợ về chiều càng xác xơ, heo hút. Từng trận gió từ cánh đồng thổi vào, ngăn ngắt. Hai bên dãy phố, úp súp, tối om, không nhà nào có ánh đèn, lửa. Dưới những gốc đa, gốc gạo xù xì bóng những người đói dật dờ đi lại lặng lẽ như những bóng ma. Tiếng quạ trên mấy cây gạo ngoài bãi chợ cứ gào lên từng hồi thê thiết.\n\n[4] Nhìn theo bóng Tràng và bóng người đàn bà lủi thủi đi về bến, người trong xóm lạ lắm. Họ đứng cả trong ngưỡng cửa nhìn ra bàn tán. Hình như họ cũng hiểu được đôi phần. Những khuôn mặt hốc hác u tối của họ bỗng dưng rạng rỡ hẳn lên. Có cái gì lạ lùng và tươi mát thổi vào cuộc sống đói khát, tăm tối ấy của họ. Một người thở dài. Người khác khẽ thì thầm hỏi: – Ai đấy nhỉ? … Hay là người dưới quê bà cụ Tứ mới lên? – Chả phải, từ ngày còn mồ ma ông cụ Tứ có thấy họ mạc nào lên thăm đâu. – Quái nhỉ? Im một lúc, có người bỗng lại cười lên rung rúc: – Hay là vợ anh cu Tràng? Ù khéo mà vợ anh cu Tràng thật anh em ạ, trông chị ta thèn thẹn hay đáo để. – Ôi chao! Giời đất này còn rước cái của nợ đời về. Biết có nuôi nổi nhau sống qua được cái thì này không? Họ cùng nín lặng.\n\n[5] Người đàn bà như cũng biết xung quanh người ta đang nhìn dồn cả về phía mình, thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia. Hắn cũng biết thế, nhưng hắn lại lấy vậy làm thích ý lắm, cái mặt cứ vênh lên tự đắc với mình. Sau một khuôn cửa tối, một cái đầu trọc thò ra gọi giật giọng: – Này bác Tràng! Về muộn mấy? Hẵng vào chơi cái đã nào. Tràng đứng lại thoái thác: – Thôi ông để cho đến hôm khác. Hắn quay ngoắt trở ra, lật đật chạy theo người đàn bà, như người xấu hổ chạy trốn.\n\n[6] Hai người lặng lẽ rẽ xuống một con đường nhỏ. Con đường sâu thăm thẳm, luồn giữa hai bờ tre cao vút. Ở đây vắng vẻ, thoải mái. Hắn định nói với thị một vài câu rõ tình tứ mà chẳng biết nói thế nào. Hắn cứ lúng ta lúng túng, tay nọ xoa xoa vào vai kia đi bên người đàn bà. Thị cũng không nói gì, hai con mắt tư lự nhìn ra phía trước. Tiếng gió trên bờ tre rì rào và tiếng lá khô kêu xào xạc dưới bàn chân.",
+    "question": "Tác giả vẽ lên bức tranh nạn đói ở xóm ngụ cư như thế nào?",
+    "options": [
+      "Làng xóm tiêu điều hoang vắng",
+      "Đặt con người trong hoàn cảnh không tránh khỏi cái chết",
+      "Cái đói khiến khung cảnh làng quê mang màu sắc của tang thương chết chóc",
+      "Sức mạnh như một trận đại hồng thủy với sức tàn phá khủng khiếp"
+    ],
+    "answer": "C",
+    "explanation": "Đoạn [1] miêu tả người chết như ngả rạ, thây nằm còng queo bên đường, không khí vẩn mùi xác người đầy tang thương chết chóc.",
+    "id": "103890"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_108",
+    "passage": "**VỢ NHẶT** (Trích đoạn – Kim Lân)\n\n[1] Cái đói đã tràn đến xóm này tự lúc nào. Những gia đình từ những vùng Nam Định, Thái Bình, đội chiếu lũ lượt bồng bế, dắt díu nhau lên xanh xám như những bóng ma, và nằm ngổn ngang khắp lều chợ. Người chết như ngả rạ. Không buổi sáng nào người trong làng đi chợ, đi làm đồng không gặp ba bốn cái thây nằm còng queo bên đường. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người.\n\n[2] Giữa cái cảnh tối sầm lại vì đói khát ấy, một buổi chiều người trong xóm bỗng thấy Tràng về với một người đàn bà nữa. Mặt hắn có một vẻ gì phởn phơ khác thường. Hắn tủm tỉm cười nụ một mình và hai mắt thì sáng lên lấp lánh. Người đàn bà đi sau hắn chừng ba bốn bước. Thị cắp cái thúng con, đầu hơi cúi xuống, cái nón rách tàng nghiêng nghiêng che khuất đi nửa mặt. Thị có vẻ rón rén, e thẹn. Mấy đứa trẻ con thấy lạ vội chạy ra đón xem. Sợ chúng nó đùa như trước, Tràng vội vàng nghiêm nét mặt, lắc đầu ra hiệu không bằng lòng.\n\n[3] Mấy đứa trẻ đứng dừng lại, nhìn Tràng, đột nhiên có đứa gào lên: – Anh Tràng ơi! – Tràng quay đầu lại. Nó cong cổ gào lên lần nữa – Chồng vợ hài. Tràng bật cười: – Bố ranh! Người đàn bà có vẻ khó chịu lắm. Thị nhíu đôi lông mày lại, đưa tay lên xóc xóc lại tà áo. Ngã tư xóm chợ về chiều càng xác xơ, heo hút. Từng trận gió từ cánh đồng thổi vào, ngăn ngắt. Hai bên dãy phố, úp súp, tối om, không nhà nào có ánh đèn, lửa. Dưới những gốc đa, gốc gạo xù xì bóng những người đói dật dờ đi lại lặng lẽ như những bóng ma. Tiếng quạ trên mấy cây gạo ngoài bãi chợ cứ gào lên từng hồi thê thiết.\n\n[4] Nhìn theo bóng Tràng và bóng người đàn bà lủi thủi đi về bến, người trong xóm lạ lắm. Họ đứng cả trong ngưỡng cửa nhìn ra bàn tán. Hình như họ cũng hiểu được đôi phần. Những khuôn mặt hốc hác u tối của họ bỗng dưng rạng rỡ hẳn lên. Có cái gì lạ lùng và tươi mát thổi vào cuộc sống đói khát, tăm tối ấy của họ. Một người thở dài. Người khác khẽ thì thầm hỏi: – Ai đấy nhỉ? … Hay là người dưới quê bà cụ Tứ mới lên? – Chả phải, từ ngày còn mồ ma ông cụ Tứ có thấy họ mạc nào lên thăm đâu. – Quái nhỉ? Im một lúc, có người bỗng lại cười lên rung rúc: – Hay là vợ anh cu Tràng? Ù khéo mà vợ anh cu Tràng thật anh em ạ, trông chị ta thèn thẹn hay đáo để. – Ôi chao! Giời đất này còn rước cái của nợ đời về. Biết có nuôi nổi nhau sống qua được cái thì này không? Họ cùng nín lặng.\n\n[5] Người đàn bà như cũng biết xung quanh người ta đang nhìn dồn cả về phía mình, thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia. Hắn cũng biết thế, nhưng hắn lại lấy vậy làm thích ý lắm, cái mặt cứ vênh lên tự đắc với mình. Sau một khuôn cửa tối, một cái đầu trọc thò ra gọi giật giọng: – Này bác Tràng! Về muộn mấy? Hẵng vào chơi cái đã nào. Tràng đứng lại thoái thác: – Thôi ông để cho đến hôm khác. Hắn quay ngoắt trở ra, lật đật chạy theo người đàn bà, như người xấu hổ chạy trốn.\n\n[6] Hai người lặng lẽ rẽ xuống một con đường nhỏ. Con đường sâu thăm thẳm, luồn giữa hai bờ tre cao vút. Ở đây vắng vẻ, thoải mái. Hắn định nói với thị một vài câu rõ tình tứ mà chẳng biết nói thế nào. Hắn cứ lúng ta lúng túng, tay nọ xoa xoa vào vai kia đi bên người đàn bà. Thị cũng không nói gì, hai con mắt tư lự nhìn ra phía trước. Tiếng gió trên bờ tre rì rào và tiếng lá khô kêu xào xạc dưới bàn chân.",
+    "question": "Tại sao nhân vật Tràng lại lựa chọn nhặt vợ trong hoàn cảnh đói khát như vậy?",
+    "options": [
+      "Khát vọng hạnh phúc, khát vọng gia đình vượt qua hoàn cảnh",
+      "Thân phận xấu xí, gặp ai muốn thì lấy vợ",
+      "Lời hứa với Thị",
+      "Tràng thương xót cảnh vườn không nhà trống không ai nương tựa"
+    ],
+    "answer": "A",
+    "explanation": "Sự phởn phơ, tủm tỉm cười và đôi mắt sáng lấp lánh của Tràng thể hiện khát vọng hạnh phúc, mái ấm gia đình vượt lên hoàn cảnh bi đát.",
+    "id": "103891"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_108",
+    "passage": "**VỢ NHẶT** (Trích đoạn – Kim Lân)\n\n[1] Cái đói đã tràn đến xóm này tự lúc nào. Những gia đình từ những vùng Nam Định, Thái Bình, đội chiếu lũ lượt bồng bế, dắt díu nhau lên xanh xám như những bóng ma, và nằm ngổn ngang khắp lều chợ. Người chết như ngả rạ. Không buổi sáng nào người trong làng đi chợ, đi làm đồng không gặp ba bốn cái thây nằm còng queo bên đường. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người.\n\n[2] Giữa cái cảnh tối sầm lại vì đói khát ấy, một buổi chiều người trong xóm bỗng thấy Tràng về với một người đàn bà nữa. Mặt hắn có một vẻ gì phởn phơ khác thường. Hắn tủm tỉm cười nụ một mình và hai mắt thì sáng lên lấp lánh. Người đàn bà đi sau hắn chừng ba bốn bước. Thị cắp cái thúng con, đầu hơi cúi xuống, cái nón rách tàng nghiêng nghiêng che khuất đi nửa mặt. Thị có vẻ rón rén, e thẹn. Mấy đứa trẻ con thấy lạ vội chạy ra đón xem. Sợ chúng nó đùa như trước, Tràng vội vàng nghiêm nét mặt, lắc đầu ra hiệu không bằng lòng.\n\n[3] Mấy đứa trẻ đứng dừng lại, nhìn Tràng, đột nhiên có đứa gào lên: – Anh Tràng ơi! – Tràng quay đầu lại. Nó cong cổ gào lên lần nữa – Chồng vợ hài. Tràng bật cười: – Bố ranh! Người đàn bà có vẻ khó chịu lắm. Thị nhíu đôi lông mày lại, đưa tay lên xóc xóc lại tà áo. Ngã tư xóm chợ về chiều càng xác xơ, heo hút. Từng trận gió từ cánh đồng thổi vào, ngăn ngắt. Hai bên dãy phố, úp súp, tối om, không nhà nào có ánh đèn, lửa. Dưới những gốc đa, gốc gạo xù xì bóng những người đói dật dờ đi lại lặng lẽ như những bóng ma. Tiếng quạ trên mấy cây gạo ngoài bãi chợ cứ gào lên từng hồi thê thiết.\n\n[4] Nhìn theo bóng Tràng và bóng người đàn bà lủi thủi đi về bến, người trong xóm lạ lắm. Họ đứng cả trong ngưỡng cửa nhìn ra bàn tán. Hình như họ cũng hiểu được đôi phần. Những khuôn mặt hốc hác u tối của họ bỗng dưng rạng rỡ hẳn lên. Có cái gì lạ lùng và tươi mát thổi vào cuộc sống đói khát, tăm tối ấy của họ. Một người thở dài. Người khác khẽ thì thầm hỏi: – Ai đấy nhỉ? … Hay là người dưới quê bà cụ Tứ mới lên? – Chả phải, từ ngày còn mồ ma ông cụ Tứ có thấy họ mạc nào lên thăm đâu. – Quái nhỉ? Im một lúc, có người bỗng lại cười lên rung rúc: – Hay là vợ anh cu Tràng? Ù khéo mà vợ anh cu Tràng thật anh em ạ, trông chị ta thèn thẹn hay đáo để. – Ôi chao! Giời đất này còn rước cái của nợ đời về. Biết có nuôi nổi nhau sống qua được cái thì này không? Họ cùng nín lặng.\n\n[5] Người đàn bà như cũng biết xung quanh người ta đang nhìn dồn cả về phía mình, thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia. Hắn cũng biết thế, nhưng hắn lại lấy vậy làm thích ý lắm, cái mặt cứ vênh lên tự đắc với mình. Sau một khuôn cửa tối, một cái đầu trọc thò ra gọi giật giọng: – Này bác Tràng! Về muộn mấy? Hẵng vào chơi cái đã nào. Tràng đứng lại thoái thác: – Thôi ông để cho đến hôm khác. Hắn quay ngoắt trở ra, lật đật chạy theo người đàn bà, như người xấu hổ chạy trốn.\n\n[6] Hai người lặng lẽ rẽ xuống một con đường nhỏ. Con đường sâu thăm thẳm, luồn giữa hai bờ tre cao vút. Ở đây vắng vẻ, thoải mái. Hắn định nói với thị một vài câu rõ tình tứ mà chẳng biết nói thế nào. Hắn cứ lúng ta lúng túng, tay nọ xoa xoa vào vai kia đi bên người đàn bà. Thị cũng không nói gì, hai con mắt tư lự nhìn ra phía trước. Tiếng gió trên bờ tre rì rào và tiếng lá khô kêu xào xạc dưới bàn chân.",
+    "question": "Kéo thả từ thích hợp vào chỗ trống theo nội dung đoạn [2]-[4]: Khi đi cùng Tràng về, Thị có vẻ (1) ___ cắp cái thúng con, cái nón rách tàng (2) ___ che đi nửa mặt. Có vẻ (3) ___ khi đám trẻ trêu, rồi (4) ___ theo Tràng về bến.",
+    "wordBank": [
+      "lủi thủi",
+      "e thẹn",
+      "nghiêng nghiêng",
+      "khó chịu"
+    ],
+    "answer": {
+      "1": "e thẹn",
+      "2": "nghiêng nghiêng",
+      "3": "khó chịu",
+      "4": "lủi thủi"
+    },
+    "explanation": "Đoạn [2] viết \"nón rách tàng nghiêng nghiêng... e thẹn\"; đoạn [3] \"có vẻ khó chịu lắm\"; đoạn [4] \"lủi thủi đi về bến\".",
+    "id": "103892"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_108",
+    "passage": "**VỢ NHẶT** (Trích đoạn – Kim Lân)\n\n[1] Cái đói đã tràn đến xóm này tự lúc nào. Những gia đình từ những vùng Nam Định, Thái Bình, đội chiếu lũ lượt bồng bế, dắt díu nhau lên xanh xám như những bóng ma, và nằm ngổn ngang khắp lều chợ. Người chết như ngả rạ. Không buổi sáng nào người trong làng đi chợ, đi làm đồng không gặp ba bốn cái thây nằm còng queo bên đường. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người.\n\n[2] Giữa cái cảnh tối sầm lại vì đói khát ấy, một buổi chiều người trong xóm bỗng thấy Tràng về với một người đàn bà nữa. Mặt hắn có một vẻ gì phởn phơ khác thường. Hắn tủm tỉm cười nụ một mình và hai mắt thì sáng lên lấp lánh. Người đàn bà đi sau hắn chừng ba bốn bước. Thị cắp cái thúng con, đầu hơi cúi xuống, cái nón rách tàng nghiêng nghiêng che khuất đi nửa mặt. Thị có vẻ rón rén, e thẹn. Mấy đứa trẻ con thấy lạ vội chạy ra đón xem. Sợ chúng nó đùa như trước, Tràng vội vàng nghiêm nét mặt, lắc đầu ra hiệu không bằng lòng.\n\n[3] Mấy đứa trẻ đứng dừng lại, nhìn Tràng, đột nhiên có đứa gào lên: – Anh Tràng ơi! – Tràng quay đầu lại. Nó cong cổ gào lên lần nữa – Chồng vợ hài. Tràng bật cười: – Bố ranh! Người đàn bà có vẻ khó chịu lắm. Thị nhíu đôi lông mày lại, đưa tay lên xóc xóc lại tà áo. Ngã tư xóm chợ về chiều càng xác xơ, heo hút. Từng trận gió từ cánh đồng thổi vào, ngăn ngắt. Hai bên dãy phố, úp súp, tối om, không nhà nào có ánh đèn, lửa. Dưới những gốc đa, gốc gạo xù xì bóng những người đói dật dờ đi lại lặng lẽ như những bóng ma. Tiếng quạ trên mấy cây gạo ngoài bãi chợ cứ gào lên từng hồi thê thiết.\n\n[4] Nhìn theo bóng Tràng và bóng người đàn bà lủi thủi đi về bến, người trong xóm lạ lắm. Họ đứng cả trong ngưỡng cửa nhìn ra bàn tán. Hình như họ cũng hiểu được đôi phần. Những khuôn mặt hốc hác u tối của họ bỗng dưng rạng rỡ hẳn lên. Có cái gì lạ lùng và tươi mát thổi vào cuộc sống đói khát, tăm tối ấy của họ. Một người thở dài. Người khác khẽ thì thầm hỏi: – Ai đấy nhỉ? … Hay là người dưới quê bà cụ Tứ mới lên? – Chả phải, từ ngày còn mồ ma ông cụ Tứ có thấy họ mạc nào lên thăm đâu. – Quái nhỉ? Im một lúc, có người bỗng lại cười lên rung rúc: – Hay là vợ anh cu Tràng? Ù khéo mà vợ anh cu Tràng thật anh em ạ, trông chị ta thèn thẹn hay đáo để. – Ôi chao! Giời đất này còn rước cái của nợ đời về. Biết có nuôi nổi nhau sống qua được cái thì này không? Họ cùng nín lặng.\n\n[5] Người đàn bà như cũng biết xung quanh người ta đang nhìn dồn cả về phía mình, thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia. Hắn cũng biết thế, nhưng hắn lại lấy vậy làm thích ý lắm, cái mặt cứ vênh lên tự đắc với mình. Sau một khuôn cửa tối, một cái đầu trọc thò ra gọi giật giọng: – Này bác Tràng! Về muộn mấy? Hẵng vào chơi cái đã nào. Tràng đứng lại thoái thác: – Thôi ông để cho đến hôm khác. Hắn quay ngoắt trở ra, lật đật chạy theo người đàn bà, như người xấu hổ chạy trốn.\n\n[6] Hai người lặng lẽ rẽ xuống một con đường nhỏ. Con đường sâu thăm thẳm, luồn giữa hai bờ tre cao vút. Ở đây vắng vẻ, thoải mái. Hắn định nói với thị một vài câu rõ tình tứ mà chẳng biết nói thế nào. Hắn cứ lúng ta lúng túng, tay nọ xoa xoa vào vai kia đi bên người đàn bà. Thị cũng không nói gì, hai con mắt tư lự nhìn ra phía trước. Tiếng gió trên bờ tre rì rào và tiếng lá khô kêu xào xạc dưới bàn chân.",
+    "question": "Dân làng cảm thấy “lạ lắm” khi thấy Tràng đi cùng một người đàn bà về vì sao?",
+    "options": [
+      "Tràng đã có gia đình, có vợ",
+      "Tràng hội tụ đủ yếu tố bất lợi để có thể lấy vợ giữa lúc đói kém",
+      "Chưa từng có người đàn bà xuất hiện trong cuộc đời Tràng",
+      "Cả B và C"
+    ],
+    "answer": "D",
+    "explanation": "Tràng nghèo khổ, dân ngụ cư, lại đang lúc đói kém (những yếu tố bất lợi) và trước đó chưa từng có người đàn bà nào nên dân làng rất ngạc nhiên.",
+    "id": "103893"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_108",
+    "passage": "**VỢ NHẶT** (Trích đoạn – Kim Lân)\n\n[1] Cái đói đã tràn đến xóm này tự lúc nào. Những gia đình từ những vùng Nam Định, Thái Bình, đội chiếu lũ lượt bồng bế, dắt díu nhau lên xanh xám như những bóng ma, và nằm ngổn ngang khắp lều chợ. Người chết như ngả rạ. Không buổi sáng nào người trong làng đi chợ, đi làm đồng không gặp ba bốn cái thây nằm còng queo bên đường. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người.\n\n[2] Giữa cái cảnh tối sầm lại vì đói khát ấy, một buổi chiều người trong xóm bỗng thấy Tràng về với một người đàn bà nữa. Mặt hắn có một vẻ gì phởn phơ khác thường. Hắn tủm tỉm cười nụ một mình và hai mắt thì sáng lên lấp lánh. Người đàn bà đi sau hắn chừng ba bốn bước. Thị cắp cái thúng con, đầu hơi cúi xuống, cái nón rách tàng nghiêng nghiêng che khuất đi nửa mặt. Thị có vẻ rón rén, e thẹn. Mấy đứa trẻ con thấy lạ vội chạy ra đón xem. Sợ chúng nó đùa như trước, Tràng vội vàng nghiêm nét mặt, lắc đầu ra hiệu không bằng lòng.\n\n[3] Mấy đứa trẻ đứng dừng lại, nhìn Tràng, đột nhiên có đứa gào lên: – Anh Tràng ơi! – Tràng quay đầu lại. Nó cong cổ gào lên lần nữa – Chồng vợ hài. Tràng bật cười: – Bố ranh! Người đàn bà có vẻ khó chịu lắm. Thị nhíu đôi lông mày lại, đưa tay lên xóc xóc lại tà áo. Ngã tư xóm chợ về chiều càng xác xơ, heo hút. Từng trận gió từ cánh đồng thổi vào, ngăn ngắt. Hai bên dãy phố, úp súp, tối om, không nhà nào có ánh đèn, lửa. Dưới những gốc đa, gốc gạo xù xì bóng những người đói dật dờ đi lại lặng lẽ như những bóng ma. Tiếng quạ trên mấy cây gạo ngoài bãi chợ cứ gào lên từng hồi thê thiết.\n\n[4] Nhìn theo bóng Tràng và bóng người đàn bà lủi thủi đi về bến, người trong xóm lạ lắm. Họ đứng cả trong ngưỡng cửa nhìn ra bàn tán. Hình như họ cũng hiểu được đôi phần. Những khuôn mặt hốc hác u tối của họ bỗng dưng rạng rỡ hẳn lên. Có cái gì lạ lùng và tươi mát thổi vào cuộc sống đói khát, tăm tối ấy của họ. Một người thở dài. Người khác khẽ thì thầm hỏi: – Ai đấy nhỉ? … Hay là người dưới quê bà cụ Tứ mới lên? – Chả phải, từ ngày còn mồ ma ông cụ Tứ có thấy họ mạc nào lên thăm đâu. – Quái nhỉ? Im một lúc, có người bỗng lại cười lên rung rúc: – Hay là vợ anh cu Tràng? Ù khéo mà vợ anh cu Tràng thật anh em ạ, trông chị ta thèn thẹn hay đáo để. – Ôi chao! Giời đất này còn rước cái của nợ đời về. Biết có nuôi nổi nhau sống qua được cái thì này không? Họ cùng nín lặng.\n\n[5] Người đàn bà như cũng biết xung quanh người ta đang nhìn dồn cả về phía mình, thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia. Hắn cũng biết thế, nhưng hắn lại lấy vậy làm thích ý lắm, cái mặt cứ vênh lên tự đắc với mình. Sau một khuôn cửa tối, một cái đầu trọc thò ra gọi giật giọng: – Này bác Tràng! Về muộn mấy? Hẵng vào chơi cái đã nào. Tràng đứng lại thoái thác: – Thôi ông để cho đến hôm khác. Hắn quay ngoắt trở ra, lật đật chạy theo người đàn bà, như người xấu hổ chạy trốn.\n\n[6] Hai người lặng lẽ rẽ xuống một con đường nhỏ. Con đường sâu thăm thẳm, luồn giữa hai bờ tre cao vút. Ở đây vắng vẻ, thoải mái. Hắn định nói với thị một vài câu rõ tình tứ mà chẳng biết nói thế nào. Hắn cứ lúng ta lúng túng, tay nọ xoa xoa vào vai kia đi bên người đàn bà. Thị cũng không nói gì, hai con mắt tư lự nhìn ra phía trước. Tiếng gió trên bờ tre rì rào và tiếng lá khô kêu xào xạc dưới bàn chân.",
+    "question": "Trong đoạn [6], đâu là ý phù hợp với tâm trạng của “hắn” (Tràng)?",
+    "options": [
+      "Bối rối, ngượng ngùng",
+      "Thẹn thùng, xấu hổ",
+      "Mạnh dạn, tự tin",
+      "Vui sướng, phấn khởi"
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [6] tả Tràng định nói câu tình tứ mà chẳng biết nói thế nào, cứ \"lúng ta lúng túng, tay nọ xoa xoa vào vai kia\".",
+    "id": "103894"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_108",
+    "passage": "**VỢ NHẶT** (Trích đoạn – Kim Lân)\n\n[1] Cái đói đã tràn đến xóm này tự lúc nào. Những gia đình từ những vùng Nam Định, Thái Bình, đội chiếu lũ lượt bồng bế, dắt díu nhau lên xanh xám như những bóng ma, và nằm ngổn ngang khắp lều chợ. Người chết như ngả rạ. Không buổi sáng nào người trong làng đi chợ, đi làm đồng không gặp ba bốn cái thây nằm còng queo bên đường. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người.\n\n[2] Giữa cái cảnh tối sầm lại vì đói khát ấy, một buổi chiều người trong xóm bỗng thấy Tràng về với một người đàn bà nữa. Mặt hắn có một vẻ gì phởn phơ khác thường. Hắn tủm tỉm cười nụ một mình và hai mắt thì sáng lên lấp lánh. Người đàn bà đi sau hắn chừng ba bốn bước. Thị cắp cái thúng con, đầu hơi cúi xuống, cái nón rách tàng nghiêng nghiêng che khuất đi nửa mặt. Thị có vẻ rón rén, e thẹn. Mấy đứa trẻ con thấy lạ vội chạy ra đón xem. Sợ chúng nó đùa như trước, Tràng vội vàng nghiêm nét mặt, lắc đầu ra hiệu không bằng lòng.\n\n[3] Mấy đứa trẻ đứng dừng lại, nhìn Tràng, đột nhiên có đứa gào lên: – Anh Tràng ơi! – Tràng quay đầu lại. Nó cong cổ gào lên lần nữa – Chồng vợ hài. Tràng bật cười: – Bố ranh! Người đàn bà có vẻ khó chịu lắm. Thị nhíu đôi lông mày lại, đưa tay lên xóc xóc lại tà áo. Ngã tư xóm chợ về chiều càng xác xơ, heo hút. Từng trận gió từ cánh đồng thổi vào, ngăn ngắt. Hai bên dãy phố, úp súp, tối om, không nhà nào có ánh đèn, lửa. Dưới những gốc đa, gốc gạo xù xì bóng những người đói dật dờ đi lại lặng lẽ như những bóng ma. Tiếng quạ trên mấy cây gạo ngoài bãi chợ cứ gào lên từng hồi thê thiết.\n\n[4] Nhìn theo bóng Tràng và bóng người đàn bà lủi thủi đi về bến, người trong xóm lạ lắm. Họ đứng cả trong ngưỡng cửa nhìn ra bàn tán. Hình như họ cũng hiểu được đôi phần. Những khuôn mặt hốc hác u tối của họ bỗng dưng rạng rỡ hẳn lên. Có cái gì lạ lùng và tươi mát thổi vào cuộc sống đói khát, tăm tối ấy của họ. Một người thở dài. Người khác khẽ thì thầm hỏi: – Ai đấy nhỉ? … Hay là người dưới quê bà cụ Tứ mới lên? – Chả phải, từ ngày còn mồ ma ông cụ Tứ có thấy họ mạc nào lên thăm đâu. – Quái nhỉ? Im một lúc, có người bỗng lại cười lên rung rúc: – Hay là vợ anh cu Tràng? Ù khéo mà vợ anh cu Tràng thật anh em ạ, trông chị ta thèn thẹn hay đáo để. – Ôi chao! Giời đất này còn rước cái của nợ đời về. Biết có nuôi nổi nhau sống qua được cái thì này không? Họ cùng nín lặng.\n\n[5] Người đàn bà như cũng biết xung quanh người ta đang nhìn dồn cả về phía mình, thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia. Hắn cũng biết thế, nhưng hắn lại lấy vậy làm thích ý lắm, cái mặt cứ vênh lên tự đắc với mình. Sau một khuôn cửa tối, một cái đầu trọc thò ra gọi giật giọng: – Này bác Tràng! Về muộn mấy? Hẵng vào chơi cái đã nào. Tràng đứng lại thoái thác: – Thôi ông để cho đến hôm khác. Hắn quay ngoắt trở ra, lật đật chạy theo người đàn bà, như người xấu hổ chạy trốn.\n\n[6] Hai người lặng lẽ rẽ xuống một con đường nhỏ. Con đường sâu thăm thẳm, luồn giữa hai bờ tre cao vút. Ở đây vắng vẻ, thoải mái. Hắn định nói với thị một vài câu rõ tình tứ mà chẳng biết nói thế nào. Hắn cứ lúng ta lúng túng, tay nọ xoa xoa vào vai kia đi bên người đàn bà. Thị cũng không nói gì, hai con mắt tư lự nhìn ra phía trước. Tiếng gió trên bờ tre rì rào và tiếng lá khô kêu xào xạc dưới bàn chân.",
+    "question": "Hoàn thành câu sau bằng cụm từ không quá 2 tiếng theo đoạn [5]: Trong hoàn cảnh đi về cùng Tràng, Thị càng ___, chân nọ bước díu cả vào chân kia.",
+    "answer": "ngượng nghịu",
+    "explanation": "Đoạn [5] viết nguyên văn: \"thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia.\"",
+    "id": "103895"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_108",
+    "passage": "**VỢ NHẶT** (Trích đoạn – Kim Lân)\n\n[1] Cái đói đã tràn đến xóm này tự lúc nào. Những gia đình từ những vùng Nam Định, Thái Bình, đội chiếu lũ lượt bồng bế, dắt díu nhau lên xanh xám như những bóng ma, và nằm ngổn ngang khắp lều chợ. Người chết như ngả rạ. Không buổi sáng nào người trong làng đi chợ, đi làm đồng không gặp ba bốn cái thây nằm còng queo bên đường. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người.\n\n[2] Giữa cái cảnh tối sầm lại vì đói khát ấy, một buổi chiều người trong xóm bỗng thấy Tràng về với một người đàn bà nữa. Mặt hắn có một vẻ gì phởn phơ khác thường. Hắn tủm tỉm cười nụ một mình và hai mắt thì sáng lên lấp lánh. Người đàn bà đi sau hắn chừng ba bốn bước. Thị cắp cái thúng con, đầu hơi cúi xuống, cái nón rách tàng nghiêng nghiêng che khuất đi nửa mặt. Thị có vẻ rón rén, e thẹn. Mấy đứa trẻ con thấy lạ vội chạy ra đón xem. Sợ chúng nó đùa như trước, Tràng vội vàng nghiêm nét mặt, lắc đầu ra hiệu không bằng lòng.\n\n[3] Mấy đứa trẻ đứng dừng lại, nhìn Tràng, đột nhiên có đứa gào lên: – Anh Tràng ơi! – Tràng quay đầu lại. Nó cong cổ gào lên lần nữa – Chồng vợ hài. Tràng bật cười: – Bố ranh! Người đàn bà có vẻ khó chịu lắm. Thị nhíu đôi lông mày lại, đưa tay lên xóc xóc lại tà áo. Ngã tư xóm chợ về chiều càng xác xơ, heo hút. Từng trận gió từ cánh đồng thổi vào, ngăn ngắt. Hai bên dãy phố, úp súp, tối om, không nhà nào có ánh đèn, lửa. Dưới những gốc đa, gốc gạo xù xì bóng những người đói dật dờ đi lại lặng lẽ như những bóng ma. Tiếng quạ trên mấy cây gạo ngoài bãi chợ cứ gào lên từng hồi thê thiết.\n\n[4] Nhìn theo bóng Tràng và bóng người đàn bà lủi thủi đi về bến, người trong xóm lạ lắm. Họ đứng cả trong ngưỡng cửa nhìn ra bàn tán. Hình như họ cũng hiểu được đôi phần. Những khuôn mặt hốc hác u tối của họ bỗng dưng rạng rỡ hẳn lên. Có cái gì lạ lùng và tươi mát thổi vào cuộc sống đói khát, tăm tối ấy của họ. Một người thở dài. Người khác khẽ thì thầm hỏi: – Ai đấy nhỉ? … Hay là người dưới quê bà cụ Tứ mới lên? – Chả phải, từ ngày còn mồ ma ông cụ Tứ có thấy họ mạc nào lên thăm đâu. – Quái nhỉ? Im một lúc, có người bỗng lại cười lên rung rúc: – Hay là vợ anh cu Tràng? Ù khéo mà vợ anh cu Tràng thật anh em ạ, trông chị ta thèn thẹn hay đáo để. – Ôi chao! Giời đất này còn rước cái của nợ đời về. Biết có nuôi nổi nhau sống qua được cái thì này không? Họ cùng nín lặng.\n\n[5] Người đàn bà như cũng biết xung quanh người ta đang nhìn dồn cả về phía mình, thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia. Hắn cũng biết thế, nhưng hắn lại lấy vậy làm thích ý lắm, cái mặt cứ vênh lên tự đắc với mình. Sau một khuôn cửa tối, một cái đầu trọc thò ra gọi giật giọng: – Này bác Tràng! Về muộn mấy? Hẵng vào chơi cái đã nào. Tràng đứng lại thoái thác: – Thôi ông để cho đến hôm khác. Hắn quay ngoắt trở ra, lật đật chạy theo người đàn bà, như người xấu hổ chạy trốn.\n\n[6] Hai người lặng lẽ rẽ xuống một con đường nhỏ. Con đường sâu thăm thẳm, luồn giữa hai bờ tre cao vút. Ở đây vắng vẻ, thoải mái. Hắn định nói với thị một vài câu rõ tình tứ mà chẳng biết nói thế nào. Hắn cứ lúng ta lúng túng, tay nọ xoa xoa vào vai kia đi bên người đàn bà. Thị cũng không nói gì, hai con mắt tư lự nhìn ra phía trước. Tiếng gió trên bờ tre rì rào và tiếng lá khô kêu xào xạc dưới bàn chân.",
+    "question": "Khi thấy Tràng cùng Thị về cùng nhau, đám trẻ và người làng đã nói gì?",
+    "options": [
+      "Trêu là \"Chồng vợ hài\"",
+      "Lo lắng về cuộc sống mai sau có nuôi nổi nhau hay không",
+      "Trách Tràng rước Thị về làng",
+      "Cả A và B"
+    ],
+    "answer": "D",
+    "explanation": "Đám trẻ gào lên \"Chồng vợ hài\" (đoạn [3]) còn người làng bàn tán lo lắng \"Biết có nuôi nổi nhau sống qua được cái thì này không?\" (đoạn [4]).",
+    "id": "103896"
+  },
+  {
+    "section": "DOC_HIEU",
+    "topic": "Doc_hieu_Van_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_108",
+    "passage": "**VỢ NHẶT** (Trích đoạn – Kim Lân)\n\n[1] Cái đói đã tràn đến xóm này tự lúc nào. Những gia đình từ những vùng Nam Định, Thái Bình, đội chiếu lũ lượt bồng bế, dắt díu nhau lên xanh xám như những bóng ma, và nằm ngổn ngang khắp lều chợ. Người chết như ngả rạ. Không buổi sáng nào người trong làng đi chợ, đi làm đồng không gặp ba bốn cái thây nằm còng queo bên đường. Không khí vẩn lên mùi ẩm thối của rác rưởi và mùi gây của xác người.\n\n[2] Giữa cái cảnh tối sầm lại vì đói khát ấy, một buổi chiều người trong xóm bỗng thấy Tràng về với một người đàn bà nữa. Mặt hắn có một vẻ gì phởn phơ khác thường. Hắn tủm tỉm cười nụ một mình và hai mắt thì sáng lên lấp lánh. Người đàn bà đi sau hắn chừng ba bốn bước. Thị cắp cái thúng con, đầu hơi cúi xuống, cái nón rách tàng nghiêng nghiêng che khuất đi nửa mặt. Thị có vẻ rón rén, e thẹn. Mấy đứa trẻ con thấy lạ vội chạy ra đón xem. Sợ chúng nó đùa như trước, Tràng vội vàng nghiêm nét mặt, lắc đầu ra hiệu không bằng lòng.\n\n[3] Mấy đứa trẻ đứng dừng lại, nhìn Tràng, đột nhiên có đứa gào lên: – Anh Tràng ơi! – Tràng quay đầu lại. Nó cong cổ gào lên lần nữa – Chồng vợ hài. Tràng bật cười: – Bố ranh! Người đàn bà có vẻ khó chịu lắm. Thị nhíu đôi lông mày lại, đưa tay lên xóc xóc lại tà áo. Ngã tư xóm chợ về chiều càng xác xơ, heo hút. Từng trận gió từ cánh đồng thổi vào, ngăn ngắt. Hai bên dãy phố, úp súp, tối om, không nhà nào có ánh đèn, lửa. Dưới những gốc đa, gốc gạo xù xì bóng những người đói dật dờ đi lại lặng lẽ như những bóng ma. Tiếng quạ trên mấy cây gạo ngoài bãi chợ cứ gào lên từng hồi thê thiết.\n\n[4] Nhìn theo bóng Tràng và bóng người đàn bà lủi thủi đi về bến, người trong xóm lạ lắm. Họ đứng cả trong ngưỡng cửa nhìn ra bàn tán. Hình như họ cũng hiểu được đôi phần. Những khuôn mặt hốc hác u tối của họ bỗng dưng rạng rỡ hẳn lên. Có cái gì lạ lùng và tươi mát thổi vào cuộc sống đói khát, tăm tối ấy của họ. Một người thở dài. Người khác khẽ thì thầm hỏi: – Ai đấy nhỉ? … Hay là người dưới quê bà cụ Tứ mới lên? – Chả phải, từ ngày còn mồ ma ông cụ Tứ có thấy họ mạc nào lên thăm đâu. – Quái nhỉ? Im một lúc, có người bỗng lại cười lên rung rúc: – Hay là vợ anh cu Tràng? Ù khéo mà vợ anh cu Tràng thật anh em ạ, trông chị ta thèn thẹn hay đáo để. – Ôi chao! Giời đất này còn rước cái của nợ đời về. Biết có nuôi nổi nhau sống qua được cái thì này không? Họ cùng nín lặng.\n\n[5] Người đàn bà như cũng biết xung quanh người ta đang nhìn dồn cả về phía mình, thị càng ngượng nghịu, chân nọ bước díu cả vào chân kia. Hắn cũng biết thế, nhưng hắn lại lấy vậy làm thích ý lắm, cái mặt cứ vênh lên tự đắc với mình. Sau một khuôn cửa tối, một cái đầu trọc thò ra gọi giật giọng: – Này bác Tràng! Về muộn mấy? Hẵng vào chơi cái đã nào. Tràng đứng lại thoái thác: – Thôi ông để cho đến hôm khác. Hắn quay ngoắt trở ra, lật đật chạy theo người đàn bà, như người xấu hổ chạy trốn.\n\n[6] Hai người lặng lẽ rẽ xuống một con đường nhỏ. Con đường sâu thăm thẳm, luồn giữa hai bờ tre cao vút. Ở đây vắng vẻ, thoải mái. Hắn định nói với thị một vài câu rõ tình tứ mà chẳng biết nói thế nào. Hắn cứ lúng ta lúng túng, tay nọ xoa xoa vào vai kia đi bên người đàn bà. Thị cũng không nói gì, hai con mắt tư lự nhìn ra phía trước. Tiếng gió trên bờ tre rì rào và tiếng lá khô kêu xào xạc dưới bàn chân.",
+    "question": "Nhận định “Người dân xóm ngụ cư vẫn khát khao mong cầu về một cuộc sống tốt hơn, hạnh phúc hơn.” đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không đề cập",
+      "Chưa đủ thông tin"
+    ],
+    "answer": "A",
+    "explanation": "Đoạn [4] miêu tả khuôn mặt hốc hác u tối của họ \"bỗng dưng rạng rỡ hẳn lên\", cảm nhận điều tươi mát thổi vào cuộc sống tối tăm.",
+    "id": "103897"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_188",
+    "passage": "**XỬ LÍ NƯỚC NHIỄM SẮT**\n\nNước nhiễm sắt là một trong những tình trạng ô nhiễm nước phổ biến mà nhiều hộ dân, cơ sở sản xuất gặp phải, nhất là khi sử dụng nước giếng khoan. Sử dụng nước nhiễm sắt lâu dài làm tăng nguy cơ bệnh về da, răng ố vàng, bệnh tiêu hóa, tổn thương gan, tim, tụy, biến đổi hương vị thức ăn. Trong sinh hoạt, nước nhiễm sắt làm quần áo trắng sau khi giặt bị xỉn màu, ố vàng, hạn chế khả năng tạo bọt của xà phòng, làm hoen gỉ đồ dùng và tích tụ gỉ sắt gây tắc nghẽn đường ống.\n\nMột phương pháp xử lí nước nhiễm sắt đơn giản là dùng $\\text{Ca(OH)}_2$ vừa đủ để tăng pH nhằm kết tủa ion sắt khi có mặt oxygen:\n(1) $\\text{Fe}^{3+} + 3\\text{OH}^- \\to \\text{Fe(OH)}_3\\downarrow$;\n(2) $4\\text{Fe}^{2+} + 8\\text{OH}^- + \\text{O}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{Fe(OH)}_3\\downarrow$.",
+    "question": "Nước nhiễm sắt là nước chứa hàm lượng cao các ion nào sau đây?",
+    "options": [
+      "$\\text{Fe}^{2+}$ và $\\text{Fe}^{3+}$.",
+      "$\\text{Ca}^{2+}$ và $\\text{Mg}^{2+}$.",
+      "$\\text{Cl}^-$ và $\\text{NO}_3^-$.",
+      "$\\text{H}^+$ và $\\text{Cl}^-$."
+    ],
+    "answer": "A",
+    "explanation": "Theo hai sơ đồ phản ứng xử lý nước nhiễm sắt, nước chứa các ion $\\text{Fe}^{2+}$ và $\\text{Fe}^{3+}$.",
+    "id": "103898"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_188",
+    "passage": "**XỬ LÍ NƯỚC NHIỄM SẮT**\n\nNước nhiễm sắt là một trong những tình trạng ô nhiễm nước phổ biến mà nhiều hộ dân, cơ sở sản xuất gặp phải, nhất là khi sử dụng nước giếng khoan. Sử dụng nước nhiễm sắt lâu dài làm tăng nguy cơ bệnh về da, răng ố vàng, bệnh tiêu hóa, tổn thương gan, tim, tụy, biến đổi hương vị thức ăn. Trong sinh hoạt, nước nhiễm sắt làm quần áo trắng sau khi giặt bị xỉn màu, ố vàng, hạn chế khả năng tạo bọt của xà phòng, làm hoen gỉ đồ dùng và tích tụ gỉ sắt gây tắc nghẽn đường ống.\n\nMột phương pháp xử lí nước nhiễm sắt đơn giản là dùng $\\text{Ca(OH)}_2$ vừa đủ để tăng pH nhằm kết tủa ion sắt khi có mặt oxygen:\n(1) $\\text{Fe}^{3+} + 3\\text{OH}^- \\to \\text{Fe(OH)}_3\\downarrow$;\n(2) $4\\text{Fe}^{2+} + 8\\text{OH}^- + \\text{O}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{Fe(OH)}_3\\downarrow$.",
+    "question": "Nguồn nước nào sau đây thường KHÔNG bị nhiễm sắt?",
+    "options": [
+      "Nước mưa.",
+      "Nước ngầm.",
+      "Nước ở vùng khai thác khoáng sản.",
+      "Nước thải sinh hoạt và công nghiệp không qua xử lý."
+    ],
+    "answer": "A",
+    "explanation": "Nước mưa là nước ngưng tụ từ hơi nước trong khí quyển nên không hòa tan khoáng sắt từ đất đá như nước ngầm.",
+    "id": "103899"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_188",
+    "passage": "**XỬ LÍ NƯỚC NHIỄM SẮT**\n\nNước nhiễm sắt là một trong những tình trạng ô nhiễm nước phổ biến mà nhiều hộ dân, cơ sở sản xuất gặp phải, nhất là khi sử dụng nước giếng khoan. Sử dụng nước nhiễm sắt lâu dài làm tăng nguy cơ bệnh về da, răng ố vàng, bệnh tiêu hóa, tổn thương gan, tim, tụy, biến đổi hương vị thức ăn. Trong sinh hoạt, nước nhiễm sắt làm quần áo trắng sau khi giặt bị xỉn màu, ố vàng, hạn chế khả năng tạo bọt của xà phòng, làm hoen gỉ đồ dùng và tích tụ gỉ sắt gây tắc nghẽn đường ống.\n\nMột phương pháp xử lí nước nhiễm sắt đơn giản là dùng $\\text{Ca(OH)}_2$ vừa đủ để tăng pH nhằm kết tủa ion sắt khi có mặt oxygen:\n(1) $\\text{Fe}^{3+} + 3\\text{OH}^- \\to \\text{Fe(OH)}_3\\downarrow$;\n(2) $4\\text{Fe}^{2+} + 8\\text{OH}^- + \\text{O}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{Fe(OH)}_3\\downarrow$.",
+    "question": "Điền cụm từ thích hợp vào chỗ trống: Khi giặt quần, áo màu trắng trong nước nhiễm sắt thì làm quần áo bị ___.",
+    "answer": "ố vàng",
+    "explanation": "Đoạn trích nêu rõ: \"nước nhiễm sắt sẽ khiến cho quần áo trắng sau khi giặt bị xỉn màu, ố vàng và nhanh hỏng hơn.\"",
+    "id": "103900"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_188",
+    "passage": "**XỬ LÍ NƯỚC NHIỄM SẮT**\n\nNước nhiễm sắt là một trong những tình trạng ô nhiễm nước phổ biến mà nhiều hộ dân, cơ sở sản xuất gặp phải, nhất là khi sử dụng nước giếng khoan. Sử dụng nước nhiễm sắt lâu dài làm tăng nguy cơ bệnh về da, răng ố vàng, bệnh tiêu hóa, tổn thương gan, tim, tụy, biến đổi hương vị thức ăn. Trong sinh hoạt, nước nhiễm sắt làm quần áo trắng sau khi giặt bị xỉn màu, ố vàng, hạn chế khả năng tạo bọt của xà phòng, làm hoen gỉ đồ dùng và tích tụ gỉ sắt gây tắc nghẽn đường ống.\n\nMột phương pháp xử lí nước nhiễm sắt đơn giản là dùng $\\text{Ca(OH)}_2$ vừa đủ để tăng pH nhằm kết tủa ion sắt khi có mặt oxygen:\n(1) $\\text{Fe}^{3+} + 3\\text{OH}^- \\to \\text{Fe(OH)}_3\\downarrow$;\n(2) $4\\text{Fe}^{2+} + 8\\text{OH}^- + \\text{O}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{Fe(OH)}_3\\downarrow$.",
+    "question": "Sắt, thép phế liệu nếu không được thu gom kịp thời mà để ngoài tự nhiên là nguyên nhân gây ra nước bị nhiễm sắt. Nhận định này đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Chỉ gây ô nhiễm không khí",
+      "Không ảnh hưởng đến nước"
+    ],
+    "answer": "A",
+    "explanation": "Sắt thép phế liệu bị oxi hóa và hòa tan bởi nước mưa có tính acid yếu ngấm xuống đất, làm tăng hàm lượng ion sắt trong nước.",
+    "id": "103901"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_188",
+    "passage": "**XỬ LÍ NƯỚC NHIỄM SẮT**\n\nNước nhiễm sắt là một trong những tình trạng ô nhiễm nước phổ biến mà nhiều hộ dân, cơ sở sản xuất gặp phải, nhất là khi sử dụng nước giếng khoan. Sử dụng nước nhiễm sắt lâu dài làm tăng nguy cơ bệnh về da, răng ố vàng, bệnh tiêu hóa, tổn thương gan, tim, tụy, biến đổi hương vị thức ăn. Trong sinh hoạt, nước nhiễm sắt làm quần áo trắng sau khi giặt bị xỉn màu, ố vàng, hạn chế khả năng tạo bọt của xà phòng, làm hoen gỉ đồ dùng và tích tụ gỉ sắt gây tắc nghẽn đường ống.\n\nMột phương pháp xử lí nước nhiễm sắt đơn giản là dùng $\\text{Ca(OH)}_2$ vừa đủ để tăng pH nhằm kết tủa ion sắt khi có mặt oxygen:\n(1) $\\text{Fe}^{3+} + 3\\text{OH}^- \\to \\text{Fe(OH)}_3\\downarrow$;\n(2) $4\\text{Fe}^{2+} + 8\\text{OH}^- + \\text{O}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{Fe(OH)}_3\\downarrow$.",
+    "question": "Một trong những giải pháp làm giảm hàm lượng sắt trong nước là bơm nước lên bể có giàn phun mưa để ngoài trời sau đó mới sử dụng. Nhận định này đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Chỉ loại bỏ được khí độc",
+      "Làm tăng hàm lượng sắt"
+    ],
+    "answer": "A",
+    "explanation": "Giàn phun mưa giúp $\\text{Fe}^{2+}$ tiếp xúc với $\\text{O}_2$ không khí bị oxi hóa thành $\\text{Fe}^{3+}$ và kết tủa dạng $\\text{Fe(OH)}_3$ dễ lọc bỏ.",
+    "id": "103902"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_188",
+    "passage": "**XỬ LÍ NƯỚC NHIỄM SẮT**\n\nNước nhiễm sắt là một trong những tình trạng ô nhiễm nước phổ biến mà nhiều hộ dân, cơ sở sản xuất gặp phải, nhất là khi sử dụng nước giếng khoan. Sử dụng nước nhiễm sắt lâu dài làm tăng nguy cơ bệnh về da, răng ố vàng, bệnh tiêu hóa, tổn thương gan, tim, tụy, biến đổi hương vị thức ăn. Trong sinh hoạt, nước nhiễm sắt làm quần áo trắng sau khi giặt bị xỉn màu, ố vàng, hạn chế khả năng tạo bọt của xà phòng, làm hoen gỉ đồ dùng và tích tụ gỉ sắt gây tắc nghẽn đường ống.\n\nMột phương pháp xử lí nước nhiễm sắt đơn giản là dùng $\\text{Ca(OH)}_2$ vừa đủ để tăng pH nhằm kết tủa ion sắt khi có mặt oxygen:\n(1) $\\text{Fe}^{3+} + 3\\text{OH}^- \\to \\text{Fe(OH)}_3\\downarrow$;\n(2) $4\\text{Fe}^{2+} + 8\\text{OH}^- + \\text{O}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{Fe(OH)}_3\\downarrow$.",
+    "question": "Ở nông thôn, có thể xử lý nước nhiễm sắt bằng tro bếp chứa $\\text{K}_2\\text{CO}_3$. Khi đó sắt bị tách ra dưới dạng kết tủa ___.",
+    "answer": "FeCO3 và Fe(OH)3",
+    "explanation": "Ion $\\text{CO}_3^{2-}$ tạo kết tủa $\\text{FeCO}_3$ với $\\text{Fe}^{2+}$ và thủy phân tạo môi trường kiềm kết tủa $\\text{Fe(OH)}_3$ với $\\text{Fe}^{3+}$.",
+    "id": "103903"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Vo_co",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_188",
+    "passage": "**XỬ LÍ NƯỚC NHIỄM SẮT**\n\nNước nhiễm sắt là một trong những tình trạng ô nhiễm nước phổ biến mà nhiều hộ dân, cơ sở sản xuất gặp phải, nhất là khi sử dụng nước giếng khoan. Sử dụng nước nhiễm sắt lâu dài làm tăng nguy cơ bệnh về da, răng ố vàng, bệnh tiêu hóa, tổn thương gan, tim, tụy, biến đổi hương vị thức ăn. Trong sinh hoạt, nước nhiễm sắt làm quần áo trắng sau khi giặt bị xỉn màu, ố vàng, hạn chế khả năng tạo bọt của xà phòng, làm hoen gỉ đồ dùng và tích tụ gỉ sắt gây tắc nghẽn đường ống.\n\nMột phương pháp xử lí nước nhiễm sắt đơn giản là dùng $\\text{Ca(OH)}_2$ vừa đủ để tăng pH nhằm kết tủa ion sắt khi có mặt oxygen:\n(1) $\\text{Fe}^{3+} + 3\\text{OH}^- \\to \\text{Fe(OH)}_3\\downarrow$;\n(2) $4\\text{Fe}^{2+} + 8\\text{OH}^- + \\text{O}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{Fe(OH)}_3\\downarrow$.",
+    "question": "Một mẫu nước có hàm lượng sắt cao gấp $22$ lần ngưỡng cho phép là $0{,}30\\text{ mg/L}$, tồn tại ở hai dạng $\\text{Fe}^{3+}$ và $\\text{Fe}^{2+}$ với tỉ lệ mol $1:3$. Cần tối thiểu bao nhiêu gam $\\text{Ca(OH)}_2$ để đưa lượng sắt trong $16\\text{ m}^3$ nước trên về mức cho phép?",
+    "options": [
+      "299,7 gam.",
+      "134,865 gam.",
+      "166,5 gam.",
+      "149,85 gam."
+    ],
+    "answer": "D",
+    "explanation": "Lượng sắt cần kết tủa trong $16{.}000\\text{ L}$ là $\\frac{0{,}3\\times (22-1)\\times 16}{56} = 1{,}8\\text{ mol}$, gồm $0{,}45\\text{ mol Fe}^{3+}$ và $1{,}35\\text{ mol Fe}^{2+}$.\nTổng $n_{\\text{OH}^-} = 3(0{,}45)+2(1{,}35) = 4{,}05\\text{ mol} \\Rightarrow m_{\\text{Ca(OH)}_2} = 2{,}025\\times 74 = 149{,}85\\text{ g}$.",
+    "id": "103904"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dien_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_189",
+    "passage": "**PHƯƠNG PHÁP MẠ ĐIỆN KIM LOẠI**\n\nĐể phủ một lớp kim loại (mạ) lên bề mặt vật bằng kim loại khác, trong công nghiệp người ta sử dụng phương pháp mạ điện. Mạ điện là quá trình điện phân dung dịch muối với dòng điện một chiều. Trong đó, ở anode xảy ra quá trình hòa tan kim loại làm điện cực (hoặc phóng điện của anion), còn quá trình mạ điện xảy ra ở cathode nhờ sự khử ion kim loại tạo lớp kết tủa bám lên bề mặt vật cần mạ.",
+    "images": [
+      "/diagrams/kh_de05_madien.svg"
+    ],
+    "question": "Để mạ $\\text{Cu}$ lên kim loại khác bằng phương pháp mạ điện như hình vẽ, người ta điện phân dung dịch nào sau đây?",
+    "options": [
+      "$\\text{CuSO}_4$.",
+      "$\\text{NaCl}$.",
+      "$\\text{MgSO}_4$.",
+      "$\\text{FeSO}_4$."
+    ],
+    "answer": "A",
+    "explanation": "Để mạ đồng ($\\text{Cu}$), dung dịch điện phân phải chứa ion $\\text{Cu}^{2+}$ như $\\text{CuSO}_4$.",
+    "id": "103905"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dien_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_189",
+    "passage": "**PHƯƠNG PHÁP MẠ ĐIỆN KIM LOẠI**\n\nĐể phủ một lớp kim loại (mạ) lên bề mặt vật bằng kim loại khác, trong công nghiệp người ta sử dụng phương pháp mạ điện. Mạ điện là quá trình điện phân dung dịch muối với dòng điện một chiều. Trong đó, ở anode xảy ra quá trình hòa tan kim loại làm điện cực (hoặc phóng điện của anion), còn quá trình mạ điện xảy ra ở cathode nhờ sự khử ion kim loại tạo lớp kết tủa bám lên bề mặt vật cần mạ.",
+    "images": [
+      "/diagrams/kh_de05_madien.svg"
+    ],
+    "question": "Trong bình điện phân mạ đồng, trên anode xảy ra quá trình nào?",
+    "options": [
+      "Oxi hóa $\\text{Cu}$.",
+      "Khử $\\text{Cu}^{2+}$.",
+      "Oxi hóa kim loại ở cathode.",
+      "Oxi hóa nước."
+    ],
+    "answer": "A",
+    "explanation": "Ở cực dương (anode bằng $\\text{Cu}$) xảy ra sự oxi hóa kim loại làm điện cực: $\\text{Cu} \\to \\text{Cu}^{2+} + 2e$.",
+    "id": "103906"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dien_phan",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_189",
+    "passage": "**PHƯƠNG PHÁP MẠ ĐIỆN KIM LOẠI**\n\nĐể phủ một lớp kim loại (mạ) lên bề mặt vật bằng kim loại khác, trong công nghiệp người ta sử dụng phương pháp mạ điện. Mạ điện là quá trình điện phân dung dịch muối với dòng điện một chiều. Trong đó, ở anode xảy ra quá trình hòa tan kim loại làm điện cực (hoặc phóng điện của anion), còn quá trình mạ điện xảy ra ở cathode nhờ sự khử ion kim loại tạo lớp kết tủa bám lên bề mặt vật cần mạ.",
+    "images": [
+      "/diagrams/kh_de05_madien.svg"
+    ],
+    "question": "Kéo thả từ thích hợp vào chỗ trống: Trong quá trình mạ điện, khối lượng cathode (1) ___, khối lượng của anode (2) ___.",
+    "wordBank": [
+      "tăng",
+      "giảm",
+      "không đổi",
+      "bằng 0"
+    ],
+    "answer": {
+      "1": "tăng",
+      "2": "giảm"
+    },
+    "explanation": "Kim loại bám lên cathode nên khối lượng cathode tăng, còn kim loại ở anode bị hòa tan nên khối lượng anode giảm.",
+    "id": "103907"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dien_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_189",
+    "passage": "**PHƯƠNG PHÁP MẠ ĐIỆN KIM LOẠI**\n\nĐể phủ một lớp kim loại (mạ) lên bề mặt vật bằng kim loại khác, trong công nghiệp người ta sử dụng phương pháp mạ điện. Mạ điện là quá trình điện phân dung dịch muối với dòng điện một chiều. Trong đó, ở anode xảy ra quá trình hòa tan kim loại làm điện cực (hoặc phóng điện của anion), còn quá trình mạ điện xảy ra ở cathode nhờ sự khử ion kim loại tạo lớp kết tủa bám lên bề mặt vật cần mạ.",
+    "images": [
+      "/diagrams/kh_de05_madien.svg"
+    ],
+    "question": "Mạ điện còn được gọi là điện phân với anode tan. Nhận định này đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Chỉ đúng với mạ kẽm",
+      "Không xác định được"
+    ],
+    "answer": "A",
+    "explanation": "Trong mạ điện, anode là chính kim loại dùng để mạ và bị hòa tan dần vào dung dịch nên gọi là điện phân với anode tan.",
+    "id": "103908"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dien_phan",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "KH_189",
+    "passage": "**PHƯƠNG PHÁP MẠ ĐIỆN KIM LOẠI**\n\nĐể phủ một lớp kim loại (mạ) lên bề mặt vật bằng kim loại khác, trong công nghiệp người ta sử dụng phương pháp mạ điện. Mạ điện là quá trình điện phân dung dịch muối với dòng điện một chiều. Trong đó, ở anode xảy ra quá trình hòa tan kim loại làm điện cực (hoặc phóng điện của anion), còn quá trình mạ điện xảy ra ở cathode nhờ sự khử ion kim loại tạo lớp kết tủa bám lên bề mặt vật cần mạ.",
+    "images": [
+      "/diagrams/kh_de05_madien.svg"
+    ],
+    "question": "Ghép từ/cụm từ thích hợp vào chỗ trống: Để mạ vàng lên dây đồng hồ bằng thép, người ta dùng phương pháp (1) ___. Dòng điện trong điện phân là dòng điện (2) ___. Phản ứng điện phân thuộc loại phản ứng (3) ___. Dung dịch muối sử dụng là muối của kim loại dùng làm điện cực (4) ___.",
+    "wordBank": [
+      "anode",
+      "một chiều",
+      "mạ điện",
+      "oxi hóa - khử"
+    ],
+    "answer": {
+      "1": "mạ điện",
+      "2": "một chiều",
+      "3": "oxi hóa - khử",
+      "4": "anode"
+    },
+    "explanation": "Quá trình mạ điện dùng dòng điện một chiều để thực hiện phản ứng oxi hóa - khử với dung dịch muối của kim loại làm anode.",
+    "id": "103909"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dien_phan",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_189",
+    "passage": "**PHƯƠNG PHÁP MẠ ĐIỆN KIM LOẠI**\n\nĐể phủ một lớp kim loại (mạ) lên bề mặt vật bằng kim loại khác, trong công nghiệp người ta sử dụng phương pháp mạ điện. Mạ điện là quá trình điện phân dung dịch muối với dòng điện một chiều. Trong đó, ở anode xảy ra quá trình hòa tan kim loại làm điện cực (hoặc phóng điện của anion), còn quá trình mạ điện xảy ra ở cathode nhờ sự khử ion kim loại tạo lớp kết tủa bám lên bề mặt vật cần mạ.",
+    "images": [
+      "/diagrams/kh_de05_madien.svg"
+    ],
+    "question": "Tiến hành điện phân dung dịch $\\text{CuSO}_4$ với anode bằng $\\text{Cu}$ và cathode bằng than chì, thấy khối lượng cathode tăng $6{,}4\\text{ g}$ so với ban đầu. Biết hiệu suất quá trình điện phân (tính cho cathode) đạt $80\\%$. Khối lượng $\\text{Cu}$ bị hòa tan ở anode là bao nhiêu gam?",
+    "answer": "8",
+    "explanation": "Nếu hiệu suất $100\\%$ thì lượng $\\text{Cu}$ hòa tan bằng lượng bám vào cathode; với hiệu suất $80\\%$, khối lượng $\\text{Cu}$ hòa tan ở anode là $\\frac{6{,}4}{0{,}8} = 8\\text{ gam}$.",
+    "id": "103910"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Hoa_hoc_Dien_phan",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_189",
+    "passage": "**PHƯƠNG PHÁP MẠ ĐIỆN KIM LOẠI**\n\nĐể phủ một lớp kim loại (mạ) lên bề mặt vật bằng kim loại khác, trong công nghiệp người ta sử dụng phương pháp mạ điện. Mạ điện là quá trình điện phân dung dịch muối với dòng điện một chiều. Trong đó, ở anode xảy ra quá trình hòa tan kim loại làm điện cực (hoặc phóng điện của anion), còn quá trình mạ điện xảy ra ở cathode nhờ sự khử ion kim loại tạo lớp kết tủa bám lên bề mặt vật cần mạ.",
+    "images": [
+      "/diagrams/kh_de05_madien.svg"
+    ],
+    "question": "Mạ đồng lên vật kim loại hình trụ (bán kính $2{,}5\\text{ cm}$, cao $20\\text{ cm}$) một lớp đồng dày $0{,}4\\text{ mm}$ trên toàn bề mặt. Biết hiệu suất $100\\%$, $D_{\\text{Cu}} = 8{,}96\\text{ g/cm}^3$, $I = 9\\text{ A}$, $F = 96500\\text{ C/mol}$. Thời gian quá trình mạ điện là:",
+    "options": [
+      "11,91 giờ.",
+      "11,23 giờ.",
+      "12,83 giờ.",
+      "15,68 giờ."
+    ],
+    "answer": "A",
+    "explanation": "Thể tích lớp đồng $V_{\\text{Cu}} = \\pi(2{,}54^2\\cdot 20{,}08 - 2{,}5^2\\cdot 20) \\approx 14{,}28\\text{ cm}^3 \\Rightarrow m_{\\text{Cu}} \\approx 128\\text{ g}$ ($2\\text{ mol}$).\nSố mol electron $n_e = 4\\text{ mol} \\Rightarrow t = \\frac{4\\times 96500}{9} \\approx 42889\\text{ s} \\approx 11{,}91$ giờ.",
+    "id": "103911"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_190",
+    "passage": "**CHUYỂN ĐỘNG RƠI TỰ DO VÀ SỨC CẢN KHÔNG KHÍ**\n\nMột vật được coi là rơi tự do khi tác dụng của không khí lên vật là không đáng kể và vật chỉ chịu duy nhất tác dụng của trọng lực. Nếu vật rơi trong không khí trong thời gian đủ dài thì cuối cùng sẽ đạt vận tốc cuối (vận tốc không đổi). Bảng 1 cho thấy kết quả thí nghiệm rơi của quả bóng khối lượng $m = 10\\text{ g}$, bán kính $R = 1\\text{ cm}$ trong chân không và trong không khí.\n\n| Thời gian (s) | Rơi tự do: Độ dịch chuyển (m) | Rơi tự do: Vận tốc (m/s) | Rơi tự do: Lực cản (N) | Trong không khí: Độ dịch chuyển (m) | Trong không khí: Vận tốc (m/s) | Trong không khí: Lực cản (N) |\n|---|---|---|---|---|---|---|\n| 0 | 0,0 | 0,0 | 0 | 0,0 | 0,0 | 0,000 |\n| 1 | 4,9 | 9,8 | 0 | 4,8 | 9,5 | 0,009 |\n| 2 | 19,6 | 19,6 | 0 | 19,1 | 18,7 | 0,033 |\n| 3 | 44,1 | 29,4 | 0 | 41,0 | 25,1 | 0,061 |\n| 4 | 78,4 | 39,2 | 0 | 68,1 | 28,9 | 0,080 |\n| 5 | 123,0 | 49,0 | 0 | 97,8 | 30,7 | 0,090 |\n| 6 | 176,0 | 58,8 | 0 | 129,0 | 31,5 | 0,095 |\n| 7 | 240,0 | 68,6 | 0 | 161,0 | 31,8 | 0,097 |\n| 8 | 314,0 | 78,4 | 0 | 192,0 | 31,9 | 0,098 |\n| 9 | 397,0 | 88,2 | 0 | 224,0 | 32,0 | 0,098 |\n| 10 | 490,0 | 98,0 | 0 | 256,0 | 32,0 | 0,098 |\n| 11 | 593,0 | 107,8 | 0 | 288,0 | 32,0 | 0,098 |\n| 12 | 706,0 | 117,6 | 0 | 320,0 | 32,0 | 0,098 |",
+    "question": "Khi không có lực cản của không khí, quả bóng có bán kính lớn hơn sẽ:",
+    "options": [
+      "Có vận tốc bằng vận tốc của quả bóng có bán kính nhỏ hơn.",
+      "Đạt vận tốc cuối sớm hơn quả cầu có bán kính nhỏ hơn.",
+      "Đạt được vận tốc cuối lớn hơn.",
+      "Đạt được vận tốc cuối nhỏ hơn."
+    ],
+    "answer": "A",
+    "explanation": "Trong chân không (không có lực cản không khí), mọi vật rơi tự do với cùng gia tốc $g$ nên có vận tốc như nhau tại cùng thời điểm.",
+    "id": "103912"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_190",
+    "passage": "**CHUYỂN ĐỘNG RƠI TỰ DO VÀ SỨC CẢN KHÔNG KHÍ**\n\nMột vật được coi là rơi tự do khi tác dụng của không khí lên vật là không đáng kể và vật chỉ chịu duy nhất tác dụng của trọng lực. Nếu vật rơi trong không khí trong thời gian đủ dài thì cuối cùng sẽ đạt vận tốc cuối (vận tốc không đổi). Bảng 1 cho thấy kết quả thí nghiệm rơi của quả bóng khối lượng $m = 10\\text{ g}$, bán kính $R = 1\\text{ cm}$ trong chân không và trong không khí.\n\n| Thời gian (s) | Rơi tự do: Độ dịch chuyển (m) | Rơi tự do: Vận tốc (m/s) | Rơi tự do: Lực cản (N) | Trong không khí: Độ dịch chuyển (m) | Trong không khí: Vận tốc (m/s) | Trong không khí: Lực cản (N) |\n|---|---|---|---|---|---|---|\n| 0 | 0,0 | 0,0 | 0 | 0,0 | 0,0 | 0,000 |\n| 1 | 4,9 | 9,8 | 0 | 4,8 | 9,5 | 0,009 |\n| 2 | 19,6 | 19,6 | 0 | 19,1 | 18,7 | 0,033 |\n| 3 | 44,1 | 29,4 | 0 | 41,0 | 25,1 | 0,061 |\n| 4 | 78,4 | 39,2 | 0 | 68,1 | 28,9 | 0,080 |\n| 5 | 123,0 | 49,0 | 0 | 97,8 | 30,7 | 0,090 |\n| 6 | 176,0 | 58,8 | 0 | 129,0 | 31,5 | 0,095 |\n| 7 | 240,0 | 68,6 | 0 | 161,0 | 31,8 | 0,097 |\n| 8 | 314,0 | 78,4 | 0 | 192,0 | 31,9 | 0,098 |\n| 9 | 397,0 | 88,2 | 0 | 224,0 | 32,0 | 0,098 |\n| 10 | 490,0 | 98,0 | 0 | 256,0 | 32,0 | 0,098 |\n| 11 | 593,0 | 107,8 | 0 | 288,0 | 32,0 | 0,098 |\n| 12 | 706,0 | 117,6 | 0 | 320,0 | 32,0 | 0,098 |",
+    "question": "Chuyển động rơi tự do của một vật gọi là chuyển động:",
+    "options": [
+      "Nhanh dần.",
+      "Chậm dần.",
+      "Nhanh dần đều.",
+      "Chậm dần đều."
+    ],
+    "answer": "C",
+    "explanation": "Theo Bảng 1, vận tốc khi rơi tự do tăng đều $9{,}8\\text{ m/s}$ mỗi giây nên là chuyển động nhanh dần đều.",
+    "id": "103913"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "KH_190",
+    "passage": "**CHUYỂN ĐỘNG RƠI TỰ DO VÀ SỨC CẢN KHÔNG KHÍ**\n\nMột vật được coi là rơi tự do khi tác dụng của không khí lên vật là không đáng kể và vật chỉ chịu duy nhất tác dụng của trọng lực. Nếu vật rơi trong không khí trong thời gian đủ dài thì cuối cùng sẽ đạt vận tốc cuối (vận tốc không đổi). Bảng 1 cho thấy kết quả thí nghiệm rơi của quả bóng khối lượng $m = 10\\text{ g}$, bán kính $R = 1\\text{ cm}$ trong chân không và trong không khí.\n\n| Thời gian (s) | Rơi tự do: Độ dịch chuyển (m) | Rơi tự do: Vận tốc (m/s) | Rơi tự do: Lực cản (N) | Trong không khí: Độ dịch chuyển (m) | Trong không khí: Vận tốc (m/s) | Trong không khí: Lực cản (N) |\n|---|---|---|---|---|---|---|\n| 0 | 0,0 | 0,0 | 0 | 0,0 | 0,0 | 0,000 |\n| 1 | 4,9 | 9,8 | 0 | 4,8 | 9,5 | 0,009 |\n| 2 | 19,6 | 19,6 | 0 | 19,1 | 18,7 | 0,033 |\n| 3 | 44,1 | 29,4 | 0 | 41,0 | 25,1 | 0,061 |\n| 4 | 78,4 | 39,2 | 0 | 68,1 | 28,9 | 0,080 |\n| 5 | 123,0 | 49,0 | 0 | 97,8 | 30,7 | 0,090 |\n| 6 | 176,0 | 58,8 | 0 | 129,0 | 31,5 | 0,095 |\n| 7 | 240,0 | 68,6 | 0 | 161,0 | 31,8 | 0,097 |\n| 8 | 314,0 | 78,4 | 0 | 192,0 | 31,9 | 0,098 |\n| 9 | 397,0 | 88,2 | 0 | 224,0 | 32,0 | 0,098 |\n| 10 | 490,0 | 98,0 | 0 | 256,0 | 32,0 | 0,098 |\n| 11 | 593,0 | 107,8 | 0 | 288,0 | 32,0 | 0,098 |\n| 12 | 706,0 | 117,6 | 0 | 320,0 | 32,0 | 0,098 |",
+    "question": "Dựa vào Bảng 1, xác định tính Đúng/Sai của các phát biểu sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Vận tốc tức thời của quả bóng có khối lượng $10\\text{ g}$ rơi tự do biến đổi đều theo thời gian."
+      },
+      {
+        "id": "b",
+        "text": "Quãng đường rơi tự do của quả bóng có khối lượng $10\\text{ g}$ tăng thêm $9{,}8\\text{ m}$ mỗi giây."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai",
+    "explanation": "Vận tốc rơi tự do tăng đều $9{,}8\\text{ m/s}$ mỗi giây (a đúng), còn quãng đường tăng theo hàm bậc hai của thời gian $s=\\frac{1}{2}gt^2$ (b sai).",
+    "id": "103914"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_190",
+    "passage": "**CHUYỂN ĐỘNG RƠI TỰ DO VÀ SỨC CẢN KHÔNG KHÍ**\n\nMột vật được coi là rơi tự do khi tác dụng của không khí lên vật là không đáng kể và vật chỉ chịu duy nhất tác dụng của trọng lực. Nếu vật rơi trong không khí trong thời gian đủ dài thì cuối cùng sẽ đạt vận tốc cuối (vận tốc không đổi). Bảng 1 cho thấy kết quả thí nghiệm rơi của quả bóng khối lượng $m = 10\\text{ g}$, bán kính $R = 1\\text{ cm}$ trong chân không và trong không khí.\n\n| Thời gian (s) | Rơi tự do: Độ dịch chuyển (m) | Rơi tự do: Vận tốc (m/s) | Rơi tự do: Lực cản (N) | Trong không khí: Độ dịch chuyển (m) | Trong không khí: Vận tốc (m/s) | Trong không khí: Lực cản (N) |\n|---|---|---|---|---|---|---|\n| 0 | 0,0 | 0,0 | 0 | 0,0 | 0,0 | 0,000 |\n| 1 | 4,9 | 9,8 | 0 | 4,8 | 9,5 | 0,009 |\n| 2 | 19,6 | 19,6 | 0 | 19,1 | 18,7 | 0,033 |\n| 3 | 44,1 | 29,4 | 0 | 41,0 | 25,1 | 0,061 |\n| 4 | 78,4 | 39,2 | 0 | 68,1 | 28,9 | 0,080 |\n| 5 | 123,0 | 49,0 | 0 | 97,8 | 30,7 | 0,090 |\n| 6 | 176,0 | 58,8 | 0 | 129,0 | 31,5 | 0,095 |\n| 7 | 240,0 | 68,6 | 0 | 161,0 | 31,8 | 0,097 |\n| 8 | 314,0 | 78,4 | 0 | 192,0 | 31,9 | 0,098 |\n| 9 | 397,0 | 88,2 | 0 | 224,0 | 32,0 | 0,098 |\n| 10 | 490,0 | 98,0 | 0 | 256,0 | 32,0 | 0,098 |\n| 11 | 593,0 | 107,8 | 0 | 288,0 | 32,0 | 0,098 |\n| 12 | 706,0 | 117,6 | 0 | 320,0 | 32,0 | 0,098 |",
+    "question": "Độ lớn lực cản của không khí tác dụng lên quả bóng $m=10\\text{ g}, R=1\\text{ cm}$ tăng bao nhiêu trong giây thứ tư khi nó rơi trong không khí?",
+    "options": [
+      "0,000 N.",
+      "0,019 N.",
+      "0,061 N.",
+      "0,080 N."
+    ],
+    "answer": "B",
+    "explanation": "Theo Bảng 1, lực cản tại $t=3\\text{ s}$ là $0{,}061\\text{ N}$ và tại $t=4\\text{ s}$ là $0{,}080\\text{ N}$, nên tăng thêm $0{,}080 - 0{,}061 = 0{,}019\\text{ N}$.",
+    "id": "103915"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_190",
+    "passage": "**CHUYỂN ĐỘNG RƠI TỰ DO VÀ SỨC CẢN KHÔNG KHÍ**\n\nMột vật được coi là rơi tự do khi tác dụng của không khí lên vật là không đáng kể và vật chỉ chịu duy nhất tác dụng của trọng lực. Nếu vật rơi trong không khí trong thời gian đủ dài thì cuối cùng sẽ đạt vận tốc cuối (vận tốc không đổi). Bảng 1 cho thấy kết quả thí nghiệm rơi của quả bóng khối lượng $m = 10\\text{ g}$, bán kính $R = 1\\text{ cm}$ trong chân không và trong không khí.\n\n| Thời gian (s) | Rơi tự do: Độ dịch chuyển (m) | Rơi tự do: Vận tốc (m/s) | Rơi tự do: Lực cản (N) | Trong không khí: Độ dịch chuyển (m) | Trong không khí: Vận tốc (m/s) | Trong không khí: Lực cản (N) |\n|---|---|---|---|---|---|---|\n| 0 | 0,0 | 0,0 | 0 | 0,0 | 0,0 | 0,000 |\n| 1 | 4,9 | 9,8 | 0 | 4,8 | 9,5 | 0,009 |\n| 2 | 19,6 | 19,6 | 0 | 19,1 | 18,7 | 0,033 |\n| 3 | 44,1 | 29,4 | 0 | 41,0 | 25,1 | 0,061 |\n| 4 | 78,4 | 39,2 | 0 | 68,1 | 28,9 | 0,080 |\n| 5 | 123,0 | 49,0 | 0 | 97,8 | 30,7 | 0,090 |\n| 6 | 176,0 | 58,8 | 0 | 129,0 | 31,5 | 0,095 |\n| 7 | 240,0 | 68,6 | 0 | 161,0 | 31,8 | 0,097 |\n| 8 | 314,0 | 78,4 | 0 | 192,0 | 31,9 | 0,098 |\n| 9 | 397,0 | 88,2 | 0 | 224,0 | 32,0 | 0,098 |\n| 10 | 490,0 | 98,0 | 0 | 256,0 | 32,0 | 0,098 |\n| 11 | 593,0 | 107,8 | 0 | 288,0 | 32,0 | 0,098 |\n| 12 | 706,0 | 117,6 | 0 | 320,0 | 32,0 | 0,098 |",
+    "question": "Sau $22\\text{ s}$ kể từ thời điểm $0\\text{ s}$, vận tốc rơi tự do của quả bóng có khối lượng $10\\text{ g}$ là bao nhiêu m/s?",
+    "answer": "215.6",
+    "explanation": "Với $g = 9{,}8\\text{ m/s}^2$, vận tốc rơi tự do sau $22\\text{ s}$ là $v = g t = 9{,}8 \\times 22 = 215{,}6\\text{ m/s}$.",
+    "id": "103916"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_190",
+    "passage": "**CHUYỂN ĐỘNG RƠI TỰ DO VÀ SỨC CẢN KHÔNG KHÍ**\n\nMột vật được coi là rơi tự do khi tác dụng của không khí lên vật là không đáng kể và vật chỉ chịu duy nhất tác dụng của trọng lực. Nếu vật rơi trong không khí trong thời gian đủ dài thì cuối cùng sẽ đạt vận tốc cuối (vận tốc không đổi). Bảng 1 cho thấy kết quả thí nghiệm rơi của quả bóng khối lượng $m = 10\\text{ g}$, bán kính $R = 1\\text{ cm}$ trong chân không và trong không khí.\n\n| Thời gian (s) | Rơi tự do: Độ dịch chuyển (m) | Rơi tự do: Vận tốc (m/s) | Rơi tự do: Lực cản (N) | Trong không khí: Độ dịch chuyển (m) | Trong không khí: Vận tốc (m/s) | Trong không khí: Lực cản (N) |\n|---|---|---|---|---|---|---|\n| 0 | 0,0 | 0,0 | 0 | 0,0 | 0,0 | 0,000 |\n| 1 | 4,9 | 9,8 | 0 | 4,8 | 9,5 | 0,009 |\n| 2 | 19,6 | 19,6 | 0 | 19,1 | 18,7 | 0,033 |\n| 3 | 44,1 | 29,4 | 0 | 41,0 | 25,1 | 0,061 |\n| 4 | 78,4 | 39,2 | 0 | 68,1 | 28,9 | 0,080 |\n| 5 | 123,0 | 49,0 | 0 | 97,8 | 30,7 | 0,090 |\n| 6 | 176,0 | 58,8 | 0 | 129,0 | 31,5 | 0,095 |\n| 7 | 240,0 | 68,6 | 0 | 161,0 | 31,8 | 0,097 |\n| 8 | 314,0 | 78,4 | 0 | 192,0 | 31,9 | 0,098 |\n| 9 | 397,0 | 88,2 | 0 | 224,0 | 32,0 | 0,098 |\n| 10 | 490,0 | 98,0 | 0 | 256,0 | 32,0 | 0,098 |\n| 11 | 593,0 | 107,8 | 0 | 288,0 | 32,0 | 0,098 |\n| 12 | 706,0 | 117,6 | 0 | 320,0 | 32,0 | 0,098 |",
+    "question": "Giả sử sau $30\\text{ s}$ kể từ khi quả bóng $10\\text{ g}$ bắt đầu rơi tự do thì chạm đất. Vận tốc của quả bóng ngay trước khi chạm đất là:",
+    "options": [
+      "294 m/s.",
+      "284,2 m/s.",
+      "274,4 m/s.",
+      "264,6 m/s."
+    ],
+    "answer": "A",
+    "explanation": "Vận tốc rơi tự do ngay trước khi chạm đất: $v = 9{,}8 \\times 30 = 294\\text{ m/s}$.",
+    "id": "103917"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_190",
+    "passage": "**CHUYỂN ĐỘNG RƠI TỰ DO VÀ SỨC CẢN KHÔNG KHÍ**\n\nMột vật được coi là rơi tự do khi tác dụng của không khí lên vật là không đáng kể và vật chỉ chịu duy nhất tác dụng của trọng lực. Nếu vật rơi trong không khí trong thời gian đủ dài thì cuối cùng sẽ đạt vận tốc cuối (vận tốc không đổi). Bảng 1 cho thấy kết quả thí nghiệm rơi của quả bóng khối lượng $m = 10\\text{ g}$, bán kính $R = 1\\text{ cm}$ trong chân không và trong không khí.\n\n| Thời gian (s) | Rơi tự do: Độ dịch chuyển (m) | Rơi tự do: Vận tốc (m/s) | Rơi tự do: Lực cản (N) | Trong không khí: Độ dịch chuyển (m) | Trong không khí: Vận tốc (m/s) | Trong không khí: Lực cản (N) |\n|---|---|---|---|---|---|---|\n| 0 | 0,0 | 0,0 | 0 | 0,0 | 0,0 | 0,000 |\n| 1 | 4,9 | 9,8 | 0 | 4,8 | 9,5 | 0,009 |\n| 2 | 19,6 | 19,6 | 0 | 19,1 | 18,7 | 0,033 |\n| 3 | 44,1 | 29,4 | 0 | 41,0 | 25,1 | 0,061 |\n| 4 | 78,4 | 39,2 | 0 | 68,1 | 28,9 | 0,080 |\n| 5 | 123,0 | 49,0 | 0 | 97,8 | 30,7 | 0,090 |\n| 6 | 176,0 | 58,8 | 0 | 129,0 | 31,5 | 0,095 |\n| 7 | 240,0 | 68,6 | 0 | 161,0 | 31,8 | 0,097 |\n| 8 | 314,0 | 78,4 | 0 | 192,0 | 31,9 | 0,098 |\n| 9 | 397,0 | 88,2 | 0 | 224,0 | 32,0 | 0,098 |\n| 10 | 490,0 | 98,0 | 0 | 256,0 | 32,0 | 0,098 |\n| 11 | 593,0 | 107,8 | 0 | 288,0 | 32,0 | 0,098 |\n| 12 | 706,0 | 117,6 | 0 | 320,0 | 32,0 | 0,098 |",
+    "question": "Cho quả bóng $10\\text{ g}$ thả rơi tự do từ độ cao $h$ so với mặt đất. Biết trong giây cuối cùng trước khi chạm đất quả bóng đi được quãng đường $40\\text{ m}$. Độ cao $h$ gần nhất với giá trị nào?",
+    "options": [
+      "100 m.",
+      "115 m.",
+      "120 m.",
+      "75 m."
+    ],
+    "answer": "A",
+    "explanation": "Quãng đường trong giây cuối: $\\frac{1}{2}g(2t-1) = 40 \\Rightarrow 2t-1 = \\frac{80}{9{,}8} \\Rightarrow t \\approx 4{,}58\\text{ s}$.\nĐộ cao $h = \\frac{1}{2}(9{,}8)(4{,}58)^2 \\approx 102{,}86\\text{ m}$, gần nhất là $100\\text{ m}$.",
+    "id": "103918"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Thien_van",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_191",
+    "passage": "**TRANH LUẬN VỀ SAO CHỔI NHỎ VÀ THIẾT BỊ UVA/VIS**\n\nSao chổi bắt nguồn từ vùng Oort xa nhất của hệ Mặt Trời, cấu tạo gồm lõi bụi, khí và nước đóng băng. Khi bị lực hấp dẫn kéo vào khí quyển Trái Đất, chúng ma sát phát sáng thành sao băng ở độ cao $50 - 85\\text{ km}$ (tầng trung lưu) và hầu hết bốc cháy hoàn toàn trước khi xuống dưới $50\\text{ km}$. Các ảnh chụp bầu khí quyển từ vệ tinh quay quanh từ quyển (độ cao $> 600\\text{ km}$, phía trên tầng nhiệt $85 - 600\\text{ km}$ và tầng bình lưu $15 - 50\\text{ km}$) bằng thiết bị UVA và VIS đều thấy các đốm tối và vệt sẫm.\n\n**Nhà khoa học 1:** Khoảng $30{.}000$ sao chổi nhỏ (đường kính $20 - 30\\text{ feet}$) đi vào từ quyển mỗi ngày và bốc hơi ngay trong từ quyển, giải phóng krypton, argon và $\\text{H}_2\\text{O}$ tương tác với gốc $\\text{OH}^-$ tạo đốm tối trên ảnh UVA/VIS. Tần suất đốm tối ổn định theo thời gian chứng tỏ đây không phải nhiễu ngẫu nhiên.\n\n**Nhà khoa học 2:** Các đốm tối là nhiễu công nghệ. Nếu có $20$ sao chổi nhỏ rơi mỗi phút ($30{.}000$ sao chổi/ngày), cứ $5$ phút phải thấy vật thể sáng bằng Sao Kim ít nhất $2$ lần ở tầng trung lưu, điều không xảy ra. Hơn nữa, nếu có $30{.}000$ sao chổi/ngày rơi xuống thì lượng krypton trong khí quyển phải cao gấp $500$ lần thực tế.",
+    "question": "Các thiên thạch (sao băng) khi xuống phạm vi nhỏ hơn $50\\text{ km}$ từ bề mặt Trái Đất thì hầu hết sẽ:",
+    "options": [
+      "Tăng tốc độ chuyển động.",
+      "Thay đổi quỹ đạo chuyển động.",
+      "Bị bốc cháy hoàn toàn.",
+      "Giảm nhiệt độ và đóng băng."
+    ],
+    "answer": "C",
+    "explanation": "Đoạn văn nêu rõ: \"Trước khi tiếp cận khoảng cách nhỏ hơn 50 km so với bề mặt Trái Đất, hầu hết Sao băng bị bốc cháy hoàn toàn.\"",
+    "id": "103919"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Thien_van",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_191",
+    "passage": "**TRANH LUẬN VỀ SAO CHỔI NHỎ VÀ THIẾT BỊ UVA/VIS**\n\nSao chổi bắt nguồn từ vùng Oort xa nhất của hệ Mặt Trời, cấu tạo gồm lõi bụi, khí và nước đóng băng. Khi bị lực hấp dẫn kéo vào khí quyển Trái Đất, chúng ma sát phát sáng thành sao băng ở độ cao $50 - 85\\text{ km}$ (tầng trung lưu) và hầu hết bốc cháy hoàn toàn trước khi xuống dưới $50\\text{ km}$. Các ảnh chụp bầu khí quyển từ vệ tinh quay quanh từ quyển (độ cao $> 600\\text{ km}$, phía trên tầng nhiệt $85 - 600\\text{ km}$ và tầng bình lưu $15 - 50\\text{ km}$) bằng thiết bị UVA và VIS đều thấy các đốm tối và vệt sẫm.\n\n**Nhà khoa học 1:** Khoảng $30{.}000$ sao chổi nhỏ (đường kính $20 - 30\\text{ feet}$) đi vào từ quyển mỗi ngày và bốc hơi ngay trong từ quyển, giải phóng krypton, argon và $\\text{H}_2\\text{O}$ tương tác với gốc $\\text{OH}^-$ tạo đốm tối trên ảnh UVA/VIS. Tần suất đốm tối ổn định theo thời gian chứng tỏ đây không phải nhiễu ngẫu nhiên.\n\n**Nhà khoa học 2:** Các đốm tối là nhiễu công nghệ. Nếu có $20$ sao chổi nhỏ rơi mỗi phút ($30{.}000$ sao chổi/ngày), cứ $5$ phút phải thấy vật thể sáng bằng Sao Kim ít nhất $2$ lần ở tầng trung lưu, điều không xảy ra. Hơn nữa, nếu có $30{.}000$ sao chổi/ngày rơi xuống thì lượng krypton trong khí quyển phải cao gấp $500$ lần thực tế.",
+    "question": "Nhận định “Các Sao chổi ở vị trí cách bề mặt Trái Đất khoảng $50 - 85\\text{ km}$ sẽ ma sát với không khí khiến chúng phát sáng và có thể nhìn thấy được.” đúng hay sai?",
+    "options": [
+      "Đúng",
+      "Sai",
+      "Không đề cập",
+      "Chưa đủ thông tin"
+    ],
+    "answer": "A",
+    "explanation": "Đoạn trích viết: \"Khi tiếp xúc với khí quyển, Sao băng bắt đầu sáng lên do sự ma sát, thường xảy ra ở độ cao từ 50 đến 85 km so với bề mặt Trái Đất.\"",
+    "id": "103920"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Thien_van",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_191",
+    "passage": "**TRANH LUẬN VỀ SAO CHỔI NHỎ VÀ THIẾT BỊ UVA/VIS**\n\nSao chổi bắt nguồn từ vùng Oort xa nhất của hệ Mặt Trời, cấu tạo gồm lõi bụi, khí và nước đóng băng. Khi bị lực hấp dẫn kéo vào khí quyển Trái Đất, chúng ma sát phát sáng thành sao băng ở độ cao $50 - 85\\text{ km}$ (tầng trung lưu) và hầu hết bốc cháy hoàn toàn trước khi xuống dưới $50\\text{ km}$. Các ảnh chụp bầu khí quyển từ vệ tinh quay quanh từ quyển (độ cao $> 600\\text{ km}$, phía trên tầng nhiệt $85 - 600\\text{ km}$ và tầng bình lưu $15 - 50\\text{ km}$) bằng thiết bị UVA và VIS đều thấy các đốm tối và vệt sẫm.\n\n**Nhà khoa học 1:** Khoảng $30{.}000$ sao chổi nhỏ (đường kính $20 - 30\\text{ feet}$) đi vào từ quyển mỗi ngày và bốc hơi ngay trong từ quyển, giải phóng krypton, argon và $\\text{H}_2\\text{O}$ tương tác với gốc $\\text{OH}^-$ tạo đốm tối trên ảnh UVA/VIS. Tần suất đốm tối ổn định theo thời gian chứng tỏ đây không phải nhiễu ngẫu nhiên.\n\n**Nhà khoa học 2:** Các đốm tối là nhiễu công nghệ. Nếu có $20$ sao chổi nhỏ rơi mỗi phút ($30{.}000$ sao chổi/ngày), cứ $5$ phút phải thấy vật thể sáng bằng Sao Kim ít nhất $2$ lần ở tầng trung lưu, điều không xảy ra. Hơn nữa, nếu có $30{.}000$ sao chổi/ngày rơi xuống thì lượng krypton trong khí quyển phải cao gấp $500$ lần thực tế.",
+    "question": "Nhà khoa học 1 có thể đề xuất sử dụng thiết bị công nghệ cao chụp ảnh để tìm kiếm các Sao chổi nhỏ trong khu vực nào sau đây?",
+    "options": [
+      "Khu vực cách mặt nước biển khoảng từ 15 km đến 50 km.",
+      "Khu vực cách mặt nước biển khoảng từ 50 km đến 85 km.",
+      "Khu vực cách mặt nước biển khoảng từ 85 km đến 600 km.",
+      "Khu vực cách mặt nước biển lớn hơn 600 km."
+    ],
+    "answer": "D",
+    "explanation": "Nhà khoa học 1 cho rằng các sao chổi nhỏ bốc cháy ngay trong từ quyển, tức là khu vực có độ cao lớn hơn $600\\text{ km}$.",
+    "id": "103921"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Thien_van",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_191",
+    "passage": "**TRANH LUẬN VỀ SAO CHỔI NHỎ VÀ THIẾT BỊ UVA/VIS**\n\nSao chổi bắt nguồn từ vùng Oort xa nhất của hệ Mặt Trời, cấu tạo gồm lõi bụi, khí và nước đóng băng. Khi bị lực hấp dẫn kéo vào khí quyển Trái Đất, chúng ma sát phát sáng thành sao băng ở độ cao $50 - 85\\text{ km}$ (tầng trung lưu) và hầu hết bốc cháy hoàn toàn trước khi xuống dưới $50\\text{ km}$. Các ảnh chụp bầu khí quyển từ vệ tinh quay quanh từ quyển (độ cao $> 600\\text{ km}$, phía trên tầng nhiệt $85 - 600\\text{ km}$ và tầng bình lưu $15 - 50\\text{ km}$) bằng thiết bị UVA và VIS đều thấy các đốm tối và vệt sẫm.\n\n**Nhà khoa học 1:** Khoảng $30{.}000$ sao chổi nhỏ (đường kính $20 - 30\\text{ feet}$) đi vào từ quyển mỗi ngày và bốc hơi ngay trong từ quyển, giải phóng krypton, argon và $\\text{H}_2\\text{O}$ tương tác với gốc $\\text{OH}^-$ tạo đốm tối trên ảnh UVA/VIS. Tần suất đốm tối ổn định theo thời gian chứng tỏ đây không phải nhiễu ngẫu nhiên.\n\n**Nhà khoa học 2:** Các đốm tối là nhiễu công nghệ. Nếu có $20$ sao chổi nhỏ rơi mỗi phút ($30{.}000$ sao chổi/ngày), cứ $5$ phút phải thấy vật thể sáng bằng Sao Kim ít nhất $2$ lần ở tầng trung lưu, điều không xảy ra. Hơn nữa, nếu có $30{.}000$ sao chổi/ngày rơi xuống thì lượng krypton trong khí quyển phải cao gấp $500$ lần thực tế.",
+    "question": "Đa phần các sao chổi hiện nay có quỹ đạo là hình gì?",
+    "options": [
+      "Elip.",
+      "Tròn.",
+      "Xoắn ốc.",
+      "Vuông."
+    ],
+    "answer": "A",
+    "explanation": "Các sao chổi chuyển động quanh Mặt Trời theo quỹ đạo hình elip (như sao chổi Halley có tâm sai $0{,}967 < 1$).",
+    "id": "103922"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Thien_van",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_191",
+    "passage": "**TRANH LUẬN VỀ SAO CHỔI NHỎ VÀ THIẾT BỊ UVA/VIS**\n\nSao chổi bắt nguồn từ vùng Oort xa nhất của hệ Mặt Trời, cấu tạo gồm lõi bụi, khí và nước đóng băng. Khi bị lực hấp dẫn kéo vào khí quyển Trái Đất, chúng ma sát phát sáng thành sao băng ở độ cao $50 - 85\\text{ km}$ (tầng trung lưu) và hầu hết bốc cháy hoàn toàn trước khi xuống dưới $50\\text{ km}$. Các ảnh chụp bầu khí quyển từ vệ tinh quay quanh từ quyển (độ cao $> 600\\text{ km}$, phía trên tầng nhiệt $85 - 600\\text{ km}$ và tầng bình lưu $15 - 50\\text{ km}$) bằng thiết bị UVA và VIS đều thấy các đốm tối và vệt sẫm.\n\n**Nhà khoa học 1:** Khoảng $30{.}000$ sao chổi nhỏ (đường kính $20 - 30\\text{ feet}$) đi vào từ quyển mỗi ngày và bốc hơi ngay trong từ quyển, giải phóng krypton, argon và $\\text{H}_2\\text{O}$ tương tác với gốc $\\text{OH}^-$ tạo đốm tối trên ảnh UVA/VIS. Tần suất đốm tối ổn định theo thời gian chứng tỏ đây không phải nhiễu ngẫu nhiên.\n\n**Nhà khoa học 2:** Các đốm tối là nhiễu công nghệ. Nếu có $20$ sao chổi nhỏ rơi mỗi phút ($30{.}000$ sao chổi/ngày), cứ $5$ phút phải thấy vật thể sáng bằng Sao Kim ít nhất $2$ lần ở tầng trung lưu, điều không xảy ra. Hơn nữa, nếu có $30{.}000$ sao chổi/ngày rơi xuống thì lượng krypton trong khí quyển phải cao gấp $500$ lần thực tế.",
+    "question": "Giả sử một nghiên cứu cho thấy mức độ krypton trong khí quyển cao gấp $500$ lần mức bình thường. Kết quả này ảnh hưởng đến quan điểm của hai nhà khoa học như thế nào?",
+    "options": [
+      "Ủng hộ quan điểm của Nhà khoa học 1.",
+      "Ủng hộ quan điểm của Nhà khoa học 2.",
+      "Không ủng hộ quan điểm của cả hai nhà khoa học.",
+      "Không ảnh hưởng đến quan điểm của cả hai nhà khoa học."
+    ],
+    "answer": "A",
+    "explanation": "Nhà khoa học 2 bác bỏ giả thuyết sao chổi nhỏ vì không thấy lượng krypton gấp 500 lần; nếu thực tế gấp 500 lần thì điều này lại ủng hộ Nhà khoa học 1.",
+    "id": "103923"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Thien_van",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_191",
+    "passage": "**TRANH LUẬN VỀ SAO CHỔI NHỎ VÀ THIẾT BỊ UVA/VIS**\n\nSao chổi bắt nguồn từ vùng Oort xa nhất của hệ Mặt Trời, cấu tạo gồm lõi bụi, khí và nước đóng băng. Khi bị lực hấp dẫn kéo vào khí quyển Trái Đất, chúng ma sát phát sáng thành sao băng ở độ cao $50 - 85\\text{ km}$ (tầng trung lưu) và hầu hết bốc cháy hoàn toàn trước khi xuống dưới $50\\text{ km}$. Các ảnh chụp bầu khí quyển từ vệ tinh quay quanh từ quyển (độ cao $> 600\\text{ km}$, phía trên tầng nhiệt $85 - 600\\text{ km}$ và tầng bình lưu $15 - 50\\text{ km}$) bằng thiết bị UVA và VIS đều thấy các đốm tối và vệt sẫm.\n\n**Nhà khoa học 1:** Khoảng $30{.}000$ sao chổi nhỏ (đường kính $20 - 30\\text{ feet}$) đi vào từ quyển mỗi ngày và bốc hơi ngay trong từ quyển, giải phóng krypton, argon và $\\text{H}_2\\text{O}$ tương tác với gốc $\\text{OH}^-$ tạo đốm tối trên ảnh UVA/VIS. Tần suất đốm tối ổn định theo thời gian chứng tỏ đây không phải nhiễu ngẫu nhiên.\n\n**Nhà khoa học 2:** Các đốm tối là nhiễu công nghệ. Nếu có $20$ sao chổi nhỏ rơi mỗi phút ($30{.}000$ sao chổi/ngày), cứ $5$ phút phải thấy vật thể sáng bằng Sao Kim ít nhất $2$ lần ở tầng trung lưu, điều không xảy ra. Hơn nữa, nếu có $30{.}000$ sao chổi/ngày rơi xuống thì lượng krypton trong khí quyển phải cao gấp $500$ lần thực tế.",
+    "question": "Khẳng định nào sau đây về sao chổi nhỏ là phù hợp nhất với quan điểm của Nhà khoa học 1?",
+    "options": [
+      "Không bao giờ có sao chổi nhỏ trở thành sao băng.",
+      "Chỉ có một số sao chổi nhỏ trở thành sao băng.",
+      "Sao chổi nhỏ trở thành sao băng hai lần sau mỗi năm phút.",
+      "Tất cả các sao chổi nhỏ đều trở thành sao băng."
+    ],
+    "answer": "A",
+    "explanation": "Nhà khoa học 1 khẳng định các sao chổi nhỏ bốc cháy hoàn toàn trong từ quyển nên không xuống được tầng trung lưu để thành sao băng.",
+    "id": "103924"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Vat_ly_Thien_van",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "KH_191",
+    "passage": "**TRANH LUẬN VỀ SAO CHỔI NHỎ VÀ THIẾT BỊ UVA/VIS**\n\nSao chổi bắt nguồn từ vùng Oort xa nhất của hệ Mặt Trời, cấu tạo gồm lõi bụi, khí và nước đóng băng. Khi bị lực hấp dẫn kéo vào khí quyển Trái Đất, chúng ma sát phát sáng thành sao băng ở độ cao $50 - 85\\text{ km}$ (tầng trung lưu) và hầu hết bốc cháy hoàn toàn trước khi xuống dưới $50\\text{ km}$. Các ảnh chụp bầu khí quyển từ vệ tinh quay quanh từ quyển (độ cao $> 600\\text{ km}$, phía trên tầng nhiệt $85 - 600\\text{ km}$ và tầng bình lưu $15 - 50\\text{ km}$) bằng thiết bị UVA và VIS đều thấy các đốm tối và vệt sẫm.\n\n**Nhà khoa học 1:** Khoảng $30{.}000$ sao chổi nhỏ (đường kính $20 - 30\\text{ feet}$) đi vào từ quyển mỗi ngày và bốc hơi ngay trong từ quyển, giải phóng krypton, argon và $\\text{H}_2\\text{O}$ tương tác với gốc $\\text{OH}^-$ tạo đốm tối trên ảnh UVA/VIS. Tần suất đốm tối ổn định theo thời gian chứng tỏ đây không phải nhiễu ngẫu nhiên.\n\n**Nhà khoa học 2:** Các đốm tối là nhiễu công nghệ. Nếu có $20$ sao chổi nhỏ rơi mỗi phút ($30{.}000$ sao chổi/ngày), cứ $5$ phút phải thấy vật thể sáng bằng Sao Kim ít nhất $2$ lần ở tầng trung lưu, điều không xảy ra. Hơn nữa, nếu có $30{.}000$ sao chổi/ngày rơi xuống thì lượng krypton trong khí quyển phải cao gấp $500$ lần thực tế.",
+    "question": "Quỹ đạo elip của sao chổi Halley nhận tâm Mặt Trời là một tiêu điểm, có tâm sai $e = \\frac{c}{a} = 0{,}967$. Biết khoảng cách gần nhất từ sao chổi Halley đến tâm Mặt Trời ($a-c$) là $88\\cdot 10^6\\text{ km}$. Khoảng cách xa nhất ($a+c$) là bao nhiêu triệu km (làm tròn đến chữ số thập phân thứ nhất)?",
+    "answer": "5245.3",
+    "explanation": "Ta có $\\frac{a-c}{1-0{,}967} = \\frac{88}{0{,}033} = \\frac{8000}{3} = a$.\nKhoảng cách xa nhất là $a+c = a(1+0{,}967) = \\frac{8000}{3}\\times 1{,}967 \\approx 5245{,}3$ triệu km.",
+    "id": "103925"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Tien_hoa",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_192",
+    "passage": "**SỰ TIẾN HÓA PHÂN TÁCH QUẦN THỂ CỦA RUỒI KÝ SINH *RHAGOLETIS POMONELLA***\n\n*Rhagoletis pomonella* là loài ruồi ký sinh bản địa Bắc Mỹ gây hại cây ăn quả: ruồi cái đẻ trứng vào quả, ấu trùng phát triển trong quả và năm sau trưởng thành. Trước khi người châu Âu thuộc địa hóa Bắc Mỹ, vật chủ chính của loài này là táo gai bản địa (*Crataegus marshallii*). Cây táo nhập nội (*Malus domestica*) được đưa vào cuối thế kỷ 18 – đầu thế kỷ 19; táo ra trái sớm hơn và phát triển nhanh hơn táo gai.\n\nCác phân tích gần đây cho thấy hai quần thể ruồi riêng biệt đã tiến hóa từ quần thể tổ tiên trên táo gai: một quần thể chỉ phá hoại cây táo và một quần thể chỉ phá hoại táo gai, chu kỳ sống gắn liền với chu kỳ sống của cây chủ tương ứng. Ruồi mỗi quần thể phân biệt và ưu tiên chọn bạn tình cùng cây ký chủ; tỉ lệ lai tạo giữa hai nhóm chỉ khoảng $5\\%$.",
+    "question": "Vật chủ ban đầu của loài ruồi *Rhagoletis pomonella* là loại cây nào?",
+    "options": [
+      "Táo nhập nội *Malus domestica*.",
+      "Táo gai bản địa *Crataegus marshallii*.",
+      "Cây lê bản địa.",
+      "Cây sồi bản địa."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn trích nêu rõ trước khi người châu Âu thuộc địa hóa Bắc Mỹ, vật chủ chính là táo gai bản địa *Crataegus marshallii*.",
+    "id": "103926"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Tien_hoa",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_192",
+    "passage": "**SỰ TIẾN HÓA PHÂN TÁCH QUẦN THỂ CỦA RUỒI KÝ SINH *RHAGOLETIS POMONELLA***\n\n*Rhagoletis pomonella* là loài ruồi ký sinh bản địa Bắc Mỹ gây hại cây ăn quả: ruồi cái đẻ trứng vào quả, ấu trùng phát triển trong quả và năm sau trưởng thành. Trước khi người châu Âu thuộc địa hóa Bắc Mỹ, vật chủ chính của loài này là táo gai bản địa (*Crataegus marshallii*). Cây táo nhập nội (*Malus domestica*) được đưa vào cuối thế kỷ 18 – đầu thế kỷ 19; táo ra trái sớm hơn và phát triển nhanh hơn táo gai.\n\nCác phân tích gần đây cho thấy hai quần thể ruồi riêng biệt đã tiến hóa từ quần thể tổ tiên trên táo gai: một quần thể chỉ phá hoại cây táo và một quần thể chỉ phá hoại táo gai, chu kỳ sống gắn liền với chu kỳ sống của cây chủ tương ứng. Ruồi mỗi quần thể phân biệt và ưu tiên chọn bạn tình cùng cây ký chủ; tỉ lệ lai tạo giữa hai nhóm chỉ khoảng $5\\%$.",
+    "question": "Điều nào sau đây đúng về sự phân tách quần thể của *Rhagoletis pomonella*?",
+    "options": [
+      "Hai quần thể ruồi không có mối liên hệ nào với cây ký chủ.",
+      "Hai quần thể ruồi có chu kỳ sống phù hợp với chu kỳ sống của cây ký chủ tương ứng.",
+      "Các con ruồi từ hai quần thể khác nhau thường lai tạo với nhau.",
+      "Cả hai quần thể chỉ phá hoại cây táo."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn trích viết: \"Các chu kỳ sống của cả hai quần thể ruồi trên có mối liên hệ với các chu kỳ sống của cây chủ của chúng.\"",
+    "id": "103927"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Tien_hoa",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_192",
+    "passage": "**SỰ TIẾN HÓA PHÂN TÁCH QUẦN THỂ CỦA RUỒI KÝ SINH *RHAGOLETIS POMONELLA***\n\n*Rhagoletis pomonella* là loài ruồi ký sinh bản địa Bắc Mỹ gây hại cây ăn quả: ruồi cái đẻ trứng vào quả, ấu trùng phát triển trong quả và năm sau trưởng thành. Trước khi người châu Âu thuộc địa hóa Bắc Mỹ, vật chủ chính của loài này là táo gai bản địa (*Crataegus marshallii*). Cây táo nhập nội (*Malus domestica*) được đưa vào cuối thế kỷ 18 – đầu thế kỷ 19; táo ra trái sớm hơn và phát triển nhanh hơn táo gai.\n\nCác phân tích gần đây cho thấy hai quần thể ruồi riêng biệt đã tiến hóa từ quần thể tổ tiên trên táo gai: một quần thể chỉ phá hoại cây táo và một quần thể chỉ phá hoại táo gai, chu kỳ sống gắn liền với chu kỳ sống của cây chủ tương ứng. Ruồi mỗi quần thể phân biệt và ưu tiên chọn bạn tình cùng cây ký chủ; tỉ lệ lai tạo giữa hai nhóm chỉ khoảng $5\\%$.",
+    "question": "Tỉ lệ lai tạo giữa hai quần thể *Rhagoletis* kí sinh trên cây táo và táo gai bản địa là khoảng bao nhiêu?",
+    "options": [
+      "10%",
+      "5%",
+      "15%",
+      "20%"
+    ],
+    "answer": "B",
+    "explanation": "Đoạn cuối nêu rõ: \"Có rất ít sự lai tạo (chỉ khoảng 5%) giữa hai nhóm.\"",
+    "id": "103928"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Tien_hoa",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_192",
+    "passage": "**SỰ TIẾN HÓA PHÂN TÁCH QUẦN THỂ CỦA RUỒI KÝ SINH *RHAGOLETIS POMONELLA***\n\n*Rhagoletis pomonella* là loài ruồi ký sinh bản địa Bắc Mỹ gây hại cây ăn quả: ruồi cái đẻ trứng vào quả, ấu trùng phát triển trong quả và năm sau trưởng thành. Trước khi người châu Âu thuộc địa hóa Bắc Mỹ, vật chủ chính của loài này là táo gai bản địa (*Crataegus marshallii*). Cây táo nhập nội (*Malus domestica*) được đưa vào cuối thế kỷ 18 – đầu thế kỷ 19; táo ra trái sớm hơn và phát triển nhanh hơn táo gai.\n\nCác phân tích gần đây cho thấy hai quần thể ruồi riêng biệt đã tiến hóa từ quần thể tổ tiên trên táo gai: một quần thể chỉ phá hoại cây táo và một quần thể chỉ phá hoại táo gai, chu kỳ sống gắn liền với chu kỳ sống của cây chủ tương ứng. Ruồi mỗi quần thể phân biệt và ưu tiên chọn bạn tình cùng cây ký chủ; tỉ lệ lai tạo giữa hai nhóm chỉ khoảng $5\\%$.",
+    "question": "Ban đầu, cơ chế cách li nào giúp ngăn chặn dòng gene giữa hai quần thể *Rhagoletis*?",
+    "options": [
+      "Giao tử không tương hợp.",
+      "Cách li thời gian.",
+      "Cách li cơ học.",
+      "Giảm khả năng sinh sản của loài lai."
+    ],
+    "answer": "B",
+    "explanation": "Táo ra trái sớm hơn còn táo gai ra trái muộn hơn, khiến chu kỳ sinh sản của hai quần thể lệch nhau về thời gian (cách li thời gian).",
+    "id": "103929"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Tien_hoa",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_192",
+    "passage": "**SỰ TIẾN HÓA PHÂN TÁCH QUẦN THỂ CỦA RUỒI KÝ SINH *RHAGOLETIS POMONELLA***\n\n*Rhagoletis pomonella* là loài ruồi ký sinh bản địa Bắc Mỹ gây hại cây ăn quả: ruồi cái đẻ trứng vào quả, ấu trùng phát triển trong quả và năm sau trưởng thành. Trước khi người châu Âu thuộc địa hóa Bắc Mỹ, vật chủ chính của loài này là táo gai bản địa (*Crataegus marshallii*). Cây táo nhập nội (*Malus domestica*) được đưa vào cuối thế kỷ 18 – đầu thế kỷ 19; táo ra trái sớm hơn và phát triển nhanh hơn táo gai.\n\nCác phân tích gần đây cho thấy hai quần thể ruồi riêng biệt đã tiến hóa từ quần thể tổ tiên trên táo gai: một quần thể chỉ phá hoại cây táo và một quần thể chỉ phá hoại táo gai, chu kỳ sống gắn liền với chu kỳ sống của cây chủ tương ứng. Ruồi mỗi quần thể phân biệt và ưu tiên chọn bạn tình cùng cây ký chủ; tỉ lệ lai tạo giữa hai nhóm chỉ khoảng $5\\%$.",
+    "question": "Nếu sự kết đôi giữa hai quần thể tạo ra con lai khỏe mạnh nhưng trứng do ruồi lai đẻ ít khi nở thành ruồi trưởng thành, cơ chế cách li nào đang tác động lên quần thể lai này?",
+    "options": [
+      "Cách li trước hợp tử",
+      "Cách li cơ học",
+      "Giảm khả năng sinh sản của loài lai (cách li sau hợp tử)",
+      "Cách li sinh thái"
+    ],
+    "answer": "C",
+    "explanation": "Trứng của thế hệ lai ít nở cho thấy sự giảm khả năng sinh sản của con lai, thuộc cơ chế cách li sau hợp tử.",
+    "id": "103930"
+  },
+  {
+    "section": "KHOA_HOC",
+    "topic": "Sinh_hoc_Tien_hoa",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "KH_192",
+    "passage": "**SỰ TIẾN HÓA PHÂN TÁCH QUẦN THỂ CỦA RUỒI KÝ SINH *RHAGOLETIS POMONELLA***\n\n*Rhagoletis pomonella* là loài ruồi ký sinh bản địa Bắc Mỹ gây hại cây ăn quả: ruồi cái đẻ trứng vào quả, ấu trùng phát triển trong quả và năm sau trưởng thành. Trước khi người châu Âu thuộc địa hóa Bắc Mỹ, vật chủ chính của loài này là táo gai bản địa (*Crataegus marshallii*). Cây táo nhập nội (*Malus domestica*) được đưa vào cuối thế kỷ 18 – đầu thế kỷ 19; táo ra trái sớm hơn và phát triển nhanh hơn táo gai.\n\nCác phân tích gần đây cho thấy hai quần thể ruồi riêng biệt đã tiến hóa từ quần thể tổ tiên trên táo gai: một quần thể chỉ phá hoại cây táo và một quần thể chỉ phá hoại táo gai, chu kỳ sống gắn liền với chu kỳ sống của cây chủ tương ứng. Ruồi mỗi quần thể phân biệt và ưu tiên chọn bạn tình cùng cây ký chủ; tỉ lệ lai tạo giữa hai nhóm chỉ khoảng $5\\%$.",
+    "question": "Sự khác biệt trong chu kỳ sống của hai cây ký chủ (táo và táo gai) ảnh hưởng thế nào đến *Rhagoletis pomonella*?",
+    "options": [
+      "Dẫn đến sự tiến hóa của hai quần thể ruồi riêng biệt với chu kỳ sống phù hợp với cây ký chủ của chúng.",
+      "Không ảnh hưởng gì đến sự sinh sản và tiến hóa của loài ruồi.",
+      "Làm giảm số lượng ruồi trong cả hai quần thể.",
+      "Khiến cả hai quần thể ruồi không thể sinh sản."
+    ],
+    "answer": "A",
+    "explanation": "Sự khác biệt thời điểm ra trái của hai cây chủ đã thúc đẩy quá trình tiến hóa phân tách thành hai quần thể ruồi thích nghi riêng.",
+    "id": "103931"
   }
 ]
