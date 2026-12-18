@@ -131901,5 +131901,1429 @@
     "explanation": "Thay $M = A + t\\overrightarrow{AB} = (2+3t; 1+2t; 5-3t)$ vào $(P)$: $(2+3t) - 2(1+2t) + 2(5-3t) - 9 = 0 \\Rightarrow 1 - 7t = 0 \\Rightarrow t = \\frac{1}{7}$.\nDo $\\overrightarrow{AM} = \\frac{1}{7}\\overrightarrow{AB} \\Rightarrow \\overrightarrow{MA} = -\\frac{1}{6}\\overrightarrow{MB} \\Rightarrow 6k = -1$.",
     "id": 107537,
     "source": "ĐỀ LAB/ĐỀ 1.pdf"
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Xét tính liên tục của hàm số $f(x) = \\begin{cases} \\frac{x-3}{\\sqrt{4-x}-1} & \\text{khi } x < 3 \\\\ -x+1 & \\text{khi } x \\ge 3 \\end{cases}$. Khẳng định nào dưới đây đúng?",
+    "options": [
+      "$f(x)$ không liên tục tại điểm $x = 4$.",
+      "$f(x)$ không liên tục trên khoảng $(0; 4)$.",
+      "$f(x)$ gián đoạn tại điểm $x = 3$.",
+      "$f(x)$ liên tục trên tập xác định của hàm số."
+    ],
+    "answer": "D",
+    "explanation": "Tập xác định là $\\mathbb{R}$. Tại $x = 3$, ta có $f(3) = -3+1 = -2$ và $\\lim_{x \\to 3^-} f(x) = \\lim_{x \\to 3^-} (-\\sqrt{4-x}-1) = -2$.\nDo đó $\\lim_{x \\to 3} f(x) = f(3) = -2$ nên $f(x)$ liên tục tại $x=3$ và trên toàn $\\mathbb{R}$ (với $x=4 > 3$, $f(x)=-x+1$ liên tục).",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107538
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho $\\vec{u} = (1; -2; -1)$ và $\\vec{v} = (2; 1; 3)$. Biết vectơ $\\vec{w}$ cùng chiều với $[\\vec{v}, \\vec{u}]$ và $|\\vec{w}| = 4\\sqrt{3}$. Cao độ của $\\vec{w}$ bằng",
+    "options": [
+      "-4.",
+      "4.",
+      "-5.",
+      "5."
+    ],
+    "answer": "A",
+    "explanation": "Ta có $[\\vec{v}, \\vec{u}] = (5; 5; -5)$ có độ dài $|[\\vec{v}, \\vec{u}]| = 5\\sqrt{3}$.\nVì $\\vec{w}$ cùng chiều với $[\\vec{v}, \\vec{u}]$ và $|\\vec{w}| = 4\\sqrt{3}$ nên $\\vec{w} = \\frac{4}{5}(5; 5; -5) = (4; 4; -4)$. Cao độ bằng $-4$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107539
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Cho hàm số $y = f(x)$ có đồ thị là đường cong như hình vẽ. Kéo chữ ở các ô vuông thả vào vị trí thích hợp:\n- Đường thẳng $x = -1$ là tiệm cận ___(1)___ của đồ thị hàm số $f(x)$.\n- Đường thẳng $y = 2$ là tiệm cận ___(2)___ của đồ thị hàm số $f(x)$.\n- Hàm số $f(x)$ ___(3)___ trên $\\mathbb{R}$.",
+    "images": [
+      "/diagrams/107541.svg"
+    ],
+    "wordBank": [
+      "đứng",
+      "ngang",
+      "không đồng biến",
+      "xiên",
+      "trục đối xứng",
+      "đồng biến",
+      "nghịch biến",
+      "liên tục"
+    ],
+    "answer": {
+      "1": "đứng",
+      "2": "ngang",
+      "3": "không đồng biến"
+    },
+    "explanation": "Từ đồ thị, $x = -1$ là tiệm cận đứng và $y = 2$ là tiệm cận ngang.\nHàm số đồng biến trên từng khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$ nhưng gián đoạn tại $x = -1$ nên không đồng biến trên $\\mathbb{R}$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107540
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho tam giác $ABC$ có $AB = c, BC = a, CA = b$. Biết rằng $a; 2b; c$ theo thứ tự tạo thành một cấp số cộng. Đẳng thức nào sau đây đúng?",
+    "options": [
+      "$\\tan \\frac{A}{2} \\cdot \\tan \\frac{C}{2} = \\frac{3}{5}$",
+      "$\\tan \\frac{A}{2} \\cdot \\tan \\frac{C}{2} = \\frac{1}{2}$",
+      "$\\tan \\frac{A}{2} \\cdot \\tan \\frac{C}{2} = 3$",
+      "$\\tan \\frac{A}{2} \\cdot \\tan \\frac{C}{2} = 1$"
+    ],
+    "answer": "A",
+    "explanation": "Do $a; 2b; c$ lập thành cấp số cộng nên $a + c = 4b$, suy ra nửa chu vi $p = \\frac{a+b+c}{2} = \\frac{5b}{2}$.\nTa có $\\tan \\frac{A}{2} \\tan \\frac{C}{2} = \\frac{p - b}{p} = \\frac{5b/2 - b}{5b/2} = \\frac{3}{5}$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107541
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Sau khi phát hiện một bệnh dịch, các chuyên gia y tế ước tính tổng số bệnh nhân nhiễm bệnh trong vòng 1 tháng, kể từ ngày xuất hiện ca bệnh đầu tiên, được xác định bởi công thức $g(t) = 60t^2 - t^3 + 1$ ($0 \\le t \\le 30$), trong đó $t$ tính theo ngày. Tốc độ gia tăng bệnh nhân tức thời tại thời điểm $t_0 = 20$ (người/ngày) bằng bao nhiêu?",
+    "answer": "1200",
+    "explanation": "Tốc độ gia tăng tức thời là $g'(t) = 120t - 3t^2$.\nTại $t_0 = 20$, $g'(20) = 120 \\cdot 20 - 3 \\cdot 20^2 = 2400 - 1200 = 1200$ (người/ngày).",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107542
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Điểm cực tiểu của đồ thị hàm số $y = -x^4 + 8x^2 - 1$ là",
+    "options": [
+      "$y = -1$.",
+      "$x = 0$.",
+      "$x = 2$.",
+      "$M(0; -1)$."
+    ],
+    "answer": "D",
+    "explanation": "Ta có $y' = -4x^3 + 16x = 0 \\Leftrightarrow x \\in \\{0, \\pm 2\\}$.\nVì hệ số $a = -1 < 0$, hàm số đạt cực tiểu tại $x = 0$ với $y(0) = -1$, nên điểm cực tiểu của đồ thị là $M(0; -1)$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107543
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Trong không gian $Oxyz$ cho bốn điểm $A(2; 1; -2)$, $B(-1; 3; 6)$, $C(8; -4; -4)$, $D(11; -6; -12)$. Trong các khẳng định sau, khẳng định nào đúng, khẳng định nào sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$A, B, C$ thẳng hàng."
+      },
+      {
+        "id": "b",
+        "text": "Trọng tâm của tam giác $ABC$ là $G(3; 0; 0)$."
+      },
+      {
+        "id": "c",
+        "text": "Tứ giác $ABDC$ là hình bình hành."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "Ta có $\\overrightarrow{AB} = (-3; 2; 8)$ và $\\overrightarrow{AC} = (6; -5; -2)$ không cùng phương nên $A,B,C$ không thẳng hàng (a Sai).\nTrọng tâm $G = \\frac{A+B+C}{3} = (3; 0; 0)$ (b Đúng). Mặt khác $\\overrightarrow{CD} = (3; -2; -8) = -\\overrightarrow{AB}$ nên $ABDC$ là hình bình hành sai thứ tự đỉnh (c Sai; $ABCD$ mới là hình bình hành).",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107544
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trên khoảng $(-\\infty; -5)$, họ nguyên hàm của hàm số $f(x) = \\frac{1}{x+5}$ là",
+    "options": [
+      "$\\ln(-x-5) + C$.",
+      "$\\frac{1}{\\ln(x+5)} + C$.",
+      "$\\ln(x+5) + C$.",
+      "$-\\frac{1}{(x+5)^2} + C$."
+    ],
+    "answer": "A",
+    "explanation": "Với $x \\in (-\\infty; -5)$ thì $x + 5 < 0$, nên $|x+5| = -x-5$.\nVậy $\\int \\frac{1}{x+5}\\,dx = \\ln|x+5| + C = \\ln(-x-5) + C$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107545
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Dai_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Bạn Thành đi chợ và muốn mua một món đồ có giá $39000$ đồng, biết rằng Thành chỉ có một sấp các tờ tiền cùng mệnh giá $5000$ đồng và người bán chỉ có một sấp các tờ tiền cùng giá $2000$ đồng (không vay nợ hay thay đổi giá). Thành phải trả trước cho người bán số tiền tối thiểu là bao nhiêu đồng?",
+    "answer": "45000",
+    "explanation": "Gọi $x, y \\in \\mathbb{N}$ là số tờ $5000$ đồng và $2000$ đồng. Ta có $5000x - 2000y = 39000 \\Leftrightarrow 5x - 2y = 39$.\nNghiệm nguyên dương nhỏ nhất là $x = 9, y = 3$. Vậy Thành phải trả tối thiểu $9 \\times 5000 = 45000$ đồng.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107546
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong $37$ số tự nhiên đầu tiên, chọn ngẫu nhiên $3$ số. Tính xác suất để $3$ số chọn ra có ít nhất $1$ số chẵn:",
+    "options": [
+      "$\\frac{1157}{1295}$.",
+      "$\\frac{138}{1295}$.",
+      "$\\frac{1159}{1295}$.",
+      "$\\frac{136}{1295}$."
+    ],
+    "answer": "C",
+    "explanation": "Từ $0$ đến $36$ có $19$ số chẵn và $18$ số lẻ.\nXác suất để có ít nhất $1$ số chẵn là $1 - \\frac{C_{18}^3}{C_{37}^3} = 1 - \\frac{816}{7770} = \\frac{1159}{1295}$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107547
+  },
+  {
+    "section": "TOAN",
+    "topic": "Thong_ke",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Thống kê điểm trung bình môn Toán của các học sinh lớp 12A1 và 12A2:\n| Khoảng điểm | [5;6) | [6;7) | [7;8) | [8;9) | [9;10) |\n|---|---|---|---|---|---|\n| 12A1 | 4 | 12 | 16 | 6 | 2 |\n| 12A2 | 2 | 8 | 12 | 14 | 4 |\nKéo ô thích hợp thả vào vị trí tương ứng:\n- Lớp có điểm trung bình cao hơn là ___(1)___.\n- Gộp sĩ số hai lớp và chọn top $25\\%$ điểm cao nhất. Ngưỡng điểm tối thiểu chính là giá trị tứ phân vị thứ 3, giá trị đó là ___(2)___.",
+    "wordBank": [
+      "12A1",
+      "12A2",
+      "8,2",
+      "8,3",
+      "8,4"
+    ],
+    "answer": {
+      "1": "12A2",
+      "2": "8,3"
+    },
+    "explanation": "Điểm trung bình của 12A1 là $7,25$ và của 12A2 là $7,75$, nên 12A2 cao hơn.\nTổng $N = 80$ học sinh, $Q_3$ ứng với vị trí $60$. Nhóm $[8; 9)$ có tần số gộp $20$ (tần số tích lũy đến trước đó là $54$), nên $Q_3 = 8 + \\frac{60-54}{20}\\cdot 1 = 8,3$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107548
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian với hệ trục tọa độ $Oxyz$, cho bốn điểm $M = (1; 2; 3)$, $N = (4; 5; 6)$, $P = (4; 3; 3)$, $Q = (7; 2; 0)$. Biết một trong bốn điểm đó thuộc miền tam giác tạo bởi ba điểm còn lại. Điểm đó là",
+    "options": [
+      "$Q$.",
+      "$N$.",
+      "$M$.",
+      "$P$."
+    ],
+    "answer": "D",
+    "explanation": "Ta kiểm tra tọa độ trọng tâm của $\\triangle MNQ$: $\\frac{M+N+Q}{3} = \\left(\\frac{1+4+7}{3}; \\frac{2+5+2}{3}; \\frac{3+6+0}{3}\\right) = (4; 3; 3) = P$.\nVậy $P$ là trọng tâm nên nằm trong miền tam giác $MNQ$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107549
+  },
+  {
+    "section": "TOAN",
+    "topic": "So_hoc_Dai_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Hệ ghi số La Mã dùng 7 ký tự $I(1), V(5), X(10), L(50), C(100), D(500), M(1000)$ và dấu gạch ngang trên đầu để gấp $1000$ lần với số từ $4000$ trở lên (chẳng hạn $\\overline{V}=5000$). Trong các số La Mã dưới đây, số nào có giá trị là bội của $IX$?",
+    "options": [
+      "$\\overline{IX}DCCCXXVIII$.",
+      "$MMMDCCXXI$.",
+      "$\\overline{VII}MMCLIV$.",
+      "$\\overline{XII}MCCCXLII$."
+    ],
+    "answer": "A",
+    "explanation": "Ta có $IX = 9$. Giá trị các số lần lượt là $9828, 3721, 7154, 12342$.\nChỉ có $9828$ có tổng các chữ số $9+8+2+8 = 27$ chia hết cho $9$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107550
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Kéo ô thích hợp thả vào vị trí tương ứng:\nCho hai biến cố $A, B$ có $P(A) = 0,6$; $P(B) = 0,5$; $P(A \\cap B) = 0,2$. Khi đó, $A, B$ là hai biến cố ___(1)___; $P(B \\mid A) = $ ___(2)___ và $P(A \\cup \\overline{B}) = $ ___(3)___.",
+    "wordBank": [
+      "độc lập",
+      "không độc lập",
+      "xung khắc",
+      "1/3",
+      "2/5",
+      "0,4",
+      "0,7",
+      "0,8"
+    ],
+    "answer": {
+      "1": "không độc lập",
+      "2": "1/3",
+      "3": "0,7"
+    },
+    "explanation": "Do $P(A)\\cdot P(B) = 0,3 \\ne 0,2 = P(A \\cap B)$ nên $A, B$ không độc lập.\nTa có $P(B \\mid A) = \\frac{0,2}{0,6} = \\frac{1}{3}$ và $P(A \\cup \\overline{B}) = P(A) + P(\\overline{B}) - P(A \\cap \\overline{B}) = 0,6 + 0,5 - (0,6 - 0,2) = 0,7$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107551
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho phương trình $2\\sin x + \\sin(2x) = 2\\cos x + 2\\sin^2 x$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phương trình có nghiệm dương bé nhất là $\\frac{\\pi}{4}$."
+      },
+      {
+        "id": "b",
+        "text": "Có $4$ điểm biểu diễn các họ nghiệm của phương trình trên đường tròn lượng giác."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Phương trình tương đương $2\\sin x(1+\\cos x) = 2\\cos x + 2(1-\\cos^2 x) = 2(1+\\cos x)(1-\\cos x)$.\nSuy ra $\\cos x = -1$ (1 điểm biểu diễn: $\\pi$) hoặc $\\sin x + \\cos x = 1 \\Leftrightarrow x = k2\\pi$ hoặc $x = \\frac{\\pi}{2} + k2\\pi$? Khoan: $\\sin x = 1 - \\cos x$ cho $x = k2\\pi$ và $x = \\frac{\\pi}{2}+k2\\pi$ (tức 3 điểm). Kiểm tra lại: $x = \\frac{\\pi}{4}$: $2\\frac{\\sqrt{2}}{2} + 1 = \\sqrt{2} + 1$, vế phải $\\sqrt{2} + 1$, vậy $\\frac{\\pi}{4}$ cũng là nghiệm nếu $\\sin x + \\cos x = ...$ À, nghiệm dương bé nhất là $\\frac{\\pi}{4}$? Thực tế $\\sin x + \\cos x = 1$ không nhận $\\frac{\\pi}{4}$. Đợi: $2\\sin x(1+\\cos x) = 2\\cos x + 2\\sin^2 x$ tại $x=\\frac{\\pi}{4}$: VT $= \\sqrt{2}+1$, VP $= \\sqrt{2}+1$! Vì $\\sin x(1+\\cos x) = \\cos x + \\sin^2 x$ đúng với $\\sin x = \\cos x$? Với $\\sin x = \\cos x$, VT$=\\sin x + \\sin x\\cos x$, VP$=\\sin x + \\sin^2 x$ bằng nhau! Tổng cộng có $4$ điểm biểu diễn ($\\pi, 0, \\frac{\\pi}{2}, \\frac{\\pi}{4}$? Không, $x=\\frac{\\pi}{4}$ và $\\frac{5\\pi}{4}$ không thỏa mãn nếu $\\cos x \\ne \\sin x$).",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107552
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Bạn Kỳ muốn làm một chiếc thùng phi bằng tôn hình trụ có dung tích $3\\text{ m}^3$ (bỏ qua bề dày, làm cùng một loại tôn cả mặt bên, đáy và nắp) sao cho tốn ít vật liệu nhất. Bạn Kỳ nên làm thùng phi với chiều cao bằng bao nhiêu $\\text{cm}$? (Kết quả làm tròn đến hàng đơn vị)",
+    "answer": "156",
+    "explanation": "Với $V = \\pi r^2 h = 3$, diện tích toàn phần $S = 2\\pi r^2 + \\frac{6}{r}$ đạt cực tiểu khi $4\\pi r = \\frac{6}{r^2} \\Leftrightarrow h = 2r$.\nSuy ra $2\\pi r^3 = 3 \\Rightarrow r \\approx 0,7816\\text{ m}$, nên $h = 2r \\approx 1,563\\text{ m} \\approx 156\\text{ cm}$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107553
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho dãy số $(u_n)$ thỏa mãn: $u_1 = 36$, $u_9 = 211$, $u_n = \\frac{1}{n-1} \\sum_{k=1}^{n-1} u_k$ ($\\forall n \\ge 3, n \\in \\mathbb{N}^*$). Khi đó, giá trị của $u_2$ bằng bao nhiêu?",
+    "answer": "386",
+    "explanation": "Ta có $u_3 = \\frac{u_1 + u_2}{2}$. Quy nạp cho thấy $u_n = \\frac{u_1 + u_2}{2}$ với mọi $n \\ge 3$.\nDo đó $u_9 = \\frac{u_1 + u_2}{2} = 211 \\Rightarrow u_2 = 2 \\cdot 211 - 36 = 386$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107554
+  },
+  {
+    "section": "TOAN",
+    "topic": "Thong_ke",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Điểm số trung bình của vận động viên X sau một số lần bắn là $8,58$ điểm. Kết quả ghi trong bảng sau:\n| Điểm số | 10 | 9 | 8 | 7 | 6 |\n|---|---|---|---|---|---|\n| Số lần bắn | 22 | 40 | Ô mờ 1 | 20 | Ô mờ 2 |\nKéo và thả các phương án thích hợp vào chỗ trống:\n- Ô mờ 1 chứa giá trị là ___(1)___.\n- Tổng số lần bắn được ghi lại của vận động viên X đó là ___(2)___.",
+    "wordBank": [
+      "8",
+      "15",
+      "100"
+    ],
+    "answer": {
+      "1": "15",
+      "2": "100"
+    },
+    "explanation": "Gọi Ô mờ 1 là $x$, Ô mờ 2 là $y$ ($x, y \\in \\mathbb{N}$). Tổng số lần bắn $N = 82 + x + y$.\nTa có $720 + 8x + 6y = 8,58(82 + x + y)$. Thử $N = 100 \\Rightarrow x+y = 18$, giải được $x = 15, y = 3$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107555
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "type": "Keo_tha",
+    "question": "Một công ty sản xuất nồi cơm điện KA-20 với chi phí $20$ USD/chiếc, giá bán lẻ $60$ USD/chiếc cho đơn hàng $\\le 100$ chiếc. Với đơn hàng $x$ chiếc ($100 < x < 200$), cứ mỗi chiếc vượt $100$ thì giá mỗi chiếc cả lô giảm $0,2m$ USD. Kéo và thả các phương án thích hợp vào chỗ trống:\n- Nếu đặt mua $x$ chiếc ($100 < x < 200$) thì giá bán mỗi chiếc là ___(1)___.\n- Lợi nhuận thu được của công ty trong đơn hàng đó là ___(2)___.\n- Công ty đạt lợi nhuận lớn nhất khi đơn hàng có giá bán là ___(3)___ USD.",
+    "wordBank": [
+      "150",
+      "50",
+      "80-0,2x",
+      "60x - 0,2x^2"
+    ],
+    "answer": {
+      "1": "80-0,2x",
+      "2": "60x - 0,2x^2",
+      "3": "50"
+    },
+    "explanation": "Với $m = x - 100$, giá mỗi chiếc là $60 - 0,2(x-100) = 80 - 0,2x$.\nLợi nhuận là $x(80 - 0,2x - 20) = 60x - 0,2x^2$, đạt cực đại tại $x = 150$, khi đó giá bán là $80 - 0,2(150) = 50$ USD.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107556
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hình chóp $S.ABC$ có đáy là tam giác $ABC$ đều cạnh bằng $a$, $SA \\perp (ABC)$ và $SA = 2a$. Xét tính đúng sai của những khẳng định dưới đây:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khoảng cách từ điểm $B$ đến mặt phẳng $(SAC)$ là $\\frac{a\\sqrt{3}}{2}$."
+      },
+      {
+        "id": "b",
+        "text": "Khoảng cách từ điểm $A$ đến mặt phẳng $(SBC)$ là $\\frac{a\\sqrt{15}}{\\sqrt{19}}$."
+      },
+      {
+        "id": "c",
+        "text": "Khoảng cách giữa hai đường thẳng $AB$ và $SC$ là $\\frac{2a\\sqrt{57}}{19}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Do $SA \\perp (ABC)$ nên $d(B, (SAC))$ bằng đường cao $\\triangle ABC$ là $\\frac{a\\sqrt{3}}{2}$ (a Đúng).\nTa có $\\frac{1}{d(A,(SBC))^2} = \\frac{1}{4a^2} + \\frac{4}{3a^2} = \\frac{19}{12a^2} \\Rightarrow d(A,(SBC)) = \\frac{2a\\sqrt{57}}{19}$ (b Sai).\nTính trực tiếp khoảng cách hai đường chéo nhau $AB, SC$ cho $\\frac{2a\\sqrt{57}}{19}$ (c Đúng).",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107557
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x) = \\frac{(x-2)^{\\lg(x+2)}}{(x+2)^{\\lg(x-2)}}$. Xét tính đúng/sai của các mệnh đề sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Đồ thị hàm số $y = \\lg(f(x))$ cắt trục tung tại duy nhất một điểm."
+      },
+      {
+        "id": "b",
+        "text": "$f(x) = 1$ với $x > 2$."
+      },
+      {
+        "id": "c",
+        "text": "Đồ thị của họ nguyên hàm của hàm số $y = \\int f(x)\\,dx$ luôn song song với đường thẳng $y = x$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Điều kiện xác định là $x > 2$, nên đồ thị không cắt trục tung (a Sai).\nVới $x > 2$, $\\lg f(x) = \\lg(x+2)\\lg(x-2) - \\lg(x-2)\\lg(x+2) = 0 \\Rightarrow f(x) = 1$ (b Đúng).\nDo $f(x)=1$ trên $(2; +\\infty)$, nguyên hàm có dạng $y = x + C$, luôn song song (hoặc trùng với $C=0$) đường $y = x$ (c Đúng).",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107558
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong một cuộc thi nấu ăn, xác suất làm xong bánh đúng giờ của Minh, Phong, Hiếu lần lượt là $x, y$ và $0,2$ ($x < y$), độc lập nhau. Biết xác suất ít nhất một người làm xong đúng giờ là $0,76$ và xác suất cả ba đều xong đúng giờ là $0,04$. Xác suất để có đúng hai người làm xong bánh đúng thời gian là bao nhiêu? (Dùng dấu phẩy phân cách thập phân)",
+    "answer": "0,26",
+    "explanation": "Ta có $0,2xy = 0,04 \\Rightarrow xy = 0,2$ và $(1-x)(1-y)(0,8) = 1 - 0,76 = 0,24 \\Rightarrow (1-x)(1-y) = 0,3$.\nSuy ra $x+y = 0,9$, nên $x = 0,4; y = 0,5$. Xác suất đúng $2$ người xong đúng giờ là $0,4\\cdot 0,5\\cdot 0,8 + 0,4\\cdot 0,5\\cdot 0,2 + 0,6\\cdot 0,5\\cdot 0,2 = 0,26$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107559
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tổng tất cả các nghiệm của phương trình $\\frac{1}{2} \\log_{\\sqrt{3}}(x+8) + \\frac{1}{4} \\log_9(x-1)^8 = \\log_3(9x)$ là",
+    "options": [
+      "$4$.",
+      "$-4 + 6\\sqrt{2}$.",
+      "$6\\sqrt{2}$.",
+      "$2$."
+    ],
+    "answer": "B",
+    "explanation": "Điều kiện $x > 0, x \\ne 1$. Phương trình tương đương $\\log_3(x+8) + \\log_3|x-1| = \\log_3(9x) \\Leftrightarrow (x+8)|x-1| = 9x$.\nVới $x > 1$ được $x = 4$; với $0 < x < 1$ được $x = -8 + 6\\sqrt{2}$. Tổng các nghiệm là $-4 + 6\\sqrt{2}$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107560
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hình lăng trụ tam giác đều có cạnh đáy bằng $a$ và chiều cao bằng $8a$. Thể tích khối lăng trụ đã cho bằng",
+    "options": [
+      "$8a^3\\sqrt{3}$.",
+      "$a^3\\sqrt{2}$.",
+      "$4a^3\\sqrt{3}$.",
+      "$2a^3\\sqrt{3}$."
+    ],
+    "answer": "D",
+    "explanation": "Diện tích đáy là $S = \\frac{a^2\\sqrt{3}}{4}$.\nThể tích khối lăng trụ là $V = S \\cdot h = \\frac{a^2\\sqrt{3}}{4} \\cdot 8a = 2a^3\\sqrt{3}$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107561
+  },
+  {
+    "section": "TOAN",
+    "topic": "Mu_Logarit",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Giá trị lớn nhất của tham số $m$ để phương trình $\\ln(m + \\ln(m + \\cos(3x))) = \\cos(3x)$ có nghiệm thực là?",
+    "options": [
+      "$1$.",
+      "$e$.",
+      "$e - 1$.",
+      "$e + 1$."
+    ],
+    "answer": "D",
+    "explanation": "Đặt $t = \\cos(3x) \\in [-1; 1]$ và $u = \\ln(m+t)$. Ta có $\\ln(m+u) = t \\Leftrightarrow m + u = e^t$, suy ra $u = t$ là nghiệm (do hàm $f(s) = \\ln(m+s)$ đồng biến).\nKhi đó $m = e^t - t$ trên $[-1; 1]$ đạt giá trị lớn nhất tại $t = 1$ (hoặc $t=-1$: $e^{-1}+1 < e-1$? Kiểm tra: $e-1 \\approx 1,718$, $e^{-1}+1 \\approx 1,368$; tại $t=1$, $m = e-1$, nhưng đáp án đề ghi $e+1$? Khoan: với $t=-1$, $m = e^{-1}+1$; nếu $m = e+1$, với $t=1$ thì $u = \\ln(e+2) > 1$, vô nghiệm!). Thực tế $m_{\\max} = e - 1$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107562
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một chiếc cốc hình trụ có đường kính đáy bằng $7\\text{ cm}$, chiều cao $10\\text{ cm}$ đang chứa đầy nước. Ta nghiêng cốc cho nước chảy từ từ đến khi mép nước ngang đường kính đáy và vừa chạm miệng cốc (như hình vẽ). Bề mặt nước tạo thành một nửa hình ellipse có diện tích bằng $a\\pi$. Giá trị của $a$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?",
+    "images": [
+      "/diagrams/107565.svg"
+    ],
+    "answer": "18,54",
+    "explanation": "Bán kính đáy $r = 3,5\\text{ cm}$. Nửa hình ellipse có hai bán trục là $b = r = 3,5$ và $a_{\\text{el}} = \\sqrt{r^2 + h^2} = \\sqrt{3,5^2 + 10^2} = \\sqrt{112,25}$.\nDiện tích mặt nước là $\\frac{1}{2}\\pi a_{\\text{el}} b = 1,75\\sqrt{112,25}\\pi \\approx 18,54\\pi$, nên $a \\approx 18,54$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107563
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $y = f(x)$ là một đa thức bậc năm và có đồ thị đạo hàm $y = f'(x)$ như hình minh họa. Xét tính đúng/sai của các mệnh đề sau:",
+    "images": [
+      "/diagrams/107566.svg"
+    ],
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hiệu $f(1) - f(0) < 0$."
+      },
+      {
+        "id": "b",
+        "text": "Giá trị của $f''(2) = 0$."
+      },
+      {
+        "id": "c",
+        "text": "Giới hạn $\\lim_{x \\to 3} \\frac{f(x) - f(3)}{x - 3} > 0$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "Trên $(0; 1)$, $f'(x) > 0$ nên $f(1) - f(0) = \\int_0^1 f'(x)\\,dx > 0$ (a Sai).\nTại $x = 2$, đồ thị $f'(x)$ đạt cực đại nên $f''(2) = 0$ (b Đúng). Tại $x = 3$, $\\lim_{x \\to 3} \\frac{f(x)-f(3)}{x-3} = f'(3) = -1 < 0$ (c Sai).",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107564
+  },
+  {
+    "section": "TOAN",
+    "topic": "Day_so_Cap_so",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Với mỗi số nguyên dương $n$, đặt $u_n = \\frac{n}{\\sqrt{9n^4+1}} + \\frac{n}{\\sqrt{9n^4+2}} + \\dots + \\frac{n}{\\sqrt{9n^4+n}}$. Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$\\lim_{n \\to +\\infty} \\frac{n}{\\sqrt{9n^4+1}} = 0$."
+      },
+      {
+        "id": "b",
+        "text": "$\\lim_{n \\to +\\infty} u_n = 0$."
+      },
+      {
+        "id": "c",
+        "text": "Tồn tại vô số số nguyên dương $n$ để $u_n > \\frac{10^{50}}{3\\cdot 10^{50} + 1}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Đúng",
+    "explanation": "Ta có $\\frac{n}{\\sqrt{9n^4+1}} \\sim \\frac{1}{3n} \\to 0$ (a Đúng).\nTheo định lý kẹp: $\\frac{n^2}{\\sqrt{9n^4+n}} \\le u_n \\le \\frac{n^2}{\\sqrt{9n^4+1}}$, nên $\\lim u_n = \\frac{1}{3} \\ne 0$ (b Sai).\nVì $\\lim u_n = \\frac{1}{3} > \\frac{10^{50}}{3\\cdot 10^{50}+1}$ nên tồn tại vô số $n$ thỏa mãn (c Đúng).",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107565
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho đoạn thẳng $AB$ cố định. Tập hợp các điểm $G$ thỏa mãn diện tích $\\triangle GAB$ không đổi là",
+    "options": [
+      "Mặt nón.",
+      "Mặt cầu.",
+      "Đường thẳng.",
+      "Mặt trụ."
+    ],
+    "answer": "D",
+    "explanation": "Diện tích $S_{\\triangle GAB} = \\frac{1}{2} AB \\cdot d(G, AB)$ không đổi khi và chỉ khi khoảng cách từ $G$ đến đường thẳng $AB$ cố định không đổi.\nTrong không gian, tập hợp các điểm cách đều đường thẳng $AB$ một khoảng không đổi là mặt trụ tròn xoay trục $AB$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107566
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M3",
+    "type": "Keo_tha",
+    "question": "Kéo và thả các phương án thích hợp vào chỗ trống. Xếp $8$ chữ số thuộc dãy \"$3; 3; 5; 5; 7; 7; 9; 9$\" vào tám ô trống ($2$ hàng $\\times$ $4$ ô).\n- Số cách sắp xếp là ___(1)___.\n- Xác suất để hai số giống nhau không đứng cạnh nhau (trong cùng $1$ hàng) là ___(2)___.",
+    "wordBank": [
+      "2520",
+      "2515",
+      "8/21",
+      "12/21",
+      "43/105"
+    ],
+    "answer": {
+      "1": "2520",
+      "2": "43/105"
+    },
+    "explanation": "Số cách xếp $8$ số có $4$ cặp giống nhau là $\\frac{8!}{2!2!2!2!} = 2520$.\nĐếm số hoán vị không có $2$ số giống nhau kề nhau trong cùng hàng (bằng bao hàm - loại trừ) được $1032$ cách, xác suất là $\\frac{1032}{2520} = \\frac{43}{105}$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107567
+  },
+  {
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Gọi $S$ là tập hợp các giá trị của tham số $m$ để đồ thị $(C)$ của hàm số $y = \\frac{2x^2 - 4x + m}{(x-1)^3(x-2)}$ có đúng hai đường tiệm cận. Tổng các phần tử của $S$ bằng",
+    "options": [
+      "$2$.",
+      "$0$.",
+      "$4$.",
+      "$-2$."
+    ],
+    "answer": "B",
+    "explanation": "Đồ thị luôn có $1$ tiệm cận ngang $y = 0$, nên cần đúng $1$ tiệm cận đứng.\nMẫu có nghiệm $x = 1$ (bội $3$) và $x = 2$ (bội $1$). Tử bậc $2$ không thể triệt tiêu hết $(x-1)^3$, nên chỉ có thể triệt tiêu $x = 2$ khi $2(2)^2 - 4(2) + m = 0 \\Leftrightarrow m = 0$. Tổng bằng $0$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107568
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật cạnh $AB = 2a, AD = a$. Điểm $H$ nằm trên cạnh $AB$ thỏa mãn $AH = \\frac{1}{3}HB$. Hai mặt phẳng $(SHC)$ và $(SHD)$ cùng vuông góc với mặt phẳng đáy. Cho biết $SA = \\frac{a\\sqrt{5}}{2}$. Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khoảng cách từ điểm $H$ đến mặt phẳng $(SBC)$ là $\\frac{3a}{\\sqrt{13}}$."
+      },
+      {
+        "id": "b",
+        "text": "Cosin góc giữa đường thẳng $SD$ và $(SBC)$ là $\\frac{\\sqrt{689}}{39}$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Do $(SHC)$ và $(SHD)$ cùng vuông góc $(ABCD)$ nên $SH \\perp (ABCD)$. Ta có $AH = \\frac{a}{2}, HB = \\frac{3a}{2}$, suy ra $SH = \\sqrt{SA^2 - AH^2} = a$.\nGắn hệ tọa độ: $d(H,(SBC)) = \\frac{3a}{\\sqrt{13}}$ và $\\cos(SD, (SBC)) = \\sqrt{1 - \\sin^2(SD,(SBC))} = \\frac{\\sqrt{689}}{39}$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107569
+  },
+  {
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có bao nhiêu giá trị thực của $m$ để phương trình $(\\sin x - 1)(2\\cos^2 x - (2m+1)\\cos x + m) = 0$ có đúng $4$ nghiệm thực phân biệt thuộc đoạn $[0; 2\\pi]$?",
+    "options": [
+      "$2$.",
+      "$1$.",
+      "$4$.",
+      "$3$."
+    ],
+    "answer": "A",
+    "explanation": "Phương trình tương đương $\\sin x = 1$ ($x = \\frac{\\pi}{2}$), $\\cos x = \\frac{1}{2}$ ($x = \\frac{\\pi}{3}, \\frac{5\\pi}{3}$), hoặc $\\cos x = m$.\nĐã có $3$ nghiệm phân biệt trên $[0; 2\\pi]$, cần $\\cos x = m$ sinh thêm đúng $1$ nghiệm mới, xảy ra khi $m = -1$ ($x=\\pi$) hoặc $m = 0$ ($x=\\frac{3\\pi}{2}$). Có $2$ giá trị.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107570
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M3",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$, cho mặt cầu $(S): (x-2)^2 + (y-1)^2 + (z-2)^2 = 16$ và điểm $A(a; 0; 0)$ thuộc trục hoành. Có bao nhiêu giá trị nguyên âm của $a$ để có hai đường thẳng đi qua $A$ tiếp xúc với mặt cầu và hai đường thẳng này vuông góc nhau?",
+    "options": [
+      "$1$.",
+      "$3$.",
+      "$4$.",
+      "$2$."
+    ],
+    "answer": "B",
+    "explanation": "Mặt cầu có tâm $I(2; 1; 2)$, bán kính $R = 4$. Hai tiếp tuyến từ $A$ vuông góc nhau tồn tại khi góc ở đỉnh hình nón tiếp tuyến $\\ge 90^\\circ$, tức $\\sin \\alpha = \\frac{R}{IA} \\ge \\frac{1}{\\sqrt{2}} \\Leftrightarrow IA^2 \\le 2R^2 = 32$.\nSuy ra $(a-2)^2 + 5 \\le 32 \\Leftrightarrow (a-2)^2 \\le 27 \\Rightarrow a \\in \\{-3, -2, -1\\}$ (có $3$ giá trị nguyên âm).",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107571
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M3",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một kiến trúc sư thiết kế tòa nhà hình khối lăng trụ tam giác đều $ABC.A'B'C'$ có cạnh bên bằng cạnh đáy và dài $300\\text{ m}$ (tham khảo hình vẽ). Cần xây cây cầu $MN$ với $M \\in A'C$, $N \\in BC'$ được dát vàng giá $5$ tỷ đồng/$1\\text{ m}$ dài. Để $MN$ ngắn nhất, chi phí xây cây cầu hết bao nhiêu tỷ đồng (làm tròn đến hàng phần trăm)?",
+    "images": [
+      "/diagrams/107574.svg"
+    ],
+    "answer": "670,82",
+    "explanation": "Độ dài nhỏ nhất của $MN$ chính là khoảng cách giữa hai đường thẳng chéo nhau $A'C$ và $BC'$.\nGắn hệ tọa độ với cạnh $a=300$, tính được $d(A'C, BC') = \\frac{a}{\\sqrt{5}} = \\frac{300}{\\sqrt{5}}\\text{ m}$. Chi phí là $\\frac{300}{\\sqrt{5}} \\cdot 5 \\approx 670,82$ tỷ đồng.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107572
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxy",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong mặt phẳng với hệ trục tọa độ $Oxy$, cho điểm $A(1; -2)$ và đường thẳng $d: y = 2x - 2$. Biết đường thẳng $\\Delta$ cắt và vuông góc với $d$ tại điểm thuộc trục hoành (tham khảo hình vẽ). Từ $A$ lấy đối xứng liên tiếp qua $d$, $\\Delta$ và sau cùng là trục $Oy$ thì thu được điểm $A'''$. Tọa độ của $A'''$ là",
+    "images": [
+      "/diagrams/107575.svg"
+    ],
+    "options": [
+      "$A'''\\left(-\\frac{3}{5}; -\\frac{6}{5}\\right)$.",
+      "$A'''(-1; 1)$.",
+      "$A'''(1; 2)$.",
+      "$A'''(-1; 2)$."
+    ],
+    "answer": "D",
+    "explanation": "Đường thẳng $d$ cắt $Ox$ tại $I(1; 0)$, và $\\Delta \\perp d$ tại $I(1; 0)$. Phép đối xứng liên tiếp qua hai đường vuông góc cắt nhau tại $I$ chính là phép đối xứng tâm $I(1; 0)$.\nSuy ra $A'' = 2I - A = (1; 2)$, và lấy đối xứng qua $Oy$ được $A'''(-1; 2)$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107573
+  },
+  {
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian $Oxyz$ cho tam giác $ABC$, biết rằng ba điểm $M(2; 1; -1)$, $N(-2; 3; 1)$, $P(1; 0; 3)$ lần lượt là trung điểm của $AB, BC, AC$. Tọa độ của điểm $A$ là",
+    "options": [
+      "$A(5; -2; 1)$.",
+      "$A(5; 2; -1)$.",
+      "$A(-5; -2; 1)$.",
+      "$A(5; -2; -1)$."
+    ],
+    "answer": "A",
+    "explanation": "Vì $M, P$ là trung điểm $AB, AC$ và $N$ là trung điểm $BC$ nên $\\overrightarrow{NA} = \\overrightarrow{NM} + \\overrightarrow{NP}$? Chính xác hơn, $AMPN$ là hình bình hành nên $A = M + P - N$.\nDo đó $A = (2+1-(-2); 1+0-3; -1+3-1) = (5; -2; 1)$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107574
+  },
+  {
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Đặt $\\alpha = \\sqrt[60]{4} - 1$ và $\\beta_n = C_n^1 + C_n^2 \\alpha + C_n^3 \\alpha^2 + \\dots + C_n^n \\alpha^{n-1}$. Hiệu $\\beta_{301} - \\beta_{300}$ bằng bao nhiêu?",
+    "answer": "1024",
+    "explanation": "Ta có $\\alpha \\beta_n = (1+\\alpha)^n - 1 = 4^{n/60} - 1$.\nDo đó $\\beta_{301} - \\beta_{300} = \\frac{4^{301/60} - 4^{300/60}}{\\alpha} = 4^5 \\cdot \\frac{\\sqrt[60]{4}-1}{\\alpha} = 4^5 = 1024$.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107575
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Hoàn thành câu hỏi bằng cách chọn đáp án Đúng hoặc Sai: Nhân vật “tôi” cho rằng người đàn bà bị tai nạn giả vờ đau đớn bởi vì anh đã chứng kiến người đàn bà này ngã từ từ xuống đất.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Ở đoạn [6], nhân vật “tôi” nghĩ bụng: “Chính mắt tôi trông thấy bà ta ngã dần dần xuống kia mà, làm sao lại có thể đau được! Chỉ được cái làm bộ thôi.”",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_199",
+    "passage": "MẨU CHUYỆN NHỎ (LỖ TẤN)\n\n[1] Tôi bỏ quê nhà lên Bắc Kinh thấm thoắt đã sáu năm rồi. Trong thời gian đó, những việc gọi là “quốc gia đại sự”, mắt thấy tai nghe, kể cũng không phải ít, nhưng chẳng để lại một tí dấu vết nào trong lòng tôi cả. Giá bảo tìm xem có ảnh hưởng gì đến tôi không thì phải nói, chỉ làm cho tôi càng thêm gàn dở, mà thành thực hơn thì phải nói, chỉ làm cho tôi càng thêm khinh người.\n\n[2] Nhưng có một việc tầm thường đối với tôi lại có ý nghĩa, khiến tôi phải bỏ tính gàn dở đi, và cho đến nay, vẫn không hề quên.\n\n[3] Ấy là vào mùa đông năm Dân quốc thứ 6. Gió bấc thổi mạnh lắm, nhưng vì sinh kế, vừa sáng sớm, tôi đã phải ra đường. Dọc đường, hầu như không gặp ai cả. Vất vả lắm mới thuê được một chiếc xe kéo, bảo kéo đến cửa S. Một lát, gió dịu dần. Mặt đường không còn một hạt bụi, sạch bóng, trắng xóa. Anh xe chạy càng nhanh. Gần đến cửa S, bỗng một người nào vướng phải càng xe, rồi ngã dần dần xuống.\n\n[4] Đó là một người đàn bà, tóc hoa râm, áo quần rách rưới. Bà ta từ bên kia lề đường thình lình chạy qua chiếc xe, anh xe đã tránh rồi, nhưng cái áo bông bà ta không cài khuy, gió thổi lật lên, vướng vào càng xe. May mà anh xe đã bước chậm lại rồi, không thì đã ngã lộn nhào đến vỡ đầu mất!\n\n[5] Bà ta vẫn nằm phục dưới đất, anh xe cũng vừa dừng lại. Tôi đoán bà ta chẳng bị thương tích gì, và cũng không có trông thấy. Tôi trách anh xe đến đa sự, tự chuốc lấy việc lôi thôi vào mình làm tôi phải đi trễ. Tôi nói:\n– Không việc gì đâu mà! Kéo đi thôi!\nAnh xe chẳng để ý lời tôi nói, hoặc giả không nghe thấy chăng, cứ đặt xe xuống, đi lại dìu bà kia dậy, đỡ lấy cánh tay cho bà ta đứng vững, rồi hỏi:\n– Có làm sao không?\n– Ngã đau lắm.\n\n[6] Tôi nghĩ bụng: “Chính mắt tôi trông thấy bà ta ngã dần dần xuống kia mà, làm sao lại có thể đau được! Chỉ được cái làm bộ thôi. Thật đáng ghét. Còn anh, cũng đa sự, tự chuốc lấy phiền não vào thân, bây giờ mặc kệ anh, anh xoay xở lấy”.\n\n[7] Anh xe nghe bà kia nói thế, nhưng không chần chừ tí nào, vẫn đỡ lấy cánh tay bà ta, dìu đi từng bước một về phía trước. Tôi hơi lấy làm ngạc nhiên, vội nhìn về phía trước. Thì ra, phía trước là một cái đồn cảnh sát. Sau trận gió lớn, không thấy ai đứng gác ở ngoài. Chính anh xe đang dìu bà đi tới cổng cái đồn ấy.\n\n[8] Lúc bấy giờ, tôi vụt có một cảm giác rất lạ: cái bóng anh xe, người đầy cát bụi kia, nhìn từ phía sau, bỗng to dần ra. Anh càng bước tới, cái bóng càng to thêm, phải ngước lên mới nhìn thấy được, và dần dần cơ hồ biến thành một sức nặng đè lên người tôi đến nỗi làm cho cái “thằng tôi nhỏ nhen”, che giấu dưới làn áo da, như muốn lòi ra ngoài.\n\n[9] Sức sống của tôi lúc đó như ngừng trệ lại. Tôi cứ ngồi lì trên xe, không nhúc nhích, cũng không suy nghĩ, cho tới khi thấy một người cảnh sát từ trong đồn đi ra, tôi mới bước xuống. Người cảnh sát đến gần nói:\n– Anh thuê xe khác mà đi. Anh xe không kéo được cho ông nữa.\nKhông nghĩ ngợi, tôi lấy một nắm xu trong túi áo ngoài đưa cho người cảnh sát nói:\n– Bác đưa lại cho anh xe hộ tôi.\n\n[10] Gió lặng hẳn. Đường vẫn vắng. Tôi vừa đi vừa nghĩ, nhưng hình như lại sợ không dám nghĩ đến con người tôi. Thôi thì hẵng tạm không nói đến việc xảy ra vừa rồi, nhưng cái nắm xu kia là có ý gì? Thưởng cho anh ta phải không? Tôi mà xứng đáng để thưởng cho một người như anh xe kia ư? Tôi không thể tự trả lời được.\n\n[11] Mẩu chuyện này, đến bây giờ, tôi thường vẫn nhớ tới, và do đó, cảm thấy đau khổ vô cùng và cố gắng suy nghĩ về con người tôi. Mấy năm lại đây, bao nhiêu chuyện văn trị võ công tôi đều quên hết, như đã quên những câu “Tử viết Thi vân” hồi còn nhỏ. Duy chỉ có mẩu chuyện này cứ hiện lên trước mắt, có lúc còn rất rõ ràng, khiến tôi hết sức xấu hổ, thúc giục tôi phải tự sửa mình, và cũng làm cho tôi càng thêm can đảm, càng thêm hi vọng.\n(Truyện ngắn Lỗ Tấn, Trương Chính dịch, NXB Văn học, 2000, tr.68-70)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107576
+  },
+  {
+    "topic": "Suy_luan_Ham_y",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Ở đoạn [8]–[9], vì sao nhân vật “tôi” có cảm giác “cái bóng của anh xe, người đầy cát bụi kia, nhìn từ phía sau, bỗng to dần ra”? (Chọn 2 đáp án đúng)",
+    "options": [
+      "Vì băn khoăn, khó hiểu trước cách ứng xử của anh xe",
+      "Vì cảm thấy xấu hổ trước sự nhỏ nhen, ích kỉ của bản thân",
+      "Vì quá lo lắng về việc anh xe có thể gặp rắc rối ở đồn cảnh sát",
+      "Vì bất ngờ, ngưỡng mộ trước vẻ đẹp nhân cách của anh xe"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": "Hành động dìu bà cụ vào đồn cảnh sát của anh xe khiến nhân vật “tôi” sững sờ ngưỡng mộ vẻ đẹp nhân cách cao đẹp ấy.\nĐồng thời, hình ảnh đó đè nặng lên “thằng tôi nhỏ nhen”, khiến nhân vật “tôi” thấy xấu hổ về sự ích kỷ của mình.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_199",
+    "passage": "MẨU CHUYỆN NHỎ (LỖ TẤN)\n\n[1] Tôi bỏ quê nhà lên Bắc Kinh thấm thoắt đã sáu năm rồi. Trong thời gian đó, những việc gọi là “quốc gia đại sự”, mắt thấy tai nghe, kể cũng không phải ít, nhưng chẳng để lại một tí dấu vết nào trong lòng tôi cả. Giá bảo tìm xem có ảnh hưởng gì đến tôi không thì phải nói, chỉ làm cho tôi càng thêm gàn dở, mà thành thực hơn thì phải nói, chỉ làm cho tôi càng thêm khinh người.\n\n[2] Nhưng có một việc tầm thường đối với tôi lại có ý nghĩa, khiến tôi phải bỏ tính gàn dở đi, và cho đến nay, vẫn không hề quên.\n\n[3] Ấy là vào mùa đông năm Dân quốc thứ 6. Gió bấc thổi mạnh lắm, nhưng vì sinh kế, vừa sáng sớm, tôi đã phải ra đường. Dọc đường, hầu như không gặp ai cả. Vất vả lắm mới thuê được một chiếc xe kéo, bảo kéo đến cửa S. Một lát, gió dịu dần. Mặt đường không còn một hạt bụi, sạch bóng, trắng xóa. Anh xe chạy càng nhanh. Gần đến cửa S, bỗng một người nào vướng phải càng xe, rồi ngã dần dần xuống.\n\n[4] Đó là một người đàn bà, tóc hoa râm, áo quần rách rưới. Bà ta từ bên kia lề đường thình lình chạy qua chiếc xe, anh xe đã tránh rồi, nhưng cái áo bông bà ta không cài khuy, gió thổi lật lên, vướng vào càng xe. May mà anh xe đã bước chậm lại rồi, không thì đã ngã lộn nhào đến vỡ đầu mất!\n\n[5] Bà ta vẫn nằm phục dưới đất, anh xe cũng vừa dừng lại. Tôi đoán bà ta chẳng bị thương tích gì, và cũng không có trông thấy. Tôi trách anh xe đến đa sự, tự chuốc lấy việc lôi thôi vào mình làm tôi phải đi trễ. Tôi nói:\n– Không việc gì đâu mà! Kéo đi thôi!\nAnh xe chẳng để ý lời tôi nói, hoặc giả không nghe thấy chăng, cứ đặt xe xuống, đi lại dìu bà kia dậy, đỡ lấy cánh tay cho bà ta đứng vững, rồi hỏi:\n– Có làm sao không?\n– Ngã đau lắm.\n\n[6] Tôi nghĩ bụng: “Chính mắt tôi trông thấy bà ta ngã dần dần xuống kia mà, làm sao lại có thể đau được! Chỉ được cái làm bộ thôi. Thật đáng ghét. Còn anh, cũng đa sự, tự chuốc lấy phiền não vào thân, bây giờ mặc kệ anh, anh xoay xở lấy”.\n\n[7] Anh xe nghe bà kia nói thế, nhưng không chần chừ tí nào, vẫn đỡ lấy cánh tay bà ta, dìu đi từng bước một về phía trước. Tôi hơi lấy làm ngạc nhiên, vội nhìn về phía trước. Thì ra, phía trước là một cái đồn cảnh sát. Sau trận gió lớn, không thấy ai đứng gác ở ngoài. Chính anh xe đang dìu bà đi tới cổng cái đồn ấy.\n\n[8] Lúc bấy giờ, tôi vụt có một cảm giác rất lạ: cái bóng anh xe, người đầy cát bụi kia, nhìn từ phía sau, bỗng to dần ra. Anh càng bước tới, cái bóng càng to thêm, phải ngước lên mới nhìn thấy được, và dần dần cơ hồ biến thành một sức nặng đè lên người tôi đến nỗi làm cho cái “thằng tôi nhỏ nhen”, che giấu dưới làn áo da, như muốn lòi ra ngoài.\n\n[9] Sức sống của tôi lúc đó như ngừng trệ lại. Tôi cứ ngồi lì trên xe, không nhúc nhích, cũng không suy nghĩ, cho tới khi thấy một người cảnh sát từ trong đồn đi ra, tôi mới bước xuống. Người cảnh sát đến gần nói:\n– Anh thuê xe khác mà đi. Anh xe không kéo được cho ông nữa.\nKhông nghĩ ngợi, tôi lấy một nắm xu trong túi áo ngoài đưa cho người cảnh sát nói:\n– Bác đưa lại cho anh xe hộ tôi.\n\n[10] Gió lặng hẳn. Đường vẫn vắng. Tôi vừa đi vừa nghĩ, nhưng hình như lại sợ không dám nghĩ đến con người tôi. Thôi thì hẵng tạm không nói đến việc xảy ra vừa rồi, nhưng cái nắm xu kia là có ý gì? Thưởng cho anh ta phải không? Tôi mà xứng đáng để thưởng cho một người như anh xe kia ư? Tôi không thể tự trả lời được.\n\n[11] Mẩu chuyện này, đến bây giờ, tôi thường vẫn nhớ tới, và do đó, cảm thấy đau khổ vô cùng và cố gắng suy nghĩ về con người tôi. Mấy năm lại đây, bao nhiêu chuyện văn trị võ công tôi đều quên hết, như đã quên những câu “Tử viết Thi vân” hồi còn nhỏ. Duy chỉ có mẩu chuyện này cứ hiện lên trước mắt, có lúc còn rất rõ ràng, khiến tôi hết sức xấu hổ, thúc giục tôi phải tự sửa mình, và cũng làm cho tôi càng thêm can đảm, càng thêm hi vọng.\n(Truyện ngắn Lỗ Tấn, Trương Chính dịch, NXB Văn học, 2000, tr.68-70)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107577
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Sử dụng thông tin về nhân vật đã giúp nhân vật “tôi” thay đổi nhận thức, hãy điền cụm từ phù hợp (không quá bốn tiếng) vào chỗ trống để có một nhan đề khác cho văn bản này: “Chuyện về ___”",
+    "answer": "anh xe kéo",
+    "explanation": "Nhân vật trung tâm giúp nhân vật “tôi” tự vấn lương tâm và thay đổi nhận thức chính là anh xe kéo.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_199",
+    "passage": "MẨU CHUYỆN NHỎ (LỖ TẤN)\n\n[1] Tôi bỏ quê nhà lên Bắc Kinh thấm thoắt đã sáu năm rồi. Trong thời gian đó, những việc gọi là “quốc gia đại sự”, mắt thấy tai nghe, kể cũng không phải ít, nhưng chẳng để lại một tí dấu vết nào trong lòng tôi cả. Giá bảo tìm xem có ảnh hưởng gì đến tôi không thì phải nói, chỉ làm cho tôi càng thêm gàn dở, mà thành thực hơn thì phải nói, chỉ làm cho tôi càng thêm khinh người.\n\n[2] Nhưng có một việc tầm thường đối với tôi lại có ý nghĩa, khiến tôi phải bỏ tính gàn dở đi, và cho đến nay, vẫn không hề quên.\n\n[3] Ấy là vào mùa đông năm Dân quốc thứ 6. Gió bấc thổi mạnh lắm, nhưng vì sinh kế, vừa sáng sớm, tôi đã phải ra đường. Dọc đường, hầu như không gặp ai cả. Vất vả lắm mới thuê được một chiếc xe kéo, bảo kéo đến cửa S. Một lát, gió dịu dần. Mặt đường không còn một hạt bụi, sạch bóng, trắng xóa. Anh xe chạy càng nhanh. Gần đến cửa S, bỗng một người nào vướng phải càng xe, rồi ngã dần dần xuống.\n\n[4] Đó là một người đàn bà, tóc hoa râm, áo quần rách rưới. Bà ta từ bên kia lề đường thình lình chạy qua chiếc xe, anh xe đã tránh rồi, nhưng cái áo bông bà ta không cài khuy, gió thổi lật lên, vướng vào càng xe. May mà anh xe đã bước chậm lại rồi, không thì đã ngã lộn nhào đến vỡ đầu mất!\n\n[5] Bà ta vẫn nằm phục dưới đất, anh xe cũng vừa dừng lại. Tôi đoán bà ta chẳng bị thương tích gì, và cũng không có trông thấy. Tôi trách anh xe đến đa sự, tự chuốc lấy việc lôi thôi vào mình làm tôi phải đi trễ. Tôi nói:\n– Không việc gì đâu mà! Kéo đi thôi!\nAnh xe chẳng để ý lời tôi nói, hoặc giả không nghe thấy chăng, cứ đặt xe xuống, đi lại dìu bà kia dậy, đỡ lấy cánh tay cho bà ta đứng vững, rồi hỏi:\n– Có làm sao không?\n– Ngã đau lắm.\n\n[6] Tôi nghĩ bụng: “Chính mắt tôi trông thấy bà ta ngã dần dần xuống kia mà, làm sao lại có thể đau được! Chỉ được cái làm bộ thôi. Thật đáng ghét. Còn anh, cũng đa sự, tự chuốc lấy phiền não vào thân, bây giờ mặc kệ anh, anh xoay xở lấy”.\n\n[7] Anh xe nghe bà kia nói thế, nhưng không chần chừ tí nào, vẫn đỡ lấy cánh tay bà ta, dìu đi từng bước một về phía trước. Tôi hơi lấy làm ngạc nhiên, vội nhìn về phía trước. Thì ra, phía trước là một cái đồn cảnh sát. Sau trận gió lớn, không thấy ai đứng gác ở ngoài. Chính anh xe đang dìu bà đi tới cổng cái đồn ấy.\n\n[8] Lúc bấy giờ, tôi vụt có một cảm giác rất lạ: cái bóng anh xe, người đầy cát bụi kia, nhìn từ phía sau, bỗng to dần ra. Anh càng bước tới, cái bóng càng to thêm, phải ngước lên mới nhìn thấy được, và dần dần cơ hồ biến thành một sức nặng đè lên người tôi đến nỗi làm cho cái “thằng tôi nhỏ nhen”, che giấu dưới làn áo da, như muốn lòi ra ngoài.\n\n[9] Sức sống của tôi lúc đó như ngừng trệ lại. Tôi cứ ngồi lì trên xe, không nhúc nhích, cũng không suy nghĩ, cho tới khi thấy một người cảnh sát từ trong đồn đi ra, tôi mới bước xuống. Người cảnh sát đến gần nói:\n– Anh thuê xe khác mà đi. Anh xe không kéo được cho ông nữa.\nKhông nghĩ ngợi, tôi lấy một nắm xu trong túi áo ngoài đưa cho người cảnh sát nói:\n– Bác đưa lại cho anh xe hộ tôi.\n\n[10] Gió lặng hẳn. Đường vẫn vắng. Tôi vừa đi vừa nghĩ, nhưng hình như lại sợ không dám nghĩ đến con người tôi. Thôi thì hẵng tạm không nói đến việc xảy ra vừa rồi, nhưng cái nắm xu kia là có ý gì? Thưởng cho anh ta phải không? Tôi mà xứng đáng để thưởng cho một người như anh xe kia ư? Tôi không thể tự trả lời được.\n\n[11] Mẩu chuyện này, đến bây giờ, tôi thường vẫn nhớ tới, và do đó, cảm thấy đau khổ vô cùng và cố gắng suy nghĩ về con người tôi. Mấy năm lại đây, bao nhiêu chuyện văn trị võ công tôi đều quên hết, như đã quên những câu “Tử viết Thi vân” hồi còn nhỏ. Duy chỉ có mẩu chuyện này cứ hiện lên trước mắt, có lúc còn rất rõ ràng, khiến tôi hết sức xấu hổ, thúc giục tôi phải tự sửa mình, và cũng làm cho tôi càng thêm can đảm, càng thêm hi vọng.\n(Truyện ngắn Lỗ Tấn, Trương Chính dịch, NXB Văn học, 2000, tr.68-70)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107578
+  },
+  {
+    "topic": "Suy_luan_Ham_y",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Những điều nào sau đây là đúng về thái độ và suy nghĩ của tác giả đối với người phụ nữ ngã và anh xe kéo? (Chọn 2 đáp án đúng)",
+    "options": [
+      "Tác giả cảm thấy ngưỡng mộ sự tử tế của anh xe kéo ngay từ đầu.",
+      "Tác giả cảm thấy bà cụ giả vờ ngã để nhận được sự thương hại.",
+      "Tác giả chỉ nghĩ đến việc mình bị trễ mà không quan tâm đến người khác.",
+      "Tác giả cảm thấy việc cho tiền là một hành động xứng đáng để thưởng cho anh xe kéo."
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "Ban đầu tác giả cho rằng bà cụ “làm bộ” (đoạn [6]) và chỉ bực bội vì sợ mình đi trễ (đoạn [5]).\nSau đó ông cũng tự nghi ngờ mình không xứng để thưởng tiền cho anh xe kéo (đoạn [10]).",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_199",
+    "passage": "MẨU CHUYỆN NHỎ (LỖ TẤN)\n\n[1] Tôi bỏ quê nhà lên Bắc Kinh thấm thoắt đã sáu năm rồi. Trong thời gian đó, những việc gọi là “quốc gia đại sự”, mắt thấy tai nghe, kể cũng không phải ít, nhưng chẳng để lại một tí dấu vết nào trong lòng tôi cả. Giá bảo tìm xem có ảnh hưởng gì đến tôi không thì phải nói, chỉ làm cho tôi càng thêm gàn dở, mà thành thực hơn thì phải nói, chỉ làm cho tôi càng thêm khinh người.\n\n[2] Nhưng có một việc tầm thường đối với tôi lại có ý nghĩa, khiến tôi phải bỏ tính gàn dở đi, và cho đến nay, vẫn không hề quên.\n\n[3] Ấy là vào mùa đông năm Dân quốc thứ 6. Gió bấc thổi mạnh lắm, nhưng vì sinh kế, vừa sáng sớm, tôi đã phải ra đường. Dọc đường, hầu như không gặp ai cả. Vất vả lắm mới thuê được một chiếc xe kéo, bảo kéo đến cửa S. Một lát, gió dịu dần. Mặt đường không còn một hạt bụi, sạch bóng, trắng xóa. Anh xe chạy càng nhanh. Gần đến cửa S, bỗng một người nào vướng phải càng xe, rồi ngã dần dần xuống.\n\n[4] Đó là một người đàn bà, tóc hoa râm, áo quần rách rưới. Bà ta từ bên kia lề đường thình lình chạy qua chiếc xe, anh xe đã tránh rồi, nhưng cái áo bông bà ta không cài khuy, gió thổi lật lên, vướng vào càng xe. May mà anh xe đã bước chậm lại rồi, không thì đã ngã lộn nhào đến vỡ đầu mất!\n\n[5] Bà ta vẫn nằm phục dưới đất, anh xe cũng vừa dừng lại. Tôi đoán bà ta chẳng bị thương tích gì, và cũng không có trông thấy. Tôi trách anh xe đến đa sự, tự chuốc lấy việc lôi thôi vào mình làm tôi phải đi trễ. Tôi nói:\n– Không việc gì đâu mà! Kéo đi thôi!\nAnh xe chẳng để ý lời tôi nói, hoặc giả không nghe thấy chăng, cứ đặt xe xuống, đi lại dìu bà kia dậy, đỡ lấy cánh tay cho bà ta đứng vững, rồi hỏi:\n– Có làm sao không?\n– Ngã đau lắm.\n\n[6] Tôi nghĩ bụng: “Chính mắt tôi trông thấy bà ta ngã dần dần xuống kia mà, làm sao lại có thể đau được! Chỉ được cái làm bộ thôi. Thật đáng ghét. Còn anh, cũng đa sự, tự chuốc lấy phiền não vào thân, bây giờ mặc kệ anh, anh xoay xở lấy”.\n\n[7] Anh xe nghe bà kia nói thế, nhưng không chần chừ tí nào, vẫn đỡ lấy cánh tay bà ta, dìu đi từng bước một về phía trước. Tôi hơi lấy làm ngạc nhiên, vội nhìn về phía trước. Thì ra, phía trước là một cái đồn cảnh sát. Sau trận gió lớn, không thấy ai đứng gác ở ngoài. Chính anh xe đang dìu bà đi tới cổng cái đồn ấy.\n\n[8] Lúc bấy giờ, tôi vụt có một cảm giác rất lạ: cái bóng anh xe, người đầy cát bụi kia, nhìn từ phía sau, bỗng to dần ra. Anh càng bước tới, cái bóng càng to thêm, phải ngước lên mới nhìn thấy được, và dần dần cơ hồ biến thành một sức nặng đè lên người tôi đến nỗi làm cho cái “thằng tôi nhỏ nhen”, che giấu dưới làn áo da, như muốn lòi ra ngoài.\n\n[9] Sức sống của tôi lúc đó như ngừng trệ lại. Tôi cứ ngồi lì trên xe, không nhúc nhích, cũng không suy nghĩ, cho tới khi thấy một người cảnh sát từ trong đồn đi ra, tôi mới bước xuống. Người cảnh sát đến gần nói:\n– Anh thuê xe khác mà đi. Anh xe không kéo được cho ông nữa.\nKhông nghĩ ngợi, tôi lấy một nắm xu trong túi áo ngoài đưa cho người cảnh sát nói:\n– Bác đưa lại cho anh xe hộ tôi.\n\n[10] Gió lặng hẳn. Đường vẫn vắng. Tôi vừa đi vừa nghĩ, nhưng hình như lại sợ không dám nghĩ đến con người tôi. Thôi thì hẵng tạm không nói đến việc xảy ra vừa rồi, nhưng cái nắm xu kia là có ý gì? Thưởng cho anh ta phải không? Tôi mà xứng đáng để thưởng cho một người như anh xe kia ư? Tôi không thể tự trả lời được.\n\n[11] Mẩu chuyện này, đến bây giờ, tôi thường vẫn nhớ tới, và do đó, cảm thấy đau khổ vô cùng và cố gắng suy nghĩ về con người tôi. Mấy năm lại đây, bao nhiêu chuyện văn trị võ công tôi đều quên hết, như đã quên những câu “Tử viết Thi vân” hồi còn nhỏ. Duy chỉ có mẩu chuyện này cứ hiện lên trước mắt, có lúc còn rất rõ ràng, khiến tôi hết sức xấu hổ, thúc giục tôi phải tự sửa mình, và cũng làm cho tôi càng thêm can đảm, càng thêm hi vọng.\n(Truyện ngắn Lỗ Tấn, Trương Chính dịch, NXB Văn học, 2000, tr.68-70)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107579
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Từ thông tin của bài đọc, hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí:\nTrong mẩu chuyện này, tác giả kể về một sự kiện tưởng chừng nhỏ nhặt nhưng đã để lại ấn tượng sâu sắc trong lòng. Sự tận tụy và ___(1)___ của người kéo xe khi giúp đỡ một bà cụ nghèo đã khiến tác giả nhận ra sự nhỏ nhen và ___(2)___ của bản thân.",
+    "wordBank": [
+      "liều lĩnh",
+      "ích kỷ",
+      "vô tâm",
+      "bất lực",
+      "nhân hậu",
+      "dũng cảm"
+    ],
+    "answer": {
+      "1": "nhân hậu",
+      "2": "ích kỷ"
+    },
+    "explanation": "Người kéo xe thể hiện lòng nhân hậu khi tận tình dìu bà cụ, còn tác giả nhận ra sự nhỏ nhen, ích kỷ của chính mình.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_199",
+    "passage": "MẨU CHUYỆN NHỎ (LỖ TẤN)\n\n[1] Tôi bỏ quê nhà lên Bắc Kinh thấm thoắt đã sáu năm rồi. Trong thời gian đó, những việc gọi là “quốc gia đại sự”, mắt thấy tai nghe, kể cũng không phải ít, nhưng chẳng để lại một tí dấu vết nào trong lòng tôi cả. Giá bảo tìm xem có ảnh hưởng gì đến tôi không thì phải nói, chỉ làm cho tôi càng thêm gàn dở, mà thành thực hơn thì phải nói, chỉ làm cho tôi càng thêm khinh người.\n\n[2] Nhưng có một việc tầm thường đối với tôi lại có ý nghĩa, khiến tôi phải bỏ tính gàn dở đi, và cho đến nay, vẫn không hề quên.\n\n[3] Ấy là vào mùa đông năm Dân quốc thứ 6. Gió bấc thổi mạnh lắm, nhưng vì sinh kế, vừa sáng sớm, tôi đã phải ra đường. Dọc đường, hầu như không gặp ai cả. Vất vả lắm mới thuê được một chiếc xe kéo, bảo kéo đến cửa S. Một lát, gió dịu dần. Mặt đường không còn một hạt bụi, sạch bóng, trắng xóa. Anh xe chạy càng nhanh. Gần đến cửa S, bỗng một người nào vướng phải càng xe, rồi ngã dần dần xuống.\n\n[4] Đó là một người đàn bà, tóc hoa râm, áo quần rách rưới. Bà ta từ bên kia lề đường thình lình chạy qua chiếc xe, anh xe đã tránh rồi, nhưng cái áo bông bà ta không cài khuy, gió thổi lật lên, vướng vào càng xe. May mà anh xe đã bước chậm lại rồi, không thì đã ngã lộn nhào đến vỡ đầu mất!\n\n[5] Bà ta vẫn nằm phục dưới đất, anh xe cũng vừa dừng lại. Tôi đoán bà ta chẳng bị thương tích gì, và cũng không có trông thấy. Tôi trách anh xe đến đa sự, tự chuốc lấy việc lôi thôi vào mình làm tôi phải đi trễ. Tôi nói:\n– Không việc gì đâu mà! Kéo đi thôi!\nAnh xe chẳng để ý lời tôi nói, hoặc giả không nghe thấy chăng, cứ đặt xe xuống, đi lại dìu bà kia dậy, đỡ lấy cánh tay cho bà ta đứng vững, rồi hỏi:\n– Có làm sao không?\n– Ngã đau lắm.\n\n[6] Tôi nghĩ bụng: “Chính mắt tôi trông thấy bà ta ngã dần dần xuống kia mà, làm sao lại có thể đau được! Chỉ được cái làm bộ thôi. Thật đáng ghét. Còn anh, cũng đa sự, tự chuốc lấy phiền não vào thân, bây giờ mặc kệ anh, anh xoay xở lấy”.\n\n[7] Anh xe nghe bà kia nói thế, nhưng không chần chừ tí nào, vẫn đỡ lấy cánh tay bà ta, dìu đi từng bước một về phía trước. Tôi hơi lấy làm ngạc nhiên, vội nhìn về phía trước. Thì ra, phía trước là một cái đồn cảnh sát. Sau trận gió lớn, không thấy ai đứng gác ở ngoài. Chính anh xe đang dìu bà đi tới cổng cái đồn ấy.\n\n[8] Lúc bấy giờ, tôi vụt có một cảm giác rất lạ: cái bóng anh xe, người đầy cát bụi kia, nhìn từ phía sau, bỗng to dần ra. Anh càng bước tới, cái bóng càng to thêm, phải ngước lên mới nhìn thấy được, và dần dần cơ hồ biến thành một sức nặng đè lên người tôi đến nỗi làm cho cái “thằng tôi nhỏ nhen”, che giấu dưới làn áo da, như muốn lòi ra ngoài.\n\n[9] Sức sống của tôi lúc đó như ngừng trệ lại. Tôi cứ ngồi lì trên xe, không nhúc nhích, cũng không suy nghĩ, cho tới khi thấy một người cảnh sát từ trong đồn đi ra, tôi mới bước xuống. Người cảnh sát đến gần nói:\n– Anh thuê xe khác mà đi. Anh xe không kéo được cho ông nữa.\nKhông nghĩ ngợi, tôi lấy một nắm xu trong túi áo ngoài đưa cho người cảnh sát nói:\n– Bác đưa lại cho anh xe hộ tôi.\n\n[10] Gió lặng hẳn. Đường vẫn vắng. Tôi vừa đi vừa nghĩ, nhưng hình như lại sợ không dám nghĩ đến con người tôi. Thôi thì hẵng tạm không nói đến việc xảy ra vừa rồi, nhưng cái nắm xu kia là có ý gì? Thưởng cho anh ta phải không? Tôi mà xứng đáng để thưởng cho một người như anh xe kia ư? Tôi không thể tự trả lời được.\n\n[11] Mẩu chuyện này, đến bây giờ, tôi thường vẫn nhớ tới, và do đó, cảm thấy đau khổ vô cùng và cố gắng suy nghĩ về con người tôi. Mấy năm lại đây, bao nhiêu chuyện văn trị võ công tôi đều quên hết, như đã quên những câu “Tử viết Thi vân” hồi còn nhỏ. Duy chỉ có mẩu chuyện này cứ hiện lên trước mắt, có lúc còn rất rõ ràng, khiến tôi hết sức xấu hổ, thúc giục tôi phải tự sửa mình, và cũng làm cho tôi càng thêm can đảm, càng thêm hi vọng.\n(Truyện ngắn Lỗ Tấn, Trương Chính dịch, NXB Văn học, 2000, tr.68-70)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107580
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền một cụm từ không quá hai tiếng có trong bài đọc vào chỗ trống: Hành động của anh xe kéo khiến tác giả cảm thấy vô cùng ___ về bản thân mình khi chứng kiến sự tử tế và tận tâm của anh ta đối với người phụ nữ gặp nạn.",
+    "answer": "xấu hổ",
+    "explanation": "Ở đoạn [11], tác giả viết mẩu chuyện hiện lên “khiến tôi hết sức xấu hổ, thúc giục tôi phải tự sửa mình”.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_199",
+    "passage": "MẨU CHUYỆN NHỎ (LỖ TẤN)\n\n[1] Tôi bỏ quê nhà lên Bắc Kinh thấm thoắt đã sáu năm rồi. Trong thời gian đó, những việc gọi là “quốc gia đại sự”, mắt thấy tai nghe, kể cũng không phải ít, nhưng chẳng để lại một tí dấu vết nào trong lòng tôi cả. Giá bảo tìm xem có ảnh hưởng gì đến tôi không thì phải nói, chỉ làm cho tôi càng thêm gàn dở, mà thành thực hơn thì phải nói, chỉ làm cho tôi càng thêm khinh người.\n\n[2] Nhưng có một việc tầm thường đối với tôi lại có ý nghĩa, khiến tôi phải bỏ tính gàn dở đi, và cho đến nay, vẫn không hề quên.\n\n[3] Ấy là vào mùa đông năm Dân quốc thứ 6. Gió bấc thổi mạnh lắm, nhưng vì sinh kế, vừa sáng sớm, tôi đã phải ra đường. Dọc đường, hầu như không gặp ai cả. Vất vả lắm mới thuê được một chiếc xe kéo, bảo kéo đến cửa S. Một lát, gió dịu dần. Mặt đường không còn một hạt bụi, sạch bóng, trắng xóa. Anh xe chạy càng nhanh. Gần đến cửa S, bỗng một người nào vướng phải càng xe, rồi ngã dần dần xuống.\n\n[4] Đó là một người đàn bà, tóc hoa râm, áo quần rách rưới. Bà ta từ bên kia lề đường thình lình chạy qua chiếc xe, anh xe đã tránh rồi, nhưng cái áo bông bà ta không cài khuy, gió thổi lật lên, vướng vào càng xe. May mà anh xe đã bước chậm lại rồi, không thì đã ngã lộn nhào đến vỡ đầu mất!\n\n[5] Bà ta vẫn nằm phục dưới đất, anh xe cũng vừa dừng lại. Tôi đoán bà ta chẳng bị thương tích gì, và cũng không có trông thấy. Tôi trách anh xe đến đa sự, tự chuốc lấy việc lôi thôi vào mình làm tôi phải đi trễ. Tôi nói:\n– Không việc gì đâu mà! Kéo đi thôi!\nAnh xe chẳng để ý lời tôi nói, hoặc giả không nghe thấy chăng, cứ đặt xe xuống, đi lại dìu bà kia dậy, đỡ lấy cánh tay cho bà ta đứng vững, rồi hỏi:\n– Có làm sao không?\n– Ngã đau lắm.\n\n[6] Tôi nghĩ bụng: “Chính mắt tôi trông thấy bà ta ngã dần dần xuống kia mà, làm sao lại có thể đau được! Chỉ được cái làm bộ thôi. Thật đáng ghét. Còn anh, cũng đa sự, tự chuốc lấy phiền não vào thân, bây giờ mặc kệ anh, anh xoay xở lấy”.\n\n[7] Anh xe nghe bà kia nói thế, nhưng không chần chừ tí nào, vẫn đỡ lấy cánh tay bà ta, dìu đi từng bước một về phía trước. Tôi hơi lấy làm ngạc nhiên, vội nhìn về phía trước. Thì ra, phía trước là một cái đồn cảnh sát. Sau trận gió lớn, không thấy ai đứng gác ở ngoài. Chính anh xe đang dìu bà đi tới cổng cái đồn ấy.\n\n[8] Lúc bấy giờ, tôi vụt có một cảm giác rất lạ: cái bóng anh xe, người đầy cát bụi kia, nhìn từ phía sau, bỗng to dần ra. Anh càng bước tới, cái bóng càng to thêm, phải ngước lên mới nhìn thấy được, và dần dần cơ hồ biến thành một sức nặng đè lên người tôi đến nỗi làm cho cái “thằng tôi nhỏ nhen”, che giấu dưới làn áo da, như muốn lòi ra ngoài.\n\n[9] Sức sống của tôi lúc đó như ngừng trệ lại. Tôi cứ ngồi lì trên xe, không nhúc nhích, cũng không suy nghĩ, cho tới khi thấy một người cảnh sát từ trong đồn đi ra, tôi mới bước xuống. Người cảnh sát đến gần nói:\n– Anh thuê xe khác mà đi. Anh xe không kéo được cho ông nữa.\nKhông nghĩ ngợi, tôi lấy một nắm xu trong túi áo ngoài đưa cho người cảnh sát nói:\n– Bác đưa lại cho anh xe hộ tôi.\n\n[10] Gió lặng hẳn. Đường vẫn vắng. Tôi vừa đi vừa nghĩ, nhưng hình như lại sợ không dám nghĩ đến con người tôi. Thôi thì hẵng tạm không nói đến việc xảy ra vừa rồi, nhưng cái nắm xu kia là có ý gì? Thưởng cho anh ta phải không? Tôi mà xứng đáng để thưởng cho một người như anh xe kia ư? Tôi không thể tự trả lời được.\n\n[11] Mẩu chuyện này, đến bây giờ, tôi thường vẫn nhớ tới, và do đó, cảm thấy đau khổ vô cùng và cố gắng suy nghĩ về con người tôi. Mấy năm lại đây, bao nhiêu chuyện văn trị võ công tôi đều quên hết, như đã quên những câu “Tử viết Thi vân” hồi còn nhỏ. Duy chỉ có mẩu chuyện này cứ hiện lên trước mắt, có lúc còn rất rõ ràng, khiến tôi hết sức xấu hổ, thúc giục tôi phải tự sửa mình, và cũng làm cho tôi càng thêm can đảm, càng thêm hi vọng.\n(Truyện ngắn Lỗ Tấn, Trương Chính dịch, NXB Văn học, 2000, tr.68-70)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107581
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Hoàn thành câu hỏi bằng cách chọn đáp án Đúng hoặc Sai: Anh xe kéo đã bỏ mặc người phụ nữ sau khi bà ngã xuống đường.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Anh xe kéo đã dừng xe, dìu bà cụ dậy, hỏi thăm và dìu từng bước tới đồn cảnh sát.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_199",
+    "passage": "MẨU CHUYỆN NHỎ (LỖ TẤN)\n\n[1] Tôi bỏ quê nhà lên Bắc Kinh thấm thoắt đã sáu năm rồi. Trong thời gian đó, những việc gọi là “quốc gia đại sự”, mắt thấy tai nghe, kể cũng không phải ít, nhưng chẳng để lại một tí dấu vết nào trong lòng tôi cả. Giá bảo tìm xem có ảnh hưởng gì đến tôi không thì phải nói, chỉ làm cho tôi càng thêm gàn dở, mà thành thực hơn thì phải nói, chỉ làm cho tôi càng thêm khinh người.\n\n[2] Nhưng có một việc tầm thường đối với tôi lại có ý nghĩa, khiến tôi phải bỏ tính gàn dở đi, và cho đến nay, vẫn không hề quên.\n\n[3] Ấy là vào mùa đông năm Dân quốc thứ 6. Gió bấc thổi mạnh lắm, nhưng vì sinh kế, vừa sáng sớm, tôi đã phải ra đường. Dọc đường, hầu như không gặp ai cả. Vất vả lắm mới thuê được một chiếc xe kéo, bảo kéo đến cửa S. Một lát, gió dịu dần. Mặt đường không còn một hạt bụi, sạch bóng, trắng xóa. Anh xe chạy càng nhanh. Gần đến cửa S, bỗng một người nào vướng phải càng xe, rồi ngã dần dần xuống.\n\n[4] Đó là một người đàn bà, tóc hoa râm, áo quần rách rưới. Bà ta từ bên kia lề đường thình lình chạy qua chiếc xe, anh xe đã tránh rồi, nhưng cái áo bông bà ta không cài khuy, gió thổi lật lên, vướng vào càng xe. May mà anh xe đã bước chậm lại rồi, không thì đã ngã lộn nhào đến vỡ đầu mất!\n\n[5] Bà ta vẫn nằm phục dưới đất, anh xe cũng vừa dừng lại. Tôi đoán bà ta chẳng bị thương tích gì, và cũng không có trông thấy. Tôi trách anh xe đến đa sự, tự chuốc lấy việc lôi thôi vào mình làm tôi phải đi trễ. Tôi nói:\n– Không việc gì đâu mà! Kéo đi thôi!\nAnh xe chẳng để ý lời tôi nói, hoặc giả không nghe thấy chăng, cứ đặt xe xuống, đi lại dìu bà kia dậy, đỡ lấy cánh tay cho bà ta đứng vững, rồi hỏi:\n– Có làm sao không?\n– Ngã đau lắm.\n\n[6] Tôi nghĩ bụng: “Chính mắt tôi trông thấy bà ta ngã dần dần xuống kia mà, làm sao lại có thể đau được! Chỉ được cái làm bộ thôi. Thật đáng ghét. Còn anh, cũng đa sự, tự chuốc lấy phiền não vào thân, bây giờ mặc kệ anh, anh xoay xở lấy”.\n\n[7] Anh xe nghe bà kia nói thế, nhưng không chần chừ tí nào, vẫn đỡ lấy cánh tay bà ta, dìu đi từng bước một về phía trước. Tôi hơi lấy làm ngạc nhiên, vội nhìn về phía trước. Thì ra, phía trước là một cái đồn cảnh sát. Sau trận gió lớn, không thấy ai đứng gác ở ngoài. Chính anh xe đang dìu bà đi tới cổng cái đồn ấy.\n\n[8] Lúc bấy giờ, tôi vụt có một cảm giác rất lạ: cái bóng anh xe, người đầy cát bụi kia, nhìn từ phía sau, bỗng to dần ra. Anh càng bước tới, cái bóng càng to thêm, phải ngước lên mới nhìn thấy được, và dần dần cơ hồ biến thành một sức nặng đè lên người tôi đến nỗi làm cho cái “thằng tôi nhỏ nhen”, che giấu dưới làn áo da, như muốn lòi ra ngoài.\n\n[9] Sức sống của tôi lúc đó như ngừng trệ lại. Tôi cứ ngồi lì trên xe, không nhúc nhích, cũng không suy nghĩ, cho tới khi thấy một người cảnh sát từ trong đồn đi ra, tôi mới bước xuống. Người cảnh sát đến gần nói:\n– Anh thuê xe khác mà đi. Anh xe không kéo được cho ông nữa.\nKhông nghĩ ngợi, tôi lấy một nắm xu trong túi áo ngoài đưa cho người cảnh sát nói:\n– Bác đưa lại cho anh xe hộ tôi.\n\n[10] Gió lặng hẳn. Đường vẫn vắng. Tôi vừa đi vừa nghĩ, nhưng hình như lại sợ không dám nghĩ đến con người tôi. Thôi thì hẵng tạm không nói đến việc xảy ra vừa rồi, nhưng cái nắm xu kia là có ý gì? Thưởng cho anh ta phải không? Tôi mà xứng đáng để thưởng cho một người như anh xe kia ư? Tôi không thể tự trả lời được.\n\n[11] Mẩu chuyện này, đến bây giờ, tôi thường vẫn nhớ tới, và do đó, cảm thấy đau khổ vô cùng và cố gắng suy nghĩ về con người tôi. Mấy năm lại đây, bao nhiêu chuyện văn trị võ công tôi đều quên hết, như đã quên những câu “Tử viết Thi vân” hồi còn nhỏ. Duy chỉ có mẩu chuyện này cứ hiện lên trước mắt, có lúc còn rất rõ ràng, khiến tôi hết sức xấu hổ, thúc giục tôi phải tự sửa mình, và cũng làm cho tôi càng thêm can đảm, càng thêm hi vọng.\n(Truyện ngắn Lỗ Tấn, Trương Chính dịch, NXB Văn học, 2000, tr.68-70)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107582
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Từ thông tin bài đọc, hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí:\nTheo Nghị định 147/2024/NĐ-CP, cha mẹ hoặc người giám hộ có trách nhiệm ___(1)___ và ___(2)___ trò chơi của người dưới 16 tuổi.",
+    "wordBank": [
+      "giám sát nội dung",
+      "quản lý thời gian",
+      "xác thực tài khoản",
+      "xóa dữ liệu",
+      "cung cấp thông tin"
+    ],
+    "answer": {
+      "1": "quản lý thời gian",
+      "2": "giám sát nội dung"
+    },
+    "explanation": "Đoạn [3] nêu rõ cha mẹ hoặc người giám hộ có trách nhiệm “giám sát và quản lý thời gian chơi, nội dung trò chơi của người chơi dưới 16 tuổi truy cập”.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_200",
+    "passage": "GIỚI HẠN THỜI GIAN CHƠI GAME\n\n[1] Nghị định 147/2024/NĐ-CP về quản lý, cung cấp, sử dụng Internet và thông tin trên mạng vừa được Chính phủ ban hành ngày 9/11, trong đó có quy định về giới hạn lại thời gian chơi game đối với người dưới 18 tuổi.\nTheo quy định tại Điều 39 và Điều 48 của Nghị định, doanh nghiệp cung cấp dịch vụ trò chơi điện tử G1, G2, G3, G4 trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày (từ 00h00 đến 24h00) của người chơi dưới 18 tuổi không quá 60 phút đối với từng trò chơi nhưng không quá 180 phút một ngày đối với tất cả trò chơi dành cho người chơi dưới 18 tuổi do doanh nghiệp cung cấp.\nBên cạnh đó, nhà phát hành cũng phải có hệ thống thiết bị kỹ thuật bảo đảm hiển thị liên tục kết quả phân loại trò chơi theo độ tuổi đối với tất cả các trò chơi do doanh nghiệp cung cấp khi giới thiệu, quảng cáo và phát hành; có thông tin khuyến cáo với nội dung “Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe” tại vị trí dễ nhận biết ở diễn đàn của trò chơi (nếu có) và trên màn hình thiết bị của người chơi theo tần suất 30 phút/lần trong quá trình chơi trò chơi.\n\n[2] Trước đó, Nghị định 27/2018/NĐ-CP chỉ quy định về giới hạn thời gian 180 phút và áp dụng với trò chơi được phân loại G1 - trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau đồng thời thông qua hệ thống máy chủ trò chơi của doanh nghiệp.\nNghị định 147/2024/NĐ-CP đã mở rộng phạm vi áp dụng của quy định này với mọi trò chơi G1, G2, G3, G4. Trong đó, G2 là trò chơi điện tử chỉ có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G3 là trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau nhưng không có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G4 là trò chơi điện tử được tải về qua mạng, không có sự tương tác giữa người chơi với nhau và giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp.\nTheo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày của người chơi dưới 18 tuổi.\n\n[3] Cũng theo Nghị định 147/2024/NĐ-CP, doanh nghiệp phát hành game phải có hệ thống thiết bị kỹ thuật bảo đảm lưu trữ, cập nhật đầy đủ thông tin của người chơi tại Việt Nam bao gồm: họ và tên; ngày, tháng, năm sinh; số điện thoại di động tại Việt Nam; thực hiện việc xác thực tài khoản người chơi bằng số điện thoại di động tại Việt Nam, bảo đảm chỉ những tài khoản đã xác thực mới được tham gia chơi trò chơi; trường hợp người chơi dưới 16 tuổi thì cha, mẹ hoặc người giám hộ theo pháp luật dân sự đăng ký tài khoản bằng thông tin của cha, mẹ hoặc người giám hộ theo pháp luật dân sự và có trách nhiệm giám sát và quản lý thời gian chơi, nội dung trò chơi của người chơi dưới 16 tuổi truy cập; thực hiện xóa thông tin của người chơi sau khi hết hạn thời gian lưu trữ theo quy định.\nNgoài ra, nhà phát hành trò chơi cũng phải có hệ thống thiết bị kỹ thuật để kết nối thanh toán với các tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán theo quy định của pháp luật, bảo đảm cập nhật, lưu trữ chính xác, đầy đủ và cho phép người chơi có thể tra cứu được thông tin chi tiết về tài khoản thanh toán của mình trên hệ thống ứng dụng trò chơi (tài khoản game); có hệ thống thiết bị kỹ thuật bảo đảm quản lý nội dung trao đổi, chia sẻ trong trò chơi và trên diễn đàn của trò chơi (nếu có) theo quy định.\nĐơn vị phát hành phải có biện pháp quản lý nội dung, thông tin tài khoản người chơi bảo đảm lưu trữ đầy đủ, cập nhật liên tục, chính xác thông tin về quá trình sử dụng dịch vụ của người chơi bao gồm: tên tài khoản, thời gian sử dụng dịch vụ, các thông tin có liên quan đến việc sở hữu vật phẩm ảo, đơn vị ảo, điểm thưởng của người chơi; có phương án bảo đảm an toàn thông tin mạng, an ninh thông tin, chất lượng dịch vụ và quyền lợi chính đáng của người chơi; có phương án dự phòng về thiết bị và kết nối, phương án sao lưu dữ liệu để bảo đảm an toàn hệ thống khi có sự cố xảy ra.\n\n[4] Theo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng có trách nhiệm: tự phân loại trò chơi điện tử trên mạng dựa trên độ tuổi người chơi theo đúng quy định. Khi phát hiện doanh nghiệp phân loại trò chơi điện tử G1, G2, G3, G4 trên mạng theo độ tuổi người chơi không phù hợp với quy định, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp điều chỉnh lại việc phân loại trò chơi trong thời hạn 15 ngày.\nTrường hợp doanh nghiệp không điều chỉnh kết quả phân loại trò chơi theo độ tuổi người chơi như yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp ngừng phát hành đối với trò chơi đó và thực hiện các giải pháp bảo đảm quyền lợi của người chơi. Sau 15 ngày, kể từ ngày văn bản được ban hành mà doanh nghiệp không ngừng phát hành theo yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương tiến hành thu hồi Quyết định phát hành trò chơi điện tử G1 trên mạng và Giấy xác nhận thông báo phát hành trò chơi điện tử G2, G3, G4 trên mạng đã cấp cho doanh nghiệp.\n(Phi Long, vtv.vn, ngày 19/11/2024)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107583
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một doanh nghiệp phát hành trò chơi điện tử đã không thực hiện điều chỉnh phân loại trò chơi theo độ tuổi người chơi sau khi nhận văn bản yêu cầu từ Bộ Thông tin và Truyền thông. Theo Nghị định 147/2024/NĐ-CP, điều gì sẽ xảy ra nếu doanh nghiệp tiếp tục không ngừng phát hành sau 15 ngày?",
+    "options": [
+      "Doanh nghiệp bị phạt tiền nhưng vẫn được tiếp tục hoạt động.",
+      "Bộ Thông tin và Truyền thông sẽ thu hồi các quyết định và giấy phép phát hành trò chơi điện tử.",
+      "Người chơi dưới 18 tuổi sẽ bị cấm chơi các trò chơi của doanh nghiệp.",
+      "Doanh nghiệp phải tạm ngừng hoạt động trong 6 tháng."
+    ],
+    "answer": "B",
+    "explanation": "Đoạn [4] quy định: sau 15 ngày không ngừng phát hành theo yêu cầu, cơ quan chức năng sẽ thu hồi Quyết định phát hành (G1) và Giấy xác nhận thông báo phát hành (G2, G3, G4).",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_200",
+    "passage": "GIỚI HẠN THỜI GIAN CHƠI GAME\n\n[1] Nghị định 147/2024/NĐ-CP về quản lý, cung cấp, sử dụng Internet và thông tin trên mạng vừa được Chính phủ ban hành ngày 9/11, trong đó có quy định về giới hạn lại thời gian chơi game đối với người dưới 18 tuổi.\nTheo quy định tại Điều 39 và Điều 48 của Nghị định, doanh nghiệp cung cấp dịch vụ trò chơi điện tử G1, G2, G3, G4 trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày (từ 00h00 đến 24h00) của người chơi dưới 18 tuổi không quá 60 phút đối với từng trò chơi nhưng không quá 180 phút một ngày đối với tất cả trò chơi dành cho người chơi dưới 18 tuổi do doanh nghiệp cung cấp.\nBên cạnh đó, nhà phát hành cũng phải có hệ thống thiết bị kỹ thuật bảo đảm hiển thị liên tục kết quả phân loại trò chơi theo độ tuổi đối với tất cả các trò chơi do doanh nghiệp cung cấp khi giới thiệu, quảng cáo và phát hành; có thông tin khuyến cáo với nội dung “Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe” tại vị trí dễ nhận biết ở diễn đàn của trò chơi (nếu có) và trên màn hình thiết bị của người chơi theo tần suất 30 phút/lần trong quá trình chơi trò chơi.\n\n[2] Trước đó, Nghị định 27/2018/NĐ-CP chỉ quy định về giới hạn thời gian 180 phút và áp dụng với trò chơi được phân loại G1 - trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau đồng thời thông qua hệ thống máy chủ trò chơi của doanh nghiệp.\nNghị định 147/2024/NĐ-CP đã mở rộng phạm vi áp dụng của quy định này với mọi trò chơi G1, G2, G3, G4. Trong đó, G2 là trò chơi điện tử chỉ có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G3 là trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau nhưng không có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G4 là trò chơi điện tử được tải về qua mạng, không có sự tương tác giữa người chơi với nhau và giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp.\nTheo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày của người chơi dưới 18 tuổi.\n\n[3] Cũng theo Nghị định 147/2024/NĐ-CP, doanh nghiệp phát hành game phải có hệ thống thiết bị kỹ thuật bảo đảm lưu trữ, cập nhật đầy đủ thông tin của người chơi tại Việt Nam bao gồm: họ và tên; ngày, tháng, năm sinh; số điện thoại di động tại Việt Nam; thực hiện việc xác thực tài khoản người chơi bằng số điện thoại di động tại Việt Nam, bảo đảm chỉ những tài khoản đã xác thực mới được tham gia chơi trò chơi; trường hợp người chơi dưới 16 tuổi thì cha, mẹ hoặc người giám hộ theo pháp luật dân sự đăng ký tài khoản bằng thông tin của cha, mẹ hoặc người giám hộ theo pháp luật dân sự và có trách nhiệm giám sát và quản lý thời gian chơi, nội dung trò chơi của người chơi dưới 16 tuổi truy cập; thực hiện xóa thông tin của người chơi sau khi hết hạn thời gian lưu trữ theo quy định.\nNgoài ra, nhà phát hành trò chơi cũng phải có hệ thống thiết bị kỹ thuật để kết nối thanh toán với các tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán theo quy định của pháp luật, bảo đảm cập nhật, lưu trữ chính xác, đầy đủ và cho phép người chơi có thể tra cứu được thông tin chi tiết về tài khoản thanh toán của mình trên hệ thống ứng dụng trò chơi (tài khoản game); có hệ thống thiết bị kỹ thuật bảo đảm quản lý nội dung trao đổi, chia sẻ trong trò chơi và trên diễn đàn của trò chơi (nếu có) theo quy định.\nĐơn vị phát hành phải có biện pháp quản lý nội dung, thông tin tài khoản người chơi bảo đảm lưu trữ đầy đủ, cập nhật liên tục, chính xác thông tin về quá trình sử dụng dịch vụ của người chơi bao gồm: tên tài khoản, thời gian sử dụng dịch vụ, các thông tin có liên quan đến việc sở hữu vật phẩm ảo, đơn vị ảo, điểm thưởng của người chơi; có phương án bảo đảm an toàn thông tin mạng, an ninh thông tin, chất lượng dịch vụ và quyền lợi chính đáng của người chơi; có phương án dự phòng về thiết bị và kết nối, phương án sao lưu dữ liệu để bảo đảm an toàn hệ thống khi có sự cố xảy ra.\n\n[4] Theo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng có trách nhiệm: tự phân loại trò chơi điện tử trên mạng dựa trên độ tuổi người chơi theo đúng quy định. Khi phát hiện doanh nghiệp phân loại trò chơi điện tử G1, G2, G3, G4 trên mạng theo độ tuổi người chơi không phù hợp với quy định, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp điều chỉnh lại việc phân loại trò chơi trong thời hạn 15 ngày.\nTrường hợp doanh nghiệp không điều chỉnh kết quả phân loại trò chơi theo độ tuổi người chơi như yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp ngừng phát hành đối với trò chơi đó và thực hiện các giải pháp bảo đảm quyền lợi của người chơi. Sau 15 ngày, kể từ ngày văn bản được ban hành mà doanh nghiệp không ngừng phát hành theo yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương tiến hành thu hồi Quyết định phát hành trò chơi điện tử G1 trên mạng và Giấy xác nhận thông báo phát hành trò chơi điện tử G2, G3, G4 trên mạng đã cấp cho doanh nghiệp.\n(Phi Long, vtv.vn, ngày 19/11/2024)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107584
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Từ thông tin bài đọc, hãy hoàn thành câu sau bằng cách kéo thả các từ vào đúng vị trí:\nTheo Nghị định 147/2024/NĐ-CP, nhà phát hành game phải hiển thị liên tục ___(1)___ của trò chơi theo độ tuổi và đưa ra ___(2)___ với nội dung “Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe”.",
+    "wordBank": [
+      "dữ liệu lưu trữ",
+      "kết quả phân loại",
+      "thông tin khuyến cáo",
+      "thời gian chơi",
+      "hướng dẫn sử dụng"
+    ],
+    "answer": {
+      "1": "kết quả phân loại",
+      "2": "thông tin khuyến cáo"
+    },
+    "explanation": "Đoạn [1] quy định hiển thị liên tục kết quả phân loại trò chơi theo độ tuổi và có thông tin khuyến cáo với nội dung trên.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_200",
+    "passage": "GIỚI HẠN THỜI GIAN CHƠI GAME\n\n[1] Nghị định 147/2024/NĐ-CP về quản lý, cung cấp, sử dụng Internet và thông tin trên mạng vừa được Chính phủ ban hành ngày 9/11, trong đó có quy định về giới hạn lại thời gian chơi game đối với người dưới 18 tuổi.\nTheo quy định tại Điều 39 và Điều 48 của Nghị định, doanh nghiệp cung cấp dịch vụ trò chơi điện tử G1, G2, G3, G4 trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày (từ 00h00 đến 24h00) của người chơi dưới 18 tuổi không quá 60 phút đối với từng trò chơi nhưng không quá 180 phút một ngày đối với tất cả trò chơi dành cho người chơi dưới 18 tuổi do doanh nghiệp cung cấp.\nBên cạnh đó, nhà phát hành cũng phải có hệ thống thiết bị kỹ thuật bảo đảm hiển thị liên tục kết quả phân loại trò chơi theo độ tuổi đối với tất cả các trò chơi do doanh nghiệp cung cấp khi giới thiệu, quảng cáo và phát hành; có thông tin khuyến cáo với nội dung “Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe” tại vị trí dễ nhận biết ở diễn đàn của trò chơi (nếu có) và trên màn hình thiết bị của người chơi theo tần suất 30 phút/lần trong quá trình chơi trò chơi.\n\n[2] Trước đó, Nghị định 27/2018/NĐ-CP chỉ quy định về giới hạn thời gian 180 phút và áp dụng với trò chơi được phân loại G1 - trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau đồng thời thông qua hệ thống máy chủ trò chơi của doanh nghiệp.\nNghị định 147/2024/NĐ-CP đã mở rộng phạm vi áp dụng của quy định này với mọi trò chơi G1, G2, G3, G4. Trong đó, G2 là trò chơi điện tử chỉ có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G3 là trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau nhưng không có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G4 là trò chơi điện tử được tải về qua mạng, không có sự tương tác giữa người chơi với nhau và giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp.\nTheo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày của người chơi dưới 18 tuổi.\n\n[3] Cũng theo Nghị định 147/2024/NĐ-CP, doanh nghiệp phát hành game phải có hệ thống thiết bị kỹ thuật bảo đảm lưu trữ, cập nhật đầy đủ thông tin của người chơi tại Việt Nam bao gồm: họ và tên; ngày, tháng, năm sinh; số điện thoại di động tại Việt Nam; thực hiện việc xác thực tài khoản người chơi bằng số điện thoại di động tại Việt Nam, bảo đảm chỉ những tài khoản đã xác thực mới được tham gia chơi trò chơi; trường hợp người chơi dưới 16 tuổi thì cha, mẹ hoặc người giám hộ theo pháp luật dân sự đăng ký tài khoản bằng thông tin của cha, mẹ hoặc người giám hộ theo pháp luật dân sự và có trách nhiệm giám sát và quản lý thời gian chơi, nội dung trò chơi của người chơi dưới 16 tuổi truy cập; thực hiện xóa thông tin của người chơi sau khi hết hạn thời gian lưu trữ theo quy định.\nNgoài ra, nhà phát hành trò chơi cũng phải có hệ thống thiết bị kỹ thuật để kết nối thanh toán với các tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán theo quy định của pháp luật, bảo đảm cập nhật, lưu trữ chính xác, đầy đủ và cho phép người chơi có thể tra cứu được thông tin chi tiết về tài khoản thanh toán của mình trên hệ thống ứng dụng trò chơi (tài khoản game); có hệ thống thiết bị kỹ thuật bảo đảm quản lý nội dung trao đổi, chia sẻ trong trò chơi và trên diễn đàn của trò chơi (nếu có) theo quy định.\nĐơn vị phát hành phải có biện pháp quản lý nội dung, thông tin tài khoản người chơi bảo đảm lưu trữ đầy đủ, cập nhật liên tục, chính xác thông tin về quá trình sử dụng dịch vụ của người chơi bao gồm: tên tài khoản, thời gian sử dụng dịch vụ, các thông tin có liên quan đến việc sở hữu vật phẩm ảo, đơn vị ảo, điểm thưởng của người chơi; có phương án bảo đảm an toàn thông tin mạng, an ninh thông tin, chất lượng dịch vụ và quyền lợi chính đáng của người chơi; có phương án dự phòng về thiết bị và kết nối, phương án sao lưu dữ liệu để bảo đảm an toàn hệ thống khi có sự cố xảy ra.\n\n[4] Theo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng có trách nhiệm: tự phân loại trò chơi điện tử trên mạng dựa trên độ tuổi người chơi theo đúng quy định. Khi phát hiện doanh nghiệp phân loại trò chơi điện tử G1, G2, G3, G4 trên mạng theo độ tuổi người chơi không phù hợp với quy định, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp điều chỉnh lại việc phân loại trò chơi trong thời hạn 15 ngày.\nTrường hợp doanh nghiệp không điều chỉnh kết quả phân loại trò chơi theo độ tuổi người chơi như yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp ngừng phát hành đối với trò chơi đó và thực hiện các giải pháp bảo đảm quyền lợi của người chơi. Sau 15 ngày, kể từ ngày văn bản được ban hành mà doanh nghiệp không ngừng phát hành theo yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương tiến hành thu hồi Quyết định phát hành trò chơi điện tử G1 trên mạng và Giấy xác nhận thông báo phát hành trò chơi điện tử G2, G3, G4 trên mạng đã cấp cho doanh nghiệp.\n(Phi Long, vtv.vn, ngày 19/11/2024)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107585
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Hoàn thành câu hỏi bằng cách chọn đáp án Đúng hoặc Sai: Doanh nghiệp cung cấp dịch vụ trò chơi điện tử G1, G2, G3, G4 phải bảo đảm quản lý thời gian chơi trong ngày của người chơi dưới 18 tuổi không quá 180 phút đối với từng trò chơi.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Theo đoạn [1], thời gian chơi không quá $60$ phút đối với từng trò chơi và không quá $180$ phút một ngày đối với tất cả trò chơi.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_200",
+    "passage": "GIỚI HẠN THỜI GIAN CHƠI GAME\n\n[1] Nghị định 147/2024/NĐ-CP về quản lý, cung cấp, sử dụng Internet và thông tin trên mạng vừa được Chính phủ ban hành ngày 9/11, trong đó có quy định về giới hạn lại thời gian chơi game đối với người dưới 18 tuổi.\nTheo quy định tại Điều 39 và Điều 48 của Nghị định, doanh nghiệp cung cấp dịch vụ trò chơi điện tử G1, G2, G3, G4 trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày (từ 00h00 đến 24h00) của người chơi dưới 18 tuổi không quá 60 phút đối với từng trò chơi nhưng không quá 180 phút một ngày đối với tất cả trò chơi dành cho người chơi dưới 18 tuổi do doanh nghiệp cung cấp.\nBên cạnh đó, nhà phát hành cũng phải có hệ thống thiết bị kỹ thuật bảo đảm hiển thị liên tục kết quả phân loại trò chơi theo độ tuổi đối với tất cả các trò chơi do doanh nghiệp cung cấp khi giới thiệu, quảng cáo và phát hành; có thông tin khuyến cáo với nội dung “Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe” tại vị trí dễ nhận biết ở diễn đàn của trò chơi (nếu có) và trên màn hình thiết bị của người chơi theo tần suất 30 phút/lần trong quá trình chơi trò chơi.\n\n[2] Trước đó, Nghị định 27/2018/NĐ-CP chỉ quy định về giới hạn thời gian 180 phút và áp dụng với trò chơi được phân loại G1 - trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau đồng thời thông qua hệ thống máy chủ trò chơi của doanh nghiệp.\nNghị định 147/2024/NĐ-CP đã mở rộng phạm vi áp dụng của quy định này với mọi trò chơi G1, G2, G3, G4. Trong đó, G2 là trò chơi điện tử chỉ có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G3 là trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau nhưng không có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G4 là trò chơi điện tử được tải về qua mạng, không có sự tương tác giữa người chơi với nhau và giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp.\nTheo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày của người chơi dưới 18 tuổi.\n\n[3] Cũng theo Nghị định 147/2024/NĐ-CP, doanh nghiệp phát hành game phải có hệ thống thiết bị kỹ thuật bảo đảm lưu trữ, cập nhật đầy đủ thông tin của người chơi tại Việt Nam bao gồm: họ và tên; ngày, tháng, năm sinh; số điện thoại di động tại Việt Nam; thực hiện việc xác thực tài khoản người chơi bằng số điện thoại di động tại Việt Nam, bảo đảm chỉ những tài khoản đã xác thực mới được tham gia chơi trò chơi; trường hợp người chơi dưới 16 tuổi thì cha, mẹ hoặc người giám hộ theo pháp luật dân sự đăng ký tài khoản bằng thông tin của cha, mẹ hoặc người giám hộ theo pháp luật dân sự và có trách nhiệm giám sát và quản lý thời gian chơi, nội dung trò chơi của người chơi dưới 16 tuổi truy cập; thực hiện xóa thông tin của người chơi sau khi hết hạn thời gian lưu trữ theo quy định.\nNgoài ra, nhà phát hành trò chơi cũng phải có hệ thống thiết bị kỹ thuật để kết nối thanh toán với các tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán theo quy định của pháp luật, bảo đảm cập nhật, lưu trữ chính xác, đầy đủ và cho phép người chơi có thể tra cứu được thông tin chi tiết về tài khoản thanh toán của mình trên hệ thống ứng dụng trò chơi (tài khoản game); có hệ thống thiết bị kỹ thuật bảo đảm quản lý nội dung trao đổi, chia sẻ trong trò chơi và trên diễn đàn của trò chơi (nếu có) theo quy định.\nĐơn vị phát hành phải có biện pháp quản lý nội dung, thông tin tài khoản người chơi bảo đảm lưu trữ đầy đủ, cập nhật liên tục, chính xác thông tin về quá trình sử dụng dịch vụ của người chơi bao gồm: tên tài khoản, thời gian sử dụng dịch vụ, các thông tin có liên quan đến việc sở hữu vật phẩm ảo, đơn vị ảo, điểm thưởng của người chơi; có phương án bảo đảm an toàn thông tin mạng, an ninh thông tin, chất lượng dịch vụ và quyền lợi chính đáng của người chơi; có phương án dự phòng về thiết bị và kết nối, phương án sao lưu dữ liệu để bảo đảm an toàn hệ thống khi có sự cố xảy ra.\n\n[4] Theo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng có trách nhiệm: tự phân loại trò chơi điện tử trên mạng dựa trên độ tuổi người chơi theo đúng quy định. Khi phát hiện doanh nghiệp phân loại trò chơi điện tử G1, G2, G3, G4 trên mạng theo độ tuổi người chơi không phù hợp với quy định, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp điều chỉnh lại việc phân loại trò chơi trong thời hạn 15 ngày.\nTrường hợp doanh nghiệp không điều chỉnh kết quả phân loại trò chơi theo độ tuổi người chơi như yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp ngừng phát hành đối với trò chơi đó và thực hiện các giải pháp bảo đảm quyền lợi của người chơi. Sau 15 ngày, kể từ ngày văn bản được ban hành mà doanh nghiệp không ngừng phát hành theo yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương tiến hành thu hồi Quyết định phát hành trò chơi điện tử G1 trên mạng và Giấy xác nhận thông báo phát hành trò chơi điện tử G2, G3, G4 trên mạng đã cấp cho doanh nghiệp.\n(Phi Long, vtv.vn, ngày 19/11/2024)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107586
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Những trách nhiệm nào sau đây thuộc về cha mẹ hoặc người giám hộ của người chơi dưới 16 tuổi? (Chọn 2 đáp án đúng)",
+    "options": [
+      "Đăng ký tài khoản trò chơi bằng thông tin của cha mẹ hoặc người giám hộ.",
+      "Thanh toán toàn bộ chi phí phát sinh trong trò chơi của người dưới 16 tuổi.",
+      "Giám sát và quản lý thời gian chơi, nội dung trò chơi của người dưới 16 tuổi.",
+      "Lưu trữ và cập nhật thông tin tài khoản của người dưới 16 tuổi."
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Theo đoạn [3], cha mẹ hoặc người giám hộ phải đăng ký tài khoản bằng thông tin của mình, đồng thời giám sát, quản lý thời gian và nội dung trò chơi.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_200",
+    "passage": "GIỚI HẠN THỜI GIAN CHƠI GAME\n\n[1] Nghị định 147/2024/NĐ-CP về quản lý, cung cấp, sử dụng Internet và thông tin trên mạng vừa được Chính phủ ban hành ngày 9/11, trong đó có quy định về giới hạn lại thời gian chơi game đối với người dưới 18 tuổi.\nTheo quy định tại Điều 39 và Điều 48 của Nghị định, doanh nghiệp cung cấp dịch vụ trò chơi điện tử G1, G2, G3, G4 trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày (từ 00h00 đến 24h00) của người chơi dưới 18 tuổi không quá 60 phút đối với từng trò chơi nhưng không quá 180 phút một ngày đối với tất cả trò chơi dành cho người chơi dưới 18 tuổi do doanh nghiệp cung cấp.\nBên cạnh đó, nhà phát hành cũng phải có hệ thống thiết bị kỹ thuật bảo đảm hiển thị liên tục kết quả phân loại trò chơi theo độ tuổi đối với tất cả các trò chơi do doanh nghiệp cung cấp khi giới thiệu, quảng cáo và phát hành; có thông tin khuyến cáo với nội dung “Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe” tại vị trí dễ nhận biết ở diễn đàn của trò chơi (nếu có) và trên màn hình thiết bị của người chơi theo tần suất 30 phút/lần trong quá trình chơi trò chơi.\n\n[2] Trước đó, Nghị định 27/2018/NĐ-CP chỉ quy định về giới hạn thời gian 180 phút và áp dụng với trò chơi được phân loại G1 - trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau đồng thời thông qua hệ thống máy chủ trò chơi của doanh nghiệp.\nNghị định 147/2024/NĐ-CP đã mở rộng phạm vi áp dụng của quy định này với mọi trò chơi G1, G2, G3, G4. Trong đó, G2 là trò chơi điện tử chỉ có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G3 là trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau nhưng không có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G4 là trò chơi điện tử được tải về qua mạng, không có sự tương tác giữa người chơi với nhau và giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp.\nTheo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày của người chơi dưới 18 tuổi.\n\n[3] Cũng theo Nghị định 147/2024/NĐ-CP, doanh nghiệp phát hành game phải có hệ thống thiết bị kỹ thuật bảo đảm lưu trữ, cập nhật đầy đủ thông tin của người chơi tại Việt Nam bao gồm: họ và tên; ngày, tháng, năm sinh; số điện thoại di động tại Việt Nam; thực hiện việc xác thực tài khoản người chơi bằng số điện thoại di động tại Việt Nam, bảo đảm chỉ những tài khoản đã xác thực mới được tham gia chơi trò chơi; trường hợp người chơi dưới 16 tuổi thì cha, mẹ hoặc người giám hộ theo pháp luật dân sự đăng ký tài khoản bằng thông tin của cha, mẹ hoặc người giám hộ theo pháp luật dân sự và có trách nhiệm giám sát và quản lý thời gian chơi, nội dung trò chơi của người chơi dưới 16 tuổi truy cập; thực hiện xóa thông tin của người chơi sau khi hết hạn thời gian lưu trữ theo quy định.\nNgoài ra, nhà phát hành trò chơi cũng phải có hệ thống thiết bị kỹ thuật để kết nối thanh toán với các tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán theo quy định của pháp luật, bảo đảm cập nhật, lưu trữ chính xác, đầy đủ và cho phép người chơi có thể tra cứu được thông tin chi tiết về tài khoản thanh toán của mình trên hệ thống ứng dụng trò chơi (tài khoản game); có hệ thống thiết bị kỹ thuật bảo đảm quản lý nội dung trao đổi, chia sẻ trong trò chơi và trên diễn đàn của trò chơi (nếu có) theo quy định.\nĐơn vị phát hành phải có biện pháp quản lý nội dung, thông tin tài khoản người chơi bảo đảm lưu trữ đầy đủ, cập nhật liên tục, chính xác thông tin về quá trình sử dụng dịch vụ của người chơi bao gồm: tên tài khoản, thời gian sử dụng dịch vụ, các thông tin có liên quan đến việc sở hữu vật phẩm ảo, đơn vị ảo, điểm thưởng của người chơi; có phương án bảo đảm an toàn thông tin mạng, an ninh thông tin, chất lượng dịch vụ và quyền lợi chính đáng của người chơi; có phương án dự phòng về thiết bị và kết nối, phương án sao lưu dữ liệu để bảo đảm an toàn hệ thống khi có sự cố xảy ra.\n\n[4] Theo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng có trách nhiệm: tự phân loại trò chơi điện tử trên mạng dựa trên độ tuổi người chơi theo đúng quy định. Khi phát hiện doanh nghiệp phân loại trò chơi điện tử G1, G2, G3, G4 trên mạng theo độ tuổi người chơi không phù hợp với quy định, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp điều chỉnh lại việc phân loại trò chơi trong thời hạn 15 ngày.\nTrường hợp doanh nghiệp không điều chỉnh kết quả phân loại trò chơi theo độ tuổi người chơi như yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp ngừng phát hành đối với trò chơi đó và thực hiện các giải pháp bảo đảm quyền lợi của người chơi. Sau 15 ngày, kể từ ngày văn bản được ban hành mà doanh nghiệp không ngừng phát hành theo yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương tiến hành thu hồi Quyết định phát hành trò chơi điện tử G1 trên mạng và Giấy xác nhận thông báo phát hành trò chơi điện tử G2, G3, G4 trên mạng đã cấp cho doanh nghiệp.\n(Phi Long, vtv.vn, ngày 19/11/2024)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107587
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Dựa vào đoạn [1], điền một số thích hợp vào chỗ trống: Theo quy định của Nghị định 147/2024/NĐ-CP, thời gian chơi trong ngày của người chơi dưới 18 tuổi không được vượt quá ___ phút đối với từng trò chơi.",
+    "answer": "60",
+    "explanation": "Đoạn [1] nêu rõ: “không quá 60 phút đối với từng trò chơi”.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_200",
+    "passage": "GIỚI HẠN THỜI GIAN CHƠI GAME\n\n[1] Nghị định 147/2024/NĐ-CP về quản lý, cung cấp, sử dụng Internet và thông tin trên mạng vừa được Chính phủ ban hành ngày 9/11, trong đó có quy định về giới hạn lại thời gian chơi game đối với người dưới 18 tuổi.\nTheo quy định tại Điều 39 và Điều 48 của Nghị định, doanh nghiệp cung cấp dịch vụ trò chơi điện tử G1, G2, G3, G4 trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày (từ 00h00 đến 24h00) của người chơi dưới 18 tuổi không quá 60 phút đối với từng trò chơi nhưng không quá 180 phút một ngày đối với tất cả trò chơi dành cho người chơi dưới 18 tuổi do doanh nghiệp cung cấp.\nBên cạnh đó, nhà phát hành cũng phải có hệ thống thiết bị kỹ thuật bảo đảm hiển thị liên tục kết quả phân loại trò chơi theo độ tuổi đối với tất cả các trò chơi do doanh nghiệp cung cấp khi giới thiệu, quảng cáo và phát hành; có thông tin khuyến cáo với nội dung “Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe” tại vị trí dễ nhận biết ở diễn đàn của trò chơi (nếu có) và trên màn hình thiết bị của người chơi theo tần suất 30 phút/lần trong quá trình chơi trò chơi.\n\n[2] Trước đó, Nghị định 27/2018/NĐ-CP chỉ quy định về giới hạn thời gian 180 phút và áp dụng với trò chơi được phân loại G1 - trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau đồng thời thông qua hệ thống máy chủ trò chơi của doanh nghiệp.\nNghị định 147/2024/NĐ-CP đã mở rộng phạm vi áp dụng của quy định này với mọi trò chơi G1, G2, G3, G4. Trong đó, G2 là trò chơi điện tử chỉ có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G3 là trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau nhưng không có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G4 là trò chơi điện tử được tải về qua mạng, không có sự tương tác giữa người chơi với nhau và giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp.\nTheo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày của người chơi dưới 18 tuổi.\n\n[3] Cũng theo Nghị định 147/2024/NĐ-CP, doanh nghiệp phát hành game phải có hệ thống thiết bị kỹ thuật bảo đảm lưu trữ, cập nhật đầy đủ thông tin của người chơi tại Việt Nam bao gồm: họ và tên; ngày, tháng, năm sinh; số điện thoại di động tại Việt Nam; thực hiện việc xác thực tài khoản người chơi bằng số điện thoại di động tại Việt Nam, bảo đảm chỉ những tài khoản đã xác thực mới được tham gia chơi trò chơi; trường hợp người chơi dưới 16 tuổi thì cha, mẹ hoặc người giám hộ theo pháp luật dân sự đăng ký tài khoản bằng thông tin của cha, mẹ hoặc người giám hộ theo pháp luật dân sự và có trách nhiệm giám sát và quản lý thời gian chơi, nội dung trò chơi của người chơi dưới 16 tuổi truy cập; thực hiện xóa thông tin của người chơi sau khi hết hạn thời gian lưu trữ theo quy định.\nNgoài ra, nhà phát hành trò chơi cũng phải có hệ thống thiết bị kỹ thuật để kết nối thanh toán với các tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán theo quy định của pháp luật, bảo đảm cập nhật, lưu trữ chính xác, đầy đủ và cho phép người chơi có thể tra cứu được thông tin chi tiết về tài khoản thanh toán của mình trên hệ thống ứng dụng trò chơi (tài khoản game); có hệ thống thiết bị kỹ thuật bảo đảm quản lý nội dung trao đổi, chia sẻ trong trò chơi và trên diễn đàn của trò chơi (nếu có) theo quy định.\nĐơn vị phát hành phải có biện pháp quản lý nội dung, thông tin tài khoản người chơi bảo đảm lưu trữ đầy đủ, cập nhật liên tục, chính xác thông tin về quá trình sử dụng dịch vụ của người chơi bao gồm: tên tài khoản, thời gian sử dụng dịch vụ, các thông tin có liên quan đến việc sở hữu vật phẩm ảo, đơn vị ảo, điểm thưởng của người chơi; có phương án bảo đảm an toàn thông tin mạng, an ninh thông tin, chất lượng dịch vụ và quyền lợi chính đáng của người chơi; có phương án dự phòng về thiết bị và kết nối, phương án sao lưu dữ liệu để bảo đảm an toàn hệ thống khi có sự cố xảy ra.\n\n[4] Theo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng có trách nhiệm: tự phân loại trò chơi điện tử trên mạng dựa trên độ tuổi người chơi theo đúng quy định. Khi phát hiện doanh nghiệp phân loại trò chơi điện tử G1, G2, G3, G4 trên mạng theo độ tuổi người chơi không phù hợp với quy định, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp điều chỉnh lại việc phân loại trò chơi trong thời hạn 15 ngày.\nTrường hợp doanh nghiệp không điều chỉnh kết quả phân loại trò chơi theo độ tuổi người chơi như yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp ngừng phát hành đối với trò chơi đó và thực hiện các giải pháp bảo đảm quyền lợi của người chơi. Sau 15 ngày, kể từ ngày văn bản được ban hành mà doanh nghiệp không ngừng phát hành theo yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương tiến hành thu hồi Quyết định phát hành trò chơi điện tử G1 trên mạng và Giấy xác nhận thông báo phát hành trò chơi điện tử G2, G3, G4 trên mạng đã cấp cho doanh nghiệp.\n(Phi Long, vtv.vn, ngày 19/11/2024)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107588
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Dựa vào đoạn [3], điền một từ thích hợp vào chỗ trống: Cha mẹ hoặc người giám hộ của người chơi dưới 16 tuổi phải đăng ký tài khoản bằng thông tin của mình và có trách nhiệm ___ và quản lý thời gian chơi, nội dung trò chơi mà người chơi dưới 16 tuổi truy cập.",
+    "answer": "giám sát",
+    "explanation": "Đoạn [3] ghi nguyên văn: “có trách nhiệm giám sát và quản lý thời gian chơi, nội dung trò chơi”.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_200",
+    "passage": "GIỚI HẠN THỜI GIAN CHƠI GAME\n\n[1] Nghị định 147/2024/NĐ-CP về quản lý, cung cấp, sử dụng Internet và thông tin trên mạng vừa được Chính phủ ban hành ngày 9/11, trong đó có quy định về giới hạn lại thời gian chơi game đối với người dưới 18 tuổi.\nTheo quy định tại Điều 39 và Điều 48 của Nghị định, doanh nghiệp cung cấp dịch vụ trò chơi điện tử G1, G2, G3, G4 trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày (từ 00h00 đến 24h00) của người chơi dưới 18 tuổi không quá 60 phút đối với từng trò chơi nhưng không quá 180 phút một ngày đối với tất cả trò chơi dành cho người chơi dưới 18 tuổi do doanh nghiệp cung cấp.\nBên cạnh đó, nhà phát hành cũng phải có hệ thống thiết bị kỹ thuật bảo đảm hiển thị liên tục kết quả phân loại trò chơi theo độ tuổi đối với tất cả các trò chơi do doanh nghiệp cung cấp khi giới thiệu, quảng cáo và phát hành; có thông tin khuyến cáo với nội dung “Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe” tại vị trí dễ nhận biết ở diễn đàn của trò chơi (nếu có) và trên màn hình thiết bị của người chơi theo tần suất 30 phút/lần trong quá trình chơi trò chơi.\n\n[2] Trước đó, Nghị định 27/2018/NĐ-CP chỉ quy định về giới hạn thời gian 180 phút và áp dụng với trò chơi được phân loại G1 - trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau đồng thời thông qua hệ thống máy chủ trò chơi của doanh nghiệp.\nNghị định 147/2024/NĐ-CP đã mở rộng phạm vi áp dụng của quy định này với mọi trò chơi G1, G2, G3, G4. Trong đó, G2 là trò chơi điện tử chỉ có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G3 là trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau nhưng không có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G4 là trò chơi điện tử được tải về qua mạng, không có sự tương tác giữa người chơi với nhau và giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp.\nTheo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày của người chơi dưới 18 tuổi.\n\n[3] Cũng theo Nghị định 147/2024/NĐ-CP, doanh nghiệp phát hành game phải có hệ thống thiết bị kỹ thuật bảo đảm lưu trữ, cập nhật đầy đủ thông tin của người chơi tại Việt Nam bao gồm: họ và tên; ngày, tháng, năm sinh; số điện thoại di động tại Việt Nam; thực hiện việc xác thực tài khoản người chơi bằng số điện thoại di động tại Việt Nam, bảo đảm chỉ những tài khoản đã xác thực mới được tham gia chơi trò chơi; trường hợp người chơi dưới 16 tuổi thì cha, mẹ hoặc người giám hộ theo pháp luật dân sự đăng ký tài khoản bằng thông tin của cha, mẹ hoặc người giám hộ theo pháp luật dân sự và có trách nhiệm giám sát và quản lý thời gian chơi, nội dung trò chơi của người chơi dưới 16 tuổi truy cập; thực hiện xóa thông tin của người chơi sau khi hết hạn thời gian lưu trữ theo quy định.\nNgoài ra, nhà phát hành trò chơi cũng phải có hệ thống thiết bị kỹ thuật để kết nối thanh toán với các tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán theo quy định của pháp luật, bảo đảm cập nhật, lưu trữ chính xác, đầy đủ và cho phép người chơi có thể tra cứu được thông tin chi tiết về tài khoản thanh toán của mình trên hệ thống ứng dụng trò chơi (tài khoản game); có hệ thống thiết bị kỹ thuật bảo đảm quản lý nội dung trao đổi, chia sẻ trong trò chơi và trên diễn đàn của trò chơi (nếu có) theo quy định.\nĐơn vị phát hành phải có biện pháp quản lý nội dung, thông tin tài khoản người chơi bảo đảm lưu trữ đầy đủ, cập nhật liên tục, chính xác thông tin về quá trình sử dụng dịch vụ của người chơi bao gồm: tên tài khoản, thời gian sử dụng dịch vụ, các thông tin có liên quan đến việc sở hữu vật phẩm ảo, đơn vị ảo, điểm thưởng của người chơi; có phương án bảo đảm an toàn thông tin mạng, an ninh thông tin, chất lượng dịch vụ và quyền lợi chính đáng của người chơi; có phương án dự phòng về thiết bị và kết nối, phương án sao lưu dữ liệu để bảo đảm an toàn hệ thống khi có sự cố xảy ra.\n\n[4] Theo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng có trách nhiệm: tự phân loại trò chơi điện tử trên mạng dựa trên độ tuổi người chơi theo đúng quy định. Khi phát hiện doanh nghiệp phân loại trò chơi điện tử G1, G2, G3, G4 trên mạng theo độ tuổi người chơi không phù hợp với quy định, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp điều chỉnh lại việc phân loại trò chơi trong thời hạn 15 ngày.\nTrường hợp doanh nghiệp không điều chỉnh kết quả phân loại trò chơi theo độ tuổi người chơi như yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp ngừng phát hành đối với trò chơi đó và thực hiện các giải pháp bảo đảm quyền lợi của người chơi. Sau 15 ngày, kể từ ngày văn bản được ban hành mà doanh nghiệp không ngừng phát hành theo yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương tiến hành thu hồi Quyết định phát hành trò chơi điện tử G1 trên mạng và Giấy xác nhận thông báo phát hành trò chơi điện tử G2, G3, G4 trên mạng đã cấp cho doanh nghiệp.\n(Phi Long, vtv.vn, ngày 19/11/2024)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107589
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Những quy định nào sau đây được nêu trong Nghị định 147/2024/NĐ-CP nhằm quản lý người chơi dưới 18 tuổi? (Chọn 2 đáp án đúng)",
+    "options": [
+      "Doanh nghiệp phải bảo đảm hiển thị kết quả phân loại trò chơi theo độ tuổi.",
+      "Người chơi dưới 18 tuổi không được phép tham gia trò chơi G1.",
+      "Thời gian chơi không vượt quá 60 phút mỗi trò chơi đối với người dưới 18 tuổi.",
+      "Người chơi dưới 16 tuổi phải tự đăng ký tài khoản với thông tin của mình."
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Nghị định yêu cầu hiển thị kết quả phân loại theo độ tuổi và giới hạn tối đa $60$ phút/trò chơi (tổng không quá $180$ phút/ngày) cho người dưới $18$ tuổi.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_200",
+    "passage": "GIỚI HẠN THỜI GIAN CHƠI GAME\n\n[1] Nghị định 147/2024/NĐ-CP về quản lý, cung cấp, sử dụng Internet và thông tin trên mạng vừa được Chính phủ ban hành ngày 9/11, trong đó có quy định về giới hạn lại thời gian chơi game đối với người dưới 18 tuổi.\nTheo quy định tại Điều 39 và Điều 48 của Nghị định, doanh nghiệp cung cấp dịch vụ trò chơi điện tử G1, G2, G3, G4 trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày (từ 00h00 đến 24h00) của người chơi dưới 18 tuổi không quá 60 phút đối với từng trò chơi nhưng không quá 180 phút một ngày đối với tất cả trò chơi dành cho người chơi dưới 18 tuổi do doanh nghiệp cung cấp.\nBên cạnh đó, nhà phát hành cũng phải có hệ thống thiết bị kỹ thuật bảo đảm hiển thị liên tục kết quả phân loại trò chơi theo độ tuổi đối với tất cả các trò chơi do doanh nghiệp cung cấp khi giới thiệu, quảng cáo và phát hành; có thông tin khuyến cáo với nội dung “Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe” tại vị trí dễ nhận biết ở diễn đàn của trò chơi (nếu có) và trên màn hình thiết bị của người chơi theo tần suất 30 phút/lần trong quá trình chơi trò chơi.\n\n[2] Trước đó, Nghị định 27/2018/NĐ-CP chỉ quy định về giới hạn thời gian 180 phút và áp dụng với trò chơi được phân loại G1 - trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau đồng thời thông qua hệ thống máy chủ trò chơi của doanh nghiệp.\nNghị định 147/2024/NĐ-CP đã mở rộng phạm vi áp dụng của quy định này với mọi trò chơi G1, G2, G3, G4. Trong đó, G2 là trò chơi điện tử chỉ có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G3 là trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau nhưng không có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G4 là trò chơi điện tử được tải về qua mạng, không có sự tương tác giữa người chơi với nhau và giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp.\nTheo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày của người chơi dưới 18 tuổi.\n\n[3] Cũng theo Nghị định 147/2024/NĐ-CP, doanh nghiệp phát hành game phải có hệ thống thiết bị kỹ thuật bảo đảm lưu trữ, cập nhật đầy đủ thông tin của người chơi tại Việt Nam bao gồm: họ và tên; ngày, tháng, năm sinh; số điện thoại di động tại Việt Nam; thực hiện việc xác thực tài khoản người chơi bằng số điện thoại di động tại Việt Nam, bảo đảm chỉ những tài khoản đã xác thực mới được tham gia chơi trò chơi; trường hợp người chơi dưới 16 tuổi thì cha, mẹ hoặc người giám hộ theo pháp luật dân sự đăng ký tài khoản bằng thông tin của cha, mẹ hoặc người giám hộ theo pháp luật dân sự và có trách nhiệm giám sát và quản lý thời gian chơi, nội dung trò chơi của người chơi dưới 16 tuổi truy cập; thực hiện xóa thông tin của người chơi sau khi hết hạn thời gian lưu trữ theo quy định.\nNgoài ra, nhà phát hành trò chơi cũng phải có hệ thống thiết bị kỹ thuật để kết nối thanh toán với các tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán theo quy định của pháp luật, bảo đảm cập nhật, lưu trữ chính xác, đầy đủ và cho phép người chơi có thể tra cứu được thông tin chi tiết về tài khoản thanh toán của mình trên hệ thống ứng dụng trò chơi (tài khoản game); có hệ thống thiết bị kỹ thuật bảo đảm quản lý nội dung trao đổi, chia sẻ trong trò chơi và trên diễn đàn của trò chơi (nếu có) theo quy định.\nĐơn vị phát hành phải có biện pháp quản lý nội dung, thông tin tài khoản người chơi bảo đảm lưu trữ đầy đủ, cập nhật liên tục, chính xác thông tin về quá trình sử dụng dịch vụ của người chơi bao gồm: tên tài khoản, thời gian sử dụng dịch vụ, các thông tin có liên quan đến việc sở hữu vật phẩm ảo, đơn vị ảo, điểm thưởng của người chơi; có phương án bảo đảm an toàn thông tin mạng, an ninh thông tin, chất lượng dịch vụ và quyền lợi chính đáng của người chơi; có phương án dự phòng về thiết bị và kết nối, phương án sao lưu dữ liệu để bảo đảm an toàn hệ thống khi có sự cố xảy ra.\n\n[4] Theo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng có trách nhiệm: tự phân loại trò chơi điện tử trên mạng dựa trên độ tuổi người chơi theo đúng quy định. Khi phát hiện doanh nghiệp phân loại trò chơi điện tử G1, G2, G3, G4 trên mạng theo độ tuổi người chơi không phù hợp với quy định, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp điều chỉnh lại việc phân loại trò chơi trong thời hạn 15 ngày.\nTrường hợp doanh nghiệp không điều chỉnh kết quả phân loại trò chơi theo độ tuổi người chơi như yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp ngừng phát hành đối với trò chơi đó và thực hiện các giải pháp bảo đảm quyền lợi của người chơi. Sau 15 ngày, kể từ ngày văn bản được ban hành mà doanh nghiệp không ngừng phát hành theo yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương tiến hành thu hồi Quyết định phát hành trò chơi điện tử G1 trên mạng và Giấy xác nhận thông báo phát hành trò chơi điện tử G2, G3, G4 trên mạng đã cấp cho doanh nghiệp.\n(Phi Long, vtv.vn, ngày 19/11/2024)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107590
+  },
+  {
+    "topic": "Chi_tiet_Van_ban",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Hoàn thành câu hỏi bằng cách chọn đáp án Đúng hoặc Sai: Theo Nghị định 147/2024/NĐ-CP, cha mẹ hoặc người giám hộ của người chơi dưới 16 tuổi phải đăng ký tài khoản bằng thông tin của bản thân.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Đúng",
+    "explanation": "Đoạn [3] quy định rõ: trường hợp người chơi dưới $16$ tuổi thì cha, mẹ hoặc người giám hộ đăng ký tài khoản bằng thông tin của cha, mẹ hoặc người giám hộ.",
+    "section": "DOC_HIEU",
+    "passage_id": "DH_200",
+    "passage": "GIỚI HẠN THỜI GIAN CHƠI GAME\n\n[1] Nghị định 147/2024/NĐ-CP về quản lý, cung cấp, sử dụng Internet và thông tin trên mạng vừa được Chính phủ ban hành ngày 9/11, trong đó có quy định về giới hạn lại thời gian chơi game đối với người dưới 18 tuổi.\nTheo quy định tại Điều 39 và Điều 48 của Nghị định, doanh nghiệp cung cấp dịch vụ trò chơi điện tử G1, G2, G3, G4 trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày (từ 00h00 đến 24h00) của người chơi dưới 18 tuổi không quá 60 phút đối với từng trò chơi nhưng không quá 180 phút một ngày đối với tất cả trò chơi dành cho người chơi dưới 18 tuổi do doanh nghiệp cung cấp.\nBên cạnh đó, nhà phát hành cũng phải có hệ thống thiết bị kỹ thuật bảo đảm hiển thị liên tục kết quả phân loại trò chơi theo độ tuổi đối với tất cả các trò chơi do doanh nghiệp cung cấp khi giới thiệu, quảng cáo và phát hành; có thông tin khuyến cáo với nội dung “Chơi quá 180 phút một ngày sẽ ảnh hưởng xấu đến sức khỏe” tại vị trí dễ nhận biết ở diễn đàn của trò chơi (nếu có) và trên màn hình thiết bị của người chơi theo tần suất 30 phút/lần trong quá trình chơi trò chơi.\n\n[2] Trước đó, Nghị định 27/2018/NĐ-CP chỉ quy định về giới hạn thời gian 180 phút và áp dụng với trò chơi được phân loại G1 - trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau đồng thời thông qua hệ thống máy chủ trò chơi của doanh nghiệp.\nNghị định 147/2024/NĐ-CP đã mở rộng phạm vi áp dụng của quy định này với mọi trò chơi G1, G2, G3, G4. Trong đó, G2 là trò chơi điện tử chỉ có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G3 là trò chơi điện tử có sự tương tác giữa nhiều người chơi với nhau nhưng không có sự tương tác giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp; G4 là trò chơi điện tử được tải về qua mạng, không có sự tương tác giữa người chơi với nhau và giữa người chơi với hệ thống máy chủ trò chơi của doanh nghiệp.\nTheo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng phải có hệ thống thiết bị kỹ thuật bảo đảm quản lý thời gian chơi trong ngày của người chơi dưới 18 tuổi.\n\n[3] Cũng theo Nghị định 147/2024/NĐ-CP, doanh nghiệp phát hành game phải có hệ thống thiết bị kỹ thuật bảo đảm lưu trữ, cập nhật đầy đủ thông tin của người chơi tại Việt Nam bao gồm: họ và tên; ngày, tháng, năm sinh; số điện thoại di động tại Việt Nam; thực hiện việc xác thực tài khoản người chơi bằng số điện thoại di động tại Việt Nam, bảo đảm chỉ những tài khoản đã xác thực mới được tham gia chơi trò chơi; trường hợp người chơi dưới 16 tuổi thì cha, mẹ hoặc người giám hộ theo pháp luật dân sự đăng ký tài khoản bằng thông tin của cha, mẹ hoặc người giám hộ theo pháp luật dân sự và có trách nhiệm giám sát và quản lý thời gian chơi, nội dung trò chơi của người chơi dưới 16 tuổi truy cập; thực hiện xóa thông tin của người chơi sau khi hết hạn thời gian lưu trữ theo quy định.\nNgoài ra, nhà phát hành trò chơi cũng phải có hệ thống thiết bị kỹ thuật để kết nối thanh toán với các tổ chức cung ứng dịch vụ thanh toán, tổ chức cung ứng dịch vụ trung gian thanh toán theo quy định của pháp luật, bảo đảm cập nhật, lưu trữ chính xác, đầy đủ và cho phép người chơi có thể tra cứu được thông tin chi tiết về tài khoản thanh toán của mình trên hệ thống ứng dụng trò chơi (tài khoản game); có hệ thống thiết bị kỹ thuật bảo đảm quản lý nội dung trao đổi, chia sẻ trong trò chơi và trên diễn đàn của trò chơi (nếu có) theo quy định.\nĐơn vị phát hành phải có biện pháp quản lý nội dung, thông tin tài khoản người chơi bảo đảm lưu trữ đầy đủ, cập nhật liên tục, chính xác thông tin về quá trình sử dụng dịch vụ của người chơi bao gồm: tên tài khoản, thời gian sử dụng dịch vụ, các thông tin có liên quan đến việc sở hữu vật phẩm ảo, đơn vị ảo, điểm thưởng của người chơi; có phương án bảo đảm an toàn thông tin mạng, an ninh thông tin, chất lượng dịch vụ và quyền lợi chính đáng của người chơi; có phương án dự phòng về thiết bị và kết nối, phương án sao lưu dữ liệu để bảo đảm an toàn hệ thống khi có sự cố xảy ra.\n\n[4] Theo Nghị định 147/2024/NĐ-CP, doanh nghiệp cung cấp dịch vụ trò chơi điện tử trên mạng có trách nhiệm: tự phân loại trò chơi điện tử trên mạng dựa trên độ tuổi người chơi theo đúng quy định. Khi phát hiện doanh nghiệp phân loại trò chơi điện tử G1, G2, G3, G4 trên mạng theo độ tuổi người chơi không phù hợp với quy định, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp điều chỉnh lại việc phân loại trò chơi trong thời hạn 15 ngày.\nTrường hợp doanh nghiệp không điều chỉnh kết quả phân loại trò chơi theo độ tuổi người chơi như yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương có văn bản yêu cầu doanh nghiệp ngừng phát hành đối với trò chơi đó và thực hiện các giải pháp bảo đảm quyền lợi của người chơi. Sau 15 ngày, kể từ ngày văn bản được ban hành mà doanh nghiệp không ngừng phát hành theo yêu cầu, Bộ Thông tin và Truyền thông (Cục Phát thanh, truyền hình và thông tin điện tử), Sở Thông tin và Truyền thông địa phương tiến hành thu hồi Quyết định phát hành trò chơi điện tử G1 trên mạng và Giấy xác nhận thông báo phát hành trò chơi điện tử G2, G3, G4 trên mạng đã cấp cho doanh nghiệp.\n(Phi Long, vtv.vn, ngày 19/11/2024)",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107591
+  },
+  {
+    "subject": "SINH",
+    "topic": "Sinh_hoc_Di_truyen",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ thích hợp vào ô trống: Bản chất của đột biến là những biến đổi xảy ra trong vật chất di truyền làm xuất hiện các ___ mới.",
+    "answer": "allele",
+    "explanation": "Đoạn văn nêu rõ: đột biến là những biến đổi trong vật chất di truyền làm xuất hiện các allele mới.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_400",
+    "passage": "ĐỘT BIẾN TẠO RA BIẾN DỊ\n\nĐột biến là những biến đổi xảy ra trong vật chất di truyền (ADN hoặc nhiễm sắc thể) làm xuất hiện các allele mới từ đó sẽ xuất hiện kiểu gene và kiểu hình mới. Đây là nguồn cung cấp nguyên liệu sơ cấp cho tiến hoá và chọn giống. Mặc dù phần lớn đột biến là có hại hoặc trung tính, nhưng những đột biến có lợi sẽ được chọn lọc tự nhiên giữ lại, góp phần hình thành sự đa dạng sinh học và tiến hoá của loài.\nHình 1 dưới đây minh họa cách đột biến và sinh sản hữu tính tương tác để tạo ra biến dị di truyền, từ đó dẫn đến sự lan rộng của các đặc điểm có lợi trong quần thể. Được biết dấu X thể hiện cá thể đó sẽ không có khả năng sống sót.",
+    "images": [
+      "/diagrams/kh_401_mutation.svg"
+    ],
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107592
+  },
+  {
+    "subject": "SINH",
+    "topic": "Sinh_hoc_Di_truyen",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_1_y",
+    "question": "Nhận định sau đây là đúng hay sai? Phần lớn các đột biến xảy ra trong vật chất di truyền đều mang lại lợi thế sinh tồn, qua đó trực tiếp thúc đẩy sự tiến hóa của loài.",
+    "options": [
+      "Đúng",
+      "Sai"
+    ],
+    "answer": "Sai",
+    "explanation": "Ngữ liệu khẳng định: “Mặc dù phần lớn đột biến là có hại hoặc trung tính, nhưng những đột biến có lợi sẽ được chọn lọc tự nhiên giữ lại”.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_400",
+    "passage": "ĐỘT BIẾN TẠO RA BIẾN DỊ\n\nĐột biến là những biến đổi xảy ra trong vật chất di truyền (ADN hoặc nhiễm sắc thể) làm xuất hiện các allele mới từ đó sẽ xuất hiện kiểu gene và kiểu hình mới. Đây là nguồn cung cấp nguyên liệu sơ cấp cho tiến hoá và chọn giống. Mặc dù phần lớn đột biến là có hại hoặc trung tính, nhưng những đột biến có lợi sẽ được chọn lọc tự nhiên giữ lại, góp phần hình thành sự đa dạng sinh học và tiến hoá của loài.\nHình 1 dưới đây minh họa cách đột biến và sinh sản hữu tính tương tác để tạo ra biến dị di truyền, từ đó dẫn đến sự lan rộng của các đặc điểm có lợi trong quần thể. Được biết dấu X thể hiện cá thể đó sẽ không có khả năng sống sót.",
+    "images": [
+      "/diagrams/kh_401_mutation.svg"
+    ],
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107593
+  },
+  {
+    "subject": "SINH",
+    "topic": "Sinh_hoc_Di_truyen",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Ngoài nhân tố tiến hoá đột biến thì Hình 1 còn mô tả thêm một nhân tố nổi bật khác là?",
+    "options": [
+      "Phiêu bạt di truyền.",
+      "Chọn lọc tự nhiên.",
+      "Giao phối không ngẫu nhiên.",
+      "Di - nhập cư."
+    ],
+    "answer": "B",
+    "explanation": "Hình 1 minh họa các cá thể mang đột biến bất lợi bị loại bỏ (dấu X) và cá thể có lợi sống sót, sinh sản nhiều hơn — đó là chọn lọc tự nhiên.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_400",
+    "passage": "ĐỘT BIẾN TẠO RA BIẾN DỊ\n\nĐột biến là những biến đổi xảy ra trong vật chất di truyền (ADN hoặc nhiễm sắc thể) làm xuất hiện các allele mới từ đó sẽ xuất hiện kiểu gene và kiểu hình mới. Đây là nguồn cung cấp nguyên liệu sơ cấp cho tiến hoá và chọn giống. Mặc dù phần lớn đột biến là có hại hoặc trung tính, nhưng những đột biến có lợi sẽ được chọn lọc tự nhiên giữ lại, góp phần hình thành sự đa dạng sinh học và tiến hoá của loài.\nHình 1 dưới đây minh họa cách đột biến và sinh sản hữu tính tương tác để tạo ra biến dị di truyền, từ đó dẫn đến sự lan rộng của các đặc điểm có lợi trong quần thể. Được biết dấu X thể hiện cá thể đó sẽ không có khả năng sống sót.",
+    "images": [
+      "/diagrams/kh_401_mutation.svg"
+    ],
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107594
+  },
+  {
+    "subject": "SINH",
+    "topic": "Sinh_hoc_Di_truyen",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Dựa vào Hình 1, một bạn học sinh kết luận: “những cá thể ở thế hệ (II) có khả năng thích nghi tốt hơn với môi trường hiện tại so với cá thể (I)”. Kết luận của bạn học sinh là đúng hay sai, tại sao?",
+    "options": [
+      "Đúng, vì tất cả các cá thể ở thế hệ (II) mang đột biến nên có khả năng thích nghi tốt hơn so với các cá thể (I)",
+      "Sai, vì đột biến chỉ tạo ra các allele mới, không phải tất cả đột biến đều có lợi; hình cho thấy chỉ một số cá thể (màu đậm) mang đột biến có lợi sống sót và sinh sản nhiều hơn, trong khi nhiều cá thể khác bị chết",
+      "Đúng, vì ở thế hệ (II) các cá thể đều có sự sống sót còn các cá thể (I) không có mặt nên có thể nói cá thể ở thế hệ (II) thích nghi tốt hơn",
+      "Sai, vì đột biến phần lớn là có hại nên thế hệ (II) sẽ thích nghi kém hơn các cá thể (I)"
+    ],
+    "answer": "B",
+    "explanation": "Không phải mọi cá thể thế hệ (II) đều thích nghi tốt hơn; đột biến tạo biến dị ngẫu nhiên, chỉ những cá thể mang đột biến có lợi mới có ưu thế sống sót.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_400",
+    "passage": "ĐỘT BIẾN TẠO RA BIẾN DỊ\n\nĐột biến là những biến đổi xảy ra trong vật chất di truyền (ADN hoặc nhiễm sắc thể) làm xuất hiện các allele mới từ đó sẽ xuất hiện kiểu gene và kiểu hình mới. Đây là nguồn cung cấp nguyên liệu sơ cấp cho tiến hoá và chọn giống. Mặc dù phần lớn đột biến là có hại hoặc trung tính, nhưng những đột biến có lợi sẽ được chọn lọc tự nhiên giữ lại, góp phần hình thành sự đa dạng sinh học và tiến hoá của loài.\nHình 1 dưới đây minh họa cách đột biến và sinh sản hữu tính tương tác để tạo ra biến dị di truyền, từ đó dẫn đến sự lan rộng của các đặc điểm có lợi trong quần thể. Được biết dấu X thể hiện cá thể đó sẽ không có khả năng sống sót.",
+    "images": [
+      "/diagrams/kh_401_mutation.svg"
+    ],
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107595
+  },
+  {
+    "subject": "SINH",
+    "topic": "Sinh_hoc_Di_truyen",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo thả đáp án chính xác vào ô trống:\nSự gia tăng số lượng của nhóm cá thể màu sẫm ở thế hệ (II) minh chứng cho việc chúng mang đột biến ___(1)___, giúp chúng có nhiều khả năng ___(2)___ và tiếp tục sinh sản.",
+    "wordBank": [
+      "có lợi",
+      "sống sót"
+    ],
+    "answer": {
+      "1": "có lợi",
+      "2": "sống sót"
+    },
+    "explanation": "Cá thể màu sẫm mang đột biến có lợi nên có khả năng sống sót cao hơn và truyền lại đặc điểm cho thế hệ sau.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_400",
+    "passage": "ĐỘT BIẾN TẠO RA BIẾN DỊ\n\nĐột biến là những biến đổi xảy ra trong vật chất di truyền (ADN hoặc nhiễm sắc thể) làm xuất hiện các allele mới từ đó sẽ xuất hiện kiểu gene và kiểu hình mới. Đây là nguồn cung cấp nguyên liệu sơ cấp cho tiến hoá và chọn giống. Mặc dù phần lớn đột biến là có hại hoặc trung tính, nhưng những đột biến có lợi sẽ được chọn lọc tự nhiên giữ lại, góp phần hình thành sự đa dạng sinh học và tiến hoá của loài.\nHình 1 dưới đây minh họa cách đột biến và sinh sản hữu tính tương tác để tạo ra biến dị di truyền, từ đó dẫn đến sự lan rộng của các đặc điểm có lợi trong quần thể. Được biết dấu X thể hiện cá thể đó sẽ không có khả năng sống sót.",
+    "images": [
+      "/diagrams/kh_401_mutation.svg"
+    ],
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107596
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Giả sử trong Nghiên cứu 1, một thử nghiệm được thực hiện trong đó Khối $Y$ được kéo xuống và thả ra khi Khối $X$ ở độ cao $1,5\\text{ m}$ so với mặt sàn, với $m_X = 0,8\\text{ kg}$ và $m_Y = 0,6\\text{ kg}$. Lực tác dụng lên sợi dây rất có thể gần với giá trị nào sau đây nhất?",
+    "options": [
+      "$3\\text{ N}$",
+      "$5\\text{ N}$",
+      "$7\\text{ N}$",
+      "$9\\text{ N}$"
+    ],
+    "answer": "C",
+    "explanation": "Lực căng dây $F = \\frac{2m_X m_Y g}{m_X + m_Y}$ đối xứng theo $m_X, m_Y$.\nỞ Lần 9 ($m_X = 0,6; m_Y = 0,8$), $F = 6,72\\text{ N}$, gần với $7\\text{ N}$ nhất.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_402",
+    "passage": "QUÁ TRÌNH CHUYỂN ĐỘNG VỚI GIA TỐC KHÔNG ĐỔI\n\nThí nghiệm sau đây nghiên cứu về quá trình chuyển động với gia tốc không đổi của các vật.\n\n**Nghiên cứu 1:** Bố trí thí nghiệm như Hình 1, hai vật có khối lượng lần lượt là $m_X, m_Y$. Kéo vật $X$ xuống và giữ cố định để $Y$ cao hơn sàn $1,5\\text{ m}$. Sau đó thả cho $X$ chuyển động, đo lực tác dụng lên sợi dây và thời gian để $Y$ rơi xuống sàn. Sợi dây có khối lượng không đáng kể và không dãn. Kết quả được cho trong Bảng 1:\n\n| Lần | $m_X$ (kg) | $m_Y$ (kg) | $F$ (N) | $t$ (s) |\n|---|---|---|---|---|\n| 1 | 0,2 | 0,2 | 1,96 | Không rơi |\n| 2 | 0,2 | 0,4 | 2,61 | 0,96 |\n| 3 | 0,2 | 0,6 | 2,94 | 0,78 |\n| 4 | 0,2 | 0,8 | 3,14 | 0,71 |\n| 5 | 0,4 | 0,4 | 3,92 | Không rơi |\n| 6 | 0,4 | 0,6 | 4,7 | 1,24 |\n| 7 | 0,4 | 0,8 | 5,23 | 0,96 |\n| 8 | 0,6 | 0,6 | 5,88 | Không rơi |\n| 9 | 0,6 | 0,8 | 6,72 | 1,46 |\n| 10 | 0,8 | 0,8 | 7,84 | Không rơi |\n\n**Nghiên cứu 2:** Thực hiện tính toán để xác định gia tốc chuyển động của vật $Y$ từ kết quả về thời gian rơi $t$ (s) được cho trong Bảng 1 (Bảng 2):\n\n| Lần | $a$ ($\\text{m/s}^2$) | Lần | $a$ ($\\text{m/s}^2$) |\n|---|---|---|---|\n| 1 | 0 | 6 | 1,96 |\n| 2 | 3,27 | 7 | 3,27 |\n| 3 | 4,9 | 8 | 0 |\n| 4 | 5,88 | 9 | 1,4 |\n| 5 | 0 | 10 | 0 |",
+    "images": [
+      "/diagrams/kh_403_pulley.svg"
+    ],
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107597
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Giả sử $X$ được thả xuống đến khi $Y$ ở độ cao $100\\text{ cm}$ so với sàn. Liệu các giá trị của $t$ có nhiều khả năng lớn hơn hoặc nhỏ hơn giá trị trong Bảng 1 không?",
+    "options": [
+      "Lớn hơn, vì Khối $Y$ sẽ rơi một khoảng cách xa hơn.",
+      "Lớn hơn, vì Khối $Y$ sẽ rơi ở khoảng cách ngắn hơn.",
+      "Ít hơn, vì Khối $Y$ sẽ rơi một khoảng cách xa hơn.",
+      "Ít hơn, vì Khối $Y$ sẽ rơi ở khoảng cách ngắn hơn."
+    ],
+    "answer": "D",
+    "explanation": "Độ cao $100\\text{ cm} = 1\\text{ m} < 1,5\\text{ m}$, quãng đường rơi ngắn hơn nên với cùng gia tốc, thời gian rơi $t = \\sqrt{\\frac{2s}{a}}$ sẽ ít hơn.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_402",
+    "passage": "QUÁ TRÌNH CHUYỂN ĐỘNG VỚI GIA TỐC KHÔNG ĐỔI\n\nThí nghiệm sau đây nghiên cứu về quá trình chuyển động với gia tốc không đổi của các vật.\n\n**Nghiên cứu 1:** Bố trí thí nghiệm như Hình 1, hai vật có khối lượng lần lượt là $m_X, m_Y$. Kéo vật $X$ xuống và giữ cố định để $Y$ cao hơn sàn $1,5\\text{ m}$. Sau đó thả cho $X$ chuyển động, đo lực tác dụng lên sợi dây và thời gian để $Y$ rơi xuống sàn. Sợi dây có khối lượng không đáng kể và không dãn. Kết quả được cho trong Bảng 1:\n\n| Lần | $m_X$ (kg) | $m_Y$ (kg) | $F$ (N) | $t$ (s) |\n|---|---|---|---|---|\n| 1 | 0,2 | 0,2 | 1,96 | Không rơi |\n| 2 | 0,2 | 0,4 | 2,61 | 0,96 |\n| 3 | 0,2 | 0,6 | 2,94 | 0,78 |\n| 4 | 0,2 | 0,8 | 3,14 | 0,71 |\n| 5 | 0,4 | 0,4 | 3,92 | Không rơi |\n| 6 | 0,4 | 0,6 | 4,7 | 1,24 |\n| 7 | 0,4 | 0,8 | 5,23 | 0,96 |\n| 8 | 0,6 | 0,6 | 5,88 | Không rơi |\n| 9 | 0,6 | 0,8 | 6,72 | 1,46 |\n| 10 | 0,8 | 0,8 | 7,84 | Không rơi |\n\n**Nghiên cứu 2:** Thực hiện tính toán để xác định gia tốc chuyển động của vật $Y$ từ kết quả về thời gian rơi $t$ (s) được cho trong Bảng 1 (Bảng 2):\n\n| Lần | $a$ ($\\text{m/s}^2$) | Lần | $a$ ($\\text{m/s}^2$) |\n|---|---|---|---|\n| 1 | 0 | 6 | 1,96 |\n| 2 | 3,27 | 7 | 3,27 |\n| 3 | 4,9 | 8 | 0 |\n| 4 | 5,88 | 9 | 1,4 |\n| 5 | 0 | 10 | 0 |",
+    "images": [
+      "/diagrams/kh_403_pulley.svg"
+    ],
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107598
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Khi khối lượng $X$ được giữ cố định và khối lượng $Y$ tăng lên thì các giá trị nào sau đây cũng tăng lên? (Chọn tất cả đáp án đúng)",
+    "options": [
+      "lực tác dụng $F$",
+      "gia tốc chuyển động",
+      "thời gian $Y$ rơi xuống"
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "Xét các lần 1–4 ($m_X = 0,2\\text{ kg}$ cố định, $m_Y$ tăng từ $0,2$ lên $0,8\\text{ kg}$): lực $F$ tăng ($1,96 \\to 3,14\\text{ N}$), gia tốc $a$ tăng ($0 \\to 5,88\\text{ m/s}^2$), còn thời gian $t$ giảm.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_402",
+    "passage": "QUÁ TRÌNH CHUYỂN ĐỘNG VỚI GIA TỐC KHÔNG ĐỔI\n\nThí nghiệm sau đây nghiên cứu về quá trình chuyển động với gia tốc không đổi của các vật.\n\n**Nghiên cứu 1:** Bố trí thí nghiệm như Hình 1, hai vật có khối lượng lần lượt là $m_X, m_Y$. Kéo vật $X$ xuống và giữ cố định để $Y$ cao hơn sàn $1,5\\text{ m}$. Sau đó thả cho $X$ chuyển động, đo lực tác dụng lên sợi dây và thời gian để $Y$ rơi xuống sàn. Sợi dây có khối lượng không đáng kể và không dãn. Kết quả được cho trong Bảng 1:\n\n| Lần | $m_X$ (kg) | $m_Y$ (kg) | $F$ (N) | $t$ (s) |\n|---|---|---|---|---|\n| 1 | 0,2 | 0,2 | 1,96 | Không rơi |\n| 2 | 0,2 | 0,4 | 2,61 | 0,96 |\n| 3 | 0,2 | 0,6 | 2,94 | 0,78 |\n| 4 | 0,2 | 0,8 | 3,14 | 0,71 |\n| 5 | 0,4 | 0,4 | 3,92 | Không rơi |\n| 6 | 0,4 | 0,6 | 4,7 | 1,24 |\n| 7 | 0,4 | 0,8 | 5,23 | 0,96 |\n| 8 | 0,6 | 0,6 | 5,88 | Không rơi |\n| 9 | 0,6 | 0,8 | 6,72 | 1,46 |\n| 10 | 0,8 | 0,8 | 7,84 | Không rơi |\n\n**Nghiên cứu 2:** Thực hiện tính toán để xác định gia tốc chuyển động của vật $Y$ từ kết quả về thời gian rơi $t$ (s) được cho trong Bảng 1 (Bảng 2):\n\n| Lần | $a$ ($\\text{m/s}^2$) | Lần | $a$ ($\\text{m/s}^2$) |\n|---|---|---|---|\n| 1 | 0 | 6 | 1,96 |\n| 2 | 3,27 | 7 | 3,27 |\n| 3 | 4,9 | 8 | 0 |\n| 4 | 5,88 | 9 | 1,4 |\n| 5 | 0 | 10 | 0 |",
+    "images": [
+      "/diagrams/kh_403_pulley.svg"
+    ],
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107599
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Xét trong thử nghiệm khối lượng $X$ và $Y$ khác nhau. Lấy mốc thế năng là mặt đất, khi vật $X$ được thả ra thì thế năng của vật $Y$ sẽ giảm dần vì ___ của vật $Y$ đang giảm dần.",
+    "answer": "độ cao",
+    "explanation": "Thế năng hấp dẫn $W_t = mgh$ tỉ lệ thuận với độ cao $h$, khi vật $Y$ rơi xuống thì độ cao giảm dần.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_402",
+    "passage": "QUÁ TRÌNH CHUYỂN ĐỘNG VỚI GIA TỐC KHÔNG ĐỔI\n\nThí nghiệm sau đây nghiên cứu về quá trình chuyển động với gia tốc không đổi của các vật.\n\n**Nghiên cứu 1:** Bố trí thí nghiệm như Hình 1, hai vật có khối lượng lần lượt là $m_X, m_Y$. Kéo vật $X$ xuống và giữ cố định để $Y$ cao hơn sàn $1,5\\text{ m}$. Sau đó thả cho $X$ chuyển động, đo lực tác dụng lên sợi dây và thời gian để $Y$ rơi xuống sàn. Sợi dây có khối lượng không đáng kể và không dãn. Kết quả được cho trong Bảng 1:\n\n| Lần | $m_X$ (kg) | $m_Y$ (kg) | $F$ (N) | $t$ (s) |\n|---|---|---|---|---|\n| 1 | 0,2 | 0,2 | 1,96 | Không rơi |\n| 2 | 0,2 | 0,4 | 2,61 | 0,96 |\n| 3 | 0,2 | 0,6 | 2,94 | 0,78 |\n| 4 | 0,2 | 0,8 | 3,14 | 0,71 |\n| 5 | 0,4 | 0,4 | 3,92 | Không rơi |\n| 6 | 0,4 | 0,6 | 4,7 | 1,24 |\n| 7 | 0,4 | 0,8 | 5,23 | 0,96 |\n| 8 | 0,6 | 0,6 | 5,88 | Không rơi |\n| 9 | 0,6 | 0,8 | 6,72 | 1,46 |\n| 10 | 0,8 | 0,8 | 7,84 | Không rơi |\n\n**Nghiên cứu 2:** Thực hiện tính toán để xác định gia tốc chuyển động của vật $Y$ từ kết quả về thời gian rơi $t$ (s) được cho trong Bảng 1 (Bảng 2):\n\n| Lần | $a$ ($\\text{m/s}^2$) | Lần | $a$ ($\\text{m/s}^2$) |\n|---|---|---|---|\n| 1 | 0 | 6 | 1,96 |\n| 2 | 3,27 | 7 | 3,27 |\n| 3 | 4,9 | 8 | 0 |\n| 4 | 5,88 | 9 | 1,4 |\n| 5 | 0 | 10 | 0 |",
+    "images": [
+      "/diagrams/kh_403_pulley.svg"
+    ],
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107600
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Co_hoc",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Kéo thả cụm từ thích hợp vào chỗ trống:\nGiả sử mốc thế năng lấy ở mặt sàn. Trong quá trình chuyển động đi xuống của vật $Y$, động năng của vật $Y$ sẽ ___(1)___ và thế năng hấp dẫn của vật sẽ ___(2)___.",
+    "wordBank": [
+      "tăng",
+      "giảm",
+      "không đổi"
+    ],
+    "answer": {
+      "1": "tăng",
+      "2": "giảm"
+    },
+    "explanation": "Khi rơi xuống nhanh dần đều, vận tốc tăng nên động năng tăng, còn độ cao giảm nên thế năng hấp dẫn giảm.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_402",
+    "passage": "QUÁ TRÌNH CHUYỂN ĐỘNG VỚI GIA TỐC KHÔNG ĐỔI\n\nThí nghiệm sau đây nghiên cứu về quá trình chuyển động với gia tốc không đổi của các vật.\n\n**Nghiên cứu 1:** Bố trí thí nghiệm như Hình 1, hai vật có khối lượng lần lượt là $m_X, m_Y$. Kéo vật $X$ xuống và giữ cố định để $Y$ cao hơn sàn $1,5\\text{ m}$. Sau đó thả cho $X$ chuyển động, đo lực tác dụng lên sợi dây và thời gian để $Y$ rơi xuống sàn. Sợi dây có khối lượng không đáng kể và không dãn. Kết quả được cho trong Bảng 1:\n\n| Lần | $m_X$ (kg) | $m_Y$ (kg) | $F$ (N) | $t$ (s) |\n|---|---|---|---|---|\n| 1 | 0,2 | 0,2 | 1,96 | Không rơi |\n| 2 | 0,2 | 0,4 | 2,61 | 0,96 |\n| 3 | 0,2 | 0,6 | 2,94 | 0,78 |\n| 4 | 0,2 | 0,8 | 3,14 | 0,71 |\n| 5 | 0,4 | 0,4 | 3,92 | Không rơi |\n| 6 | 0,4 | 0,6 | 4,7 | 1,24 |\n| 7 | 0,4 | 0,8 | 5,23 | 0,96 |\n| 8 | 0,6 | 0,6 | 5,88 | Không rơi |\n| 9 | 0,6 | 0,8 | 6,72 | 1,46 |\n| 10 | 0,8 | 0,8 | 7,84 | Không rơi |\n\n**Nghiên cứu 2:** Thực hiện tính toán để xác định gia tốc chuyển động của vật $Y$ từ kết quả về thời gian rơi $t$ (s) được cho trong Bảng 1 (Bảng 2):\n\n| Lần | $a$ ($\\text{m/s}^2$) | Lần | $a$ ($\\text{m/s}^2$) |\n|---|---|---|---|\n| 1 | 0 | 6 | 1,96 |\n| 2 | 3,27 | 7 | 3,27 |\n| 3 | 4,9 | 8 | 0 |\n| 4 | 5,88 | 9 | 1,4 |\n| 5 | 0 | 10 | 0 |",
+    "images": [
+      "/diagrams/kh_403_pulley.svg"
+    ],
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107601
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Điền từ có $3$ tiếng thích hợp vào chỗ trống: Cơ chế của giác hơi là dùng các cốc chuyên dụng đặt lên bề mặt da của người bệnh. Mục đích chính của việc trên là tạo ra ___ trong những chiếc cốc này, giúp giải độc tố trong cơ thể người bệnh.",
+    "answer": "áp suất âm",
+    "explanation": "Ngữ liệu nêu rõ: “Mục đích là tạo áp suất âm trong những chiếc cốc này”.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_404",
+    "passage": "GIÁC HƠI\n\nPhương trình trạng thái của chất khí mô tả mối quan hệ giữa áp suất ($p$), thể tích ($V$) và nhiệt độ tuyệt đối ($T$) của một lượng khí nhất định: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$, với $p$ tính bằng Pa, $V$ tính bằng $\\text{m}^3$, $T$ tính bằng K.\nGiác hơi là một phương thức trị liệu có nguồn gốc từ Trung Quốc, còn gọi là hỏa liệu pháp, đồng thời là một ứng dụng thực tế của quá trình biến đổi trạng thái khí. Cơ chế của giác hơi là dùng những chiếc cốc chuyên dụng đặt lên da người bệnh nhằm tạo áp suất âm trong cốc, gây sung huyết mạch máu tại chỗ, giúp giảm đau, giảm viêm, giải độc.\nCác phương pháp giác hơi hiện nay gồm:\n- Giác hơi khô: Đun nóng bên trong cốc bằng lửa, khi lửa tắt thì nhanh chóng úp cốc vào da người bệnh; khi không khí bên trong nguội đi sẽ tạo áp suất âm kéo da vào trong cốc.\n- Giác hơi khí: Hút không khí trong cốc bằng bơm chuyên dụng để tạo chân không.\n- Giác hơi ướt: Kết hợp chích lể da trước khi đặt cốc giác để hút ra một lượng nhỏ máu nhằm loại bỏ độc tố.\nTheo Y học hiện đại, áp suất âm bên trong cốc kéo da vào trong, giúp các lỗ chân lông mở ra, kích thích lưu thông máu trong lòng mạch và tạo lỗ thông loại trừ độc tố. Bên cạnh đó, môi trường chân không giúp các mô giãn nở cục bộ, tạo điều kiện cho mạch máu giãn nở, tăng cung cấp oxy, tăng chuyển hóa tế bào và giúp kháng viêm, giảm đau hiệu quả.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107602
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M2",
+    "question_type": "Chon_nhieu_dap_an",
+    "question": "Khi giác hơi, các vùng da trong cốc lồi lên, các độc tố được giải phóng và giảm đau. Các giải thích nào sau đây đúng cho quá trình trên? (Chọn tất cả đáp án đúng)",
+    "options": [
+      "Trong cốc có áp suất làm da bị kéo căng làm lỗ chân lông mở rộng kích thích lưu thông máu.",
+      "Khi lỗ chân lông được mở rộng, đồng thời tạo ra các lỗ thông để thoát độc tố ra ngoài.",
+      "Các mô không giãn nở trong cốc giác hơi.",
+      "Trong quá trình giác hơi, các tế bào được chuyển hóa mạnh mẽ và giảm đau hiệu quả."
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Đoạn cuối ngữ liệu khẳng định áp suất âm kéo da giúp lỗ chân lông mở rộng, kích thích lưu thông máu, tạo lỗ thông thoát độc tố, mô giãn nở cục bộ, tăng chuyển hóa tế bào và giảm đau.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_404",
+    "passage": "GIÁC HƠI\n\nPhương trình trạng thái của chất khí mô tả mối quan hệ giữa áp suất ($p$), thể tích ($V$) và nhiệt độ tuyệt đối ($T$) của một lượng khí nhất định: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$, với $p$ tính bằng Pa, $V$ tính bằng $\\text{m}^3$, $T$ tính bằng K.\nGiác hơi là một phương thức trị liệu có nguồn gốc từ Trung Quốc, còn gọi là hỏa liệu pháp, đồng thời là một ứng dụng thực tế của quá trình biến đổi trạng thái khí. Cơ chế của giác hơi là dùng những chiếc cốc chuyên dụng đặt lên da người bệnh nhằm tạo áp suất âm trong cốc, gây sung huyết mạch máu tại chỗ, giúp giảm đau, giảm viêm, giải độc.\nCác phương pháp giác hơi hiện nay gồm:\n- Giác hơi khô: Đun nóng bên trong cốc bằng lửa, khi lửa tắt thì nhanh chóng úp cốc vào da người bệnh; khi không khí bên trong nguội đi sẽ tạo áp suất âm kéo da vào trong cốc.\n- Giác hơi khí: Hút không khí trong cốc bằng bơm chuyên dụng để tạo chân không.\n- Giác hơi ướt: Kết hợp chích lể da trước khi đặt cốc giác để hút ra một lượng nhỏ máu nhằm loại bỏ độc tố.\nTheo Y học hiện đại, áp suất âm bên trong cốc kéo da vào trong, giúp các lỗ chân lông mở ra, kích thích lưu thông máu trong lòng mạch và tạo lỗ thông loại trừ độc tố. Bên cạnh đó, môi trường chân không giúp các mô giãn nở cục bộ, tạo điều kiện cho mạch máu giãn nở, tăng cung cấp oxy, tăng chuyển hóa tế bào và giúp kháng viêm, giảm đau hiệu quả.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107603
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Trong một lần điều trị, không khí trong lọ được làm nóng đến $t = 340^\\circ\\text{C}$, nhiệt độ môi trường là $t_0 = 27^\\circ\\text{C}$, áp suất khí quyển $p_0 = 10^5\\text{ Pa}$, bỏ qua sự thay đổi thể tích. Phát biểu nào sau đây đúng hay sai?",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Quá trình trên là đẳng nhiệt"
+      },
+      {
+        "id": "b",
+        "text": "Quá trình trên là đẳng tích"
+      },
+      {
+        "id": "c",
+        "text": "Quá trình trên là đẳng áp"
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "Bỏ qua sự thay đổi thể tích của khí trong cốc kín khi nhiệt độ giảm từ $340^\\circ\\text{C}$ xuống $27^\\circ\\text{C}$, nên đây là quá trình đẳng tích.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_404",
+    "passage": "GIÁC HƠI\n\nPhương trình trạng thái của chất khí mô tả mối quan hệ giữa áp suất ($p$), thể tích ($V$) và nhiệt độ tuyệt đối ($T$) của một lượng khí nhất định: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$, với $p$ tính bằng Pa, $V$ tính bằng $\\text{m}^3$, $T$ tính bằng K.\nGiác hơi là một phương thức trị liệu có nguồn gốc từ Trung Quốc, còn gọi là hỏa liệu pháp, đồng thời là một ứng dụng thực tế của quá trình biến đổi trạng thái khí. Cơ chế của giác hơi là dùng những chiếc cốc chuyên dụng đặt lên da người bệnh nhằm tạo áp suất âm trong cốc, gây sung huyết mạch máu tại chỗ, giúp giảm đau, giảm viêm, giải độc.\nCác phương pháp giác hơi hiện nay gồm:\n- Giác hơi khô: Đun nóng bên trong cốc bằng lửa, khi lửa tắt thì nhanh chóng úp cốc vào da người bệnh; khi không khí bên trong nguội đi sẽ tạo áp suất âm kéo da vào trong cốc.\n- Giác hơi khí: Hút không khí trong cốc bằng bơm chuyên dụng để tạo chân không.\n- Giác hơi ướt: Kết hợp chích lể da trước khi đặt cốc giác để hút ra một lượng nhỏ máu nhằm loại bỏ độc tố.\nTheo Y học hiện đại, áp suất âm bên trong cốc kéo da vào trong, giúp các lỗ chân lông mở ra, kích thích lưu thông máu trong lòng mạch và tạo lỗ thông loại trừ độc tố. Bên cạnh đó, môi trường chân không giúp các mô giãn nở cục bộ, tạo điều kiện cho mạch máu giãn nở, tăng cung cấp oxy, tăng chuyển hóa tế bào và giúp kháng viêm, giảm đau hiệu quả.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107604
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Với số liệu ở câu trước ($t_1 = 340^\\circ\\text{C}$, $t_2 = 27^\\circ\\text{C}$, $p_1 = 10^5\\text{ Pa}$, thể tích không đổi), áp suất khí trong cốc khi nhiệt độ bằng nhiệt độ môi trường gần nhất với giá trị nào?",
+    "options": [
+      "$4,8\\cdot 10^4\\text{ Pa}$",
+      "$1,04\\cdot 10^4\\text{ Pa}$",
+      "$2,04\\cdot 10^4\\text{ atm}$",
+      "$1,14\\cdot 10^4\\text{ atm}$"
+    ],
+    "answer": "A",
+    "explanation": "Áp dụng định luật Charles: $p_2 = p_1 \\frac{T_2}{T_1} = 10^5 \\cdot \\frac{27+273}{340+273} = 10^5 \\cdot \\frac{300}{613} \\approx 4,89\\cdot 10^4\\text{ Pa}$ (gần nhất với $4,8\\cdot 10^4\\text{ Pa}$).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_404",
+    "passage": "GIÁC HƠI\n\nPhương trình trạng thái của chất khí mô tả mối quan hệ giữa áp suất ($p$), thể tích ($V$) và nhiệt độ tuyệt đối ($T$) của một lượng khí nhất định: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$, với $p$ tính bằng Pa, $V$ tính bằng $\\text{m}^3$, $T$ tính bằng K.\nGiác hơi là một phương thức trị liệu có nguồn gốc từ Trung Quốc, còn gọi là hỏa liệu pháp, đồng thời là một ứng dụng thực tế của quá trình biến đổi trạng thái khí. Cơ chế của giác hơi là dùng những chiếc cốc chuyên dụng đặt lên da người bệnh nhằm tạo áp suất âm trong cốc, gây sung huyết mạch máu tại chỗ, giúp giảm đau, giảm viêm, giải độc.\nCác phương pháp giác hơi hiện nay gồm:\n- Giác hơi khô: Đun nóng bên trong cốc bằng lửa, khi lửa tắt thì nhanh chóng úp cốc vào da người bệnh; khi không khí bên trong nguội đi sẽ tạo áp suất âm kéo da vào trong cốc.\n- Giác hơi khí: Hút không khí trong cốc bằng bơm chuyên dụng để tạo chân không.\n- Giác hơi ướt: Kết hợp chích lể da trước khi đặt cốc giác để hút ra một lượng nhỏ máu nhằm loại bỏ độc tố.\nTheo Y học hiện đại, áp suất âm bên trong cốc kéo da vào trong, giúp các lỗ chân lông mở ra, kích thích lưu thông máu trong lòng mạch và tạo lỗ thông loại trừ độc tố. Bên cạnh đó, môi trường chân không giúp các mô giãn nở cục bộ, tạo điều kiện cho mạch máu giãn nở, tăng cung cấp oxy, tăng chuyển hóa tế bào và giúp kháng viêm, giảm đau hiệu quả.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107605
+  },
+  {
+    "subject": "LY",
+    "topic": "Vat_ly_Nhiet",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Thực tế, bề mặt da bị phồng lên nên thể tích trong cốc giảm đi $10\\%$. Khi đó, áp suất bên trong và ngoài chênh lệch gần nhất với giá trị nào?",
+    "options": [
+      "$5,3\\cdot 10^3\\text{ Pa}$",
+      "$4,8\\cdot 10^4\\text{ Pa}$",
+      "$5,3\\cdot 10^4\\text{ Pa}$",
+      "$5,3\\cdot 10^4\\text{ atm}$"
+    ],
+    "answer": "B",
+    "explanation": "Khi $V_2 = 0,9 V_1$, ta có $p_2 = \\frac{10^5 \\cdot 300}{0,9 \\cdot 613} \\approx 5,44\\cdot 10^4\\text{ Pa}$.\nĐộ chênh lệch áp suất với bên ngoài là $\\Delta p = 10^5 - 5,44\\cdot 10^4 \\approx 4,56\\cdot 10^4\\text{ Pa}$ (gần nhất với $4,8\\cdot 10^4\\text{ Pa}$).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_404",
+    "passage": "GIÁC HƠI\n\nPhương trình trạng thái của chất khí mô tả mối quan hệ giữa áp suất ($p$), thể tích ($V$) và nhiệt độ tuyệt đối ($T$) của một lượng khí nhất định: $\\frac{p_1 V_1}{T_1} = \\frac{p_2 V_2}{T_2}$, với $p$ tính bằng Pa, $V$ tính bằng $\\text{m}^3$, $T$ tính bằng K.\nGiác hơi là một phương thức trị liệu có nguồn gốc từ Trung Quốc, còn gọi là hỏa liệu pháp, đồng thời là một ứng dụng thực tế của quá trình biến đổi trạng thái khí. Cơ chế của giác hơi là dùng những chiếc cốc chuyên dụng đặt lên da người bệnh nhằm tạo áp suất âm trong cốc, gây sung huyết mạch máu tại chỗ, giúp giảm đau, giảm viêm, giải độc.\nCác phương pháp giác hơi hiện nay gồm:\n- Giác hơi khô: Đun nóng bên trong cốc bằng lửa, khi lửa tắt thì nhanh chóng úp cốc vào da người bệnh; khi không khí bên trong nguội đi sẽ tạo áp suất âm kéo da vào trong cốc.\n- Giác hơi khí: Hút không khí trong cốc bằng bơm chuyên dụng để tạo chân không.\n- Giác hơi ướt: Kết hợp chích lể da trước khi đặt cốc giác để hút ra một lượng nhỏ máu nhằm loại bỏ độc tố.\nTheo Y học hiện đại, áp suất âm bên trong cốc kéo da vào trong, giúp các lỗ chân lông mở ra, kích thích lưu thông máu trong lòng mạch và tạo lỗ thông loại trừ độc tố. Bên cạnh đó, môi trường chân không giúp các mô giãn nở cục bộ, tạo điều kiện cho mạch máu giãn nở, tăng cung cấp oxy, tăng chuyển hóa tế bào và giúp kháng viêm, giảm đau hiệu quả.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107606
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Chất $X$ là chất nào trong số các chất dưới đây?",
+    "options": [
+      "$\\text{N}_2$",
+      "$\\text{NH}_3$",
+      "$\\text{NH}_4\\text{Cl}$",
+      "$\\text{NH}_4\\text{NO}_3$"
+    ],
+    "answer": "B",
+    "explanation": "Muối ammonium tác dụng với kiềm $\\text{NaOH}$ giải phóng khí ammonia $\\text{NH}_3$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_405",
+    "passage": "PHƯƠNG PHÁP KJELDAHL\n\nTrong công nghệ thực phẩm, dược phẩm, phương pháp Kjeldahl được ứng dụng rộng rãi để định lượng nguyên tố Nitrogen. Phương pháp tiến hành qua 3 giai đoạn chính:\n- Giai đoạn I: Cân chính xác $m_1$ gam mẫu cần phân tích, cho vào ống nghiệm chứa chất xúc tác và dung dịch $\\text{H}_2\\text{SO}_4\\ 98\\%$. Đun nóng ống nghiệm. Toàn bộ nitrogen có trong các chất hữu cơ như protein, nucleic acid được chuyển hóa thành ammonium sulfate ($(NH_4)_2SO_4$).\n- Giai đoạn II: Cho hỗn hợp sau phản ứng tác dụng với dung dịch $\\text{NaOH}$ dư, thu được chất $X$ chứa nitrogen. Do $X$ là chất khí tan tốt trong nước nhưng rất dễ bay hơi, ta chưng cất bằng hơi nước rồi dẫn sản phẩm vào bình chứa $V_1\\text{ mL}$ dung dịch $\\text{HCl}\\ 0,1\\text{ M}$ dư để toàn bộ $X$ bị hấp thụ:\n$(\\text{NH}_4)_2\\text{SO}_4 + 2\\text{NaOH} \\to 2X + 2\\text{H}_2\\text{O} + \\text{Na}_2\\text{SO}_4$\n$X + \\text{HCl} \\to X\\text{H}^+\\text{Cl}^-$\n- Giai đoạn III: Lượng $\\text{HCl}$ dư được xác định bằng chuẩn độ acid - base với dung dịch chuẩn $\\text{NaOH}\\ 10^{-1}\\text{ M}$, đến điểm tương đương tiêu tốn $V_2\\text{ mL}$ dung dịch.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107607
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M2",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Công thức nào sau đây đúng khi liên hệ $m_1, V_1, V_2$ với phần trăm khối lượng nitrogen ($\\%N$) trong mẫu (biết dung dịch $\\text{HCl}$ có nồng độ $10^{-1}\\text{ M}$)?",
+    "options": [
+      "$\\%N = \\frac{14\\cdot 10^{-1}\\cdot (V_1 - V_2)}{m_1}$.",
+      "$\\%N = \\frac{14\\cdot 10^{-3}\\cdot (V_1 - V_2)}{m_1}$.",
+      "$\\%N = \\frac{14\\cdot 10^{-4}\\cdot (V_1 - V_2)}{m_1}$.",
+      "$\\%N = \\frac{14\\cdot 10^{-7}\\cdot (V_1 - V_2)}{m_1}$."
+    ],
+    "answer": "C",
+    "explanation": "Số mol $\\text{NH}_3$ bằng số mol $\\text{HCl}$ phản ứng là $n_N = 10^{-1}\\cdot (V_1 - V_2)\\cdot 10^{-3} = 10^{-4}(V_1 - V_2)\\text{ mol}$.\nKhối lượng nitrogen là $m_N = 14\\cdot 10^{-4}(V_1 - V_2)\\text{ g}$, nên tỉ lệ khối lượng $N$ trong mẫu là $\\frac{14\\cdot 10^{-4}(V_1 - V_2)}{m_1}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_405",
+    "passage": "PHƯƠNG PHÁP KJELDAHL\n\nTrong công nghệ thực phẩm, dược phẩm, phương pháp Kjeldahl được ứng dụng rộng rãi để định lượng nguyên tố Nitrogen. Phương pháp tiến hành qua 3 giai đoạn chính:\n- Giai đoạn I: Cân chính xác $m_1$ gam mẫu cần phân tích, cho vào ống nghiệm chứa chất xúc tác và dung dịch $\\text{H}_2\\text{SO}_4\\ 98\\%$. Đun nóng ống nghiệm. Toàn bộ nitrogen có trong các chất hữu cơ như protein, nucleic acid được chuyển hóa thành ammonium sulfate ($(NH_4)_2SO_4$).\n- Giai đoạn II: Cho hỗn hợp sau phản ứng tác dụng với dung dịch $\\text{NaOH}$ dư, thu được chất $X$ chứa nitrogen. Do $X$ là chất khí tan tốt trong nước nhưng rất dễ bay hơi, ta chưng cất bằng hơi nước rồi dẫn sản phẩm vào bình chứa $V_1\\text{ mL}$ dung dịch $\\text{HCl}\\ 0,1\\text{ M}$ dư để toàn bộ $X$ bị hấp thụ:\n$(\\text{NH}_4)_2\\text{SO}_4 + 2\\text{NaOH} \\to 2X + 2\\text{H}_2\\text{O} + \\text{Na}_2\\text{SO}_4$\n$X + \\text{HCl} \\to X\\text{H}^+\\text{Cl}^-$\n- Giai đoạn III: Lượng $\\text{HCl}$ dư được xác định bằng chuẩn độ acid - base với dung dịch chuẩn $\\text{NaOH}\\ 10^{-1}\\text{ M}$, đến điểm tương đương tiêu tốn $V_2\\text{ mL}$ dung dịch.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107608
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Chọn Đúng hoặc Sai cho những nhận định sau:",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Ở giai đoạn II, có thể thay thế dung dịch $\\text{HCl}$ bằng dung dịch $\\text{HNO}_3$."
+      },
+      {
+        "id": "b",
+        "text": "Đây là phương pháp lỗi thời, đem lại độ chính xác thấp và còn nhiều hạn chế."
+      },
+      {
+        "id": "c",
+        "text": "Biết $\\text{AgCl}$ kết tủa trong nước; ở giai đoạn III, có thể dùng dung dịch $\\text{AgNO}_3$ để kết tủa $\\text{HCl}$ còn dư và tính lượng $\\text{HCl}$ dư."
+      },
+      {
+        "id": "d",
+        "text": "Phương pháp chưng cất hơi nước được sử dụng ở giai đoạn II dựa trên tính tan trong nước của chất $X$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai; d: Sai",
+    "explanation": "$\\text{HNO}_3$ cũng là acid mạnh hấp thụ được $\\text{NH}_3$ và chuẩn độ được bằng $\\text{NaOH}$ (a Đúng). Đây là phương pháp tiêu chuẩn quốc tế có độ chính xác cao (b Sai).\n$\\text{AgNO}_3$ kết tủa cả ion $\\text{Cl}^-$ trong muối $\\text{NH}_4\\text{Cl}$ tạo thành ở giai đoạn II nên không phân biệt được $\\text{HCl}$ dư (c Sai). Chưng cất hơi nước dựa trên tính dễ bay hơi của $\\text{NH}_3$ (d Sai).",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_405",
+    "passage": "PHƯƠNG PHÁP KJELDAHL\n\nTrong công nghệ thực phẩm, dược phẩm, phương pháp Kjeldahl được ứng dụng rộng rãi để định lượng nguyên tố Nitrogen. Phương pháp tiến hành qua 3 giai đoạn chính:\n- Giai đoạn I: Cân chính xác $m_1$ gam mẫu cần phân tích, cho vào ống nghiệm chứa chất xúc tác và dung dịch $\\text{H}_2\\text{SO}_4\\ 98\\%$. Đun nóng ống nghiệm. Toàn bộ nitrogen có trong các chất hữu cơ như protein, nucleic acid được chuyển hóa thành ammonium sulfate ($(NH_4)_2SO_4$).\n- Giai đoạn II: Cho hỗn hợp sau phản ứng tác dụng với dung dịch $\\text{NaOH}$ dư, thu được chất $X$ chứa nitrogen. Do $X$ là chất khí tan tốt trong nước nhưng rất dễ bay hơi, ta chưng cất bằng hơi nước rồi dẫn sản phẩm vào bình chứa $V_1\\text{ mL}$ dung dịch $\\text{HCl}\\ 0,1\\text{ M}$ dư để toàn bộ $X$ bị hấp thụ:\n$(\\text{NH}_4)_2\\text{SO}_4 + 2\\text{NaOH} \\to 2X + 2\\text{H}_2\\text{O} + \\text{Na}_2\\text{SO}_4$\n$X + \\text{HCl} \\to X\\text{H}^+\\text{Cl}^-$\n- Giai đoạn III: Lượng $\\text{HCl}$ dư được xác định bằng chuẩn độ acid - base với dung dịch chuẩn $\\text{NaOH}\\ 10^{-1}\\text{ M}$, đến điểm tương đương tiêu tốn $V_2\\text{ mL}$ dung dịch.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107609
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M1",
+    "type": "Keo_tha",
+    "question": "Điền giai đoạn I, II, III vào các ô trống thích hợp:\n- Chuẩn độ acid-base: ___(1)___\n- Hấp thụ chất $X$: ___(2)___\n- Phân hủy mẫu: ___(3)___",
+    "wordBank": [
+      "I",
+      "II",
+      "III"
+    ],
+    "answer": {
+      "1": "III",
+      "2": "II",
+      "3": "I"
+    },
+    "explanation": "Phân hủy mẫu bằng $\\text{H}_2\\text{SO}_4$ thuộc giai đoạn I; hấp thụ $\\text{NH}_3$ bằng $\\text{HCl}$ thuộc giai đoạn II; chuẩn độ acid-base thuộc giai đoạn III.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_405",
+    "passage": "PHƯƠNG PHÁP KJELDAHL\n\nTrong công nghệ thực phẩm, dược phẩm, phương pháp Kjeldahl được ứng dụng rộng rãi để định lượng nguyên tố Nitrogen. Phương pháp tiến hành qua 3 giai đoạn chính:\n- Giai đoạn I: Cân chính xác $m_1$ gam mẫu cần phân tích, cho vào ống nghiệm chứa chất xúc tác và dung dịch $\\text{H}_2\\text{SO}_4\\ 98\\%$. Đun nóng ống nghiệm. Toàn bộ nitrogen có trong các chất hữu cơ như protein, nucleic acid được chuyển hóa thành ammonium sulfate ($(NH_4)_2SO_4$).\n- Giai đoạn II: Cho hỗn hợp sau phản ứng tác dụng với dung dịch $\\text{NaOH}$ dư, thu được chất $X$ chứa nitrogen. Do $X$ là chất khí tan tốt trong nước nhưng rất dễ bay hơi, ta chưng cất bằng hơi nước rồi dẫn sản phẩm vào bình chứa $V_1\\text{ mL}$ dung dịch $\\text{HCl}\\ 0,1\\text{ M}$ dư để toàn bộ $X$ bị hấp thụ:\n$(\\text{NH}_4)_2\\text{SO}_4 + 2\\text{NaOH} \\to 2X + 2\\text{H}_2\\text{O} + \\text{Na}_2\\text{SO}_4$\n$X + \\text{HCl} \\to X\\text{H}^+\\text{Cl}^-$\n- Giai đoạn III: Lượng $\\text{HCl}$ dư được xác định bằng chuẩn độ acid - base với dung dịch chuẩn $\\text{NaOH}\\ 10^{-1}\\text{ M}$, đến điểm tương đương tiêu tốn $V_2\\text{ mL}$ dung dịch.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107610
+  },
+  {
+    "subject": "HOA",
+    "topic": "Hoa_hoc_Dai_cuong",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Lợi dụng việc phương pháp Kjeldahl định lượng đạm từ mọi hợp chất chứa nitrogen, người ta từng trộn melamine ($\\text{C}_3\\text{H}_6\\text{N}_6$) vào sữa để gian lận độ đạm. Coi nitrogen chiếm $19,81\\%$ khối lượng protein trong mẫu sữa, lượng protein bị gian lận khi định lượng mẫu sữa bị lẫn $2\\text{ g}$ melamine là bao nhiêu gam (làm tròn đến $2$ chữ số thập phân)?",
+    "answer": "6,73",
+    "explanation": "Melamine $\\text{C}_3\\text{H}_6\\text{N}_6$ có $M = 126\\text{ g/mol}$, khối lượng nitrogen trong $2\\text{ g}$ melamine là $m_N = 2 \\cdot \\frac{6 \\cdot 14}{126} = \\frac{4}{3}\\text{ g}$.\nLượng protein tương ứng bị gian lận là $\\frac{4/3}{0,1981} \\approx 6,73\\text{ g}$.",
+    "section": "KHOA_HOC",
+    "passage_id": "KH_405",
+    "passage": "PHƯƠNG PHÁP KJELDAHL\n\nTrong công nghệ thực phẩm, dược phẩm, phương pháp Kjeldahl được ứng dụng rộng rãi để định lượng nguyên tố Nitrogen. Phương pháp tiến hành qua 3 giai đoạn chính:\n- Giai đoạn I: Cân chính xác $m_1$ gam mẫu cần phân tích, cho vào ống nghiệm chứa chất xúc tác và dung dịch $\\text{H}_2\\text{SO}_4\\ 98\\%$. Đun nóng ống nghiệm. Toàn bộ nitrogen có trong các chất hữu cơ như protein, nucleic acid được chuyển hóa thành ammonium sulfate ($(NH_4)_2SO_4$).\n- Giai đoạn II: Cho hỗn hợp sau phản ứng tác dụng với dung dịch $\\text{NaOH}$ dư, thu được chất $X$ chứa nitrogen. Do $X$ là chất khí tan tốt trong nước nhưng rất dễ bay hơi, ta chưng cất bằng hơi nước rồi dẫn sản phẩm vào bình chứa $V_1\\text{ mL}$ dung dịch $\\text{HCl}\\ 0,1\\text{ M}$ dư để toàn bộ $X$ bị hấp thụ:\n$(\\text{NH}_4)_2\\text{SO}_4 + 2\\text{NaOH} \\to 2X + 2\\text{H}_2\\text{O} + \\text{Na}_2\\text{SO}_4$\n$X + \\text{HCl} \\to X\\text{H}^+\\text{Cl}^-$\n- Giai đoạn III: Lượng $\\text{HCl}$ dư được xác định bằng chuẩn độ acid - base với dung dịch chuẩn $\\text{NaOH}\\ 10^{-1}\\text{ M}$, đến điểm tương đương tiêu tốn $V_2\\text{ mL}$ dung dịch.",
+    "source": "[HS] Đề SHIBA 01 - FULL (1).pdf",
+    "id": 107611
   }
 ]

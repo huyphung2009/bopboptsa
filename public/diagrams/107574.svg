@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290" width="320" height="290" font-family="Arial, sans-serif">
+  <rect width="320" height="290" fill="#ffffff"/>
+  <!-- Base ABC: A(65, 225), B(180, 255), C(250, 210) -->
+  <!-- Top A'B'C': A'(65, 65), B'(180, 95), C'(250, 50) -->
+  <!-- Hidden edges -->
+  <line x1="65" y1="225" x2="250" y2="210" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <!-- Visible edges -->
+  <polygon points="65,65 180,95 250,50" fill="none" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="65" y1="225" x2="180" y2="255" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="180" y1="255" x2="250" y2="210" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="65" y1="65" x2="65" y2="225" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="180" y1="95" x2="180" y2="255" stroke="#1e293b" stroke-width="1.7"/>
+  <line x1="250" y1="50" x2="250" y2="210" stroke="#1e293b" stroke-width="1.7"/>
+  <!-- Diagonals A'C and BC' -->
+  <line x1="65" y1="65" x2="250" y2="210" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="180" y1="255" x2="250" y2="50" stroke="#dc2626" stroke-width="1.5"/>
+  <!-- Bridge MN -->
+  <line x1="145" y1="128" x2="218" y2="142" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="4,3"/>
+  <circle cx="145" cy="128" r="3.5" fill="#2563eb"/>
+  <circle cx="218" cy="142" r="3.5" fill="#2563eb"/>
+  <!-- Labels -->
+  <text x="48" y="65" font-size="14" font-style="italic" fill="#1e293b">A'</text>
+  <text x="176" y="114" font-size="14" font-style="italic" fill="#1e293b">B'</text>
+  <text x="256" y="52" font-size="14" font-style="italic" fill="#1e293b">C'</text>
+  <text x="48" y="232" font-size="14" font-style="italic" fill="#1e293b">A</text>
+  <text x="178" y="274" font-size="14" font-style="italic" fill="#1e293b">B</text>
+  <text x="256" y="216" font-size="14" font-style="italic" fill="#1e293b">C</text>
+  <text x="128" y="145" font-size="14" font-style="italic" fill="#2563eb">M</text>
+  <text x="224" y="156" font-size="14" font-style="italic" fill="#2563eb">N</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" font-family="Arial, sans-serif">
+  <rect width="320" height="240" fill="#ffffff"/>
+  <g transform="translate(150,130) rotate(-32)">
+    <!-- Cylinder body -->
+    <path d="M -85 -45 L 85 -45 A 22 45 0 0 1 85 45 L -85 45 Z" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+    <!-- Water fill -->
+    <path d="M -85 0 L 85 45 L -85 45 Z" fill="#bae6fd" fill-opacity="0.7" stroke="#0284c7" stroke-width="1.4"/>
+    <!-- Bottom ellipse -->
+    <ellipse cx="-85" cy="0" rx="22" ry="45" fill="#e0f2fe" fill-opacity="0.4" stroke="#1e293b" stroke-width="1.6"/>
+    <!-- Top rim ellipse -->
+    <ellipse cx="85" cy="0" rx="22" ry="45" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    <!-- Water surface half-ellipse -->
+    <path d="M -85 0 L 85 45" stroke="#0369a1" stroke-width="1.6" stroke-dasharray="4,3"/>
+    <text x="-10" y="-54" font-size="13" fill="#1e293b">10 cm</text>
+    <text x="-95" y="28" font-size="13" font-style="italic" fill="#1e293b">r</text>
+  </g>
+</svg>
