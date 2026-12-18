@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" font-family="Arial, sans-serif">
+  <rect width="560" height="360" fill="#ffffff"/>
+  <g stroke="#e5e7eb" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="80" y1="30" x2="510" y2="30"/>
+    <line x1="80" y1="62" x2="510" y2="62"/>
+    <line x1="80" y1="94" x2="510" y2="94"/>
+    <line x1="80" y1="126" x2="510" y2="126"/>
+    <line x1="80" y1="158" x2="510" y2="158"/>
+    <line x1="80" y1="190" x2="510" y2="190"/>
+    <line x1="80" y1="222" x2="510" y2="222"/>
+    <line x1="80" y1="254" x2="510" y2="254"/>
+  </g>
+  <!-- Axes -->
+  <line x1="80" y1="30" x2="80" y2="294" stroke="#111827" stroke-width="1.8"/>
+  <line x1="72" y1="286" x2="520" y2="286" stroke="#111827" stroke-width="1.8"/>
+  <!-- Y ticks (-20 to 60, step 10 => 32px per 10°C: y(60)=30, y(50)=62, y(40)=94, y(30)=126, y(20)=158, y(10)=190, y(0)=222, y(-10)=254, y(-20)=286) -->
+  <g font-size="12" fill="#111827" text-anchor="end">
+    <line x1="74" y1="30" x2="80" y2="30" stroke="#111827"/><text x="70" y="34">60</text>
+    <line x1="74" y1="62" x2="80" y2="62" stroke="#111827"/><text x="70" y="66">50</text>
+    <line x1="74" y1="94" x2="80" y2="94" stroke="#111827"/><text x="70" y="98">40</text>
+    <line x1="74" y1="126" x2="80" y2="126" stroke="#111827"/><text x="70" y="130">30</text>
+    <line x1="74" y1="158" x2="80" y2="158" stroke="#111827"/><text x="70" y="162">20</text>
+    <line x1="74" y1="190" x2="80" y2="190" stroke="#111827"/><text x="70" y="194">10</text>
+    <line x1="74" y1="222" x2="80" y2="222" stroke="#111827"/><text x="70" y="226">0</text>
+    <line x1="74" y1="254" x2="80" y2="254" stroke="#111827"/><text x="70" y="258">-10</text>
+    <line x1="74" y1="286" x2="80" y2="286" stroke="#111827"/><text x="70" y="290">-20</text>
+  </g>
+  <!-- X ticks (0 to 24, step 2 => 34px per 2s: x(0)=80, x(2)=114, ..., x(24)=488) -->
+  <g font-size="12" fill="#111827" text-anchor="middle">
+    <line x1="80" y1="286" x2="80" y2="292" stroke="#111827"/><text x="80" y="306">0</text>
+    <line x1="114" y1="286" x2="114" y2="292" stroke="#111827"/><text x="114" y="306">2</text>
+    <line x1="148" y1="286" x2="148" y2="292" stroke="#111827"/><text x="148" y="306">4</text>
+    <line x1="182" y1="286" x2="182" y2="292" stroke="#111827"/><text x="182" y="306">6</text>
+    <line x1="216" y1="286" x2="216" y2="292" stroke="#111827"/><text x="216" y="306">8</text>
+    <line x1="250" y1="286" x2="250" y2="292" stroke="#111827"/><text x="250" y="306">10</text>
+    <line x1="284" y1="286" x2="284" y2="292" stroke="#111827"/><text x="284" y="306">12</text>
+    <line x1="318" y1="286" x2="318" y2="292" stroke="#111827"/><text x="318" y="306">14</text>
+    <line x1="352" y1="286" x2="352" y2="292" stroke="#111827"/><text x="352" y="306">16</text>
+    <line x1="386" y1="286" x2="386" y2="292" stroke="#111827"/><text x="386" y="306">18</text>
+    <line x1="420" y1="286" x2="420" y2="292" stroke="#111827"/><text x="420" y="306">20</text>
+    <line x1="454" y1="286" x2="454" y2="292" stroke="#111827"/><text x="454" y="306">22</text>
+    <line x1="488" y1="286" x2="488" y2="292" stroke="#111827"/><text x="488" y="306">24</text>
+  </g>
+  <!-- Heating curve: (0,-10)->(2,10)->(22,10)->(24,50) -->
+  <polyline points="80,254 114,190 454,190 488,62" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="80" cy="254" r="3.5" fill="#1d4ed8"/>
+  <circle cx="114" cy="190" r="3.5" fill="#1d4ed8"/>
+  <circle cx="454" cy="190" r="3.5" fill="#1d4ed8"/>
+  <circle cx="488" cy="62" r="3.5" fill="#1d4ed8"/>
+  <!-- Labels -->
+  <text x="115" y="232" font-size="13" font-style="italic" fill="#111827">lỏng</text>
+  <text x="284" y="176" font-size="13" font-style="italic" fill="#111827" text-anchor="middle">hỗn hợp khí và lỏng</text>
+  <text x="482" y="160" font-size="13" font-style="italic" fill="#111827">khí</text>
+  <!-- Axis titles -->
+  <text x="284" y="330" font-size="13" font-style="italic" font-weight="bold" fill="#111827" text-anchor="middle">thời gian (s)</text>
+  <text x="24" y="160" font-size="13" font-style="italic" font-weight="bold" fill="#111827" text-anchor="middle" transform="rotate(-90 24 160)">Nhiệt độ (°C)</text>
+  <text x="284" y="350" font-size="12" font-style="italic" fill="#374151" text-anchor="middle">Hình 1: Giữa 0 và 2 s, có khí A nhưng lượng không đáng kể</text>
+</svg>
