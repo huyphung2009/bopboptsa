@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 230" width="380" height="230" font-family="Arial, sans-serif" font-size="11" fill="#0f172a">
+  <rect width="380" height="230" fill="#ffffff"/>
+  <defs><marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/></marker></defs>
+  <text x="195" y="16" text-anchor="middle" font-weight="bold" font-size="12">Hình 1. Đường cong chuẩn độ pH theo V (mL HCl)</text>
+  <!-- Axes: origin (50, 195), V: 0..16 -> 18px/mL (x = 50 + 18*V), pH: 0..14 -> 11.5px/pH (y = 195 - 11.5*pH) -->
+  <line x1="50" y1="195" x2="345" y2="195" stroke="#0f172a" stroke-width="1.4" marker-end="url(#at)"/>
+  <line x1="50" y1="195" x2="50" y2="25" stroke="#0f172a" stroke-width="1.4" marker-end="url(#at)"/>
+  <text x="352" y="199" font-style="italic">V (mL)</text>
+  <text x="38" y="30" font-style="italic">pH</text>
+  <!-- Grid & Y ticks: 2,4,7,10,12 -->
+  <g stroke="#e2e8f0" stroke-width="0.8">
+    <line x1="50" y1="172" x2="330" y2="172"/>
+    <line x1="50" y1="149" x2="330" y2="149"/>
+    <line x1="50" y1="114.5" x2="330" y2="114.5" stroke="#94a3b8" stroke-dasharray="4,3"/>
+    <line x1="50" y1="80" x2="330" y2="80"/>
+    <line x1="50" y1="57" x2="330" y2="57"/>
+  </g>
+  <text x="44" y="199" text-anchor="end">0</text>
+  <text x="44" y="176" text-anchor="end">2</text>
+  <text x="44" y="153" text-anchor="end">4</text>
+  <text x="44" y="118.5" text-anchor="end">7</text>
+  <text x="44" y="84" text-anchor="end">10</text>
+  <text x="44" y="61" text-anchor="end">12</text>
+  <!-- X ticks: 5, 10, 15 -->
+  <text x="140" y="210" text-anchor="middle">5</text>
+  <text x="230" y="210" text-anchor="middle">10</text>
+  <text x="320" y="210" text-anchor="middle">15</text>
+  <line x1="230" y1="195" x2="230" y2="114.5" stroke="#94a3b8" stroke-dasharray="4,3"/>
+  <!-- Titration curve points -->
+  <polyline points="50,51 140,54.5 194,60.1 221,67.4 226.4,72 228.2,75.4 230,114.5 231.8,153.6 233.6,157.1 239,161.2 266,168 320,172" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <circle cx="230" cy="114.5" r="3.5" fill="#dc2626"/>
+</svg>
