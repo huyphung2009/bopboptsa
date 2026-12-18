@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 240" width="280" height="240" font-family="Arial, sans-serif" font-size="12">
+  <rect width="280" height="240" fill="#ffffff"/>
+  <!-- Axes -->
+  <line x1="25" y1="95" x2="255" y2="95" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="260,95 251,91 251,99" fill="#1e293b"/>
+  <line x1="140" y1="225" x2="140" y2="20" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="140,15 136,24 144,24" fill="#1e293b"/>
+  <text x="255" y="110" font-style="italic" font-weight="bold">x</text>
+  <text x="128" y="25" font-style="italic" font-weight="bold">y</text>
+  <text x="128" y="110" font-style="italic">O</text>
+  <!-- W-shaped quartic f(x) = x^4/4 - 2x^2 + 1: y(0)=1, y(+-2)=-3 -->
+  <path d="M 60,25 C 72,115 80,195 92,195 C 108,195 124,65 140,65 C 156,65 172,195 188,195 C 200,195 208,115 220,25" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <!-- Dashed lines at x=-2, x=2, y=-3 -->
+  <line x1="92" y1="95" x2="92" y2="195" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="188" y1="95" x2="188" y2="195" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="92" y1="195" x2="188" y2="195" stroke="#64748b" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="92" y="88" text-anchor="middle">−2</text>
+  <text x="188" y="88" text-anchor="middle">2</text>
+  <text x="132" y="62" text-anchor="end">1</text>
+  <text x="132" y="208" text-anchor="end">−3</text>
+</svg>

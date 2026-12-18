@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220" font-family="Arial, sans-serif" font-size="12">
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#64748b" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="240" height="220" fill="#ffffff"/>
+  <!-- Shaded half-plane 2x+y <= 2 (origin side: x=0->y=2 at y=60, x=1->y=0 at x=135) -->
+  <!-- Line passes through (100, 60) [x=0,y=2] and (135, 130) [x=1,y=0], slope dy/dx = 70/35 = 2 -->
+  <polygon points="20,20 80,20 175,210 20,210" fill="url(#hatch)"/>
+  <!-- Axes -->
+  <line x1="20" y1="130" x2="215" y2="130" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="220,130 211,126 211,134" fill="#1e293b"/>
+  <line x1="100" y1="210" x2="100" y2="20" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="100,15 96,24 104,24" fill="#1e293b"/>
+  <!-- Boundary line 2x + y = 2 -->
+  <line x1="80" y1="20" x2="175" y2="210" stroke="#0f172a" stroke-width="2"/>
+  <text x="215" y="145" font-style="italic" font-weight="bold">x</text>
+  <text x="108" y="25" font-style="italic" font-weight="bold">y</text>
+  <text x="86" y="144" font-style="italic">O</text>
+  <text x="139" y="124" font-weight="bold">1</text>
+  <text x="107" y="64" font-weight="bold">2</text>
+</svg>

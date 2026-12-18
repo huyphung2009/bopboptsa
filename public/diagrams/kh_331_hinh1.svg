@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 270" width="460" height="270" font-family="Arial, sans-serif" font-size="11">
+  <rect width="460" height="270" fill="#ffffff"/>
+  <!-- Axes -->
+  <line x1="75" y1="205" x2="375" y2="205" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="75" y1="205" x2="75" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="375" y1="205" x2="375" y2="35" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Left Y: Quần thể sói 0..20 -->
+  <g text-anchor="end" fill="#1e293b">
+    <line x1="70" y1="205" x2="75" y2="205" stroke="#1e293b"/><text x="66" y="209">0</text>
+    <line x1="70" y1="168" x2="75" y2="168" stroke="#1e293b"/><text x="66" y="172">5</text>
+    <line x1="70" y1="130" x2="75" y2="130" stroke="#1e293b"/><text x="66" y="134">10</text>
+    <line x1="70" y1="92" x2="75" y2="92" stroke="#1e293b"/><text x="66" y="96">15</text>
+    <line x1="70" y1="55" x2="75" y2="55" stroke="#1e293b"/><text x="66" y="59">20</text>
+  </g>
+  <text x="25" y="120" text-anchor="middle" transform="rotate(-90 25 120)" font-weight="bold" fill="#1e293b">Quần thể sói</text>
+  <!-- Right Y: Quần thể nai sừng tấm 0..120 -->
+  <g text-anchor="start" fill="#1e293b">
+    <line x1="375" y1="205" x2="380" y2="205" stroke="#1e293b"/><text x="384" y="209">0</text>
+    <line x1="375" y1="177" x2="380" y2="177" stroke="#1e293b"/><text x="384" y="181">20</text>
+    <line x1="375" y1="148" x2="380" y2="148" stroke="#1e293b"/><text x="384" y="152">40</text>
+    <line x1="375" y1="120" x2="380" y2="120" stroke="#1e293b"/><text x="384" y="124">60</text>
+    <line x1="375" y1="92" x2="380" y2="92" stroke="#1e293b"/><text x="384" y="96">80</text>
+    <line x1="375" y1="63" x2="380" y2="63" stroke="#1e293b"/><text x="384" y="67">100</text>
+    <line x1="375" y1="35" x2="380" y2="35" stroke="#1e293b"/><text x="384" y="39">120</text>
+  </g>
+  <text x="430" y="120" text-anchor="middle" transform="rotate(90 430 120)" font-weight="bold" fill="#1e293b">Quần thể nai sừng tấm</text>
+  <!-- X ticks: 1993..2006 (21.4px/yr, 1995=135, 2000=242, 2005=349) -->
+  <g text-anchor="middle" fill="#1e293b">
+    <line x1="135" y1="205" x2="135" y2="210" stroke="#1e293b"/><text x="135" y="223">1995</text>
+    <line x1="242" y1="205" x2="242" y2="210" stroke="#1e293b"/><text x="242" y="223">2000</text>
+    <line x1="349" y1="205" x2="349" y2="210" stroke="#1e293b"/><text x="349" y="223">2005</text>
+  </g>
+  <text x="225" y="240" text-anchor="middle" font-weight="bold" fill="#1e293b">Năm</text>
+  <!-- Sói (solid) -->
+  <polyline points="92,190 114,190 135,190 156,160 178,158 199,145 220,122 242,130 263,100 284,92 306,78 327,48 349,75 370,115" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <!-- Nai sừng tấm (dashed) -->
+  <polyline points="92,70 114,60 135,75 156,92 178,108 199,120 220,120 242,102 263,115 284,128 306,151 327,151 349,142 370,162" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="295" y="45" font-weight="bold" fill="#0f172a">Sói</text>
+  <text x="155" y="55" font-weight="bold" fill="#2563eb">Nai sừng tấm</text>
+  <text x="230" y="260" text-anchor="middle" font-style="italic" font-weight="bold" fill="#1e293b">Hình 1. Kích thước quần thể sói và nai sừng tấm ở VQG Yellowstone</text>
+</svg>
