@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240" width="540" height="240" font-family="Arial, sans-serif">
+  <rect width="540" height="240" fill="#ffffff"/>
+  <!-- Fig 2: I and Vs vs t (0..20ms) -->
+  <text x="65" y="18" font-size="12" font-weight="bold" fill="#1e293b">Hình 2: I(t) và Vs(t)</text>
+  <line x1="40" y1="120" x2="250" y2="120" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="40" y1="35" x2="40" y2="205" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="8" y="45" font-size="10">0,3A / 300V</text>
+  <text x="15" y="124" font-size="10">0</text>
+  <text x="8" y="202" font-size="10">-0,3A / -300V</text>
+  <text x="38" y="220" font-size="10">0</text><text x="90" y="220" font-size="10">5</text>
+  <text x="140" y="220" font-size="10">10</text><text x="190" y="220" font-size="10">15</text>
+  <text x="235" y="220" font-size="10">20ms</text>
+  <!-- I(t) = 0.27 sin(2pi t / 20) -->
+  <path d="M 40 120 Q 90 38 140 120 Q 190 202 240 120" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <!-- Vs(t) = 250 sin(2pi (t-3)/20) -->
+  <path d="M 40 175 Q 60 140 70 120 Q 120 42 170 120 Q 220 198 240 175" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="190" y="48" font-size="10" fill="#1e293b">— I (A)</text>
+  <text x="190" y="62" font-size="10" fill="#dc2626">-- Vs (V)</text>
+
+  <!-- Fig 3: VR, VL, VC vs t -->
+  <text x="330" y="18" font-size="12" font-weight="bold" fill="#1e293b">Hình 3: VR, VL, VC</text>
+  <line x1="305" y1="120" x2="515" y2="120" stroke="#1e293b" stroke-width="1.3"/>
+  <line x1="305" y1="35" x2="305" y2="205" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="278" y="45" font-size="10">300V</text><text x="292" y="124" font-size="10">0</text><text x="274" y="202" font-size="10">-300V</text>
+  <text x="303" y="220" font-size="10">0</text><text x="355" y="220" font-size="10">5</text>
+  <text x="405" y="220" font-size="10">10</text><text x="455" y="220" font-size="10">15</text>
+  <text x="500" y="220" font-size="10">20ms</text>
+  <!-- VR: in phase with I (amp 135V -> 35px) -->
+  <path d="M 305 120 Q 355 75 405 120 Q 455 165 505 120" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- VL: +50V cos (leads I) -->
+  <path d="M 305 106 Q 355 125 405 134 Q 455 125 505 106" fill="none" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <!-- VC: -250V cos (lags I) -->
+  <path d="M 305 190 Q 355 120 405 50 Q 455 120 505 190" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="2,2"/>
+  <text x="460" y="45" font-size="10" fill="#1e293b">— VR</text>
+  <text x="460" y="58" font-size="10" fill="#2563eb">-- VL</text>
+  <text x="460" y="71" font-size="10" fill="#dc2626">.. VC</text>
+</svg>
