@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 240" width="380" height="240" font-family="Arial, sans-serif">
+  <rect width="380" height="240" fill="#ffffff"/>
+  <!-- Axes: Origin (60, 195), x: 20..100 (scale 3.5px/C), y: 0..140 (scale 1.2px/mL) -->
+  <line x1="60" y1="195" x2="350" y2="195" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="60" y1="195" x2="60" y2="20" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="60" y="212" font-size="11" fill="#1e293b">20</text>
+  <text x="125" y="212" font-size="11" fill="#1e293b">40</text>
+  <text x="195" y="212" font-size="11" fill="#1e293b">60</text>
+  <text x="265" y="212" font-size="11" fill="#1e293b">80</text>
+  <text x="330" y="212" font-size="11" fill="#1e293b">100</text>
+  <text x="170" y="228" font-size="12" fill="#1e293b">Nhiệt độ (°C)</text>
+  <text x="38" y="198" font-size="11" fill="#1e293b">0</text>
+  <text x="34" y="150" font-size="11" fill="#1e293b">40</text>
+  <text x="34" y="102" font-size="11" fill="#1e293b">80</text>
+  <text x="28" y="54" font-size="11" fill="#1e293b">120</text>
+  <text x="28" y="30" font-size="11" fill="#1e293b">140</text>
+  <!-- Curves -->
+  <path d="M 60 195 Q 240 190 325 32" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,3"/>
+  <path d="M 60 195 Q 190 175 268 30" fill="none" stroke="#1e40af" stroke-width="2" stroke-dasharray="7,4"/>
+  <path d="M 60 195 Q 170 155 242 30" fill="none" stroke="#15803d" stroke-width="2" stroke-dasharray="7,4"/>
+  <!-- Legend -->
+  <rect x="70" y="28" width="85" height="54" fill="#ffffff" stroke="#cbd5e1"/>
+  <line x1="76" y1="40" x2="98" y2="40" stroke="#dc2626" stroke-width="2" stroke-dasharray="3,3"/><text x="104" y="44" font-size="11">30 mL</text>
+  <line x1="76" y1="56" x2="98" y2="56" stroke="#1e40af" stroke-width="2" stroke-dasharray="6,3"/><text x="104" y="60" font-size="11">100 mL</text>
+  <line x1="76" y1="72" x2="98" y2="72" stroke="#15803d" stroke-width="2" stroke-dasharray="6,3"/><text x="104" y="76" font-size="11">225 mL</text>
+</svg>
