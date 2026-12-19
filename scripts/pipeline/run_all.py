@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Five PDF workers, native API clusters, durable ID reservations and Git checkpoints."""
 from __future__ import annotations
+import argparse
 import hashlib
 import importlib.util
 import json
@@ -24,6 +25,42 @@ STAGES = ('step1_extract.py', 'step2_redraw_images.py', 'step3_solve.py', 'step4
 REQUIRED = ('requests', 'dotenv', 'matplotlib', 'PIL', 'openai', 'fitz')
 REPORT_LOCK = threading.Lock()
 GIT_LOCK = threading.Lock()
+ARGS = argparse.Namespace(bounded=False, no_git=False, max_pages=None, from_dedup=None, skip_health_check=False)
+
+
+def parse_args():
+    parser = argparse.ArgumentParser(description='Run the TSA PDF pipeline safely or in legacy mode.')
+    parser.add_argument('--bounded', action='store_true', help='Process at most max_pages from each PDF via a temporary bounded copy.')
+    parser.add_argument('--no-git', action='store_true', help='Disable all Git staging, commit, pull, and push calls.')
+    parser.add_argument('--max-pages', type=int, default=None, help='Maximum pages per bounded PDF run (default: 25).')
+    parser.add_argument('--from-dedup', type=Path, default=None, help='Process only PDF files listed in a dedup report pending array.')
+    parser.add_argument('--skip-health-check', action='store_true', help='Use all configured clusters without preflight pings.')
+    args = parser.parse_args()
+    if args.max_pages is not None and args.max_pages < 1:
+        parser.error('--max-pages must be at least 1')
+    if args.max_pages is not None:
+        args.bounded = True
+    if args.bounded and args.max_pages is None:
+        args.max_pages = 25
+    return args
+
+
+def page_count(pdf):
+    import fitz
+    with fitz.open(pdf) as document:
+        return len(document)
+
+
+def bounded_pdf(pdf, destination, max_pages):
+    import fitz
+    with fitz.open(pdf) as source:
+        if len(source) <= max_pages:
+            shutil.copy2(pdf, destination)
+            return len(source)
+        with fitz.open() as clipped:
+            clipped.insert_pdf(source, from_page=0, to_page=max_pages - 1)
+            clipped.save(destination)
+        return max_pages
 
 
 def read_json(path, default):
@@ -46,7 +83,11 @@ def record_error(file, stage, error):
 
 
 def publish_batch():
-    """Caller holds GIT_LOCK, shared with bank/public publication."""
+    """Publish only in legacy mode; safe modes never invoke Git."""
+    if ARGS.no_git or ARGS.bounded:
+        print('Git publish disabled by execution mode.', flush=True)
+        return
+
     def git(*args):
         return subprocess.run(['git', *args], cwd=ROOT, check=True, timeout=180)
     try:
@@ -123,6 +164,29 @@ def fingerprint(pdf):
     return digest.hexdigest()
 
 
+def dedup_pending_paths(report_path, source):
+    report = read_json(report_path, {})
+    pending = report.get('pending') if isinstance(report, dict) else None
+    if not isinstance(pending, list):
+        raise ValueError(f'Dedup report missing pending array: {report_path}')
+    selected = []
+    missing = []
+    for item in pending:
+        files = item.get('files') if isinstance(item, dict) else None
+        if not isinstance(files, list) or not files:
+            continue
+        path = (ROOT / str(files[0])).resolve()
+        if not path.is_relative_to(source):
+            raise ValueError(f'Dedup PDF is outside INPUT_PDF_DIR: {path}')
+        if path.is_file() and path.suffix.lower() == '.pdf':
+            selected.append(path)
+        else:
+            missing.append(str(path))
+    if missing:
+        raise FileNotFoundError(f'Dedup report references missing PDFs: {len(missing)}')
+    return selected
+
+
 def process_pdf(pdf, output, image_dir, allocator, cluster, *, code_dir=None):
     stage = 'prepare'
     try:
@@ -131,7 +195,13 @@ def process_pdf(pdf, output, image_dir, allocator, cluster, *, code_dir=None):
             inbox, out, images = work / 'input', work / 'output', work / 'public'
             inbox.mkdir(); out.mkdir(); images.mkdir()
             stem = pdf.stem + '_' + hashlib.sha256(str(pdf).encode()).hexdigest()[:10]
-            shutil.copy2(pdf, inbox / (stem + '.pdf'))
+            input_pdf = inbox / (stem + '.pdf')
+            if ARGS.bounded:
+                pages = bounded_pdf(pdf, input_pdf, ARGS.max_pages)
+            else:
+                shutil.copy2(pdf, input_pdf)
+                pages = page_count(input_pdf)
+            print(f'Input {pdf.name}: {pages} page(s)', flush=True)
             env = {**os.environ, 'INPUT_PDF_DIR': str(inbox), 'OUTPUT_JSON_DIR': str(out), 'PUBLIC_IMG_DIR': str(images), 'PIPELINE_DEFER_IDS': '1', 'PIPELINE_PREFERRED_CLUSTER': cluster, 'PYTHONUNBUFFERED': '1', 'PYTHONIOENCODING': 'utf-8'}
             for stage in STAGES:
                 if stage != STAGES[0]:
@@ -169,16 +239,21 @@ def process_pdf(pdf, output, image_dir, allocator, cluster, *, code_dir=None):
 
 
 def healthy_clusters():
-    from common import configured_clusters, cluster_request
+    from common import cluster_models_health, configured_clusters
     def ping(cluster):
         try:
-            reply = cluster_request(cluster, 'Return only JSON: {"ok": true}', ping=True)
-            if reply.get('ok') is not True:
-                raise RuntimeError('Ping JSON missing ok=true')
-            print(f"Cluster {cluster['id']} ping OK: {cluster['base_url']} / {cluster['model']}", flush=True)
+            details = cluster_models_health(cluster)
+            print(
+                f"Cluster {cluster['id']} health OK: method={details['method']} "
+                f"url={details['url']} headers={','.join(details['header_names'])} "
+                f"key_length={details['key_length']} model_count={details['model_count']} "
+                f"model={cluster['model']}",
+                flush=True,
+            )
             return cluster['id']
         except Exception as exc:
-            print(f"Cluster {cluster['id']} disabled: {exc}", flush=True)
+            diagnostic = str(exc).encode('ascii', 'backslashreplace').decode('ascii')
+            print(f"Cluster {cluster['id']} disabled: {diagnostic}", flush=True)
             return None
     clusters = configured_clusters()
     with ThreadPoolExecutor(max_workers=2) as pool:
@@ -186,16 +261,22 @@ def healthy_clusters():
 
 
 def main():
+    global ARGS
+    ARGS = parse_args()
     if any(importlib.util.find_spec(module) is None for module in REQUIRED):
         print('Missing pipeline dependency; no packages will be downloaded.', flush=True)
         return 2
     from dotenv import load_dotenv
     from common import scan_ids, json_files
-    load_dotenv(HERE / '.env')
-    active = healthy_clusters()
+    # Local pipeline configuration wins over stale process-level variables.
+    load_dotenv(HERE / '.env', override=True)
+    configured = [cluster['id'] for cluster in __import__('common').configured_clusters()]
+    active = configured if ARGS.skip_health_check else healthy_clusters()
     if not active:
         print('Pipeline paused: no text API cluster passed ping.', flush=True)
         return 2
+    if ARGS.skip_health_check:
+        print(f'Health check skipped; configured clusters: {active}', flush=True)
     os.environ['PIPELINE_ACTIVE_CLUSTERS'] = ','.join(active)
     source = Path(os.getenv('INPUT_PDF_DIR', '').strip() or ROOT / 'pdf_inbox').resolve()
     if not source.is_dir():
@@ -207,7 +288,10 @@ def main():
     allocator = IdAllocator(highest)
     completed = read_json(STATE, {})
     pending = []
-    for pdf in sorted(source.rglob('*')):
+    candidates = dedup_pending_paths(ARGS.from_dedup.resolve(), source) if ARGS.from_dedup else sorted(source.rglob('*'))
+    if ARGS.from_dedup:
+        print(f'Using dedup pending list: {len(candidates)} PDFs from {ARGS.from_dedup}', flush=True)
+    for pdf in candidates:
         if not pdf.is_file() or pdf.suffix.lower() != '.pdf':
             continue
         try:
@@ -229,8 +313,11 @@ def main():
             if future.result():
                 successes += 1
                 with GIT_LOCK:
-                    completed[str(pdf)] = signature
-                    write_json(STATE, completed)
+                    # A bounded run processes only a temporary page prefix; never mark
+                    # the full source PDF complete until an unbounded run finishes it.
+                    if not ARGS.bounded:
+                        completed[str(pdf)] = signature
+                        write_json(STATE, completed)
                     if successes % 10 == 0:
                         publish_batch()
             else:

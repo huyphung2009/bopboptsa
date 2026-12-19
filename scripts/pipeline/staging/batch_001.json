@@ -1,0 +1,151 @@
+[
+  {
+    "id": 107907,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một đoạn dây hình chữ nhật gồm 7 ô vuông bằng nhau xếp thành một hàng. Có bao nhiêu thứ tự cắt rời hết 7 ô nếu mỗi lần chỉ được cắt một ô có đúng một cạnh chung với ô còn lại?",
+    "options": [
+      "$8$",
+      "$16$",
+      "$32$",
+      "$64$"
+    ],
+    "answer": "D",
+    "explanation": "Cấu hình là một hàng gồm 7 ô. Mỗi bước trước khi còn một ô, chỉ được lấy một trong hai ô đầu mút; vậy có 2 lựa chọn ở mỗi trong 6 bước đầu. Tổng số thứ tự là $2^6=64$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 2"
+  },
+  {
+    "id": 107908,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Đồ thị $y=\\log_2(ax+b)$ đi qua điểm $A(0;1)$ và có tiệm cận đứng $x=2$. Tính $a+b$.",
+    "options": [
+      "$3$",
+      "$0$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": "D",
+    "explanation": "Thay $A(0;1)$ vào hàm số được $\\log_2 b=1$, nên $b=2$. Tiệm cận đứng tại $x=2$ cho $2a+b=0$, suy ra $a=-1$. Vậy $a+b=1$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 2"
+  },
+  {
+    "id": 107909,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một mẫu phóng xạ ban đầu có khối lượng $320$ mg và chu kì bán rã $12$ năm. Sau bao nhiêu năm thì lượng chất đã phân rã là $280$ mg?",
+    "options": [
+      "$24$ năm",
+      "$30$ năm",
+      "$36$ năm",
+      "$48$ năm"
+    ],
+    "answer": "C",
+    "explanation": "Khối lượng còn lại là $320-280=40$ mg. Từ $320(1/2)^{t/12}=40$ suy ra $(1/2)^{t/12}=1/8=(1/2)^3$, nên $t=36$ năm. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 4"
+  },
+  {
+    "id": 107910,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong mặt phẳng tọa độ, đường thẳng $d$ có phương trình tham số $x=1+2t$, $y=2-t$; đường thẳng $\\Delta$ có phương trình $3x-y+6=0$. Tọa độ giao điểm của $d$ và $\\Delta$ là:",
+    "options": [
+      "$(1;2)$",
+      "$(-3;-3)$",
+      "$(3;1)$",
+      "$(-1;3)$"
+    ],
+    "answer": "D",
+    "explanation": "Thay tham số vào $3x-y+6=0$: $3(1+2t)-(2-t)+6=0$, do đó $7+7t=0$ và $t=-1$. Khi ấy $(x,y)=(-1,3)$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 5"
+  },
+  {
+    "id": 107911,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_nhieu_dap_an",
+    "question": "Trong các hàm sau, những hàm nào tuần hoàn? A. $f(x)=x^4-x$. B. $g(x)=1$. C. $q(x)=\\sin x+\\tan x$. D. $p(x)=1+\\cos x$.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "2+3+4",
+    "explanation": "Hàm hằng và $1+\\cos x$ tuần hoàn. $\\sin x$ và $\\tan x$ có chu kì chung $2\\pi$, nên tổng của chúng tuần hoàn. Hàm đa thức $x^4-x$ không tuần hoàn. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 5"
+  },
+  {
+    "id": 107912,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $f(x)=\\ln(x^2-2x)$. Xét tính đúng sai của các phát biểu sau.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tập xác định của $f$ là $(-\\infty;0)\\cup(2;+\\infty)$."
+      },
+      {
+        "id": "b",
+        "text": "$f$ đồng biến trên $(1;2)\\cup(2;+\\infty)$."
+      },
+      {
+        "id": "c",
+        "text": "$x=1$ là điểm cực trị duy nhất của $f$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Điều kiện $x^2-2x>0$ cho $x<0$ hoặc $x>2$, nên a đúng. $f'(x)=2(x-1)/(x(x-2))$; trên miền xác định hàm giảm trên $(-\\infty;0)$ và tăng trên $(2;+\\infty)$. Khoảng $(1;2)$ không thuộc miền xác định, và $x=1$ không thuộc miền xác định; b,c sai. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 7"
+  },
+  {
+    "id": 107913,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Lúc 10 giờ, kim giờ và kim phút tạo góc nhỏ $60^\\circ$. Sau ít nhất bao nhiêu phút chúng lại tạo góc $60^\\circ$? Làm tròn đến một chữ số thập phân.",
+    "answer": "65,5",
+    "explanation": "Tại 10:00, độ lệch có hướng từ kim phút đến kim giờ là $-300^\\circ$. Vận tốc góc tương đối là $6-0,5=5,5^\\circ$/phút. Để góc nhỏ trở lại $60^\\circ$, kim phút cần tăng độ lệch tương đối thêm $360^\\circ$. Thời gian là $360/5,5\\approx65,5$ phút. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 7"
+  },
+  {
+    "id": 107914,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tính giới hạn $\\prod_{k=2}^{n}\\left(1-\\frac{1}{k^2}\\right)$ khi $n\\to+\\infty$.",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $1-1/k^2=(k-1)(k+1)/k^2$. Tích từ $k=2$ đến $n$ rút gọn còn $(n+1)/(2n)$, có giới hạn $1/2$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 8"
+  },
+  {
+    "id": 107915,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Với $S_1=1$, $S_2=2+3$, $S_3=4+5+6$, $S_4=7+8+9+10$ và tiếp tục theo quy luật đó, tính $S_{36}$.",
+    "answer": "23346",
+    "explanation": "$S_n$ gồm n số nguyên liên tiếp, từ $n(n-1)/2+1$ đến $n(n+1)/2$. Trung bình cộng là $[n(n-1)/2+1+n(n+1)/2]/2=(n^2+1)/2$, nên $S_n=n(n^2+1)/2$. Với $n=36$, $S_{36}=36(1297)/2=23346$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 9"
+  }
+]
