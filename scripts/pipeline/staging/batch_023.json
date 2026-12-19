@@ -1,0 +1,86 @@
+[
+  {
+    "id": 108021,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $u_n=2n+5$ với $n\\in\\mathbb N^*$. Xét các mệnh đề.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy $u_n$ tăng."
+      },
+      {
+        "id": "b",
+        "text": "Dãy $u_n$ bị chặn dưới."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "$u_{n+1}-u_n=2>0$, nên dãy tăng. Với $n\\ge1$, $u_n\\ge7$, nên bị chặn dưới. (Lời giải AI)",
+    "source": "Chủ đề 7 - 7.2 BTTL Dãy số & Cấp số.pdf, trang 1"
+  },
+  {
+    "id": 108022,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $u_n=\\frac{2}{n(n+1)}$ với $n\\ge1$. Xét các mệnh đề: dãy giảm và bị chặn.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy $u_n$ giảm."
+      },
+      {
+        "id": "b",
+        "text": "Dãy $u_n$ bị chặn."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Mẫu số $n(n+1)$ tăng theo $n$, do đó $u_n$ giảm. Đồng thời $0<u_n\\le1$, nên bị chặn. (Lời giải AI)",
+    "source": "Chủ đề 7 - 7.2 BTTL Dãy số & Cấp số.pdf, trang 1"
+  },
+  {
+    "id": 108023,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $u_n=\\frac{2}{n+1}$ với $n\\ge1$. Xét các mệnh đề: dãy giảm, bị chặn và có giới hạn bằng 1.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy $u_n$ giảm."
+      },
+      {
+        "id": "b",
+        "text": "Dãy $u_n$ bị chặn."
+      },
+      {
+        "id": "c",
+        "text": "$\\lim_{n\\to\\infty}u_n=1$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "$u_n=2/(n+1)$ giảm dần, thỏa $0<u_n\\le1$, nên bị chặn. Giới hạn bằng 0, do đó mệnh đề c sai. (Lời giải AI)",
+    "source": "Chủ đề 7 - 7.2 BTTL Dãy số & Cấp số.pdf, trang 2"
+  },
+  {
+    "id": 108024,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số cộng $u_n$ có công sai $d=2$ và biểu thức $u_2^2+u_3^2+u_4^2$ đạt giá trị nhỏ nhất. Số 2018 là số hạng thứ mấy của cấp số cộng?",
+    "options": [
+      "1008",
+      "1010",
+      "1012",
+      "1009"
+    ],
+    "answer": "C",
+    "explanation": "Gọi $u_3=t$, thì $u_2=t-2$ và $u_4=t+2$. Tổng bình phương $(t-2)^2+t^2+(t+2)^2=3t^2+8$ nhỏ nhất khi $t=0$. Khi đó $u_n=2(n-3)$; giải $2(n-3)=2018$ được $n=1012$, chọn C. (Lời giải AI)",
+    "source": "Chủ đề 7 - 7.2 BTTL Dãy số & Cấp số.pdf, trang 3"
+  }
+]

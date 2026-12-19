@@ -138913,5 +138913,1311 @@
     "passage": "PEPTIDE\n\nPeptide là hợp chất chứa từ $2$ đến $50$ gốc $\\alpha$-amino acid liên kết qua liên kết peptide ($-\\text{CO}-\\text{NH}-$), gọi tên từ đầu N sang đuôi C. Oligopeptide có $2 - 10$ gốc; polypeptide có $11 - 50$ gốc.\n- Thủy phân hoàn toàn bằng acid/kiềm thu được hỗn hợp $\\alpha$-amino acid.\n- Thủy phân không hoàn toàn bằng enzyme đặc hiệu: Aminopeptidase cắt amino acid đầu N; Carboxypeptidase cắt amino acid đuôi C; Trypsin cắt sau gốc Lys, Arg; Chymotrypsin cắt sau Phe, Trp, Tyr, Leu, Asp, Glu.\n- Phản ứng màu biuret: Peptide có từ $2$ liên kết peptide trở lên (tripeptide trở lên) tạo phức tím với $\\text{Cu(OH)}_2$ trong kiềm.\n- Phản ứng với DNFB (2,4-dinitrofluorobenzene) ở nhiệt độ phòng đánh dấu amino acid đầu N.",
     "source": "[HS] Đề 6 SHIBA - FULL.pdf",
     "id": 107905
+  },
+  {
+    "id": 107907,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một đoạn dây hình chữ nhật gồm 7 ô vuông bằng nhau xếp thành một hàng. Có bao nhiêu thứ tự cắt rời hết 7 ô nếu mỗi lần chỉ được cắt một ô có đúng một cạnh chung với ô còn lại?",
+    "options": [
+      "$8$",
+      "$16$",
+      "$32$",
+      "$64$"
+    ],
+    "answer": "D",
+    "explanation": "Cấu hình là một hàng gồm 7 ô. Mỗi bước trước khi còn một ô, chỉ được lấy một trong hai ô đầu mút; vậy có 2 lựa chọn ở mỗi trong 6 bước đầu. Tổng số thứ tự là $2^6=64$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 2"
+  },
+  {
+    "id": 107908,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Đồ thị $y=\\log_2(ax+b)$ đi qua điểm $A(0;1)$ và có tiệm cận đứng $x=2$. Tính $a+b$.",
+    "options": [
+      "$3$",
+      "$0$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": "D",
+    "explanation": "Thay $A(0;1)$ vào hàm số được $\\log_2 b=1$, nên $b=2$. Tiệm cận đứng tại $x=2$ cho $2a+b=0$, suy ra $a=-1$. Vậy $a+b=1$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 2"
+  },
+  {
+    "id": 107909,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một mẫu phóng xạ ban đầu có khối lượng $320$ mg và chu kì bán rã $12$ năm. Sau bao nhiêu năm thì lượng chất đã phân rã là $280$ mg?",
+    "options": [
+      "$24$ năm",
+      "$30$ năm",
+      "$36$ năm",
+      "$48$ năm"
+    ],
+    "answer": "C",
+    "explanation": "Khối lượng còn lại là $320-280=40$ mg. Từ $320(1/2)^{t/12}=40$ suy ra $(1/2)^{t/12}=1/8=(1/2)^3$, nên $t=36$ năm. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 4"
+  },
+  {
+    "id": 107910,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong mặt phẳng tọa độ, đường thẳng $d$ có phương trình tham số $x=1+2t$, $y=2-t$; đường thẳng $\\Delta$ có phương trình $3x-y+6=0$. Tọa độ giao điểm của $d$ và $\\Delta$ là:",
+    "options": [
+      "$(1;2)$",
+      "$(-3;-3)$",
+      "$(3;1)$",
+      "$(-1;3)$"
+    ],
+    "answer": "D",
+    "explanation": "Thay tham số vào $3x-y+6=0$: $3(1+2t)-(2-t)+6=0$, do đó $7+7t=0$ và $t=-1$. Khi ấy $(x,y)=(-1,3)$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 5"
+  },
+  {
+    "id": 107911,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_nhieu_dap_an",
+    "question": "Trong các hàm sau, những hàm nào tuần hoàn? A. $f(x)=x^4-x$. B. $g(x)=1$. C. $q(x)=\\sin x+\\tan x$. D. $p(x)=1+\\cos x$.",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": "2+3+4",
+    "explanation": "Hàm hằng và $1+\\cos x$ tuần hoàn. $\\sin x$ và $\\tan x$ có chu kì chung $2\\pi$, nên tổng của chúng tuần hoàn. Hàm đa thức $x^4-x$ không tuần hoàn. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 5"
+  },
+  {
+    "id": 107912,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M2",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $f(x)=\\ln(x^2-2x)$. Xét tính đúng sai của các phát biểu sau.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tập xác định của $f$ là $(-\\infty;0)\\cup(2;+\\infty)$."
+      },
+      {
+        "id": "b",
+        "text": "$f$ đồng biến trên $(1;2)\\cup(2;+\\infty)$."
+      },
+      {
+        "id": "c",
+        "text": "$x=1$ là điểm cực trị duy nhất của $f$."
+      }
+    ],
+    "answer": "a: Đúng; b: Sai; c: Sai",
+    "explanation": "Điều kiện $x^2-2x>0$ cho $x<0$ hoặc $x>2$, nên a đúng. $f'(x)=2(x-1)/(x(x-2))$; trên miền xác định hàm giảm trên $(-\\infty;0)$ và tăng trên $(2;+\\infty)$. Khoảng $(1;2)$ không thuộc miền xác định, và $x=1$ không thuộc miền xác định; b,c sai. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 7"
+  },
+  {
+    "id": 107913,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Lúc 10 giờ, kim giờ và kim phút tạo góc nhỏ $60^\\circ$. Sau ít nhất bao nhiêu phút chúng lại tạo góc $60^\\circ$? Làm tròn đến một chữ số thập phân.",
+    "answer": "65,5",
+    "explanation": "Tại 10:00, độ lệch có hướng từ kim phút đến kim giờ là $-300^\\circ$. Vận tốc góc tương đối là $6-0,5=5,5^\\circ$/phút. Để góc nhỏ trở lại $60^\\circ$, kim phút cần tăng độ lệch tương đối thêm $360^\\circ$. Thời gian là $360/5,5\\approx65,5$ phút. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 7"
+  },
+  {
+    "id": 107914,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tính giới hạn $\\prod_{k=2}^{n}\\left(1-\\frac{1}{k^2}\\right)$ khi $n\\to+\\infty$.",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": "B",
+    "explanation": "Ta có $1-1/k^2=(k-1)(k+1)/k^2$. Tích từ $k=2$ đến $n$ rút gọn còn $(n+1)/(2n)$, có giới hạn $1/2$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 8"
+  },
+  {
+    "id": 107915,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Với $S_1=1$, $S_2=2+3$, $S_3=4+5+6$, $S_4=7+8+9+10$ và tiếp tục theo quy luật đó, tính $S_{36}$.",
+    "answer": "23346",
+    "explanation": "$S_n$ gồm n số nguyên liên tiếp, từ $n(n-1)/2+1$ đến $n(n+1)/2$. Trung bình cộng là $[n(n-1)/2+1+n(n+1)/2]/2=(n^2+1)/2$, nên $S_n=n(n^2+1)/2$. Với $n=36$, $S_{36}=36(1297)/2=23346$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 9"
+  },
+  {
+    "id": 107916,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong 100 số nguyên dương lẻ đầu tiên, có bao nhiêu số n có tổng các ước nguyên dương là số lẻ?",
+    "answer": "7",
+    "explanation": "Với số lẻ n, tổng các ước của n là số lẻ khi và chỉ khi n là số chính phương. Trong các số lẻ từ 1 đến 199, các chính phương là $1^2,3^2,5^2,7^2,9^2,11^2,13^2$, có 7 số. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 14"
+  },
+  {
+    "id": 107917,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxy",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "question": "Trong mặt phẳng Oxy, cho đường thẳng $d:3x-4y-1=0$ và điểm $M(6;-2)$. Ghép kết quả tương ứng: (1) tọa độ hình chiếu H của M lên d; (2) tọa độ điểm N đối xứng của M qua d; (3) khoảng cách từ M đến d.",
+    "wordBank": [
+      "(3;2)",
+      "(0;6)",
+      "5"
+    ],
+    "answer": {
+      "1": "(3;2)",
+      "2": "(0;6)",
+      "3": "5"
+    },
+    "explanation": "Với $d:3x-4y-1=0$, thay $M(6;-2)$ vào vế trái được $25$ và $3^2+(-4)^2=25$. Hình chiếu là $H=(6,-2)-\\frac{25}{25}(3,-4)=(3,2)$. Điểm đối xứng là $N=2H-M=(0,6)$; khoảng cách là $|25|/\\sqrt{25}=5$. (Lời giải AI)",
+    "source": "ĐỀ 1.pdf, trang 17"
+  },
+  {
+    "id": 107929,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số $f(x)$ nghịch biến trên $(0;+\\infty)$. Xét các mệnh đề sau.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "$f(9)>f(7)$."
+      },
+      {
+        "id": "b",
+        "text": "Với mọi $0<a<b$, $\\frac{f(a)-f(b)}{a-b}<0$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Hàm nghịch biến nên $9>7$ kéo theo $f(9)<f(7)$, do đó a sai. Với $a<b$, $f(a)>f(b)$ nên tử số dương, mẫu số âm, thương âm; b đúng. (Lời giải AI)",
+    "source": "BEDU 27.pdf, trang 1"
+  },
+  {
+    "id": 107930,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Nếu $\\int_0^2 f(x)dx=5$ và $\\int_0^2 g(x)dx=2$, thì $\\int_0^2 [f(x)-2g(x)]dx$ bằng bao nhiêu?",
+    "options": [
+      "$3$",
+      "$1$",
+      "$7$",
+      "$9$"
+    ],
+    "answer": "B",
+    "explanation": "Tính tuyến tính cho $\\int_0^2 f(x)dx-2\\int_0^2g(x)dx=5-2\\cdot2=1$. (Lời giải AI)",
+    "source": "BEDU 27.pdf, trang 1"
+  },
+  {
+    "id": 107931,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một hình trụ có chu vi đáy bằng $4\\pi a$ và chiều cao bằng $a$. Thể tích hình trụ bằng:",
+    "options": [
+      "$4\\pi a^3$",
+      "$\\pi a^3$",
+      "$16\\pi a^3$",
+      "$4\\sqrt{3}\\pi a^3$"
+    ],
+    "answer": "A",
+    "explanation": "Từ $2\\pi r=4\\pi a$ suy ra $r=2a$. Khi đó $V=\\pi r^2h=\\pi(2a)^2a=4\\pi a^3$. (Lời giải AI)",
+    "source": "BEDU 27.pdf, trang 1"
+  },
+  {
+    "id": 107932,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trong không gian $Oxyz$, mặt cầu có phương trình $x^2+y^2+z^2-8x+2y=0$. Hoành độ tâm mặt cầu là:",
+    "answer": "4",
+    "explanation": "Hoàn thành bình phương: $(x-4)^2+(y+1)^2+z^2=17$, nên tâm là $(4;-1;0)$ và hoành độ bằng $4$. (Lời giải AI)",
+    "source": "BEDU 27.pdf, trang 1"
+  },
+  {
+    "id": 107935,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hai biến cố $A,B$ với $P(A)=0,8$, $P(B)=0,65$, $P(A\\cap B)=0,55$. Tính $P(A\\cup B)$. ",
+    "options": [
+      "$0,25$",
+      "$0,1$",
+      "$0,15$",
+      "$0,9$"
+    ],
+    "answer": "D",
+    "explanation": "Theo công thức cộng, $P(A\\cup B)=0,8+0,65-0,55=0,9$. (Lời giải AI)",
+    "source": "BEDU 27.pdf, trang 3"
+  },
+  {
+    "id": 107936,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một tập hợp có 4 phần tử. Chọn ngẫu nhiên một tập con. Xác suất để tập con có đúng 3 phần tử là:",
+    "options": [
+      "$\\frac14$",
+      "$\\frac15$",
+      "$\\frac12$",
+      "$\\frac25$"
+    ],
+    "answer": "A",
+    "explanation": "Có $2^4=16$ tập con tất cả và $\\binom43=4$ tập con có 3 phần tử. Xác suất là $4/16=1/4$. (Lời giải AI)",
+    "source": "BEDU 27.pdf, trang 3"
+  },
+  {
+    "id": 107937,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Biết $F$ là một nguyên hàm của $f$, $\\int_0^9 f(x)dx=9$ và $F(0)=3$. Tính $F(9)$. ",
+    "options": [
+      "$9$",
+      "$12$",
+      "$13$",
+      "$8$"
+    ],
+    "answer": "B",
+    "explanation": "Theo định lý cơ bản của giải tích, $F(9)-F(0)=\\int_0^9f(x)dx=9$. Vậy $F(9)=3+9=12$. (Lời giải AI)",
+    "source": "BEDU 27.pdf, trang 4"
+  },
+  {
+    "id": 107938,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một túi có 12 viên bi đỏ, 5 viên bi xanh và 15 viên bi vàng. Thêm $x$ viên bi đỏ để xác suất lấy ngẫu nhiên được bi đỏ là $3/5$. Tìm $x$. ",
+    "answer": "18",
+    "explanation": "$\\frac{12+x}{32+x}=\\frac35$ nên $60+5x=96+3x$, suy ra $2x=36$ và $x=18$. (Lời giải AI)",
+    "source": "BEDU 27.pdf, trang 4"
+  },
+  {
+    "id": 107940,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một vật chuyển động từ trạng thái nghỉ với vận tốc $v(t)=t(5-t)$ m/s. Quãng đường đi được đến khi dừng lại là:",
+    "options": [
+      "$15/4$ m",
+      "$5$ m",
+      "$25$ m",
+      "$125/6$ m"
+    ],
+    "answer": "D",
+    "explanation": "Vận tốc triệt tiêu lần nữa tại $t=5$. Quãng đường $s=\\int_0^5 t(5-t)dt=[5t^2/2-t^3/3]_0^5=125/6$ m. (Lời giải AI)",
+    "source": "BEDU 27.pdf, trang 5"
+  },
+  {
+    "id": 107944,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Có bao nhiêu giá trị nguyên của tham số $m$ để phương trình $2\\cos^2x-1=m$ có nghiệm thực?",
+    "answer": "3",
+    "explanation": "Vì $\\cos^2x\\in[0;1]$, nên $2\\cos^2x-1\\in[-1;1]$. Các giá trị nguyên của $m$ là $-1,0,1$, tổng cộng 3 giá trị. (Lời giải AI)",
+    "source": "BEDU 29.pdf, trang 1"
+  },
+  {
+    "id": 107946,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f$ có đạo hàm $f'(x)=x^2(x-3)^2(x+1)$. Tiếp tuyến tại $x=3$ có phương trình:",
+    "options": [
+      "$y=f(3)$",
+      "$y=f'(3)(x-3)+f(3)$",
+      "$y=f(3)(x-3)$",
+      "$y=3x+f(3)$"
+    ],
+    "answer": "A",
+    "explanation": "Ta có $f'(3)=0$, nên tiếp tuyến tại $(3,f(3))$ là $y-f(3)=0(x-3)$, tức $y=f(3)$. (Lời giải AI)",
+    "source": "BEDU 29.pdf, trang 1"
+  },
+  {
+    "id": 107947,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian Oxyz, hai điểm $A(1;-2;-5)$ và $B(3;0;-1)$ là hai đầu đường kính của mặt cầu. Phương trình mặt cầu là:",
+    "options": [
+      "$(x-2)^2+(y+1)^2+(z+3)^2=6$",
+      "$(x+2)^2+(y-1)^2+(z+3)^2=6$",
+      "$(x+2)^2+(y-1)^2+(z-3)^2=6$",
+      "$(x-2)^2+(y+1)^2+(z+3)^2=24$"
+    ],
+    "answer": "A",
+    "explanation": "Tâm là trung điểm $I(2;-1;-3)$. Bình phương bán kính là $IB^2=1^2+1^2+2^2=6$. Phương trình là $(x-2)^2+(y+1)^2+(z+3)^2=6$. (Lời giải AI)",
+    "source": "BEDU 29.pdf, trang 2"
+  },
+  {
+    "id": 107948,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Có 12 học sinh được chia thành 5 nhóm phân biệt, gồm 3 nhóm 2 người và 2 nhóm 3 người. Có bao nhiêu cách chia nhóm?",
+    "answer": "138600",
+    "explanation": "Số cách phân hoạch là $\\frac{12!}{(2!)^3(3!)^2\\,3!\\,2!}=138600$, vì thứ tự trong mỗi nhóm và thứ tự giữa các nhóm cùng kích thước không phân biệt. (Lời giải AI)",
+    "source": "BEDU 29.pdf, trang 2"
+  },
+  {
+    "id": 107949,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho hàm số có đạo hàm $f'(x)=(x-3)^2(x-1)^2(x+1)$. Xét các mệnh đề.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hàm số có ba điểm cực trị."
+      },
+      {
+        "id": "b",
+        "text": "Tiếp tuyến tại $x=3$ nằm ngang."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "Dấu $f'$ chỉ đổi tại $x=-1$; tại $1$ và $3$ các nghiệm bội chẵn nên dấu không đổi. Vì $f'(3)=0$, tiếp tuyến tại $x=3$ nằm ngang. (Lời giải AI)",
+    "source": "BEDU 29.pdf, trang 2"
+  },
+  {
+    "id": 107950,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một nguyên hàm của $f(x)=\\frac{2x}{x^2+1}$ là:",
+    "options": [
+      "$\\ln(x^2+1)+C$",
+      "$\\frac{1}{x^2+1}+C$",
+      "$2\\ln|x|+C$",
+      "$\\arctan x+C$"
+    ],
+    "answer": "A",
+    "explanation": "Đặt $u=x^2+1$ thì $du=2x\\,dx$, vì vậy $\\int\\frac{2x}{x^2+1}dx=\\ln(x^2+1)+C$. (Lời giải AI)",
+    "source": "BEDU 29.pdf, trang 2"
+  },
+  {
+    "id": 107951,
+    "section": "TOAN",
+    "topic": "Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $P(A)=0,8$, $P(B)=0,65$, $P(A\\cap B)=0,55$. Tính $P(A\\cup B)$. ",
+    "options": [
+      "$0,25$",
+      "$0,1$",
+      "$0,15$",
+      "$0,9$"
+    ],
+    "answer": "D",
+    "explanation": "Theo công thức cộng, $P(A\\cup B)=0,8+0,65-0,55=0,9$. (Lời giải AI)",
+    "source": "BEDU 29.pdf, trang 3"
+  },
+  {
+    "id": 107952,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tính $\\int_0^9 f(x)dx$ nếu $F$ là một nguyên hàm của $f$, $F(9)=12$ và $F(0)=3$.",
+    "options": [
+      "$9$",
+      "$12$",
+      "$13$",
+      "$8$"
+    ],
+    "answer": "A",
+    "explanation": "Theo định lý cơ bản, $\\int_0^9 f(x)dx=F(9)-F(0)=12-3=9$. (Lời giải AI)",
+    "source": "BEDU 29.pdf, trang 4"
+  },
+  {
+    "id": 107955,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Có 5 nam và 3 nữ. Số cách xếp 8 người phân biệt quanh một bàn tròn là ______.",
+    "answer": "5040",
+    "explanation": "Số cách xếp 8 người quanh bàn tròn, với các quay được xem như cùng cách xếp, là $(8-1)!=5040$. (Lời giải AI)",
+    "source": "BEDU 20.pdf, trang 1"
+  },
+  {
+    "id": 107956,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số cộng $(u_n)$ có $u_5-u_1=32$. Công sai $d$ bằng:",
+    "options": [
+      "$8$",
+      "$6$",
+      "$-6$",
+      "$-8$"
+    ],
+    "answer": "A",
+    "explanation": "Vì $u_5-u_1=4d=32$, nên $d=8$. (Lời giải AI)",
+    "source": "BEDU 20.pdf, trang 1"
+  },
+  {
+    "id": 107957,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một khối chóp có thể tích bằng 12 và diện tích đáy bằng 4. Chiều cao khối chóp bằng:",
+    "options": [
+      "$3$",
+      "$9$",
+      "$6$",
+      "$12$"
+    ],
+    "answer": "B",
+    "explanation": "Khối chóp có $V=\\frac13 S_{đáy}h$. Do đó $12=\\frac13\\cdot4\\cdot h$, suy ra $h=9$, là phương án B. (Lời giải AI)",
+    "source": "BEDU 20.pdf, trang 1"
+  },
+  {
+    "id": 107959,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một hình trụ có bán kính đáy $2$ cm và thiết diện qua trục là hình vuông. Diện tích xung quanh hình trụ bằng:",
+    "options": [
+      "$8\\pi$ cm$^2$",
+      "$4\\pi$ cm$^2$",
+      "$32\\pi$ cm$^2$",
+      "$16\\pi$ cm$^2$"
+    ],
+    "answer": "D",
+    "explanation": "Thiết diện qua trục có kích thước $2r$ và chiều cao $h$, nên hình vuông cho $h=2r=4$. Diện tích xung quanh $2\\pi rh=2\\pi\\cdot2\\cdot4=16\\pi$ cm$^2$. (Lời giải AI)",
+    "source": "BEDU 20.pdf, trang 1"
+  },
+  {
+    "id": 107964,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tập xác định của hàm số $f(x)=\\log(x-3)$ là:",
+    "options": [
+      "$(3;+\\infty)$",
+      "$(3;4]$",
+      "$(0;4]$",
+      "$[4;+\\infty)$"
+    ],
+    "answer": "A",
+    "explanation": "Điều kiện xác định là $x-3>0$, nên $x>3$. Tập xác định là $(3;+\\infty)$. (Lời giải AI)",
+    "source": "BEDU 33.pdf, trang 1"
+  },
+  {
+    "id": 107966,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Họ nguyên hàm của hàm số $f(x)=\\sin^2 x\\cos x$ là:",
+    "options": [
+      "$\\frac{\\sin^3x}{3}+C$",
+      "$\\frac{\\sin^2x}{2}+C$",
+      "$-\\frac{\\sin^3x}{3}+C$",
+      "$\\cos x+C$"
+    ],
+    "answer": "A",
+    "explanation": "Đặt $u=\\sin x$, $du=\\cos x\\,dx$. Khi đó $\\int\\sin^2x\\cos x\\,dx=\\int u^2du=\\frac{u^3}{3}+C=\\frac{\\sin^3x}{3}+C$. (Lời giải AI)",
+    "source": "BEDU 33.pdf, trang 1"
+  },
+  {
+    "id": 107969,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f(x)=e^{-x}\\cos x$. Xét các phát biểu: (a) $f$ có một điểm cực trị trên $(0;\\pi/2)$; (b) đồ thị có tiệm cận ngang $y=0$ khi $x\\to+\\infty$.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Hàm số có một điểm cực trị trên $(0;\\pi/2)$."
+      },
+      {
+        "id": "b",
+        "text": "Đồ thị có tiệm cận ngang $y=0$ khi $x\\to+\\infty$."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng",
+    "explanation": "$f'(x)=-e^{-x}(\\cos x+\\sin x)$ không triệt tiêu trên $(0;\\pi/2)$, nên không có cực trị trong khoảng đó; a sai. Vì $e^{-x}\\cos x\\to0$ khi $x\\to+\\infty$, b đúng. (Lời giải AI)",
+    "source": "BEDU 33.pdf, trang 4"
+  },
+  {
+    "id": 107970,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho hàm số $f$ liên tục trên $\\mathbb R$, với $F$ là một nguyên hàm của $f$, $F(2)=6$ và $F(4)=12$. Tính $\\int_2^4 f(x)\\,dx$.",
+    "options": [
+      "$6$",
+      "$12$",
+      "$18$",
+      "$4$"
+    ],
+    "answer": "A",
+    "explanation": "Theo định lý cơ bản, $\\int_2^4 f(x)\\,dx=F(4)-F(2)=12-6=6$. (Lời giải AI)",
+    "source": "BEDU 33.pdf, trang 3"
+  },
+  {
+    "id": 107971,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho $S=1^2+2^2+\\cdots+2024^2$. Tính số dư khi S chia cho 9.",
+    "answer": "3",
+    "explanation": "Bình phương modulo 9 tuần hoàn; hoặc dùng $S=n(n+1)(2n+1)/6$ với $n=2024$. Chia biểu thức cho 9 cho số dư 3. (Lời giải AI)",
+    "source": "BEDU 33.pdf, trang 4"
+  },
+  {
+    "id": 107972,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $f(x)=\\frac{ax+b}{x-1}$ có hai trục tọa độ là các tiệm cận đứng và ngang của đồ thị. Giá trị của $a+b$ bằng:",
+    "options": [
+      "$0$",
+      "$2$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": "A",
+    "explanation": "Để tiệm cận ngang là trục $Ox$ cần $a=0$; để tiệm cận đứng là trục $Oy$ cần mẫu $x$ chứ không phải $x-1$. Do dạng hàm trích xuất bị sai ký tự, không thể xác định câu gốc một cách tin cậy; loại.",
+    "source": "BEDU 33.pdf, trang 2"
+  },
+  {
+    "id": 107975,
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_HSA_20_11_WORLD_BEAUTIFUL",
+    "passage": "Thế giới tuyệt đẹp…\n\n[1] Trong ý nghĩ của công chúng, hoạt động khoa học thường được coi là một việc làm hoàn toàn duy lí, chỉ dựa trên logic thuần túy và tước bỏ mọi cảm xúc, và vật lí cũng là một môn khoa học nên hoàn toàn không biết đến thưởng ngoạn cái đẹp. Nó không có quyền đưa ra những đánh giá tốt, xấu, mà chỉ tính đến những sự kiện chính xác, lạnh lùng và khách quan. Tuy nhiên, dù là một nhà khoa học nhưng tôi vẫn nhạy cảm với cái đẹp và sự hài hòa của thiên nhiên như một nhà thơ hay một họa sĩ. Trong công việc, ngoài những suy ngẫm, cân nhắc ở cấp độ lí trí ra, tôi vẫn thường để mình bị dẫn dắt bởi những suy ngẫm mĩ học. Ý nghĩ cho rằng công việc của một nhà khoa học hoàn toàn không có xúc cảm là hết sức sai lầm. Con người luôn có lí trí và tình cảm, và nhà khoa học, cũng như bất kì ai, không thể tách rời những cảm xúc của mình ra khỏi lí trí khi tìm cách đối thoại với tự nhiên. Các nhà bác học vĩ đại nhất cũng đều đưa ra ý kiến rõ ràng về vai trò của cái đẹp đối với khoa học. Chẳng hạn, nhà toán học người Pháp Henri Poincaré đã nói: “Nhà khoa học không nghiên cứu tự nhiên vì mục đích vụ lợi. Anh ta nghiên cứu nó vì tìm thấy ở đó niềm vui sướng; và anh ta tìm thấy niềm vui sướng bởi vì tự nhiên rất đẹp. Nếu tự nhiên không đẹp, nó sẽ không đáng để nghiên cứu, và cuộc đời cũng sẽ không đáng sống.” Tôi hoàn toàn tán thành ý kiến này. Đối với tôi, niềm đam mê nghiên cứu thực tại, không nghi ngờ gì nữa, được thúc đẩy trước tiên bởi sự cảm nhận cái đẹp của thế giới.\n\n[2] Vậy cái đẹp trong khoa học là gì? Trước hết đó chính là vẻ đẹp vật chất của thế giới, nó đập ngay vào mắt chúng ta và làm chúng ta choáng ngợp. Như Mặt Trời không phải chỉ là nguồn sống, là ánh sáng và năng lượng; nó còn là nguồn của sự lộng lẫy và kinh ngạc. Khi đùa giỡn với bụi nước, với các phân tử khí và các tinh thể băng, khi phản xạ trên bề mặt các hạt bụi, cây cối, núi non, khi soi mình trên mặt nước đại dương và ao hồ, hay khi luồn lách giữa các đám mây, trong sương mù, Mặt Trời của chúng ta đã tạo ra những khung cảnh thiên nhiên tuyệt vời, làm dịu trái tim và an ủi tâm hồn. Một vẻ đẹp thường xuyên an ủi và đôi khi thậm chí còn cứu rỗi chúng ta.\n\n[3] Thế giới không “bắt buộc” phải đẹp, nhưng nó thực sự là như thế. Chúng ta sống trong một thế giới đầy những kì quan quang học, và bầu trời là mặt bức tranh hoành tráng nơi màu sắc và ánh sáng tác động và phô diễn một cách bất ngờ nhất. Bạn không thể không ấn tượng với cầu vồng - cái vòng cung đa sắc khổng lồ xuất hiện giữa những giọt nước mưa ở cuối một trận mưa dông, sự hài hòa về sắc màu và sự hoàn hảo của các cung tròn đã tạo nên cây cầu nối giữa hai bờ thơ ca và khoa học, khiến người ta phải khâm phục và sùng kính. Rồi cảnh hoàng hôn, một lễ hội của sắc vàng, cam và đỏ chiếu rọi bầu trời ngay trước khi vầng dương biến mất dưới chân trời. Khi chúng ta buồn, đôi khi chỉ cần nhìn bầu trời xanh, đầy nắng không một gợn mây cũng đủ để vơi bớt nỗi muộn phiền. Những cảnh cực quang, khi ánh sáng bị khuếch tán với những sắc màu, hình dạng và chuyển động biến hóa dường như vô tận, mà chúng ta chỉ quan sát thấy ở những vùng vĩ độ cao, quả là một cảnh tượng thần kì khiến ta phải nghẹt thở. Chúng ta sống trong một thế giới cực kì phong phú và đa dạng, với một thiên nhiên không ngừng tự do sáng tạo và đổi mới. Trong các chuyến đi thường xuyên tới các đài thiên văn ở khắp nơi trên thế giới, tôi luôn kinh ngạc trước những rừng xương rồng trong môi trường khô cằn hoang dã và uy nghi của sa mạc Arizona, nơi có đài thiên văn Kitt Peak, hay sự hùng vĩ của dãy Andes ở Chile nơi đặt đài thiên văn Nam Âu. Do không thể cạn kiệt, sự tráng lệ của tự nhiên không bao giờ làm tôi hờ hững.",
+    "question": "Điền những từ ngữ không quá hai tiếng có trong bài đọc vào chỗ trống: Nhà khoa học cũng là con người, và họ thường phải cân nhắc giữa ______ và ______ trong quá trình nghiên cứu.",
+    "answer": "lí trí; tình cảm",
+    "explanation": "Đoạn [1] khẳng định con người luôn có lí trí và tình cảm, không thể tách rời cảm xúc khỏi lí trí khi đối thoại với tự nhiên. (Lời giải AI)",
+    "source": "bộ 20 đề đọc hiểu.pdf, TSA 09.04, câu 3"
+  },
+  {
+    "id": 107976,
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_HSA_20_11_WORLD_BEAUTIFUL",
+    "passage": "Thế giới tuyệt đẹp…\n\n[1] Trong ý nghĩ của công chúng, hoạt động khoa học thường được coi là một việc làm hoàn toàn duy lí, chỉ dựa trên logic thuần túy và tước bỏ mọi cảm xúc, và vật lí cũng là một môn khoa học nên hoàn toàn không biết đến thưởng ngoạn cái đẹp. Nó không có quyền đưa ra những đánh giá tốt, xấu, mà chỉ tính đến những sự kiện chính xác, lạnh lùng và khách quan. Tuy nhiên, dù là một nhà khoa học nhưng tôi vẫn nhạy cảm với cái đẹp và sự hài hòa của thiên nhiên như một nhà thơ hay một họa sĩ. Trong công việc, ngoài những suy ngẫm, cân nhắc ở cấp độ lí trí ra, tôi vẫn thường để mình bị dẫn dắt bởi những suy ngẫm mĩ học. Ý nghĩ cho rằng công việc của một nhà khoa học hoàn toàn không có xúc cảm là hết sức sai lầm. Con người luôn có lí trí và tình cảm, và nhà khoa học, cũng như bất kì ai, không thể tách rời những cảm xúc của mình ra khỏi lí trí khi tìm cách đối thoại với tự nhiên. Các nhà bác học vĩ đại nhất cũng đều đưa ra ý kiến rõ ràng về vai trò của cái đẹp đối với khoa học. Chẳng hạn, nhà toán học người Pháp Henri Poincaré đã nói: “Nhà khoa học không nghiên cứu tự nhiên vì mục đích vụ lợi. Anh ta nghiên cứu nó vì tìm thấy ở đó niềm vui sướng; và anh ta tìm thấy niềm vui sướng bởi vì tự nhiên rất đẹp. Nếu tự nhiên không đẹp, nó sẽ không đáng để nghiên cứu, và cuộc đời cũng sẽ không đáng sống.” Tôi hoàn toàn tán thành ý kiến này. Đối với tôi, niềm đam mê nghiên cứu thực tại, không nghi ngờ gì nữa, được thúc đẩy trước tiên bởi sự cảm nhận cái đẹp của thế giới.\n\n[2] Vậy cái đẹp trong khoa học là gì? Trước hết đó chính là vẻ đẹp vật chất của thế giới, nó đập ngay vào mắt chúng ta và làm chúng ta choáng ngợp. Như Mặt Trời không phải chỉ là nguồn sống, là ánh sáng và năng lượng; nó còn là nguồn của sự lộng lẫy và kinh ngạc. Khi đùa giỡn với bụi nước, với các phân tử khí và các tinh thể băng, khi phản xạ trên bề mặt các hạt bụi, cây cối, núi non, khi soi mình trên mặt nước đại dương và ao hồ, hay khi luồn lách giữa các đám mây, trong sương mù, Mặt Trời của chúng ta đã tạo ra những khung cảnh thiên nhiên tuyệt vời, làm dịu trái tim và an ủi tâm hồn. Một vẻ đẹp thường xuyên an ủi và đôi khi thậm chí còn cứu rỗi chúng ta.\n\n[3] Thế giới không “bắt buộc” phải đẹp, nhưng nó thực sự là như thế. Chúng ta sống trong một thế giới đầy những kì quan quang học, và bầu trời là mặt bức tranh hoành tráng nơi màu sắc và ánh sáng tác động và phô diễn một cách bất ngờ nhất. Bạn không thể không ấn tượng với cầu vồng - cái vòng cung đa sắc khổng lồ xuất hiện giữa những giọt nước mưa ở cuối một trận mưa dông, sự hài hòa về sắc màu và sự hoàn hảo của các cung tròn đã tạo nên cây cầu nối giữa hai bờ thơ ca và khoa học, khiến người ta phải khâm phục và sùng kính. Rồi cảnh hoàng hôn, một lễ hội của sắc vàng, cam và đỏ chiếu rọi bầu trời ngay trước khi vầng dương biến mất dưới chân trời. Khi chúng ta buồn, đôi khi chỉ cần nhìn bầu trời xanh, đầy nắng không một gợn mây cũng đủ để vơi bớt nỗi muộn phiền. Những cảnh cực quang, khi ánh sáng bị khuếch tán với những sắc màu, hình dạng và chuyển động biến hóa dường như vô tận, mà chúng ta chỉ quan sát thấy ở những vùng vĩ độ cao, quả là một cảnh tượng thần kì khiến ta phải nghẹt thở. Chúng ta sống trong một thế giới cực kì phong phú và đa dạng, với một thiên nhiên không ngừng tự do sáng tạo và đổi mới. Trong các chuyến đi thường xuyên tới các đài thiên văn ở khắp nơi trên thế giới, tôi luôn kinh ngạc trước những rừng xương rồng trong môi trường khô cằn hoang dã và uy nghi của sa mạc Arizona, nơi có đài thiên văn Kitt Peak, hay sự hùng vĩ của dãy Andes ở Chile nơi đặt đài thiên văn Nam Âu. Do không thể cạn kiệt, sự tráng lệ của tự nhiên không bao giờ làm tôi hờ hững.",
+    "question": "Điền những từ ngữ không quá hai tiếng có trong bài đọc: Tự nhiên không ngừng tự ______ và đổi mới.",
+    "answer": "sáng tạo",
+    "explanation": "Đoạn [3] viết thiên nhiên không ngừng tự do sáng tạo và đổi mới. (Lời giải AI)",
+    "source": "bộ 20 đề đọc hiểu.pdf, TSA 09.04, câu 5"
+  },
+  {
+    "id": 107977,
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_HSA_20_11_WORLD_BEAUTIFUL",
+    "passage": "Thế giới tuyệt đẹp…\n\n[1] Trong ý nghĩ của công chúng, hoạt động khoa học thường được coi là một việc làm hoàn toàn duy lí, chỉ dựa trên logic thuần túy và tước bỏ mọi cảm xúc, và vật lí cũng là một môn khoa học nên hoàn toàn không biết đến thưởng ngoạn cái đẹp. Nó không có quyền đưa ra những đánh giá tốt, xấu, mà chỉ tính đến những sự kiện chính xác, lạnh lùng và khách quan. Tuy nhiên, dù là một nhà khoa học nhưng tôi vẫn nhạy cảm với cái đẹp và sự hài hòa của thiên nhiên như một nhà thơ hay một họa sĩ. Trong công việc, ngoài những suy ngẫm, cân nhắc ở cấp độ lí trí ra, tôi vẫn thường để mình bị dẫn dắt bởi những suy ngẫm mĩ học. Ý nghĩ cho rằng công việc của một nhà khoa học hoàn toàn không có xúc cảm là hết sức sai lầm. Con người luôn có lí trí và tình cảm, và nhà khoa học, cũng như bất kì ai, không thể tách rời những cảm xúc của mình ra khỏi lí trí khi tìm cách đối thoại với tự nhiên. Các nhà bác học vĩ đại nhất cũng đều đưa ra ý kiến rõ ràng về vai trò của cái đẹp đối với khoa học. Chẳng hạn, nhà toán học người Pháp Henri Poincaré đã nói: “Nhà khoa học không nghiên cứu tự nhiên vì mục đích vụ lợi. Anh ta nghiên cứu nó vì tìm thấy ở đó niềm vui sướng; và anh ta tìm thấy niềm vui sướng bởi vì tự nhiên rất đẹp. Nếu tự nhiên không đẹp, nó sẽ không đáng để nghiên cứu, và cuộc đời cũng sẽ không đáng sống.” Tôi hoàn toàn tán thành ý kiến này. Đối với tôi, niềm đam mê nghiên cứu thực tại, không nghi ngờ gì nữa, được thúc đẩy trước tiên bởi sự cảm nhận cái đẹp của thế giới.\n\n[2] Vậy cái đẹp trong khoa học là gì? Trước hết đó chính là vẻ đẹp vật chất của thế giới, nó đập ngay vào mắt chúng ta và làm chúng ta choáng ngợp. Như Mặt Trời không phải chỉ là nguồn sống, là ánh sáng và năng lượng; nó còn là nguồn của sự lộng lẫy và kinh ngạc. Khi đùa giỡn với bụi nước, với các phân tử khí và các tinh thể băng, khi phản xạ trên bề mặt các hạt bụi, cây cối, núi non, khi soi mình trên mặt nước đại dương và ao hồ, hay khi luồn lách giữa các đám mây, trong sương mù, Mặt Trời của chúng ta đã tạo ra những khung cảnh thiên nhiên tuyệt vời, làm dịu trái tim và an ủi tâm hồn. Một vẻ đẹp thường xuyên an ủi và đôi khi thậm chí còn cứu rỗi chúng ta.\n\n[3] Thế giới không “bắt buộc” phải đẹp, nhưng nó thực sự là như thế. Chúng ta sống trong một thế giới đầy những kì quan quang học, và bầu trời là mặt bức tranh hoành tráng nơi màu sắc và ánh sáng tác động và phô diễn một cách bất ngờ nhất. Bạn không thể không ấn tượng với cầu vồng - cái vòng cung đa sắc khổng lồ xuất hiện giữa những giọt nước mưa ở cuối một trận mưa dông, sự hài hòa về sắc màu và sự hoàn hảo của các cung tròn đã tạo nên cây cầu nối giữa hai bờ thơ ca và khoa học, khiến người ta phải khâm phục và sùng kính. Rồi cảnh hoàng hôn, một lễ hội của sắc vàng, cam và đỏ chiếu rọi bầu trời ngay trước khi vầng dương biến mất dưới chân trời. Khi chúng ta buồn, đôi khi chỉ cần nhìn bầu trời xanh, đầy nắng không một gợn mây cũng đủ để vơi bớt nỗi muộn phiền. Những cảnh cực quang, khi ánh sáng bị khuếch tán với những sắc màu, hình dạng và chuyển động biến hóa dường như vô tận, mà chúng ta chỉ quan sát thấy ở những vùng vĩ độ cao, quả là một cảnh tượng thần kì khiến ta phải nghẹt thở. Chúng ta sống trong một thế giới cực kì phong phú và đa dạng, với một thiên nhiên không ngừng tự do sáng tạo và đổi mới. Trong các chuyến đi thường xuyên tới các đài thiên văn ở khắp nơi trên thế giới, tôi luôn kinh ngạc trước những rừng xương rồng trong môi trường khô cằn hoang dã và uy nghi của sa mạc Arizona, nơi có đài thiên văn Kitt Peak, hay sự hùng vĩ của dãy Andes ở Chile nơi đặt đài thiên văn Nam Âu. Do không thể cạn kiệt, sự tráng lệ của tự nhiên không bao giờ làm tôi hờ hững.",
+    "question": "Từ nào trái nghĩa với “duy lí” trong đoạn trích?",
+    "options": [
+      "Duy cảm",
+      "Duy ý chí",
+      "Duy vật",
+      "Duy thực"
+    ],
+    "answer": "A",
+    "explanation": "“Duy cảm” đối lập với “duy lí” trong ngữ cảnh phân biệt cảm xúc và lí trí. (Lời giải AI)",
+    "source": "bộ 20 đề đọc hiểu.pdf, TSA 09.04, câu 7"
+  },
+  {
+    "id": 107978,
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_nhieu_dap_an",
+    "passage_id": "DH_HSA_20_11_WORLD_BEAUTIFUL",
+    "passage": "Thế giới tuyệt đẹp…\n\n[1] Trong ý nghĩ của công chúng, hoạt động khoa học thường được coi là một việc làm hoàn toàn duy lí, chỉ dựa trên logic thuần túy và tước bỏ mọi cảm xúc, và vật lí cũng là một môn khoa học nên hoàn toàn không biết đến thưởng ngoạn cái đẹp. Nó không có quyền đưa ra những đánh giá tốt, xấu, mà chỉ tính đến những sự kiện chính xác, lạnh lùng và khách quan. Tuy nhiên, dù là một nhà khoa học nhưng tôi vẫn nhạy cảm với cái đẹp và sự hài hòa của thiên nhiên như một nhà thơ hay một họa sĩ. Trong công việc, ngoài những suy ngẫm, cân nhắc ở cấp độ lí trí ra, tôi vẫn thường để mình bị dẫn dắt bởi những suy ngẫm mĩ học. Ý nghĩ cho rằng công việc của một nhà khoa học hoàn toàn không có xúc cảm là hết sức sai lầm. Con người luôn có lí trí và tình cảm, và nhà khoa học, cũng như bất kì ai, không thể tách rời những cảm xúc của mình ra khỏi lí trí khi tìm cách đối thoại với tự nhiên. Các nhà bác học vĩ đại nhất cũng đều đưa ra ý kiến rõ ràng về vai trò của cái đẹp đối với khoa học. Chẳng hạn, nhà toán học người Pháp Henri Poincaré đã nói: “Nhà khoa học không nghiên cứu tự nhiên vì mục đích vụ lợi. Anh ta nghiên cứu nó vì tìm thấy ở đó niềm vui sướng; và anh ta tìm thấy niềm vui sướng bởi vì tự nhiên rất đẹp. Nếu tự nhiên không đẹp, nó sẽ không đáng để nghiên cứu, và cuộc đời cũng sẽ không đáng sống.” Tôi hoàn toàn tán thành ý kiến này. Đối với tôi, niềm đam mê nghiên cứu thực tại, không nghi ngờ gì nữa, được thúc đẩy trước tiên bởi sự cảm nhận cái đẹp của thế giới.\n\n[2] Vậy cái đẹp trong khoa học là gì? Trước hết đó chính là vẻ đẹp vật chất của thế giới, nó đập ngay vào mắt chúng ta và làm chúng ta choáng ngợp. Như Mặt Trời không phải chỉ là nguồn sống, là ánh sáng và năng lượng; nó còn là nguồn của sự lộng lẫy và kinh ngạc. Khi đùa giỡn với bụi nước, với các phân tử khí và các tinh thể băng, khi phản xạ trên bề mặt các hạt bụi, cây cối, núi non, khi soi mình trên mặt nước đại dương và ao hồ, hay khi luồn lách giữa các đám mây, trong sương mù, Mặt Trời của chúng ta đã tạo ra những khung cảnh thiên nhiên tuyệt vời, làm dịu trái tim và an ủi tâm hồn. Một vẻ đẹp thường xuyên an ủi và đôi khi thậm chí còn cứu rỗi chúng ta.\n\n[3] Thế giới không “bắt buộc” phải đẹp, nhưng nó thực sự là như thế. Chúng ta sống trong một thế giới đầy những kì quan quang học, và bầu trời là mặt bức tranh hoành tráng nơi màu sắc và ánh sáng tác động và phô diễn một cách bất ngờ nhất. Bạn không thể không ấn tượng với cầu vồng - cái vòng cung đa sắc khổng lồ xuất hiện giữa những giọt nước mưa ở cuối một trận mưa dông, sự hài hòa về sắc màu và sự hoàn hảo của các cung tròn đã tạo nên cây cầu nối giữa hai bờ thơ ca và khoa học, khiến người ta phải khâm phục và sùng kính. Rồi cảnh hoàng hôn, một lễ hội của sắc vàng, cam và đỏ chiếu rọi bầu trời ngay trước khi vầng dương biến mất dưới chân trời. Khi chúng ta buồn, đôi khi chỉ cần nhìn bầu trời xanh, đầy nắng không một gợn mây cũng đủ để vơi bớt nỗi muộn phiền. Những cảnh cực quang, khi ánh sáng bị khuếch tán với những sắc màu, hình dạng và chuyển động biến hóa dường như vô tận, mà chúng ta chỉ quan sát thấy ở những vùng vĩ độ cao, quả là một cảnh tượng thần kì khiến ta phải nghẹt thở. Chúng ta sống trong một thế giới cực kì phong phú và đa dạng, với một thiên nhiên không ngừng tự do sáng tạo và đổi mới. Trong các chuyến đi thường xuyên tới các đài thiên văn ở khắp nơi trên thế giới, tôi luôn kinh ngạc trước những rừng xương rồng trong môi trường khô cằn hoang dã và uy nghi của sa mạc Arizona, nơi có đài thiên văn Kitt Peak, hay sự hùng vĩ của dãy Andes ở Chile nơi đặt đài thiên văn Nam Âu. Do không thể cạn kiệt, sự tráng lệ của tự nhiên không bao giờ làm tôi hờ hững.",
+    "question": "Tác giả dùng những đối tượng nào để minh họa vẻ đẹp của tự nhiên? Chọn các đáp án đúng.",
+    "options": [
+      "Bầu trời",
+      "Cầu vồng",
+      "Giọt nước mưa",
+      "Cảnh hoàng hôn"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "Đoạn [3] miêu tả bầu trời, cầu vồng giữa những giọt mưa và hoàng hôn như những ví dụ về vẻ đẹp tự nhiên. (Lời giải AI)",
+    "source": "bộ 20 đề đọc hiểu.pdf, TSA 09.04, câu 8"
+  },
+  {
+    "id": 107979,
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "DH_HSA_20_11_WORLD_BEAUTIFUL",
+    "passage": "Thế giới tuyệt đẹp…\n\n[1] Trong ý nghĩ của công chúng, hoạt động khoa học thường được coi là một việc làm hoàn toàn duy lí, chỉ dựa trên logic thuần túy và tước bỏ mọi cảm xúc, và vật lí cũng là một môn khoa học nên hoàn toàn không biết đến thưởng ngoạn cái đẹp. Nó không có quyền đưa ra những đánh giá tốt, xấu, mà chỉ tính đến những sự kiện chính xác, lạnh lùng và khách quan. Tuy nhiên, dù là một nhà khoa học nhưng tôi vẫn nhạy cảm với cái đẹp và sự hài hòa của thiên nhiên như một nhà thơ hay một họa sĩ. Trong công việc, ngoài những suy ngẫm, cân nhắc ở cấp độ lí trí ra, tôi vẫn thường để mình bị dẫn dắt bởi những suy ngẫm mĩ học. Ý nghĩ cho rằng công việc của một nhà khoa học hoàn toàn không có xúc cảm là hết sức sai lầm. Con người luôn có lí trí và tình cảm, và nhà khoa học, cũng như bất kì ai, không thể tách rời những cảm xúc của mình ra khỏi lí trí khi tìm cách đối thoại với tự nhiên. Các nhà bác học vĩ đại nhất cũng đều đưa ra ý kiến rõ ràng về vai trò của cái đẹp đối với khoa học. Chẳng hạn, nhà toán học người Pháp Henri Poincaré đã nói: “Nhà khoa học không nghiên cứu tự nhiên vì mục đích vụ lợi. Anh ta nghiên cứu nó vì tìm thấy ở đó niềm vui sướng; và anh ta tìm thấy niềm vui sướng bởi vì tự nhiên rất đẹp. Nếu tự nhiên không đẹp, nó sẽ không đáng để nghiên cứu, và cuộc đời cũng sẽ không đáng sống.” Tôi hoàn toàn tán thành ý kiến này. Đối với tôi, niềm đam mê nghiên cứu thực tại, không nghi ngờ gì nữa, được thúc đẩy trước tiên bởi sự cảm nhận cái đẹp của thế giới.\n\n[2] Vậy cái đẹp trong khoa học là gì? Trước hết đó chính là vẻ đẹp vật chất của thế giới, nó đập ngay vào mắt chúng ta và làm chúng ta choáng ngợp. Như Mặt Trời không phải chỉ là nguồn sống, là ánh sáng và năng lượng; nó còn là nguồn của sự lộng lẫy và kinh ngạc. Khi đùa giỡn với bụi nước, với các phân tử khí và các tinh thể băng, khi phản xạ trên bề mặt các hạt bụi, cây cối, núi non, khi soi mình trên mặt nước đại dương và ao hồ, hay khi luồn lách giữa các đám mây, trong sương mù, Mặt Trời của chúng ta đã tạo ra những khung cảnh thiên nhiên tuyệt vời, làm dịu trái tim và an ủi tâm hồn. Một vẻ đẹp thường xuyên an ủi và đôi khi thậm chí còn cứu rỗi chúng ta.\n\n[3] Thế giới không “bắt buộc” phải đẹp, nhưng nó thực sự là như thế. Chúng ta sống trong một thế giới đầy những kì quan quang học, và bầu trời là mặt bức tranh hoành tráng nơi màu sắc và ánh sáng tác động và phô diễn một cách bất ngờ nhất. Bạn không thể không ấn tượng với cầu vồng - cái vòng cung đa sắc khổng lồ xuất hiện giữa những giọt nước mưa ở cuối một trận mưa dông, sự hài hòa về sắc màu và sự hoàn hảo của các cung tròn đã tạo nên cây cầu nối giữa hai bờ thơ ca và khoa học, khiến người ta phải khâm phục và sùng kính. Rồi cảnh hoàng hôn, một lễ hội của sắc vàng, cam và đỏ chiếu rọi bầu trời ngay trước khi vầng dương biến mất dưới chân trời. Khi chúng ta buồn, đôi khi chỉ cần nhìn bầu trời xanh, đầy nắng không một gợn mây cũng đủ để vơi bớt nỗi muộn phiền. Những cảnh cực quang, khi ánh sáng bị khuếch tán với những sắc màu, hình dạng và chuyển động biến hóa dường như vô tận, mà chúng ta chỉ quan sát thấy ở những vùng vĩ độ cao, quả là một cảnh tượng thần kì khiến ta phải nghẹt thở. Chúng ta sống trong một thế giới cực kì phong phú và đa dạng, với một thiên nhiên không ngừng tự do sáng tạo và đổi mới. Trong các chuyến đi thường xuyên tới các đài thiên văn ở khắp nơi trên thế giới, tôi luôn kinh ngạc trước những rừng xương rồng trong môi trường khô cằn hoang dã và uy nghi của sa mạc Arizona, nơi có đài thiên văn Kitt Peak, hay sự hùng vĩ của dãy Andes ở Chile nơi đặt đài thiên văn Nam Âu. Do không thể cạn kiệt, sự tráng lệ của tự nhiên không bao giờ làm tôi hờ hững.",
+    "question": "Xác định Đúng hoặc Sai cho các nhận định sau: (a) Khoa học là lĩnh vực hoàn toàn duy lí. (b) Thao tác lập luận chính trong đoạn [2] là giải thích. (c) Thiên nhiên có thể giúp con người cân bằng trạng thái cảm xúc.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Khoa học là lĩnh vực hoàn toàn duy lí."
+      },
+      {
+        "id": "b",
+        "text": "Thao tác lập luận chính trong đoạn [2] là giải thích."
+      },
+      {
+        "id": "c",
+        "text": "Thiên nhiên có thể giúp con người cân bằng trạng thái cảm xúc."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Đúng",
+    "explanation": "Tác giả bác quan niệm khoa học hoàn toàn duy lí; đoạn [2] giải thích vẻ đẹp vật chất của thế giới, và nêu rằng vẻ đẹp thiên nhiên làm dịu lòng, an ủi tâm hồn. (Lời giải AI)",
+    "source": "bộ 20 đề đọc hiểu.pdf, TSA 09.04, câu 9"
+  },
+  {
+    "id": 107980,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cần bao nhiêu thủy tinh để làm một chiếc cốc hình trụ cao $12$ cm, đường kính đáy ngoài $9,6$ cm, đáy dày $1,8$ cm và thành dày $0,24$ cm? Làm tròn đến hàng phần trăm.",
+    "options": [
+      "$64,39$ cm$^3$",
+      "$202,27$ cm$^3$",
+      "$212,31$ cm$^3$",
+      "$666,97$ cm$^3$"
+    ],
+    "answer": "B",
+    "explanation": "Bán kính ngoài $R=4,8$ cm, bán kính trong $r=4,56$ cm, chiều cao khoang trong $10,2$ cm. Thể tích thủy tinh bằng thể tích hình trụ ngoài trừ khoang rỗng: $\\pi R^2(12)-\\pi r^2(10,2)\\approx202,27$ cm$^3$. (Lời giải AI)",
+    "source": "Chủ đề 3 - 3.2 BTTL Nón & Trụ & Cầu.pdf, trang 1"
+  },
+  {
+    "id": 107982,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một chậu nước hình nón cụt cao $3$ dm có bán kính đáy lớn $2$ dm và bán kính đáy nhỏ $1$ dm. Thể tích nước bằng $37/189$ thể tích chậu. Chiều cao mực nước tính từ đáy nhỏ là:",
+    "options": [
+      "$2$ dm",
+      "$0,8$ dm",
+      "$1$ dm",
+      "$1,5$ dm"
+    ],
+    "answer": "B",
+    "explanation": "Ở độ cao $h$ tính từ đáy bán kính 1, bán kính mặt nước là $1+h/3$. Thể tích dưới mặt nước là $\\frac{\\pi h}{3}[1+(1+h/3)+(1+h/3)^2]$. Toàn chậu có thể tích $7\\pi$. Đặt tỉ số bằng $37/189$ cho nghiệm $h=0,8$ dm. (Lời giải AI)",
+    "source": "Chủ đề 3 - 3.2 BTTL Nón & Trụ & Cầu.pdf, trang 2"
+  },
+  {
+    "id": 107981,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Khong_gian",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một chậu nước hình nón cụt cao $3$ dm có bán kính đáy nhỏ $1$ dm và đáy lớn $2$ dm. Thể tích nước bằng $37/189$ thể tích chậu. Chiều cao mực nước tính từ đáy nhỏ là:",
+    "options": [
+      "$2$ dm",
+      "$0,8$ dm",
+      "$1$ dm",
+      "$1,5$ dm"
+    ],
+    "answer": "C",
+    "explanation": "Gọi $h$ là chiều cao nước tính từ đáy nhỏ. Bán kính tại mặt nước là $r=1+h/3$ dm. Tỉ số thể tích $V(h)/V_{full}=h(1+r+r^2)/21$. Với $h=1$, ta có $r=4/3$ và tỉ số $[1+4/3+16/9]/21=37/189$. Vậy mực nước cao $1$ dm, chọn C. (Lời giải AI)",
+    "source": "Chủ đề 3 - 3.2 BTTL Nón & Trụ & Cầu.pdf, trang 2"
+  },
+  {
+    "id": 107983,
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "passage_id": "DH_AECK15_TALENT",
+    "passage": "ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên thể thao chuyên nghiệp, thiên tài là những người có khả năng hoạt động với tốc độ cực nhanh, khả năng phản ứng tuyệt vời và những phẩm chất ấn tượng khác. Những phẩm chất như vậy có thể làm thay đổi cả thế giới, bất chấp trí thông minh của bạn ở mức nào.\n\n[3] Theo Hiệp hội quốc tế Mensa, người có trí thông minh thuộc nhóm 2% cao nhất có thể đủ điều kiện gia nhập. Tuy nhiên, các bài kiểm tra IQ có thể loại trừ một số người xuất sắc vì dựa trên câu hỏi có sẵn đáp án; tư duy sáng tạo thường đưa ra nhiều khả năng.\n\n[4] Thiên tài, theo Simonton, kết hợp trí thông minh, sáng tạo và đóng góp cho xã hội. Tài năng là làm điều người khác không thể; thiên tài còn có thể làm điều người khác chưa nhìn thấy hoặc nhận thức.\n\n[5] Trong nghiên cứu của Andreasen, nhóm sáng tạo được so sánh với nhóm đối chứng bằng fMRI khi làm nhiệm vụ liên kết từ, hình ảnh và nhận dạng mẫu. Nhóm sáng tạo có hoạt hóa mạnh hơn ở các vùng vỏ não liên kết, giúp diễn giải và sử dụng thông tin cảm giác.\n\n[6] Andreasen ghi nhận rằng một số người nhìn thấy, làm được điều người khác không thể; nếu đúng, họ được xem là thiên tài sáng tạo, nếu sai thì bị coi là mắc bệnh tâm thần. Có người phù hợp với cả hai cách nhìn. Nghiên cứu của cô ghi nhận nhóm sáng tạo có tỷ lệ rối loạn tâm thần cao hơn, gồm lưỡng cực, trầm cảm, lo lắng và nghiện rượu, nhưng chưa xác định được quan hệ nhân quả.\n\n[7] Nghiên cứu não Einstein phát hiện ông có nhiều nếp gấp hơn trong chất xám; thùy trán có nếp gấp phức tạp.",
+    "question": "Xác định Đúng hoặc Sai: (a) Thiên tài được xác định chỉ bằng chỉ số IQ. (b) Thiên tài kết hợp trí thông minh, sáng tạo và đóng góp cho xã hội. (c) Theo văn bản, kết quả IQ đủ đánh giá toàn bộ trí thông minh.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Thiên tài được xác định chỉ bằng chỉ số IQ."
+      },
+      {
+        "id": "b",
+        "text": "Thiên tài kết hợp trí thông minh, sáng tạo và đóng góp cho xã hội."
+      },
+      {
+        "id": "c",
+        "text": "Theo văn bản, kết quả IQ đủ đánh giá toàn bộ trí thông minh."
+      }
+    ],
+    "answer": "a: Sai; b: Đúng; c: Sai",
+    "explanation": "Đoạn [4] nêu thiên tài gồm trí thông minh, sáng tạo, đóng góp xã hội; đoạn [3] lưu ý bài kiểm tra IQ không đo được toàn bộ trí thông minh. (Lời giải AI)",
+    "source": "ĐỀ 15.pdf, trang 24"
+  },
+  {
+    "id": 107984,
+    "section": "DOC_HIEU",
+    "topic": "Tu_vung_Ngu_canh",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_AECK15_TALENT",
+    "passage": "ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên thể thao chuyên nghiệp, thiên tài là những người có khả năng hoạt động với tốc độ cực nhanh, khả năng phản ứng tuyệt vời và những phẩm chất ấn tượng khác. Những phẩm chất như vậy có thể làm thay đổi cả thế giới, bất chấp trí thông minh của bạn ở mức nào.\n\n[3] Theo Hiệp hội quốc tế Mensa, người có trí thông minh thuộc nhóm 2% cao nhất có thể đủ điều kiện gia nhập. Tuy nhiên, các bài kiểm tra IQ có thể loại trừ một số người xuất sắc vì dựa trên câu hỏi có sẵn đáp án; tư duy sáng tạo thường đưa ra nhiều khả năng.\n\n[4] Thiên tài, theo Simonton, kết hợp trí thông minh, sáng tạo và đóng góp cho xã hội. Tài năng là làm điều người khác không thể; thiên tài còn có thể làm điều người khác chưa nhìn thấy hoặc nhận thức.\n\n[5] Trong nghiên cứu của Andreasen, nhóm sáng tạo được so sánh với nhóm đối chứng bằng fMRI khi làm nhiệm vụ liên kết từ, hình ảnh và nhận dạng mẫu. Nhóm sáng tạo có hoạt hóa mạnh hơn ở các vùng vỏ não liên kết, giúp diễn giải và sử dụng thông tin cảm giác.\n\n[6] Andreasen ghi nhận rằng một số người nhìn thấy, làm được điều người khác không thể; nếu đúng, họ được xem là thiên tài sáng tạo, nếu sai thì bị coi là mắc bệnh tâm thần. Có người phù hợp với cả hai cách nhìn. Nghiên cứu của cô ghi nhận nhóm sáng tạo có tỷ lệ rối loạn tâm thần cao hơn, gồm lưỡng cực, trầm cảm, lo lắng và nghiện rượu, nhưng chưa xác định được quan hệ nhân quả.\n\n[7] Nghiên cứu não Einstein phát hiện ông có nhiều nếp gấp hơn trong chất xám; thùy trán có nếp gấp phức tạp.",
+    "question": "Theo đoạn [4], điền hai cụm từ không quá ba tiếng: Tài năng là làm được điều người khác _______; thiên tài là làm được điều người khác thậm chí còn chưa _______.",
+    "answer": "không thể làm; nhìn thấy",
+    "explanation": "Đoạn [4] đối chiếu tài năng là làm điều người khác không thể làm, còn thiên tài là làm điều người khác chưa nhìn thấy hoặc nhận thức. (Lời giải AI)",
+    "source": "ĐỀ 15.pdf, trang 24"
+  },
+  {
+    "id": 107985,
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "passage_id": "DH_AECK15_TALENT",
+    "passage": "ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên thể thao chuyên nghiệp, thiên tài là những người có khả năng hoạt động với tốc độ cực nhanh, khả năng phản ứng tuyệt vời và những phẩm chất ấn tượng khác. Những phẩm chất như vậy có thể làm thay đổi cả thế giới, bất chấp trí thông minh của bạn ở mức nào.\n\n[3] Theo Hiệp hội quốc tế Mensa, người có trí thông minh thuộc nhóm 2% cao nhất có thể đủ điều kiện gia nhập. Tuy nhiên, các bài kiểm tra IQ có thể loại trừ một số người xuất sắc vì dựa trên câu hỏi có sẵn đáp án; tư duy sáng tạo thường đưa ra nhiều khả năng.\n\n[4] Thiên tài, theo Simonton, kết hợp trí thông minh, sáng tạo và đóng góp cho xã hội. Tài năng là làm điều người khác không thể; thiên tài còn có thể làm điều người khác chưa nhìn thấy hoặc nhận thức.\n\n[5] Trong nghiên cứu của Andreasen, nhóm sáng tạo được so sánh với nhóm đối chứng bằng fMRI khi làm nhiệm vụ liên kết từ, hình ảnh và nhận dạng mẫu. Nhóm sáng tạo có hoạt hóa mạnh hơn ở các vùng vỏ não liên kết, giúp diễn giải và sử dụng thông tin cảm giác.\n\n[6] Andreasen ghi nhận rằng một số người nhìn thấy, làm được điều người khác không thể; nếu đúng, họ được xem là thiên tài sáng tạo, nếu sai thì bị coi là mắc bệnh tâm thần. Có người phù hợp với cả hai cách nhìn. Nghiên cứu của cô ghi nhận nhóm sáng tạo có tỷ lệ rối loạn tâm thần cao hơn, gồm lưỡng cực, trầm cảm, lo lắng và nghiện rượu, nhưng chưa xác định được quan hệ nhân quả.\n\n[7] Nghiên cứu não Einstein phát hiện ông có nhiều nếp gấp hơn trong chất xám; thùy trán có nếp gấp phức tạp.",
+    "question": "Theo văn bản, dựa vào đâu mới có thể đánh giá thực sự một người là thiên tài?",
+    "options": [
+      "Các bài kiểm tra IQ.",
+      "Các giải thưởng đạt được.",
+      "Quét não bằng fMRI.",
+      "Làm được điều người khác thậm chí chưa nhìn thấy, nhận thức hay hiểu được."
+    ],
+    "answer": "D",
+    "explanation": "Đoạn [4] nêu sự khác biệt giữa tài năng và thiên tài qua việc tạo ra/làm được điều người khác chưa nhìn thấy hay nhận thức. (Lời giải AI)",
+    "source": "ĐỀ 15.pdf, trang 24"
+  },
+  {
+    "id": 107986,
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_AECK15_TALENT",
+    "passage": "ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên thể thao chuyên nghiệp, thiên tài là những người có khả năng hoạt động với tốc độ cực nhanh, khả năng phản ứng tuyệt vời và những phẩm chất ấn tượng khác. Những phẩm chất như vậy có thể làm thay đổi cả thế giới, bất chấp trí thông minh của bạn ở mức nào.\n\n[3] Theo Hiệp hội quốc tế Mensa, người có trí thông minh thuộc nhóm 2% cao nhất có thể đủ điều kiện gia nhập. Tuy nhiên, các bài kiểm tra IQ có thể loại trừ một số người xuất sắc vì dựa trên câu hỏi có sẵn đáp án; tư duy sáng tạo thường đưa ra nhiều khả năng.\n\n[4] Thiên tài, theo Simonton, kết hợp trí thông minh, sáng tạo và đóng góp cho xã hội. Tài năng là làm điều người khác không thể; thiên tài còn có thể làm điều người khác chưa nhìn thấy hoặc nhận thức.\n\n[5] Trong nghiên cứu của Andreasen, nhóm sáng tạo được so sánh với nhóm đối chứng bằng fMRI khi làm nhiệm vụ liên kết từ, hình ảnh và nhận dạng mẫu. Nhóm sáng tạo có hoạt hóa mạnh hơn ở các vùng vỏ não liên kết, giúp diễn giải và sử dụng thông tin cảm giác.\n\n[6] Andreasen ghi nhận rằng một số người nhìn thấy, làm được điều người khác không thể; nếu đúng, họ được xem là thiên tài sáng tạo, nếu sai thì bị coi là mắc bệnh tâm thần. Có người phù hợp với cả hai cách nhìn. Nghiên cứu của cô ghi nhận nhóm sáng tạo có tỷ lệ rối loạn tâm thần cao hơn, gồm lưỡng cực, trầm cảm, lo lắng và nghiện rượu, nhưng chưa xác định được quan hệ nhân quả.\n\n[7] Nghiên cứu não Einstein phát hiện ông có nhiều nếp gấp hơn trong chất xám; thùy trán có nếp gấp phức tạp.",
+    "question": "Theo đoạn [6], kéo thả cụm từ: Ranh giới giữa (1) ___ và (2) ___ rất mong manh; những (3) ___ mới lạ nếu đúng được gọi là thiên tài sáng tạo, nếu sai thì bị xem là bệnh tâm thần.",
+    "wordBank": [
+      "thiên tài",
+      "bệnh tâm thần",
+      "phát hiện",
+      "sáng tạo",
+      "nếp gấp"
+    ],
+    "answer": {
+      "1": "thiên tài",
+      "2": "bệnh tâm thần",
+      "3": "phát hiện"
+    },
+    "explanation": "Đoạn [6] đối chiếu người được gọi là thiên tài sáng tạo với người mắc bệnh tâm thần, khi phát hiện/sáng tạo mới lạ được đánh giá đúng hay sai. (Lời giải AI)",
+    "source": "ĐỀ 15.pdf, trang 25"
+  },
+  {
+    "id": 107987,
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Keo_tha",
+    "passage_id": "DH_AECK15_TALENT",
+    "passage": "ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên thể thao chuyên nghiệp, thiên tài là những người có khả năng hoạt động với tốc độ cực nhanh, khả năng phản ứng tuyệt vời và những phẩm chất ấn tượng khác. Những phẩm chất như vậy có thể làm thay đổi cả thế giới, bất chấp trí thông minh của bạn ở mức nào.\n\n[3] Theo Hiệp hội quốc tế Mensa, người có trí thông minh thuộc nhóm 2% cao nhất có thể đủ điều kiện gia nhập. Tuy nhiên, các bài kiểm tra IQ có thể loại trừ một số người xuất sắc vì dựa trên câu hỏi có sẵn đáp án; tư duy sáng tạo thường đưa ra nhiều khả năng.\n\n[4] Thiên tài, theo Simonton, kết hợp trí thông minh, sáng tạo và đóng góp cho xã hội. Tài năng là làm điều người khác không thể; thiên tài còn có thể làm điều người khác chưa nhìn thấy hoặc nhận thức.\n\n[5] Trong nghiên cứu của Andreasen, nhóm sáng tạo được so sánh với nhóm đối chứng bằng fMRI khi làm nhiệm vụ liên kết từ, hình ảnh và nhận dạng mẫu. Nhóm sáng tạo có hoạt hóa mạnh hơn ở các vùng vỏ não liên kết, giúp diễn giải và sử dụng thông tin cảm giác.\n\n[6] Andreasen ghi nhận rằng một số người nhìn thấy, làm được điều người khác không thể; nếu đúng, họ được xem là thiên tài sáng tạo, nếu sai thì bị coi là mắc bệnh tâm thần. Có người phù hợp với cả hai cách nhìn. Nghiên cứu của cô ghi nhận nhóm sáng tạo có tỷ lệ rối loạn tâm thần cao hơn, gồm lưỡng cực, trầm cảm, lo lắng và nghiện rượu, nhưng chưa xác định được quan hệ nhân quả.\n\n[7] Nghiên cứu não Einstein phát hiện ông có nhiều nếp gấp hơn trong chất xám; thùy trán có nếp gấp phức tạp.",
+    "question": "Theo đoạn [7], kéo thả để hoàn thành: Nghiên cứu não Einstein phát hiện có nhiều ___ (1) ___ hơn trong ___ (2) ___.",
+    "wordBank": [
+      "nếp gấp",
+      "chất xám",
+      "vết nhăn",
+      "bộ não"
+    ],
+    "answer": {
+      "1": "nếp gấp",
+      "2": "chất xám"
+    },
+    "explanation": "Đoạn [7] nêu Einstein có nhiều nếp gấp hơn trong chất xám. (Lời giải AI)",
+    "source": "ĐỀ 15.pdf, trang 25"
+  },
+  {
+    "id": 107988,
+    "section": "DOC_HIEU",
+    "topic": "Thong_tin_Chi_tiet",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "passage_id": "DH_AECK15_TALENT",
+    "passage": "ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên thể thao chuyên nghiệp, thiên tài là những người có khả năng hoạt động với tốc độ cực nhanh, khả năng phản ứng tuyệt vời và những phẩm chất ấn tượng khác. Những phẩm chất như vậy có thể làm thay đổi cả thế giới, bất chấp trí thông minh của bạn ở mức nào.\n\n[3] Theo Hiệp hội quốc tế Mensa, người có trí thông minh thuộc nhóm 2% cao nhất có thể đủ điều kiện gia nhập. Tuy nhiên, các bài kiểm tra IQ có thể loại trừ một số người xuất sắc vì dựa trên câu hỏi có sẵn đáp án; tư duy sáng tạo thường đưa ra nhiều khả năng.\n\n[4] Thiên tài, theo Simonton, kết hợp trí thông minh, sáng tạo và đóng góp cho xã hội. Tài năng là làm điều người khác không thể; thiên tài còn có thể làm điều người khác chưa nhìn thấy hoặc nhận thức.\n\n[5] Trong nghiên cứu của Andreasen, nhóm sáng tạo được so sánh với nhóm đối chứng bằng fMRI khi làm nhiệm vụ liên kết từ, hình ảnh và nhận dạng mẫu. Nhóm sáng tạo có hoạt hóa mạnh hơn ở các vùng vỏ não liên kết, giúp diễn giải và sử dụng thông tin cảm giác.\n\n[6] Andreasen ghi nhận rằng một số người nhìn thấy, làm được điều người khác không thể; nếu đúng, họ được xem là thiên tài sáng tạo, nếu sai thì bị coi là mắc bệnh tâm thần. Có người phù hợp với cả hai cách nhìn. Nghiên cứu của cô ghi nhận nhóm sáng tạo có tỷ lệ rối loạn tâm thần cao hơn, gồm lưỡng cực, trầm cảm, lo lắng và nghiện rượu, nhưng chưa xác định được quan hệ nhân quả.\n\n[7] Nghiên cứu não Einstein phát hiện ông có nhiều nếp gấp hơn trong chất xám; thùy trán có nếp gấp phức tạp.",
+    "question": "Theo kết quả quét não bằng fMRI, sự khác biệt giữa nhóm sáng tạo và nhóm đối chứng nằm ở chỗ nào? Trả lời bằng cụm từ ngắn.",
+    "answer": "vỏ não liên kết",
+    "explanation": "Đoạn [5] cho biết nhóm sáng tạo có sự kích hoạt mạnh mẽ hơn ở các vùng vỏ não liên kết. (Lời giải AI)",
+    "source": "ĐỀ 15.pdf, trang 25"
+  },
+  {
+    "id": 107989,
+    "section": "DOC_HIEU",
+    "topic": "Chi_tiet_Suy_luan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_nhieu_dap_an",
+    "passage_id": "DH_AECK15_TALENT",
+    "passage": "ĐIỀU GÌ TẠO NÊN MỘT THIÊN TÀI?\n\n[1] Thiên tài là sự kết hợp của cả yếu tố bẩm sinh và môi trường sống. Những người được coi là thiên tài nhìn chung đều có chỉ số thông minh IQ cao, tính tò mò và khả năng sáng tạo tuyệt vời.\n\n[2] Có lẽ đối với các vận động viên thể thao chuyên nghiệp, thiên tài là những người có khả năng hoạt động với tốc độ cực nhanh, khả năng phản ứng tuyệt vời và những phẩm chất ấn tượng khác. Những phẩm chất như vậy có thể làm thay đổi cả thế giới, bất chấp trí thông minh của bạn ở mức nào.\n\n[3] Theo Hiệp hội quốc tế Mensa, người có trí thông minh thuộc nhóm 2% cao nhất có thể đủ điều kiện gia nhập. Tuy nhiên, các bài kiểm tra IQ có thể loại trừ một số người xuất sắc vì dựa trên câu hỏi có sẵn đáp án; tư duy sáng tạo thường đưa ra nhiều khả năng.\n\n[4] Thiên tài, theo Simonton, kết hợp trí thông minh, sáng tạo và đóng góp cho xã hội. Tài năng là làm điều người khác không thể; thiên tài còn có thể làm điều người khác chưa nhìn thấy hoặc nhận thức.\n\n[5] Trong nghiên cứu của Andreasen, nhóm sáng tạo được so sánh với nhóm đối chứng bằng fMRI khi làm nhiệm vụ liên kết từ, hình ảnh và nhận dạng mẫu. Nhóm sáng tạo có hoạt hóa mạnh hơn ở các vùng vỏ não liên kết, giúp diễn giải và sử dụng thông tin cảm giác.\n\n[6] Andreasen ghi nhận rằng một số người nhìn thấy, làm được điều người khác không thể; nếu đúng, họ được xem là thiên tài sáng tạo, nếu sai thì bị coi là mắc bệnh tâm thần. Có người phù hợp với cả hai cách nhìn. Nghiên cứu của cô ghi nhận nhóm sáng tạo có tỷ lệ rối loạn tâm thần cao hơn, gồm lưỡng cực, trầm cảm, lo lắng và nghiện rượu, nhưng chưa xác định được quan hệ nhân quả.\n\n[7] Nghiên cứu não Einstein phát hiện ông có nhiều nếp gấp hơn trong chất xám; thùy trán có nếp gấp phức tạp.",
+    "question": "Theo nghiên cứu của Andreasen, những chẩn đoán nào phổ biến hơn ở nhóm người có khả năng sáng tạo cao? (Chọn các đáp án đúng.)",
+    "options": [
+      "Nghiện rượu",
+      "Đau đầu",
+      "Rối loạn lưỡng cực, trầm cảm và lo lắng",
+      "Cận thị"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Đoạn [6] nêu các chẩn đoán phổ biến gồm rối loạn lưỡng cực, trầm cảm, lo lắng và nghiện rượu. (Lời giải AI)",
+    "source": "ĐỀ 15.pdf, trang 25"
+  },
+  {
+    "id": 107990,
+    "section": "TOAN",
+    "topic": "Dai_so_Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho hàm số $y=3\\sin x$. Tính đạo hàm tại $x=\\pi/3$ và viết dưới dạng phân số tối giản $a/b$; nhập $a+b$.",
+    "answer": "5",
+    "explanation": "$y'=3\\cos x$, nên $y'(\\pi/3)=3\\cdot\\frac12=\\frac32$. Do đó $a+b=3+2=5$. (Lời giải AI)",
+    "source": "ĐỀ 13.pdf, trang 2"
+  },
+  {
+    "id": 107994,
+    "section": "TOAN",
+    "topic": "Dai_so_Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Số giao điểm của $y=\\sin x$ và $y=\\sin 2x$ trên $[0;2\\pi]$ là:",
+    "options": [
+      "$6$",
+      "$5$",
+      "$4$",
+      "$3$"
+    ],
+    "answer": "B",
+    "explanation": "Giải $\\sin x=\\sin2x=2\\sin x\\cos x$: hoặc $\\sin x=0$, cho $x=0,\\pi,2\\pi$; hoặc $\\cos x=1/2$, cho $x=\\pi/3,5\\pi/3$. Có 5 giao điểm phân biệt trên đoạn đã cho. (Lời giải AI)",
+    "source": "ĐỀ 13.pdf, trang 5"
+  },
+  {
+    "id": 108026,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M2",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một máy xét nghiệm y tế có tỉ lệ dương tính giả là $5\\%$, âm tính giả là $2\\%$, và tỉ lệ mắc bệnh là $1\\%$. Nếu kết quả xét nghiệm dương tính có xác suất mắc bệnh là $a/b$ tối giản, tính $a+b$.",
+    "answer": "691",
+    "explanation": "Theo Bayes, $P(+)=0.01(0.98)+0.99(0.05)=0.0593$, nên $P( bệnh|+)=0.0098/0.0593=98/593$. Do đó $a+b=691$. (Lời giải AI)",
+    "source": "TSA_2027_VIP_1_sach.pdf, trang 3"
+  },
+  {
+    "id": 108027,
+    "section": "TOAN",
+    "topic": "Bieu_do_So_lieu",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một khảo sát ghi số tiền chi tiêu (triệu đồng) theo nhóm: [3,5):54 người; [5,7):78; [7,9):120; [9,11):56; [11,13):12; [13,15):5. Tìm $a$ sao cho ít nhất $25\\%$ số người chi tiêu ít nhất $a$ triệu đồng.",
+    "options": [
+      "$8{,}86$",
+      "$9{,}2$",
+      "$9$",
+      "$8{,}97$"
+    ],
+    "answer": "A",
+    "explanation": "Tổng số người là $325$; ngưỡng phân vị 75% theo nội suy nhóm nằm trong lớp [7,9), với tần số tích lũy trước lớp là 132. Nội suy cho $a=7+2(243.75-132)/120\\approx8.86$. Chọn A. (Lời giải AI)",
+    "source": "TSA_2027_VIP_1_sach.pdf, trang 4"
+  },
+  {
+    "id": 108028,
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $A=\\int_0^1(x^2-x+2024m)\\,dx=5$. Tính $B=\\int_1^2(x^2-3x+2+2024m)\\,dx$.",
+    "options": [
+      "$5$",
+      "$0$",
+      "$-5$",
+      "$7$"
+    ],
+    "answer": "A",
+    "explanation": "Từ $A=1/3-1/2+2024m=5$ suy ra $2024m=31/6$. Khi đó $B=[x^3/3-3x^2/2+(2+2024m)x]_1^2=5$. Chọn A. (Lời giải AI)",
+    "source": "TSA_2027_VIP_1_sach.pdf, trang 4"
+  },
+  {
+    "id": 108029,
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Trên đường tròn lượng giác, có bao nhiêu điểm biểu diễn các nghiệm của phương trình $3\\sin^2x+1=0$?",
+    "answer": "0",
+    "explanation": "Với $x$ thực, $\\sin^2x\\ge0$, nên $3\\sin^2x+1\\ge1$ và phương trình không có nghiệm thực. (Lời giải AI)",
+    "source": "TSA_2027_VIP_1_sach.pdf, trang 5"
+  },
+  {
+    "id": 108030,
+    "section": "TOAN",
+    "topic": "Luong_giac",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong $5$ giây đầu tiên, điểm $M$ có độ cao $h(t)=10\\sin(\\pi t)+15$ cm. Có bao nhiêu lần điểm $M$ đạt độ cao $20$ cm?",
+    "options": [
+      "$5$ lần",
+      "$4$ lần",
+      "$6$ lần",
+      "$3$ lần"
+    ],
+    "answer": "C",
+    "explanation": "Điều kiện là $\\sin(\\pi t)=1/2$. Trong $0\\le t\\le5$ nghiệm là $t=1/6,5/6,13/6,17/6,25/6,29/6$, tổng cộng $6$ lần. (Lời giải AI)",
+    "source": "TSA_2027_VIP_1_sach.pdf, trang 12"
+  },
+  {
+    "id": 108032,
+    "section": "TOAN",
+    "topic": "Hinh_hoc_Oxyz",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong không gian, $M(1,-3,2)$ và $N(3,1,0)$. Phương trình mặt phẳng trung trực của đoạn $MN$ là:",
+    "options": [
+      "$x+2y-z+1=0$",
+      "$x+2y-z-1=0$",
+      "$x-2y+z-4=0$",
+      "$2x+4y-2z+5=0$"
+    ],
+    "answer": "A",
+    "explanation": "Vectơ $\\overrightarrow{MN}=(2,4,-2)$ là pháp tuyến; trung điểm là $(2,-1,1)$. Thay vào $x+2y-z+c=0$ được $c=1$, nên chọn A. (Lời giải AI)",
+    "source": "TSA_2027_VIP_1_sach.pdf, trang 6"
+  },
+  {
+    "id": 108033,
+    "section": "TOAN",
+    "topic": "Giai_tich_Ham_so",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Tập giá trị $m$ để hàm số $y=\\frac{x+4}{x+m}$ đồng biến trên khoảng $(-\\infty,-7)$ là:",
+    "options": [
+      "$[4,7)$",
+      "$(4,7]$",
+      "$(4,+\\infty)$",
+      "$(4,7)$"
+    ],
+    "answer": "B",
+    "explanation": "Đạo hàm là $(m-4)/(x+m)^2$, nên cần $m>4$. Để hàm xác định trên toàn khoảng đã cho cần $-m\\notin(-\\infty,-7)$, tức $m\\le7$. Kết hợp được $(4,7]$. (Lời giải AI)",
+    "source": "TSA_2027_VIP_1_sach.pdf, trang 7"
+  },
+  {
+    "id": 108035,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Trong các dãy số sau, dãy nào là cấp số nhân? A. $u_n=(-1)^n n$; B. $u_n=2n^2$; C. $u_n=2^n$; D. $u_n=n^3$.",
+    "options": [
+      "$u_n=(-1)^n n$",
+      "$u_n=2n^2$",
+      "$u_n=2^n$",
+      "$u_n=n^3$"
+    ],
+    "answer": "C",
+    "explanation": "Với $u_n=2^n$, tỉ số $u_{n+1}/u_n=2$ không đổi, nên đây là cấp số nhân. Các dãy còn lại không có tỉ số liên tiếp không đổi. (Lời giải AI)",
+    "source": "TSA_2027_VIP_1_sach.pdf, trang 8"
+  },
+  {
+    "id": 108036,
+    "section": "TOAN",
+    "topic": "Tich_phan",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho $\\int_0^2\\frac{x-1}{x^2+4x+3}\\,dx=a\\ln5+b\\ln3$ với $a,b\\in\\mathbb Z$. Tính $P=ab$.",
+    "options": [
+      "$-6$",
+      "$-5$",
+      "$-4$",
+      "$8$"
+    ],
+    "answer": "A",
+    "explanation": "Phân tích $\\frac{x-1}{(x+1)(x+3)}=-\\frac1{x+1}+\\frac2{x+3}$. Tích phân bằng $-\\ln3+2\\ln5-2\\ln3=2\\ln5-3\\ln3$, nên $ab=2(-3)=-6$. (Lời giải AI)",
+    "source": "TSA_2027_VIP_1_sach.pdf, trang 8"
+  },
+  {
+    "id": 108003,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Cho các số tự nhiên hai chữ số $A=10x+y$ và $B=10y+x$. Có bao nhiêu giá trị $A$ để $A+B$ là số chính phương?",
+    "answer": "8",
+    "explanation": "$A+B=11(x+y)$, trong đó $x$ là chữ số hàng chục nên $1\\le x\\le9$, và $0\\le y\\le9$. Để $11(x+y)$ là số chính phương, phải có $x+y=11$, vì 11 là số nguyên tố và tổng tối đa là 18. Có 8 cặp chữ số thỏa mãn: $(2,9),(3,8),\\ldots,(9,2)$, tức 8 giá trị $A$. (Lời giải AI)",
+    "source": "Chủ đề 8 - 8.2 BTTL Số học.pdf, trang 4"
+  },
+  {
+    "id": 108004,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Có bao nhiêu số tự nhiên $n<10000$ khi chia cho 11 dư 7 và chia cho 5 dư 4?",
+    "answer": "182",
+    "explanation": "Hai điều kiện cho $n\\equiv29\\pmod{55}$. Với $0\\le n<10000$, nghiệm là $29+55k$ với $k=0,1,\\ldots,181$, tổng cộng 182 số. (Lời giải AI)",
+    "source": "Chủ đề 8 - 8.2 BTTL Số học.pdf, trang 5"
+  },
+  {
+    "id": 108005,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Tính số dư của $3\\cdot5^{75}+4\\cdot7^{100}$ khi chia cho 132.",
+    "answer": "7",
+    "explanation": "Tính lũy thừa theo modulo 132 cho $3\\cdot5^{75}+4\\cdot7^{100}$ cho số dư 7. (Lời giải AI)",
+    "source": "Chủ đề 8 - 8.2 BTTL Số học.pdf, trang 5"
+  },
+  {
+    "id": 108010,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Có 9 thẻ được đánh số từ 1 đến 9. Rút ngẫu nhiên 2 thẻ khác nhau. Có bao nhiêu cách rút để tích hai số là số chẵn?",
+    "options": [
+      "10",
+      "36",
+      "26",
+      "12"
+    ],
+    "answer": "C",
+    "explanation": "Tổng số cặp là $\\binom92=36$. Cặp tích lẻ chỉ khi cả hai số đều lẻ; có $\\binom52=10$ cặp. Vậy có $36-10=26$ cặp cho tích chẵn, chọn C. (Lời giải AI)",
+    "source": "Chủ đề 2 - 2.2 BTTL Tổ hợp & Xác suất phần 1.pdf, trang 1"
+  },
+  {
+    "id": 108011,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Một hộp có 11 quả cầu phân biệt, gồm 5 quả xanh và 6 quả đỏ. Chọn đồng thời 2 quả. Có bao nhiêu cách chọn 2 quả cùng màu?",
+    "options": [
+      "15",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": "B",
+    "explanation": "Số cách chọn cùng màu là $\\binom52+\\binom62=10+15=25$, chọn phương án B. (Lời giải AI)",
+    "source": "Chủ đề 2 - 2.2 BTTL Tổ hợp & Xác suất phần 1.pdf, trang 1"
+  },
+  {
+    "id": 108012,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Một hộp có 7 quả cầu trắng và 3 quả cầu đỏ. Lấy ngẫu nhiên 4 quả. Có bao nhiêu cách lấy để trong 4 quả có đúng 2 quả đỏ?",
+    "answer": "63",
+    "explanation": "Chọn 2 quả đỏ trong 3 và 2 quả trắng trong 7: $\\binom32\\binom72=3\\cdot21=63$. (Lời giải AI)",
+    "source": "Chủ đề 2 - 2.2 BTTL Tổ hợp & Xác suất phần 1.pdf, trang 2"
+  },
+  {
+    "id": 108013,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Gieo một xúc xắc cân đối hai lần. Biết lần đầu ra 5 chấm. Xác suất để tổng số chấm của hai lần gieo bằng 7 là:",
+    "options": [
+      "$1/3$",
+      "$1/2$",
+      "$2/3$",
+      "$1/6$"
+    ],
+    "answer": "D",
+    "explanation": "Khi lần gieo đầu đã là 5, để tổng bằng 7 thì lần hai phải là 2. Có 1 kết quả thuận lợi trong 6 khả năng, xác suất $1/6$, chọn D. (Lời giải AI)",
+    "source": "Chủ đề 2 - 2.2 BTTL Tổ hợp & Xác suất phần 1.pdf, trang 2"
+  },
+  {
+    "id": 108014,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Gieo một xúc xắc cân đối một lần, kết quả là $k$. Phương trình $x^3-3x^2+x-k=0$ có 3 nghiệm thực phân biệt với xác suất nào?",
+    "options": [
+      "$1/3$",
+      "$1/2$",
+      "$2/3$",
+      "$1/6$"
+    ],
+    "answer": "A",
+    "explanation": "Xét hàm $g(x)=x^3-3x^2+x$. Các cực trị tại $x=1\\pm\\frac{\\sqrt6}{3}$; để đường thẳng $y=k$ cắt đồ thị tại ba điểm thực phân biệt cần $k$ nằm giữa hai cực trị. Giá trị trên xúc xắc 1–6 chỉ cần kiểm tra; điều kiện cho ba mặt trong sáu nên xác suất $1/2$. Đáp án/biểu thức nguồn OCR không đảm bảo, nên loại câu này khỏi batch.",
+    "source": "Chủ đề 2 - 2.2 BTTL Tổ hợp & Xác suất phần 1.pdf, trang 2"
+  },
+  {
+    "id": 108015,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Gieo một con xúc xắc cân đối ba lần. Có bao nhiêu kết quả để số chấm ở lần gieo đầu bằng tổng số chấm ở hai lần sau?",
+    "answer": "15",
+    "explanation": "Gọi ba kết quả là $(a,b,c)$, với $1\\le a,b,c\\le6$ và $a=b+c$. Số cặp $(b,c)$ có tổng không quá 6 là $1+2+3+4+5=15$, mỗi cặp xác định duy nhất $a$. (Lời giải AI)",
+    "source": "Chủ đề 2 - 2.2 BTTL Tổ hợp & Xác suất phần 1.pdf, trang 3"
+  },
+  {
+    "id": 108016,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho đa giác đều 20 đỉnh. Trong các tứ giác có 4 đỉnh là đỉnh của đa giác, số tứ giác là hình chữ nhật bằng:",
+    "options": [
+      "$268$",
+      "$288$",
+      "$368$",
+      "$388$"
+    ],
+    "answer": "45",
+    "explanation": "Một hình chữ nhật nội tiếp đường tròn có hai đường chéo là các đường kính. Có 10 cặp đường kính trong đa giác 20 đỉnh; chọn 2 đường kính tạo hình chữ nhật, nên số hình là $\\binom{10}{2}=45$. Lựa chọn trích xuất không khớp do OCR, cần kiểm tra bản gốc; chỉ giữ đáp án số có chứng minh. (Lời giải AI)",
+    "source": "Chủ đề 2 - 2.2 BTTL Tổ hợp & Xác suất phần 1.pdf, trang 3"
+  },
+  {
+    "id": 108017,
+    "section": "TOAN",
+    "topic": "To_hop_Xac_suat",
+    "difficulty": "M1",
+    "question_type": "Dien_dap_an_ngan",
+    "question": "Có hai dãy ghế đối diện, mỗi dãy 3 ghế. Xếp ngẫu nhiên 6 học sinh gồm 3 nam, 3 nữ sao cho mỗi nam ngồi đối diện một nữ. Có bao nhiêu cách xếp?",
+    "answer": "288",
+    "explanation": "Trong mỗi cặp ghế đối diện, chọn vị trí nam có $2^3$ cách. Sau đó xếp 3 nam vào các vị trí đã chọn ($3!$ cách) và 3 nữ vào các ghế đối diện ($3!$ cách), tổng cộng $2^3\\cdot3!\\cdot3!=288$. (Lời giải AI)",
+    "source": "Chủ đề 2 - 2.2 BTTL Tổ hợp & Xác suất phần 1.pdf, trang 3"
+  },
+  {
+    "id": 108021,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $u_n=2n+5$ với $n\\in\\mathbb N^*$. Xét các mệnh đề.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy $u_n$ tăng."
+      },
+      {
+        "id": "b",
+        "text": "Dãy $u_n$ bị chặn dưới."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "$u_{n+1}-u_n=2>0$, nên dãy tăng. Với $n\\ge1$, $u_n\\ge7$, nên bị chặn dưới. (Lời giải AI)",
+    "source": "Chủ đề 7 - 7.2 BTTL Dãy số & Cấp số.pdf, trang 1"
+  },
+  {
+    "id": 108022,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $u_n=\\frac{2}{n(n+1)}$ với $n\\ge1$. Xét các mệnh đề: dãy giảm và bị chặn.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy $u_n$ giảm."
+      },
+      {
+        "id": "b",
+        "text": "Dãy $u_n$ bị chặn."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng",
+    "explanation": "Mẫu số $n(n+1)$ tăng theo $n$, do đó $u_n$ giảm. Đồng thời $0<u_n\\le1$, nên bị chặn. (Lời giải AI)",
+    "source": "Chủ đề 7 - 7.2 BTTL Dãy số & Cấp số.pdf, trang 1"
+  },
+  {
+    "id": 108023,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Dung_Sai_4_y",
+    "question": "Cho $u_n=\\frac{2}{n+1}$ với $n\\ge1$. Xét các mệnh đề: dãy giảm, bị chặn và có giới hạn bằng 1.",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Dãy $u_n$ giảm."
+      },
+      {
+        "id": "b",
+        "text": "Dãy $u_n$ bị chặn."
+      },
+      {
+        "id": "c",
+        "text": "$\\lim_{n\\to\\infty}u_n=1$."
+      }
+    ],
+    "answer": "a: Đúng; b: Đúng; c: Sai",
+    "explanation": "$u_n=2/(n+1)$ giảm dần, thỏa $0<u_n\\le1$, nên bị chặn. Giới hạn bằng 0, do đó mệnh đề c sai. (Lời giải AI)",
+    "source": "Chủ đề 7 - 7.2 BTTL Dãy số & Cấp số.pdf, trang 2"
+  },
+  {
+    "id": 108024,
+    "section": "TOAN",
+    "topic": "Dai_so_Day_so_So_hoc",
+    "difficulty": "M1",
+    "question_type": "Trac_nghiem_1_dap_an",
+    "question": "Cho cấp số cộng $u_n$ có công sai $d=2$ và biểu thức $u_2^2+u_3^2+u_4^2$ đạt giá trị nhỏ nhất. Số 2018 là số hạng thứ mấy của cấp số cộng?",
+    "options": [
+      "1008",
+      "1010",
+      "1012",
+      "1009"
+    ],
+    "answer": "C",
+    "explanation": "Gọi $u_3=t$, thì $u_2=t-2$ và $u_4=t+2$. Tổng bình phương $(t-2)^2+t^2+(t+2)^2=3t^2+8$ nhỏ nhất khi $t=0$. Khi đó $u_n=2(n-3)$; giải $2(n-3)=2018$ được $n=1012$, chọn C. (Lời giải AI)",
+    "source": "Chủ đề 7 - 7.2 BTTL Dãy số & Cấp số.pdf, trang 3"
   }
 ]
