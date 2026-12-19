@@ -9,6 +9,7 @@ import {
   Clock,
   FileText,
   Flag,
+  ImagePlus,
   HelpCircle,
   LayoutGrid,
   LogOut,
@@ -314,6 +315,74 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
   const splitContainerRef = useRef<HTMLDivElement | null>(null);
 
   const currentQuestion = sectionQuestions[currentIndex];
+  const [imageToolsOpen, setImageToolsOpen] = useState(false);
+  const [imagePosition, setImagePosition] = useState<'passage' | 'question'>('passage');
+  const [imageDraft, setImageDraft] = useState<string | null>(null);
+  const [imageNotice, setImageNotice] = useState('');
+  const imageFileRef = useRef<HTMLInputElement>(null);
+  const sourceMeta = currentQuestion as (Question & { source?: string; sourceExam?: string; filename?: string; page?: number; page_number?: number }) | undefined;
+  const sourceName = sourceMeta?.source ?? sourceMeta?.answer_meta?.source ?? sourceMeta?.sourceExam ?? sourceMeta?.filename;
+  const sourcePage = sourceMeta?.page ?? sourceMeta?.page_number;
+  const imageStorageKey = currentQuestion ? `parabol_qtv_images_${exam.id}_${currentQuestion.id}` : '';
+  const [savedImage, setSavedImage] = useState<{ passage?: string; question?: string }>(() => {
+    if (!imageStorageKey) return {};
+    try { return JSON.parse(localStorage.getItem(imageStorageKey) || '{}'); } catch { return {}; }
+  });
+  useEffect(() => {
+    try { setSavedImage(JSON.parse(localStorage.getItem(imageStorageKey) || '{}')); }
+    catch { setSavedImage({}); }
+    setImageDraft(null);
+  }, [imageStorageKey]);
+  useEffect(() => {
+    if (!isTestMode || !imageToolsOpen) return;
+    const onPaste = (event: ClipboardEvent) => {
+      const item = Array.from(event.clipboardData?.items ?? []).find((entry) => entry.type.startsWith('image/'));
+      const file = item?.getAsFile();
+      if (file) { event.preventDefault(); readImageFile(file); }
+    };
+    window.addEventListener('paste', onPaste);
+    return () => window.removeEventListener('paste', onPaste);
+  }, [isTestMode, imageToolsOpen, imagePosition]);
+
+  function readImageFile(file: File) {
+    if (!['image/png', 'image/jpeg', 'image/webp'].includes(file.type)) {
+      setImageNotice('Chỉ nhận ảnh PNG, JPG hoặc WebP.');
+      return;
+    }
+    const reader = new FileReader();
+    reader.onload = () => { setImageDraft(String(reader.result)); setImageNotice(''); };
+    reader.onerror = () => setImageNotice('Không đọc được ảnh.');
+    reader.readAsDataURL(file);
+  }
+
+  function saveImage() {
+    if (!imageDraft || !imageStorageKey) return;
+    const next = { ...savedImage, [imagePosition]: imageDraft };
+    try {
+      localStorage.setItem(imageStorageKey, JSON.stringify(next));
+      setSavedImage(next); setImageDraft(null); setImageNotice('Đã lưu ảnh trong trình duyệt.');
+    } catch { setImageNotice('Ảnh quá lớn để lưu trong localStorage. Hãy dùng ảnh nhỏ hơn.'); }
+  }
+
+  function deleteImage() {
+    const next = { ...savedImage, [imagePosition]: undefined };
+    try { localStorage.setItem(imageStorageKey, JSON.stringify(next)); setSavedImage(next); setImageNotice('Đã xóa ảnh đã lưu.'); }
+    catch { setImageNotice('Không thể cập nhật ảnh đã lưu.'); }
+  }
+
+  async function downloadImageSnippet() {
+    const data = savedImage[imagePosition];
+    if (!data || !currentQuestion) return;
+    const path = `public/images/questions/${currentQuestion.id}.png`;
+    const imageBlob = await (await fetch(data)).blob();
+    const imageUrl = URL.createObjectURL(imageBlob);
+    const imageLink = document.createElement('a'); imageLink.href = imageUrl; imageLink.download = `${currentQuestion.id}.png`; imageLink.click(); URL.revokeObjectURL(imageUrl);
+    const snippet = imagePosition === 'question'
+      ? { id: currentQuestion.id, images: [path.replace(/^public/, '')] }
+      : { id: currentQuestion.passageId, images: [path.replace(/^public/, '')] };
+    const jsonUrl = URL.createObjectURL(new Blob([JSON.stringify(snippet, null, 2)], { type: 'application/json' }));
+    const jsonLink = document.createElement('a'); jsonLink.href = jsonUrl; jsonLink.download = `${currentQuestion.id}-image-snippet.json`; jsonLink.click(); URL.revokeObjectURL(jsonUrl);
+  }
   useEffect(() => {
     currentQuestionIdRef.current = currentQuestion?.id;
   }, [currentQuestion?.id]);
@@ -891,6 +960,12 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
                 ID: {currentQuestion.id.replace(/^q-/, '')}
               </span>
             )}
+            <span className="max-w-[260px] truncate" title={sourceName || 'Không rõ nguồn'}>
+              {sourceName ? `${sourceName}${sourcePage != null ? ` · trang ${sourcePage}` : ''}` : 'Không rõ nguồn'}
+            </span>
+            <button type="button" className="rounded border border-indigo-300 px-2 py-1 hover:bg-white" onClick={() => void navigator.clipboard?.writeText(sourceName || 'Không rõ nguồn')}>
+              Copy
+            </button>
             <label className="inline-flex items-center gap-1.5 rounded-full bg-white/90 dark:bg-indigo-900/50 border border-indigo-200 dark:border-indigo-700 px-2.5 py-1 cursor-pointer select-none">
               <input
                 type="checkbox"
@@ -955,8 +1030,31 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
           >
             ⚡ Tự động điền ngẫu nhiên &amp; Nộp test nhanh
           </button>
+          {currentQuestion && /KHOA[_ ]?HỌC|KHOA_HOC/i.test(`${currentQuestion.section} ${currentQuestion.sectionId ?? ''}`) && (
+            <button type="button" onClick={() => setImageToolsOpen((open) => !open)} className="inline-flex items-center gap-1 rounded-full bg-white dark:bg-indigo-900/60 border border-indigo-300 dark:border-indigo-700 px-3 py-1.5 font-semibold text-indigo-800 dark:text-indigo-200">
+              <ImagePlus className="h-3.5 w-3.5" /> Thêm / Dán ảnh
+            </button>
+          )}
         </div>
       )}
+        {isTestMode && imageToolsOpen && currentQuestion && /KHOA[_ ]?HỌC|KHOA_HOC/i.test(`${currentQuestion.section} ${currentQuestion.sectionId ?? ''}`) && (
+          <div className="shrink-0 border-b border-indigo-200 bg-white px-4 py-3 text-xs dark:border-indigo-800 dark:bg-[#1b0d13]">
+            <div className="flex flex-wrap items-center gap-2">
+              <label className="font-semibold" htmlFor="qtv-image-position">Vị trí ảnh</label>
+              <select id="qtv-image-position" value={imagePosition} onChange={(event) => setImagePosition(event.target.value as 'passage' | 'question')} className="rounded border px-2 py-1 text-slate-900">
+                <option value="passage">Ngữ liệu</option><option value="question">Câu hỏi</option>
+              </select>
+              <input ref={imageFileRef} type="file" accept="image/png,image/jpeg,image/webp" className="hidden" onChange={(event) => { const file = event.target.files?.[0]; if (file) readImageFile(file); event.currentTarget.value = ''; }} />
+              <button type="button" className="btn btn-sm" onClick={() => imageFileRef.current?.click()}>Chọn ảnh</button>
+              <span className="text-slate-500">hoặc Ctrl+V sau khi sao chép ảnh</span>
+              {imageDraft && <button type="button" className="btn btn-sm btn-crimson" onClick={saveImage}>Lưu / thay ảnh</button>}
+              {savedImage[imagePosition] && <button type="button" className="btn btn-sm" onClick={deleteImage}>Xóa ảnh</button>}
+              {savedImage[imagePosition] && <button type="button" className="btn btn-sm" onClick={() => void downloadImageSnippet()}>Tải ảnh + snippet JSON</button>}
+              {imageNotice && <span role="status" className="text-indigo-700 dark:text-indigo-300">{imageNotice}</span>}
+            </div>
+            {(imageDraft || savedImage[imagePosition]) && <img src={imageDraft || savedImage[imagePosition]} alt="Xem trước ảnh QTV" className="mt-2 max-h-40 max-w-full rounded border border-indigo-200 object-contain" />}
+          </div>
+        )}
 
       {/* Main Content + Question Navigator */}
       <div className="flex-1 flex flex-col lg:flex-row min-h-0 overflow-hidden">
