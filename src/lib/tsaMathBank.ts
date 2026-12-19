@@ -478,22 +478,49 @@ export function isValidBankQuestion(q: TsaBankQuestion): boolean {
 /**
  * CHỨC NĂNG 1: NHẬP ĐỀ & GÁN ID 6 CHỮ SỐ TỰ ĐỘNG (TOAN / DOC_HIEU / KHOA_HOC)
  */
+export interface BankImportResult {
+  bank: TsaBankQuestion[];
+  added: TsaBankQuestion[];
+  rejected: number;
+  rejectionReasons: Record<string, number>;
+}
+
+export function getBankQuestionRejectionReason(q: TsaBankQuestion): string | null {
+  if (!hasValidBankAnswer(q.correctAnswer)) return 'thiếu answer';
+  if (!q.explanation?.trim()) return 'thiếu explanation';
+  const allText = [q.prompt, q.group_content, q.explanation, ...(q.options || []).map((o) => o.text)].join(' ');
+  if (allText.includes('∎')) return 'lỗi font ∎';
+  if (q.section === 'DOC_HIEU' && !q.group_content?.trim()) return 'DOC_HIEU thiếu passage';
+  if (
+    ['Trac_nghiem_1_dap_an', 'Chon_nhieu_dap_an', 'Keo_tha'].includes(q.question_type) &&
+    (!q.options || q.options.length === 0)
+  ) return 'options rỗng';
+  return null;
+}
+
 export function importQuestionsToBank(
   input: unknown,
   existingBank: TsaBankQuestion[],
   sourceLabel = 'Nhập thủ công',
   options?: { trustedPrebuilt?: boolean }
-): { bank: TsaBankQuestion[]; added: TsaBankQuestion[] } {
+): BankImportResult {
   const trustedPrebuilt = Boolean(options?.trustedPrebuilt);
   const usedIds = new Set<number>(existingBank.map((q) => q.id));
   const usedFullKeys = new Set<string>(
     existingBank.map((q) => `${q.prompt}\u0000${q.group_id || ''}\u0000${JSON.stringify(q.correctAnswer)}`)
   );
   const added: TsaBankQuestion[] = [];
+  let rejected = 0;
+  const rejectionReasons: Record<string, number> = {};
+  const reject = (reason: string) => {
+    rejected += 1;
+    rejectionReasons[reason] = (rejectionReasons[reason] || 0) + 1;
+  };
 
   const pushNormalized = (raw: Record<string, unknown>, passageMap?: Map<string, { code: string; passage: Passage }>) => {
     const prompt = String(raw.prompt ?? raw.question ?? raw.content ?? '').trim();
     if (!prompt) {
+      reject('question rỗng');
       if (trustedPrebuilt) console.warn('[tsaMathBank] Skipped question: empty prompt', { id: raw.id });
       return;
     }
@@ -653,6 +680,11 @@ export function importQuestionsToBank(
           : sourceLabel,
     };
     if (trustedPrebuilt) {
+      const rejectionReason = getBankQuestionRejectionReason(item);
+      if (rejectionReason) {
+        reject(rejectionReason);
+        return;
+      }
       const rawId = Number(raw.id);
       if (Number.isInteger(rawId) && rawId >= 100000 && rawId <= 999999 && usedIds.has(rawId)) {
         console.warn('[tsaMathBank] Skipped prebuilt question: duplicate 6-digit id', { id: rawId });
@@ -675,7 +707,11 @@ export function importQuestionsToBank(
       return;
     }
 
-    if (!isValidBankQuestion(item)) return;
+    const rejectionReason = getBankQuestionRejectionReason(item);
+    if (rejectionReason || !isValidBankQuestion(item)) {
+      reject(rejectionReason || 'không đạt kiểm tra chất lượng');
+      return;
+    }
 
     const rawId = Number(raw.id);
     item.id =
@@ -788,7 +824,7 @@ export function importQuestionsToBank(
     }
   }
 
-  return { bank: [...existingBank, ...added], added };
+  return { bank: [...existingBank, ...added], added, rejected, rejectionReasons };
 }
 
 function shuffleArray<T>(arr: T[]): T[] {

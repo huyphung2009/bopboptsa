@@ -18,6 +18,7 @@ import { TSA_SAMPLE_EXAM_2026 } from '../data/tsaSampleExam2026';
 import { upsertExam } from '../lib/examService';
 import type { Exam } from '../types/exam';
 import { loadBundledBankQuestions } from '../lib/bankJsonLoader';
+import { supabase } from '../lib/supabase';
 import {
   type MatrixExamResult,
   type TsaBankQuestion,
@@ -264,14 +265,21 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
         setBanner({ type: 'error', text: 'Chưa có file /tsa-math-bank.json, hãy nạp từ đề trên web hoặc dán câu hỏi.' });
         return;
       }
-      const data = importQuestionsToBank(await res.json(), [], 'Ngân hàng dựng sẵn', { trustedPrebuilt: true }).bank;
+      const imported = importQuestionsToBank(await res.json(), [], 'Ngân hàng dựng sẵn', { trustedPrebuilt: true });
+      const data = imported.bank;
+      const { error } = await supabase.from('tsa_question_bank').upsert(
+        data.map((q) => ({ id: q.id, section: q.section, topic: q.topic, difficulty: q.difficulty, question_type: q.question_type, group_id: q.group_id ?? null, group_title: q.group_title ?? null, group_content: q.group_content ?? null, group_images: q.group_images ?? [], prompt: q.prompt, images: q.images ?? [], options: q.options ?? [], statements: q.statements ?? [], word_bank: q.wordBank ?? [], blanks: q.blanks ?? [], correct_answer: q.correctAnswer, accepted_answers: q.acceptedAnswers ?? [], explanation: q.explanation, source_exam: q.sourceExam ?? null })),
+        { onConflict: 'id' }
+      );
+      if (error) throw error;
       setBank(data);
       const t = data.filter((q) => q.section === 'TOAN').length;
       const d = data.filter((q) => q.section === 'DOC_HIEU').length;
       const k = data.filter((q) => q.section === 'KHOA_HOC').length;
+      const rejectedText = imported.rejected > 0 ? ` Loại ${imported.rejected} câu (${Object.entries(imported.rejectionReasons).map(([reason, count]) => `${reason}: ${count}`).join(', ')}).` : '';
       setBanner({
         type: 'success',
-        text: `Đã xóa cache cũ & đồng bộ kho chuẩn: ${data.length} câu (Toán: ${t}, Đọc hiểu: ${d}, Khoa học: ${k}).`,
+        text: `Đã đồng bộ ${data.length} câu lên Supabase (Toán: ${t}, Đọc hiểu: ${d}, Khoa học: ${k}).${rejectedText}`,
       });
     } catch {
       setBanner({ type: 'error', text: 'Lỗi khi tải kho chuẩn.' });
