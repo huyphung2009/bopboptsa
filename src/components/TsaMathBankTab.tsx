@@ -347,8 +347,8 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
   };
 
   const handleStartCustomExam = () => {
-    if (!customResult || customSelectedIds.length === 0 || !onTestExam) return;
-    const selected = customResult.questions.filter((q) => customSelectedIds.includes(q.id));
+    if (!customResult || customSelectedQuestions.length === 0 || !onTestExam) return;
+    const selected = customSelectedQuestions;
     if (selected.length === 0) return;
     const scaledResult: MatrixExamResult = { ...customResult, questions: selected };
     const exam = convertMatrixResultToExam(scaledResult, `Đề tùy chỉnh TSA (${selected.length} câu)`);
@@ -358,6 +358,54 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
       duration_minutes: Math.max(1, Math.round(section.duration_minutes * scale)),
     }));
     onTestExam(exam);
+  };
+
+  const customSelectedQuestions = customResult?.questions.filter((q) => customSelectedIds.includes(q.id)) ?? [];
+  const createCustomExam = () => {
+    if (customSelectedQuestions.length === 0) return null;
+    const result: MatrixExamResult = { mode: 'FULL_100', questions: customSelectedQuestions, matrix: [], notes: [], generatedAt: new Date().toISOString() };
+    const exam = convertMatrixResultToExam(result, `Đề tùy chỉnh TSA (${customSelectedQuestions.length} câu)`);
+    const scale = customSelectedQuestions.length / Math.max(1, customResult?.questions.length ?? customSelectedQuestions.length);
+    exam.sections = exam.sections?.map((section) => ({ ...section, duration_minutes: Math.max(1, Math.round(section.duration_minutes * scale)) }));
+    return exam;
+  };
+
+  const exportCustomJson = () => {
+    const questions = customSelectedQuestions;
+    if (questions.length === 0) return;
+    const sections = [...new Set(questions.map((q) => q.section.toLowerCase()))].join('-');
+    downloadFile(JSON.stringify(questions, null, 2), `de-tuy-chinh-${sections}-${questions.length}-cau.json`, 'application/json;charset=utf-8');
+  };
+
+  const exportCustomMarkdown = () => {
+    const questions = customSelectedQuestions;
+    if (questions.length === 0) return;
+    const passageSeen = new Set<string>();
+    const markdown = questions.map((q, i) => {
+      const groupKey = q.group_id || `single-${q.id}`;
+      const passage = q.group_content && !passageSeen.has(groupKey)
+        ? (passageSeen.add(groupKey), `\n> **Ngữ liệu${q.group_title ? `: ${q.group_title}` : ''}**\n> ${q.group_content.replace(/\r?\n/g, '\n> ')}\n`)
+        : '';
+      return `## Câu ${i + 1} · ${q.section} · ${q.difficulty} · ${formatTopicLabel(q.topic)}\n${passage}\n${stripQuestionDisplayTags(q.prompt)}\n${(q.options ?? []).map((o) => `- **${o.id}.** ${o.text}`).join('\n')}`;
+    }).join('\n\n');
+    const answers = questions.map((q, i) => `- Câu ${i + 1}: ${formatBankAnswer(q)}${q.explanation ? `\n  - Giải thích: ${q.explanation}` : ''}`).join('\n');
+    downloadFile(`# Đề tùy chỉnh TSA (${questions.length} câu)\n\n${markdown}\n\n## Đáp án và giải thích\n${answers}\n`, `de-tuy-chinh-${questions[0].section.toLowerCase()}-${questions.length}-cau.md`, 'text/markdown;charset=utf-8');
+  };
+
+  const handleSaveCustomExam = async () => {
+    const exam = createCustomExam();
+    if (!exam) return;
+    setPublishing(true);
+    setBanner(null);
+    try {
+      await upsertExam(exam);
+      await onExamPublished();
+      setBanner({ type: 'success', text: `Đã lưu "${exam.title}" vào Kho đề.` });
+    } catch (err) {
+      setBanner({ type: 'error', text: `Lỗi lưu đề: ${(err as Error).message}` });
+    } finally {
+      setPublishing(false);
+    }
   };
 
   const handlePublishMixedExam = async () => {
@@ -711,13 +759,18 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
               {customResult && (
                 <div className="space-y-3 border-t border-[var(--line)] pt-4">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <strong>Đề tùy chỉnh: {customSelectedIds.length}/{customCount} câu được chọn</strong>
-                    <button type="button" disabled={!customSelectedIds.length || !onTestExam} onClick={handleStartCustomExam} className="btn btn-primary btn-sm">Bắt đầu làm đề</button>
+                    <strong>Đề tùy chỉnh: {customSelectedQuestions.length}/{customCount} câu được chọn</strong>
+                    <div className="flex flex-wrap gap-2">
+                      <button type="button" disabled={!customSelectedQuestions.length} onClick={exportCustomJson} className="btn btn-outline btn-sm">Xuất JSON</button>
+                      <button type="button" disabled={!customSelectedQuestions.length} onClick={exportCustomMarkdown} className="btn btn-outline btn-sm">Xuất Markdown (.md)</button>
+                      <button type="button" disabled={!customSelectedQuestions.length || publishing} onClick={() => void handleSaveCustomExam()} className="btn btn-outline btn-sm">Lưu vào Kho đề</button>
+                      <button type="button" disabled={!customSelectedQuestions.length || !onTestExam} onClick={handleStartCustomExam} className="btn btn-primary btn-sm border-[#b91c32] bg-[#b91c32] text-white hover:bg-[#9f1730]">Bắt đầu làm đề</button>
+                    </div>
                   </div>
                   {customResult.questions.map((q) => (
                     <label key={q.id} className="flex items-start gap-3 rounded-xl border border-[var(--line)] p-3 text-sm">
                       <input type="checkbox" checked={customSelectedIds.includes(q.id)} onChange={(e) => setCustomSelectedIds((prev) => e.target.checked ? [...prev, q.id] : prev.filter((id) => id !== q.id))} className="mt-1" />
-                      <span><strong>{q.section} · {q.difficulty} · {formatTopicLabel(q.topic)} · {q.group_id || 'Câu lẻ'}</strong><br />{stripQuestionDisplayTags(q.prompt).slice(0, 180)}</span>
+                      <span className="min-w-0 flex-1"><strong>{q.section} · {q.difficulty} · {formatTopicLabel(q.topic)} · {q.group_id || 'Câu lẻ'}</strong><br /><MathText text={stripQuestionDisplayTags(q.prompt).slice(0, 180)} /></span>
                     </label>
                   ))}
                 </div>
@@ -858,7 +911,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                               className="rounded-xl border border-[var(--line)] bg-white/70 dark:bg-[#1c0f14] px-3 py-2 flex items-start gap-1.5"
                             >
                               <strong className="text-crimson shrink-0">{opt.id}.</strong>
-                              <MathText text={opt.text} />
+                              <MathText text={stripQuestionDisplayTags(opt.text)} />
                             </div>
                           ))}
                         </div>
