@@ -1420,7 +1420,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({
 
         {/* TAB: TSA MATH BANK & MATRIX MIXER */}
         {activeTab === 'math_bank' && (
-          <TsaMathBankTab repoExams={repoExams} onExamPublished={loadRepo} />
+          <TsaMathBankTab repoExams={repoExams} onExamPublished={loadRepo} onTestExam={onTestExam} />
         )}
 
         {/* TAB 2.6: EXAM ANALYTICS */}

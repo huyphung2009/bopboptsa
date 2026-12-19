@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   Database,
   PlusCircle,
@@ -84,13 +84,16 @@ async function clearAllBankCaches(): Promise<void> {
 interface TsaMathBankTabProps {
   repoExams: Exam[];
   onExamPublished: () => Promise<void> | void;
+  onTestExam?: (exam: Exam) => void;
 }
 
 export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
   repoExams,
   onExamPublished,
+  onTestExam,
 }) => {
   const [subTab, setSubTab] = useState<'import' | 'mix' | 'lookup'>('import');
+  const [mixSubMode, setMixSubMode] = useState<'matrix' | 'custom'>('matrix');
   const [bank, setBank] = useState<TsaBankQuestion[]>(() => {
     try {
       const raw = localStorage.getItem(BANK_STORAGE_KEY);
@@ -109,6 +112,12 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
   const [lastImported, setLastImported] = useState<TsaBankQuestion[]>([]);
   const [mixMode, setMixMode] = useState<MatrixExamResult['mode']>('FULL_100');
   const [mixResult, setMixResult] = useState<MatrixExamResult | null>(null);
+  const [customSections, setCustomSections] = useState<TsaSection[]>(['TOAN']);
+  const [customDifficulties, setCustomDifficulties] = useState<TsaDifficulty[]>(['M1', 'M2', 'M3']);
+  const [customTopics, setCustomTopics] = useState<string[]>([]);
+  const [customCount, setCustomCount] = useState(40);
+  const [customResult, setCustomResult] = useState<MatrixExamResult | null>(null);
+  const [customSelectedIds, setCustomSelectedIds] = useState<number[]>([]);
   const [lookupQuery, setLookupQuery] = useState('');
   const [lookupResult, setLookupResult] = useState<ReturnType<typeof lookupQuestionsByIds> | null>(
     null
@@ -211,6 +220,19 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
     KHOA_HOC: bank.filter((q) => q.section === 'KHOA_HOC').length,
   };
 
+  const customTopicsAvailable = useMemo(
+    () => [...new Set(bank.filter((q) => customSections.includes(q.section)).map((q) => q.topic))].sort(),
+    [bank, customSections]
+  );
+  const customMatches = useMemo(
+    () => bank.filter((q) =>
+      customSections.includes(q.section) &&
+      customDifficulties.includes(q.difficulty) &&
+      (customTopics.length === 0 || customTopics.includes(q.topic))
+    ),
+    [bank, customSections, customDifficulties, customTopics]
+  );
+
   const handleImportSubmit = () => {
     setBanner(null);
     if (!rawImportText.trim()) {
@@ -298,6 +320,44 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
       type: 'success',
       text: `Đã trộn đề ${result.questions.length} câu (không trùng ID 6 chữ số, giữ nguyên cụm ngữ liệu).`,
     });
+  };
+
+  const handleGenerateCustomExam = () => {
+    const grouped = new Map<string, TsaBankQuestion[]>();
+    for (const question of customMatches) {
+      const key = question.group_id || `single-${question.id}`;
+      grouped.set(key, [...(grouped.get(key) || []), question]);
+    }
+    const picked: TsaBankQuestion[] = [];
+    const groups = [...grouped.values()].sort(() => Math.random() - 0.5);
+    for (const group of groups) {
+      if (picked.length >= customCount) break;
+      if (picked.length + group.length <= customCount || picked.length === 0) picked.push(...group);
+    }
+    const questions = picked.slice(0, customCount);
+    const result: MatrixExamResult = {
+      mode: 'FULL_100',
+      questions,
+      matrix: [],
+      notes: [],
+      generatedAt: new Date().toISOString(),
+    };
+    setCustomResult(result);
+    setCustomSelectedIds(questions.map((q) => q.id));
+  };
+
+  const handleStartCustomExam = () => {
+    if (!customResult || customSelectedIds.length === 0 || !onTestExam) return;
+    const selected = customResult.questions.filter((q) => customSelectedIds.includes(q.id));
+    if (selected.length === 0) return;
+    const scaledResult: MatrixExamResult = { ...customResult, questions: selected };
+    const exam = convertMatrixResultToExam(scaledResult, `Đề tùy chỉnh TSA (${selected.length} câu)`);
+    const scale = selected.length / Math.max(1, customResult.questions.length);
+    exam.sections = exam.sections?.map((section) => ({
+      ...section,
+      duration_minutes: Math.max(1, Math.round(section.duration_minutes * scale)),
+    }));
+    onTestExam(exam);
   };
 
   const handlePublishMixedExam = async () => {
@@ -600,6 +660,71 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
       {/* CHỨC NĂNG 2: TRỘN ĐỀ */}
       {subTab === 'mix' && (
         <div className="rounded-3xl border border-[var(--line)] bg-white/90 dark:bg-[#1a0d12]/85 p-6 space-y-5">
+          <div className="flex flex-wrap gap-2 border-b border-[var(--line)] pb-3">
+            <button type="button" className={`btn btn-sm ${mixSubMode === 'matrix' ? 'btn-primary' : 'btn-outline'}`} onClick={() => setMixSubMode('matrix')}>
+              Trộn đề chuẩn ma trận TSA
+            </button>
+            <button type="button" className={`btn btn-sm ${mixSubMode === 'custom' ? 'btn-primary' : 'btn-outline'}`} onClick={() => setMixSubMode('custom')}>
+              Tùy chỉnh theo mức độ & chuyên đề
+            </button>
+          </div>
+          {mixSubMode === 'custom' ? (
+            <div className="space-y-5">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <fieldset className="space-y-2">
+                  <legend className="text-sm font-bold">Phần thi</legend>
+                  {(['TOAN', 'DOC_HIEU', 'KHOA_HOC'] as TsaSection[]).map((section) => (
+                    <label key={section} className="flex items-center gap-2 text-sm">
+                      <input type="checkbox" checked={customSections.includes(section)} onChange={(e) => setCustomSections((prev) => e.target.checked ? [...prev, section] : prev.filter((s) => s !== section))} />
+                      {TSA_SECTION_LABELS[section].split(' (')[0]} ({bank.filter((q) => q.section === section).length})
+                    </label>
+                  ))}
+                </fieldset>
+                <fieldset className="space-y-2">
+                  <legend className="text-sm font-bold">Mức độ</legend>
+                  {(['M1', 'M2', 'M3'] as TsaDifficulty[]).map((difficulty) => (
+                    <label key={difficulty} className="flex items-center gap-2 text-sm">
+                      <input type="checkbox" checked={customDifficulties.includes(difficulty)} onChange={(e) => setCustomDifficulties((prev) => e.target.checked ? [...prev, difficulty] : prev.filter((d) => d !== difficulty))} />
+                      {TSA_DIFFICULTY_LABELS[difficulty]} ({bank.filter((q) => customSections.includes(q.section) && q.difficulty === difficulty && (customTopics.length === 0 || customTopics.includes(q.topic))).length})
+                    </label>
+                  ))}
+                </fieldset>
+                <label className="space-y-2 text-sm font-bold">
+                  Chuyên đề
+                  <select multiple value={customTopics} onChange={(e) => setCustomTopics(Array.from(e.target.selectedOptions, (o) => o.value))} className="block h-32 w-full rounded-xl border border-[var(--line)] bg-transparent px-3 py-2 text-sm font-normal">
+                    {customTopicsAvailable.map((topic) => <option key={topic} value={topic}>{formatTopicLabel(topic)}</option>)}
+                  </select>
+                  <span className="block text-xs font-normal text-[#6f4b54] dark:text-[#d9b8bf]">Không chọn chuyên đề nào = Tất cả</span>
+                </label>
+              </div>
+              <div className="flex flex-wrap items-center gap-3">
+                <label className="text-sm font-bold">Số câu <input type="number" min={1} max={200} value={customCount} onChange={(e) => setCustomCount(Math.max(1, Number(e.target.value) || 1))} className="ml-2 w-20 rounded-lg border border-[var(--line)] bg-transparent px-2 py-1" /></label>
+                {[10, 20, 40, 60].map((n) => <button key={n} type="button" className="btn btn-outline btn-sm" onClick={() => setCustomCount(n)}>{n}</button>)}
+                <span className="text-sm">Có <strong>{customMatches.length}</strong> câu phù hợp</span>
+                <button type="button" disabled={customMatches.length === 0} onClick={handleGenerateCustomExam} className="btn btn-primary btn-sm">Chọn ngẫu nhiên đủ {Math.min(customCount, customMatches.length)} câu</button>
+              </div>
+              {customMatches.length < customCount && customMatches.length > 0 && (
+                <div role="status" className="rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-800">
+                  Chỉ có {customMatches.length} câu phù hợp, ít hơn {customCount} câu yêu cầu. Bạn có thể bắt đầu với số câu hiện có.
+                </div>
+              )}
+              {customResult && (
+                <div className="space-y-3 border-t border-[var(--line)] pt-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <strong>Đề tùy chỉnh: {customSelectedIds.length}/{customCount} câu được chọn</strong>
+                    <button type="button" disabled={!customSelectedIds.length || !onTestExam} onClick={handleStartCustomExam} className="btn btn-primary btn-sm">Bắt đầu làm đề</button>
+                  </div>
+                  {customResult.questions.map((q) => (
+                    <label key={q.id} className="flex items-start gap-3 rounded-xl border border-[var(--line)] p-3 text-sm">
+                      <input type="checkbox" checked={customSelectedIds.includes(q.id)} onChange={(e) => setCustomSelectedIds((prev) => e.target.checked ? [...prev, q.id] : prev.filter((id) => id !== q.id))} className="mt-1" />
+                      <span><strong>{q.section} · {q.difficulty} · {formatTopicLabel(q.topic)} · {q.group_id || 'Câu lẻ'}</strong><br />{stripQuestionDisplayTags(q.prompt).slice(0, 180)}</span>
+                    </label>
+                  ))}
+                </div>
+              )}
+            </div>
+          ) : (
+          <>
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div className="space-y-1">
               <label className="text-xs font-bold uppercase tracking-wider text-[#6f4b54] dark:text-[#d9b8bf]">
@@ -773,6 +898,8 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                 </div>
               </div>
             </div>
+          )}
+          </>
           )}
         </div>
       )}
