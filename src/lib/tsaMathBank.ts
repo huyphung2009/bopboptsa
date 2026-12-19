@@ -491,10 +491,20 @@ export function getBankQuestionRejectionReason(q: TsaBankQuestion): string | nul
   const allText = [q.prompt, q.group_content, q.explanation, ...(q.options || []).map((o) => o.text)].join(' ');
   if (allText.includes('∎')) return 'lỗi font ∎';
   if (q.section === 'DOC_HIEU' && !q.group_content?.trim()) return 'DOC_HIEU thiếu passage';
-  if (
-    ['Trac_nghiem_1_dap_an', 'Chon_nhieu_dap_an', 'Keo_tha'].includes(q.question_type) &&
-    (!q.options || q.options.length === 0)
-  ) return 'options rỗng';
+  const hasOptions = Boolean(q.options?.length);
+  const answer = q.correctAnswer;
+  const hasNonEmptyAnswerMap = Boolean(
+    answer && typeof answer === 'object' && !Array.isArray(answer) && Object.keys(answer).length > 0
+  );
+  const hasNonEmptyAnswerArray = Array.isArray(answer) && answer.length > 0;
+  const hasAnswer = hasValidBankAnswer(answer);
+  if (['Trac_nghiem_1_dap_an', 'Chon_nhieu_dap_an'].includes(q.question_type) && !hasOptions) {
+    if (!hasAnswer) return 'options rỗng';
+  }
+  if (q.question_type === 'Keo_tha' && !hasOptions) {
+    const hasDragAnswer = (hasNonEmptyAnswerMap || hasNonEmptyAnswerArray) && hasAnswer;
+    if (!hasDragAnswer) return 'options rỗng';
+  }
   return null;
 }
 
@@ -664,7 +674,13 @@ export function importQuestionsToBank(
           : [],
       statements,
       wordBank: Array.isArray(raw.wordBank) ? raw.wordBank.filter((v) => v != null).map(String) : [],
-      blanks,
+      blanks: blanks.length > 0
+        ? blanks
+        : qType === 'Keo_tha' && correctAnswer && typeof correctAnswer === 'object' && !Array.isArray(correctAnswer)
+          ? Object.entries(correctAnswer).map(([id, word]) => ({ id, correctWord: typeof word === 'boolean' ? (word ? 'Đúng' : 'Sai') : String(word) }))
+          : qType === 'Keo_tha' && Array.isArray(correctAnswer)
+            ? correctAnswer.map((word, index) => ({ id: String(index + 1), correctWord: String(word) }))
+            : blanks,
       correctAnswer,
       acceptedAnswers: Array.isArray(raw.acceptedAnswers)
         ? raw.acceptedAnswers.filter((v) => v != null).map(String)
