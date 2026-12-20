@@ -116,13 +116,18 @@ function htmlDocument({ questions, title = 'ĐỀ THI TSA', subtitle = 'Tư duy 
 
 export function openTsaPdfExport(options: TsaPdfExportOptions): void {
   if (typeof window === 'undefined') return;
-  const printWindow = window.open('', '_blank', 'noopener,noreferrer');
+  const html = htmlDocument(options);
+  const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const printWindow = window.open(url, '_blank');
+
   if (!printWindow) {
-    window.alert('Không thể mở cửa sổ in. Hãy cho phép pop-up cho trang này.');
-    return;
+    const link = document.createElement('a');
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.click();
   }
-  printWindow.document.open();
-  printWindow.document.write(htmlDocument(options));
-  printWindow.document.close();
-  printWindow.focus();
+
+  window.setTimeout(() => URL.revokeObjectURL(url), 60_000);
 }
