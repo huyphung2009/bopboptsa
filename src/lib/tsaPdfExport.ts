@@ -82,7 +82,7 @@ function runningFooter(page: number): string {
 const examBox = `<div class="exam-box-wrap"><svg id="examBoxSvg" viewBox="0 0 520 84" width="520pt" height="84pt" xmlns="http://www.w3.org/2000/svg" style="display:block;"><path d="M 6.5,0 H 513.5 L 520,6.5 V 75.2 L 513.5,81.7 H 6.5 L 0,75.2 V 6.5 Z" fill="#cd1627"/><path d="M 7.0,1.6 H 513.0 L 518.4,7.0 V 74.7 L 513.0,80.1 H 7.0 L 1.6,74.7 V 7.0 Z" fill="#ffffff"/><line x1="136" y1="0.8" x2="136" y2="80.9" stroke="#cd1627" stroke-width="0.8"/><g transform="translate(47.5,12.0) scale(1.72)"><path d="M 4.5 20.8 C 5.1 14.5, 8.0 3.5, 12.0 3.5 C 16.0 3.5, 18.9 14.5, 19.5 20.8" stroke="#e53c61" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g><text x="68" y="63.5" text-anchor="middle" fill="#cd1627" font-family="Be Vietnam Pro, Noto Sans, sans-serif" font-weight="600" font-size="9.8" letter-spacing="0.2">parabolvn</text><text id="svgTitle" x="327" y="27" text-anchor="middle" fill="#cd1627" font-family="Be Vietnam Pro, Noto Sans, sans-serif" font-weight="700" font-size="12.5" letter-spacing="0.2"></text><text id="svgSubtitle" x="327" y="46.2" text-anchor="middle" fill="#cd1627" font-family="Be Vietnam Pro, Noto Sans, sans-serif" font-weight="700" font-size="10.8"></text><text id="svgTime" x="327" y="64" text-anchor="middle" fill="#111111" font-family="Noto Serif, Palatino Linotype, serif" font-style="italic" font-size="10.0"></text></svg></div>`;
 
 function answerMarkup(questions: TsaBankQuestion[]): string {
-  return `<section class="page answer-page"><div class="content"><h2>ĐÁP ÁN &amp; LỜI GIẢI</h2><table class="answer-table"><thead><tr><th>Câu</th><th>Đáp án</th><th>Lời giải</th></tr></thead><tbody>${questions.map((q, i) => `<tr><td>${i + 1}</td><td>${renderText(formatBankAnswer(q))}</td><td>${renderText(q.explanation || '')}</td></tr>`).join('')}</tbody></table></div>${runningFooter(0)}</section>`;
+  return `<div class="answer-source"><h2>ĐÁP ÁN &amp; LỜI GIẢI</h2><table class="answer-table"><thead><tr><th>Câu</th><th>Đáp án</th><th>Lời giải</th></tr></thead><tbody>${questions.map((q, i) => `<tr><td>${i + 1}</td><td>${renderText(formatBankAnswer(q))}</td><td>${renderText(q.explanation || '')}</td></tr>`).join('')}</tbody></table></div>`;
 }
 
 function htmlDocument({ questions, title = 'THI THỬ TSA 2027 - PARABOLVN 01', subtitle = 'Phần thi: TƯ DUY TOÁN HỌC', }: TsaPdfExportOptions): string {
@@ -106,7 +106,7 @@ function htmlDocument({ questions, title = 'THI THỬ TSA 2027 - PARABOLVN 01', 
   function footerNumber(page,index){const text=page.querySelector('.running-footer text:last-child');if(text) text.textContent='Trang '+index;}
   function makePage(index){const page=document.createElement('section');page.className='page';page.dataset.page=String(index);page.innerHTML=${JSON.stringify(runningHeader)}+'<div class="content content-sub" data-content="'+index+'"></div>'+${JSON.stringify(runningFooter(0))};return page;}
   function paginate(){
-    sheetWrap.querySelectorAll('.page:not(:first-child):not(#answerKey)').forEach(page=>page.remove());
+    sheetWrap.querySelectorAll('.page:not(:first-child)').forEach(page=>page.remove());
     const firstContent=firstPage.querySelector('[data-content="1"]');
     const blockHost=document.getElementById('pageBlocks');
     blockHost.replaceChildren();
@@ -126,7 +126,46 @@ function htmlDocument({ questions, title = 'THI THỬ TSA 2027 - PARABOLVN 01', 
       hasBlock=true;
       content.dataset.debugHeight=content.scrollHeight+'/'+content.clientHeight;
     };
-    blocks.forEach(place); sheetWrap.querySelectorAll('.page').forEach((p,i)=>footerNumber(p,i+1));
+    blocks.forEach(place);
+    const answerKey=document.getElementById('answerKey');
+    answerKey.replaceChildren();
+    if(document.getElementById('answerToggle').checked){
+      const source=document.createElement('div');
+      source.innerHTML=${JSON.stringify(answerMarkup(questions))};
+      const sourceTable=source.querySelector('table');
+      const rows=[...sourceTable.querySelectorAll('tbody tr')];
+      let answerPage;
+      let answerContent;
+      let answerTable;
+      let answerBody;
+      let hasAnswerRow=false;
+      const makeAnswerPage=(heading)=>{
+        answerPage=makePage(++pageIndex);
+        answerPage.classList.add('answer-page');
+        answerPage.querySelector('.content').classList.add('answer-content');
+        answerContent=answerPage.querySelector('.content');
+        if(heading) answerContent.insertAdjacentHTML('beforeend','<h2>ĐÁP ÁN &amp; LỜI GIẢI</h2>');
+        answerTable=sourceTable.cloneNode(false);
+        answerTable.appendChild(sourceTable.querySelector('thead').cloneNode(true));
+        answerBody=document.createElement('tbody');
+        answerTable.appendChild(answerBody);
+        answerContent.appendChild(answerTable);
+        answerKey.appendChild(answerPage);
+        hasAnswerRow=false;
+      };
+      makeAnswerPage(true);
+      rows.forEach(row=>{
+        answerBody.appendChild(row);
+        if(answerContent.scrollHeight>answerContent.clientHeight+2 && hasAnswerRow){
+          answerBody.removeChild(row);
+          makeAnswerPage(false);
+          answerBody.appendChild(row);
+        }
+        hasAnswerRow=true;
+        answerContent.dataset.debugHeight=answerContent.scrollHeight+'/'+answerContent.clientHeight;
+      });
+    }
+    sheetWrap.querySelectorAll('.page').forEach((p,i)=>footerNumber(p,i+1));
   }
   const repaginate=async()=>{await waitForAssets();paginate();};
   window.__tsaRepaginate=repaginate;
