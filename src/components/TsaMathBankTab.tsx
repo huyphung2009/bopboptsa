@@ -19,6 +19,7 @@ import { upsertExam } from '../lib/examService';
 import type { Exam } from '../types/exam';
 import { loadBundledBankQuestions } from '../lib/bankJsonLoader';
 import { supabase } from '../lib/supabase';
+import { openTsaPdfExport } from '../lib/tsaPdfExport';
 import {
   type MatrixExamResult,
   type TsaBankQuestion,
@@ -392,6 +393,15 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
     downloadFile(`# Đề tùy chỉnh TSA (${questions.length} câu)\n\n${markdown}\n\n## Đáp án và giải thích\n${answers}\n`, `de-tuy-chinh-${questions[0].section.toLowerCase()}-${questions.length}-cau.md`, 'text/markdown;charset=utf-8');
   };
 
+  const exportCustomPdf = () => {
+    if (customSelectedQuestions.length === 0) return;
+    openTsaPdfExport({
+      questions: customSelectedQuestions,
+      title: `ĐỀ TÙY CHỈNH TSA (${customSelectedQuestions.length} CÂU)`,
+      subtitle: 'Tư duy Toán học · Đọc hiểu · Khoa học',
+    });
+  };
+
   const handleSaveCustomExam = async () => {
     const exam = createCustomExam();
     if (!exam) return;
@@ -763,6 +773,7 @@ export const TsaMathBankTab: React.FC<TsaMathBankTabProps> = ({
                     <div className="flex flex-wrap gap-2">
                       <button type="button" disabled={!customSelectedQuestions.length} onClick={exportCustomJson} className="btn btn-outline btn-sm">Xuất JSON</button>
                       <button type="button" disabled={!customSelectedQuestions.length} onClick={exportCustomMarkdown} className="btn btn-outline btn-sm">Xuất Markdown (.md)</button>
+                      <button type="button" disabled={!customSelectedQuestions.length} onClick={exportCustomPdf} className="btn btn-outline btn-sm">Xuất PDF</button>
                       <button type="button" disabled={!customSelectedQuestions.length || publishing} onClick={() => void handleSaveCustomExam()} className="btn btn-outline btn-sm">Lưu vào Kho đề</button>
                       <button type="button" disabled={!customSelectedQuestions.length || !onTestExam} onClick={handleStartCustomExam} className="btn btn-primary btn-sm border-[#b91c32] bg-[#b91c32] text-white hover:bg-[#9f1730]">Bắt đầu làm đề</button>
                     </div>
