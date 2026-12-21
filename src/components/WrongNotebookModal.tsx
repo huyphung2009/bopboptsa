@@ -24,6 +24,7 @@ import { MathText } from './MathText';
 
 interface WrongNotebookModalProps {
   isOpen: boolean;
+  inline?: boolean;
   userId?: string;
   exams: Exam[];
   refreshKey?: number;
@@ -114,6 +115,7 @@ function formatCorrectAnswer(q: Question): string {
 
 export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
   isOpen,
+  inline = false,
   userId,
   exams,
   refreshKey = 0,
@@ -314,6 +316,22 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
   };
 
   if (!isOpen) return null;
+
+  if (inline) {
+    return <div className="animate-view-enter space-y-4">
+      <section className="pointer-events-none relative overflow-hidden rounded-2xl bg-gradient-to-r from-[#b91423] via-[#cd1627] to-[#d92638] p-4 text-white sm:p-5">
+        <h1 className="text-xl font-bold">Ôn hôm nay: {Math.min(10, wrongItems.length)} câu</h1>
+        <p className="mt-1 text-sm text-white/80">Ưu tiên câu bạn thường sai nhất trong lịch sử thi.</p>
+        <button type="button" onClick={() => { setPracticeItems([...categorizedItems].filter((item) => item.wrongCount > 0).sort((a, b) => b.wrongCount - a.wrongCount).slice(0, 10)); setPracticeIndex(0); setPracticeAnswers({}); }} className="pointer-events-auto relative z-10 mt-3 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-[#cd1627]">Bắt đầu</button>
+      </section>
+      {practiceItems.length > 0 && <section className="rounded-2xl border border-gray-200 bg-white p-4" aria-label="Luyện tập câu sai"><div className="mb-3 flex items-center justify-between"><strong className="text-sm text-[#cd1627]">Luyện câu {practiceIndex + 1}/{practiceItems.length}</strong><button type="button" onClick={() => setPracticeItems([])} className="text-xs underline">Thoát</button></div><QuestionRenderer question={practiceItems[practiceIndex].question} answer={practiceAnswers[practiceItems[practiceIndex].question.id]} onChange={(answer) => setPracticeAnswers((prev) => ({ ...prev, [practiceItems[practiceIndex].question.id]: answer }))} /><div className="mt-4 flex justify-end"><button type="button" className="btn btn-crimson btn-sm" onClick={() => practiceIndex + 1 < practiceItems.length ? setPracticeIndex((index) => index + 1) : setPracticeItems([])}>{practiceIndex + 1 < practiceItems.length ? 'Câu tiếp theo' : 'Hoàn thành'}</button></div></section>}
+      <section className="rounded-2xl border border-gray-200 bg-white">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-gray-200 p-4"><div className="flex gap-2"><button onClick={() => setReviewTab('todo')} className={`rounded-full px-3 py-2 text-xs font-bold ${reviewTab === 'todo' ? 'bg-[#cd1627] text-white' : 'bg-gray-100'}`}>Chưa ôn ({wrongItems.filter((item) => !reviewed[item.key]).length})</button><button onClick={() => setReviewTab('done')} className={`rounded-full px-3 py-2 text-xs font-bold ${reviewTab === 'done' ? 'bg-[#cd1627] text-white' : 'bg-gray-100'}`}>Đã ôn ({wrongItems.filter((item) => reviewed[item.key]).length})</button></div><label className="flex items-center gap-2 text-sm text-gray-600"><input type="checkbox" checked={includeSkipped} onChange={(event) => setIncludeSkipped(event.target.checked)} />Gồm câu bỏ trống</label></div>
+        <div className="flex flex-wrap items-center gap-2 border-b border-gray-100 p-4"><select value={sectionFilter} onChange={(event) => setSectionFilter(event.target.value as MistakeSectionFilter)} className="rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm"><option value="ALL">Mọi phần thi</option>{MISTAKE_FILTERS.filter((item) => item !== 'ALL').map((item) => <option key={item} value={item}>{item}</option>)}</select><select value={topicFilter} onChange={(event) => setTopicFilter(event.target.value)} className="rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm"><option value="ALL">Mọi chương</option>{[...Object.keys(MATH_TOPIC_GROUPS), ...READING_SKILLS, ...SCIENCE_SKILLS].map((topic) => <option key={topic} value={topic}>{topic}</option>)}</select>{MISTAKE_FILTERS.map((filter) => <button key={filter} type="button" onClick={() => setSectionFilter(filter)} className={`rounded-full border px-3 py-2 text-xs font-semibold transition-all duration-150 ${sectionFilter === filter ? 'border-[#cd1627] bg-[#cd1627] text-white' : 'border-gray-200 text-gray-600 hover:border-gray-300'}`}>{filter === 'ALL' ? 'Tất cả phần' : filter}</button>)}</div>
+        <div className="space-y-3 p-4">{filteredItems.map((item, index) => <article key={item.key} className="relative z-10 rounded-xl border border-gray-200 bg-white p-3 transition-all duration-150 hover:border-gray-300 hover:shadow-sm"><div className="flex flex-wrap items-center justify-between gap-2 text-xs"><strong className="text-gray-900">Câu {index + 1} · {item.examTitle}</strong><span className="rounded-full bg-red-50 px-2.5 py-1 font-bold text-[#cd1627]">Sai {item.wrongCount} lần</span></div><div className="mt-2 text-sm text-gray-700"><MathText text={item.question.prompt}/></div><div className="mt-2 flex flex-wrap items-center gap-2"><button type="button" onClick={() => setOpenItem(openItem === item.key ? null : item.key)} className="text-xs font-semibold text-[#cd1627]">{openItem === item.key ? 'Ẩn câu trả lời' : 'Xem lại câu'}</button><button type="button" onClick={() => toggleReviewed(item.key)} className="rounded-lg border border-gray-200 px-3 py-1.5 text-xs font-semibold">{reviewed[item.key] ? 'Đánh dấu chưa ôn' : 'Đánh dấu đã ôn'}</button>{item.question.topic && <span className="rounded-full bg-gray-100 px-2 py-1 text-xs">{item.question.topic}</span>}</div>{openItem === item.key && <div className="mt-3 rounded-xl bg-gray-50 p-3"><QuestionRenderer question={item.question} answer={item.userAnswer} readOnly/>{item.question.explanation && <details className="mt-2"><summary className="cursor-pointer text-xs font-semibold text-[#cd1627]">Lời giải</summary><MathText text={item.question.explanation}/></details>}</div>}</article>)}</div>
+      </section>
+    </div>;
+  }
 
   return (
     <div
