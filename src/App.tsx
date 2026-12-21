@@ -52,6 +52,7 @@ export function App() {
   const [view, setView] = useState<ViewMode>('home');
   const [workspacePage, setWorkspacePage] = useState<WorkspacePage>('practice');
   const [activeTrack, setActiveTrack] = useState<ExamTrackId>('TSA');
+  const [workspaceReturnPage, setWorkspaceReturnPage] = useState<WorkspacePage>('practice');
   const [exams, setExams] = useState<Exam[]>([]);
   const [loadingExams, setLoadingExams] = useState(true);
   const [fromFallback, setFromFallback] = useState(false);
@@ -401,6 +402,7 @@ export function App() {
     setActiveExam(exam);
     setAttemptResult({ ...result, submittedAt: record.created_at ?? new Date().toISOString(), avatarUrl: record.avatar_url, violationCount: record.violation_count, isFlagged: record.is_flagged, questionTimes: record.question_times ?? undefined });
     setReviewAttempt(record);
+    setWorkspaceReturnPage(view === 'workspace' ? workspacePage : 'history');
     setSaveStatus('saved');
     setSaveError(undefined);
     setXpAward(null);
@@ -427,7 +429,7 @@ export function App() {
           profile={profile}
           isAdmin={isAdmin}
           isSuperAdmin={isSuperAdmin}
-          onBackHome={() => setView('home')}
+        onBackHome={() => { setView(user ? 'workspace' : 'home'); setWorkspacePage(workspaceReturnPage); }}
           onRequireAuth={(notice) => {
             setGlobalAuthNotice(notice);
             setGlobalAuthOpen(true);
@@ -489,7 +491,6 @@ export function App() {
     const move = (page: WorkspacePage) => {
       setWorkspacePage(page);
       if (page === 'admin') setView('admin');
-      if (page === 'leaderboard') { setView('home'); }
     };
     return <WorkspaceShell key={`${workspacePage}-${activeTrack}`} page={workspacePage} title={pageTitle} userName={getDisplayNameFromUser(user) || 'Thí sinh'} avatarUrl={user.user_metadata?.avatar_url as string | undefined} xp={profile?.xp} track={activeTrack} onTrackChange={(track) => setActiveTrack(track)} isAdmin={isAdmin || isSuperAdmin} onHome={() => setView('home')} onNavigate={move} onSignOut={handleSignOut}>
        {workspacePage === 'dashboard' ? <StudentDashboard userId={user.id} exams={exams} track={activeTrack} onBack={() => setWorkspacePage('practice')} /> : workspacePage === 'history' ? <ExamHistory userId={user.id} exams={exams} onBack={() => setWorkspacePage('practice')} onOpenAttempt={openSavedAttempt} /> : workspacePage === 'leaderboard' ? <div className="mx-auto max-w-6xl p-4 lg:p-5"><LeaderboardModal isOpen exams={exams} currentUserId={user.id} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} /></div> : workspacePage === 'notebook' ? <div className="mx-auto max-w-6xl p-4 lg:p-5"><WrongNotebookModal isOpen inline userId={user.id} exams={exams} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} onStartMistakePractice={startCustomPracticeExam} /></div> : <HomePage presentation="workspace" track={activeTrack} onTrackChange={setActiveTrack} exams={exams} loading={loadingExams} fromFallback={fromFallback} user={user} profile={profile} isAdmin={isAdmin} isSuperAdmin={isSuperAdmin} onStartExam={handleStartExam} onStartWeakPointPractice={startCustomPracticeExam} onRefresh={loadExams} onOpenAdmin={() => setView('admin')} onOpenBounty={() => setView('bounty')} onOpenStudentDashboard={() => setWorkspacePage('dashboard')} onOpenExamHistory={() => setWorkspacePage('history')} onEnterWorkspace={() => setWorkspacePage('practice')} onOpenWrongBook={() => setWorkspacePage('notebook')} onSignOut={handleSignOut} onSaveTargetGoal={handleSaveTargetGoal} leaderboardRefreshKey={leaderboardRefreshKey} />}
@@ -500,7 +501,7 @@ export function App() {
     const onBack = () => setView('home');
     return <div key={view} className="animate-view-enter">{view === 'dashboard'
       ? <StudentDashboard userId={user.id} exams={exams} onBack={onBack} />
-      : <ExamHistory userId={user.id} exams={exams} onBack={onBack} onOpenAttempt={openSavedAttempt} />}</div>;
+      : <ExamHistory userId={user.id} exams={exams} onBack={() => { setWorkspacePage('history'); setView('workspace'); }} onOpenAttempt={openSavedAttempt} />}</div>;
   }
 
   if (view === 'exam' && activeExam) {

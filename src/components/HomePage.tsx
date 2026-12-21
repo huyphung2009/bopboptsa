@@ -226,6 +226,10 @@ export const HomePage: React.FC<HomePageProps> = ({
   };
 
   const enterTrack = (id: ExamTrackId) => { onTrackChange(id); setEntryOpen(false); setAccountOpen(false); onEnterWorkspace?.(); };
+  const startCardExam = (exam: Exam) => {
+    if (exam.access_code?.trim()) setLobbyModalState({ open: true, lockedExam: exam });
+    else setModeExam(exam);
+  };
   const showcase = [
     ['Phòng luyện 4 kỳ thi', 'Chọn đề TSA, HSA, V-ACT hoặc THPT theo mục tiêu của bạn.'],
     ['Chấm điểm IRT', 'Phân tích kết quả và năng lực theo chương, kỹ năng.'],
@@ -468,7 +472,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         <div className="relative mx-auto grid min-h-[70vh] max-w-6xl items-center gap-12 lg:grid-cols-2">
           <div>
             <div className="mb-7 flex flex-wrap gap-2">{['Đánh giá Tư duy TSA','Tư duy Toán học','Tư duy Đọc hiểu','Tư duy Khoa học','Thuật toán IRT','Ngân hàng 20.000+ câu'].map((label, index) => <span key={label} className="inline-flex items-center gap-2 rounded-full border border-gray-100 bg-white px-3 py-1 text-xs text-gray-600 shadow-sm"><i className={`h-1.5 w-1.5 rounded-full ${index === 0 ? 'bg-[#cd1627]' : 'bg-gray-400'}`}/>{label}</span>)}</div>
-            <h1 className="text-4xl font-extrabold uppercase tracking-tight text-gray-900 lg:text-5xl">LUYỆN THI TSA<br/><span className="text-[#cd1627]">TOÀN DIỆN</span></h1>
+            <h1 className="text-4xl font-extrabold uppercase tracking-tight text-gray-900 lg:text-5xl">LUYỆN THI<br/><span className="text-[#cd1627]">TOÀN DIỆN</span></h1>
             <p className="mt-5 max-w-xl text-base leading-7 text-gray-600">Luyện đề theo cấu trúc bài thi, theo dõi tiến bộ và biết chính xác kỹ năng cần cải thiện.</p>
             <div className="mt-8 flex flex-wrap gap-3"><button type="button" onClick={() => setEntryOpen(true)} className="relative z-10 rounded-xl bg-[#cd1627] px-6 py-3 font-semibold text-white shadow-sm hover:bg-[#b51221]">Vào phòng luyện →</button><button type="button" onClick={() => setEntryOpen(true)} className="relative z-10 rounded-xl border border-gray-200 bg-white px-6 py-3 font-semibold text-gray-800 hover:bg-gray-50">Đề thi thử</button></div>
           </div>
@@ -483,7 +487,7 @@ export const HomePage: React.FC<HomePageProps> = ({
          ============================================================ */}
       <main className={presentation === 'landing' ? 'hidden' : 'flex-1'}>
         {/* Top Supporters Marquee Ticker (directly below Hero) */}
-        {marqueeSupporters.length > 0 && (
+        {presentation === 'landing' && marqueeSupporters.length > 0 && (
           <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6 mb-8">
             <button
               type="button"
@@ -788,7 +792,7 @@ export const HomePage: React.FC<HomePageProps> = ({
 
                         <button
                           type="button"
-                          onClick={() => setModeExam(exam)}
+                          onClick={() => startCardExam(exam)}
                           className="btn btn-sm flex-1 text-white"
                           style={{ backgroundColor: 'var(--track-primary, #cd1627)' }}
                         >
@@ -1152,7 +1156,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </footer>}
 
-      <LeaderboardModal
+      {presentation === 'landing' && <LeaderboardModal
         isOpen={leaderboardOpen}
         exams={exams}
         initialExam={leaderboardExam}
@@ -1160,9 +1164,9 @@ export const HomePage: React.FC<HomePageProps> = ({
         currentUserId={user?.id}
         refreshKey={leaderboardRefreshKey}
         onClose={() => setLeaderboardOpen(false)}
-      />
+      />}
 
-      <RanksModal
+      {presentation === 'landing' && <RanksModal
         isOpen={ranksModalOpen}
         user={user}
         profile={profile}
@@ -1180,16 +1184,16 @@ export const HomePage: React.FC<HomePageProps> = ({
         onSaveGoal={onSaveTargetGoal}
         onOpenWrongBook={onOpenWrongBook}
         onStartWeakPointPractice={onStartWeakPointPractice}
-      />
+      />}
 
-      <TargetGoalModal
+      {presentation === 'landing' && <TargetGoalModal
         isOpen={targetGoalOpen}
         profile={profile}
         onClose={() => setTargetGoalOpen(false)}
         onSave={onSaveTargetGoal}
-      />
+      />}
 
-      <AuthModal
+      {presentation === 'landing' && <AuthModal
         isOpen={authModalOpen}
         onClose={() => {
           setAuthModalOpen(false);
@@ -1198,7 +1202,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         }}
         pendingExamTitle={pendingExam?.title}
         notice={authNotice}
-      />
+      />}
 
       {presentation === 'workspace' && <ExamModeModal
         exam={modeExam ?? modeSelectExam}
@@ -1221,7 +1225,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         }}
       />}
 
-      <ExamAccessLobbyModal
+      {presentation === 'workspace' && <ExamAccessLobbyModal
         isOpen={lobbyModalState.open}
         lockedExam={lobbyModalState.lockedExam}
         exams={exams}
@@ -1238,21 +1242,21 @@ export const HomePage: React.FC<HomePageProps> = ({
           setLobbyModalState({ open: false });
           onStartExam(ex, undefined, 'exam', true);
         }}
-      />
+      />}
 
-      <SupportModal
+      {presentation === 'landing' && <SupportModal
         isOpen={supportModalOpen}
         studentName={userDisplayName}
         onClose={() => setSupportModalOpen(false)}
-      />
+      />}
 
-      <LegalModal
+      {presentation === 'landing' && <LegalModal
         isOpen={legalTab !== null}
         initialTab={legalTab ?? 'terms'}
         onClose={() => setLegalTab(null)}
-      />
+      />}
 
-      <AdmissionCompareModal
+      {presentation === 'landing' && <AdmissionCompareModal
         isOpen={compareModalOpen}
         userId={user?.id}
         profile={profile}
@@ -1264,13 +1268,13 @@ export const HomePage: React.FC<HomePageProps> = ({
           setAuthNotice(notice);
           setAuthModalOpen(true);
         }}
-      />
+      />}
 
-      <StudentIdLookupModal
+      {presentation === 'landing' && <StudentIdLookupModal
         isOpen={idLookupOpen}
         onClose={() => setIdLookupOpen(false)}
         exams={exams}
-      />
+      />}
     </div>
   );
 };
