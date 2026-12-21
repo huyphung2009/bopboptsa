@@ -26,7 +26,7 @@ export const ParabolLogo: React.FC<ParabolLogoProps> = ({
       >
         <path
           d="M12 54C14.5 32 23 14.5 32 10C41 14.5 49.5 32 52 54"
-          stroke="#E11D48"
+          stroke="#cd1627"
           strokeWidth="6.5"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -34,7 +34,7 @@ export const ParabolLogo: React.FC<ParabolLogoProps> = ({
       </svg>
       {showText && (
         <span className="font-sans text-[16px] font-bold tracking-tight text-[#E11D48]">
-          parabol
+          ParabolVN
         </span>
       )}
     </span>
