@@ -1182,15 +1182,6 @@ export const AdminPage: React.FC<AdminPageProps> = ({
       </header>
 
       <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-8">
-        {isSuperAdmin && (
-          <section className="mb-5 rounded-2xl border border-[var(--line)] bg-white p-4 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:justify-between">
-            <div><h2 className="font-semibold">Ẩn điểm IRT toàn hệ thống</h2><p className="text-xs text-[#876870]">Khi bật, học sinh không nhìn thấy điểm IRT; Super Admin vẫn xem được.</p>{(irtUpdateError || irtSettingsError) && <p role="alert" className="text-xs text-rose-600">{irtUpdateError || irtSettingsError}</p>}</div>
-            <button type="button" role="switch" aria-checked={irtHidden} disabled={irtSaving} onClick={async () => {
-              setIrtSaving(true); setIrtUpdateError(null);
-              try { await onUpdateIrtHidden(!irtHidden); } catch (error) { setIrtUpdateError(error instanceof Error ? error.message : 'Không thể lưu cấu hình IRT'); } finally { setIrtSaving(false); }
-            }} className={`rounded-full px-4 py-2 text-sm font-semibold ${irtHidden ? 'bg-crimson text-white' : 'bg-gray-100 text-gray-700'}`}>{irtSaving ? 'Đang lưu...' : irtHidden ? 'Đang ẨN điểm IRT với học sinh' : 'Đang HIỆN điểm IRT'}</button>
-          </section>
-        )}
         {/* TAB 1: REPO MANAGER */}
         {activeTab === 'repo' && (
           <div className="space-y-6">
@@ -1428,6 +1419,14 @@ export const AdminPage: React.FC<AdminPageProps> = ({
           <ExamAnalyticsTab
             exams={repoExams}
             initialExamId={analyticsExamId}
+            isSuperAdmin={isSuperAdmin}
+            irtHidden={irtHidden}
+            irtSaving={irtSaving}
+            irtError={irtUpdateError || irtSettingsError}
+            onToggleIrt={async () => {
+              setIrtSaving(true); setIrtUpdateError(null);
+              try { await onUpdateIrtHidden(!irtHidden); } catch (error) { setIrtUpdateError(error instanceof Error ? error.message : 'Không thể lưu cấu hình IRT'); } finally { setIrtSaving(false); }
+            }}
           />
         )}
 

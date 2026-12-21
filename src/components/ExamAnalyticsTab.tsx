@@ -7,6 +7,7 @@ import {
   Search,
   Trophy,
   Users,
+  ChevronDown,
 } from 'lucide-react';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { fetchExamAttemptsForAnalytics } from '../lib/examService';
@@ -17,11 +18,17 @@ import { formatDuration, getExamMaxScale, scaleScoreFrom100 } from '../utils/sco
 interface ExamAnalyticsTabProps {
   exams: Exam[];
   initialExamId?: string;
+  isSuperAdmin?: boolean;
+  irtHidden?: boolean;
+  irtSaving?: boolean;
+  irtError?: string | null;
+  onToggleIrt?: () => void;
 }
 
 type BinStep = 10 | 5;
 type SortField = 'score' | 'time' | 'date';
 type SortDir = 'asc' | 'desc';
+type AnalyticsAttempt = AttemptRecord & { exam_title?: string };
 
 function computePercentile(sortedAsc: number[], p: number): number {
   if (sortedAsc.length === 0) return 0;
@@ -33,11 +40,16 @@ function computePercentile(sortedAsc: number[], p: number): number {
 export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
   exams,
   initialExamId,
+  isSuperAdmin,
+  irtHidden,
+  irtSaving,
+  irtError,
+  onToggleIrt,
 }) => {
   const [selectedExamId, setSelectedExamId] = useState<string>(
-    () => initialExamId || exams[0]?.id || ''
+    () => initialExamId || 'all'
   );
-  const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
+  const [attempts, setAttempts] = useState<AnalyticsAttempt[]>([]);
   const [loading, setLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
@@ -51,6 +63,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
   const [searchQuery, setSearchQuery] = useState('');
   const [sortField, setSortField] = useState<SortField>('score');
   const [sortDir, setSortDir] = useState<SortDir>('desc');
+  const [examFilter, setExamFilter] = useState('all');
 
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const chartRef = useRef<Chart | null>(null);
@@ -58,22 +71,22 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
   useEffect(() => {
     if (initialExamId) {
       setSelectedExamId(initialExamId);
-    } else if (!selectedExamId && exams.length > 0) {
-      setSelectedExamId(exams[0].id);
+    } else if (!selectedExamId) {
+      setSelectedExamId('all');
     }
   }, [initialExamId, exams, selectedExamId]);
 
   const selectedExam = useMemo(
-    () => exams.find((e) => e.id === selectedExamId) ?? exams[0] ?? null,
+    () => selectedExamId === 'all' ? null : exams.find((e) => e.id === selectedExamId) ?? null,
     [exams, selectedExamId]
   );
 
   const examMaxScale = useMemo(
-    () => getExamMaxScale(selectedExam),
+    () => selectedExam ? getExamMaxScale(selectedExam) : 100,
     [selectedExam]
   );
   const examTypeLabel = useMemo(
-    () => getExamTypeMeta(normalizeExamType(selectedExam?.exam_type)).shortLabel,
+    () => selectedExam ? getExamTypeMeta(normalizeExamType(selectedExam.exam_type)).shortLabel : 'Tất cả đề thi',
     [selectedExam]
   );
   const coarseStep =
@@ -83,14 +96,26 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
   const effectiveBinStep = binStep === 10 ? coarseStep : fineStep;
 
   const loadAttempts = useCallback(async () => {
-    if (!selectedExam?.id) return;
     setLoading(true);
     setErrorMsg(null);
-    const res = await fetchExamAttemptsForAnalytics(selectedExam.id);
-    setAttempts(res.attempts);
-    if (res.errorMessage) setErrorMsg(res.errorMessage);
-    setLoading(false);
-  }, [selectedExam?.id]);
+    try {
+      if (selectedExamId === 'all') {
+        const results = await Promise.all(exams.map(async (exam) => {
+          const res = await fetchExamAttemptsForAnalytics(exam.id);
+          return { exam, res };
+        }));
+        setAttempts(results.flatMap(({ exam, res }) => res.attempts.map((attempt) => ({ ...attempt, exam_title: exam.title }))));
+        const failed = results.find(({ res }) => res.errorMessage);
+        if (failed) setErrorMsg(`Một số đề không tải được: ${failed.res.errorMessage}`);
+      } else {
+        const exam = exams.find((item) => item.id === selectedExamId);
+        if (!exam) { setAttempts([]); return; }
+        const res = await fetchExamAttemptsForAnalytics(exam.id);
+        setAttempts(res.attempts.map((attempt) => ({ ...attempt, exam_title: exam.title })));
+        if (res.errorMessage) setErrorMsg(res.errorMessage);
+      }
+    } finally { setLoading(false); }
+  }, [selectedExamId, exams]);
 
   useEffect(() => {
     void loadAttempts();
@@ -107,17 +132,20 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
   }, [selectedExam]);
 
   const filteredAttempts = useMemo(() => {
-    let list = [...attempts];
+    let list = examFilter === 'all' ? [...attempts] : attempts.filter((attempt) => attempt.exam_id === examFilter);
 
     if (onlyValidDuration) {
-      const minSeconds = allowedDurationSeconds / 3;
       list = list.filter(
         (a) =>
           !a.is_flagged &&
           !a.is_cheating &&
           a.status !== 'violated' &&
           (a.violation_count ?? 0) <= 3 &&
-          Number(a.time_spent_seconds ?? 0) >= minSeconds
+          Number(a.time_spent_seconds ?? 0) >= ((selectedExam ? allowedDurationSeconds : (() => {
+            const exam = exams.find((item) => item.id === a.exam_id);
+            const duration = exam?.sections?.reduce((sum, section) => sum + (section.duration_minutes || 0), 0) || exam?.duration_minutes || 60;
+            return Math.max(60, Number(duration) * 60);
+          })()) / 3)
       );
     }
 
@@ -151,7 +179,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     }
 
     return list;
-  }, [attempts, onlyValidDuration, hideUnderTwoMinutes, onlyBestPerUser, allowedDurationSeconds]);
+  }, [attempts, onlyValidDuration, hideUnderTwoMinutes, onlyBestPerUser, allowedDurationSeconds, selectedExam, exams]);
 
   // KPI metrics
   const kpis = useMemo(() => {
@@ -167,7 +195,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     }
 
     const scores = filteredAttempts
-      .map((a) => scaleScoreFrom100(Number(a.score ?? 0), examMaxScale))
+      .map((a) => scaleScoreFrom100(Number(a.score ?? 0), getExamMaxScale(exams.find((exam) => exam.id === a.exam_id) ?? selectedExam)))
       .sort((a, b) => a - b);
     const sum = scores.reduce((acc, s) => acc + s, 0);
     const mean = sum / scores.length;
@@ -185,7 +213,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
       min: Number(scores[0].toFixed(2)),
       p90: Number(computePercentile(scores, 90).toFixed(2)),
     };
-  }, [filteredAttempts, examMaxScale]);
+  }, [filteredAttempts, examMaxScale, exams, selectedExam]);
 
   // Histogram bins
   const histogram = useMemo(() => {
@@ -200,10 +228,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     });
 
     for (const a of filteredAttempts) {
-      const score = Math.min(
-        examMaxScale,
-        Math.max(0, scaleScoreFrom100(Number(a.score ?? 0), examMaxScale))
-      );
+      const score = Math.min(100, Math.max(0, scaleScoreFrom100(Number(a.score ?? 0), getExamMaxScale(exams.find((exam) => exam.id === a.exam_id) ?? selectedExam))));
       const idx =
         score >= examMaxScale
           ? binCount - 1
@@ -212,7 +237,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     }
 
     return bins;
-  }, [filteredAttempts, examMaxScale, effectiveBinStep]);
+  }, [filteredAttempts, examMaxScale, effectiveBinStep, exams, selectedExam]);
 
   // Render Bar Chart with Chart.js
   useEffect(() => {
@@ -299,7 +324,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     const q = searchQuery.trim().toLowerCase();
     const filtered = q
       ? filteredAttempts.filter((a) =>
-          `${a.student_name ?? ''} ${a.user_id ?? ''}`.toLowerCase().includes(q)
+          `${a.student_name ?? ''} ${a.user_id ?? ''} ${a.exam_title ?? ''}`.toLowerCase().includes(q)
         )
       : filteredAttempts;
 
@@ -336,6 +361,7 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
   const handleExportCsv = () => {
     const header = [
       'Hạng',
+      ...(selectedExamId === 'all' ? ['Đề thi'] : []),
       'Thí sinh',
       'User ID',
       'Điểm (/100)',
@@ -346,11 +372,12 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     ];
     const rows = tableRows.map((a, idx) => [
       idx + 1,
+      ...(selectedExamId === 'all' ? [`"${(a.exam_title || '').replace(/"/g, '""')}"`] : []),
       `"${(a.student_name || 'Thí sinh ẩn danh').replace(/"/g, '""')}"`,
       `"${a.user_id || ''}"`,
-      Number(a.score ?? 0).toFixed(2),
+      scaleScoreFrom100(Number(a.score ?? 0), getExamMaxScale(exams.find((exam) => exam.id === a.exam_id) ?? selectedExam)).toFixed(2),
       Number(a.correct_count ?? 0),
-      Number(a.total_questions ?? selectedExam?.questions.length ?? 0),
+      Number(a.total_questions ?? exams.find((exam) => exam.id === a.exam_id)?.questions.length ?? 0),
       Number(a.time_spent_seconds ?? 0),
       a.created_at ? `"${new Date(a.created_at).toLocaleString('vi-VN')}"` : '""',
     ]);
@@ -360,18 +387,18 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `pho-diem-${selectedExam?.id ?? 'exam'}.csv`;
+    link.download = `pho-diem-${selectedExam?.id ?? 'tat-ca-de'}.csv`;
     link.click();
     URL.revokeObjectURL(url);
   };
 
-  const isTsaExam =
-    selectedExam && normalizeExamType(selectedExam.exam_type) === 'TSA';
+  const getAttemptScale = (attempt: AnalyticsAttempt) => getExamMaxScale(exams.find((exam) => exam.id === attempt.exam_id) ?? selectedExam);
+  const hasUnfilteredStatuses = !onlyValidDuration || !hideUnderTwoMinutes || !onlyBestPerUser;
 
   return (
     <div className="space-y-6">
       {/* Top Bar: Exam Selector & Smart Toggles */}
-      <div className="glass-card rounded-[24px] p-5 space-y-4">
+      <div className="glass-card rounded-2xl border border-[var(--line)] p-5 space-y-4">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
             <BarChart3 className="w-5 h-5 text-crimson shrink-0" />
@@ -385,7 +412,12 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
             </div>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center justify-end gap-2">
+            {isSuperAdmin && <div className="flex items-center gap-2 rounded-xl border border-[var(--line)] bg-white px-3 py-1.5 text-xs">
+              <span className="font-semibold text-[#5e4249]" title="Ẩn điểm IRT toàn hệ thống">Trạng thái IRT</span>
+              <button type="button" role="switch" aria-label="Ẩn điểm IRT toàn hệ thống" aria-checked={irtHidden} disabled={irtSaving} onClick={onToggleIrt} className={`rounded-full px-2.5 py-1 font-semibold ${irtHidden ? 'bg-crimson text-white' : 'bg-gray-100 text-gray-700'}`}>{irtSaving ? 'Đang lưu...' : irtHidden ? 'Đang ẩn' : 'Đang hiện'}</button>
+              {irtError && <span role="alert" className="text-rose-600">{irtError}</span>}
+            </div>}
             <button
               type="button"
               onClick={loadAttempts}
@@ -409,57 +441,36 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
           </div>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 pt-1">
+        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3 pt-1">
+          <div className="relative self-start min-w-[260px]">
           <select
-            value={selectedExam?.id ?? ''}
+            value={selectedExamId}
             onChange={(e) => setSelectedExamId(e.target.value)}
-            className="w-full rounded-full border border-[var(--line)] bg-white px-4 py-2 text-xs sm:text-sm font-medium text-[#2a161b] focus:border-crimson focus:outline-none"
+            className="h-10 w-full appearance-none rounded-xl border border-[var(--line)] bg-white pl-4 pr-10 text-sm font-medium text-[#2a161b] focus:border-crimson focus:outline-none"
           >
+            <option value="all">Tất cả đề thi (Toàn bộ lượt thi)</option>
             {exams.map((ex) => (
               <option key={ex.id} value={ex.id}>
                 [{normalizeExamType(ex.exam_type)}] {ex.title}
               </option>
             ))}
           </select>
+          <ChevronDown aria-hidden="true" className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#876870]" />
+          </div>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2">
             <label className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-white px-3.5 py-1.5 text-xs font-medium text-[#2a161b] cursor-pointer select-none">
-              <input
-                type="checkbox"
-                checked={hideUnderTwoMinutes}
-                onChange={(e) => setHideUnderTwoMinutes(e.target.checked)}
-                className="h-3.5 w-3.5 accent-crimson cursor-pointer"
-              />
+              <input type="checkbox" checked={hideUnderTwoMinutes} onChange={(e) => setHideUnderTwoMinutes(e.target.checked)} className="h-3.5 w-3.5 accent-crimson cursor-pointer" />
               Ẩn bài nộp bất thường (&lt; 2 phút)
             </label>
 
             <label className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-white px-3.5 py-1.5 text-xs font-medium text-[#2a161b] cursor-pointer select-none">
-              <input
-                type="checkbox"
-                checked={onlyValidDuration}
-                onChange={(e) => setOnlyValidDuration(e.target.checked)}
-                className="h-3.5 w-3.5 accent-crimson cursor-pointer"
-              />
+              <input type="checkbox" checked={onlyValidDuration} onChange={(e) => setOnlyValidDuration(e.target.checked)} className="h-3.5 w-3.5 accent-crimson cursor-pointer" />
               Chỉ tính bài hợp lệ (&ge; 1/3 thời gian)
             </label>
 
             <label className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-white px-3.5 py-1.5 text-xs font-medium text-[#2a161b] cursor-pointer select-none">
-              <input
-                type="checkbox"
-                checked={hideUnderTwoMinutes}
-                onChange={(e) => setHideUnderTwoMinutes(e.target.checked)}
-                className="h-3.5 w-3.5 accent-crimson cursor-pointer"
-              />
-              Ẩn bài nộp bất thường (&lt; 2 phút)
-            </label>
-
-            <label className="inline-flex items-center gap-2 rounded-full border border-[var(--line)] bg-white px-3.5 py-1.5 text-xs font-medium text-[#2a161b] cursor-pointer select-none">
-              <input
-                type="checkbox"
-                checked={onlyBestPerUser}
-                onChange={(e) => setOnlyBestPerUser(e.target.checked)}
-                className="h-3.5 w-3.5 accent-crimson cursor-pointer"
-              />
+              <input type="checkbox" checked={onlyBestPerUser} onChange={(e) => setOnlyBestPerUser(e.target.checked)} className="h-3.5 w-3.5 accent-crimson cursor-pointer" />
               Chỉ tính điểm cao nhất mỗi thí sinh
             </label>
           </div>
@@ -474,21 +485,21 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
 
       {/* 4 KPI Cards */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
-        <div className="glass-card rounded-[22px] p-4 space-y-1">
+        <div className="glass-card rounded-2xl border border-[var(--line)] p-4 space-y-1">
           <div className="text-[11px] font-semibold uppercase tracking-wider text-[#876870] flex items-center gap-1.5">
             <Users className="w-3.5 h-3.5 text-crimson" />
             Số thí sinh / Lượt thi
           </div>
-          <div className="text-2xl font-bold font-mono text-[#2a161b]">
+          <div className="text-2xl font-bold tabular-nums text-[#2a161b]">
             {kpis.count}
           </div>
         </div>
 
-        <div className="glass-card rounded-[22px] p-4 space-y-1">
+        <div className="glass-card rounded-2xl border border-[var(--line)] p-4 space-y-1">
           <div className="text-[11px] font-semibold uppercase tracking-wider text-[#876870]">
             Trung bình (Mean) / Trung vị
           </div>
-          <div className="text-2xl font-bold font-mono text-crimson">
+          <div className="text-2xl font-bold tabular-nums text-crimson">
             {kpis.mean}{' '}
             <span className="text-sm font-normal text-[#876870]">
               / {kpis.median}
@@ -496,11 +507,11 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
           </div>
         </div>
 
-        <div className="glass-card rounded-[22px] p-4 space-y-1">
+        <div className="glass-card rounded-2xl border border-[var(--line)] p-4 space-y-1">
           <div className="text-[11px] font-semibold uppercase tracking-wider text-[#876870]">
             Cao nhất (Max) / Thấp nhất
           </div>
-          <div className="text-2xl font-bold font-mono text-emerald-700">
+          <div className="text-2xl font-bold tabular-nums text-emerald-700">
             {kpis.max}{' '}
             <span className="text-sm font-normal text-[#876870]">
               / {kpis.min}
@@ -508,12 +519,12 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
           </div>
         </div>
 
-        <div className="glass-card rounded-[22px] p-4 space-y-1">
+        <div className="glass-card rounded-2xl border border-[var(--line)] p-4 space-y-1">
           <div className="text-[11px] font-semibold uppercase tracking-wider text-[#876870] flex items-center gap-1.5">
             <Trophy className="w-3.5 h-3.5 text-amber-500" />
             Mốc Top 10% (P90)
           </div>
-          <div className="text-2xl font-bold font-mono text-amber-600">
+          <div className="text-2xl font-bold tabular-nums text-amber-600">
             {kpis.p90}
           </div>
         </div>
@@ -526,9 +537,9 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
             <h3 className="text-sm font-bold text-[#2a161b]">
               Biểu đồ Phổ điểm {examTypeLabel} (Thang {examMaxScale})
             </h3>
-            <p className="text-xs text-[#876870]">
-              Rê chuột vào từng cột để xem khoảng điểm, số lượng thí sinh và tỷ lệ %
-            </p>
+              <p className="text-xs text-[#876870]">
+                {selectedExamId === 'all' ? 'Điểm quy đổi theo thang 100; mỗi lượt thi theo đề gốc.' : 'Rê chuột vào từng cột để xem khoảng điểm, số lượng thí sinh và tỷ lệ %'}
+              </p>
           </div>
 
           <div className="inline-flex rounded-full bg-[#fff5f6] border border-[var(--line)] p-1">
@@ -575,15 +586,20 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
       {/* Detailed Score Table */}
       <section className="glass-card rounded-[24px] overflow-hidden">
         <div className="px-5 py-4 border-b border-[var(--line)] bg-[#fff6f7]/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="flex flex-1 flex-wrap items-center gap-2">
           <div className="relative flex-1 max-w-sm">
             <Search className="w-3.5 h-3.5 text-[#876870] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Tìm thí sinh theo tên hoặc User ID..."
+              placeholder="Tìm tên, User ID hoặc đề thi..."
               className="w-full rounded-full border border-[var(--line)] bg-white pl-9 pr-4 py-1.5 text-xs text-[#2a161b] focus:border-crimson focus:outline-none"
             />
+          </div>
+          {selectedExamId === 'all' && <select aria-label="Lọc nhanh theo đề thi" value={examFilter} onChange={(event) => setExamFilter(event.target.value)} className="h-9 rounded-xl border border-[var(--line)] bg-white px-3 text-xs text-[#5e4249]">
+            <option value="all">Lọc nhanh: tất cả đề</option>{exams.map((exam) => <option key={exam.id} value={exam.id}>{exam.title}</option>)}
+          </select>}
           </div>
 
           <div className="flex flex-wrap items-center gap-1.5 text-xs">
@@ -616,35 +632,38 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
 
         <div className="overflow-x-auto">
           <table className="w-full text-left text-xs">
-            <thead className="bg-[#fff9fa] text-[11px] uppercase tracking-wider text-[#876870] border-b border-[var(--line)]">
+            <thead className="bg-[#fff6f7] text-[11px] uppercase tracking-wider text-[#76545c] border-b border-[var(--line)]">
               <tr>
                 <th className="px-4 py-3 font-semibold">Hạng</th>
+                {selectedExamId === 'all' && <th className="px-4 py-3 font-semibold">ĐỀ THI</th>}
                 <th className="px-4 py-3 font-semibold">Thí sinh</th>
-                <th className="px-4 py-3 font-semibold">Điểm (/{examMaxScale})</th>
+                <th className="px-4 py-3 font-semibold">ĐIỂM (/100)</th>
                 <th className="px-4 py-3 font-semibold">Số câu đúng</th>
                 <th className="px-4 py-3 font-semibold">Thời gian làm</th>
                 <th className="px-4 py-3 font-semibold">Thời điểm nộp</th>
+                {hasUnfilteredStatuses && <th className="px-4 py-3 font-semibold">TRẠNG THÁI</th>}
               </tr>
             </thead>
             <tbody className="divide-y divide-[var(--line)]">
               {tableRows.length === 0 ? (
                 <tr>
-                  <td colSpan={6} className="px-4 py-8 text-center text-[#876870]">
+                  <td colSpan={6 + (selectedExamId === 'all' ? 1 : 0) + (hasUnfilteredStatuses ? 1 : 0)} className="px-4 py-8 text-center text-[#876870]">
                     Không có dữ liệu phù hợp.
                   </td>
                 </tr>
               ) : (
                 tableRows.map((a, idx) => {
-                  const totalQ =
-                    a.total_questions || selectedExam?.questions.length || 0;
+                  const attemptExam = exams.find((exam) => exam.id === a.exam_id) ?? selectedExam;
+                  const totalQ = a.total_questions || attemptExam?.questions.length || 0;
                   return (
                     <tr
                       key={a.id ?? `${a.user_id}-${idx}`}
-                      className="hover:bg-[#fff9fa]/70 transition-colors"
+                      className="odd:bg-white even:bg-[#fffafb] hover:bg-[#fff1f3] transition-colors align-middle"
                     >
                       <td className="px-4 py-3 font-mono font-bold text-crimson">
                         #{idx + 1}
                       </td>
+                      {selectedExamId === 'all' && <td className="px-4 py-3"><span className="inline-flex max-w-[220px] rounded-lg border border-[#f0d7dc] bg-[#fff5f6] px-2 py-1 text-[10px] font-semibold text-crimson">{a.exam_title || 'Không rõ đề'}</span></td>}
                       <td className="px-4 py-3">
                         <div className="font-semibold text-[#2a161b]">
                           {a.student_name || 'Thí sinh ẩn danh'}
@@ -678,25 +697,26 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
                           </div>
                         )}
                       </td>
-                      <td className="px-4 py-3 font-mono font-bold text-[#2a161b]">
-                        {scaleScoreFrom100(Number(a.score ?? 0), examMaxScale).toFixed(2)}
-                        {isTsaExam && totalQ > 0 && (
+                      <td className="px-4 py-3 font-mono font-bold tabular-nums text-[#2a161b]">
+                        {scaleScoreFrom100(Number(a.score ?? 0), getAttemptScale(a)).toFixed(2)}
+                        {totalQ > 0 && (
                           <span className="ml-1.5 text-[10.5px] font-normal text-[#876870]">
                             (Thô: {a.correct_count ?? 0}/{totalQ})
                           </span>
                         )}
                       </td>
-                      <td className="px-4 py-3 font-mono text-[#5e4249]">
+                      <td className="px-4 py-3 font-mono tabular-nums text-[#5e4249]">
                         {a.correct_count ?? 0}/{totalQ}
                       </td>
                       <td className="px-4 py-3 font-mono text-[#5e4249]">
                         {formatDuration(Number(a.time_spent_seconds ?? 0))}
                       </td>
-                      <td className="px-4 py-3 text-[#876870]">
+                      <td className="px-4 py-3 text-[#876870] tabular-nums">
                         {a.created_at
                           ? new Date(a.created_at).toLocaleString('vi-VN')
                           : '--'}
                       </td>
+                      {hasUnfilteredStatuses && <td className="px-4 py-3">{Number(a.time_spent_seconds ?? 0) < 120 ? <span className="rounded-full bg-amber-50 px-2 py-1 text-[10px] font-semibold text-amber-700">&lt; 2 phút</span> : !a.is_flagged && !a.is_cheating && a.status !== 'violated' && (a.violation_count ?? 0) <= 3 ? <span className="rounded-full bg-emerald-50 px-2 py-1 text-[10px] font-semibold text-emerald-700">Hợp lệ</span> : <span className="rounded-full bg-rose-50 px-2 py-1 text-[10px] font-semibold text-rose-700">Bất thường</span>}</td>}
                     </tr>
                   );
                 })
