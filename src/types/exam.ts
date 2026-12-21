@@ -69,6 +69,22 @@ export interface Question {
   explanation?: string;
   points?: number;
   answer_meta?: AnswerMeta;
+  source?: string;
+  source_pdf?: string;
+  source_file?: string;
+  sourceExam?: string;
+  filename?: string;
+  pdf?: string;
+  file?: string;
+  origin?: string;
+  page?: number | string;
+  page_number?: number | string;
+  source_page?: number | string;
+  domain?: string;
+  topic?: string;
+  skill?: string;
+  level?: string;
+  meta?: { source?: string; page?: number | string; [key: string]: unknown };
 }
 
 export interface Exam {
