@@ -8,12 +8,15 @@ import {
   Trophy,
   Users,
   ChevronDown,
+  X,
 } from 'lucide-react';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { fetchExamAttemptsForAnalytics } from '../lib/examService';
-import type { AttemptRecord, Exam } from '../types/exam';
+import { fetchAttemptForReview, fetchExamAttemptsForAnalytics } from '../lib/examService';
+import type { AttemptRecord, Exam, Question, UserAnswerValue } from '../types/exam';
 import { getExamTypeMeta, normalizeExamType } from '../utils/examTypes';
-import { formatDuration, getExamMaxScale, scaleScoreFrom100 } from '../utils/scoring';
+import { formatDuration, getExamMaxScale, gradeQuestion, scaleScoreFrom100 } from '../utils/scoring';
+import { getAttemptReviewStatus, type AttemptReviewFilter } from '../utils/attemptReview';
+import { MathText } from './MathText';
 
 interface ExamAnalyticsTabProps {
   exams: Exam[];
@@ -35,6 +38,35 @@ function computePercentile(sortedAsc: number[], p: number): number {
   const idx = Math.ceil((p / 100) * sortedAsc.length) - 1;
   const clamped = Math.max(0, Math.min(sortedAsc.length - 1, idx));
   return sortedAsc[clamped];
+}
+
+function formatReviewAnswer(question: Question, answer: UserAnswerValue | undefined, correct: boolean): React.ReactNode {
+  switch (question.type) {
+    case 'single_choice':
+    case 'multiple_choice_multi': {
+      const ids = correct
+        ? question.type === 'single_choice' ? [question.correctOption].filter((id): id is string => Boolean(id)) : question.correctAnswers ?? []
+        : typeof answer === 'string' ? [answer] : Array.isArray(answer) ? answer : [];
+      return ids.length ? ids.map((id) => {
+        const option = question.options?.find((item) => item.id === id);
+        return <div key={id}><strong>{id}.</strong> {option ? <MathText text={option.text} /> : id}</div>;
+      }) : '—';
+    }
+    case 'true_false': {
+      const answers = !correct && answer && typeof answer === 'object' && !Array.isArray(answer) ? answer as Record<string, boolean | null> : null;
+      return (question.statements ?? []).map((statement) => {
+        const value = correct ? statement.correct : answers?.[statement.id];
+        return <div key={statement.id}><strong>{statement.id}.</strong> <MathText text={statement.text} /> — {value === undefined || value === null ? '—' : value ? 'Đúng' : 'Sai'}</div>;
+      });
+    }
+    case 'drag_drop': {
+      const answers = !correct && answer && typeof answer === 'object' && !Array.isArray(answer) ? answer as Record<string, string> : {};
+      return (question.blanks ?? []).map((blank) => <div key={blank.id}><strong>{blank.id}:</strong> {correct ? blank.correctWord : answers[blank.id] || '—'}</div>);
+    }
+    case 'short_answer':
+      return correct ? (question.correctAnswers ?? []).join(' / ') || '—' : typeof answer === 'string' ? answer || '—' : '—';
+    default: return '—';
+  }
 }
 
 export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
@@ -64,9 +96,40 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
   const [sortField, setSortField] = useState<SortField>('score');
   const [sortDir, setSortDir] = useState<SortDir>('desc');
   const [examFilter, setExamFilter] = useState('all');
+  const [reviewAttempt, setReviewAttempt] = useState<AnalyticsAttempt | null>(null);
+  const [reviewData, setReviewData] = useState<AttemptRecord | null>(null);
+  const [reviewLoading, setReviewLoading] = useState(false);
+  const [reviewError, setReviewError] = useState<string | null>(null);
+  const [reviewFilter, setReviewFilter] = useState<AttemptReviewFilter>('all');
 
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const chartRef = useRef<Chart | null>(null);
+  const closeReview = useCallback(() => {
+    setReviewAttempt(null);
+    setReviewData(null);
+    setReviewError(null);
+    setReviewFilter('all');
+  }, []);
+
+  const openReview = useCallback(async (attempt: AnalyticsAttempt) => {
+    if (!attempt.id) { setReviewAttempt(attempt); setReviewData(attempt); setReviewError('Bài thi này không có mã lượt thi để tải câu trả lời.'); return; }
+    setReviewAttempt(attempt);
+    setReviewData(null);
+    setReviewError(null);
+    setReviewFilter('all');
+    setReviewLoading(true);
+    const result = await fetchAttemptForReview(attempt.id);
+    setReviewData(result.attempt ?? null);
+    setReviewError(result.errorMessage ?? null);
+    setReviewLoading(false);
+  }, []);
+
+  useEffect(() => {
+    if (!reviewAttempt) return;
+    const onKeyDown = (event: KeyboardEvent) => { if (event.key === 'Escape') closeReview(); };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [reviewAttempt, closeReview]);
 
   useEffect(() => {
     if (initialExamId) {
@@ -658,7 +721,8 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
                   return (
                     <tr
                       key={a.id ?? `${a.user_id}-${idx}`}
-                      className="odd:bg-white even:bg-[#fffafb] hover:bg-[#fff1f3] transition-colors align-middle"
+                      onClick={() => void openReview(a)}
+                      className="odd:bg-white even:bg-[#fffafb] hover:bg-[#fff1f3] transition-colors align-middle cursor-pointer"
                     >
                       <td className="px-4 py-3 font-mono font-bold text-crimson">
                         #{idx + 1}
@@ -725,6 +789,68 @@ export const ExamAnalyticsTab: React.FC<ExamAnalyticsTabProps> = ({
           </table>
         </div>
       </section>
+
+      {reviewAttempt && (() => {
+        const exam = exams.find((item) => item.id === reviewAttempt.exam_id) ?? selectedExam;
+        const answerMap = reviewData?.user_answers ?? {};
+        const questions = exam?.questions ?? [];
+        const graded = questions.map((question) => ({
+          question,
+          answer: answerMap[question.id],
+          result: gradeQuestion(question, answerMap[question.id]),
+        }));
+        const counts = {
+          all: graded.length,
+          correct: graded.filter((item) => item.result.isFullCorrect).length,
+          incorrect: graded.filter((item) => getAttemptReviewStatus(item.result) === 'incorrect').length,
+          skipped: graded.filter((item) => getAttemptReviewStatus(item.result) === 'skipped').length,
+        };
+        const visible = reviewFilter === 'all' ? graded : graded.filter((item) => getAttemptReviewStatus(item.result) === reviewFilter);
+        const rawScale = exam ? getExamMaxScale(exam) : 100;
+        const score100 = scaleScoreFrom100(Number(reviewAttempt.score ?? 0), rawScale);
+        return <div className="fixed inset-0 z-[100] flex items-center justify-center bg-[#1b0b10]/65 p-3 sm:p-6" onMouseDown={(event) => { if (event.target === event.currentTarget) closeReview(); }}>
+          <section role="dialog" aria-modal="true" aria-labelledby="attempt-review-title" className="flex max-h-[94vh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl border border-[#f0d7dc] bg-[#fffafb] shadow-2xl">
+            <header className="flex items-start justify-between gap-4 border-b border-[var(--line)] bg-[#fff2f4] px-5 py-4 sm:px-6">
+              <div className="min-w-0">
+                <h2 id="attempt-review-title" className="text-lg font-bold text-[#2a161b]">Xem chi tiết bài thi</h2>
+                <p className="mt-1 truncate text-sm font-semibold text-crimson">{reviewAttempt.student_name || 'Thí sinh ẩn danh'} · {reviewAttempt.user_id || 'Không có User ID'}</p>
+                <p className="truncate text-xs text-[#76545c]">{exam?.title ?? reviewAttempt.exam_title ?? 'Không rõ đề thi'}</p>
+              </div>
+              <button type="button" onClick={closeReview} aria-label="Đóng chi tiết bài thi" className="rounded-xl p-2 text-[#76545c] hover:bg-white hover:text-crimson focus-visible:outline-2 focus-visible:outline-crimson"><X className="h-5 w-5" /></button>
+            </header>
+            <div className="grid grid-cols-2 gap-2 border-b border-[var(--line)] bg-white px-5 py-3 text-xs sm:grid-cols-4 sm:px-6">
+              <div><div className="text-[#876870]">Điểm</div><strong className="tabular-nums text-[#2a161b]">{score100.toFixed(2)} / 100 <span className="font-normal text-[#876870]">(Thô: {reviewAttempt.correct_count ?? 0}/{reviewAttempt.total_questions ?? questions.length})</span></strong></div>
+              <div><div className="text-[#876870]">Thời gian</div><strong className="tabular-nums text-[#2a161b]">{formatDuration(Number(reviewAttempt.time_spent_seconds ?? 0))}</strong></div>
+              <div className="col-span-2"><div className="text-[#876870]">Ngày nộp</div><strong className="tabular-nums text-[#2a161b]">{reviewAttempt.created_at ? new Date(reviewAttempt.created_at).toLocaleString('vi-VN') : '--'}</strong></div>
+            </div>
+            <div className="flex flex-wrap gap-2 border-b border-[var(--line)] bg-white px-5 py-3 sm:px-6">
+              {(['all', 'correct', 'incorrect', 'skipped'] as const).map((filter) => <button key={filter} type="button" onClick={() => setReviewFilter(filter)} className={`rounded-full border px-3 py-1.5 text-xs font-semibold ${reviewFilter === filter ? 'border-crimson bg-crimson text-white' : 'border-[var(--line)] bg-white text-[#76545c] hover:border-crimson/40'}`}>
+                {{ all: 'Tất cả', correct: 'Đúng', incorrect: 'Sai', skipped: 'Bỏ qua' }[filter]} <span className="ml-1 tabular-nums opacity-80">{counts[filter]}</span>
+              </button>)}
+            </div>
+            <div className="flex-1 space-y-3 overflow-y-auto p-4 sm:p-6">
+              {reviewLoading ? <div className="flex min-h-48 items-center justify-center gap-3 text-sm text-[#76545c]"><RefreshCw className="h-5 w-5 animate-spin text-crimson" />Đang tải câu trả lời...</div>
+                : reviewError ? <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 p-4 text-sm text-rose-700">Không thể tải chi tiết bài thi: {reviewError}</div>
+                : !reviewData?.user_answers ? <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800">Bài thi này không lưu câu trả lời chi tiết.</div>
+                : questions.length === 0 ? <div className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800">Không tìm thấy nội dung đề thi để đối chiếu.</div>
+                : visible.length === 0 ? <div className="py-10 text-center text-sm text-[#876870]">Không có câu hỏi thuộc bộ lọc này.</div>
+                : visible.map(({ question, answer, result }) => {
+                  const status = getAttemptReviewStatus(result);
+                  const number = questions.findIndex((item) => item.id === question.id) + 1;
+                  const passage = question.passageId ? exam?.passages.find((item) => item.id === question.passageId) : undefined;
+                  return <article key={question.id} className="space-y-3 rounded-xl border border-[var(--line)] bg-white p-4 sm:p-5">
+                    <div className="flex flex-wrap items-center justify-between gap-2"><div className="flex items-center gap-2"><span className="rounded-lg bg-[#fff1f3] px-2.5 py-1 text-xs font-bold text-crimson">Câu {number}</span><span className="text-xs text-[#876870]">{question.section}</span></div><span className={`rounded-full px-2.5 py-1 text-[11px] font-bold ${status === 'correct' ? 'bg-emerald-50 text-emerald-700' : status === 'incorrect' ? 'bg-rose-50 text-rose-700' : 'bg-gray-100 text-gray-600'}`}>{status === 'correct' ? 'Đúng' : status === 'incorrect' ? 'Sai' : 'Bỏ qua'} · {result.earnedPoints}/{result.maxPoints}</span></div>
+                    {passage && <details className="rounded-lg border border-[var(--line)] bg-[#fffafb] p-3"><summary className="cursor-pointer text-xs font-semibold text-[#5e4249]">Ngữ liệu: {passage.title}</summary><div className="mt-2 text-sm"><MathText text={passage.content} /></div>{passage.images?.map((image, index) => <img key={index} src={image} alt={`Hình ngữ liệu ${index + 1}`} className="mt-2 max-h-64 rounded-lg" />)}</details>}
+                    <div className="text-sm leading-relaxed text-[#2a161b]"><MathText text={question.prompt} /></div>
+                    {question.images?.map((image, index) => <img key={index} src={image} alt={`Hình câu ${number} - ${index + 1}`} className="max-h-72 rounded-lg border border-[var(--line)]" />)}
+                    <div className="grid gap-2 sm:grid-cols-2 text-xs"><div className="rounded-lg border border-[var(--line)] bg-[#fffafb] p-3"><strong className="text-[#76545c]">Bài làm</strong><div className="mt-1 break-words text-[#2a161b]">{formatReviewAnswer(question, answer, false)}</div></div><div className="rounded-lg border border-emerald-200 bg-emerald-50/50 p-3"><strong className="text-emerald-800">Đáp án đúng</strong><div className="mt-1 break-words text-[#2a161b]">{formatReviewAnswer(question, answer, true)}</div></div></div>
+                    {question.explanation && <details className="rounded-lg border border-[#f0d7dc] bg-[#fff5f6] p-3"><summary className="cursor-pointer text-xs font-bold text-crimson">Lời giải</summary><div className="mt-2 text-sm leading-relaxed"><MathText text={question.explanation} /></div></details>}
+                  </article>;
+                })}
+            </div>
+          </section>
+        </div>;
+      })()}
     </div>
   );
 };

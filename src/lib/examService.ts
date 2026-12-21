@@ -310,6 +310,24 @@ export async function fetchExamAttemptsForAnalytics(examId: string): Promise<{
   }
 }
 
+export async function fetchAttemptForReview(attemptId: string): Promise<{
+  attempt?: AttemptRecord;
+  errorMessage?: string;
+}> {
+  try {
+    const { data, error } = await supabase
+      .from('attempts')
+      .select('*')
+      .eq('id', attemptId)
+      .maybeSingle();
+    if (error) return { errorMessage: error.message };
+    if (!data) return { errorMessage: 'Không tìm thấy bài thi này.' };
+    return { attempt: data as AttemptRecord };
+  } catch (error) {
+    return { errorMessage: error instanceof Error ? error.message : 'Không thể tải chi tiết bài thi.' };
+  }
+}
+
 export async function submitAttempt(attempt: AttemptRecord): Promise<{
   ok: boolean;
   data?: AttemptRecord;
