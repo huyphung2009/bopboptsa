@@ -317,14 +317,14 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-[55] flex items-center justify-center bg-gray-900/35 p-4"
+      className="animate-backdrop-enter fixed inset-0 z-[55] flex items-center justify-center bg-gray-900/35 p-4"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
       role="dialog"
       aria-modal="true"
     >
-      <div className="w-full max-w-3xl overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-xl">
+      <div className="animate-modal-enter w-full max-w-3xl overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-xl">
         <div className="flex items-center justify-between border-b border-gray-200 bg-white px-6 py-4">
           <div className="flex items-center gap-2.5">
             <BookOpen className="w-5 h-5 text-crimson" />
@@ -351,7 +351,7 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
           <div><strong className="text-sm">Ôn hôm nay: {Math.min(10, wrongItems.length)} câu</strong><p className="text-xs text-white/80">Ưu tiên câu bạn thường sai nhất</p></div>
           {onStartMistakePractice && <button type="button" onClick={() => { setPracticeItems([...categorizedItems].filter((item) => item.wrongCount > 0).sort((a, b) => b.wrongCount - a.wrongCount).slice(0, 10)); setPracticeIndex(0); setPracticeAnswers({}); }} className="rounded-lg bg-white px-4 py-2 text-sm font-semibold text-[#cd1627]">Bắt đầu</button>}
         </div>
-        {practiceItems.length > 0 && <section className="mx-4 my-3 rounded-2xl border border-[#efcbd1] bg-white p-4" aria-label="Luyện tập câu sai">
+         {practiceItems.length > 0 && <section className="animate-view-enter mx-4 my-3 rounded-2xl border border-gray-200 bg-white p-4" aria-label="Luyện tập câu sai">
           <div className="mb-3 flex items-center justify-between"><strong className="text-sm text-[#cd1627]">Luyện câu {practiceIndex + 1}/{practiceItems.length}</strong><button type="button" onClick={() => setPracticeItems([])} className="text-xs underline">Thoát</button></div>
           <QuestionRenderer question={practiceItems[practiceIndex].question} answer={practiceAnswers[practiceItems[practiceIndex].question.id]} onChange={(answer) => setPracticeAnswers((prev) => ({ ...prev, [practiceItems[practiceIndex].question.id]: answer }))} />
           {practiceAnswers[practiceItems[practiceIndex].question.id] !== undefined && <div className={`mt-3 rounded-lg px-3 py-2 text-sm font-semibold ${gradeQuestion(practiceItems[practiceIndex].question, practiceAnswers[practiceItems[practiceIndex].question.id]).isFullCorrect ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-[#cd1627]'}`}>{gradeQuestion(practiceItems[practiceIndex].question, practiceAnswers[practiceItems[practiceIndex].question.id]).isFullCorrect ? 'Chính xác!' : 'Chưa đúng — xem đáp án bên dưới.'}<div className="mt-2 text-xs text-[#5e4249]">Đáp án: {practiceItems[practiceIndex].correctAnswerLabel}</div>{practiceItems[practiceIndex].question.explanation && <div className="mt-2 font-normal"><MathText text={practiceItems[practiceIndex].question.explanation} /></div>}</div>}
