@@ -429,7 +429,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
                   return <div key={section.title}>
                     <div className="mb-1 flex justify-between gap-3 text-sm"><strong>{section.title}</strong><span>{section.correct}/{section.items.length} đúng · {section.wrong} sai · {section.skipped} bỏ trống</span></div>
                     <div className="flex h-3 overflow-hidden rounded-full bg-gray-200" aria-label={`${section.title}: ${section.correct} đúng, ${section.wrong} sai, ${section.skipped} bỏ trống`}>
-                      <span className="bg-emerald-500" style={{ width: `${section.correct / total * 100}%` }} /><span className="bg-[#cd1627]" style={{ width: `${section.wrong / total * 100}%` }} /><span className="bg-gray-400" style={{ width: `${section.skipped / total * 100}%` }} />
+                      <span className="animate-progress bg-emerald-500" style={{ width: `${section.correct / total * 100}%` }} /><span className="animate-progress bg-[var(--track-primary,#cd1627)]" style={{ width: `${section.wrong / total * 100}%` }} /><span className="bg-gray-400" style={{ width: `${section.skipped / total * 100}%` }} />
                     </div>
                   </div>;
                 })}
@@ -446,7 +446,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
                 const group = analytics.filter(({ question }) => question.level === level);
                 if (!group.length) return null;
                 const rate = group.filter(({ status }) => status === 'correct').length / group.length * 100;
-                return <div key={level} className="flex items-center gap-3 text-xs"><span className="w-8 font-bold">{level}</span><div className="h-2 flex-1 rounded bg-gray-100"><div className="h-2 rounded bg-emerald-500" style={{ width: `${rate}%` }} /></div><span>{Math.round(rate)}%</span></div>;
+                return <div key={level} className="flex items-center gap-3 text-xs"><span className="w-8 font-bold">{level}</span><div className="h-2 flex-1 rounded bg-gray-100"><div className="animate-progress h-2 rounded bg-emerald-500" style={{ width: `${rate}%` }} /></div><span>{Math.round(rate)}%</span></div>;
               })}</div>}
             </div>
           </section>
@@ -463,7 +463,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
               const groups = new Map<string, typeof selected>();
               selected.forEach((item) => { const key = scienceGrouping === 'domain' ? item.question.domain : item.question.topic || item.question.skill || item.question.domain; if (key) groups.set(key, [...(groups.get(key) ?? []), item]); });
               const rows = [...groups.entries()].map(([label, items]) => ({ label, items, correct: items.filter((item) => item.status === 'correct').length })).sort((a, b) => a.correct / a.items.length - b.correct / b.items.length);
-              return rows.length ? <div className="mt-4 space-y-3">{rows.map((row) => <div key={row.label} className="rounded-xl border border-[#f0d7dc] p-3"><div className="flex justify-between gap-2 text-sm"><strong>{row.label}</strong><span>{row.correct}/{row.items.length}</span></div><div className="mt-2 h-2 rounded bg-gray-100"><div className="h-2 rounded bg-[#cd1627]" style={{ width: `${row.correct / row.items.length * 100}%` }} /></div><p className="mt-1 text-xs text-[#876870]">Chưa đúng: {row.items.filter((item) => item.status !== 'correct').map((item) => <button key={item.question.id} className="mr-1 underline" onClick={() => jumpToQuestion(item.question.id)}>Câu {item.number}</button>)}</p></div>)}</div> : <p className="mt-4 text-sm text-[#876870]">Đề chưa có dữ liệu chương/kĩ năng; các câu vẫn xem được trong phần kết quả từng câu.</p>;
+              return rows.length ? <div className="mt-4 space-y-3">{rows.map((row) => <div key={row.label} className="rounded-xl border border-[#f0d7dc] p-3"><div className="flex justify-between gap-2 text-sm"><strong>{row.label}</strong><span>{row.correct}/{row.items.length}</span></div><div className="mt-2 h-2 rounded bg-gray-100"><div className="animate-progress h-2 rounded bg-[var(--track-primary,#cd1627)]" style={{ width: `${row.correct / row.items.length * 100}%` }} /></div><p className="mt-1 text-xs text-[#876870]">Chưa đúng: {row.items.filter((item) => item.status !== 'correct').map((item) => <button key={item.question.id} className="mr-1 underline" onClick={() => jumpToQuestion(item.question.id)}>Câu {item.number}</button>)}</p></div>)}</div> : <p className="mt-4 text-sm text-[#876870]">Đề chưa có dữ liệu chương/kĩ năng; các câu vẫn xem được trong phần kết quả từng câu.</p>;
             })()}
           </section>
 

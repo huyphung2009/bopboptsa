@@ -14,6 +14,8 @@ import { ResultView, type XpAwardSummary } from './components/ResultView';
 import { ExamHistory, StudentDashboard } from './components/StudentPages';
 import { WrongNotebookModal } from './components/WrongNotebookModal';
 import { WorkspaceShell, type WorkspacePage } from './components/WorkspaceShell';
+import type { ExamTrackId } from './constants/examTracks';
+import { EXAM_TRACKS } from './constants/examTracks';
 import { evaluateAndUnlockAchievements } from './lib/achievementService';
 import { recordQuestionStats } from './lib/bountyService';
 import { IrtVisibilityContext } from './lib/irtVisibility';
@@ -49,6 +51,7 @@ export function App() {
   const [isPreloading, setIsPreloading] = useState(true);
   const [view, setView] = useState<ViewMode>('home');
   const [workspacePage, setWorkspacePage] = useState<WorkspacePage>('practice');
+  const [activeTrack, setActiveTrack] = useState<ExamTrackId>('TSA');
   const [exams, setExams] = useState<Exam[]>([]);
   const [loadingExams, setLoadingExams] = useState(true);
   const [fromFallback, setFromFallback] = useState(false);
@@ -486,11 +489,10 @@ export function App() {
     const move = (page: WorkspacePage) => {
       setWorkspacePage(page);
       if (page === 'admin') setView('admin');
-      if (page === 'notebook') setWrongBookOpen(true);
       if (page === 'leaderboard') { setView('home'); }
     };
-    return <WorkspaceShell key={workspacePage} page={workspacePage} title={pageTitle} userName={getDisplayNameFromUser(user) || 'Thí sinh'} avatarUrl={user.user_metadata?.avatar_url as string | undefined} xp={profile?.xp} isAdmin={isAdmin || isSuperAdmin} onHome={() => setView('home')} onNavigate={move} onSignOut={handleSignOut}>
-       {workspacePage === 'dashboard' ? <StudentDashboard userId={user.id} exams={exams} onBack={() => setWorkspacePage('practice')} /> : workspacePage === 'history' ? <ExamHistory userId={user.id} exams={exams} onBack={() => setWorkspacePage('practice')} onOpenAttempt={openSavedAttempt} /> : workspacePage === 'leaderboard' ? <div className="mx-auto max-w-6xl p-6"><h1 className="mb-5 text-2xl font-bold">Bảng xếp hạng</h1><LeaderboardModal isOpen exams={exams} currentUserId={user.id} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} /></div> : workspacePage === 'notebook' ? <div className="mx-auto max-w-6xl p-6"><h1 className="mb-5 rounded-2xl bg-gradient-to-r from-[#b91423] via-[#cd1627] to-[#d92638] p-6 text-2xl font-bold text-white">Sổ tay câu sai</h1><WrongNotebookModal isOpen userId={user.id} exams={exams} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} onStartMistakePractice={startCustomPracticeExam} /></div> : <HomePage exams={exams} loading={loadingExams} fromFallback={fromFallback} user={user} profile={profile} isAdmin={isAdmin} isSuperAdmin={isSuperAdmin} onStartExam={handleStartExam} onStartWeakPointPractice={startCustomPracticeExam} onRefresh={loadExams} onOpenAdmin={() => setView('admin')} onOpenBounty={() => setView('bounty')} onOpenStudentDashboard={() => setWorkspacePage('dashboard')} onOpenExamHistory={() => setWorkspacePage('history')} onEnterWorkspace={() => setWorkspacePage('practice')} onOpenWrongBook={() => setWorkspacePage('notebook')} onSignOut={handleSignOut} onSaveTargetGoal={handleSaveTargetGoal} leaderboardRefreshKey={leaderboardRefreshKey} />}
+    return <WorkspaceShell key={`${workspacePage}-${activeTrack}`} page={workspacePage} title={pageTitle} userName={getDisplayNameFromUser(user) || 'Thí sinh'} avatarUrl={user.user_metadata?.avatar_url as string | undefined} xp={profile?.xp} track={activeTrack} onTrackChange={(track) => setActiveTrack(track)} isAdmin={isAdmin || isSuperAdmin} onHome={() => setView('home')} onNavigate={move} onSignOut={handleSignOut}>
+       {workspacePage === 'dashboard' ? <StudentDashboard userId={user.id} exams={exams} track={activeTrack} onBack={() => setWorkspacePage('practice')} /> : workspacePage === 'history' ? <ExamHistory userId={user.id} exams={exams} onBack={() => setWorkspacePage('practice')} onOpenAttempt={openSavedAttempt} /> : workspacePage === 'leaderboard' ? <div className="mx-auto max-w-6xl p-4 lg:p-5"><LeaderboardModal isOpen exams={exams} currentUserId={user.id} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} /></div> : workspacePage === 'notebook' ? <div className="mx-auto max-w-6xl p-4 lg:p-5"><WrongNotebookModal isOpen inline userId={user.id} exams={exams} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} onStartMistakePractice={startCustomPracticeExam} /></div> : <HomePage presentation="workspace" track={activeTrack} onTrackChange={setActiveTrack} exams={exams} loading={loadingExams} fromFallback={fromFallback} user={user} profile={profile} isAdmin={isAdmin} isSuperAdmin={isSuperAdmin} onStartExam={handleStartExam} onStartWeakPointPractice={startCustomPracticeExam} onRefresh={loadExams} onOpenAdmin={() => setView('admin')} onOpenBounty={() => setView('bounty')} onOpenStudentDashboard={() => setWorkspacePage('dashboard')} onOpenExamHistory={() => setWorkspacePage('history')} onEnterWorkspace={() => setWorkspacePage('practice')} onOpenWrongBook={() => setWorkspacePage('notebook')} onSignOut={handleSignOut} onSaveTargetGoal={handleSaveTargetGoal} leaderboardRefreshKey={leaderboardRefreshKey} />}
     </WorkspaceShell>;
   }
 
@@ -520,7 +522,7 @@ export function App() {
   if (view === 'result' && activeExam && attemptResult) {
     return (
       <>
-        <IrtVisibilityContext.Provider value={{ hidden: irtHidden, isSuperAdmin }}><ResultView
+          <IrtVisibilityContext.Provider value={{ hidden: irtHidden, isSuperAdmin }}><div style={{ '--track-primary': EXAM_TRACKS[activeTrack].primary, '--track-hover': EXAM_TRACKS[activeTrack].hover, '--track-soft': EXAM_TRACKS[activeTrack].soft } as React.CSSProperties}><ResultView
           exam={activeExam}
           exams={exams}
           result={attemptResult}
@@ -535,12 +537,12 @@ export function App() {
           onBackHome={() => setView('home')}
           onRetry={() => { setReviewAttempt(null); handleStartExam(activeExam, activeSectionId, examMode, isTestMode); }}
           onStartWeakPointPractice={startCustomPracticeExam}
-          onOpenWrongBook={() => setWrongBookOpen(true)}
+           onOpenWrongBook={() => { setWrongBookOpen(false); if (user) { setWorkspacePage('notebook'); setView('workspace'); } else { setGlobalAuthOpen(true); } }}
           onRequireAuth={(notice) => {
             setGlobalAuthNotice(notice);
             setGlobalAuthOpen(true);
           }}
-        /></IrtVisibilityContext.Provider>
+        /></div></IrtVisibilityContext.Provider>
         <AuthModal
           isOpen={globalAuthOpen}
           onClose={() => {
@@ -596,11 +598,13 @@ export function App() {
         onOpenStudentDashboard={() => user ? setView('dashboard') : setGlobalAuthOpen(true)}
         onOpenExamHistory={() => user ? setView('history') : setGlobalAuthOpen(true)}
         onEnterWorkspace={() => { if (user) { setWorkspacePage('practice'); setView('workspace'); } else { setGlobalAuthOpen(true); } }}
-        onOpenWrongBook={() => setWrongBookOpen(true)}
+        onOpenWrongBook={() => { setWrongBookOpen(false); if (user) { setWorkspacePage('notebook'); setView('workspace'); } else { setGlobalAuthOpen(true); } }}
         onSignOut={handleSignOut}
         onSaveTargetGoal={handleSaveTargetGoal}
         leaderboardRefreshKey={leaderboardRefreshKey}
-      /></div></IrtVisibilityContext.Provider>
+         track={activeTrack}
+         onTrackChange={(track) => { setActiveTrack(track); setWorkspacePage('practice'); setView('workspace'); }}
+       /></div></IrtVisibilityContext.Provider>
       <AuthModal
         isOpen={globalAuthOpen}
         onClose={() => {
