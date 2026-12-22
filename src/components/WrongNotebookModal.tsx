@@ -317,22 +317,22 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
 
   return (
     <div
-      className="fixed inset-0 z-[55] flex items-center justify-center bg-gray-900/35 p-4"
+      className="fixed inset-0 z-[55] flex items-center justify-center bg-[#261118]/45 backdrop-blur-sm p-4"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
       role="dialog"
       aria-modal="true"
     >
-      <div className="w-full max-w-3xl overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-xl">
-        <div className="flex items-center justify-between border-b border-gray-200 bg-white px-6 py-4">
+      <div className="w-full max-w-3xl rounded-[26px] border border-[var(--line)] bg-white/95 dark:bg-[#1b0d13]/95 shadow-2xl overflow-hidden flex flex-col">
+        <div className="flex items-center justify-between px-6 py-4 border-b border-[var(--line)] bg-[#fff6f7]/80 dark:bg-[#241219]/75">
           <div className="flex items-center gap-2.5">
             <BookOpen className="w-5 h-5 text-crimson" />
             <div>
-              <h3 className="text-base font-semibold text-gray-900">
-                Sổ tay câu sai
+              <h3 className="text-base font-semibold text-[#2a161b] dark:text-[#fff2f4]">
+                📕 Sổ tay câu sai (Mistake Bank)
               </h3>
-              <p className="text-xs text-gray-500">
+              <p className="text-xs text-[#876870] dark:text-[#c49ba3]">
                 Tự động gom câu sai từ lịch sử thi ({wrongItems.length} câu cần ôn)
               </p>
             </div>
@@ -347,9 +347,9 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
           </button>
         </div>
 
-        <div className="mx-4 mt-3 flex items-center justify-between rounded-xl bg-[#cd1627] px-4 py-3 text-white">
-          <div><strong className="text-sm">Ôn hôm nay: {Math.min(10, wrongItems.length)} câu</strong><p className="text-xs text-white/80">Ưu tiên câu bạn thường sai nhất</p></div>
-          {onStartMistakePractice && <button type="button" onClick={() => { setPracticeItems([...categorizedItems].filter((item) => item.wrongCount > 0).sort((a, b) => b.wrongCount - a.wrongCount).slice(0, 10)); setPracticeIndex(0); setPracticeAnswers({}); }} className="rounded-lg bg-white px-4 py-2 text-sm font-semibold text-[#cd1627]">Bắt đầu</button>}
+        <div className="mx-4 mt-3 flex items-center justify-between rounded-2xl bg-[#fff1f3] px-4 py-3">
+          <div><strong className="text-sm text-[#cd1627]">Ôn hôm nay: {Math.min(10, wrongItems.length)} câu</strong><p className="text-xs text-[#806d72]">Ưu tiên câu bạn thường sai nhất</p></div>
+          {onStartMistakePractice && <button type="button" onClick={() => { setPracticeItems([...categorizedItems].filter((item) => item.wrongCount > 0).sort((a, b) => b.wrongCount - a.wrongCount).slice(0, 10)); setPracticeIndex(0); setPracticeAnswers({}); }} className="btn btn-crimson btn-sm">Bắt đầu</button>}
         </div>
         {practiceItems.length > 0 && <section className="mx-4 my-3 rounded-2xl border border-[#efcbd1] bg-white p-4" aria-label="Luyện tập câu sai">
           <div className="mb-3 flex items-center justify-between"><strong className="text-sm text-[#cd1627]">Luyện câu {practiceIndex + 1}/{practiceItems.length}</strong><button type="button" onClick={() => setPracticeItems([])} className="text-xs underline">Thoát</button></div>

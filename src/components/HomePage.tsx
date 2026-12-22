@@ -2,9 +2,12 @@ import type { User as SupabaseUser } from '@supabase/supabase-js';
 import {
   ArrowRight,
   Award,
+  BookOpen,
   Check,
   Clock,
+  Compass,
   FileText,
+  Flame,
   Layers,
   LogOut,
   Menu,
@@ -34,6 +37,7 @@ import {
 } from '../utils/examTypes';
 import { AdmissionCompareModal } from './AdmissionCompareModal';
 import { AuthModal } from './AuthModal';
+import { CloudBackdrop } from './CloudBackdrop';
 import { ExamAccessLobbyModal } from './ExamAccessLobbyModal';
 import { ExamModeModal } from './ExamModeModal';
 import { LeaderboardModal } from './LeaderboardModal';
@@ -41,6 +45,7 @@ import { LegalModal, type LegalTab } from './LegalModal';
 import { MistTyper } from './MistTyper';
 import { ParabolLogo } from './ParabolLogo';
 import { StudentIdLookupModal } from './StudentIdLookupModal';
+import { ParticleCanvas } from './ParticleCanvas';
 import { RankBadge, XpProgressBar } from './RankBadge';
 import { RanksModal } from './RanksModal';
 import { SupportModal } from './SupportModal';
@@ -68,7 +73,6 @@ interface HomePageProps {
   onOpenWrongBook: () => void;
   onOpenStudentDashboard?: () => void;
   onOpenExamHistory?: () => void;
-  onEnterWorkspace?: () => void;
   onSignOut: () => void;
   onSaveTargetGoal: (goal: TargetGoalPayload) => Promise<void>;
   leaderboardRefreshKey: number;
@@ -86,10 +90,10 @@ export const HomePage: React.FC<HomePageProps> = ({
   onStartWeakPointPractice,
   onRefresh,
   onOpenAdmin,
+  onOpenBounty,
   onOpenWrongBook,
   onOpenStudentDashboard,
   onOpenExamHistory,
-  onEnterWorkspace,
   onSignOut,
   onSaveTargetGoal,
   leaderboardRefreshKey,
@@ -135,8 +139,16 @@ export const HomePage: React.FC<HomePageProps> = ({
   const [onlyProctored, setOnlyProctored] = useState(false);
   const [onlyMultiSection, setOnlyMultiSection] = useState(false);
 
+  const [scrolled, setScrolled] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [idLookupOpen, setIdLookupOpen] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 18);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   const dynamicSubFilters = useMemo(
     () => getSubFiltersForExamType(selectedExamType),
@@ -213,12 +225,16 @@ export const HomePage: React.FC<HomePageProps> = ({
   };
 
   return (
-      <div id="top" className="min-h-screen flex flex-col bg-white text-gray-900">
+    <div id="top" className="min-h-screen flex flex-col bg-white dark:bg-[#13090d] text-[#2a161b] dark:text-[#fff2f4]">
       {/* ============================================================
           FLOATING CAPSULE HEADER (LIKE IMAGE 2)
          ============================================================ */}
-      <header className="sticky top-0 z-40 border-b border-gray-100 bg-white">
-        <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6">
+      <header
+        className={`site-header fixed top-0 inset-x-0 z-40 px-3 sm:px-6 pt-3 sm:pt-4 pointer-events-none ${
+          scrolled ? 'is-scrolled' : ''
+        }`}
+      >
+        <div className="pointer-events-auto mx-auto flex h-[54px] sm:h-[58px] max-w-[1500px] items-center justify-between gap-3 rounded-full site-nav-pill pl-4 sm:pl-6 pr-2 sm:pr-2.5">
           {/* Left: Brand + Desktop Navigation */}
           <div className="flex items-center gap-5 lg:gap-7 min-w-0">
             <a
@@ -232,13 +248,15 @@ export const HomePage: React.FC<HomePageProps> = ({
               <ParabolLogo size={26} />
             </a>
 
-            <nav className="hidden lg:flex items-center gap-1 shrink-0 whitespace-nowrap" aria-label="Điều hướng chính">
-                <button
-                  type="button"
-                  onClick={() => scrollToSection('exam-library')}
+            <nav className="hidden min-[1400px]:flex items-center gap-0.5 shrink-0 whitespace-nowrap" aria-label="Điều hướng chính">
+              {onOpenStudentDashboard && <button type="button" onClick={onOpenStudentDashboard} className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer">Tổng quan</button>}
+              {onOpenExamHistory && <button type="button" onClick={onOpenExamHistory} className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer">Lịch sử thi</button>}
+              <button
+                type="button"
+                onClick={() => scrollToSection('exam-library')}
                 className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
-                Đề thi thử
+                Kho đề thi
               </button>
               <button
                 type="button"
@@ -262,6 +280,14 @@ export const HomePage: React.FC<HomePageProps> = ({
               </button>
               <button
                 type="button"
+                onClick={onOpenBounty}
+                className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 font-medium text-crimson bg-[#fff5f6] hover:bg-[#ffe8ec] transition-all cursor-pointer"
+              >
+                <Flame className="w-3.5 h-3.5 text-crimson shrink-0" />
+                Truy nã câu khó
+              </button>
+              <button
+                type="button"
                 onClick={() => setIdLookupOpen(true)}
                 className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 font-medium text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
@@ -273,14 +299,34 @@ export const HomePage: React.FC<HomePageProps> = ({
                 onClick={() => setCompareModalOpen(true)}
                 className="inline-flex items-center gap-1 rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
               >
-                Xem lộ trình
+                <Compass className="w-3.5 h-3.5 text-crimson shrink-0" />
+                So kè cửa đỗ
+              </button>
+              <button
+                type="button"
+                onClick={() => scrollToSection('manifesto')}
+                className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer"
+              >
+                Giới thiệu
               </button>
             </nav>
           </div>
 
           {/* Right Controls */}
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            {onEnterWorkspace && <button type="button" onClick={onEnterWorkspace} className="hidden sm:inline-flex items-center rounded-lg bg-[#cd1627] px-4 py-2 text-sm font-semibold text-white hover:bg-[#b51221]">Không gian học tập</button>}
+            <button
+              type="button"
+              onClick={onOpenAdmin}
+              className={`hidden sm:inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 font-medium transition-all cursor-pointer ${
+                isAdmin || isSuperAdmin
+                  ? 'bg-[#ffeff1] text-[#b91c30] hover:bg-[#ffe0e4]'
+                  : 'text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson'
+              }`}
+            >
+              <Shield className="w-3.5 h-3.5 text-crimson" />
+              <span>{isSuperAdmin ? 'Super Admin' : 'Quản trị'}</span>
+            </button>
+
             {user ? (
               <div className="flex items-center gap-2 rounded-full border border-[var(--line)] bg-[#fff6f7]/90 pl-1.5 pr-2 py-1 shadow-xs">
                 <button
@@ -350,7 +396,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             <button
               type="button"
               onClick={() => setDrawerOpen(true)}
-              className="lg:hidden grid h-10 w-10 place-items-center rounded-lg border border-gray-200 bg-white text-gray-700 hover:bg-gray-50"
+              className="min-[1400px]:hidden grid h-9 w-9 place-items-center rounded-full bg-[#fff5f6] border border-[var(--line)] text-[#2a161b] hover:border-crimson/50 transition cursor-pointer"
               aria-label="Mở menu"
             >
               <Menu className="w-4 h-4" />
@@ -363,16 +409,16 @@ export const HomePage: React.FC<HomePageProps> = ({
       {drawerOpen && (
         <div className="fixed inset-0 z-50 lg:hidden">
           <div
-            className="absolute inset-0 bg-gray-900/30"
+            className="absolute inset-0 bg-[#261118]/35 backdrop-blur-sm"
             onClick={() => setDrawerOpen(false)}
           />
-          <div className="absolute right-0 top-0 h-full w-[86%] max-w-[360px] border-l border-gray-200 bg-white px-6 pb-10 pt-5 shadow-2xl flex flex-col">
+          <div className="absolute right-0 top-0 h-full w-[86%] max-w-[360px] bg-white/95 dark:bg-[#190c11]/95 backdrop-blur-2xl px-6 pb-10 pt-5 shadow-2xl border-l border-[var(--line)] flex flex-col">
             <div className="flex items-center justify-between">
               <ParabolLogo size={24} />
               <button
                 type="button"
                 onClick={() => setDrawerOpen(false)}
-                className="grid h-10 w-10 place-items-center rounded-lg text-gray-600 hover:bg-gray-100"
+                className="grid h-9 w-9 place-items-center rounded-full hover:bg-[#fff5f6] dark:hover:bg-white/10 text-[#5e4249] dark:text-[#ebc9cf]"
                 aria-label="Đóng menu"
               >
                 <X className="w-4 h-4" />
@@ -380,14 +426,12 @@ export const HomePage: React.FC<HomePageProps> = ({
             </div>
 
             <nav className="mt-7 space-y-1.5 flex-1">
-              {onEnterWorkspace && <button type="button" onClick={() => { setDrawerOpen(false); onEnterWorkspace(); }} className="w-full text-left rounded-xl px-3.5 py-3 text-sm font-semibold text-[#cd1627] hover:bg-red-50 transition">Không gian học tập</button>}
-              {onOpenStudentDashboard && <button type="button" onClick={() => { setDrawerOpen(false); onOpenStudentDashboard(); }} className="w-full text-left rounded-xl px-3.5 py-3 text-sm text-gray-700 hover:bg-gray-50 transition">Tổng quan</button>}
-              {onOpenExamHistory && <button type="button" onClick={() => { setDrawerOpen(false); onOpenExamHistory(); }} className="w-full text-left rounded-xl px-3.5 py-3 text-sm text-gray-700 hover:bg-gray-50 transition">Lịch sử thi</button>}
-              {onOpenWrongBook && <button type="button" onClick={() => { setDrawerOpen(false); onOpenWrongBook(); }} className="w-full text-left rounded-xl px-3.5 py-3 text-sm text-gray-700 hover:bg-gray-50 transition">Sổ tay câu sai</button>}
+              {onOpenStudentDashboard && <button type="button" onClick={() => { setDrawerOpen(false); onOpenStudentDashboard(); }} className="w-full text-left rounded-2xl px-3.5 py-3 text-[15px] text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition">Tổng quan</button>}
+              {onOpenExamHistory && <button type="button" onClick={() => { setDrawerOpen(false); onOpenExamHistory(); }} className="w-full text-left rounded-2xl px-3.5 py-3 text-[15px] text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition">Lịch sử thi</button>}
               <button
                 type="button"
                 onClick={() => scrollToSection('exam-library')}
-                className="w-full text-left rounded-xl px-3.5 py-3 text-sm text-gray-700 hover:bg-gray-50 transition"
+                className="w-full text-left rounded-2xl px-3.5 py-3 text-[15px] text-[#5e4249] dark:text-[#ebc9cf] hover:bg-[#fff5f6] dark:hover:bg-white/5 hover:text-crimson transition"
               >
                 Kho đề thi
               </button>
@@ -399,7 +443,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   setLeaderboardInitialTab('xp');
                   setLeaderboardOpen(true);
                 }}
-                className="w-full text-left rounded-xl px-3.5 py-3 text-sm text-gray-700 hover:bg-gray-50 transition"
+                className="w-full text-left rounded-2xl px-3.5 py-3 text-[15px] text-[#5e4249] dark:text-[#ebc9cf] hover:bg-[#fff5f6] dark:hover:bg-white/5 hover:text-crimson transition"
               >
                 Bảng xếp hạng
               </button>
@@ -409,9 +453,20 @@ export const HomePage: React.FC<HomePageProps> = ({
                   setDrawerOpen(false);
                   setRanksModalOpen(true);
                 }}
-                className="w-full text-left rounded-xl px-3.5 py-3 text-sm text-gray-700 hover:bg-gray-50 transition"
+                className="w-full text-left rounded-2xl px-3.5 py-3 text-[15px] text-[#5e4249] dark:text-[#ebc9cf] hover:bg-[#fff5f6] dark:hover:bg-white/5 hover:text-crimson transition"
               >
                 Cấp bậc &amp; Danh hiệu
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setDrawerOpen(false);
+                  onOpenBounty();
+                }}
+                className="w-full text-left rounded-2xl px-3.5 py-3 text-[15px] font-medium text-crimson hover:bg-[#fff5f6] transition flex items-center gap-2"
+              >
+                <Flame className="w-4 h-4" />
+                Truy nã câu khó
               </button>
               <button
                 type="button"
@@ -424,16 +479,16 @@ export const HomePage: React.FC<HomePageProps> = ({
                 <Search className="w-4 h-4 text-crimson" />
                 Tra ID câu hỏi
               </button>
-                {isAdmin || isSuperAdmin ? <button
-                  type="button"
-                  onClick={() => {
-                    setDrawerOpen(false);
-                    onOpenAdmin();
-                  }}
+              <button
+                type="button"
+                onClick={() => {
+                  setDrawerOpen(false);
+                  onOpenAdmin();
+                }}
                 className="w-full text-left rounded-2xl px-3.5 py-3 text-[15px] text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition"
               >
-                Quản trị
-              </button> : null}
+                {isSuperAdmin ? 'Super Admin' : 'Quản trị đề thi'}
+              </button>
             </nav>
           </div>
         </div>
@@ -442,16 +497,58 @@ export const HomePage: React.FC<HomePageProps> = ({
       {/* ============================================================
           HERO — WHITE-ROSE CLOUD ATMOSPHERE + PARTICLES + PILLS
          ============================================================ */}
-      <section id="top" className="relative min-h-[82vh] overflow-hidden bg-white px-4 pb-14 pt-20 sm:px-8 sm:pt-24">
-        <div className="pointer-events-none absolute inset-0 opacity-60" style={{ backgroundImage: 'radial-gradient(#d1d5db 1px, transparent 1px)', backgroundSize: '22px 22px', maskImage: 'linear-gradient(90deg, black, transparent 75%)' }} />
-        <div className="relative mx-auto grid min-h-[70vh] max-w-6xl items-center gap-12 lg:grid-cols-2">
-          <div>
-            <div className="mb-7 flex flex-wrap gap-2">{['Đánh giá Tư duy TSA','Tư duy Toán học','Tư duy Đọc hiểu','Tư duy Khoa học','Thuật toán IRT','Ngân hàng 20.000+ câu'].map((label, index) => <span key={label} className="inline-flex items-center gap-2 rounded-full border border-gray-100 bg-white px-3 py-1 text-xs text-gray-600 shadow-sm"><i className={`h-1.5 w-1.5 rounded-full ${index === 0 ? 'bg-[#cd1627]' : 'bg-gray-400'}`}/>{label}</span>)}</div>
-            <h1 className="text-4xl font-extrabold uppercase tracking-tight text-gray-900 lg:text-5xl">LUYỆN THI TSA<br/><span className="text-[#cd1627]">TOÀN DIỆN</span></h1>
-            <p className="mt-5 max-w-xl text-base leading-7 text-gray-600">Luyện đề theo cấu trúc bài thi, theo dõi tiến bộ và biết chính xác kỹ năng cần cải thiện.</p>
-            <div className="mt-8 flex flex-wrap gap-3"><button type="button" onClick={onEnterWorkspace} className="rounded-xl bg-[#cd1627] px-6 py-3 font-semibold text-white shadow-sm hover:bg-[#b51221]">Vào phòng luyện →</button><button type="button" onClick={() => scrollToSection('exam-library')} className="rounded-xl border border-gray-200 bg-white px-6 py-3 font-semibold text-gray-800 hover:bg-gray-50">Xem kho đề</button></div>
+      <section className="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
+        <CloudBackdrop />
+        <ParticleCanvas />
+
+        <div className="relative mx-auto max-w-[1040px] px-4 sm:px-6">
+          <div className="mx-auto max-w-[780px] text-center">
+            {/* Typing Display Headline with Crimson-Mist Cursor */}
+            <h1 className="mx-auto mt-2 max-w-[820px] text-[clamp(2rem,5vw,3.55rem)] font-normal leading-[1.12] tracking-[-0.032em] text-[#2a161b]">
+              <MistTyper
+                text="Chinh phục mọi kỳ thi tuyển sinh Đại học"
+                baseDelay={42}
+                jitter={20}
+                startDelay={180}
+              />
+            </h1>
+
+            <p className="mx-auto mt-4 max-w-[600px] text-[13.5px] sm:text-[15px] font-medium tracking-wide text-[#876870] dark:text-[#c49ba3]">
+              TSA HUST · HSA ĐHQGHN · V-ACT ĐHQG-HCM · THPT Quốc gia
+            </p>
+
+            {/* THREE FROSTED ACTION PILLS */}
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+              <button
+                type="button"
+                onClick={() => scrollToSection('exam-library')}
+                className="btn btn-pill !py-2.5 !px-4.5 !text-[13px]"
+              >
+                <BookOpen className="w-4 h-4 text-crimson" />
+                Kho đề thi ({exams.length})
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setLeaderboardExam(null);
+                  setLeaderboardInitialTab('xp');
+                  setLeaderboardOpen(true);
+                }}
+                className="btn btn-pill !py-2.5 !px-4.5 !text-[13px]"
+              >
+                <Trophy className="w-4 h-4 text-amber-500" />
+                Bảng xếp hạng
+              </button>
+              <button
+                type="button"
+                onClick={() => setRanksModalOpen(true)}
+                className="btn btn-pill !py-2.5 !px-4.5 !text-[13px]"
+              >
+                <Award className="w-4 h-4 text-crimson" />
+                Lộ trình Cấp bậc
+              </button>
+            </div>
           </div>
-          <div className="rounded-2xl border border-gray-100 bg-white p-6 shadow-xl"><div className="mb-5 flex items-start justify-between"><div><p className="text-sm font-semibold text-[#cd1627]">ParabolVN · TSA</p><h2 className="mt-1 text-2xl font-bold text-gray-900">Một lộ trình rõ ràng</h2></div><span className="rounded-lg bg-red-50 px-3 py-1 text-xs font-semibold text-[#cd1627]">3 phần thi</span></div><div className="space-y-3">{[['01','Tư duy Toán học','40 câu · 60 phút'],['02','Tư duy Đọc hiểu','20 câu · 30 phút'],['03','Tư duy Khoa học','40 câu · 60 phút']].map(([n,title,meta]) => <div key={n} className="flex items-center gap-4 rounded-xl border border-gray-100 p-4"><span className="grid h-9 w-9 place-items-center rounded-lg bg-gray-50 text-sm font-bold text-gray-500">{n}</span><div className="min-w-0 flex-1"><strong className="block text-sm text-gray-900">{title}</strong><span className="text-xs text-gray-500">{meta}</span></div><span className="h-2 w-2 rounded-full bg-emerald-500"/></div>)}</div><div className="mt-5 grid grid-cols-2 gap-3"><div className="rounded-xl bg-gray-50 p-3"><strong className="block text-sm">Chấm điểm IRT</strong><span className="text-xs text-gray-500">Đánh giá theo năng lực</span></div><div className="rounded-xl bg-gray-50 p-3"><strong className="block text-sm">Ôn tập có trọng tâm</strong><span className="text-xs text-gray-500">Chương, kỹ năng, câu sai</span></div></div><div className="mt-5 flex justify-center gap-1.5"><i className="h-1.5 w-5 rounded-full bg-[#cd1627]"/><i className="h-1.5 w-1.5 rounded-full bg-gray-200"/><i className="h-1.5 w-1.5 rounded-full bg-gray-200"/></div></div>
         </div>
       </section>
 
@@ -503,10 +600,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           </div>
         )}
 
-        <section id="exam-library" className="relative mx-auto max-w-6xl px-4 pb-20 sm:px-6 sm:pb-28 scroll-mt-24">
-          <div className="mb-6 overflow-hidden rounded-2xl bg-gradient-to-r from-[#b91423] via-[#cd1627] to-[#d92638] p-6 text-white">
-            <div className="relative overflow-hidden"><svg className="pointer-events-none absolute -right-10 -top-16 h-56 w-96 opacity-10" viewBox="0 0 400 180" fill="none" aria-hidden="true"><path d="M0 90C70 20 130 160 200 90S330 20 400 90" stroke="white" strokeWidth="14"/><path d="M0 130C70 60 130 200 200 130S330 60 400 130" stroke="white" strokeWidth="8"/></svg><div className="relative z-10"><h2 className="text-2xl font-bold">Đánh giá tư duy - TSA</h2><p className="mt-1 text-sm text-white/80">Chọn phòng hoặc đề thi để vào luyện đề.</p><span className="mt-4 inline-flex rounded-full bg-white/15 px-3 py-1 text-xs">{filteredExams.length} đề đang mở</span></div></div>
-          </div>
+        <section id="exam-library" className="relative mx-auto max-w-[1200px] px-4 sm:px-6 pb-20 sm:pb-28 scroll-mt-24">
           {/* Prominent Exam Type Switcher Tabs */}
           <div className="mb-7 flex flex-wrap items-center gap-2">
             {MAIN_EXAM_TABS.map((tab) => {

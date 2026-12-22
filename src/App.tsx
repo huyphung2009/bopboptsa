@@ -8,15 +8,15 @@ import { ErrorBoundary } from './components/ErrorBoundary';
 import { ExamRoom } from './components/ExamRoom';
 import { HomePage } from './components/HomePage';
 import { LoadingScreen } from './components/LoadingScreen';
-import { LeaderboardModal } from './components/LeaderboardModal';
+import { MascotCompanion } from './components/MascotCompanion';
 import { OmikujiModal } from './components/OmikujiModal';
 import { ResultView, type XpAwardSummary } from './components/ResultView';
 import { ExamHistory, StudentDashboard } from './components/StudentPages';
 import { WrongNotebookModal } from './components/WrongNotebookModal';
-import { WorkspaceShell, type WorkspacePage } from './components/WorkspaceShell';
 import { evaluateAndUnlockAchievements } from './lib/achievementService';
 import { recordQuestionStats } from './lib/bountyService';
 import { IrtVisibilityContext } from './lib/irtVisibility';
+import { isIrtScoreReleased } from './utils/examRelease';
 import { fetchExams, fetchUserAttemptForReview, getLeaderboard, submitAttempt } from './lib/examService';
 import {
   awardExamXp,
@@ -29,11 +29,12 @@ import {
 import { supabase } from './lib/supabase';
 import type { Exam, ExamAttemptResult, UserAnswers } from './types/exam';
 import type { AchievementDefinition } from './utils/achievements';
+import { analyzeTimeBlackHoles } from './utils/blackHole';
 import { calculateEarnedXp } from './utils/ranks';
 import { gradeExam } from './utils/scoring';
 import { markMistakesResolved } from './utils/weakPointGenerator';
 
-type ViewMode = 'home' | 'exam' | 'result' | 'admin' | 'bounty' | 'dashboard' | 'history' | 'workspace';
+type ViewMode = 'home' | 'exam' | 'result' | 'admin' | 'bounty' | 'dashboard' | 'history';
 
 function getDisplayNameFromUser(user: User | null): string {
   if (!user) return '';
@@ -48,7 +49,6 @@ function getDisplayNameFromUser(user: User | null): string {
 export function App() {
   const [isPreloading, setIsPreloading] = useState(true);
   const [view, setView] = useState<ViewMode>('home');
-  const [workspacePage, setWorkspacePage] = useState<WorkspacePage>('practice');
   const [exams, setExams] = useState<Exam[]>([]);
   const [loadingExams, setLoadingExams] = useState(true);
   const [fromFallback, setFromFallback] = useState(false);
@@ -449,6 +449,12 @@ export function App() {
             setGlobalAuthOpen(true);
           }}
         />
+        <MascotCompanion
+          view="bounty"
+          isWrongBookOpen={wrongBookOpen}
+          onOpenWrongBook={() => setWrongBookOpen(true)}
+          onOpenOmikuji={() => setOmikujiOpen(true)}
+        />
         <OmikujiModal
           isOpen={omikujiOpen}
           onClose={() => setOmikujiOpen(false)}
@@ -479,19 +485,6 @@ export function App() {
         />
       </ErrorBoundary>
     );
-  }
-
-  if (view === 'workspace' && user) {
-    const pageTitle = ({ dashboard: 'Tổng quan', practice: 'Phòng luyện TSA', history: 'Lịch sử thi', notebook: 'Sổ tay câu sai', leaderboard: 'Bảng xếp hạng', admin: 'Quản trị' } as Record<WorkspacePage, string>)[workspacePage];
-    const move = (page: WorkspacePage) => {
-      setWorkspacePage(page);
-      if (page === 'admin') setView('admin');
-      if (page === 'notebook') setWrongBookOpen(true);
-      if (page === 'leaderboard') { setView('home'); }
-    };
-    return <WorkspaceShell page={workspacePage} title={pageTitle} userName={getDisplayNameFromUser(user) || 'Thí sinh'} avatarUrl={user.user_metadata?.avatar_url as string | undefined} xp={profile?.xp} isAdmin={isAdmin || isSuperAdmin} onHome={() => setView('home')} onNavigate={move} onSignOut={handleSignOut}>
-       {workspacePage === 'dashboard' ? <StudentDashboard userId={user.id} exams={exams} onBack={() => setWorkspacePage('practice')} /> : workspacePage === 'history' ? <ExamHistory userId={user.id} exams={exams} onBack={() => setWorkspacePage('practice')} onOpenAttempt={openSavedAttempt} /> : workspacePage === 'leaderboard' ? <div className="mx-auto max-w-6xl p-6"><h1 className="mb-5 text-2xl font-bold">Bảng xếp hạng</h1><LeaderboardModal isOpen exams={exams} currentUserId={user.id} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} /></div> : workspacePage === 'notebook' ? <div className="mx-auto max-w-6xl p-6"><h1 className="mb-5 rounded-2xl bg-gradient-to-r from-[#b91423] via-[#cd1627] to-[#d92638] p-6 text-2xl font-bold text-white">Sổ tay câu sai</h1><WrongNotebookModal isOpen userId={user.id} exams={exams} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} onStartMistakePractice={startCustomPracticeExam} /></div> : <HomePage exams={exams} loading={loadingExams} fromFallback={fromFallback} user={user} profile={profile} isAdmin={isAdmin} isSuperAdmin={isSuperAdmin} onStartExam={handleStartExam} onStartWeakPointPractice={startCustomPracticeExam} onRefresh={loadExams} onOpenAdmin={() => setView('admin')} onOpenBounty={() => setView('bounty')} onOpenStudentDashboard={() => setWorkspacePage('dashboard')} onOpenExamHistory={() => setWorkspacePage('history')} onEnterWorkspace={() => setWorkspacePage('practice')} onOpenWrongBook={() => setWorkspacePage('notebook')} onSignOut={handleSignOut} onSaveTargetGoal={handleSaveTargetGoal} leaderboardRefreshKey={leaderboardRefreshKey} />}
-    </WorkspaceShell>;
   }
 
   if ((view === 'dashboard' || view === 'history') && user) {
@@ -535,7 +528,6 @@ export function App() {
           onBackHome={() => setView('home')}
           onRetry={() => { setReviewAttempt(null); handleStartExam(activeExam, activeSectionId, examMode, isTestMode); }}
           onStartWeakPointPractice={startCustomPracticeExam}
-          onOpenWrongBook={() => setWrongBookOpen(true)}
           onRequireAuth={(notice) => {
             setGlobalAuthNotice(notice);
             setGlobalAuthOpen(true);
@@ -566,6 +558,14 @@ export function App() {
             setGlobalAuthOpen(true);
           }}
         />
+        <MascotCompanion
+          view="result"
+          latestScore={isIrtScoreReleased(activeExam, isSuperAdmin, Date.now(), irtHidden) ? attemptResult.score100 : undefined}
+          blackHoleCount={analyzeTimeBlackHoles(activeExam, attemptResult).items.length}
+          isWrongBookOpen={wrongBookOpen}
+          onOpenWrongBook={() => setWrongBookOpen(true)}
+          onOpenOmikuji={() => setOmikujiOpen(true)}
+        />
         <OmikujiModal
           isOpen={omikujiOpen}
           onClose={() => setOmikujiOpen(false)}
@@ -595,7 +595,6 @@ export function App() {
         onOpenBounty={() => setView('bounty')}
         onOpenStudentDashboard={() => user ? setView('dashboard') : setGlobalAuthOpen(true)}
         onOpenExamHistory={() => user ? setView('history') : setGlobalAuthOpen(true)}
-        onEnterWorkspace={() => { if (user) { setWorkspacePage('practice'); setView('workspace'); } else { setGlobalAuthOpen(true); } }}
         onOpenWrongBook={() => setWrongBookOpen(true)}
         onSignOut={handleSignOut}
         onSaveTargetGoal={handleSaveTargetGoal}
@@ -634,6 +633,12 @@ export function App() {
           setXpAward(null);
           setView('exam');
         }}
+      />
+      <MascotCompanion
+        view="home"
+        isWrongBookOpen={wrongBookOpen}
+        onOpenWrongBook={() => setWrongBookOpen(true)}
+        onOpenOmikuji={() => setOmikujiOpen(true)}
       />
       <OmikujiModal
         isOpen={omikujiOpen}
