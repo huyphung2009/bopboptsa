@@ -531,7 +531,10 @@ export const HomePage: React.FC<HomePageProps> = ({
         )}
 
         {presentation === 'workspace' && <section className="relative z-10 mx-auto max-w-6xl px-4 pt-5 sm:px-6"><div className={`relative mb-4 overflow-hidden rounded-2xl bg-gradient-to-r ${EXAM_TRACKS[track].gradient} p-4 text-white sm:p-5`}><svg className="pointer-events-none absolute -right-10 -top-14 h-48 w-80 opacity-10" viewBox="0 0 400 180" fill="none" aria-hidden="true"><path d="M0 90C70 20 130 160 200 90S330 20 400 90" stroke="white" strokeWidth="14"/></svg><div className="relative z-10"><h1 className="text-xl font-bold">{EXAM_TRACKS[track].description}</h1><p className="mt-1 text-sm text-white/80">Chọn phòng hoặc đề thi để vào luyện đề.</p></div></div></section>}
-        {presentation === 'workspace' && <section id="exam-library" className="relative z-10 mx-auto max-w-6xl px-4 pb-20 pt-0 sm:px-6 sm:pb-28 scroll-mt-24">
+        <section id="exam-library" className={`relative z-10 mx-auto max-w-6xl px-4 pb-20 sm:px-6 sm:pb-28 scroll-mt-24 ${presentation === 'workspace' ? 'pt-0' : ''}`}>
+          {presentation === 'landing' && <div className="mb-6 overflow-hidden rounded-2xl bg-gradient-to-r from-[#b91423] via-[#cd1627] to-[#d92638] p-6 text-white">
+            <div className="relative overflow-hidden"><svg className="pointer-events-none absolute -right-10 -top-16 h-56 w-96 opacity-10" viewBox="0 0 400 180" fill="none" aria-hidden="true"><path d="M0 90C70 20 130 160 200 90S330 20 400 90" stroke="white" strokeWidth="14"/><path d="M0 130C70 60 130 200 200 130S330 60 400 130" stroke="white" strokeWidth="8"/></svg><div className="relative z-10"><h2 className="text-2xl font-bold">Đánh giá tư duy - TSA</h2><p className="mt-1 text-sm text-white/80">Chọn phòng hoặc đề thi để vào luyện đề.</p><span className="mt-4 inline-flex rounded-full bg-white/15 px-3 py-1 text-xs">{filteredExams.length} đề đang mở</span></div></div>
+          </div>}
           {/* Prominent Exam Type Switcher Tabs */}
           <div className="mb-5 flex flex-wrap items-center gap-2">
             {MAIN_EXAM_TABS.map((tab) => {
@@ -803,7 +806,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               </div>
             )}
           </div>
-        </section>}
+        </section>
 
         {/* ============================================================
             SUPPORTERS HONOR WALL (BẢNG VÀNG TIẾP SỨC)
