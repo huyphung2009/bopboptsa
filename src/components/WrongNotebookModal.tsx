@@ -10,8 +10,6 @@ import type {
   UserAnswerValue,
 } from '../types/exam';
 import { gradeQuestion } from '../utils/scoring';
-import { QuestionRenderer } from './QuestionRenderer';
-import { MATH_TOPIC_GROUPS, READING_SKILLS, SCIENCE_SKILLS } from '../constants/tsaTopics';
 import {
   analyzeWeakestProfile,
   buildWeakPointPracticeExam,
@@ -38,11 +36,9 @@ interface WrongItem {
   examTitle: string;
   attemptDate: string;
   wrongCount: number;
-  skippedCount: number;
   question: Question;
   passage?: Passage;
   userAnswerLabel: string;
-  userAnswer?: UserAnswerValue;
   correctAnswerLabel: string;
 }
 
@@ -127,14 +123,6 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
   const [categoryFilter, setCategoryFilter] =
     useState<MistakeCategoryFilter>('ALL');
   const [weakPracticeCount, setWeakPracticeCount] = useState<10 | 15 | 20>(15);
-  const [reviewed, setReviewed] = useState<Record<string, boolean>>({});
-  const [reviewTab, setReviewTab] = useState<'todo' | 'done'>('todo');
-  const [includeSkipped, setIncludeSkipped] = useState(true);
-  const [topicFilter, setTopicFilter] = useState('ALL');
-  const [openItem, setOpenItem] = useState<string | null>(null);
-  const [practiceItems, setPracticeItems] = useState<WrongItem[]>([]);
-  const [practiceIndex, setPracticeIndex] = useState(0);
-  const [practiceAnswers, setPracticeAnswers] = useState<Record<string, UserAnswerValue>>({});
   const resolvedMap = useMemo(
     () => (isOpen ? getResolvedMistakeIds() : {}),
     [isOpen, refreshKey]
@@ -152,17 +140,6 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
     } catch {
       return {};
     }
-  });
-
-  useEffect(() => {
-    if (!userId) { setReviewed({}); return; }
-    try { setReviewed(JSON.parse(localStorage.getItem(`parabol-reviewed-${userId}`) || '{}')); } catch { setReviewed({}); }
-  }, [userId]);
-
-  const toggleReviewed = (key: string) => setReviewed((prev) => {
-    const next = { ...prev, [key]: !prev[key] };
-    try { localStorage.setItem(`parabol-reviewed-${userId}`, JSON.stringify(next)); } catch { /* storage unavailable */ }
-    return next;
   });
 
   const handleChangeCategory = (itemKey: string, cat: MistakeCategory) => {
@@ -216,8 +193,7 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
           const groupKey = `${exam.id}::${q.id}`;
           const existing = grouped.get(groupKey);
           if (existing) {
-            if (graded.isAnswered) existing.wrongCount += 1;
-            else existing.skippedCount += 1;
+            existing.wrongCount += 1;
           } else {
             const passage = q.passageId
               ? exam.passages.find((p) => p.id === q.passageId)
@@ -227,12 +203,10 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
               examId: exam.id,
               examTitle: exam.title,
               attemptDate: dateStr,
-              wrongCount: graded.isAnswered ? 1 : 0,
-              skippedCount: graded.isAnswered ? 0 : 1,
+              wrongCount: 1,
               question: q,
               passage,
               userAnswerLabel: formatUserAnswer(q, userAns),
-              userAnswer: userAns,
               correctAnswerLabel: formatCorrectAnswer(q),
             });
           }
@@ -269,7 +243,6 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
 
   const filteredItems = useMemo(() => {
     return categorizedItems.filter((item) => {
-      if (!includeSkipped && item.wrongCount === 0) return false;
       if (
         sectionFilter !== 'ALL' &&
         !item.question.section.toLowerCase().includes(sectionFilter.toLowerCase())
@@ -279,16 +252,13 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
       if (categoryFilter !== 'ALL' && item.category !== categoryFilter) {
         return false;
       }
-      if (topicFilter !== 'ALL' && item.question.topic !== topicFilter && item.question.domain !== topicFilter) return false;
-      if (Boolean(reviewed[item.key]) !== (reviewTab === 'done')) return false;
       return true;
     });
-  }, [categorizedItems, sectionFilter, categoryFilter, topicFilter, reviewed, reviewTab, includeSkipped]);
+  }, [categorizedItems, sectionFilter, categoryFilter]);
 
   const handleCreatePracticeExam = () => {
-    const prioritized = categorizedItems.filter((item) => item.wrongCount > 0).sort((a, b) => b.wrongCount - a.wrongCount);
-    if (!onStartMistakePractice || prioritized.length === 0) return;
-    const picked = prioritized.slice(0, 10);
+    if (!onStartMistakePractice || filteredItems.length === 0) return;
+    const picked = filteredItems.slice(0, 20);
     const passageMap = new Map<string, Passage>();
     const questions: Question[] = picked.map((item) => {
       if (item.passage && !passageMap.has(item.passage.id)) {
@@ -347,21 +317,9 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
           </button>
         </div>
 
-        <div className="mx-4 mt-3 flex items-center justify-between rounded-2xl bg-[#fff1f3] px-4 py-3">
-          <div><strong className="text-sm text-[#cd1627]">Ôn hôm nay: {Math.min(10, wrongItems.length)} câu</strong><p className="text-xs text-[#806d72]">Ưu tiên câu bạn thường sai nhất</p></div>
-          {onStartMistakePractice && <button type="button" onClick={() => { setPracticeItems([...categorizedItems].filter((item) => item.wrongCount > 0).sort((a, b) => b.wrongCount - a.wrongCount).slice(0, 10)); setPracticeIndex(0); setPracticeAnswers({}); }} className="btn btn-crimson btn-sm">Bắt đầu</button>}
-        </div>
-        {practiceItems.length > 0 && <section className="mx-4 my-3 rounded-2xl border border-[#efcbd1] bg-white p-4" aria-label="Luyện tập câu sai">
-          <div className="mb-3 flex items-center justify-between"><strong className="text-sm text-[#cd1627]">Luyện câu {practiceIndex + 1}/{practiceItems.length}</strong><button type="button" onClick={() => setPracticeItems([])} className="text-xs underline">Thoát</button></div>
-          <QuestionRenderer question={practiceItems[practiceIndex].question} answer={practiceAnswers[practiceItems[practiceIndex].question.id]} onChange={(answer) => setPracticeAnswers((prev) => ({ ...prev, [practiceItems[practiceIndex].question.id]: answer }))} />
-          {practiceAnswers[practiceItems[practiceIndex].question.id] !== undefined && <div className={`mt-3 rounded-lg px-3 py-2 text-sm font-semibold ${gradeQuestion(practiceItems[practiceIndex].question, practiceAnswers[practiceItems[practiceIndex].question.id]).isFullCorrect ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-[#cd1627]'}`}>{gradeQuestion(practiceItems[practiceIndex].question, practiceAnswers[practiceItems[practiceIndex].question.id]).isFullCorrect ? 'Chính xác!' : 'Chưa đúng — xem đáp án bên dưới.'}<div className="mt-2 text-xs text-[#5e4249]">Đáp án: {practiceItems[practiceIndex].correctAnswerLabel}</div>{practiceItems[practiceIndex].question.explanation && <div className="mt-2 font-normal"><MathText text={practiceItems[practiceIndex].question.explanation} /></div>}</div>}
-          <div className="mt-4 flex justify-end"><button type="button" className="btn btn-crimson btn-sm" onClick={() => practiceIndex + 1 < practiceItems.length ? setPracticeIndex((index) => index + 1) : setPracticeItems([])}>{practiceIndex + 1 < practiceItems.length ? 'Câu tiếp theo' : 'Hoàn thành'}</button></div>
-        </section>}
         {/* Filter & Practice Generator Bar */}
         {userId && (
           <div className="px-6 py-3 border-b border-[var(--line)] bg-white space-y-2.5">
-            <div className="flex gap-2"><button onClick={() => setReviewTab('todo')} className={`rounded-full px-3 py-1 text-xs font-bold ${reviewTab === 'todo' ? 'bg-[#cd1627] text-white' : 'bg-gray-100'}`}>Chưa ôn ({wrongItems.filter((x) => !reviewed[x.key]).length})</button><button onClick={() => setReviewTab('done')} className={`rounded-full px-3 py-1 text-xs font-bold ${reviewTab === 'done' ? 'bg-[#cd1627] text-white' : 'bg-gray-100'}`}>Đã ôn ({wrongItems.filter((x) => reviewed[x.key]).length})</button></div>
-            <div className="flex flex-wrap items-center gap-3 text-xs"><label className="flex items-center gap-1.5"><input type="checkbox" checked={includeSkipped} onChange={(event) => setIncludeSkipped(event.target.checked)} />Gồm câu bỏ trống</label><select value={topicFilter} onChange={(event) => setTopicFilter(event.target.value)} className="rounded-lg border border-[#ead4d8] bg-white px-2 py-1.5"><option value="ALL">Mọi chương</option>{[...Object.keys(MATH_TOPIC_GROUPS), ...READING_SKILLS, ...SCIENCE_SKILLS].map((topic) => (<option key={topic} value={topic}>{topic}</option>))}</select></div>
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex flex-wrap gap-1.5">
                 {MISTAKE_FILTERS.map((f) => (
@@ -561,7 +519,6 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
                     <span className="rounded-full bg-rose-50 border border-rose-200 px-2 py-0.5 text-[10px] font-bold text-rose-700">
                       Sai {item.wrongCount} lần
                     </span>
-                    {item.skippedCount > 0 && <span className="rounded-full bg-gray-100 px-2 py-0.5 text-[10px] font-bold text-gray-600">Bỏ trống {item.skippedCount} lần</span>}
                     {Boolean(resolvedMap[item.question.id] || resolvedMap[item.key]) && (
                       <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[10px] font-bold text-emerald-700">
                         ✓ Đã khắc phục
@@ -594,10 +551,6 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
                 <div className="text-sm text-[#2a161b] leading-relaxed">
                   <MathText text={item.question.prompt} />
                 </div>
-                <button type="button" onClick={() => setOpenItem(openItem === item.key ? null : item.key)} className="text-xs font-semibold text-[#cd1627] underline">{openItem === item.key ? 'Ẩn câu hỏi' : 'Xem câu hỏi và đáp án'}</button>
-                {openItem === item.key && <div className="rounded-xl border border-[#f0d7dc] p-3"><QuestionRenderer question={item.question} answer={item.userAnswer} readOnly />{item.question.explanation && <details className="mt-3 rounded-lg bg-[#fff5f6] p-3"><summary className="cursor-pointer text-xs font-bold text-[#cd1627]">Lời giải</summary><div className="mt-2 text-sm"><MathText text={item.question.explanation} /></div></details>}</div>}
-                {item.question.topic && <span className="inline-flex rounded-full bg-[#fff1f3] px-2 py-1 text-[10px] font-semibold text-[#cd1627]">{item.question.topic}</span>}
-                <button type="button" onClick={() => toggleReviewed(item.key)} className="ml-2 rounded-full border border-[#ead4d8] px-2.5 py-1 text-[10px] font-semibold">{reviewed[item.key] ? 'Đánh dấu chưa ôn' : 'Đánh dấu đã ôn'}</button>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs pt-1">
                   <div className="rounded-xl bg-rose-50 border border-rose-200 px-3 py-2 text-rose-800 flex items-start gap-1.5">

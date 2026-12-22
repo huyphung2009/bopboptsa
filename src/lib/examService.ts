@@ -328,20 +328,6 @@ export async function fetchAttemptForReview(attemptId: string): Promise<{
   }
 }
 
-export async function fetchUserAttemptForReview(userId: string, attemptId: string): Promise<{
-  attempt?: AttemptRecord;
-  errorMessage?: string;
-}> {
-  try {
-    const { data, error } = await supabase.from('attempts').select('*').eq('id', attemptId).eq('user_id', userId).maybeSingle();
-    if (error) return { errorMessage: error.message };
-    if (!data) return { errorMessage: 'Không tìm thấy lượt thi này trong tài khoản.' };
-    return { attempt: data as AttemptRecord };
-  } catch (error) {
-    return { errorMessage: error instanceof Error ? error.message : 'Không thể tải lượt thi.' };
-  }
-}
-
 export async function submitAttempt(attempt: AttemptRecord): Promise<{
   ok: boolean;
   data?: AttemptRecord;
@@ -350,7 +336,6 @@ export async function submitAttempt(attempt: AttemptRecord): Promise<{
   const payload = {
     exam_id: attempt.exam_id,
     student_name: attempt.student_name,
-    status: attempt.status ?? 'exam',
     score: Number(attempt.score),
     correct_count: Number(attempt.correct_count ?? 0),
     total_questions: Number(attempt.total_questions ?? 0),
@@ -412,19 +397,19 @@ export async function fetchUserAttempts(userId: string): Promise<{
   errorMessage?: string;
 }> {
   try {
-    const attempts: AttemptRecord[] = [];
-    const pageSize = 1000;
-    for (let from = 0; ; from += pageSize) {
-      const { data, error } = await supabase.from('attempts').select('*').eq('user_id', userId).order('created_at', { ascending: false }).range(from, from + pageSize - 1);
-      if (error) {
-        console.error('[fetchUserAttempts] Supabase error:', error);
-        return { attempts: [], errorMessage: error.message };
-      }
-      const page = (data ?? []) as AttemptRecord[];
-      attempts.push(...page);
-      if (page.length < pageSize) break;
+    const { data, error } = await supabase
+      .from('attempts')
+      .select('*')
+      .eq('user_id', userId)
+      .order('created_at', { ascending: false })
+      .limit(100);
+
+    if (error) {
+      console.error('[fetchUserAttempts] Supabase error:', error);
+      return { attempts: [], errorMessage: error.message };
     }
-    return { attempts };
+
+    return { attempts: (data ?? []) as AttemptRecord[] };
   } catch (err) {
     console.error('[fetchUserAttempts] Unexpected error:', err);
     return {

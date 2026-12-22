@@ -71,8 +71,6 @@ interface HomePageProps {
   onOpenAdmin: () => void;
   onOpenBounty: () => void;
   onOpenWrongBook: () => void;
-  onOpenStudentDashboard?: () => void;
-  onOpenExamHistory?: () => void;
   onSignOut: () => void;
   onSaveTargetGoal: (goal: TargetGoalPayload) => Promise<void>;
   leaderboardRefreshKey: number;
@@ -92,8 +90,6 @@ export const HomePage: React.FC<HomePageProps> = ({
   onOpenAdmin,
   onOpenBounty,
   onOpenWrongBook,
-  onOpenStudentDashboard,
-  onOpenExamHistory,
   onSignOut,
   onSaveTargetGoal,
   leaderboardRefreshKey,
@@ -249,8 +245,6 @@ export const HomePage: React.FC<HomePageProps> = ({
             </a>
 
             <nav className="hidden min-[1400px]:flex items-center gap-0.5 shrink-0 whitespace-nowrap" aria-label="Điều hướng chính">
-              {onOpenStudentDashboard && <button type="button" onClick={onOpenStudentDashboard} className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer">Tổng quan</button>}
-              {onOpenExamHistory && <button type="button" onClick={onOpenExamHistory} className="rounded-full px-2.5 py-1.5 text-[13px] whitespace-nowrap shrink-0 text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition-all cursor-pointer">Lịch sử thi</button>}
               <button
                 type="button"
                 onClick={() => scrollToSection('exam-library')}
@@ -426,8 +420,6 @@ export const HomePage: React.FC<HomePageProps> = ({
             </div>
 
             <nav className="mt-7 space-y-1.5 flex-1">
-              {onOpenStudentDashboard && <button type="button" onClick={() => { setDrawerOpen(false); onOpenStudentDashboard(); }} className="w-full text-left rounded-2xl px-3.5 py-3 text-[15px] text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition">Tổng quan</button>}
-              {onOpenExamHistory && <button type="button" onClick={() => { setDrawerOpen(false); onOpenExamHistory(); }} className="w-full text-left rounded-2xl px-3.5 py-3 text-[15px] text-[#5e4249] hover:bg-[#fff5f6] hover:text-crimson transition">Lịch sử thi</button>}
               <button
                 type="button"
                 onClick={() => scrollToSection('exam-library')}

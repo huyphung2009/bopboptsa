@@ -11,13 +11,12 @@ import { LoadingScreen } from './components/LoadingScreen';
 import { MascotCompanion } from './components/MascotCompanion';
 import { OmikujiModal } from './components/OmikujiModal';
 import { ResultView, type XpAwardSummary } from './components/ResultView';
-import { ExamHistory, StudentDashboard } from './components/StudentPages';
 import { WrongNotebookModal } from './components/WrongNotebookModal';
 import { evaluateAndUnlockAchievements } from './lib/achievementService';
 import { recordQuestionStats } from './lib/bountyService';
 import { IrtVisibilityContext } from './lib/irtVisibility';
 import { isIrtScoreReleased } from './utils/examRelease';
-import { fetchExams, fetchUserAttemptForReview, getLeaderboard, submitAttempt } from './lib/examService';
+import { fetchExams, getLeaderboard, submitAttempt } from './lib/examService';
 import {
   awardExamXp,
   checkAdminRole,
@@ -34,7 +33,7 @@ import { calculateEarnedXp } from './utils/ranks';
 import { gradeExam } from './utils/scoring';
 import { markMistakesResolved } from './utils/weakPointGenerator';
 
-type ViewMode = 'home' | 'exam' | 'result' | 'admin' | 'bounty' | 'dashboard' | 'history';
+type ViewMode = 'home' | 'exam' | 'result' | 'admin' | 'bounty';
 
 function getDisplayNameFromUser(user: User | null): string {
   if (!user) return '';
@@ -92,7 +91,6 @@ export function App() {
   const [activeSectionId, setActiveSectionId] = useState<string | undefined>(undefined);
   const [examMode, setExamMode] = useState<'exam' | 'practice'>('exam');
   const [attemptResult, setAttemptResult] = useState<ExamAttemptResult | null>(null);
-  const [reviewAttempt, setReviewAttempt] = useState<import('./types/exam').AttemptRecord | null>(null);
   const [xpAward, setXpAward] = useState<XpAwardSummary | null>(null);
   const [saveStatus, setSaveStatus] = useState<'saving' | 'saved' | 'error'>('saving');
   const [saveError, setSaveError] = useState<string | undefined>(undefined);
@@ -316,7 +314,6 @@ export function App() {
     const res = await submitAttempt({
       exam_id: result.examId,
       student_name: result.studentName,
-      status: examMode === 'practice' || isMistakePractice ? 'practice' : 'exam',
       score: result.score100,
       correct_count: result.correctCount,
       total_questions: result.totalQuestions,
@@ -382,27 +379,6 @@ export function App() {
     setAttemptResult(null);
     setXpAward(null);
     setView('exam');
-  };
-
-  const openSavedAttempt = async (attemptId: string) => {
-    if (!user) { setGlobalAuthOpen(true); return; }
-    const response = await fetchUserAttemptForReview(user.id, attemptId);
-    const record = response.attempt;
-    const exam = record ? exams.find((item) => item.id === record.exam_id) : undefined;
-    if (!record || !exam) {
-      setGlobalAuthNotice(response.errorMessage ?? 'Không tìm thấy đề thi để xem lại.');
-      setGlobalAuthOpen(true);
-      return;
-    }
-    const result = gradeExam(exam, record.student_name, record.user_answers ?? {}, record.time_spent_seconds);
-    setActiveExam(exam);
-    setAttemptResult({ ...result, submittedAt: record.created_at ?? new Date().toISOString(), avatarUrl: record.avatar_url, violationCount: record.violation_count, isFlagged: record.is_flagged, questionTimes: record.question_times ?? undefined });
-    setReviewAttempt(record);
-    setSaveStatus('saved');
-    setSaveError(undefined);
-    setXpAward(null);
-    setIsTestMode(false);
-    setView('result');
   };
 
   if (isPreloading) {
@@ -487,13 +463,6 @@ export function App() {
     );
   }
 
-  if ((view === 'dashboard' || view === 'history') && user) {
-    const onBack = () => setView('home');
-    return view === 'dashboard'
-      ? <StudentDashboard userId={user.id} exams={exams} onBack={onBack} />
-      : <ExamHistory userId={user.id} exams={exams} onBack={onBack} onOpenAttempt={openSavedAttempt} />;
-  }
-
   if (view === 'exam' && activeExam) {
     const resolvedName =
       studentName.trim() || getDisplayNameFromUser(user) || 'Thí sinh';
@@ -517,7 +486,6 @@ export function App() {
           exam={activeExam}
           exams={exams}
           result={attemptResult}
-          reviewAttemptId={reviewAttempt?.id}
           userId={user?.id}
           isAuthenticated={Boolean(user)}
           saveStatus={saveStatus}
@@ -526,7 +494,7 @@ export function App() {
           isTestMode={isTestMode}
           leaderboardRefreshKey={leaderboardRefreshKey}
           onBackHome={() => setView('home')}
-          onRetry={() => { setReviewAttempt(null); handleStartExam(activeExam, activeSectionId, examMode, isTestMode); }}
+          onRetry={() => handleStartExam(activeExam, activeSectionId, examMode, isTestMode)}
           onStartWeakPointPractice={startCustomPracticeExam}
           onRequireAuth={(notice) => {
             setGlobalAuthNotice(notice);
@@ -593,8 +561,6 @@ export function App() {
         onRefresh={loadExams}
         onOpenAdmin={() => setView('admin')}
         onOpenBounty={() => setView('bounty')}
-        onOpenStudentDashboard={() => user ? setView('dashboard') : setGlobalAuthOpen(true)}
-        onOpenExamHistory={() => user ? setView('history') : setGlobalAuthOpen(true)}
         onOpenWrongBook={() => setWrongBookOpen(true)}
         onSignOut={handleSignOut}
         onSaveTargetGoal={handleSaveTargetGoal}
