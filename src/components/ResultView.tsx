@@ -176,22 +176,6 @@ export const ResultView: React.FC<ResultViewProps> = ({
     });
     return [...groups.entries()].filter(([, value]) => value.wrong > 0).sort((a, b) => b[1].wrong / b[1].total - a[1].wrong / a[1].total).slice(0, 4);
   }, [analytics]);
-  const topicAnalytics = useMemo(() => {
-    const groups = new Map<string, { total: number; correct: number }>();
-    analytics.forEach(({ question, status }) => {
-      const topic = question.topic || question.domain || question.skill;
-      if (!topic) return;
-      const entry = groups.get(topic) ?? { total: 0, correct: 0 };
-      entry.total += 1;
-      if (status === 'correct') entry.correct += 1;
-      groups.set(topic, entry);
-    });
-    return [...groups.entries()].map(([title, counts]) => ({ title, ...counts }));
-  }, [analytics]);
-  const cognitiveAnalytics = useMemo(() => (['M1', 'M2', 'M3'] as const).map((level) => {
-    const items = analytics.filter(({ question }) => question.level === level);
-    return { level, items, correct: items.filter(({ status }) => status === 'correct').length };
-  }).filter(({ items }) => items.length > 0), [analytics]);
   const [analyticsSection, setAnalyticsSection] = useState('all');
   const [scienceGrouping, setScienceGrouping] = useState<'skill' | 'domain'>('skill');
 
@@ -345,20 +329,23 @@ export const ResultView: React.FC<ResultViewProps> = ({
           )}
 
           {/* Score Summary Card */}
-          <section className="rounded-2xl border border-[#e2e8f0] bg-white p-5 sm:p-6">
-            <div className="grid gap-7 lg:grid-cols-[1.05fr_.95fr] lg:items-center">
-              <div className="space-y-3">
+          <section className="rounded-2xl border border-gray-200 bg-white p-4 transition-all duration-150 hover:border-gray-300 hover:shadow-sm sm:p-5">
+            <button onClick={onBackHome} className="mb-4 inline-flex items-center gap-2 text-sm font-semibold text-gray-600 hover:text-[#cd1627]"><ArrowLeft size={16}/> Quay lại lịch sử</button>
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+              <div className="space-y-1.5">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-crimson">
                   Kết quả bài thi
                 </p>
-                <h1 className="text-xl font-semibold text-slate-900 sm:text-2xl">{result.examTitle || exam.title || 'Kết quả bài thi'}</h1>
+                <h1 className="text-lg sm:text-2xl font-medium text-[#2a161b] dark:text-white">
+                  {result.examTitle}
+                </h1>
                 <p className="text-sm text-[#876870] dark:text-[#c49ba3]">
                   Thí sinh:{' '}
                   <span className="font-semibold text-[#2a161b] dark:text-[#fff2f4]">
                     {result.studentName}
                   </span>
                 </p>
-                <p className="text-xs text-gray-500">{result.submittedAt && !Number.isNaN(new Date(result.submittedAt).getTime()) ? `Nộp lúc ${new Date(result.submittedAt).toLocaleString('vi-VN')}` : 'Chưa có thời điểm nộp'} · {isTestMode ? 'Luyện tập' : 'Thi chính thức'}</p>
+                <p className="text-xs text-gray-500">Nộp lúc {new Date(result.submittedAt).toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}, {new Date(result.submittedAt).toLocaleDateString('vi-VN')} · {isTestMode ? 'Luyện tập' : 'Thi chính thức'}</p>
 
                 <div className="pt-2">
                   {isTestMode ? (
@@ -382,11 +369,28 @@ export const ResultView: React.FC<ResultViewProps> = ({
                   )}
                 </div>
               </div>
-              <div className="space-y-5">
-              <div className="mt-4 flex flex-wrap gap-2"><button type="button" onClick={() => document.getElementById('answer-review')?.scrollIntoView({ behavior: 'smooth' })} className="btn btn-crimson">Xem chi tiết bài làm</button><button type="button" onClick={onRetry} className="btn border border-gray-200 bg-white text-gray-700">Làm lại đề</button><button type="button" onClick={onOpenWrongBook} className="btn border border-gray-200 bg-white text-gray-700">Mở Sổ tay</button></div>
-              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-500"><span>Điểm thô <strong className="text-slate-800">{result.rawScore}/{result.maxScore}</strong></span><span>Đúng <strong className="text-slate-800">{result.correctCount}/{result.totalQuestions}</strong></span><span className="inline-flex items-center gap-1"><Clock className="h-3.5 w-3.5 text-[var(--track-primary,#cd1627)]"/>{formatDuration(result.timeSpentSeconds)}</span></div>
-              <div className="rounded-xl bg-slate-50 p-4"><div className="text-xs font-medium text-slate-500">Điểm bài thi</div><div className="mt-1 text-5xl font-bold tabular-nums text-[var(--track-primary,#cd1627)]">{canSeeIrt ? result.score100.toFixed(2) : '—'} <span className="text-sm font-medium text-slate-400">/ 100</span></div><div className="mt-2 text-xs text-slate-500">{canSeeIrt ? 'Điểm quy đổi IRT' : 'Điểm IRT hiện chưa được công bố'}</div></div>
-              <div><h2 className="mb-3 text-sm font-semibold text-slate-800">Kết quả theo phần</h2><div className="space-y-3">{sectionAnalytics.length ? sectionAnalytics.map((section) => <div key={section.title}><div className="mb-1 flex items-center justify-between gap-3 text-xs"><strong className="truncate text-slate-700">{section.title || 'Phần thi'}</strong><span className="shrink-0 text-slate-500">{section.correct}/{section.items.length} câu đúng</span></div><div className="h-1.5 overflow-hidden rounded-full bg-slate-100"><div className="h-full rounded-full bg-[var(--track-primary,#cd1627)]" style={{ width: `${section.items.length ? section.correct / section.items.length * 100 : 0}%` }}/></div></div>) : <p className="text-sm text-slate-500">Chưa có dữ liệu theo phần thi.</p>}</div></div>
+              <div className="flex flex-wrap gap-2"><button type="button" onClick={() => document.getElementById('answer-review')?.scrollIntoView({ behavior: 'smooth' })} className="btn btn-crimson">Xem đáp án &amp; lời giải →</button><button type="button" onClick={onOpenWrongBook} className="btn border border-gray-200 bg-white text-gray-700">Mở Sổ tay</button><button type="button" onClick={onRetry} className="btn border border-gray-200 bg-white text-gray-700">Làm lại</button></div>
+
+              <div className="grid w-full gap-3 rounded-2xl border border-gray-200 bg-white p-3 sm:p-4 lg:grid-cols-12">
+                <div className="flex flex-col justify-between rounded-2xl bg-gradient-to-br from-[#cd1627] to-[#b51221] p-4 text-white lg:col-span-6">
+                  <div className="text-xs font-semibold text-white/80">Điểm bài thi / Overall score</div>
+                  <div className="mt-5 text-5xl font-extrabold tabular-nums lg:text-6xl">{canSeeIrt ? result.score100.toFixed(2) : '—'} <span className="text-base font-medium text-white/70">0–100</span></div>
+                  <div className="mt-5 text-xs text-white/75">Điểm thô {result.rawScore}/{result.maxScore}</div>
+                </div>
+                <div className="lg:col-span-6"><h2 className="mb-2 text-sm font-bold">Số câu đúng · Correct answers</h2><div className="grid gap-2">{sectionAnalytics.map((section) => <div key={section.title} className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white p-2.5 transition-all duration-150 hover:border-gray-300 hover:shadow-sm"><span className="flex min-w-24 items-center gap-2 rounded-lg bg-[#cd1627] px-2.5 py-1.5 text-white"><strong className="text-base">{section.correct}</strong><i className="h-5 w-px bg-white/50"/><small>/{section.items.length}</small></span><strong className="flex-1 text-sm">{section.title}</strong><button onClick={() => jumpToQuestion(section.items[0]?.question.id ?? '')} className="text-xs font-semibold text-[#cd1627]">Chi tiết ›</button></div>)}</div></div>
+                <div className="h-12 w-px bg-[var(--line)]" />
+                <div className="space-y-1 text-xs text-gray-600 font-mono">
+                  <div>
+                    Đúng trọn:{' '}
+                    <span className="font-semibold text-[#2a161b] dark:text-white">
+                      {result.correctCount}/{result.totalQuestions}
+                    </span>
+                  </div>
+                  <div className="flex items-center gap-1">
+                    <Clock className="w-3 h-3 text-crimson" />
+                    {formatDuration(result.timeSpentSeconds)}
+                  </div>
+                </div>
               </div>
             </div>
             {(() => {
@@ -405,32 +409,46 @@ export const ResultView: React.FC<ResultViewProps> = ({
 
           {!isTestMode && isAuthenticated && (
             <section className="grid gap-4 lg:grid-cols-2">
-              <div className="rounded-2xl border border-[#e2e8f0] bg-white p-5">
-                <h2 className="font-semibold text-slate-900">Các lần làm bài</h2>
-                {previousAttempts.length ? <div className="mt-3 overflow-x-auto"><table className="w-full min-w-[500px] text-left text-xs"><thead className="text-slate-500"><tr><th className="py-2 font-medium">Lần làm</th><th className="py-2 font-medium">Ngày nộp</th><th className="py-2 font-medium">Điểm</th><th className="py-2 font-medium">Thời gian</th></tr></thead><tbody className="divide-y divide-slate-100">{previousAttempts.map((attempt, index) => <tr key={attempt.id ?? `${attempt.created_at}-${index}`} className="text-slate-700"><td className="py-2.5">{index + 1}{attempt.id === reviewAttemptId ? ' · Đang xem' : ''}</td><td className="py-2.5">{attempt.created_at ? new Date(attempt.created_at).toLocaleString('vi-VN') : '—'}</td><td className="py-2.5 font-semibold">{Number(attempt.score).toFixed(1)}</td><td className="py-2.5">{formatDuration(Number(attempt.time_spent_seconds ?? 0))}</td></tr>)}</tbody></table></div> : <p className="mt-3 text-sm text-slate-500">Chưa có dữ liệu lần làm bài trước.</p>}
+              <div className="rounded-2xl border border-gray-200 bg-white p-5">
+                <h2 className="font-bold">Các lần làm bài này</h2>
+                {previousAttempts.length ? <ul className="mt-3 divide-y divide-[var(--line)]">{previousAttempts.map((attempt, index) => <li key={attempt.id ?? `${attempt.created_at}-${index}`} className="flex justify-between gap-3 py-2 text-sm"><span>{attempt.created_at ? new Date(attempt.created_at).toLocaleString('vi-VN') : 'Lần làm bài'}{attempt.id === reviewAttemptId ? ' · Lượt đang xem' : ''}{!reviewAttemptId && index === 0 ? ' · Lượt mới nhất' : ''}</span><strong>{Number(attempt.score).toFixed(1)} điểm</strong></li>)}</ul> : <p className="mt-3 text-sm text-[#876870]">Chưa có dữ liệu lần làm bài trước.</p>}
               </div>
-              <div className="rounded-2xl border border-[#e2e8f0] bg-white p-5">
-                <h2 className="font-semibold text-slate-900">Phổ điểm cộng đồng</h2>
-                {validPeerAttempts.length ? <div className="mt-4 grid grid-cols-10 items-end gap-1.5" role="img" aria-label="Phổ điểm thí sinh cùng đề, đánh dấu vị trí điểm của bạn">{histogramBins.map((bin, index) => { const max = Math.max(1, ...histogramBins.map((item) => item.count)); return <div key={bin.start} className="relative flex min-w-0 flex-col items-center justify-end gap-1"><span className="text-[10px] text-slate-500">{bin.count || ''}</span><div className={`w-full rounded-t ${index === ownBin ? 'bg-[var(--track-primary,#cd1627)]' : 'bg-slate-200'}`} style={{ height: `${Math.max(4, bin.count / max * 96)}px` }} />{index === ownBin && <span className="absolute -top-4 rounded bg-[var(--track-primary,#cd1627)] px-1 text-[9px] font-bold text-white">Bạn</span>}<span className="text-[9px] text-slate-500">{bin.start}</span></div>; })}</div> : <p className="mt-3 text-sm text-slate-500">Chưa có đủ dữ liệu thí sinh cùng đề.</p>}
+              <div className="rounded-2xl border border-gray-200 bg-white p-5">
+                <h2 className="font-bold">So với thí sinh cùng đề</h2>
+                {validPeerAttempts.length ? <div className="mt-4 grid grid-cols-10 items-end gap-1.5" role="img" aria-label="Phổ điểm thí sinh cùng đề, đánh dấu vị trí điểm của bạn">{histogramBins.map((bin, index) => { const max = Math.max(1, ...histogramBins.map((item) => item.count)); return <div key={bin.start} className="relative flex min-w-0 flex-col items-center justify-end gap-1"><span className="text-[10px] text-[#876870]">{bin.count || ''}</span><div className={`w-full rounded-t ${index === ownBin ? 'bg-[#cd1627]' : 'bg-gray-300'}`} style={{ height: `${Math.max(4, bin.count / max * 96)}px` }} />{index === ownBin && <span className="absolute -top-4 text-[9px] font-bold text-crimson">Bạn</span>}<span className="text-[9px] text-[#876870]">{bin.start}</span></div>; })}</div> : <p className="mt-3 text-sm text-[#876870]">Chưa có đủ dữ liệu thí sinh cùng đề.</p>}
               </div>
             </section>
           )}
 
-          <section className="grid gap-4 lg:grid-cols-2">
-            <div className="rounded-2xl border border-[#e2e8f0] bg-white p-5 sm:p-6">
-              <h2 className="font-semibold text-slate-900">Mức độ tư duy</h2>
-              <p className="mt-1 text-xs text-slate-500">Tỷ lệ câu trả lời đúng theo từng cấp độ</p>
-              {cognitiveAnalytics.length ? <div className="mt-5 space-y-4">{cognitiveAnalytics.map(({ level, items, correct }) => { const pct = correct / items.length * 100; const label = level === 'M1' ? 'Nhận biết / Tư duy cơ bản' : level === 'M2' ? 'Thông hiểu / Vận dụng' : 'Vận dụng cao'; return <div key={level}><div className="mb-1.5 flex flex-wrap items-center justify-between gap-2 text-xs"><span className="font-medium text-slate-700"><strong className="mr-2 text-[var(--track-primary,#cd1627)]">{level}</strong>{label}</span><span className="tabular-nums text-slate-500">{correct}/{items.length} đúng · {Math.round(pct)}%</span></div><div className="h-2 overflow-hidden rounded-full bg-slate-100"><div className="h-full rounded-full bg-[var(--track-primary,#cd1627)]" style={{ width: `${pct}%` }}/></div></div>; })}</div> : <p className="mt-5 rounded-lg bg-slate-50 px-3 py-4 text-sm text-slate-500">Đề thi chưa có dữ liệu phân loại mức độ tư duy.</p>}
+          <section className="grid gap-6 lg:grid-cols-12">
+            <div className="rounded-2xl border border-gray-200 bg-white p-4 transition-all duration-150 hover:border-gray-300 hover:shadow-sm sm:p-5 lg:col-span-7">
+              <h2 className="font-bold text-gray-900">Kết quả từng phần</h2>
+              <div className="mt-4 space-y-4">
+                {sectionAnalytics.map((section) => {
+                  const total = section.items.length || 1;
+                  return <div key={section.title}>
+                    <div className="mb-1 flex justify-between gap-3 text-sm"><strong>{section.title}</strong><span>{section.correct}/{section.items.length} đúng · {section.wrong} sai · {section.skipped} bỏ trống</span></div>
+                    <div className="flex h-3 overflow-hidden rounded-full bg-gray-200" aria-label={`${section.title}: ${section.correct} đúng, ${section.wrong} sai, ${section.skipped} bỏ trống`}>
+                      <span className="animate-progress bg-emerald-500" style={{ width: `${section.correct / total * 100}%` }} /><span className="animate-progress bg-[var(--track-primary,#cd1627)]" style={{ width: `${section.wrong / total * 100}%` }} /><span className="bg-gray-400" style={{ width: `${section.skipped / total * 100}%` }} />
+                    </div>
+                  </div>;
+                })}
+              </div>
             </div>
-            <div className="rounded-2xl border border-[#e2e8f0] bg-white p-5 sm:p-6">
-              <h2 className="font-semibold text-slate-900">Nhận xét bài làm</h2>
-              {sectionAnalytics.length ? <ul className="mt-3 space-y-2 text-sm text-slate-600"><li><strong className="text-slate-800">Điểm mạnh:</strong> {[...sectionAnalytics].sort((a, b) => b.correct / b.items.length - a.correct / a.items.length)[0].title}.</li><li><strong className="text-slate-800">Cần cải thiện:</strong> {[...sectionAnalytics].sort((a, b) => a.correct / a.items.length - b.correct / b.items.length)[0].title}.</li><li><strong className="text-slate-800">Nên làm tiếp:</strong> ôn {analytics.filter((item) => item.status === 'skipped').length} câu bỏ trống và {weakTopics.length ? weakTopics.map(([topic]) => topic).join(', ') : 'duy trì nhịp luyện tập'}.</li></ul> : <p className="mt-3 text-sm text-slate-500">Chưa có dữ liệu để nhận xét bài làm.</p>}
+            <div className="rounded-2xl border border-gray-200 bg-white p-4 transition-all duration-150 hover:border-gray-300 hover:shadow-sm sm:p-5 lg:col-span-5">
+              <h2 className="font-bold text-gray-900">Nhận xét bài làm</h2>
+              <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-[#5e4249]">
+                {sectionAnalytics.length > 0 && <li><strong>Điểm mạnh:</strong> {[...sectionAnalytics].sort((a, b) => b.correct / b.items.length - a.correct / a.items.length)[0].title}.</li>}
+                {sectionAnalytics.length > 0 && <li><strong>Cần cải thiện:</strong> {[...sectionAnalytics].sort((a, b) => a.correct / a.items.length - b.correct / b.items.length)[0].title}.</li>}
+                <li><strong>Nên làm tiếp:</strong> ôn {analytics.filter((item) => item.status === 'skipped').length} câu bỏ trống và {weakTopics.length ? weakTopics.map(([topic]) => topic).join(', ') : 'duy trì nhịp luyện tập'}.</li>
+              </ul>
+              {analytics.some(({ question }) => question.level) && <div className="mt-4 space-y-2"><strong className="text-sm">Theo mức tư duy</strong>{(['M1', 'M2', 'M3'] as const).map((level) => {
+                const group = analytics.filter(({ question }) => question.level === level);
+                if (!group.length) return null;
+                const rate = group.filter(({ status }) => status === 'correct').length / group.length * 100;
+                return <div key={level} className="flex items-center gap-3 text-xs"><span className="w-8 font-bold">{level}</span><div className="h-2 flex-1 rounded bg-gray-100"><div className="animate-progress h-2 rounded bg-emerald-500" style={{ width: `${rate}%` }} /></div><span>{Math.round(rate)}%</span></div>;
+              })}</div>}
             </div>
-          </section>
-
-          <section className="rounded-2xl border border-[#e2e8f0] bg-white p-5 sm:p-6">
-            <div className="flex items-end justify-between gap-3"><div><h2 className="font-semibold text-slate-900">Phân tích chuyên đề</h2><p className="mt-1 text-xs text-slate-500">Mức độ chính xác theo từng chủ đề</p></div>{topicAnalytics.length > 0 && <span className="text-xs text-slate-500">{topicAnalytics.length} chuyên đề</span>}</div>
-            {topicAnalytics.length ? <div className="mt-4 grid gap-3 sm:grid-cols-2">{topicAnalytics.map(({ title, correct, total }) => { const pct = correct / total * 100; const good = pct >= 70; return <article key={title} className="rounded-xl border border-[#e2e8f0] p-4"><div className="flex items-start justify-between gap-3"><h3 className="min-w-0 text-sm font-medium text-slate-800">{title}</h3><span className={`shrink-0 rounded-full px-2 py-0.5 text-[10px] font-semibold ${good ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700'}`}>{good ? 'Tốt' : 'Cần cải thiện'}</span></div><div className="mt-3 h-1.5 overflow-hidden rounded-full bg-slate-100"><div className="h-full rounded-full bg-[var(--track-primary,#cd1627)]" style={{ width: `${pct}%` }}/></div><div className="mt-2 flex justify-between text-xs text-slate-500"><span>{correct}/{total} câu đúng</span><span>{Math.round(pct)}%</span></div></article>; })}</div> : <p className="mt-4 rounded-lg bg-slate-50 px-3 py-4 text-sm text-slate-500">Đề thi chưa có dữ liệu chuyên đề. Bạn vẫn có thể xem kết quả từng câu bên dưới.</p>}
           </section>
 
           <section className="rounded-2xl border border-gray-200 bg-white p-4 transition-all duration-150 hover:border-gray-300 hover:shadow-sm sm:p-5">
