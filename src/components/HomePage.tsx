@@ -213,7 +213,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   };
 
   return (
-      <div id="top" className="animate-view-enter min-h-screen flex flex-col bg-white text-gray-900">
+      <div id="top" className="min-h-screen flex flex-col bg-white text-gray-900">
       {/* ============================================================
           FLOATING CAPSULE HEADER (LIKE IMAGE 2)
          ============================================================ */}

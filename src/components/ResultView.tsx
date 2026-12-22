@@ -224,12 +224,12 @@ export const ResultView: React.FC<ResultViewProps> = ({
   };
 
   return (
-      <div key={`${exam.id}-${reviewAttemptId ?? result.submittedAt}`} className="animate-view-enter relative min-h-screen bg-[#f8f9fb] text-gray-900 pb-16 overflow-x-hidden">
+      <div className="relative min-h-screen bg-[#f8f9fb] text-gray-900 pb-16 overflow-x-hidden">
         <div className="relative">
 
         {/* Frosted Topbar */}
         <header className="sticky top-0 z-20 border-b border-gray-200 bg-white">
-          <div className="mx-auto flex h-12 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6">
+          <div className="mx-auto flex h-14 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6">
             <button
               onClick={onBackHome}
               className="btn btn-ghost btn-sm !px-2.5"
@@ -257,7 +257,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
           </div>
         </header>
 
-        <main className="relative mx-auto max-w-6xl space-y-4 px-4 pt-4 sm:px-5">
+        <main className="relative mx-auto max-w-6xl space-y-6 px-4 pt-6 sm:px-6">
           {/* Test Mode Isolation Banner */}
           {isTestMode && (
             <section className="rounded-2xl border border-indigo-300 dark:border-indigo-800 bg-indigo-50/90 dark:bg-indigo-950/40 p-4 sm:p-5 flex items-center gap-3">
@@ -329,7 +329,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
           )}
 
           {/* Score Summary Card */}
-          <section className="rounded-2xl border border-gray-200 bg-white p-4 transition-all duration-150 hover:border-gray-300 hover:shadow-sm sm:p-5">
+          <section className="rounded-2xl border border-gray-200 bg-white p-6">
             <button onClick={onBackHome} className="mb-4 inline-flex items-center gap-2 text-sm font-semibold text-gray-600 hover:text-[#cd1627]"><ArrowLeft size={16}/> Quay lại lịch sử</button>
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
               <div className="space-y-1.5">
@@ -371,13 +371,13 @@ export const ResultView: React.FC<ResultViewProps> = ({
               </div>
               <div className="flex flex-wrap gap-2"><button type="button" onClick={() => document.getElementById('answer-review')?.scrollIntoView({ behavior: 'smooth' })} className="btn btn-crimson">Xem đáp án &amp; lời giải →</button><button type="button" onClick={onOpenWrongBook} className="btn border border-gray-200 bg-white text-gray-700">Mở Sổ tay</button><button type="button" onClick={onRetry} className="btn border border-gray-200 bg-white text-gray-700">Làm lại</button></div>
 
-              <div className="grid w-full gap-3 rounded-2xl border border-gray-200 bg-white p-3 sm:p-4 lg:grid-cols-12">
-                <div className="flex flex-col justify-between rounded-2xl bg-gradient-to-br from-[#cd1627] to-[#b51221] p-4 text-white lg:col-span-6">
+              <div className="grid w-full gap-4 rounded-2xl border border-gray-200 bg-white p-4 lg:grid-cols-12">
+                <div className="flex flex-col justify-between rounded-2xl bg-gradient-to-br from-[#cd1627] to-[#b51221] p-6 text-white lg:col-span-6">
                   <div className="text-xs font-semibold text-white/80">Điểm bài thi / Overall score</div>
                   <div className="mt-5 text-5xl font-extrabold tabular-nums lg:text-6xl">{canSeeIrt ? result.score100.toFixed(2) : '—'} <span className="text-base font-medium text-white/70">0–100</span></div>
                   <div className="mt-5 text-xs text-white/75">Điểm thô {result.rawScore}/{result.maxScore}</div>
                 </div>
-                <div className="lg:col-span-6"><h2 className="mb-2 text-sm font-bold">Số câu đúng · Correct answers</h2><div className="grid gap-2">{sectionAnalytics.map((section) => <div key={section.title} className="flex items-center gap-2 rounded-xl border border-gray-200 bg-white p-2.5 transition-all duration-150 hover:border-gray-300 hover:shadow-sm"><span className="flex min-w-24 items-center gap-2 rounded-lg bg-[#cd1627] px-2.5 py-1.5 text-white"><strong className="text-base">{section.correct}</strong><i className="h-5 w-px bg-white/50"/><small>/{section.items.length}</small></span><strong className="flex-1 text-sm">{section.title}</strong><button onClick={() => jumpToQuestion(section.items[0]?.question.id ?? '')} className="text-xs font-semibold text-[#cd1627]">Chi tiết ›</button></div>)}</div></div>
+                <div className="lg:col-span-6"><h2 className="mb-2 text-sm font-bold">Số câu đúng · Correct answers</h2><div className="grid gap-2">{sectionAnalytics.map((section) => <div key={section.title} className="flex items-center gap-3 rounded-xl border border-gray-200 bg-white p-3"><span className="flex min-w-28 items-center gap-2 rounded-xl bg-[#cd1627] px-3 py-2 text-white"><strong className="text-lg">{section.correct}</strong><i className="h-6 w-px bg-white/50"/><small>/{section.items.length}</small></span><strong className="flex-1 text-sm">{section.title}</strong><button onClick={() => jumpToQuestion(section.items[0]?.question.id ?? '')} className="text-xs font-semibold text-[#cd1627]">Chi tiết ›</button></div>)}</div></div>
                 <div className="h-12 w-px bg-[var(--line)]" />
                 <div className="space-y-1 text-xs text-gray-600 font-mono">
                   <div>
@@ -421,7 +421,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
           )}
 
           <section className="grid gap-6 lg:grid-cols-12">
-            <div className="rounded-2xl border border-gray-200 bg-white p-4 transition-all duration-150 hover:border-gray-300 hover:shadow-sm sm:p-5 lg:col-span-7">
+            <div className="rounded-2xl border border-gray-200 bg-white p-5 lg:col-span-7">
               <h2 className="font-bold text-gray-900">Kết quả từng phần</h2>
               <div className="mt-4 space-y-4">
                 {sectionAnalytics.map((section) => {
@@ -435,7 +435,7 @@ export const ResultView: React.FC<ResultViewProps> = ({
                 })}
               </div>
             </div>
-            <div className="rounded-2xl border border-gray-200 bg-white p-4 transition-all duration-150 hover:border-gray-300 hover:shadow-sm sm:p-5 lg:col-span-5">
+            <div className="rounded-2xl border border-gray-200 bg-white p-5 lg:col-span-5">
               <h2 className="font-bold text-gray-900">Nhận xét bài làm</h2>
               <ul className="mt-3 list-disc space-y-2 pl-5 text-sm text-[#5e4249]">
                 {sectionAnalytics.length > 0 && <li><strong>Điểm mạnh:</strong> {[...sectionAnalytics].sort((a, b) => b.correct / b.items.length - a.correct / a.items.length)[0].title}.</li>}
@@ -451,12 +451,12 @@ export const ResultView: React.FC<ResultViewProps> = ({
             </div>
           </section>
 
-          <section className="rounded-2xl border border-gray-200 bg-white p-4 transition-all duration-150 hover:border-gray-300 hover:shadow-sm sm:p-5">
+          <section className="rounded-2xl border border-gray-200 bg-white p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-3"><div className="flex flex-wrap gap-2 text-xs"><span className="rounded-full bg-emerald-50 px-2.5 py-1 text-emerald-700">Đúng</span><span className="rounded-full bg-rose-50 px-2.5 py-1 text-[#cd1627]">Sai</span><span className="rounded-full bg-gray-100 px-2.5 py-1 text-gray-600">Bỏ trống</span></div></div>
-            {sectionAnalytics.map((section) => <div key={section.title} className="mt-3"><h3 className="mb-2 text-sm font-semibold">{section.title}</h3><div className="grid grid-cols-10 gap-1.5 sm:grid-cols-20">{section.items.map(({ question, number, status }) => <button key={question.id} type="button" aria-label={`Câu ${number}: ${status === 'correct' ? 'Đúng' : status === 'incorrect' ? 'Sai' : 'Bỏ trống'}`} onClick={() => jumpToQuestion(question.id)} className={`h-8 w-8 rounded-md border text-xs font-bold transition-all duration-150 hover:shadow-sm ${status === 'correct' ? 'border-emerald-300 bg-emerald-50 text-emerald-700' : status === 'incorrect' ? 'border-rose-300 bg-rose-50 text-[#cd1627]' : 'border-gray-300 bg-gray-100 text-gray-600'} hover:ring-1 hover:ring-[#cd1627]/30`}>{number}</button>)}</div></div>)}
+            {sectionAnalytics.map((section) => <div key={section.title} className="mt-4"><h3 className="mb-2 text-sm font-semibold">{section.title}</h3><div className="flex flex-wrap gap-2">{section.items.map(({ question, number, status }) => <button key={question.id} type="button" aria-label={`Câu ${number}: ${status === 'correct' ? 'Đúng' : status === 'incorrect' ? 'Sai' : 'Bỏ trống'}`} onClick={() => jumpToQuestion(question.id)} className={`h-9 w-9 rounded-lg border text-sm font-bold ${status === 'correct' ? 'border-emerald-300 bg-emerald-50 text-emerald-700' : status === 'incorrect' ? 'border-rose-300 bg-rose-50 text-[#cd1627]' : 'border-gray-300 bg-gray-100 text-gray-600'} hover:ring-2 hover:ring-[#cd1627]/30`}>{number}</button>)}</div></div>)}
           </section>
 
-          <section className="rounded-2xl border border-gray-200 bg-white p-4 transition-all duration-150 hover:border-gray-300 hover:shadow-sm sm:p-5">
+          <section className="rounded-2xl border border-gray-200 bg-white p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-3"><h2 className="text-lg font-bold text-[#2a161b]">Kết quả theo chương / kĩ năng</h2><div className="flex gap-2"><select value={analyticsSection} onChange={(event) => setAnalyticsSection(event.target.value)} className="rounded-lg border border-[#ead4d8] bg-white px-3 py-2 text-sm"><option value="all">Mọi phần thi</option>{sectionAnalytics.map((section) => <option key={section.title} value={section.title}>{section.title}</option>)}</select>{exam.exam_type === 'TSA' && <select value={scienceGrouping} onChange={(event) => setScienceGrouping(event.target.value as 'skill' | 'domain')} className="rounded-lg border border-[#ead4d8] bg-white px-3 py-2 text-sm"><option value="skill">Theo kĩ năng</option><option value="domain">Theo lĩnh vực: Lý / Hóa / Sinh</option></select>}</div></div>
             {(() => {
               const selected = analytics.filter(({ question }) => analyticsSection === 'all' || question.section === analyticsSection);

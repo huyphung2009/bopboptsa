@@ -489,16 +489,16 @@ export function App() {
       if (page === 'notebook') setWrongBookOpen(true);
       if (page === 'leaderboard') { setView('home'); }
     };
-    return <WorkspaceShell key={workspacePage} page={workspacePage} title={pageTitle} userName={getDisplayNameFromUser(user) || 'Thí sinh'} avatarUrl={user.user_metadata?.avatar_url as string | undefined} xp={profile?.xp} isAdmin={isAdmin || isSuperAdmin} onHome={() => setView('home')} onNavigate={move} onSignOut={handleSignOut}>
+    return <WorkspaceShell page={workspacePage} title={pageTitle} userName={getDisplayNameFromUser(user) || 'Thí sinh'} avatarUrl={user.user_metadata?.avatar_url as string | undefined} xp={profile?.xp} isAdmin={isAdmin || isSuperAdmin} onHome={() => setView('home')} onNavigate={move} onSignOut={handleSignOut}>
        {workspacePage === 'dashboard' ? <StudentDashboard userId={user.id} exams={exams} onBack={() => setWorkspacePage('practice')} /> : workspacePage === 'history' ? <ExamHistory userId={user.id} exams={exams} onBack={() => setWorkspacePage('practice')} onOpenAttempt={openSavedAttempt} /> : workspacePage === 'leaderboard' ? <div className="mx-auto max-w-6xl p-6"><h1 className="mb-5 text-2xl font-bold">Bảng xếp hạng</h1><LeaderboardModal isOpen exams={exams} currentUserId={user.id} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} /></div> : workspacePage === 'notebook' ? <div className="mx-auto max-w-6xl p-6"><h1 className="mb-5 rounded-2xl bg-gradient-to-r from-[#b91423] via-[#cd1627] to-[#d92638] p-6 text-2xl font-bold text-white">Sổ tay câu sai</h1><WrongNotebookModal isOpen userId={user.id} exams={exams} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} onStartMistakePractice={startCustomPracticeExam} /></div> : <HomePage exams={exams} loading={loadingExams} fromFallback={fromFallback} user={user} profile={profile} isAdmin={isAdmin} isSuperAdmin={isSuperAdmin} onStartExam={handleStartExam} onStartWeakPointPractice={startCustomPracticeExam} onRefresh={loadExams} onOpenAdmin={() => setView('admin')} onOpenBounty={() => setView('bounty')} onOpenStudentDashboard={() => setWorkspacePage('dashboard')} onOpenExamHistory={() => setWorkspacePage('history')} onEnterWorkspace={() => setWorkspacePage('practice')} onOpenWrongBook={() => setWorkspacePage('notebook')} onSignOut={handleSignOut} onSaveTargetGoal={handleSaveTargetGoal} leaderboardRefreshKey={leaderboardRefreshKey} />}
     </WorkspaceShell>;
   }
 
   if ((view === 'dashboard' || view === 'history') && user) {
     const onBack = () => setView('home');
-    return <div key={view} className="animate-view-enter">{view === 'dashboard'
+    return view === 'dashboard'
       ? <StudentDashboard userId={user.id} exams={exams} onBack={onBack} />
-      : <ExamHistory userId={user.id} exams={exams} onBack={onBack} onOpenAttempt={openSavedAttempt} />}</div>;
+      : <ExamHistory userId={user.id} exams={exams} onBack={onBack} onOpenAttempt={openSavedAttempt} />;
   }
 
   if (view === 'exam' && activeExam) {
@@ -580,7 +580,7 @@ export function App() {
 
   return (
     <>
-      <IrtVisibilityContext.Provider value={{ hidden: irtHidden, isSuperAdmin }}><div key={view} className="animate-view-enter"><HomePage
+      <IrtVisibilityContext.Provider value={{ hidden: irtHidden, isSuperAdmin }}><HomePage
         exams={exams}
         loading={loadingExams}
         fromFallback={fromFallback}
@@ -600,7 +600,7 @@ export function App() {
         onSignOut={handleSignOut}
         onSaveTargetGoal={handleSaveTargetGoal}
         leaderboardRefreshKey={leaderboardRefreshKey}
-      /></div></IrtVisibilityContext.Provider>
+      /></IrtVisibilityContext.Provider>
       <AuthModal
         isOpen={globalAuthOpen}
         onClose={() => {
