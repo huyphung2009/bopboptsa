@@ -113,6 +113,7 @@ export const HomePage: React.FC<HomePageProps> = ({
   const [compareModalOpen, setCompareModalOpen] = useState(false);
   const [supportModalOpen, setSupportModalOpen] = useState(false);
   const [entryOpen, setEntryOpen] = useState(false);
+  const [entryModalOpen, setEntryModalOpen] = useState(false);
   const [modeExam, setModeExam] = useState<Exam | null>(null);
   const [accountOpen, setAccountOpen] = useState(false);
   const [showcaseIndex, setShowcaseIndex] = useState(0);
@@ -142,11 +143,11 @@ export const HomePage: React.FC<HomePageProps> = ({
   }, [presentation, showcasePaused]);
 
   useEffect(() => {
-    if (!entryOpen && !accountOpen) return;
-    const close = (event: KeyboardEvent) => { if (event.key === 'Escape') { setEntryOpen(false); setAccountOpen(false); } };
+    if (!entryOpen && !accountOpen && !entryModalOpen) return;
+    const close = (event: KeyboardEvent) => { if (event.key === 'Escape') { setEntryOpen(false); setAccountOpen(false); setEntryModalOpen(false); } };
     window.addEventListener('keydown', close);
     return () => window.removeEventListener('keydown', close);
-  }, [entryOpen, accountOpen]);
+  }, [entryOpen, accountOpen, entryModalOpen]);
 
   const [lobbyModalState, setLobbyModalState] = useState<{
     open: boolean;
@@ -224,7 +225,7 @@ export const HomePage: React.FC<HomePageProps> = ({
     }
   };
 
-  const enterTrack = (id: ExamTrackId) => { onTrackChange(id); setEntryOpen(false); setAccountOpen(false); onEnterWorkspace?.(); };
+  const enterTrack = (id: ExamTrackId) => { onTrackChange(id); setEntryOpen(false); setEntryModalOpen(false); setAccountOpen(false); onEnterWorkspace?.(); };
   const startCardExam = (exam: Exam) => {
     if (exam.access_code?.trim()) setLobbyModalState({ open: true, lockedExam: exam });
     else setModeExam(exam);
@@ -304,7 +305,7 @@ export const HomePage: React.FC<HomePageProps> = ({
 
           {/* Right Controls */}
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            {onEnterWorkspace && <div className="relative z-50"><button type="button" onClick={() => setEntryOpen((open) => !open)} className="inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-semibold text-gray-800 hover:bg-gray-50">Không gian học tập ⌄</button>{entryOpen && <><button aria-label="Đóng lựa chọn kỳ thi" className="fixed inset-0 z-40 cursor-default" onClick={() => setEntryOpen(false)}/><div className="animate-modal-enter absolute right-0 top-full z-50 mt-2 w-80 rounded-2xl border border-gray-200 bg-white p-2 shadow-xl">{(Object.keys(EXAM_TRACKS) as ExamTrackId[]).map((id) => <button key={id} onClick={() => enterTrack(id)} className="relative z-10 flex w-full items-center gap-3 rounded-xl p-3 text-left hover:bg-gray-50"><span className="rounded-lg px-2 py-1 text-xs font-bold text-white" style={{ backgroundColor: EXAM_TRACKS[id].primary }}>{id}</span><span className="text-sm text-gray-700">{EXAM_TRACKS[id].label}</span></button>)}</div></>}</div>}
+            {onEnterWorkspace && <div className="relative z-50"><button type="button" onClick={() => { setEntryModalOpen(false); setEntryOpen((open) => !open); }} className="inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-semibold text-gray-800 hover:bg-gray-50">Không gian học tập ⌄</button>{entryOpen && <><button aria-label="Đóng lựa chọn kỳ thi" className="fixed inset-0 z-40 cursor-default" onClick={() => setEntryOpen(false)}/><div className="animate-modal-enter absolute right-0 top-full z-50 mt-2 w-80 rounded-2xl border border-gray-200 bg-white p-2 shadow-xl">{(Object.keys(EXAM_TRACKS) as ExamTrackId[]).map((id) => <button key={id} onClick={() => enterTrack(id)} className="relative z-10 flex w-full items-center gap-3 rounded-xl p-3 text-left hover:bg-gray-50"><span className="rounded-lg px-2 py-1 text-xs font-bold text-white" style={{ backgroundColor: EXAM_TRACKS[id].primary }}>{id}</span><span className="text-sm text-gray-700">{EXAM_TRACKS[id].label}</span></button>)}</div></>}</div>}
             {user ? (
               <div className="flex items-center gap-2 rounded-full border border-[var(--line)] bg-[#fff6f7]/90 pl-1.5 pr-2 py-1 shadow-xs">
                 <div className="relative z-50"><button
@@ -473,13 +474,13 @@ export const HomePage: React.FC<HomePageProps> = ({
             <div className="mb-5 flex flex-wrap gap-2">{['Đánh giá Tư duy TSA','Tư duy Toán học','Tư duy Đọc hiểu','Tư duy Khoa học'].map((label, index) => <span key={label} className="inline-flex items-center gap-2 rounded-full border border-slate-200/80 bg-white px-3 py-1 text-xs text-slate-600"><i className={`h-1.5 w-1.5 rounded-full ${index === 0 ? 'bg-[#cd1627]' : 'bg-slate-400'}`}/>{label}</span>)}</div>
             <h1 className="text-4xl font-extrabold uppercase tracking-tight text-gray-900 lg:text-5xl">LUYỆN THI<br/><span className="text-[#cd1627]">TOÀN DIỆN</span></h1>
             <p className="mt-5 max-w-xl text-base leading-7 text-gray-600">Luyện đề theo cấu trúc bài thi, theo dõi tiến bộ và biết chính xác kỹ năng cần cải thiện.</p>
-            <div className="mt-6 flex flex-wrap gap-3"><button type="button" onClick={() => setEntryOpen(true)} className="relative z-10 rounded-xl bg-[#cd1627] px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#b51221]">Vào phòng luyện</button><button type="button" onClick={() => setEntryOpen(true)} className="relative z-10 rounded-xl border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50">Đề thi thử</button></div>
+            <div className="mt-6 flex flex-wrap gap-3"><button type="button" onClick={() => { setEntryOpen(false); setEntryModalOpen(true); }} className="relative z-10 rounded-xl bg-[#cd1627] px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#b51221]">Vào phòng luyện</button><button type="button" onClick={() => { setEntryOpen(false); setEntryModalOpen(true); }} className="relative z-10 rounded-xl border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50">Đề thi thử</button></div>
           </div>
           <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm sm:p-6" onMouseEnter={() => setShowcasePaused(true)} onMouseLeave={() => setShowcasePaused(false)}><div className="mb-4 flex items-start justify-between"><div><p className="text-sm font-semibold text-[#cd1627]">ParabolVN · TSA</p><h2 className="mt-1 text-xl font-bold text-slate-900">Một lộ trình rõ ràng</h2></div><span className="rounded-lg bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">4 kỳ thi</span></div><div key={showcaseIndex} className="animate-view-enter min-h-36 rounded-xl border border-slate-200/80 bg-slate-50 p-4"><span className="text-xs font-bold text-slate-500">TÍNH NĂNG {showcaseIndex + 1}</span><h3 className="mt-3 text-lg font-bold text-slate-900">{showcase[showcaseIndex][0]}</h3><p className="mt-2 text-sm leading-6 text-slate-600">{showcase[showcaseIndex][1]}</p></div><div className="mt-4 flex justify-center gap-2">{showcase.map((_, index) => <button key={index} aria-label={`Xem tính năng ${index + 1}`} onClick={() => setShowcaseIndex(index)} className={`h-1.5 rounded-full transition-all duration-300 ${index === showcaseIndex ? 'w-6 bg-[#cd1627]' : 'w-1.5 bg-slate-300'}`}/>)}</div></div>
         </div>
       </section>}
 
-      {presentation === 'landing' && entryOpen && <div className="animate-backdrop-enter fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4" onMouseDown={(event) => { if (event.target === event.currentTarget) setEntryOpen(false); }}><div className="animate-modal-enter relative z-10 w-full max-w-md rounded-2xl border border-gray-200 bg-white p-5 shadow-xl"><h2 className="text-lg font-bold">Chọn kỳ thi</h2><p className="mt-1 text-sm text-gray-500">Vào phòng luyện tập phù hợp với bạn.</p><div className="mt-4 space-y-2">{(Object.keys(EXAM_TRACKS) as ExamTrackId[]).map((id) => <button key={id} onClick={() => enterTrack(id)} className="relative z-10 flex w-full items-center gap-3 rounded-xl border border-gray-200 p-3 text-left transition-all duration-150 hover:bg-gray-50"><span className="rounded-lg px-2.5 py-1 text-xs font-bold text-white" style={{ backgroundColor: EXAM_TRACKS[id].primary }}>{id}</span><span className="min-w-0 flex-1"><strong className="block text-sm text-gray-800">{EXAM_TRACKS[id].description}</strong><small className="text-xs text-gray-500">{EXAM_TRACKS[id].label}</small></span><span className="text-gray-400">→</span></button>)}</div></div></div>}
+      {presentation === 'landing' && entryModalOpen && <div className="animate-backdrop-enter fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4" onMouseDown={(event) => { if (event.target === event.currentTarget) setEntryModalOpen(false); }}><div className="animate-modal-enter relative z-10 w-full max-w-md rounded-2xl border border-gray-200 bg-white p-5 shadow-xl"><h2 className="text-lg font-bold">Chọn kỳ thi</h2><p className="mt-1 text-sm text-gray-500">Vào phòng luyện tập phù hợp với bạn.</p><div className="mt-4 space-y-2">{(Object.keys(EXAM_TRACKS) as ExamTrackId[]).map((id) => <button key={id} onClick={() => enterTrack(id)} className="relative z-10 flex w-full items-center gap-3 rounded-xl border border-gray-200 p-3 text-left transition-all duration-150 hover:bg-gray-50"><span className="rounded-lg px-2.5 py-1 text-xs font-bold text-white" style={{ backgroundColor: EXAM_TRACKS[id].primary }}>{id}</span><span className="min-w-0 flex-1"><strong className="block text-sm text-gray-800">{EXAM_TRACKS[id].description}</strong><small className="text-xs text-gray-500">{EXAM_TRACKS[id].label}</small></span><span className="text-gray-400">→</span></button>)}</div></div></div>}
 
       {/* ============================================================
           TARGET GOAL MILESTONE & EXAM LIBRARY
