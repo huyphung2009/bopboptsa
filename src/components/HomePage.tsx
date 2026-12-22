@@ -45,6 +45,7 @@ import { RankBadge, XpProgressBar } from './RankBadge';
 import { RanksModal } from './RanksModal';
 import { SupportModal } from './SupportModal';
 import { TargetGoalModal } from './TargetGoalModal';
+import { TargetGoalWidget } from './TargetGoalWidget';
 import { EXAM_TRACKS, type ExamTrackId } from '../constants/examTracks';
 
 interface HomePageProps {
@@ -466,16 +467,16 @@ export const HomePage: React.FC<HomePageProps> = ({
       {/* ============================================================
           HERO — WHITE-ROSE CLOUD ATMOSPHERE + PARTICLES + PILLS
          ============================================================ */}
-      {presentation === 'landing' && <section id="top" className="relative min-h-[82vh] overflow-hidden bg-white px-4 pb-12 pt-16 sm:px-8 sm:pt-20">
+      {presentation === 'landing' && <section id="top" className="relative min-h-[82vh] overflow-hidden bg-white px-4 pb-14 pt-20 sm:px-8 sm:pt-24">
         <div className="pointer-events-none absolute inset-0 opacity-60" style={{ backgroundImage: 'radial-gradient(#d1d5db 1px, transparent 1px)', backgroundSize: '22px 22px', maskImage: 'linear-gradient(90deg, black, transparent 75%)' }} />
         <div className="relative mx-auto grid min-h-[70vh] max-w-6xl items-center gap-12 lg:grid-cols-2">
           <div>
-            <div className="mb-5 flex flex-wrap gap-2">{['Đánh giá Tư duy TSA','Tư duy Toán học','Tư duy Đọc hiểu','Tư duy Khoa học'].map((label, index) => <span key={label} className="inline-flex items-center gap-2 rounded-full border border-slate-200/80 bg-white px-3 py-1 text-xs text-slate-600"><i className={`h-1.5 w-1.5 rounded-full ${index === 0 ? 'bg-[#cd1627]' : 'bg-slate-400'}`}/>{label}</span>)}</div>
+            <div className="mb-7 flex flex-wrap gap-2">{['Đánh giá Tư duy TSA','Tư duy Toán học','Tư duy Đọc hiểu','Tư duy Khoa học','Thuật toán IRT','Ngân hàng 20.000+ câu'].map((label, index) => <span key={label} className="inline-flex items-center gap-2 rounded-full border border-gray-100 bg-white px-3 py-1 text-xs text-gray-600 shadow-sm"><i className={`h-1.5 w-1.5 rounded-full ${index === 0 ? 'bg-[#cd1627]' : 'bg-gray-400'}`}/>{label}</span>)}</div>
             <h1 className="text-4xl font-extrabold uppercase tracking-tight text-gray-900 lg:text-5xl">LUYỆN THI<br/><span className="text-[#cd1627]">TOÀN DIỆN</span></h1>
             <p className="mt-5 max-w-xl text-base leading-7 text-gray-600">Luyện đề theo cấu trúc bài thi, theo dõi tiến bộ và biết chính xác kỹ năng cần cải thiện.</p>
-            <div className="mt-6 flex flex-wrap gap-3"><button type="button" onClick={() => setEntryOpen(true)} className="relative z-10 rounded-xl bg-[#cd1627] px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#b51221]">Vào phòng luyện</button><button type="button" onClick={() => setEntryOpen(true)} className="relative z-10 rounded-xl border border-slate-200/80 bg-white px-5 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50">Đề thi thử</button></div>
+            <div className="mt-8 flex flex-wrap gap-3"><button type="button" onClick={() => setEntryOpen(true)} className="relative z-10 rounded-xl bg-[#cd1627] px-6 py-3 font-semibold text-white shadow-sm hover:bg-[#b51221]">Vào phòng luyện →</button><button type="button" onClick={() => setEntryOpen(true)} className="relative z-10 rounded-xl border border-gray-200 bg-white px-6 py-3 font-semibold text-gray-800 hover:bg-gray-50">Đề thi thử</button></div>
           </div>
-          <div className="rounded-2xl border border-slate-200/80 bg-white p-5 shadow-sm sm:p-6" onMouseEnter={() => setShowcasePaused(true)} onMouseLeave={() => setShowcasePaused(false)}><div className="mb-4 flex items-start justify-between"><div><p className="text-sm font-semibold text-[#cd1627]">ParabolVN · TSA</p><h2 className="mt-1 text-xl font-bold text-slate-900">Một lộ trình rõ ràng</h2></div><span className="rounded-lg bg-slate-100 px-3 py-1 text-xs font-semibold text-slate-700">4 kỳ thi</span></div><div key={showcaseIndex} className="animate-view-enter min-h-36 rounded-xl border border-slate-200/80 bg-slate-50 p-4"><span className="text-xs font-bold text-slate-500">TÍNH NĂNG {showcaseIndex + 1}</span><h3 className="mt-3 text-lg font-bold text-slate-900">{showcase[showcaseIndex][0]}</h3><p className="mt-2 text-sm leading-6 text-slate-600">{showcase[showcaseIndex][1]}</p></div><div className="mt-4 flex justify-center gap-2">{showcase.map((_, index) => <button key={index} aria-label={`Xem tính năng ${index + 1}`} onClick={() => setShowcaseIndex(index)} className={`h-1.5 rounded-full transition-all duration-300 ${index === showcaseIndex ? 'w-6 bg-[#cd1627]' : 'w-1.5 bg-slate-300'}`}/>)}</div></div>
+          <div className="rounded-2xl border border-gray-100 bg-white p-6 shadow-xl" onMouseEnter={() => setShowcasePaused(true)} onMouseLeave={() => setShowcasePaused(false)}><div className="mb-5 flex items-start justify-between"><div><p className="text-sm font-semibold text-[#cd1627]">ParabolVN · TSA</p><h2 className="mt-1 text-2xl font-bold text-gray-900">Một lộ trình rõ ràng</h2></div><span className="rounded-lg bg-red-50 px-3 py-1 text-xs font-semibold text-[#cd1627]">4 kỳ thi</span></div><div key={showcaseIndex} className="animate-view-enter min-h-36 rounded-xl border border-gray-100 bg-gray-50 p-5"><span className="text-xs font-bold text-[#cd1627]">TÍNH NĂNG {showcaseIndex + 1}</span><h3 className="mt-3 text-xl font-bold text-gray-900">{showcase[showcaseIndex][0]}</h3><p className="mt-2 text-sm leading-6 text-gray-600">{showcase[showcaseIndex][1]}</p></div><div className="mt-5 flex justify-center gap-2">{showcase.map((_, index) => <button key={index} aria-label={`Xem tính năng ${index + 1}`} onClick={() => setShowcaseIndex(index)} className={`h-1.5 rounded-full transition-all duration-300 ${index === showcaseIndex ? 'w-6 bg-[#cd1627]' : 'w-1.5 bg-gray-200'}`}/>)}</div></div>
         </div>
       </section>}
 
@@ -485,10 +486,54 @@ export const HomePage: React.FC<HomePageProps> = ({
           TARGET GOAL MILESTONE & EXAM LIBRARY
          ============================================================ */}
       <main className={presentation === 'landing' ? 'hidden' : 'flex-1'}>
+        {/* Top Supporters Marquee Ticker (directly below Hero) */}
+        {presentation === 'landing' && marqueeSupporters.length > 0 && (
+          <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6 mb-8">
+            <button
+              type="button"
+              onClick={() => setSupportModalOpen(true)}
+              className="w-full overflow-hidden rounded-full border border-[#dc263e]/20 bg-gradient-to-r from-[#fff5f7] via-white to-[#fff5f7] py-2 px-4 shadow-2xs hover:border-crimson/40 transition-colors cursor-pointer text-left"
+              title="Bấm để xem Bảng Vàng Tiếp Sức & ủng hộ Parabol"
+            >
+              <div className="animate-parabol-marquee gap-8 text-xs text-[#5e4249]">
+                {[...marqueeSupporters, ...marqueeSupporters].map((sup, idx) => (
+                  <span
+                    key={`${sup.id}-top-${idx}`}
+                    className="inline-flex items-center gap-1.5 whitespace-nowrap"
+                  >
+                    <span>{sup.is_pinned ? '📌' : '🧋'}</span>
+                    <strong className="text-[#2a161b]">{sup.display_name}</strong>
+                    {sup.badge && (
+                      <span className="rounded-full bg-[#ffeff1] border border-[#dc263e]/20 px-2 py-0.5 text-[10px] font-semibold text-crimson">
+                        {sup.badge}
+                      </span>
+                    )}
+                    <span className="text-[#876870]">— &quot;{sup.message}&quot;</span>
+                  </span>
+                ))}
+              </div>
+            </button>
+          </div>
+        )}
+
+        {/* Milestone / Target Goal Block (for logged-in users) */}
+        {user && presentation === 'landing' && (
+          <div className="relative mx-auto max-w-[1200px] px-4 sm:px-6 mb-10 sm:mb-14">
+            <TargetGoalWidget
+              userId={user.id}
+              profile={profile}
+              exams={exams}
+              refreshKey={leaderboardRefreshKey}
+              onOpenModal={() => setTargetGoalOpen(true)}
+              onOpenCompare={() => setCompareModalOpen(true)}
+            />
+          </div>
+        )}
+
         {presentation === 'workspace' && <section className="relative z-10 mx-auto max-w-6xl px-4 pt-5 sm:px-6"><div className={`relative mb-4 overflow-hidden rounded-2xl bg-gradient-to-r ${EXAM_TRACKS[track].gradient} p-4 text-white sm:p-5`}><svg className="pointer-events-none absolute -right-10 -top-14 h-48 w-80 opacity-10" viewBox="0 0 400 180" fill="none" aria-hidden="true"><path d="M0 90C70 20 130 160 200 90S330 20 400 90" stroke="white" strokeWidth="14"/></svg><div className="relative z-10"><h1 className="text-xl font-bold">{EXAM_TRACKS[track].description}</h1><p className="mt-1 text-sm text-white/80">Chọn phòng hoặc đề thi để vào luyện đề.</p></div></div></section>}
-        {presentation === 'workspace' && <section style={{ '--track-primary': EXAM_TRACKS[track].primary, '--track-hover': EXAM_TRACKS[track].hover, '--track-soft': EXAM_TRACKS[track].soft } as React.CSSProperties} id="exam-library" className="relative z-10 mx-auto max-w-6xl px-4 pb-16 pt-0 sm:px-6 sm:pb-20 scroll-mt-24">
+        {presentation === 'workspace' && <section id="exam-library" className="relative z-10 mx-auto max-w-6xl px-4 pb-20 pt-0 sm:px-6 sm:pb-28 scroll-mt-24">
           {/* Prominent Exam Type Switcher Tabs */}
-          <div className="mb-4 flex flex-wrap items-center gap-1.5">
+          <div className="mb-5 flex flex-wrap items-center gap-2">
             {MAIN_EXAM_TABS.map((tab) => {
               const active = selectedExamType === tab.value;
               return (
@@ -502,7 +547,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   className={`relative z-10 rounded-full px-4 py-2 text-xs sm:text-[13px] font-semibold border transition-all duration-150 cursor-pointer ${
                     active
                       ? 'text-white shadow-sm'
-                      : 'bg-white text-slate-600 border-slate-200/80 hover:border-slate-300 hover:text-slate-900'
+                      : 'bg-white/90 dark:bg-[#1d0f15] text-[#5e4249] dark:text-[#ebc9cf] border-[var(--line)] hover:border-crimson/40 hover:text-crimson'
                   }`}
                   style={active ? { backgroundColor: EXAM_TRACKS[track].primary, borderColor: EXAM_TRACKS[track].primary } : undefined}
                 >
@@ -576,7 +621,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           </div>
 
           {/* Compact Search & Quick Filters inside Exam Library */}
-          <div className="relative z-10 mt-3 flex flex-col gap-2 rounded-xl border border-slate-200/80 bg-white px-3 py-2 md:flex-row md:items-center">
+          <div className="prompt-box mt-4 rounded-2xl sm:rounded-full px-3.5 py-2 flex flex-col md:flex-row md:items-center gap-2.5">
             <div className="flex items-center gap-2 flex-1 min-w-0 px-1">
               <Search className="w-4 h-4 text-[#876870] dark:text-[#b88c95] shrink-0" />
               <input
