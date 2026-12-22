@@ -209,6 +209,9 @@ export function App() {
       return;
     }
     const allowedTestMode = Boolean(testMode && (isAdmin || isSuperAdmin));
+    setGlobalAuthOpen(false);
+    setGlobalAuthNotice(null);
+    setOmikujiOpen(false);
     setActiveExam(exam);
     setActiveSectionId(targetSectionId);
     setExamMode(mode);
@@ -478,12 +481,13 @@ export function App() {
 
   if (view === 'workspace' && user) {
     const pageTitle = ({ dashboard: 'Tổng quan', practice: 'Phòng luyện TSA', history: 'Lịch sử thi', notebook: 'Sổ tay câu sai', leaderboard: 'Bảng xếp hạng', admin: 'Quản trị' } as Record<WorkspacePage, string>)[workspacePage];
-    const move = (page: WorkspacePage) => {
+  const move = (page: WorkspacePage) => {
       setWorkspacePage(page);
+      if (page === 'dashboard') setView('workspace');
       if (page === 'admin') setView('admin');
       if (page === 'leaderboard') setWorkspaceReturnPage('leaderboard');
-    };
-    return <WorkspaceShell key={`${workspacePage}-${activeTrack}`} page={workspacePage} title={pageTitle} userName={getDisplayNameFromUser(user) || 'Thí sinh'} avatarUrl={user.user_metadata?.avatar_url as string | undefined} xp={profile?.xp} track={activeTrack} onTrackChange={(track) => setActiveTrack(track)} isAdmin={isAdmin || isSuperAdmin} onHome={() => setView('home')} onNavigate={move} onSignOut={handleSignOut}>
+  };
+    return <WorkspaceShell key={`${workspacePage}-${activeTrack}`} page={workspacePage} title={pageTitle} userName={getDisplayNameFromUser(user) || 'Thí sinh'} avatarUrl={user.user_metadata?.avatar_url as string | undefined} xp={profile?.xp} track={activeTrack} onTrackChange={(track) => setActiveTrack(track)} isAdmin={isAdmin || isSuperAdmin} onHome={() => { setView('home'); }} onNavigate={move} onSignOut={handleSignOut}>
        {workspacePage === 'dashboard' ? <StudentDashboard userId={user.id} exams={exams} track={activeTrack} onBack={() => setWorkspacePage('practice')} /> : workspacePage === 'history' ? <ExamHistory userId={user.id} exams={exams} onBack={() => setWorkspacePage('practice')} onOpenAttempt={openSavedAttempt} /> : workspacePage === 'leaderboard' ? <div className="mx-auto max-w-6xl p-4 lg:p-5"><LeaderboardModal isOpen exams={exams} currentUserId={user.id} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} /></div> : workspacePage === 'notebook' ? <div className="mx-auto max-w-6xl p-4 lg:p-5"><WrongNotebookModal isOpen inline userId={user.id} exams={exams} refreshKey={leaderboardRefreshKey} onClose={() => setWorkspacePage('practice')} onStartMistakePractice={startCustomPracticeExam} /></div> : <HomePage presentation="workspace" track={activeTrack} onTrackChange={setActiveTrack} exams={exams} loading={loadingExams} fromFallback={fromFallback} user={user} profile={profile} isAdmin={isAdmin} isSuperAdmin={isSuperAdmin} onStartExam={handleStartExam} onStartWeakPointPractice={startCustomPracticeExam} onRefresh={loadExams} onOpenAdmin={() => setView('admin')} onOpenBounty={() => setView('bounty')} onOpenStudentDashboard={() => setWorkspacePage('dashboard')} onOpenExamHistory={() => setWorkspacePage('history')} onEnterWorkspace={() => setWorkspacePage('practice')} onOpenWrongBook={() => setWorkspacePage('notebook')} onSignOut={handleSignOut} onSaveTargetGoal={handleSaveTargetGoal} leaderboardRefreshKey={leaderboardRefreshKey} />}
     </WorkspaceShell>;
   }
@@ -499,7 +503,14 @@ export function App() {
         mode={examMode}
         isTestMode={isTestMode}
         onSubmit={handleSubmitExam}
-        onExit={() => setView('home')}
+        onExit={() => {
+          setGlobalAuthOpen(false);
+          setGlobalAuthNotice(null);
+          setOmikujiOpen(false);
+          setUnlockedToasts([]);
+          setWorkspacePage('practice');
+          setView(user ? 'workspace' : 'home');
+        }}
       />
     );
   }
@@ -519,7 +530,7 @@ export function App() {
           xpAward={xpAward}
           isTestMode={isTestMode}
           leaderboardRefreshKey={leaderboardRefreshKey}
-          onBackHome={() => setView('home')}
+           onBackHome={() => { setView(user ? 'workspace' : 'home'); setWorkspacePage(workspaceReturnPage); }}
           onRetry={() => { setReviewAttempt(null); handleStartExam(activeExam, activeSectionId, examMode, isTestMode); }}
           onStartWeakPointPractice={startCustomPracticeExam}
            onOpenWrongBook={() => { if (user) { setWorkspacePage('notebook'); setView('workspace'); } else { setGlobalAuthOpen(true); } }}
@@ -567,8 +578,8 @@ export function App() {
         onStartExam={handleStartExam}
         onStartWeakPointPractice={startCustomPracticeExam}
         onRefresh={loadExams}
-        onOpenAdmin={() => setView('admin')}
-        onOpenBounty={() => setView('bounty')}
+        onOpenAdmin={() => { setWorkspacePage('admin'); setView('workspace'); }}
+        onOpenBounty={() => { setWorkspaceReturnPage('practice'); setView('bounty'); }}
         onOpenStudentDashboard={() => { if (user) { setWorkspacePage('dashboard'); setView('workspace'); } else setGlobalAuthOpen(true); }}
         onOpenExamHistory={() => { if (user) { setWorkspacePage('history'); setView('workspace'); } else setGlobalAuthOpen(true); }}
         onEnterWorkspace={() => { if (user) { setWorkspacePage('practice'); setView('workspace'); } else { setGlobalAuthOpen(true); } }}
