@@ -21,12 +21,14 @@ import {
   type MistakeCategory,
 } from '../utils/weakPointGenerator';
 import { MathText } from './MathText';
+import { EXAM_TRACKS } from '../constants/examTracks';
 
 interface WrongNotebookModalProps {
   isOpen: boolean;
   inline?: boolean;
   userId?: string;
   exams: Exam[];
+  track?: 'TSA' | 'HSA' | 'V-ACT' | 'THPT';
   refreshKey?: number;
   onClose: () => void;
   onRequireAuth?: () => void;
@@ -118,6 +120,7 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
   inline = false,
   userId,
   exams,
+  track = 'TSA',
   refreshKey = 0,
   onClose,
   onRequireAuth,
@@ -365,7 +368,7 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
           </button>
         </div>
 
-        <div className="mx-4 mt-3 flex items-center justify-between rounded-xl bg-[#cd1627] px-4 py-3 text-white">
+        <div style={{ '--track-primary': EXAM_TRACKS[track].primary } as React.CSSProperties} className="mx-4 mt-3 flex items-center justify-between rounded-xl bg-[var(--track-primary)] px-4 py-3 text-white">
           <div><strong className="text-sm">Ôn hôm nay: {Math.min(10, wrongItems.length)} câu</strong><p className="text-xs text-white/80">Ưu tiên câu bạn thường sai nhất</p></div>
           {onStartMistakePractice && <button type="button" onClick={() => { setPracticeItems([...categorizedItems].filter((item) => item.wrongCount > 0).sort((a, b) => b.wrongCount - a.wrongCount).slice(0, 10)); setPracticeIndex(0); setPracticeAnswers({}); }} className="rounded-lg bg-white px-4 py-2 text-sm font-semibold text-[#cd1627]">Bắt đầu</button>}
         </div>
