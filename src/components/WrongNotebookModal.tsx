@@ -322,10 +322,10 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
 
   if (inline) {
     return <div className="animate-view-enter space-y-3">
-      <section className="relative flex flex-col gap-4 overflow-hidden rounded-xl border border-slate-200/80 bg-gradient-to-r from-[var(--track-primary,#cd1627)] to-slate-700 p-4 text-white shadow-sm sm:flex-row sm:items-center sm:justify-between">
-        <div><h1 className="text-xl font-bold">Ôn hôm nay: {Math.min(10, wrongItems.length)} câu</h1>
+      <section className="relative overflow-hidden rounded-xl border border-slate-200/80 bg-gradient-to-r from-[var(--track-primary,#cd1627)] to-slate-700 p-4 text-white shadow-sm">
+        <h1 className="text-xl font-bold">Ôn hôm nay: {Math.min(10, wrongItems.length)} câu</h1>
         <p className="mt-1 text-sm text-slate-600">Ưu tiên câu bạn thường sai nhất trong lịch sử thi.</p>
-        </div><button type="button" onClick={() => { setPracticeItems([...categorizedItems].filter((item) => item.wrongCount > 0).sort((a, b) => b.wrongCount - a.wrongCount).slice(0, 10)); setPracticeIndex(0); setPracticeAnswers({}); }} className="relative z-10 shrink-0 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-[var(--track-primary,#cd1627)] shadow-sm">Bắt đầu</button>
+        <button type="button" onClick={() => { setPracticeItems([...categorizedItems].filter((item) => item.wrongCount > 0).sort((a, b) => b.wrongCount - a.wrongCount).slice(0, 10)); setPracticeIndex(0); setPracticeAnswers({}); }} className="relative z-10 mt-3 rounded-lg bg-white px-4 py-2 text-sm font-semibold text-[var(--track-primary,#cd1627)] shadow-sm">Bắt đầu</button>
       </section>
       {practiceItems.length > 0 && <section className="rounded-2xl border border-gray-200 bg-white p-4" aria-label="Luyện tập câu sai"><div className="mb-3 flex items-center justify-between"><strong className="text-sm text-[#cd1627]">Luyện câu {practiceIndex + 1}/{practiceItems.length}</strong><button type="button" onClick={() => setPracticeItems([])} className="text-xs underline">Thoát</button></div><QuestionRenderer question={practiceItems[practiceIndex].question} answer={practiceAnswers[practiceItems[practiceIndex].question.id]} onChange={(answer) => setPracticeAnswers((prev) => ({ ...prev, [practiceItems[practiceIndex].question.id]: answer }))} /><div className="mt-4 flex justify-end"><button type="button" className="btn btn-crimson btn-sm" onClick={() => practiceIndex + 1 < practiceItems.length ? setPracticeIndex((index) => index + 1) : setPracticeItems([])}>{practiceIndex + 1 < practiceItems.length ? 'Câu tiếp theo' : 'Hoàn thành'}</button></div></section>}
       <section className="rounded-xl border border-slate-200/80 bg-white shadow-sm">
@@ -384,13 +384,13 @@ export const WrongNotebookModal: React.FC<WrongNotebookModalProps> = ({
             <div className="flex gap-2"><button onClick={() => setReviewTab('todo')} className={`rounded-full px-3 py-1 text-xs font-bold ${reviewTab === 'todo' ? 'bg-[#cd1627] text-white' : 'bg-gray-100'}`}>Chưa ôn ({wrongItems.filter((x) => !reviewed[x.key]).length})</button><button onClick={() => setReviewTab('done')} className={`rounded-full px-3 py-1 text-xs font-bold ${reviewTab === 'done' ? 'bg-[#cd1627] text-white' : 'bg-gray-100'}`}>Đã ôn ({wrongItems.filter((x) => reviewed[x.key]).length})</button></div>
           <div className="flex flex-wrap items-center gap-3 text-xs"><label className="flex items-center gap-1.5 text-slate-900"><input type="checkbox" checked={includeSkipped} onChange={(event) => setIncludeSkipped(event.target.checked)} />Gồm câu bỏ trống</label><select value={topicFilter} onChange={(event) => setTopicFilter(event.target.value)} className="rounded-lg border border-slate-300 bg-white px-2 py-1.5 text-slate-900"><option value="ALL">Mọi chương</option>{[...Object.keys(MATH_TOPIC_GROUPS), ...READING_SKILLS, ...SCIENCE_SKILLS].map((topic) => (<option key={topic} value={topic}>{topic}</option>))}</select></div>
             <div className="flex flex-wrap items-center justify-between gap-3">
-              <div className="flex flex-nowrap gap-1.5 overflow-x-auto">
+              <div className="flex flex-wrap gap-1.5">
                 {MISTAKE_FILTERS.map((f) => (
                   <button
                     key={f}
                     type="button"
                     onClick={() => setSectionFilter(f)}
-                    className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1 text-xs font-semibold border transition-all cursor-pointer ${
+                    className={`rounded-full px-3 py-1 text-xs font-semibold border transition-all cursor-pointer ${
                       sectionFilter === f
                         ? 'bg-crimson text-white border-crimson'
                         : 'bg-[#fff9fa] text-[#5e4249] border-[var(--line)] hover:border-crimson/40'
