@@ -28,6 +28,7 @@ import { RankBadge } from './RankBadge';
 
 interface LeaderboardModalProps {
   isOpen: boolean;
+  inline?: boolean;
   exams: Exam[];
   initialExam?: Exam | null;
   initialTab?: 'xp' | 'exam';
@@ -130,6 +131,7 @@ const PodiumCard: React.FC<{ entry: PodiumEntry }> = ({ entry }) => {
 
 export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
   isOpen,
+  inline = false,
   exams,
   initialExam = null,
   initialTab = 'xp',
@@ -309,8 +311,8 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
     : -1;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#261118]/40 backdrop-blur-sm p-4">
-      <div className="w-full max-w-3xl rounded-[26px] bg-white/95 dark:bg-[#1b0d13]/95 backdrop-blur-2xl shadow-[0_32px_90px_-28px_rgba(38,17,24,0.45)] border border-[var(--line)] overflow-hidden flex flex-col max-h-[88vh]">
+    <div className={inline ? 'w-full' : 'fixed inset-0 z-50 flex items-center justify-center bg-[#261118]/40 backdrop-blur-sm p-4'}>
+      <div className={`w-full ${inline ? '' : 'max-w-3xl max-h-[88vh]'} rounded-[26px] bg-white/95 dark:bg-[#1b0d13]/95 backdrop-blur-2xl shadow-[0_32px_90px_-28px_rgba(38,17,24,0.45)] border border-[var(--line)] overflow-hidden flex flex-col`}>
         {/* Header */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-[var(--line)] bg-[#fff6f7]/75 dark:bg-[#241219]/65 shrink-0">
           <div className="flex items-center gap-2.5 min-w-0">
@@ -338,13 +340,13 @@ export const LeaderboardModal: React.FC<LeaderboardModalProps> = ({
             >
               <RefreshCw className={`w-4 h-4 ${isLoading ? 'animate-spin' : ''}`} />
             </button>
-            <button
+            {!inline && <button
               onClick={onClose}
               className="grid h-8 w-8 place-items-center rounded-full text-[#876870] hover:text-crimson hover:bg-[#ffeff1] dark:hover:bg-white/10 transition-colors cursor-pointer"
               aria-label="Đóng bảng xếp hạng"
             >
               <X className="w-4 h-4" />
-            </button>
+            </button>}
           </div>
         </div>
 

@@ -314,12 +314,12 @@ export const HomePage: React.FC<HomePageProps> = ({
 
           {/* Right Controls */}
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            {onEnterWorkspace && <div className="workspace-entry-menu relative z-50"><button type="button" onClick={() => { setEntryModalOpen(false); setEntryOpen((open) => !open); }} className="inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-semibold text-gray-800 hover:bg-gray-50">Không gian học tập ⌄</button>{entryOpen && <><button aria-label="Đóng lựa chọn kỳ thi" className="fixed inset-0 z-40 cursor-default" onClick={() => setEntryOpen(false)}/><div className="animate-modal-enter absolute right-0 top-full z-50 mt-2 w-80 rounded-2xl border border-gray-200 bg-white p-2 shadow-xl">{(Object.keys(EXAM_TRACKS) as ExamTrackId[]).map((id) => <button key={id} onClick={() => enterTrack(id)} className="relative z-10 flex w-full items-center gap-3 rounded-xl p-3 text-left hover:bg-gray-50"><span className="rounded-lg px-2 py-1 text-xs font-bold text-white" style={{ backgroundColor: EXAM_TRACKS[id].primary }}>{id}</span><span className="text-sm text-gray-700">{EXAM_TRACKS[id].label}</span></button>)}</div></>}</div>}
+            {onEnterWorkspace && <div className="workspace-entry-menu relative z-50"><button type="button" onClick={() => { setEntryModalOpen(false); setAccountOpen(false); setEntryOpen((open) => !open); }} className="inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-semibold text-gray-800 hover:bg-gray-50">Không gian học tập ⌄</button>{entryOpen && <><button aria-label="Đóng lựa chọn kỳ thi" className="fixed inset-0 z-40 cursor-default" onClick={() => setEntryOpen(false)}/><div className="animate-modal-enter absolute right-0 top-full z-50 mt-2 w-80 rounded-2xl border border-gray-200 bg-white p-2 shadow-xl">{(Object.keys(EXAM_TRACKS) as ExamTrackId[]).map((id) => <button key={id} onClick={() => enterTrack(id)} className="relative z-10 flex w-full items-center gap-3 rounded-xl p-3 text-left hover:bg-gray-50"><span className="rounded-lg px-2 py-1 text-xs font-bold text-white" style={{ backgroundColor: EXAM_TRACKS[id].primary }}>{id}</span><span className="text-sm text-gray-700">{EXAM_TRACKS[id].label}</span></button>)}</div></>}</div>}
             {user ? (
               <div className="flex items-center gap-2 rounded-full border border-[var(--line)] bg-[#fff6f7]/90 pl-1.5 pr-2 py-1 shadow-xs">
                 <div className="relative z-50"><button
                   type="button"
-                  onClick={() => setAccountOpen((open) => !open)}
+                  onClick={() => { setEntryOpen(false); setAccountOpen((open) => !open); }}
                   className="flex items-center gap-2 text-left hover:opacity-85 transition-opacity cursor-pointer"
                   title="Xem Hồ sơ Cấp bậc & XP"
                 >
@@ -522,29 +522,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             })}
           </div>
 
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-            <div>
-              <div className="flex items-center gap-3">
-                <span
-                  className="h-px w-8"
-                  style={{ background: 'linear-gradient(90deg, #dc263e, #f799a6)' }}
-                />
-                <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-crimson">
-                  Kho đề trực tuyến
-                </span>
-              </div>
-              <h2 className="mt-2 text-2xl font-bold leading-tight text-gray-900">
-                Phòng luyện {track}
-              </h2>
-              <p className="mt-2 text-[14.5px] text-[#876870] dark:text-[#c49ba3]">
-                Hiển thị{' '}
-                <span className="font-mono font-semibold text-crimson">
-                  {filteredExams.length}
-                </span>{' '}
-                đề thi phù hợp trên hệ thống.
-              </p>
-            </div>
-
+          <div className="mt-1 flex justify-end">
             <div className="flex items-center gap-2 shrink-0">
               {fromFallback && (
                 <span className="rounded-full border border-[var(--line)] bg-[#fff5f6] dark:bg-[#241219] px-3 py-1.5 text-xs text-[#5e4249] dark:text-[#fbbac3]">
@@ -564,7 +542,7 @@ export const HomePage: React.FC<HomePageProps> = ({
 
           {/* Frosted Dynamic Sub-filters */}
           <div
-            className="mt-7 inline-flex max-w-full flex-wrap gap-1.5 rounded-3xl sm:rounded-full border border-[var(--line)] bg-[#fff5f6]/85 dark:bg-[#1d0f15]/85 p-1.5 backdrop-blur-md"
+            className="mt-2 inline-flex max-w-full flex-wrap gap-1.5 rounded-3xl sm:rounded-full border border-[var(--line)] bg-[#fff5f6]/85 dark:bg-[#1d0f15]/85 p-1.5 backdrop-blur-md"
             role="tablist"
             aria-label="Lọc theo phân môn"
           >
@@ -676,7 +654,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                   return (
                     <article
                       key={exam.id}
-                      className="aura-border lift-card glass-card group rounded-2xl p-4 flex flex-col justify-between gap-4"
+                      className="aura-border lift-card glass-card group rounded-2xl p-3 flex flex-col justify-between gap-3"
                     >
                       <div>
                         <div className="flex items-center justify-between gap-2 mb-2">
@@ -712,7 +690,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                           </p>
                         )}
 
-                        <div className="mt-3 grid grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-slate-600">
+                        <div className="mt-2 grid grid-cols-2 gap-x-3 gap-y-1 text-xs text-slate-600">
                           <span>Thời gian <strong className="text-slate-900">{exam.duration_minutes} phút</strong></span>
                           <span>Số câu/đề <strong className="text-slate-900">{exam.questions.length}</strong></span>
                           <span>Lượt làm <strong className="text-slate-900">—</strong></span>
