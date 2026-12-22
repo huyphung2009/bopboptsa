@@ -149,15 +149,6 @@ export const HomePage: React.FC<HomePageProps> = ({
     return () => window.removeEventListener('keydown', close);
   }, [entryOpen, accountOpen, entryModalOpen]);
 
-  useEffect(() => {
-    if (presentation !== 'landing' || !entryOpen) return;
-    const closeOnOutside = (event: MouseEvent) => {
-      if (!(event.target instanceof Element) || !event.target.closest('.workspace-entry-menu')) setEntryOpen(false);
-    };
-    document.addEventListener('mousedown', closeOnOutside);
-    return () => document.removeEventListener('mousedown', closeOnOutside);
-  }, [entryOpen, presentation]);
-
   const [lobbyModalState, setLobbyModalState] = useState<{
     open: boolean;
     lockedExam?: Exam | null;
@@ -314,7 +305,7 @@ export const HomePage: React.FC<HomePageProps> = ({
 
           {/* Right Controls */}
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            {onEnterWorkspace && <div className="workspace-entry-menu relative z-50"><button type="button" onClick={() => { setEntryModalOpen(false); setEntryOpen((open) => !open); }} className="inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-semibold text-gray-800 hover:bg-gray-50">Không gian học tập ⌄</button>{entryOpen && <><button aria-label="Đóng lựa chọn kỳ thi" className="fixed inset-0 z-40 cursor-default" onClick={() => setEntryOpen(false)}/><div className="animate-modal-enter absolute right-0 top-full z-50 mt-2 w-80 rounded-2xl border border-gray-200 bg-white p-2 shadow-xl">{(Object.keys(EXAM_TRACKS) as ExamTrackId[]).map((id) => <button key={id} onClick={() => enterTrack(id)} className="relative z-10 flex w-full items-center gap-3 rounded-xl p-3 text-left hover:bg-gray-50"><span className="rounded-lg px-2 py-1 text-xs font-bold text-white" style={{ backgroundColor: EXAM_TRACKS[id].primary }}>{id}</span><span className="text-sm text-gray-700">{EXAM_TRACKS[id].label}</span></button>)}</div></>}</div>}
+            {onEnterWorkspace && <div className="relative z-50"><button type="button" onClick={() => { setEntryModalOpen(false); setEntryOpen((open) => !open); }} className="inline-flex items-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm font-semibold text-gray-800 hover:bg-gray-50">Không gian học tập ⌄</button>{entryOpen && <><button aria-label="Đóng lựa chọn kỳ thi" className="fixed inset-0 z-40 cursor-default" onClick={() => setEntryOpen(false)}/><div className="animate-modal-enter absolute right-0 top-full z-50 mt-2 w-80 rounded-2xl border border-gray-200 bg-white p-2 shadow-xl">{(Object.keys(EXAM_TRACKS) as ExamTrackId[]).map((id) => <button key={id} onClick={() => enterTrack(id)} className="relative z-10 flex w-full items-center gap-3 rounded-xl p-3 text-left hover:bg-gray-50"><span className="rounded-lg px-2 py-1 text-xs font-bold text-white" style={{ backgroundColor: EXAM_TRACKS[id].primary }}>{id}</span><span className="text-sm text-gray-700">{EXAM_TRACKS[id].label}</span></button>)}</div></>}</div>}
             {user ? (
               <div className="flex items-center gap-2 rounded-full border border-[var(--line)] bg-[#fff6f7]/90 pl-1.5 pr-2 py-1 shadow-xs">
                 <div className="relative z-50"><button
@@ -634,7 +625,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           {/* Exam Cards Grid */}
           <div className="mt-7">
             {loading ? (
-              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 {[1, 2, 3, 4].map((n) => (
                   <div
                     key={n}
@@ -667,7 +658,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </button>
               </div>
             ) : (
-              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 {filteredExams.map((exam) => {
                   const typeMeta = getExamTypeMeta(normalizeExamType(exam.exam_type));
                   const resolvedSecs = resolveExamSections(exam);
@@ -676,10 +667,10 @@ export const HomePage: React.FC<HomePageProps> = ({
                   return (
                     <article
                       key={exam.id}
-                      className="aura-border lift-card glass-card group rounded-2xl p-4 flex flex-col justify-between gap-4"
+                      className="aura-border lift-card glass-card group rounded-[24px] p-6 flex flex-col justify-between gap-5"
                     >
                       <div>
-                        <div className="flex items-center justify-between gap-2 mb-2">
+                        <div className="flex items-center justify-between gap-2 mb-3.5">
                           <div className="flex items-center gap-1.5 min-w-0">
                             <span
                               className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-semibold shrink-0 ${typeMeta.badgeClass}`}
@@ -702,7 +693,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                           </div>
                         </div>
 
-                        <h3 className="text-base font-semibold text-[#2a161b] dark:text-[#fff2f4] leading-snug line-clamp-2 group-hover:text-crimson transition-colors">
+                        <h3 className="text-[17px] font-medium text-[#2a161b] dark:text-[#fff2f4] leading-snug line-clamp-2 group-hover:text-crimson transition-colors">
                           {exam.title}
                         </h3>
 
@@ -712,12 +703,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                           </p>
                         )}
 
-                        <div className="mt-3 grid grid-cols-2 gap-x-3 gap-y-1.5 text-xs text-slate-600">
-                          <span>Thời gian <strong className="text-slate-900">{exam.duration_minutes} phút</strong></span>
-                          <span>Số câu/đề <strong className="text-slate-900">{exam.questions.length}</strong></span>
-                          <span>Lượt làm <strong className="text-slate-900">—</strong></span>
-                        </div>
-                        <div className="mt-2 flex flex-wrap items-center gap-2">
+                        <div className="mt-3.5 flex flex-wrap items-center gap-2">
                           {Boolean(exam.access_code) && (
                             <span className="inline-flex items-center gap-1 rounded-full border border-amber-300 bg-amber-50 px-2.5 py-0.5 text-[11px] font-semibold text-amber-800">
                               🔒 Ca thi có mã
@@ -743,9 +729,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                         </div>
                       </div>
 
-                      <div className="flex items-center justify-between gap-2 pt-3 border-t border-[var(--line)]">
-                        <div className="flex min-w-0 flex-1 items-center gap-2">
-                        <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-200"><div className="h-full rounded-full bg-[var(--track-primary,#cd1627)]" style={{ width: '0%' }}/></div>
+                      <div className="flex items-center gap-2.5 pt-4 border-t border-[var(--line)]">
                         <button
                           type="button"
                           onClick={() => {
@@ -753,19 +737,19 @@ export const HomePage: React.FC<HomePageProps> = ({
                             setLeaderboardInitialTab('exam');
                             setLeaderboardOpen(true);
                           }}
-                          className="btn btn-pill btn-sm shrink-0"
+                          className="btn btn-pill btn-sm"
                         >
                           <Trophy className="w-3.5 h-3.5 text-amber-500" />
                           Bảng xếp hạng
-                        </button></div>
+                        </button>
 
                         <button
                           type="button"
                           onClick={() => startCardExam(exam)}
-                          className="btn btn-sm shrink-0 text-white"
+                          className="btn btn-sm flex-1 text-white"
                           style={{ backgroundColor: 'var(--track-primary, #cd1627)' }}
                         >
-                          Bắt đầu
+                          Vào thi ngay
                           <ArrowRight className="w-3.5 h-3.5" />
                         </button>
                       </div>
@@ -780,7 +764,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         {/* ============================================================
             SUPPORTERS HONOR WALL (BẢNG VÀNG TIẾP SỨC)
            ============================================================ */}
-        {presentation === 'landing' && supporters.length > 0 && (
+        {supporters.length > 0 && (
           <section
             id="supporters-wall"
             className="relative mx-auto max-w-[1200px] px-4 sm:px-6 pb-16 sm:pb-20"
@@ -842,7 +826,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         {/* ============================================================
             SHOWCASE SPLIT — OPEN EDITORIAL ELEMENTS + FULL-BLEED CARD 2
            ============================================================ */}
-        {presentation === 'landing' && <section className="relative mx-auto max-w-[1200px] px-4 sm:px-6 pb-20 sm:pb-28">
+        <section className="relative mx-auto max-w-[1200px] px-4 sm:px-6 pb-20 sm:pb-28">
           <div className="grid gap-10 lg:gap-12 lg:grid-cols-2 items-center">
             {/* Left Side: Unboxed Open Elements (giống ảnh 2) */}
             <div className="flex flex-col items-start py-2 lg:pr-4">
@@ -924,7 +908,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               </div>
             </div>
           </div>
-        </section>}
+        </section>
 
         {/* ============================================================
             MANIFESTO SECTION WITH MISTTYPER + GRID MIST
