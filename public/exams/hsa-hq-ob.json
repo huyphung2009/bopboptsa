@@ -1,0 +1,1184 @@
+{
+  "exam_id": "hsa-hq-ob",
+  "title": "Đề thi thử ĐGNL HSA — HQ – OB: Phần Toán học và Xử lí số liệu",
+  "description": "Luyện đề HSA – Phần Định lượng (HQ – OB). 50 câu hỏi, thời gian 75 phút. Chấm điểm thô: 1 điểm/câu đúng, tối đa 50 điểm (không dùng IRT).",
+  "track": "hsa",
+  "exam_type": "HSA",
+  "section": "Tư duy định lượng",
+  "duration_minutes": 75,
+  "anti_cheat": true,
+  "source_pdf": "pdf_inbox/hsa/Tài liệu live (2).pdf",
+  "sections": [
+    {
+      "id": "sec-hsa-quant",
+      "title": "Phần 1: Toán học & Xử lí số liệu",
+      "duration_minutes": 75,
+      "max_score": 50
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "hsa-hq-ob-q01",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho tham số nguyên $m \\in [-2; 4]$. Có bao nhiêu giá trị của $m$ để $\\left(\\sqrt{x-5} + \\sqrt{7-x}\\right)^2 - (m+1)\\left(\\sqrt{x-5} + \\sqrt{7-x}\\right) \\le 0$ với mọi $x \\in [5; 7]$?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$2$"
+        },
+        {
+          "id": "B",
+          "text": "$3$"
+        },
+        {
+          "id": "C",
+          "text": "$4$"
+        },
+        {
+          "id": "D",
+          "text": "$5$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "[Bất phương trình chứa tham số – Đặt ẩn phụ]\n**Bản chất**: Đặt $t = \\sqrt{x-5} + \\sqrt{7-x}$ với $x \\in [5;7] \\implies t \\in [\\sqrt{2}; 2]$. BPT thành $t^2 - (m+1)t \\le 0 \\iff t \\le m+1$ đúng $\\forall t \\in [\\sqrt{2};2] \\iff m+1 \\ge 2 \\iff m \\ge 1$. Kết hợp $m \\in [-2;4]\\cap\\mathbb{Z} \\implies m \\in \\{1;2;3;4\\}$ (4 giá trị).\n**Casio**: `MENU 8` quét $t = \\sqrt{x-5} + \\sqrt{7-x}$ trên `[5;7], Step=0.1` xác nhận $t \\in [\\sqrt{2}; 2]$."
+    },
+    {
+      "id": "hsa-hq-ob-q02",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = \\frac{1}{3}x^3 - (m+3)x^2 + 16x - m + 5$. Có bao nhiêu giá trị nguyên của tham số $m$ để hàm số đồng biến trên $(-\\infty; +\\infty)$?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$8$"
+        },
+        {
+          "id": "B",
+          "text": "$9$"
+        },
+        {
+          "id": "C",
+          "text": "$10$"
+        },
+        {
+          "id": "D",
+          "text": "$12$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "[Đơn điệu hàm bậc ba]\n**Bản chất**: $f'(x) = x^2 - 2(m+3)x + 16 \\ge 0, \\forall x \\in \\mathbb{R} \\iff \\Delta' = (m+3)^2 - 16 \\le 0 \\iff -7 \\le m \\le 1$ (9 giá trị nguyên).\n**Casio**: `MENU A` giải BPT bậc 2 $(m+3)^2 - 16 \\le 0$."
+    },
+    {
+      "id": "hsa-hq-ob-q03",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = \\frac{1}{3}x^3 - (m+1)x^2 - (2m+3)x + 5m - 9$. Có bao nhiêu giá trị nguyên của tham số $m \\in [-11; 9]$ để $f'(x) \\le 0,\\ \\forall x \\in [0; 5]$?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$9$"
+        },
+        {
+          "id": "B",
+          "text": "$8$"
+        },
+        {
+          "id": "C",
+          "text": "$7$"
+        },
+        {
+          "id": "D",
+          "text": "$6$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Đạo hàm không dương trên đoạn]\n**Bản chất**: $f'(x) = x^2 - 2(m+1)x - (2m+3)$ có $a = 1 > 0$, nên $f'(x) \\le 0, \\forall x \\in [0;5] \\iff f'(0) \\le 0$ và $f'(5) \\le 0 \\iff m \\ge 1$. Trên $[-11;9]$ có $\\{1;\\dots;9\\}$ (9 giá trị)."
+    },
+    {
+      "id": "hsa-hq-ob-q04",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = x^3 - x^2 + (7+m^2)x - m + 1$ và $a < c < b$. Mệnh đề nào sau đây là đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$f(c) < f(b) < f(a)$."
+        },
+        {
+          "id": "B",
+          "text": "$f(b) < f(c) < f(a)$."
+        },
+        {
+          "id": "C",
+          "text": "$f(b) < f(a) < f(c)$."
+        },
+        {
+          "id": "D",
+          "text": "$f(a) < f(c) < f(b)$."
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "[Đơn điệu hàm bậc ba]\n**Bản chất**: $f'(x) = 3x^2 - 2x + 7 + m^2 > 0, \\forall x \\in \\mathbb{R}$ (vì $\\Delta' = -20 < 0$). Hàm đồng biến trên $\\mathbb{R}$, nên $a < c < b \\implies f(a) < f(c) < f(b)$."
+    },
+    {
+      "id": "hsa-hq-ob-q05",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hai số thực $a, b \\in \\left(0; \\frac{\\pi}{2}\\right)$ thỏa mãn $2(\\sin a - \\sin b) + (\\tan a - \\tan b) + 3(b - a) = 0$. Giá trị của $M = \\frac{8a + 7b}{6a - 3b}$ bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$5$"
+        },
+        {
+          "id": "B",
+          "text": "$6$"
+        },
+        {
+          "id": "C",
+          "text": "$7$"
+        },
+        {
+          "id": "D",
+          "text": "$3$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Hàm đặc trưng lượng giác]\n**Bản chất**: $2\\sin a + \\tan a - 3a = 2\\sin b + \\tan b - 3b$. Xét $h(x) = 2\\sin x + \\tan x - 3x$ trên $\\left(0;\\frac{\\pi}{2}\\right)$: $h'(x) = 2\\cos x + \\frac{1}{\\cos^2 x} - 3 > 0$ (theo AM-GM 3 số). Do đó $a = b \\implies M = \\frac{15a}{3a} = 5$.\n**Casio**: Đặt Radian, chọn $a = 0{,}5$, `SOLVE` cho `2sin(a)+tan(a)-3a = 2sin(X)+tan(X)-3X` $\\to X = 0{,}5 = a$."
+    },
+    {
+      "id": "hsa-hq-ob-q06",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Một đoạn đường dẫn vào trường học có chiều dài $400\\text{ m}$. Hai bên đường là hai lề đường song song $AB$ và $CD$, trong đó $A$ và $C$ cùng nằm trên một đường thẳng vuông góc với hai lề đường. Bên lề đường $AB$, người ta trồng cây xoài: cây xoài đầu tiên cách $A$ là $2\\text{ m}$ và cứ cách $5\\text{ m}$ trồng một cây. Bên lề đường $CD$, người ta trồng cây bàng: cây bàng đầu tiên cách $C$ là $5\\text{ m}$ và cứ cách $6\\text{ m}$ trồng một cây. Hai cây ở hai bên đường được gọi là đối diện nhau nếu đoạn thẳng nối vị trí của hai cây vuông góc với hai lề đường. Hỏi trên đoạn đường đó có bao nhiêu cây bàng được trồng đối diện với một cây xoài?\n\n*(Mô tả hình minh họa: Đoạn đường thẳng từ ngoài đi vào trường học dài $400\\text{ m}$ giữa hai lề song song $AB$ và $CD$. Bên lề trên $AB$ trồng hàng cây xoài với khoảng cách từ $A$ đến cây thứ nhất là $2\\text{ m}$, khoảng cách giữa hai cây xoài liên tiếp là $5\\text{ m}$. Bên lề dưới $CD$ trồng hàng cây bàng với khoảng cách từ $C$ đến cây thứ nhất là $5\\text{ m}$, khoảng cách giữa hai cây bàng liên tiếp là $6\\text{ m}$.)*",
+      "correctAnswers": [
+        "13"
+      ],
+      "points": 1,
+      "explanation": "[Toán thực tế – Cấp số cộng & Bội chung]\n**Bản chất**: Cây xoài ở $x = 2 + 5k$, cây bàng ở $y = 5 + 6l$ ($0 \\le x, y \\le 400$). Đối diện nhau $\\iff 2 + 5k = 5 + 6l$: vị trí đầu tiên là $17\\text{ m}$, các vị trí tiếp theo cách nhau $\\text{BCNN}(5;6) = 30\\text{ m}$. Giải $17 + 30t \\le 400 \\implies t \\in \\{0;1;\\dots;12\\}$ (13 vị trí).\n**Casio**: `MENU 8` cho `f(X) = 17 + 30X` (`Start=0, End=15, Step=1`), đếm giá trị $\\le 400$."
+    },
+    {
+      "id": "hsa-hq-ob-q07",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Có $23$ thẻ được ghi các số từ $1$ đến $23$ (mỗi thẻ ghi một số). Nam bốc cùng lúc $3$ thẻ. Xác suất để ba số ghi trên ba thẻ đó lập thành cấp số cộng hoặc cấp số nhân có dạng $\\frac{a}{\\binom{23}{3}}$. Giá trị của $a$ bằng?",
+      "correctAnswers": [
+        "132"
+      ],
+      "points": 1,
+      "explanation": "[Xác suất – Cấp số cộng và cấp số nhân]\n**Bản chất**: Trong $\\{1;\\dots;23\\}$ có 12 số lẻ, 11 số chẵn. Số bộ 3 số lập thành CSC là $C_{12}^2 + C_{11}^2 = 66 + 55 = 121$. Số bộ 3 số lập thành CSN là $11$ bộ: $(1,2,4), (1,3,9), (1,4,16), (2,4,8), (2,6,18), (3,6,12), (4,6,9), (4,8,16), (5,10,20), (8,12,18), (9,12,16)$. Không có bộ nào trùng nhau $\\implies a = 121 + 11 = 132$.\n**Casio**: Bấm `12C2 + 11C2 = 121`, cộng `11` bộ CSN ra `132`.\n**Cảnh báo bẫy**: Rất dễ quên các bộ CSN có công bội hữu tỉ như $(4,6,9)$, $(8,12,18)$, $(9,12,16)$."
+    },
+    {
+      "id": "hsa-hq-ob-q08",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Phương trình $137^{|x^2 - x|} = \\sin^{50} x + \\cos^{50} x$ có bao nhiêu nghiệm?",
+      "correctAnswers": [
+        "1"
+      ],
+      "points": 1,
+      "explanation": "[Phương trình mũ – lượng giác bằng đánh giá]\n**Bản chất**: $\\text{VT} = 137^{|x^2-x|} \\ge 1$ (dấu bằng khi $x = 0$ hoặc $x = 1$). $\\text{VP} = \\sin^{50}x + \\cos^{50}x \\le \\sin^2 x + \\cos^2 x = 1$ (dấu bằng khi $x = k\\frac{\\pi}{2}$). Chỉ có $x = 0$ thỏa mãn đồng thời (1 nghiệm).\n**Casio**: Bật **Radian**, kiểm tra `f(1) ≈ 0.9998 > 0` nên chỉ có $x=0$."
+    },
+    {
+      "id": "hsa-hq-ob-q09",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = x^3 - 3x + 1$. Gọi $E(x_1; y_1), F(x_2; y_2)$ là các điểm cực trị của đồ thị hàm số. Giá trị của $|y_2 - y_1|$ bằng?",
+      "correctAnswers": [
+        "4"
+      ],
+      "points": 1,
+      "explanation": "[Cực trị hàm bậc ba]\n**Bản chất**: $f'(x) = 3x^2 - 3 = 0 \\iff x = \\pm 1$. Có $f(-1) = 3$, $f(1) = -1 \\implies |y_2 - y_1| = 4$.\n**Casio**: `MENU 9 → 2 → 3` nhập $x^3-3x+1$ đọc thẳng tung độ CĐ $=3$, CT $=-1$."
+    },
+    {
+      "id": "hsa-hq-ob-q10",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = \\left|x^3 - 3(k+2)x^2 + 3(k+1)(k+3)x\\right| - 5$. Có bao nhiêu giá trị nguyên của $k \\in [-10; 1]$ để hàm số $f(x)$ đồng biến trên $[0; +\\infty)$?",
+      "correctAnswers": [
+        "8"
+      ],
+      "points": 1,
+      "explanation": "[Đơn điệu hàm chứa trị tuyệt đối]\n**Bản chất**: Đặt $u(x) = x^3 - 3(k+2)x^2 + 3(k+1)(k+3)x$. Ta có $u(0) = 0$, $u(+\\infty) = +\\infty$, $u'(x) = 3(x-k-1)(x-k-3)$. Để $|u(x)| - 5$ đồng biến trên $[0;+\\infty)$, cần $u'(x) \\ge 0, \\forall x \\ge 0 \\iff k + 3 \\le 0 \\iff k \\le -3$. Trên $[-10;1]$ có $\\{-10;\\dots;-3\\}$ (8 giá trị)."
+    },
+    {
+      "id": "hsa-hq-ob-q11",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, tập hợp các điểm $M(x; y; z)$ thỏa mãn $|x| + |y| + |z| \\le 4$ tạo thành khối đa diện $(H)$. Thể tích của $(H)$ bằng bao nhiêu?\n\n*(Mô tả hình minh họa: Khối bát diện đều $PABCDQ$ trong hệ trục $Oxyz$ với 6 đỉnh nằm trên các trục tọa độ: $A, C$ trên trục $Ox$; $B, D$ trên trục $Oy$; $P, Q$ trên trục $Oz$, tâm đối xứng tại gốc tọa độ $O$.)*",
+      "correctAnswers": [
+        "256/3",
+        "85.33",
+        "85,33"
+      ],
+      "points": 1,
+      "explanation": "[Thể tích khối đa diện trong $Oxyz$]\n**Bản chất**: $|x| + |y| + |z| \\le 4$ là khối bát diện gồm 8 tứ diện vuông bằng nhau ở 8 góc phần tám (mỗi tứ diện có 3 cạnh góc vuông bằng 4). Thể tích $V = 8 \\cdot \\frac{1}{6}\\cdot 4^3 = \\frac{256}{3} \\approx 85{,}33$.\n**Casio**: Bấm `8 * (1/6) * 4^3 = 256/3`."
+    },
+    {
+      "id": "hsa-hq-ob-q12",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Giới hạn $\\lim_{n \\to \\infty} \\left(\\frac{1}{2} + \\frac{3}{2^2} + \\frac{5}{2^3} + \\dots + \\frac{2n-1}{2^n}\\right)$ bằng bao nhiêu?",
+      "correctAnswers": [
+        "3"
+      ],
+      "points": 1,
+      "explanation": "[Giới hạn tổng chuỗi vô hạn]\n**Bản chất**: Đặt $S = \\sum_{n=1}^{\\infty}\\frac{2n-1}{2^n}$. Ta có $S - \\frac{S}{2} = \\frac{1}{2} + \\sum_{k=2}^{\\infty}\\frac{2}{2^k} = \\frac{1}{2} + 1 = \\frac{3}{2} \\implies S = 3$.\n**Casio**: Bấm `∑((2X-1)/2^X, 1, 50) = 3`."
+    },
+    {
+      "id": "hsa-hq-ob-q13",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho tam giác $ABC$ không phải tam giác vuông. Giá trị của $S = \\tan A + \\tan B + \\tan C - \\tan A \\tan B \\tan C$ bằng bao nhiêu?",
+      "correctAnswers": [
+        "0"
+      ],
+      "points": 1,
+      "explanation": "[Hệ thức lượng trong tam giác]\n**Bản chất**: Trong mọi tam giác $ABC$ không vuông: $\\tan A + \\tan B + \\tan C = \\tan A\\tan B\\tan C \\implies S = 0$.\n**Casio**: Bật **Degree**, thử `A = B = C = 60` bấm trực tiếp ra `0`."
+    },
+    {
+      "id": "hsa-hq-ob-q14",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = \\frac{3x+1}{(x+1)^3}$. Biết một nguyên hàm của $f(x)$ có dạng $F(x) = \\frac{a}{(x+1)^2} + \\frac{b}{x+1} + C$. Giá trị của $a - 2b$ bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$7$"
+        },
+        {
+          "id": "B",
+          "text": "$-2$"
+        },
+        {
+          "id": "C",
+          "text": "$6$"
+        },
+        {
+          "id": "D",
+          "text": "$-4$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Nguyên hàm phân thức]\n**Bản chất**: $\\frac{3x+1}{(x+1)^3} = \\frac{3}{(x+1)^2} - \\frac{2}{(x+1)^3} \\implies F(x) = \\frac{1}{(x+1)^2} - \\frac{3}{x+1} + C$. Suy ra $a = 1, b = -3 \\implies a - 2b = 7$."
+    },
+    {
+      "id": "hsa-hq-ob-q15",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Biết $\\int_0^{\\pi/2} \\frac{4\\sin^3 x}{1 + \\cos x}\\,dx = 2m - 6$. Giá trị của $m$ bằng bao nhiêu?",
+      "correctAnswers": [
+        "4"
+      ],
+      "points": 1,
+      "explanation": "[Tích phân lượng giác]\n**Bản chất**: $\\frac{4\\sin^3 x}{1+\\cos x} = 4\\sin x(1-\\cos x)$. Đặt $t = \\cos x \\implies I = \\int_0^1 4(1-t)dt = 2$. Từ $2m - 6 = 2 \\implies m = 4$.\n**Casio**: Bật **Radian**, bấm `∫(4sin(x)^3/(1+cos(x)), 0, π/2) = 2`."
+    },
+    {
+      "id": "hsa-hq-ob-q16",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho tam giác $ABC$ với $A(1; -6)$, $B(5; 1)$, $C(3; -7)$. $M$ là điểm di động trên trục $Ox$. Giá trị nhỏ nhất của $\\left|\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC}\\right|$ bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$4$"
+        },
+        {
+          "id": "B",
+          "text": "$9$"
+        },
+        {
+          "id": "C",
+          "text": "$12$"
+        },
+        {
+          "id": "D",
+          "text": "$15$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "[Cực trị hình học $Oxy$ – Tâm tỉ cự]\n**Bản chất**: Trọng tâm $\\triangle ABC$ là $G(3;-4)$. Khi đó $|\\overrightarrow{MA}+\\overrightarrow{MB}+\\overrightarrow{MC}| = 3MG \\ge 3d(G, Ox) = 3\\cdot 4 = 12$."
+    },
+    {
+      "id": "hsa-hq-ob-q17",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho đường tròn $(C): x^2 + y^2 - 2x - 4y - \\frac{5}{4} = 0$ và đường thẳng $\\Delta: 3x - 4y - 20 = 0$, $M(a; b)$ là điểm di động trên $\\Delta$. Từ $M$ kẻ hai tiếp tuyến $MA, MB$ tới $(C)$ (với $A, B$ là các tiếp điểm) sao cho tam giác $MAB$ đều. Giá trị của $a + b$ bằng bao nhiêu?",
+      "correctAnswers": [
+        "2"
+      ],
+      "points": 1,
+      "explanation": "[Đường tròn và tiếp tuyến trong $Oxy$]\n**Bản chất**: $(C)$ có tâm $I(1;2)$, $R = \\frac{5}{2}$. $\\triangle MAB$ đều $\\implies IM = 2R = 5$. Mà $d(I,\\Delta) = \\frac{|3-8-20|}{5} = 5$, nên $M$ là hình chiếu của $I$ lên $\\Delta$. Giải hệ được $M(4;-2) \\implies a+b = 2$.\n**Casio**: `MENU 9 → 1 → 2` giải hệ $\\{3a-4b=20; 4a+3b=10\\}$."
+    },
+    {
+      "id": "hsa-hq-ob-q18",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $g(x) > 0$ với mọi $x \\in (0; +\\infty)$ thỏa mãn $g(x)\\ln g(x) = x\\left(g(x) - g'(x)\\right),\\ \\forall x > 0$, và $g(1) = g(3)$. Biết $\\ln g(6) = \\frac{a}{b}$ với $a, b \\in \\mathbb{N}^*$, phân số $\\frac{a}{b}$ tối giản. Giá trị của $a + b$ bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$15$"
+        },
+        {
+          "id": "B",
+          "text": "$16$"
+        },
+        {
+          "id": "C",
+          "text": "$19$"
+        },
+        {
+          "id": "D",
+          "text": "$17$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "[Phương trình vi phân – Tích phân hàm ẩn]\n**Bản chất**: Chia hai vế cho $g(x) > 0$: $[x\\ln g(x)]' = x \\implies \\ln g(x) = \\frac{x}{2} + \\frac{C}{x}$. Từ $g(1) = g(3) \\implies C = \\frac{3}{2} \\implies \\ln g(6) = 3 + \\frac{1}{4} = \\frac{13}{4} \\implies a+b = 17$."
+    },
+    {
+      "id": "hsa-hq-ob-q19",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ và $f'(x) = (x-2)(x-3)(x+1)(x-5)$. Hàm số $g(x) = f(|x^2 - 1|) + 3$ có bao nhiêu điểm cực trị?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$9$"
+        },
+        {
+          "id": "B",
+          "text": "$8$"
+        },
+        {
+          "id": "C",
+          "text": "$7$"
+        },
+        {
+          "id": "D",
+          "text": "$12$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Cực trị hàm hợp chứa trị tuyệt đối]\n**Bản chất**: $f'(u) = 0$ có 4 nghiệm bội lẻ $u \\in \\{-1;2;3;5\\}$. Với $u(x) = |x^2-1| \\ge 0$, hàm $u(x)$ có 3 cực trị ($x = 0, \\pm 1$). Ba phương trình $u(x) = 2, 3, 5$ mỗi phương trình cho 2 nghiệm phân biệt ($6$ điểm). Tổng cộng $3 + 6 = 9$ điểm cực trị."
+    },
+    {
+      "id": "hsa-hq-ob-q20",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ có bảng biến thiên như sau:\n\n| $x$ | $-\\infty$ | $-30$ | $-5$ | $5$ | $7$ | $+\\infty$ |\n|---|---|---|---|---|---|---|\n| $f(x)$ | $-\\infty$ | $\\nearrow 5$ (CĐ) | $\\searrow -12$ (CT) | $\\nearrow 9$ (CĐ) | $\\searrow 6$ (CT) | $\\nearrow +\\infty$ |\n\nCó bao nhiêu giá trị nguyên của tham số $m$ để phương trình $f(3\\sin x - 4\\cos x) = m$ có nghiệm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$20$"
+        },
+        {
+          "id": "B",
+          "text": "$22$"
+        },
+        {
+          "id": "C",
+          "text": "$27$"
+        },
+        {
+          "id": "D",
+          "text": "$21$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "[Tương giao hàm hợp qua BBT]\n**Bản chất**: Đặt $u = 3\\sin x - 4\\cos x \\in [-5;5]$. Từ BBT, trên $[-5;5]$ hàm $f(u)$ tăng từ $-12$ lên $9$, nên $m \\in [-12;9]\\cap\\mathbb{Z}$ có $22$ giá trị.\n**Casio**: Bấm `√(3^2+(-4)^2) = 5` xác nhận biên $u \\in [-5;5]$."
+    },
+    {
+      "id": "hsa-hq-ob-q21",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $y = f(x)$ có đạo hàm và liên tục trên $\\mathbb{R}$, đồ thị của $y = f(x)$ như hình vẽ.\n\n*(Mô tả đồ thị: Đường cong $y = f(x)$ đi từ trên trái xuống qua điểm $(-3; 2)$, đạt cực tiểu với tung độ $y = -4$ tại hoành độ âm giữa $-3$ và $0$, sau đó đi lên đạt cực đại tại khoảng $x \\approx 1{,}5$ với tung độ hơi lớn hơn $-2$, đi qua điểm $(1; -2)$ và $(3; -4)$, rồi đi xuống âm vô cực khi $x \\to +\\infty$. Chú ý không thể suy ra biểu thức chính xác chỉ từ mô tả — cần xem ảnh đồ thị gốc tại trang 14.)*\n\nXét $g(x) = f(x) + \\frac{1}{2}x^2 + x - 5$, với $x \\in [-3; 1]$. Giá trị lớn nhất của $g(x)$ đạt tại",
+      "options": [
+        {
+          "id": "A",
+          "text": "$x = 0$."
+        },
+        {
+          "id": "B",
+          "text": "$x = 1$."
+        },
+        {
+          "id": "C",
+          "text": "$x = -3$."
+        },
+        {
+          "id": "D",
+          "text": "$x = -2$."
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "[GTLN trên đoạn dựa vào đồ thị]\n**Bản chất**: Tính $g(x) = f(x) + \\frac{1}{2}x^2 + x - 5$ trên $[-3;1]$: $g(-3) = -1{,}5$, lớn hơn các điểm còn lại ($g(1) = -5{,}5$, cực tiểu quanh $x=-1$ thấp hơn nữa).\n**Lưu ý đề bài**: Đề in *\"đồ thị của $y=f(x)$\"* (nhiều khả năng là lỗi đánh máy thay cho $y=f'(x)$). Tuy nhiên theo cả hai cách hiểu (nếu là $f'(x)$ thì $f'(x) \\le -x-1$ trên $[-3;1] \\implies g'(x) \\le 0$), GTLN vẫn đạt tại $x = -3$."
+    },
+    {
+      "id": "hsa-hq-ob-q22",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $y = \\frac{1}{3}x^3 - 2x^2 + 7x - 5$ có đồ thị $(C)$. $M$ là điểm di động trên $(C)$. Hệ số góc của tiếp tuyến tại $M$ đạt giá trị nhỏ nhất bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$2$"
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{5}{2}$"
+        },
+        {
+          "id": "C",
+          "text": "$4$"
+        },
+        {
+          "id": "D",
+          "text": "$3$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "[Hệ số góc tiếp tuyến]\n**Bản chất**: $y' = x^2 - 4x + 7 = (x-2)^2 + 3 \\ge 3$ (đạt tại $x=2$)."
+    },
+    {
+      "id": "hsa-hq-ob-q23",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số bậc ba $y = f(x)$ có đồ thị như hình vẽ.\n\n*(Mô tả đồ thị: Hàm bậc ba có điểm cực đại tại $(0; 6)$, điểm cực tiểu có tung độ $y = -2$ tại hoành độ dương $x > 4$, cắt trục $Ox$ tại $x = -4$, $x = 4$ và một điểm lớn hơn hoành độ cực tiểu. Khi $x \\to -\\infty$ thì $y \\to -\\infty$; khi $x \\to +\\infty$ thì $y \\to +\\infty$.)*\n\nSố nghiệm của phương trình $\\left|f(2x^3 - 6x)\\right| = 3$ là",
+      "options": [
+        {
+          "id": "A",
+          "text": "$8$"
+        },
+        {
+          "id": "B",
+          "text": "$10$"
+        },
+        {
+          "id": "C",
+          "text": "$12$"
+        },
+        {
+          "id": "D",
+          "text": "$7$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Tương giao hàm hợp chứa trị tuyệt đối]\n**Bản chất**: Đặt $t = 2x^3 - 6x$ ($t_{\\text{CĐ}} = 4, t_{\\text{CT}} = -4$). Từ đồ thị $f(x)$, $f(t) = 3$ có 3 nghiệm ($t_1 \\in (-4;0), t_2 \\in (0;4), t_3 > 4$) và $f(t) = -3$ có 1 nghiệm ($t_4 < -4$). Mỗi giá trị trong $(-4;4)$ cho 3 nghiệm $x$, mỗi giá trị ngoài $[-4;4]$ cho 1 nghiệm $x$. Tổng số nghiệm: $3 + 3 + 1 + 1 = 8$."
+    },
+    {
+      "id": "hsa-hq-ob-q24",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hình chóp $S.ABCD$, đáy $ABCD$ là hình bình hành. $M$ là điểm thuộc cạnh $SC$ thỏa mãn $\\frac{MC}{MS} = \\frac{1}{2}$. Đường thẳng $d$ nằm trong mặt phẳng đáy, đi qua trọng tâm $G$ của tam giác $ABC$ và song song với $AC$, cắt đường thẳng $DC$ tại $E$. Đường thẳng $EM$ cắt $SD$ tại $N$. Giá trị của $\\frac{NS}{SD}$ bằng\n\n*(Mô tả hình minh họa: Hình chóp $S.ABCD$ đáy hình bình hành tâm $O$. Trọng tâm $G$ của tam giác $ABC$ nằm trên $BO$. Đường thẳng $d$ qua $G$ song song $AC$ cắt $AB$ tại $I$, cắt $BC$ tại $F$ và cắt tia $DC$ kéo dài tại $E$. Nối $E$ với $M \\in SC$ kéo dài cắt $SD$ tại $N$.)*",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\frac{3}{7}$"
+        },
+        {
+          "id": "B",
+          "text": "$\\frac{2}{5}$"
+        },
+        {
+          "id": "C",
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\frac{1}{3}$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "[Hình học không gian – Tỉ số đoạn thẳng]\n**Bản chất**: Gắn tọa độ $A(0;0;0), B(1;0;0), D(0;1;0), C(1;1;0), S(0;0;1)$. Ta có $M\\left(\\frac{2}{3};\\frac{2}{3};\\frac{1}{3}\\right)$, $G\\left(\\frac{2}{3};\\frac{1}{3};0\\right)$, $E\\left(\\frac{4}{3};1;0\\right)$. Giao điểm $N = EM \\cap SD$ cho $\\frac{NS}{SD} = \\frac{1}{3}$."
+    },
+    {
+      "id": "hsa-hq-ob-q25",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho $E(-3; 0; -3)$, $F(6; -3; 12)$. $M$ là điểm thuộc tia $Oy$ thỏa mãn $EM \\perp FM$. Độ dài đoạn $OM$ bằng bao nhiêu?",
+      "correctAnswers": [
+        "6"
+      ],
+      "points": 1,
+      "explanation": "[Hình học $Oxyz$ – Tích vô hướng]\n**Bản chất**: $M(0;t;0)$ thuộc tia $Oy$ ($t > 0$). Từ $\\overrightarrow{EM}\\cdot\\overrightarrow{FM} = 0 \\iff t^2 + 3t - 54 = 0 \\implies t = 6$ (nhận) hoặc $t = -9$ (loại). Vậy $OM = 6$.\n**Casio**: `SOLVE` cho `t^2 + 3t - 54 = 0`, chọn nghiệm dương $t = 6$.\n**Cảnh báo bẫy**: Phải loại $t = -9$ vì đề cho $M$ thuộc **tia** $Oy$."
+    },
+    {
+      "id": "hsa-hq-ob-q26",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, mặt phẳng $(P)$ cắt các trục $Ox, Oy, Oz$ lần lượt tại $A, B, C$ sao cho $H(2; -3; 4)$ là trực tâm của tam giác $ABC$. Mặt phẳng $(P)$ có dạng $2x + by + cz + d = 0$. Giá trị của $b + c + d$ bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$-32$"
+        },
+        {
+          "id": "B",
+          "text": "$-28$"
+        },
+        {
+          "id": "C",
+          "text": "$-30$"
+        },
+        {
+          "id": "D",
+          "text": "$1$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "[Mặt phẳng qua trực tâm tam giác đoạn chắn]\n**Bản chất**: $H(2;-3;4)$ là trực tâm $\\triangle ABC \\implies OH \\perp (ABC)$, nên $(P)$ qua $H$ có VTPT $\\overrightarrow{OH} = (2;-3;4)$: $2x - 3y + 4z - 29 = 0 \\implies b+c+d = -28$."
+    },
+    {
+      "id": "hsa-hq-ob-q27",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho hai mặt phẳng $(P): 2x - 2y + z - 1 = 0$, $(Q): 2x - 2y + z - 19 = 0$. Viết phương trình mặt phẳng $(R)$ nằm giữa $(P)$ và $(Q)$ sao cho khoảng cách từ $(R)$ đến $(Q)$ bằng hai lần khoảng cách từ $(R)$ đến $(P)$.",
+      "options": [
+        {
+          "id": "A",
+          "text": "$2x - 2y + z + 7 = 0$."
+        },
+        {
+          "id": "B",
+          "text": "$2x + 2y - z - 7 = 0$."
+        },
+        {
+          "id": "C",
+          "text": "$2x - 2y + z - 7 = 0$."
+        },
+        {
+          "id": "D",
+          "text": "$2x - 2y + z - 5 = 0$."
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "[Khoảng cách giữa hai mặt phẳng song song]\n**Bản chất**: $(R): 2x - 2y + z + d = 0$ ($-19 < d < -1$). Từ $d((R),(Q)) = 2d((R),(P)) \\iff d + 19 = 2(-1-d) \\implies d = -7$."
+    },
+    {
+      "id": "hsa-hq-ob-q28",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Một công ty xuất nhập khẩu nông sản có $9$ thùng bưởi. Trong đó có một thùng chứa các quả bưởi nặng $0{,}9\\text{ kg}$, tám thùng còn lại chứa các quả bưởi nặng $1\\text{ kg}$. Các thùng bị mất nhãn, mỗi thùng có ít nhất $8$ quả bưởi. Dùng một chiếc cân có kết quả chính xác đến $0{,}1\\text{ kg}$ và có khả năng cân tối đa $40\\text{ kg}$, cần ít nhất bao nhiêu lần cân để phát hiện thùng chứa bưởi $0{,}9\\text{ kg}$?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$1$"
+        },
+        {
+          "id": "B",
+          "text": "$2$"
+        },
+        {
+          "id": "C",
+          "text": "$4$"
+        },
+        {
+          "id": "D",
+          "text": "$5$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Tư duy logic – Cân bưởi]\n**Bản chất**: Đánh số thùng $1$ đến $9$, lấy từ thùng $i$ đúng $i$ quả (thùng 1 đến 8, thùng 9 lấy 0 quả). Tổng 36 quả ($\\le 40\\text{ kg}$). Nếu hụt $0{,}1k\\text{ kg}$ thì thùng nhẹ là thùng $k$ (không hụt là thùng 9). Chỉ cần **1 lần cân**."
+    },
+    {
+      "id": "hsa-hq-ob-q29",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "An, Bình, Cường cùng bơi trong một bể bơi có chiều dài từ bờ $\\Delta$ đến bờ $\\Delta'$ là $50\\text{ m}$. An bơi nhanh hơn Bình. Cường bơi nhanh nhất, vận tốc của Cường bằng $\\frac{4}{5}$ tổng vận tốc của An và Bình. Ba người xuất phát cùng lúc từ bờ $\\Delta$, bơi đến bờ $\\Delta'$ rồi quay lại và tiếp tục như vậy. Khi An bơi được một vòng (từ $\\Delta$ đến $\\Delta'$ rồi về $\\Delta$) và tiếp tục bơi đến lúc gặp Bình theo chiều ngược lại, lúc đó Cường cách bờ $\\Delta$ bao nhiêu mét?\n\n*(Mô tả hình minh họa: Sơ đồ bể bơi hình chữ nhật dài $50\\text{ m}$ giữa bờ dưới $\\Delta$ và bờ trên $\\Delta'$, gồm các làn bơi song song cho An, Bình, Cường cùng xuất phát từ bờ $\\Delta$ hướng về bờ $\\Delta'$.)*",
+      "options": [
+        {
+          "id": "A",
+          "text": "$30$"
+        },
+        {
+          "id": "B",
+          "text": "$45$"
+        },
+        {
+          "id": "C",
+          "text": "$40$"
+        },
+        {
+          "id": "D",
+          "text": "$10$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "[Toán chuyển động thực tế]\n**Bản chất**: Khi An bơi hết 1 vòng ($100\\text{ m}$) rồi quay ra gặp Bình đi ngược chiều, tổng quãng đường hai người là $200\\text{ m} \\implies t = \\frac{200}{v_A+v_B}$. Quãng đường Cường bơi: $s_C = \\frac{4}{5}(v_A+v_B)t = 160\\text{ m}$ (3 lượt $50\\text{ m}$ tới bờ $\\Delta'$ rồi quay lại $10\\text{ m}$), nên Cường cách bờ $\\Delta$ là $50 - 10 = 40\\text{ m}$."
+    },
+    {
+      "id": "hsa-hq-ob-q30",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số bậc ba $y = f(x)$ có đồ thị như hình vẽ, với $a < 0 < b$.\n\n*(Mô tả đồ thị: Đường cong hàm bậc ba đi qua gốc tọa độ $O(0; 0)$, cắt trục hoành tại $x = -2$, $x = 0$, $x = 3$. Trên khoảng $(-2; 0)$ đồ thị nằm phía trên trục hoành; trên khoảng $(0; 3)$ đồ thị nằm phía dưới trục hoành; khi $x \\to -\\infty$ thì $y \\to -\\infty$, khi $x \\to +\\infty$ thì $y \\to +\\infty$.)*\n\nĐặt $M = \\int_a^0 f(x)\\,dx - \\int_0^b f(x)\\,dx$. Biết $M$ đạt giá trị lớn nhất. Giá trị $a + 2b$ bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$5$"
+        },
+        {
+          "id": "B",
+          "text": "$3$"
+        },
+        {
+          "id": "C",
+          "text": "$4$"
+        },
+        {
+          "id": "D",
+          "text": "$7$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "[Ứng dụng tích phân – Tối đa hóa diện tích]\n**Bản chất**: Từ đồ thị, $f(x) \\ge 0$ trên $[-2;0]$ và $f(x) \\le 0$ trên $[0;3]$. Để $M = \\int_a^0 f(x)dx + \\int_0^b [-f(x)]dx$ lớn nhất, chọn $a = -2, b = 3 \\implies a + 2b = 4$."
+    },
+    {
+      "id": "hsa-hq-ob-q31",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho hai đường thẳng $\\Delta: \\begin{cases} x = 1 + 3t, \\\\ y = 1, \\\\ z = 1 + 4t, \\end{cases}$ và $\\Delta': \\frac{x-1}{1} = \\frac{y-1}{2} = \\frac{z-1}{-2}$. Đường phân giác của góc nhọn tạo bởi $\\Delta$ và $\\Delta'$ có phương trình là",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\begin{cases} x = 1 + 3t, \\\\ y = 1 - 5t, \\\\ z = 1 + 4t. \\end{cases}$"
+        },
+        {
+          "id": "B",
+          "text": "$\\begin{cases} x = 3 + 2t, \\\\ y = -4 - 5t, \\\\ z = 12 + 11t. \\end{cases}$"
+        },
+        {
+          "id": "C",
+          "text": "$\\begin{cases} x = -1 - 2t, \\\\ y = 10 + 11t, \\\\ z = -6 - 5t. \\end{cases}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\begin{cases} x = 1 + 7t, \\\\ y = 3 + 5t, \\\\ z = 7 - t. \\end{cases}$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "[Đường phân giác góc nhọn trong $Oxyz$]\n**Bản chất**: Giao điểm $I(1;1;1)$, VTCP $\\vec{u}_1 = (3;0;4)$ ($|\\vec{u}_1|=5$), $\\vec{u}_2 = (1;2;-2)$ ($|\\vec{u}_2|=3$). Vì $\\vec{u}_1\\cdot\\vec{u}_2 = -5 < 0$, VTCP phân giác góc nhọn cùng phương $\\frac{\\vec{u}_1}{5} - \\frac{\\vec{u}_2}{3} \\parallel (2;-5;11)$. Đáp án B đi qua $(3;-4;12)$ thỏa mãn.\n**Casio**: Dùng `MENU 5` bấm `VctA/Abs(VctA) - VctB/Abs(VctB)` rồi nhân `7.5` ra `(2; -5; 11)`."
+    },
+    {
+      "id": "hsa-hq-ob-q32",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho mặt phẳng $(P): x - y + z - 1 = 0$ và đường thẳng $d: \\frac{x+2}{2} = \\frac{y+1}{1} = \\frac{z-4}{-2}$. Gọi $d'$ là hình chiếu vuông góc của $d$ lên $(P)$. Phương trình $d'$ là",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\begin{cases} x = 2 + 7t, \\\\ y = 1 + 2t, \\\\ z = -5t. \\end{cases}$"
+        },
+        {
+          "id": "B",
+          "text": "$\\begin{cases} x = 2 + 6t, \\\\ y = 1 + t, \\\\ z = -5t. \\end{cases}$"
+        },
+        {
+          "id": "C",
+          "text": "$\\begin{cases} x = 2 + 7t, \\\\ y = 1 - 3t, \\\\ z = -5t. \\end{cases}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\begin{cases} x = 2 + 7t, \\\\ y = 1 + 2t, \\\\ z = -4t. \\end{cases}$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Hình chiếu đường thẳng lên mặt phẳng]\n**Bản chất**: Giao điểm $I = d \\cap (P)$ ứng với $t = 2 \\implies I(2;1;0)$. VTCP hình chiếu $\\vec{u}' = \\vec{u} - \\frac{\\vec{u}\\cdot\\vec{n}}{|\\vec{n}|^2}\\vec{n} \\parallel (7;2;-5)$.\n**Casio**: Dùng `MENU 5` bấm `u - (Dot(u,n)/Abs(n)^2)*n`, nhân `3` ra `(7; 2; -5)`."
+    },
+    {
+      "id": "hsa-hq-ob-q33",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "$M$ là điểm di động trên mặt cầu $(S): (x+1)^2 + (y-3)^2 + (z-9)^2 = 4$. Khoảng cách từ $M$ đến mặt phẳng $(Oxy)$ đạt giá trị lớn nhất bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$9$"
+        },
+        {
+          "id": "B",
+          "text": "$13$"
+        },
+        {
+          "id": "C",
+          "text": "$11$"
+        },
+        {
+          "id": "D",
+          "text": "$10$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "[Khoảng cách lớn nhất từ mặt cầu đến mặt phẳng]\n**Bản chất**: $(S)$ có tâm $I(-1;3;9)$, $R = 2 \\implies \\max d(M,(Oxy)) = |z_I| + R = 9 + 2 = 11$."
+    },
+    {
+      "id": "hsa-hq-ob-q34",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho $E(0; 2; 8)$, $F(9; 23; -7)$ và mặt cầu $(S): (x-5)^2 + (y-7)^2 + (z+3)^2 = 72$. Mặt phẳng $(\\alpha): x + by + cz + d = 0$ đi qua $E$ và tiếp xúc với $(S)$ sao cho khoảng cách từ $F$ đến $(\\alpha)$ lớn nhất. Điểm nào dưới đây thuộc $(\\alpha)$?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$(7; 0; -1)$."
+        },
+        {
+          "id": "B",
+          "text": "$(1; 1; 2)$."
+        },
+        {
+          "id": "C",
+          "text": "$(1; 0; 3)$."
+        },
+        {
+          "id": "D",
+          "text": "$(1; 0; 1)$."
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "[Mặt phẳng tiếp xúc mặt cầu – Tối đa khoảng cách]\n**Bản chất**: $(S)$ có tâm $I(5;7;-3)$, $R = 6\\sqrt{2}$. Tối ưu góc giữa VTPT $\\vec{n}$ và $\\overrightarrow{EF}$ dưới ràng buộc $d(I,(\\alpha)) = R$ thu được $(\\alpha): x + 4y - z = 0$, đi qua điểm $(1;0;1)$."
+    },
+    {
+      "id": "hsa-hq-ob-q35",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho $A(-2; 1; 10)$, $B(1; -3; 3)$. $M, N$ là các điểm di động trên mặt phẳng $(Oxy)$ sao cho $MN = 4$. Đặt $d = \\max |AM - BN|$. Giá trị của $d^2$ bằng bao nhiêu?",
+      "correctAnswers": [
+        "130"
+      ],
+      "points": 1,
+      "explanation": "[Cực trị khoảng cách $Oxyz$]\n**Bản chất**: Tịnh tiến $\\overrightarrow{BB_1} = \\overrightarrow{NM}$ (song song $(Oxy)$, độ dài $4$), ta có $|AM - BN| = |AM - B_1M| \\le AB_1$. Khoảng cách hình chiếu ngang của $A, B$ trên $(Oxy)$ là $5$, nên $\\max AB_1 = \\sqrt{(5+4)^2 + (10-3)^2} = \\sqrt{130} \\implies d^2 = 130$.\n**Casio**: Bấm `(√((1+2)^2+(-3-1)^2)+4)^2 + (10-3)^2 = 130`."
+    },
+    {
+      "id": "hsa-hq-ob-q36",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho $A, B$ là hai biến cố độc lập thỏa mãn $P(A \\cap B) = 0{,}2$, $P(\\overline{A} \\cap B) = 0{,}4$. Biết $P(\\overline{A} \\cup B) = \\frac{a}{b}$ với $a, b \\in \\mathbb{N}$, phân số tối giản. Giá trị của $a + b$ bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$16$"
+        },
+        {
+          "id": "B",
+          "text": "$28$"
+        },
+        {
+          "id": "C",
+          "text": "$29$"
+        },
+        {
+          "id": "D",
+          "text": "$32$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "[Xác suất hai biến cố độc lập]\n**Bản chất**: $P(A)P(B) = 0{,}2$ và $(1-P(A))P(B) = 0{,}4 \\implies P(B) = \\frac{3}{5}, P(A) = \\frac{1}{3}$. Suy ra $P(\\overline{A}\\cup B) = \\frac{2}{3} + \\frac{3}{5} - \\frac{2}{5} = \\frac{13}{15} \\implies a+b = 28$."
+    },
+    {
+      "id": "hsa-hq-ob-q37",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Thống kê chiều cao của một nhóm cây (đơn vị cm) thu được bảng số liệu ghép nhóm:\n\n| Chiều cao (cm) | $[140; 160)$ | $[160; 180)$ | $[180; 200)$ | $[200; 220)$ | $[220; 240)$ | $[240; 260)$ |\n|---|---|---|---|---|---|---|\n| Số cây | $670$ | $310$ | $1420$ | $1500$ | $960$ | $540$ |\n\nTrung vị của mẫu số liệu trên là",
+      "options": [
+        {
+          "id": "A",
+          "text": "$210$"
+        },
+        {
+          "id": "B",
+          "text": "$240$"
+        },
+        {
+          "id": "C",
+          "text": "$204$"
+        },
+        {
+          "id": "D",
+          "text": "$200$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "[Thống kê – Trung vị mẫu ghép nhóm]\n**Bản chất**: Cỡ mẫu $n = 5400 \\implies \\frac{n}{2} = 2700$, thuộc nhóm $[200;220)$ (tần số tích lũy trước đó là $2400$, tần số nhóm là $1500$). Trung vị $M_e = 200 + \\frac{2700 - 2400}{1500}\\cdot 20 = 204$.\n**Casio**: Bấm `200 + (2700 - 2400)/1500 * 20 = 204`."
+    },
+    {
+      "id": "hsa-hq-ob-q38",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Bảng dưới đây thống kê số tiền của các hộ dân quyên góp ủng hộ đồng bào bị lũ lụt:\n\n| Số tiền (nghìn đồng) | $200$ | $300$ | $500$ | $1000$ | $1500$ | $1800$ |\n|---|---|---|---|---|---|---|\n| Số hộ | $4$ | $5$ | $10$ | $9$ | $4$ | $2$ |\n\nTrung bình mỗi hộ đã ủng hộ bao nhiêu nghìn đồng? *(Kết quả làm tròn đến hàng đơn vị)*",
+      "correctAnswers": [
+        "762"
+      ],
+      "points": 1,
+      "explanation": "[Thống kê – Số trung bình]\n**Bản chất**: Tổng tiền $25\\,900$ nghìn đồng chia cho $34$ hộ $\\approx 761{,}76 \\approx 762$.\n**Casio**: `MENU 6 → 1` (bật Frequency) đọc $\\bar{x} \\approx 762$."
+    },
+    {
+      "id": "hsa-hq-ob-q39",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "An, Bình, Cường cùng thi vào một mục tiêu. Xác suất bắn trúng của An, Bình, Cường lần lượt là $0{,}6; 0{,}7; 0{,}8$. Mỗi người bắn một viên đạn và kết quả bắn của 3 người độc lập với nhau. Xác suất có đúng hai người bắn trúng mục tiêu bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$0{,}452$"
+        },
+        {
+          "id": "B",
+          "text": "$0{,}642$"
+        },
+        {
+          "id": "C",
+          "text": "$0{,}652$"
+        },
+        {
+          "id": "D",
+          "text": "$0{,}442$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Xác suất độc lập]\n**Bản chất**: $P = 0{,}6\\cdot 0{,}7\\cdot 0{,}2 + 0{,}6\\cdot 0{,}3\\cdot 0{,}8 + 0{,}4\\cdot 0{,}7\\cdot 0{,}8 = 0{,}452$."
+    },
+    {
+      "id": "hsa-hq-ob-q40",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Một người tham gia bắn bia. Bia có các vòng điểm $\\{1; 2; \\dots; 8; 9; 10\\}$. Biết xác suất bắn trúng vòng $10$ là $0{,}14$, vòng $8$ là $0{,}3$, và xác suất không trúng bia là $0{,}4$; các vòng điểm từ $1$ đến $7$ có xác suất bằng $0$. Các lần bắn độc lập với nhau. Xác suất người đó bắn $3$ viên đạt tổng điểm từ $28$ trở lên bằng bao nhiêu? *(Kết quả làm tròn đến hàng phần nghìn)*",
+      "options": [
+        {
+          "id": "A",
+          "text": "$0{,}045$"
+        },
+        {
+          "id": "B",
+          "text": "$0{,}041$"
+        },
+        {
+          "id": "C",
+          "text": "$0{,}052$"
+        },
+        {
+          "id": "D",
+          "text": "$0{,}049$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "[Xác suất bắn bia]\n**Bản chất**: $P(9) = 1 - 0{,}14 - 0{,}3 - 0{,}4 = 0{,}16$. Cộng xác suất các bộ 3 viên có tổng $\\ge 28$ (gồm hoán vị của $(10,10,10)$, $(10,10,9)$, $(10,10,8)$, $(10,9,9)$, $(10,9,8)$, $(9,9,9)$) được $0{,}040544 \\approx 0{,}041$."
+    },
+    {
+      "id": "hsa-hq-ob-q41",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong hộp có $27$ phiếu, lần lượt ghi các số $\\{2027, 2027^2, 2027^3, \\dots, 2027^{27}\\}$. An lấy ngẫu nhiên một phiếu, xem kết quả là $a$ rồi trả phiếu vào hộp. Sau đó Bình lấy ngẫu nhiên một phiếu, xem kết quả là $b$. Xác suất để $\\log_b a$ là số nguyên bằng *(Kết quả làm tròn đến hàng phần trăm)*",
+      "options": [
+        {
+          "id": "A",
+          "text": "$0{,}15$"
+        },
+        {
+          "id": "B",
+          "text": "$0{,}16$"
+        },
+        {
+          "id": "C",
+          "text": "$0{,}14$"
+        },
+        {
+          "id": "D",
+          "text": "$0{,}13$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "[Xác suất – Logarit và ước số]\n**Bản chất**: $a = 2027^i, b = 2027^j$ ($1 \\le i, j \\le 27$). $\\log_b a = \\frac{i}{j} \\in \\mathbb{Z} \\iff j \\mid i$. Số cặp thuận lợi $\\sum_{j=1}^{27}\\lfloor \\frac{27}{j} \\rfloor = 95 \\implies P = \\frac{95}{729} \\approx 0{,}13$.\n**Casio**: Bấm `∑(Int(27/X), 1, 27) = 95`, rồi `95/729 ≈ 0.13`."
+    },
+    {
+      "id": "hsa-hq-ob-q42",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho lưới ô vuông $6 \\times 5$. Một con kiến đi từ $A$ đến $B$ theo các cạnh của lưới, mỗi bước chỉ đi sang phải hoặc đi lên trên. $E, F$ là hai điểm cố định như hình vẽ.\n\n*(Mô tả hình minh họa: Lưới ô vuông gồm $6$ cột ngang và $5$ hàng dọc. Gắn hệ tọa độ với $A(0; 0)$ ở góc dưới bên trái, $B(6; 5)$ ở góc trên bên phải. Điểm $E$ nằm tại tọa độ $(2; 3)$ (sang phải $2$ ô, lên trên $3$ ô kể từ $A$). Điểm $F$ nằm tại tọa độ $(3; 4)$ (sang phải $3$ ô, lên trên $4$ ô kể từ $A$).)*\n\nXác suất để đường đi từ $A$ đến $B$ không đi qua bất kì điểm nào trong hai điểm $E, F$ gần nhất với giá trị nào dưới đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$0{,}52$"
+        },
+        {
+          "id": "B",
+          "text": "$0{,}58$"
+        },
+        {
+          "id": "C",
+          "text": "$0{,}55$"
+        },
+        {
+          "id": "D",
+          "text": "$0{,}61$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "[Tổ hợp – Xác suất lưới ô vuông]\n**Bản chất**: Gắn $A(0;0), B(6;5), E(2;3), F(3;4)$. Tổng số đường: $C_{11}^5 = 462$. Qua $E$: $150$; qua $F$: $140$; qua cả $E, F$: $80$. Số đường không qua $E, F$: $462 - (150+140-80) = 252 \\implies P = \\frac{252}{462} = \\frac{6}{11} \\approx 0{,}55$.\n**Casio**: Bấm `(11C5 - (5C2*6C4 + 7C3*4C3 - 5C2*2C1*4C3)) / 11C5 = 6/11`."
+    },
+    {
+      "id": "hsa-hq-ob-q43",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Ở một khu dân cư đang lây lan bệnh $X$, tỉ lệ dân bị nhiễm bệnh là $2\\%$. Một người bị nhiễm bệnh $X$ khi xét nghiệm cho kết quả dương tính với xác suất $92\\%$; người không mắc bệnh khi xét nghiệm cho kết quả âm tính với xác suất $96\\%$. Một cư dân trong khu dân cư đi xét nghiệm hai lần độc lập và nhận được kết quả dương tính cả hai lần. Xác suất cư dân đó không mắc bệnh $X$ gần nhất với giá trị nào dưới đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$8{,}5\\%$"
+        },
+        {
+          "id": "B",
+          "text": "$9{,}1\\%$"
+        },
+        {
+          "id": "C",
+          "text": "$9{,}0\\%$"
+        },
+        {
+          "id": "D",
+          "text": "$8{,}3\\%$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Xác suất có điều kiện – Bayes]\n**Bản chất**: $P(\\overline{B}\\mid ++) = \\frac{0{,}98\\cdot 0{,}04^2}{0{,}02\\cdot 0{,}92^2 + 0{,}98\\cdot 0{,}04^2} \\approx 0{,}0848 \\approx 8{,}5\\%$."
+    },
+    {
+      "id": "hsa-hq-ob-q44",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "**Dựa vào các dữ kiện dưới đây để trả lời các câu hỏi từ câu 44 đến câu 46:**\nTrong đợt thi HSA ở tỉnh N có $231$ thí sinh dự thi gồm ba môn Toán, Văn, Anh. Thống kê cho thấy có $52$ thí sinh đạt thành tích môn Toán, $48$ thí sinh đạt thành tích môn Văn và $42$ thí sinh đạt thành tích môn Anh. Trong đó có $15$ em đạt cả Toán và Văn, $16$ em đạt cả Toán và Anh, $13$ em đạt cả Văn và Anh, $5$ em đạt cả ba môn.\n\nCó bao nhiêu thí sinh không đạt thành tích ở bất kì môn nào trong ba môn Toán, Văn, Anh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$131$"
+        },
+        {
+          "id": "B",
+          "text": "$128$"
+        },
+        {
+          "id": "C",
+          "text": "$102$"
+        },
+        {
+          "id": "D",
+          "text": "$118$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "[Biểu đồ Ven – Nguyên lí bù trừ]\n**Bản chất**: $|T \\cup V \\cup A| = 52+48+42 - 15-16-13 + 5 = 103$. Số thí sinh không đạt môn nào: $231 - 103 = 128$."
+    },
+    {
+      "id": "hsa-hq-ob-q45",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "**Dựa vào các dữ kiện dưới đây để trả lời các câu hỏi từ câu 44 đến câu 46:**\nTrong đợt thi HSA ở tỉnh N có $231$ thí sinh dự thi gồm ba môn Toán, Văn, Anh. Thống kê cho thấy có $52$ thí sinh đạt thành tích môn Toán, $48$ thí sinh đạt thành tích môn Văn và $42$ thí sinh đạt thành tích môn Anh. Trong đó có $15$ em đạt cả Toán và Văn, $16$ em đạt cả Toán và Anh, $13$ em đạt cả Văn và Anh, $5$ em đạt cả ba môn.\n\nCó bao nhiêu thí sinh đạt thành tích môn Văn nhưng không đạt thành tích ở môn nào trong hai môn Toán và Anh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$18$"
+        },
+        {
+          "id": "B",
+          "text": "$24$"
+        },
+        {
+          "id": "C",
+          "text": "$27$"
+        },
+        {
+          "id": "D",
+          "text": "$25$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "[Biểu đồ Ven]\n**Bản chất**: Số thí sinh chỉ đạt môn Văn: $48 - 15 - 13 + 5 = 25$."
+    },
+    {
+      "id": "hsa-hq-ob-q46",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "**Dựa vào các dữ kiện dưới đây để trả lời các câu hỏi từ câu 44 đến câu 46:**\nTrong đợt thi HSA ở tỉnh N có $231$ thí sinh dự thi gồm ba môn Toán, Văn, Anh. Thống kê cho thấy có $52$ thí sinh đạt thành tích môn Toán, $48$ thí sinh đạt thành tích môn Văn và $42$ thí sinh đạt thành tích môn Anh. Trong đó có $15$ em đạt cả Toán và Văn, $16$ em đạt cả Toán và Anh, $13$ em đạt cả Văn và Anh, $5$ em đạt cả ba môn.\n\nChọn ngẫu nhiên một thí sinh, biết thí sinh đó đạt thành tích môn Toán. Xác suất thí sinh đó đạt thành tích môn Anh nhưng không đạt thành tích môn Văn gần với kết quả nào dưới đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$0{,}21$"
+        },
+        {
+          "id": "B",
+          "text": "$0{,}28$"
+        },
+        {
+          "id": "C",
+          "text": "$0{,}23$"
+        },
+        {
+          "id": "D",
+          "text": "$0{,}24$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Xác suất có điều kiện từ biểu đồ Ven]\n**Bản chất**: Số thí sinh đạt Toán và Anh nhưng không đạt Văn: $16 - 5 = 11 \\implies P = \\frac{11}{52} \\approx 0{,}21$."
+    },
+    {
+      "id": "hsa-hq-ob-q47",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho các hàm số $f(x), g(x)$ liên tục trên $[0; 2]$ thỏa mãn $af(x) + (a-3)f(2-x) = 15g(x),\\ \\forall x \\in [0; 2],\\ a \\in \\mathbb{R}$, và $\\int_0^2 f(x)\\,dx = \\int_0^2 g(x)\\,dx \\ne 0$. Giá trị của $a$ bằng bao nhiêu?",
+      "correctAnswers": [
+        "9"
+      ],
+      "points": 1,
+      "explanation": "[Tích phân hàm ẩn – Đổi biến]\n**Bản chất**: Lấy tích phân trên $[0;2]$, dùng $\\int_0^2 f(2-x)dx = \\int_0^2 f(x)dx = I \\ne 0$: $(2a - 3)I = 15I \\implies a = 9$."
+    },
+    {
+      "id": "hsa-hq-ob-q48",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hình chóp $S.ABCD$, đáy $ABCD$ là hình thang với $AB \\parallel CD$, $AB = 4CD$. $M, N$ lần lượt là các điểm thuộc cạnh $SA, SD$ thỏa mãn $SM = \\frac{3}{5}SA$, $SN = \\frac{1}{3}SD$. Biết thể tích khối chóp $S.ABCD$ là $525a^3$. Thể tích khối đa diện $ABCDMN$ bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$406a^3$"
+        },
+        {
+          "id": "B",
+          "text": "$408a^3$"
+        },
+        {
+          "id": "C",
+          "text": "$412a^3$"
+        },
+        {
+          "id": "D",
+          "text": "$402a^3$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "[Tỉ số thể tích khối chóp]\n**Bản chất**: $V_{S.ABD} = \\frac{4}{5}\\cdot 525a^3 = 420a^3$, $V_{S.BCD} = 105a^3$. Tách khối bởi $(SBD)$: $V_{S.BMN} = \\frac{3}{5}\\cdot\\frac{1}{3}\\cdot 420a^3 = 84a^3$ và $V_{S.BCN} = \\frac{1}{3}\\cdot 105a^3 = 35a^3$. Vậy $V_{ABCDMN} = 525a^3 - 119a^3 = 406a^3$.\n**Cảnh báo bẫy**: Bốn điểm $M, N, B, C$ không đồng phẳng; quy ước mặt cắt tách khối theo $(SBD)$ cho kết quả khớp phương án A."
+    },
+    {
+      "id": "hsa-hq-ob-q49",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho tam giác đều $ABC$ có $AB = 6\\sqrt{2}\\text{ cm}$. $E$ là điểm di động trên đường thẳng $d$ vuông góc với mặt phẳng $(ABC)$ tại $A$. Gọi $H, O$ lần lượt là trực tâm của các tam giác $EBC$ và $ABC$. Đường thẳng $HO$ cắt $d$ tại $F$. Độ dài $EF$ đạt giá trị nhỏ nhất bằng bao nhiêu cm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$10$"
+        },
+        {
+          "id": "B",
+          "text": "$14$"
+        },
+        {
+          "id": "C",
+          "text": "$12$"
+        },
+        {
+          "id": "D",
+          "text": "$11$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "[Cực trị hình học không gian – Trực tâm]\n**Bản chất**: Gắn tọa độ $B(-3\\sqrt{2};0;0), C(3\\sqrt{2};0;0), A(0;3\\sqrt{6};0), O(0;\\sqrt{6};0), E(0;3\\sqrt{6};t)$. Tìm trực tâm $H$ của $\\triangle EBC$ rồi lấy giao $F = HO \\cap d$ thu được $z_F = -\\frac{36}{t}$. Do đó $EF = |t| + \\frac{36}{|t|} \\ge 2\\sqrt{36} = 12\\text{ cm}$."
+    },
+    {
+      "id": "hsa-hq-ob-q50",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Một hồ thủy điện có $9$ đập tràn, mỗi đập có thể xả nước tối đa $500\\text{ m}^3/\\text{s}$. Ban đầu người ta mở $5$ đập tràn và sau đó $5$ phút người ta mở $4$ đập tràn còn lại. Biết lưu lượng nước qua mỗi đập tràn tại thời điểm $t$ là $10t\\text{ m}^3/\\text{s}$ cho đến khi đạt mức tối đa, trong đó $t$ là thời gian tính từ lúc mở đập. Sau bao nhiêu phút, tính từ lúc mở $5$ đập đầu tiên, hồ thủy điện đã xả được $4957500\\text{ m}^3$?",
+      "correctAnswers": [
+        "21"
+      ],
+      "points": 1,
+      "explanation": "[Ứng dụng tích phân – Bài toán xả lũ]\n**Bản chất**: Mỗi cửa xả mất $\\frac{500}{10} = 50\\text{ s}$ để đạt lưu lượng tối đa $500\\text{ m}^3/\\text{s}$, xả được $\\int_0^{50} 10t\\,dt = 12\\,500\\text{ m}^3$. Gọi $T$ (giây, $T \\ge 350$) là thời gian từ lúc mở 5 cửa đầu:\n5 cửa đầu: $V_1 = 5[12\\,500 + 500(T - 50)] = 2500T - 62\\,500$.\n4 cửa sau (mở sau $5\\text{ phút} = 300\\text{ s}$): $V_2 = 4[12\\,500 + 500(T - 350)] = 2000T - 650\\,000$.\nTổng lượng nước: $V_1 + V_2 = 4500T - 712\\,500 = 4\\,957\\,500 \\iff 4500T = 5\\,670\\,000 \\iff T = 1260\\text{ s} = 21\\text{ phút}$.\n**Casio**: Bấm `∫(10x, 0, 50) = 12500`, rồi `SOLVE` cho `4500X - 712500 = 4957500` ra `1260`, chia `60` được **21**.\n**Cảnh báo bẫy**: Chú ý đọc đúng tổng thể tích $4\\,957\\,500\\text{ m}^3$ (không nhầm sang $49\\,575\\,000$) và đổi đơn vị từ giây sang phút ($1260 : 60 = 21$)."
+    }
+  ]
+}
