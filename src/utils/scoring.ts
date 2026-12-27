@@ -219,6 +219,7 @@ export function gradeExam(
   }
 
   const examType = normalizeExamType(exam.exam_type);
+  const isHsaRaw = examType === 'HSA' || exam.track?.toLowerCase() === 'hsa';
   const format = getExamFormat(examType);
 
   const sectionResults: SectionResultSummary[] = activeSections.map((sec, idx) => {
@@ -241,17 +242,19 @@ export function gradeExam(
           sec.title.toLowerCase().includes(fs.title.toLowerCase())
       ) ?? format.sections[idx];
 
-    const sectionMaxScore =
-      sec.max_score ??
-      (activeSections.length === 1 && !targetSectionId
-        ? format.totalMaxScore
-        : matchedFmtSec?.max_score ??
-          (maxScore > 0
-            ? Math.round((secMax / maxScore) * format.totalMaxScore * 100) / 100
-            : format.totalMaxScore));
+    const sectionMaxScore = isHsaRaw
+      ? Math.round(secMax * 100) / 100
+      : sec.max_score ??
+        (activeSections.length === 1 && !targetSectionId
+          ? format.totalMaxScore
+          : matchedFmtSec?.max_score ??
+            (maxScore > 0
+              ? Math.round((secMax / maxScore) * format.totalMaxScore * 100) / 100
+              : format.totalMaxScore));
 
-    const scaledScore =
-      secMax > 0
+    const scaledScore = isHsaRaw
+      ? Math.round(secRaw * 100) / 100
+      : secMax > 0
         ? Math.round((secRaw / secMax) * sectionMaxScore * 100) / 100
         : 0;
 
@@ -273,15 +276,17 @@ export function gradeExam(
     };
   });
 
-  const displayMaxScore =
-    sectionResults.length > 0
+  const displayMaxScore = isHsaRaw
+    ? Math.round(maxScore * 100) / 100
+    : sectionResults.length > 0
       ? Math.round(
           sectionResults.reduce((s, r) => s + r.sectionMaxScore, 0) * 100
         ) / 100
       : format.totalMaxScore;
 
-  const displayScore =
-    sectionResults.length > 0
+  const displayScore = isHsaRaw
+    ? Math.round(rawScore * 100) / 100
+    : sectionResults.length > 0
       ? Math.round(
           sectionResults.reduce((s, r) => s + r.scaledScore, 0) * 100
         ) / 100

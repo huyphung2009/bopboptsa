@@ -14,6 +14,8 @@ export function getIrtReleaseMode(exam: Exam, now = Date.now()): IrtReleaseMode 
 }
 
 export function isIrtScoreReleased(exam: Exam, isSuperAdmin = false, now = Date.now(), globallyHidden = false): boolean {
+  // HSA uses simple raw scoring (no IRT), so results are always visible immediately.
+  if (exam.exam_type === 'HSA' || exam.track?.toLowerCase() === 'hsa') return true;
   if (isSuperAdmin) return true;
   if (globallyHidden) return false;
   const mode = getIrtReleaseMode(exam, now);

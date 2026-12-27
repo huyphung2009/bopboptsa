@@ -314,10 +314,16 @@ export const ResultView: React.FC<ResultViewProps> = ({
               <div className="flex items-center gap-6 rounded-2xl border border-[var(--line)] bg-[#fff6f7]/90 dark:bg-[#241219]/85 px-6 py-4">
                 <div>
                   <div className="text-[11px] font-semibold uppercase tracking-wider text-[#876870] dark:text-[#c49ba3]">
-                    Điểm {result.examType} (/{result.displayMaxScore})
+                    {result.examType === 'HSA'
+                      ? `Điểm HSA (/${result.displayMaxScore})`
+                      : `Điểm ${result.examType} (/${result.displayMaxScore})`}
                   </div>
                   <div className="text-3xl sm:text-4xl font-bold font-mono text-crimson dark:text-[#fbbac3] mt-0.5">
-                    {canSeeIrt ? result.displayScore.toFixed(2) : 'Điểm IRT đang được ẩn'}
+                    {result.examType === 'HSA'
+                      ? `${Number.isInteger(result.displayScore) ? result.displayScore : result.displayScore.toFixed(2)}`
+                      : canSeeIrt
+                        ? result.displayScore.toFixed(2)
+                        : 'Điểm IRT đang được ẩn'}
                   </div>
                 </div>
                 <div className="h-12 w-px bg-[var(--line)]" />

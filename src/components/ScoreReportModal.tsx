@@ -100,12 +100,20 @@ export function downloadScoreReportPng(report: ScoreReportData) {
 
   ctx.fillStyle = '#64748B';
   ctx.font = '600 11px Inter, system-ui, sans-serif';
-  ctx.fillText(`ĐIỂM QUY ĐỔI (THANG ${report.displayMaxScore})`, width - 258, 84);
+  ctx.fillText(
+    report.examType === 'HSA'
+      ? `ĐIỂM ĐẠT ĐƯỢC (THANG ${report.displayMaxScore})`
+      : `ĐIỂM QUY ĐỔI (THANG ${report.displayMaxScore})`,
+    width - 258,
+    84
+  );
 
   ctx.fillStyle = '#B91C1C';
   ctx.font = '800 36px JetBrains Mono, monospace';
   ctx.fillText(
-    `${report.displayScore.toFixed(2)}`,
+    report.examType === 'HSA' && Number.isInteger(report.displayScore)
+      ? `${report.displayScore}`
+      : `${report.displayScore.toFixed(2)}`,
     width - 258,
     128
   );
@@ -132,7 +140,7 @@ export function downloadScoreReportPng(report: ScoreReportData) {
   ctx.fillText('PHẦN THI', 68, tableTop + 21);
   ctx.fillText('SỐ CÂU ĐÚNG', 440, tableTop + 21);
   ctx.fillText('TỶ LỆ (%)', 580, tableTop + 21);
-  ctx.fillText('ĐIỂM QUY ĐỔI', 720, tableTop + 21);
+  ctx.fillText(report.examType === 'HSA' ? 'ĐIỂM' : 'ĐIỂM QUY ĐỔI', 720, tableTop + 21);
 
   sections.forEach((sec, idx) => {
     const y = tableTop + 34 + idx * 46;
@@ -297,7 +305,9 @@ export const ScoreReportCard: React.FC<ScoreReportCardProps> = ({
                     <th className="py-2.5 px-4">Tên phần thi</th>
                     <th className="py-2.5 px-3 text-right">Đúng / Tổng</th>
                     <th className="py-2.5 px-3 text-right">Chính xác</th>
-                    <th className="py-2.5 px-3 text-right">Điểm quy đổi</th>
+                    <th className="py-2.5 px-3 text-right">
+                      {report.examType === 'HSA' ? 'Điểm' : 'Điểm quy đổi'}
+                    </th>
                     <th className="py-2.5 px-4 w-36">Năng lực</th>
                   </tr>
                 </thead>

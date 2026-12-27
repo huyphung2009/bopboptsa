@@ -69,6 +69,19 @@ export interface Question {
   explanation?: string;
   points?: number;
   answer_meta?: AnswerMeta;
+  // optional source metadata
+  source?: string;
+  source_pdf?: string;
+  source_file?: string;
+  sourceExam?: string;
+  filename?: string;
+  pdf?: string;
+  file?: string;
+  origin?: string;
+  page?: number | string;
+  page_number?: number | string;
+  source_page?: number | string;
+  meta?: { source?: string; page?: number | string; [key: string]: unknown };
 }
 
 export interface Exam {
@@ -76,6 +89,7 @@ export interface Exam {
   title: string;
   description: string;
   exam_type?: ExamType;
+  track?: string;
   section?: string;
   duration_minutes: number;
   anti_cheat?: boolean;

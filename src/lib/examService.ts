@@ -35,6 +35,8 @@ async function fetchLocalManifestExams(): Promise<Exam[]> {
       id?: string;
       title?: string;
       file?: string;
+      track?: string;
+      exam_type?: string;
       created_at?: string;
     }>;
     if (!Array.isArray(manifest) || manifest.length === 0) return [];
@@ -46,7 +48,8 @@ async function fetchLocalManifestExams(): Promise<Exam[]> {
           const examRes = await fetch(item.file, { cache: 'no-store' });
           if (!examRes.ok) return null;
           const rawJson = await examRes.json();
-          const { exam } = normalizeImportedExamJson(rawJson, 'TSA');
+          const fallbackType = normalizeExamType(item.exam_type ?? item.track ?? 'TSA');
+          const { exam } = normalizeImportedExamJson(rawJson, fallbackType);
           const built: Exam = {
             ...exam,
             id: item.id || String((rawJson as Record<string, unknown>).exam_id ?? crypto.randomUUID()),

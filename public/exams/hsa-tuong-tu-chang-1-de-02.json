@@ -1,0 +1,732 @@
+{
+  "exam_id": "hsa-tuong-tu-chang-1-de-02",
+  "title": "Đề thi thử ĐGNL HSA — Phần 1: Toán học và Xử lí số liệu (Đề số 02)",
+  "description": "Đề thi thử tương tự Chặng 1 (Đề số 02) — Phần 1: Toán học và Xử lí số liệu. 50 câu hỏi (35 trắc nghiệm + 15 điền đáp số), thời gian 75 phút. Chấm điểm thô: 1 điểm/câu đúng, tối đa 50 điểm (không dùng IRT).",
+  "track": "hsa",
+  "exam_type": "HSA",
+  "section": "Tư duy định lượng",
+  "duration_minutes": 75,
+  "anti_cheat": true,
+  "source_pdf": "pdf_inbox/hsa/DethithuHSATuongtuChặng1-1.pdf",
+  "sections": [
+    {
+      "id": "sec-hsa-quant",
+      "title": "Phần 1: Toán học & Xử lí số liệu",
+      "duration_minutes": 75,
+      "max_score": 50
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "hsa-c1-d02-q01",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Mệnh đề nào sau đây là **đúng** trong không gian?",
+      "options": [
+        { "id": "A", "text": "Nếu hai đường thẳng $a$ và $b$ cùng song song với mặt phẳng $(P)$ thì $a \\parallel b$." },
+        { "id": "B", "text": "Nếu hai đường thẳng $a$ và $b$ cùng vuông góc với đường thẳng $c$ thì $a \\parallel b$." },
+        { "id": "C", "text": "Nếu hai mặt phẳng phân biệt $(P)$ và $(Q)$ cùng vuông góc với đường thẳng $d$ thì $(P) \\parallel (Q)$." },
+        { "id": "D", "text": "Nếu đường thẳng $a$ vuông góc với đường thẳng $b$ nằm trong mặt phẳng $(P)$ thì $a \\perp (P)$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "(Lý thuyết hình học không gian) Hai mặt phẳng phân biệt cùng vuông góc với một đường thẳng thì song song với nhau."
+    },
+    {
+      "id": "hsa-c1-d02-q02",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + z^2 - 2x + 4y - 6z - 11 = 0$ và điểm $M(2; -1; 4)$. Mặt phẳng $(P)$ đi qua $M$ và cắt mặt cầu $(S)$ theo một đường tròn có bán kính nhỏ nhất bằng bao nhiêu?",
+      "options": [
+        { "id": "A", "text": "$2\\sqrt{6}$." },
+        { "id": "B", "text": "$4$." },
+        { "id": "C", "text": "$\\sqrt{22}$." },
+        { "id": "D", "text": "$3\\sqrt{2}$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Tâm $I(1; -2; 3)$, bán kính $R = \\sqrt{1^2 + (-2)^2 + 3^2 - (-11)} = 5$. Đường tròn giao tuyến nhỏ nhất khi $IM \\perp (P) \\Rightarrow r = \\sqrt{R^2 - IM^2} = \\sqrt{25 - ((2-1)^2 + (-1+2)^2 + (4-3)^2)} = \\sqrt{22}$."
+    },
+    {
+      "id": "hsa-c1-d02-q03",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Phương trình $\\frac{1}{2}\\cos 3x - \\frac{\\sqrt{3}}{2}\\sin 3x = \\cos x$ có bao nhiêu nghiệm thuộc đoạn $[0; 2\\pi]$?",
+      "correctAnswers": ["6"],
+      "points": 1,
+      "explanation": "Đổi máy sang Radian (SHIFT MENU 2 2). Vào MENU 8, nhập $f(x) = \\frac{1}{2}\\cos 3x - \\frac{\\sqrt{3}}{2}\\sin 3x - \\cos x$. Start: $0$, End: $2\\pi$, Step: $2\\pi/44$. Đếm số lần đổi dấu của $f(x)$ trên bảng giá trị được $6$ nghiệm."
+    },
+    {
+      "id": "hsa-c1-d02-q04",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Chị Lan kí hợp đồng làm việc cho công ty Y với mức lương tháng đầu là $15$ triệu đồng. Từ tháng thứ hai trở đi, mỗi tháng lương tăng thêm $1{,}2$ triệu đồng cho đến khi đạt mức tối đa $33$ triệu đồng/tháng và duy trì mức này đến hết hợp đồng. Chị Lan cần làm việc bao nhiêu tháng để tổng số tiền lương nhận được là $648$ triệu đồng?",
+      "correctAnswers": ["24"],
+      "points": 1,
+      "explanation": "Số tháng tăng lương: $n_1 = (33 - 15)/1.2 + 1 = 16$ tháng. Tổng lương 16 tháng đầu: $\\sum_{x=1}^{16}(15 + 1.2(x-1)) = 384$ triệu đồng. Số tháng còn lại nhận 33 triệu: $(648 - 384)/33 = 8$ tháng. Tổng số tháng: $16 + 8 = 24$."
+    },
+    {
+      "id": "hsa-c1-d02-q05",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = \\begin{cases} \\dfrac{x^2 + ax + b}{x^2 - 9} & \\text{khi } x < 3 \\\\ 2x - 5 & \\text{khi } x \\ge 3 \\end{cases}$. Để hàm số liên tục tại $x = 3$ thì giá trị của $a + b$ bằng bao nhiêu?",
+      "correctAnswers": ["-13"],
+      "points": 1,
+      "explanation": "Đáp số trong PDF gốc ghi: -13. [Lưu ý rà soát: Lời giải trong PDF ghi: Để liên tục tại $x = 3$, giới hạn phải bằng $2(3) - 5 = 1$. Dùng L'Hôpital: $\\frac{2(3)+a}{2(3)} = 1 \\Rightarrow a = 0$. Tử số có nghiệm $x = 3 \\Rightarrow 3^2 + 0(3) + b = 0 \\Rightarrow b = -9$ (cho $a + b = -9$, lệch so với đáp số -13 ở đầu dòng PDF).]"
+    },
+    {
+      "id": "hsa-c1-d02-q06",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho $m$ là tham số thuộc khoảng $(-\\infty; -1)$. Tổng các nghiệm của phương trình:\n$$\\log_4 \\frac{x^2 + 2x + 3}{2x^2 - 2x + m + 5} = x^2 - 4x + m + 2$$\nbằng:",
+      "options": [
+        { "id": "A", "text": "$4$." },
+        { "id": "B", "text": "$2$." },
+        { "id": "C", "text": "$-2$." },
+        { "id": "D", "text": "$5$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Chọn $m = -2 \\in (-\\infty; -1)$. Nhập phương trình: $\\log_4 \\frac{x^2+2x+3}{2x^2-2x+3} - (x^2 - 4x) = 0$. Dùng SHIFT SOLVE dò nghiệm quanh $x = 0$ và $x = 2$, cộng lại được $2$."
+    },
+    {
+      "id": "hsa-c1-d02-q07",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "**Dựa vào các dữ kiện sau để trả lời các câu hỏi từ 7 đến 9:** Cho hàm số $f(x) = x^4 + 4(k-1)x^3 + 6(k-2)x^2$.\n\nVới $k = 1$, hàm số $f(x)$ đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        { "id": "A", "text": "$(-5; -2)$." },
+        { "id": "B", "text": "$(2; 5)$." },
+        { "id": "C", "text": "$(-3; 1)$." },
+        { "id": "D", "text": "$(-1; 2)$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Với $k = 1$, $f(x) = x^4 - 6x^2$. Dùng SHIFT $\\int$ (tính $d/dx$) tại $x = 3$ (thuộc $(2; 5)$) ra giá trị dương $\\Rightarrow$ đồng biến trên $(2; 5)$."
+    },
+    {
+      "id": "hsa-c1-d02-q08",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "**Dựa vào các dữ kiện sau để trả lời các câu hỏi từ 7 đến 9:** Cho hàm số $f(x) = x^4 + 4(k-1)x^3 + 6(k-2)x^2$.\n\nVới $k = 1$, giá trị nguyên lớn nhất của $m$ sao cho $m < g(x) = f(x) + 4x - 2$ với mọi $x \\in (2; 4)$ là:",
+      "options": [
+        { "id": "A", "text": "$-2$." },
+        { "id": "B", "text": "$-1$." },
+        { "id": "C", "text": "$0$." },
+        { "id": "D", "text": "$1$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Đáp án PDF ghi B ($-1$). Với $k = 1$, $g(x) = x^4 - 6x^2 + 4x - 2$. Vào MENU 8 khảo sát trên $(2; 4)$: tại sát cận $x = 2$, $g(2) = 16 - 24 + 8 - 2 = -2$. [Lưu ý rà soát: nếu $\\inf_{(2;4)} g(x) = -2$ thì $m < g(x) \\forall x \\in (2;4) \\Leftrightarrow m \\le -2$, nên giá trị nguyên lớn nhất là $-2$ (A), trong khi PDF ghi đáp án B.]"
+    },
+    {
+      "id": "hsa-c1-d02-q09",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "**Dựa vào các dữ kiện sau để trả lời các câu hỏi từ 7 đến 9:** Cho hàm số $f(x) = x^4 + 4(k-1)x^3 + 6(k-2)x^2$.\n\nCó bao nhiêu giá trị nguyên của tham số $k$ thuộc đoạn $[-5; 5]$ để hàm số $f(x)$ có cực tiểu mà không có cực đại?",
+      "options": [
+        { "id": "A", "text": "$4$." },
+        { "id": "B", "text": "$3$." },
+        { "id": "C", "text": "$5$." },
+        { "id": "D", "text": "$2$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Hàm bậc 4 có cực tiểu không có cực đại khi $f'(x) = 0$ chỉ có đúng 1 nghiệm đổi dấu từ âm sang dương. Kiểm tra trực tiếp từng $k \\in \\{-5, \\dots, 5\\}$ bằng MENU 9 2 3."
+    },
+    {
+      "id": "hsa-c1-d02-q10",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Tiền lương tháng (triệu đồng) của nhân viên công ty Z được thống kê như sau:\n\n| Lương (triệu đồng) | $[10; 15)$ | $[15; 20)$ | $[20; 25)$ | $[25; 30)$ |\n| --- | --- | --- | --- | --- |\n| Số nhân viên | $12$ | $a$ | $50$ | $b$ |\n\nBiết $a, b \\in \\mathbb{N}$, $25 < a < 50$, $a - b = 8$ và mốt của mẫu số liệu xấp xỉ $21{,}54$. Mệnh đề nào dưới đây đúng?",
+      "options": [
+        { "id": "A", "text": "$a \\in (25; 30)$." },
+        { "id": "B", "text": "$a \\in [30; 35)$." },
+        { "id": "C", "text": "$a \\in [35; 42)$." },
+        { "id": "D", "text": "$a \\in [42; 50)$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Thế $b = a - 8$ vào công thức mốt: $20 + \\frac{50 - a}{(50 - a) + (50 - (a - 8))} \\cdot 5 = 21.54$. Bấm SHIFT SOLVE ra $a \\approx 34 \\in [30; 35)$."
+    },
+    {
+      "id": "hsa-c1-d02-q11",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Phương trình đường thẳng đi qua hai điểm cực trị của đồ thị hàm số $y = \\dfrac{x^2 + 2x + 4}{x + 1}$ là:",
+      "options": [
+        { "id": "A", "text": "$y = 2x + 2$." },
+        { "id": "B", "text": "$y = 2x - 2$." },
+        { "id": "C", "text": "$y = x + 2$." },
+        { "id": "D", "text": "$y = 2x + 1$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Mẹo nhanh: Đường thẳng qua 2 cực trị của hàm $y = \\frac{u(x)}{v(x)}$ luôn là $y = \\frac{u'(x)}{v'(x)} = \\frac{2x + 2}{1} = 2x + 2$."
+    },
+    {
+      "id": "hsa-c1-d02-q12",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho mặt cầu $(S): (x-2)^2 + (y+1)^2 + (z-3)^2 = 16$ và đường thẳng $d: \\dfrac{x-1}{1} = \\dfrac{y}{2} = \\dfrac{z+1}{-2}$. Có bao nhiêu điểm $M$ thuộc trục $Oy$ với tung độ là số nguyên mà từ $M$ kẻ được hai tiếp tuyến tới $(S)$ sao cho hai tiếp tuyến đó cùng vuông góc với $d$?",
+      "correctAnswers": ["3"],
+      "points": 1,
+      "explanation": "Nhập điều kiện khoảng cách từ $M(0; m; 0)$ đến mặt cầu và góc tạo bởi mặt phẳng qua $M$ vuông góc $d$. Dùng MENU 8 quét $m$ nguyên được $3$ điểm."
+    },
+    {
+      "id": "hsa-c1-d02-q13",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = x^3 - 3x^2 - 9x$. Biết $a, b$ là các số thực thay đổi thỏa mãn $a < 0 < b$. Khi biểu thức $T = \\int_a^0 f(x)\\,dx - \\int_0^b f(x)\\,dx$ đạt giá trị lớn nhất thì giá trị của $2b - a$ bằng bao nhiêu?",
+      "options": [
+        { "id": "A", "text": "$10$." },
+        { "id": "B", "text": "$12$." },
+        { "id": "C", "text": "$9$." },
+        { "id": "D", "text": "$11$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "$T$ đạt lớn nhất khi $a$ là nghiệm âm nhỏ nhất ($a = -3$ hoặc theo biên đổi dấu của $f(x)$). Giải phương trình $f(x) = 0$ bằng MENU 9 2 3."
+    },
+    {
+      "id": "hsa-c1-d02-q14",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + z^2 - 2mx + 2(m-1)y - 2mz + 2m^2 + 4 = 0$ và mặt phẳng $(P): x - y + z + 2 = 0$. Có bao nhiêu giá trị nguyên của $m$ để $(P)$ và $(S)$ không có điểm chung?",
+      "options": [
+        { "id": "A", "text": "$2$." },
+        { "id": "B", "text": "$3$." },
+        { "id": "C", "text": "$4$." },
+        { "id": "D", "text": "$5$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Điều kiện $(P)$ và $(S)$ không cắt nhau là $d(I, (P)) > R$. Dùng MENU 8 quét $m \\in [-5; 5]$, đếm số $m$ thỏa mãn $R^2 > 0$ và $d^2 > R^2$ được $3$ giá trị."
+    },
+    {
+      "id": "hsa-c1-d02-q15",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Khi đó, sin của góc tạo bởi đường thẳng $AC$ và mặt phẳng $(A'BD)$ bằng:",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{\\sqrt{6}}{3}$." },
+        { "id": "B", "text": "$\\dfrac{\\sqrt{3}}{3}$." },
+        { "id": "C", "text": "$\\dfrac{1}{2}$." },
+        { "id": "D", "text": "$\\dfrac{\\sqrt{2}}{2}$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Đáp án PDF ghi B. [Lưu ý rà soát: Lời giải PDF gắn hệ trục $A(0;0;0), B(1;0;0), D(0;1;0), A'(0;0;1)$, tính $\\vec{AC}=(1;1;0), \\vec{n}_{(A'BD)}=[\\vec{A'B},\\vec{A'D}]=(1;1;1)$, rồi ra $\\sin\\alpha = \\frac{|\\vec{AC}\\cdot\\vec{n}|}{|\\vec{AC}|\\cdot|\\vec{n}|} = \\frac{2}{\\sqrt{6}} = \\frac{\\sqrt{6}}{3}$ (ứng với đáp án A).]"
+    },
+    {
+      "id": "hsa-c1-d02-q16",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Một trường đại học xét tuyển bằng hai phương thức: xét điểm thi THPT và xét học bạ. Có $75\\%$ thí sinh đăng kí xét điểm thi THPT với tỉ lệ trúng tuyển là $0{,}65$; số còn lại xét học bạ với tỉ lệ trúng tuyển là $0{,}8$. Chọn ngẫu nhiên một thí sinh đã trúng tuyển, xác suất để thí sinh đó xét điểm thi THPT xấp xỉ bằng:",
+      "options": [
+        { "id": "A", "text": "$0{,}7091$." },
+        { "id": "B", "text": "$0{,}6854$." },
+        { "id": "C", "text": "$0{,}7215$." },
+        { "id": "D", "text": "$0{,}6522$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Theo công thức Bayes: $\\dfrac{0.75 \\times 0.65}{0.75 \\times 0.65 + 0.25 \\times 0.8} \\approx 0.7091$."
+    },
+    {
+      "id": "hsa-c1-d02-q17",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Để hàm số $y = x^3 - 3x^2 - mx + 2m + 1$ nghịch biến trên đoạn $[0; 4]$ thì giá trị nguyên nhỏ nhất của tham số $m$ là:",
+      "options": [
+        { "id": "A", "text": "$24$." },
+        { "id": "B", "text": "$25$." },
+        { "id": "C", "text": "$23$." },
+        { "id": "D", "text": "$22$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "$y' = 3x^2 - 6x - m \\le 0\\;\\forall x \\in [0; 4] \\Leftrightarrow m \\ge \\max_{[0;4]}(3x^2 - 6x) = 24$."
+    },
+    {
+      "id": "hsa-c1-d02-q18",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Các đường tiệm cận của đồ thị hàm số $y = \\dfrac{-x^2 + 2x - 2}{x - 1}$ tạo với trục tung $Oy$ một tam giác có diện tích bằng bao nhiêu?",
+      "correctAnswers": ["1"],
+      "points": 1,
+      "explanation": "Chia đa thức: $y = -x + 1 - \\frac{1}{x - 1}$. Tiệm cận đứng $x = 1$, tiệm cận xiên $y = -x + 1$. Đáp số trong PDF gốc ghi: 1. [Lưu ý rà soát: cần kiểm tra lại đề bài vì hai tiệm cận $x=1$ và $y=-x+1$ cắt nhau tại $(1;0)$, chỉ $y=-x+1$ cắt $Oy$ tại $(0;1)$ nên không tạo thành tam giác với $Oy$.]"
+    },
+    {
+      "id": "hsa-c1-d02-q19",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Có bao nhiêu giá trị nguyên của tham số $k$ để hàm số $f(x) = \\dfrac{1}{3}x^3 + kx^2 + (2k^2 - 5k + 2)x + 3$ có hai điểm cực trị phân biệt?",
+      "options": [
+        { "id": "A", "text": "$3$." },
+        { "id": "B", "text": "$4$." },
+        { "id": "C", "text": "$5$." },
+        { "id": "D", "text": "$6$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Đáp án PDF ghi A ($3$). [Lưu ý rà soát: Lời giải trong PDF tính $\\Delta' = k^2 - (2k^2 - 5k + 2) = -k^2 + 5k - 2 > 0 \\Leftrightarrow 0.43 < k < 4.56$, và kết luận có 4 số nguyên ($1, 2, 3, 4$), ứng với đáp án B.]"
+    },
+    {
+      "id": "hsa-c1-d02-q20",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(1; 3; -1)$, $B(-4; -2; 4)$ và mặt phẳng $(P): x + 2y + 2z - 6 = 0$. Gọi $M$ là điểm thay đổi trên $(P)$. Giá trị nhỏ nhất của $S = MA^2 + 4MB^2$ là:",
+      "options": [
+        { "id": "A", "text": "$120$." },
+        { "id": "B", "text": "$125$." },
+        { "id": "C", "text": "$130$." },
+        { "id": "D", "text": "$118$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Tìm điểm $I$ thỏa mãn $\\vec{IA} + 4\\vec{IB} = \\vec{0} \\Rightarrow I(-3; -1; 3)$. Tính $d(I, (P))$ và $IA, IB$ bằng MENU 5."
+    },
+    {
+      "id": "hsa-c1-d02-q21",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $y = f(x)$ có bảng biến thiên của đạo hàm $f'(x)$ sao cho $f'(x)$ đạt cực đại tại $x = 1$ với $f'(1) = 5$, đạt cực tiểu tại $x = 3$ với $f'(3) = -2$, và $\\lim_{x\\to -\\infty} f'(x) = -\\infty$, $\\lim_{x\\to +\\infty} f'(x) = +\\infty$. Hàm số $g(x) = f(2x - 1) + 2x + 5$ có bao nhiêu điểm cực trị?",
+      "options": [
+        { "id": "A", "text": "$1$." },
+        { "id": "B", "text": "$2$." },
+        { "id": "C", "text": "$3$." },
+        { "id": "D", "text": "$4$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Lập BBT cho $g'(x) = 2f'(2x - 1) + 2 = 0 \\Leftrightarrow f'(2x - 1) = -1$. Dựa vào cực đại $5$ và cực tiểu $-2$ của $f'$, đường $y = -1$ cắt đồ thị tại 3 điểm phân biệt."
+    },
+    {
+      "id": "hsa-c1-d02-q22",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Giá trị nhỏ nhất của hàm số $f(x) = \\left(\\dfrac{2x}{x^2 + 1}\\right)^2 - 6\\dfrac{2x}{x^2 + 1} + 2$ là:",
+      "options": [
+        { "id": "A", "text": "$-3$." },
+        { "id": "B", "text": "$-7$." },
+        { "id": "C", "text": "$-5$." },
+        { "id": "D", "text": "$9$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Đặt $t = \\frac{2x}{x^2 + 1} \\in [-1; 1]$. Vào MENU 8 nhập $f(t) = t^2 - 6t + 2$, Start: $-1$, End: $1$, Step: $0.1$. Thấy ngay $\\min = -3$ tại $t = 1$."
+    },
+    {
+      "id": "hsa-c1-d02-q23",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Gọi $F(x)$ là một nguyên hàm của hàm số $f(x) = \\dfrac{x + 7}{x^2 + x - 2}$. Mệnh đề nào dưới đây đúng?",
+      "options": [
+        { "id": "A", "text": "$F(x) = \\dfrac{8}{3}\\ln|x - 1| - \\dfrac{5}{3}\\ln|x + 2| + C$." },
+        { "id": "B", "text": "$F(x) = 3\\ln|x - 1| - 2\\ln|x + 2| + C$." },
+        { "id": "C", "text": "$F(x) = \\dfrac{8}{3}\\ln|x - 1| + \\dfrac{5}{3}\\ln|x + 2| + C$." },
+        { "id": "D", "text": "$F(x) = 2\\ln|x - 1| - 3\\ln|x + 2| + C$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Chọn $x = 2$. Bấm $f(2) = \\frac{9}{4} = 2.25$. Dùng phím đạo hàm SHIFT $\\int$ tại $x = 2$ cho từng đáp án, đáp án A cho kết quả $2.25$."
+    },
+    {
+      "id": "hsa-c1-d02-q24",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $y = f(x)$ có đạo hàm trên $\\mathbb{R}$, đạt cực tiểu tại $x = -1$ với $f(-1) = -3$, đạt cực đại tại $x = 1$ với $f(1) = 3$, $\\lim_{x\\to -\\infty} f(x) = +\\infty$, $\\lim_{x\\to +\\infty} f(x) = -\\infty$. Phương trình $f^2(x) - 4|f(x)| + 3 = 0$ có bao nhiêu nghiệm?",
+      "correctAnswers": ["6"],
+      "points": 1,
+      "explanation": "Giải phương trình bậc 2 cho $|f(x)|$: ra $|f(x)| = 1$ hoặc $|f(x)| = 3$, tức $f(x) \\in \\{1, -1, 3, -3\\}$. Đếm số giao điểm dựa trên BBT."
+    },
+    {
+      "id": "hsa-c1-d02-q25",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = 3^x$. Gọi $F(x)$ là một nguyên hàm của $f(x)$ thỏa mãn $F(0) = \\dfrac{1}{\\ln 3}$. Số tự nhiên $n$ thỏa mãn $F(0) + F(1) + \\cdots + F(n) = \\dfrac{1}{2\\ln 3}(3^{16} - 1)$ là:",
+      "options": [
+        { "id": "A", "text": "$14$." },
+        { "id": "B", "text": "$15$." },
+        { "id": "C", "text": "$16$." },
+        { "id": "D", "text": "$17$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Tìm $F(x) = \\frac{3^x}{\\ln 3}$. Dùng phím $\\sum$ nhập $\\sum_{x=0}^n \\frac{3^x}{\\ln 3}$, thử $n = 15$ khớp với $\\frac{1}{2\\ln 3}(3^{16} - 1)$."
+    },
+    {
+      "id": "hsa-c1-d02-q26",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Biết $\\displaystyle\\int_0^{t/2} \\dfrac{2\\sin^3 x}{1 + \\cos x}\\,dx = \\dfrac{1}{2}$ với $0 < t < 2\\pi$. Khi đó, $t$ thuộc khoảng nào sau đây?",
+      "options": [
+        { "id": "A", "text": "$(0; 1)$." },
+        { "id": "B", "text": "$(1; 2)$." },
+        { "id": "C", "text": "$(2; 3)$." },
+        { "id": "D", "text": "$(3; 4)$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Nhập tích phân $\\int_0^{t/2} \\frac{2\\sin^3 x}{1+\\cos x}\\,dx - 0.5$. Dùng CALC thử giá trị giữa của từng khoảng ($0.5, 1.5, 2.5, 3.5$), xem khoảng nào đổi dấu."
+    },
+    {
+      "id": "hsa-c1-d02-q27",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho tam giác $ABC$. Có bao nhiêu điểm $M$ trong mặt phẳng thỏa mãn đồng thời hai điều kiện $(\\vec{MA} + \\vec{MB}) \\cdot (\\vec{MA} + \\vec{MC}) = 0$ và $|\\vec{MA} + \\vec{MB}| = |\\vec{MA} + \\vec{MC}|$?",
+      "options": [
+        { "id": "A", "text": "$1$." },
+        { "id": "B", "text": "$2$." },
+        { "id": "C", "text": "$4$." },
+        { "id": "D", "text": "Vô số." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Gọi $I, J$ lần lượt là trung điểm $AB, AC$. Phương trình trở thành $MI \\perp MJ$ và $MI = MJ \\Rightarrow M$ là giao điểm của đường trung trực $IJ$ và đường tròn đường kính $IJ$ (có 2 điểm)."
+    },
+    {
+      "id": "hsa-c1-d02-q28",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho $\\displaystyle\\int_1^2 \\dfrac{3x + 7}{x^2 + 3x + 2}\\,dx = a\\ln 2 + b\\ln 3 + c\\ln 4$ với $a, b, c$ là các số nguyên. Giá trị của $S = 2a + 3b + c + 50$ bằng bao nhiêu?",
+      "correctAnswers": ["54"],
+      "points": 1,
+      "explanation": "Bấm tích phân $\\int_1^2 \\frac{3x+7}{x^2+3x+2}\\,dx$, lưu vào $A$. Bấm $e^A$ rồi dùng SHIFT FACT để tách thừa số nguyên tố tìm $a, b, c$. Đáp số: $54$."
+    },
+    {
+      "id": "hsa-c1-d02-q29",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong mặt phẳng $Oxy$, cho $A(-1; 3)$, $B(5; 2)$ và đường thẳng $d: x - y = 0$. Điểm $M$ di động trên $d$. Giá trị lớn nhất của $|MA - MB|$ bằng bao nhiêu?",
+      "correctAnswers": ["√37", "sqrt(37)", "\\sqrt{37}", "sqrt37"],
+      "points": 1,
+      "explanation": "Kiểm tra $A, B$ cùng phía so với $d$. Nếu cùng phía thì $\\max |MA - MB| = AB = \\sqrt{(5+1)^2 + (2-3)^2} = \\sqrt{37}$."
+    },
+    {
+      "id": "hsa-c1-d02-q30",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, mặt cầu $(S)$ có tâm thuộc đường thẳng $d: \\dfrac{x-1}{2} = \\dfrac{y-2}{-1} = \\dfrac{z+3}{-4}$ và tiếp xúc với cả ba mặt phẳng tọa độ $(Oxy), (Oxz), (Oyz)$. Đường kính của mặt cầu $(S)$ bằng:",
+      "options": [
+        { "id": "A", "text": "$2$." },
+        { "id": "B", "text": "$4$." },
+        { "id": "C", "text": "$6$." },
+        { "id": "D", "text": "$8$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Tham số hóa tâm $I(1 + 2t; 2 - t; -3 - 4t)$. Mặt cầu tiếp xúc 3 mặt phẳng tọa độ $\\Leftrightarrow |x_I| = |y_I| = |z_I|$. Bấm SHIFT SOLVE tìm $t$, suy ra đường kính $2R = 4$."
+    },
+    {
+      "id": "hsa-c1-d02-q31",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho điểm $E(2; -2; 1)$ và mặt phẳng $(P): x - y + 2z - 5 = 0$. Biết $N(a; b; c)$ là điểm đối xứng với $E$ qua $(P)$. Tổng $a + b + c$ bằng:",
+      "options": [
+        { "id": "A", "text": "$0$." },
+        { "id": "B", "text": "$1$." },
+        { "id": "C", "text": "$-1$." },
+        { "id": "D", "text": "$2$." }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Tính nhanh $t = -\\frac{2(1(2) - 1(-2) + 2(1) - 5)}{1^2 + (-1)^2 + 2^2} = -\\frac{1}{3}$. Nhân tọa độ vectơ pháp tuyến để ra $N$."
+    },
+    {
+      "id": "hsa-c1-d02-q32",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho mặt phẳng $(P): x + 2y - 2z + 3 = 0$ và hai điểm $A(1; 0; 2)$, $B(3; 2; 0)$. Gọi $d$ là đường thẳng đi qua $A$, song song với $(P)$ sao cho khoảng cách từ $B$ đến $d$ là nhỏ nhất. Một vectơ chỉ phương của $d$ là:",
+      "options": [
+        { "id": "A", "text": "$(2; -1; 0)$." },
+        { "id": "B", "text": "$(2; 2; 3)$." },
+        { "id": "C", "text": "$(0; 1; 1)$." },
+        { "id": "D", "text": "$(4; 1; 3)$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Tìm hình chiếu vuông góc của $B$ lên mặt phẳng qua $A$ song song $(P)$. Tính tích có hướng bằng MENU 5."
+    },
+    {
+      "id": "hsa-c1-d02-q33",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho $A(1; -2; 0)$, $B(2; 1; -1)$, $C(0; 3; 2)$. Gọi $M$ là điểm di động trên mặt phẳng $z = 1$. Giá trị nhỏ nhất của $S = |\\vec{AM} - 2\\vec{BM} + 3\\vec{CM}|$ bằng bao nhiêu?",
+      "correctAnswers": ["3"],
+      "points": 1,
+      "explanation": "Tìm tọa độ điểm $I$ thỏa mãn $\\vec{IA} - 2\\vec{IB} + 3\\vec{IC} = \\vec{0}$. Khi đó $S = 2|MI|$, nhỏ nhất khi $M$ là hình chiếu của $I$ lên $z = 1$."
+    },
+    {
+      "id": "hsa-c1-d02-q34",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành, $I$ là trung điểm $BC$. Gọi $E$ thuộc đoạn $SD$ sao cho $SE = 2DE$. Đường thẳng $AI$ cắt $CD$ tại $N$, $EN$ cắt $SC$ tại $F$. Tỉ số thể tích $\\dfrac{V_{S.BEF}}{V_{S.BCD}}$ bằng:",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{1}{3}$." },
+        { "id": "B", "text": "$\\dfrac{2}{9}$." },
+        { "id": "C", "text": "$\\dfrac{1}{6}$." },
+        { "id": "D", "text": "$\\dfrac{4}{15}$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Áp dụng tỉ số thể tích Simson và định lý Menelaus cho tam giác $SCD$."
+    },
+    {
+      "id": "hsa-c1-d02-q35",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Một bàn tròn có $11$ người ngồi mang các số áo từ $1$ đến $10$ và một người mang số áo $12$. Khẳng định nào sau đây là **sai**?",
+      "options": [
+        { "id": "A", "text": "Tổng các số áo của $3$ người bất kì ngồi cạnh nhau luôn $\\ge 6$." },
+        { "id": "B", "text": "Tổng các số áo của $3$ người bất kì ngồi cạnh nhau luôn $\\le 31$." },
+        { "id": "C", "text": "Luôn tồn tại $3$ người ngồi cạnh nhau có tổng các số áo $\\ge 19$." },
+        { "id": "D", "text": "Mọi nhóm $3$ người ngồi cạnh nhau đều có tổng các số áo $\\le 18$." }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Tổng các số áo là $1 + 2 + \\cdots + 10 + 12 = 67$. Trung bình 3 người liên tiếp là $\\frac{67 \\times 3}{11} \\approx 18.27 > 18$, nên luôn tồn tại 3 người $\\ge 19$. Do đó D sai."
+    },
+    {
+      "id": "hsa-c1-d02-q36",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho hai mặt phẳng $(P): x + y - z + 2 = 0$ và $(Q): 2x - y + z - 5 = 0$. Giao tuyến của $(P)$ và $(Q)$ có phương trình là:",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{x - 1}{0} = \\dfrac{y + 3}{1} = \\dfrac{z}{1}$." },
+        { "id": "B", "text": "$\\dfrac{x - 1}{0} = \\dfrac{y - 3}{1} = \\dfrac{z}{1}$." },
+        { "id": "C", "text": "$\\dfrac{x + 1}{0} = \\dfrac{y + 3}{1} = \\dfrac{z}{1}$." },
+        { "id": "D", "text": "$\\dfrac{x - 1}{1} = \\dfrac{y + 3}{0} = \\dfrac{z}{1}$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Chọn điểm $M(1; -3; 0)$ ở đáp án A, thế vào cả $(P)$ và $(Q)$ đều bằng $0 \\Rightarrow$ thỏa mãn."
+    },
+    {
+      "id": "hsa-c1-d02-q37",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Một ô tô khởi hành với vận tốc $v_1(t) = 2t + 10$ (m/s). Sau $5$ giây, tài xế phanh gấp và xe chuyển động với vận tốc $v_2(t) = 20 - 4t$ (m/s) cho đến khi dừng hẳn. Tổng quãng đường ô tô đi được từ lúc khởi hành đến khi dừng hẳn là bao nhiêu mét?",
+      "correctAnswers": ["125"],
+      "points": 1,
+      "explanation": "Quãng đường giai đoạn 1: $\\int_0^5 (2t + 10)\\,dt = 75$ m. Xe dừng khi $v_2(t) = 0 \\Rightarrow t = 5$. Quãng đường giai đoạn 2: $\\int_0^5 (20 - 4t)\\,dt = 50$ m. Tổng: $75 + 50 = 125$ m."
+    },
+    {
+      "id": "hsa-c1-d02-q38",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $y = f(x) > 0$ có đạo hàm liên tục trên $(0; +\\infty)$, thỏa mãn $f'(x) + 2xf^2(x) = 0$ và $f(1) = \\dfrac{1}{2}$. Giá trị của biểu thức $P = 12[f(1) + f(2) + f(3)]$ bằng bao nhiêu?",
+      "correctAnswers": ["10"],
+      "points": 1,
+      "explanation": "Đáp số PDF ghi: 10. [Lưu ý rà soát: Lời giải PDF chia 2 vế cho $f^2(x)$ được $-\\left(\\frac{1}{f(x)}\\right)' = -2x \\Rightarrow \\frac{1}{f(x)} = x^2 + C$. Vì $f(1) = 1/2 \\Rightarrow C = 1 \\Rightarrow f(x) = \\frac{1}{x^2+1}$. Bấm máy: $12\\left(\\frac{1}{2} + \\frac{1}{5} + \\frac{1}{10}\\right) = 9.6$, làm tròn là $10$.]"
+    },
+    {
+      "id": "hsa-c1-d02-q39",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình chữ nhật với $AB = 6$ cm, $BC = 8$ cm, $SA = 6$ cm và $SA \\perp (ABCD)$. Khoảng cách giữa hai đường thẳng $AC$ và $SB$ bằng:",
+      "options": [
+        { "id": "A", "text": "$4$ cm." },
+        { "id": "B", "text": "$3\\sqrt{2}$ cm." },
+        { "id": "C", "text": "$\\dfrac{24}{7}$ cm." },
+        { "id": "D", "text": "$3$ cm." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Gắn hệ trục $A(0;0;0), B(6;0;0), D(0;8;0), S(0;0;6)$. Vào MENU 5 tính $\\dfrac{|[\\vec{AC}, \\vec{SB}] \\cdot \\vec{AS}|}{|[\\vec{AC}, \\vec{SB}]|}$."
+    },
+    {
+      "id": "hsa-c1-d02-q40",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho cấp số cộng $(u_n)$ có $S_k$ là tổng $k$ số hạng đầu. Biết rằng $S_m = S_n$ với $m \\neq n$. Tổng của $m + n$ số hạng đầu tiên $S_{m+n}$ bằng bao nhiêu?",
+      "correctAnswers": ["0"],
+      "points": 1,
+      "explanation": "Tính chất cấp số cộng: Nếu $S_m = S_n$ ($m \\neq n$) thì luôn có $S_{m+n} = 0$. (Có thể thử nhanh với $u_1 = 3, d = -2, m = 1, n = 3$)."
+    },
+    {
+      "id": "hsa-c1-d02-q41",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Phương trình $\\log_3\\{1 + \\log_2[1 + 2\\log_2(x - 3)]\\} = 1$ có nghiệm bằng bao nhiêu?",
+      "correctAnswers": ["5"],
+      "points": 1,
+      "explanation": "Nhập $\\log_3(1 + \\log_2(1 + 2\\log_2(x - 3))) - 1 = 0$, bấm SHIFT SOLVE tại $x = 5$."
+    },
+    {
+      "id": "hsa-c1-d02-q42",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong một hội nghị có $7$ đại biểu xếp ngồi theo hàng ngang, gồm $3$ đại biểu Việt Nam, $2$ đại biểu Nhật Bản, $1$ đại biểu Hàn Quốc và $1$ đại biểu Pháp. Xác suất để các đại biểu cùng quốc gia ngồi cạnh nhau là:",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{1}{35}$." },
+        { "id": "B", "text": "$\\dfrac{2}{35}$." },
+        { "id": "C", "text": "$\\dfrac{1}{21}$." },
+        { "id": "D", "text": "$\\dfrac{1}{42}$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Bấm một dòng: $\\dfrac{4! \\times 3! \\times 2!}{7!} = \\dfrac{2}{35}$."
+    },
+    {
+      "id": "hsa-c1-d02-q43",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Một câu lạc bộ có $90$ thành viên, mỗi người thích ít nhất một trong ba môn: Bóng đá, Bóng rổ, Cầu lông. Có $45$ người thích Bóng đá, $40$ người thích Bóng rổ, $30$ người thích Cầu lông, $10$ người thích cả Bóng đá và Bóng rổ, $8$ người thích cả Bóng đá và Cầu lông, $4$ người thích cả ba môn. Chọn ngẫu nhiên một người thích Bóng rổ, biết người đó không thích Bóng đá. Xác suất người đó thích Cầu lông (giả sử số người chỉ thích Bóng rổ và Cầu lông là $6$) là:",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{1}{5}$." },
+        { "id": "B", "text": "$\\dfrac{3}{20}$." },
+        { "id": "C", "text": "$\\dfrac{1}{6}$." },
+        { "id": "D", "text": "$\\dfrac{2}{15}$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Dùng biểu đồ Ven: Số người thích Bóng rổ nhưng không thích Bóng đá là $40 - 10 = 30$. Xác suất cần tìm: $\\frac{6}{30} = \\frac{1}{5}$."
+    },
+    {
+      "id": "hsa-c1-d02-q44",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Chiều cao (cm) của một giống cây ăn quả được thống kê như sau:\n\n| Chiều cao (cm) | $[0; 10)$ | $[10; 20)$ | $[20; 30)$ | $[30; 40)$ | $[40; 50)$ |\n| --- | --- | --- | --- | --- | --- |\n| Số cây | $120$ | $240$ | $360$ | $200$ | $80$ |\n\nKhoảng tứ phân vị của mẫu số liệu trên xấp xỉ bằng:",
+      "options": [
+        { "id": "A", "text": "$16{,}4$." },
+        { "id": "B", "text": "$15{,}2$." },
+        { "id": "C", "text": "$17{,}1$." },
+        { "id": "D", "text": "$18{,}3$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Tổng $N = 1000$. $Q_1$ tại vị trí $250$ thuộc $[10; 20)$, $Q_3$ tại vị trí $750$ thuộc $[30; 40)$. Áp công thức nội suy tính $Q_3 - Q_1$ được $16.4$."
+    },
+    {
+      "id": "hsa-c1-d02-q45",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Bảng điểm tổng kết của Minh như sau:\n\n| Môn | Toán | Lí | Hóa | Văn | Sử | Địa | Sinh | Anh |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Điểm | $x$ | $y$ | $8{,}5$ | $8{,}0$ | $8{,}8$ | $9{,}0$ | $8{,}2$ | $9{,}2$ |\n\nBiết điểm trung bình các môn là $8{,}5$ (Toán và Văn hệ số $2$, các môn còn lại hệ số $1$) và điểm Toán cao hơn điểm Lí $0{,}4$ điểm. Điểm môn Toán của Minh là bao nhiêu?",
+      "correctAnswers": ["8.6", "8,6"],
+      "points": 1,
+      "explanation": "Nhập phương trình: $\\dfrac{2x + (x - 0.4) + 8.5 + 2(8.0) + 8.8 + 9.0 + 8.2 + 9.2}{10} = 8.5$. Bấm SHIFT SOLVE ra $x = 8.6$."
+    },
+    {
+      "id": "hsa-c1-d02-q46",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $y = \\sqrt{x + 1} + \\sqrt{3x - 2}$. Biết $y'(2) = \\dfrac{a}{\\sqrt{3}} + \\dfrac{b}{2}$ với $a, b \\in \\mathbb{Q}$. Tổng $2a + 4b$ bằng bao nhiêu?",
+      "correctAnswers": ["4"],
+      "points": 1,
+      "explanation": "Đáp số PDF ghi: 4. [Lưu ý rà soát: tính trực tiếp $y'(2) = \\frac{1}{2\\sqrt{3}} + \\frac{3}{2\\sqrt{4}} = \\frac{1/2}{\\sqrt{3}} + \\frac{3/2}{2}$, suy ra $a = \\frac{1}{2}, b = \\frac{3}{2} \\Rightarrow 2a + 4b = 7$, lệch so với đáp số 4 trong PDF.]"
+    },
+    {
+      "id": "hsa-c1-d02-q47",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho các biến cố $A, B, C$ thỏa mãn $P(A \\cup B) = \\dfrac{2}{3}$, $P(C) = \\dfrac{1}{4}$, $P(A \\cup B \\cup C) = \\dfrac{5}{6}$. Xác suất có điều kiện $P(C \\mid (A \\cup B))$ bằng:",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{1}{8}$." },
+        { "id": "B", "text": "$\\dfrac{1}{6}$." },
+        { "id": "C", "text": "$\\dfrac{1}{4}$." },
+        { "id": "D", "text": "$\\dfrac{1}{12}$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Tính $P(C \\cap (A \\cup B)) = P(A \\cup B) + P(C) - P(A \\cup B \\cup C) = \\frac{2}{3} + \\frac{1}{4} - \\frac{5}{6} = \\frac{1}{12}$. Do đó $P(C \\mid (A \\cup B)) = \\frac{1/12}{2/3} = \\frac{1}{8}$."
+    },
+    {
+      "id": "hsa-c1-d02-q48",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x)$ bậc bốn có đạo hàm $f'(x) = x(x - 1)(x + 1)$. Đặt $g(x) = f(x) + 2x - 1$. Điều kiện của $m$ để $m > g(x)$ với mọi $x \\in (0; 2)$ là:",
+      "options": [
+        { "id": "A", "text": "$m > f(2) + 3$." },
+        { "id": "B", "text": "$m \\ge f(2) + 3$." },
+        { "id": "C", "text": "$m \\ge f(0) - 1$." },
+        { "id": "D", "text": "$m > f(0) - 1$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "$g'(x) = x(x-1)(x+1) + 2 > 0$ trên $(0; 2) \\Rightarrow g(x)$ đồng biến. [Lưu ý rà soát: PDF ghi đáp án A ($m > f(2) + 3$), trong khi lời giải PDF viết $m \\ge g(2) = f(2) + 3$ (đáp án B) vì $(0; 2)$ là khoảng mở.]"
+    },
+    {
+      "id": "hsa-c1-d02-q49",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Hộp I có $4$ bi đen, $2$ bi trắng, $2$ bi vàng. Hộp II có $3$ bi đen, $4$ bi trắng, $1$ bi vàng. Lấy ngẫu nhiên $1$ viên bi từ hộp I: nếu là bi đen thì bỏ thêm $2$ bi đen vào hộp II; nếu là bi trắng thì bỏ thêm $2$ bi trắng vào hộp II; nếu là bi vàng thì bỏ thêm $1$ bi vàng vào hộp II. Sau đó lấy ngẫu nhiên $1$ viên bi từ hộp II. Xác suất lấy được bi trắng ở hộp II bằng:",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{101}{240}$." },
+        { "id": "B", "text": "$\\dfrac{103}{240}$." },
+        { "id": "C", "text": "$\\dfrac{79}{180}$." },
+        { "id": "D", "text": "$\\dfrac{11}{24}$." }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Theo công thức xác suất toàn phần: $\\dfrac{4}{8}\\cdot\\dfrac{4}{10} + \\dfrac{2}{8}\\cdot\\dfrac{6}{10} + \\dfrac{2}{8}\\cdot\\dfrac{4}{9} = \\dfrac{11}{24}$."
+    },
+    {
+      "id": "hsa-c1-d02-q50",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Có bao nhiêu giá trị nguyên của tham số $m$ thỏa mãn $|m| \\le 4$ để hàm số\n$$y = \\dfrac{1}{\\sqrt{(m^2 - 4)x^2 - 2(m - 2)x + 2}}$$\nxác định với mọi $x \\in \\mathbb{R}$?",
+      "options": [
+        { "id": "A", "text": "$5$." },
+        { "id": "B", "text": "$4$." },
+        { "id": "C", "text": "$6$." },
+        { "id": "D", "text": "$3$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Thử trực tiếp từng số nguyên $m \\in \\{-4, \\dots, 4\\}$. Biểu thức trong căn luôn dương $\\forall x \\in \\mathbb{R}$ khi $a > 0, \\Delta' < 0$ (hoặc $m = 2$). Có $4$ giá trị $m$ thỏa mãn."
+    }
+  ]
+}

@@ -58,7 +58,7 @@ export function detectExamTypeFromRaw(
   raw: Record<string, unknown>,
   fallbackType: ExamType = 'TSA'
 ): ExamType {
-  const explicit = raw.exam_type ?? raw.examType ?? raw.ky_thi;
+  const explicit = raw.exam_type ?? raw.examType ?? raw.ky_thi ?? raw.track;
   if (explicit && String(explicit).trim()) {
     return normalizeExamType(explicit);
   }
@@ -293,10 +293,12 @@ export function normalizeImportedExamJson(
 
   let sections: ExamSection[] = rawSectionsList.map((obj, idx) => {
     const d = Number(obj.duration_minutes ?? obj.duration ?? 30);
+    const maxScoreNum = Number(obj.max_score);
     return {
       id: String(obj.id ?? obj.section_id ?? `sec-${idx + 1}`),
       title: String(obj.title ?? obj.section_name ?? obj.name ?? `Phần ${idx + 1}`),
       duration_minutes: Number.isFinite(d) && d > 0 ? d : 30,
+      ...(Number.isFinite(maxScoreNum) && maxScoreNum > 0 ? { max_score: maxScoreNum } : {}),
     };
   });
 
@@ -544,12 +546,17 @@ export function normalizeImportedExamJson(
   }
 
   const meta = getExamTypeMeta(exam_type);
+  const track =
+    typeof raw.track === 'string' && raw.track.trim()
+      ? raw.track.trim().toLowerCase()
+      : exam_type.toLowerCase();
 
   return {
     exam: {
       title,
       description,
       exam_type,
+      track,
       section,
       duration_minutes,
       anti_cheat,
