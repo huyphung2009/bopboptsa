@@ -428,6 +428,15 @@ export function normalizeImportedExamJson(
             ? `Nhập số (${String(q.unit)})...`
             : undefined,
       explanation: String(q.explanation ?? ''),
+      source: String(q.source ?? ''),
+      source_pdf: String(q.source_pdf ?? ''),
+      source_file: String(q.source_file ?? ''),
+      sourceExam: String(q.sourceExam ?? ''),
+      filename: String(q.filename ?? q.file ?? q.pdf ?? ''),
+      page: q.page as number | string | undefined,
+      page_number: q.page_number as number | string | undefined,
+      source_page: q.source_page as number | string | undefined,
+      meta: q.meta && typeof q.meta === 'object' ? q.meta as { source?: string; page?: number | string; [key: string]: unknown } : undefined,
       points:
         Number.isFinite(Number(q.points)) && Number(q.points) > 0
           ? Number(q.points)

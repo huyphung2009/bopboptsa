@@ -746,20 +746,24 @@ export const HomePage: React.FC<HomePageProps> = ({
             ) : filteredExams.length === 0 ? (
               <div className="glass-card rounded-[26px] p-12 text-center">
                 <p className="text-sm font-medium text-[#2a161b] dark:text-[#fff2f4]">
-                  Không tìm thấy đề thi phù hợp với bộ lọc hiện tại.
+                  {exams.length === 0
+                    ? 'Chưa có đề thi nào trong hệ thống.'
+                    : 'Không tìm thấy đề thi phù hợp với bộ lọc hiện tại.'}
                 </p>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setSelectedSection('ALL');
-                    setSearchQuery('');
-                    setOnlyProctored(false);
-                    setOnlyMultiSection(false);
-                  }}
-                  className="btn btn-pill btn-sm mt-4"
-                >
-                  Đặt lại bộ lọc
-                </button>
+                {exams.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setSelectedSection('ALL');
+                      setSearchQuery('');
+                      setOnlyProctored(false);
+                      setOnlyMultiSection(false);
+                    }}
+                    className="btn btn-pill btn-sm mt-4"
+                  >
+                    Đặt lại bộ lọc
+                  </button>
+                )}
               </div>
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">

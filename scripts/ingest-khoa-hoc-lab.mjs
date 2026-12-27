@@ -80,8 +80,8 @@ function classifyDifficulty(qType, qText) {
   return 'M1';
 }
 
-const pdfPath = fs.existsSync(path.join(ROOT, 'pdf_inbox', 'ÔN TẬP KHOA HỌC TSA (LAB).pdf'))
-  ? path.join(ROOT, 'pdf_inbox', 'ÔN TẬP KHOA HỌC TSA (LAB).pdf')
+const pdfPath = fs.existsSync(path.join(ROOT, 'pdf_inbox', 'tsa', 'ÔN TẬP KHOA HỌC TSA (LAB).pdf'))
+  ? path.join(ROOT, 'pdf_inbox', 'tsa', 'ÔN TẬP KHOA HỌC TSA (LAB).pdf')
   : path.join(ROOT, 'processed_pdfs', 'ÔN TẬP KHOA HỌC TSA (LAB).pdf');
 const existingKhClean = khoaHoc.filter((q) => q.source_pdf !== 'ÔN TẬP KHOA HỌC TSA (LAB).pdf');
 const cleanUsedIds = new Set([...toan, ...docHieu, ...existingKhClean].map((q) => q.id));

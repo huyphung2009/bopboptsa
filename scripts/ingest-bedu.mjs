@@ -56,7 +56,7 @@ const mapQType = (text) => {
 };
 
 const beduFiles = fs
-  .readdirSync(path.join(ROOT, 'pdf_inbox'))
+  .readdirSync(path.join(ROOT, 'pdf_inbox', 'tsa'))
   .filter((f) => /^BEDU \d+\.pdf$/i.test(f))
   .sort((a, b) => Number(a.match(/\d+/)[0]) - Number(b.match(/\d+/)[0]));
 
@@ -65,7 +65,7 @@ let totalDups = 0;
 const SCALE_200 = 200 / 72; // crisp figure page capture
 
 for (const fname of beduFiles) {
-  const inPath = path.join(ROOT, 'pdf_inbox', fname);
+  const inPath = path.join(ROOT, 'pdf_inbox', 'tsa', fname);
   const procPath = path.join(ROOT, 'processed_pdfs', fname);
   const tag = fname.replace(/\.pdf$/i, '').toLowerCase().replace(/\s+/g, '_');
   const doc = await pdfjs.getDocument({ data: new Uint8Array(fs.readFileSync(inPath)), verbosity: 0 }).promise;

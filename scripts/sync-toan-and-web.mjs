@@ -11,10 +11,10 @@ const IMG_OUT_DIR = path.join(ROOT, 'public', 'exam-images', 'tsa-ptk');
 fs.mkdirSync(IMG_OUT_DIR, { recursive: true });
 
 const PDF_MAP = {
-  aeck1: path.join(ROOT, 'pdf_inbox', 'AECK 1.pdf'),
-  aeck2: path.join(ROOT, 'pdf_inbox', 'AECK 2.pdf'),
-  aeck3: path.join(ROOT, 'pdf_inbox', 'AECK 3.pdf'),
-  aeck4: path.join(ROOT, 'pdf_inbox', 'AECK 4.pdf'),
+  aeck1: path.join(ROOT, 'pdf_inbox', 'tsa', 'AECK 1.pdf'),
+  aeck2: path.join(ROOT, 'pdf_inbox', 'tsa', 'AECK 2.pdf'),
+  aeck3: path.join(ROOT, 'pdf_inbox', 'tsa', 'AECK 3.pdf'),
+  aeck4: path.join(ROOT, 'pdf_inbox', 'tsa', 'AECK 4.pdf'),
 };
 
 const toan = JSON.parse(fs.readFileSync(path.join(BANK_DIR, 'toan.json'), 'utf8'));

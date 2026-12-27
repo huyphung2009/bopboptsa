@@ -16,6 +16,15 @@ type BlockSegment =
   | { type: 'html_table'; html: string }
   | { type: 'md_table'; headers: string[]; rows: string[][] };
 
+function renderBoldText(text: string): React.ReactNode[] {
+  return text.split(/(\*\*[^*]+\*\*)/g).filter(Boolean).map((part, index) => {
+    if (part.startsWith('**') && part.endsWith('**')) {
+      return <strong key={index}>{part.slice(2, -2)}</strong>;
+    }
+    return <React.Fragment key={index}>{part.replace(/\*\*/g, '')}</React.Fragment>;
+  });
+}
+
 /**
  * Splits text into plain text, inline math ($...$ or \(...\)),
  * and block math ($$...$$ or \[...\]).
@@ -72,7 +81,7 @@ function renderInlineMathSpan(text: string): React.ReactNode {
   const segments = parseMathSegments(text);
   return segments.map((seg, idx) => {
     if (seg.type === 'text') {
-      return <React.Fragment key={idx}>{seg.content}</React.Fragment>;
+      return <React.Fragment key={idx}>{renderBoldText(seg.content)}</React.Fragment>;
     }
     const html = renderKatex(seg.content, seg.type === 'block');
     if (seg.type === 'block') {

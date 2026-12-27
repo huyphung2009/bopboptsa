@@ -320,9 +320,9 @@ export const ExamRoom: React.FC<ExamRoomProps> = ({
   const [imageDraft, setImageDraft] = useState<string | null>(null);
   const [imageNotice, setImageNotice] = useState('');
   const imageFileRef = useRef<HTMLInputElement>(null);
-  const sourceMeta = currentQuestion as (Question & { source?: string; sourceExam?: string; filename?: string; page?: number; page_number?: number }) | undefined;
-  const sourceName = sourceMeta?.source ?? sourceMeta?.answer_meta?.source ?? sourceMeta?.sourceExam ?? sourceMeta?.filename;
-  const sourcePage = sourceMeta?.page ?? sourceMeta?.page_number;
+  const sourceMeta = currentQuestion;
+  const sourceName = sourceMeta?.source || sourceMeta?.source_pdf || sourceMeta?.source_file || sourceMeta?.sourceExam || sourceMeta?.filename || sourceMeta?.pdf || sourceMeta?.file || sourceMeta?.origin || sourceMeta?.meta?.source || sourceMeta?.answer_meta?.source;
+  const sourcePage = sourceMeta?.page ?? sourceMeta?.page_number ?? sourceMeta?.source_page ?? sourceMeta?.meta?.page;
   const imageStorageKey = currentQuestion ? `parabol_qtv_images_${exam.id}_${currentQuestion.id}` : '';
   const [savedImage, setSavedImage] = useState<{ passage?: string; question?: string }>(() => {
     if (!imageStorageKey) return {};

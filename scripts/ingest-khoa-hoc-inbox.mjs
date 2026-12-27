@@ -68,7 +68,7 @@ function classifyQuestionType(qText) {
 }
 
 async function processKhoaHocPdf({ pdfName, imgFolder, forceSubj, clusterPrefix }) {
-  const inPath = path.join(ROOT, 'pdf_inbox', pdfName);
+  const inPath = path.join(ROOT, 'pdf_inbox', 'tsa', pdfName);
   const procPath = path.join(ROOT, 'processed_pdfs', pdfName);
   const srcPath = fs.existsSync(inPath) ? inPath : procPath;
   if (!fs.existsSync(srcPath)) return { added: 0, dups: 0 };

@@ -56,6 +56,17 @@ export interface TsaBankQuestion {
   roundingNote?: string;
   explanation?: string;
   sourceExam?: string;
+  source?: string;
+  source_pdf?: string;
+  source_file?: string;
+  filename?: string;
+  pdf?: string;
+  file?: string;
+  origin?: string;
+  page?: number | string;
+  page_number?: number | string;
+  source_page?: number | string;
+  meta?: { source?: string; page?: number | string; [key: string]: unknown };
 }
 
 export const TSA_SECTION_LABELS: Record<TsaSection, string> = {
@@ -691,9 +702,22 @@ export function importQuestionsToBank(
       explanation,
       sourceExam: raw.sourceExam
         ? String(raw.sourceExam)
+        : raw.source
+          ? String(raw.source)
         : raw.source_pdf
           ? String(raw.source_pdf)
           : sourceLabel,
+      source: raw.source ? String(raw.source) : undefined,
+      source_pdf: raw.source_pdf ? String(raw.source_pdf) : undefined,
+      source_file: raw.source_file ? String(raw.source_file) : undefined,
+      filename: raw.filename ? String(raw.filename) : undefined,
+      pdf: raw.pdf ? String(raw.pdf) : undefined,
+      file: raw.file ? String(raw.file) : undefined,
+      origin: raw.origin ? String(raw.origin) : undefined,
+      page: raw.page as number | string | undefined,
+      page_number: raw.page_number as number | string | undefined,
+      source_page: raw.source_page as number | string | undefined,
+      meta: raw.meta && typeof raw.meta === 'object' ? raw.meta as { source?: string; page?: number | string; [key: string]: unknown } : undefined,
     };
     if (trustedPrebuilt) {
       const rejectionReason = getBankQuestionRejectionReason(item);

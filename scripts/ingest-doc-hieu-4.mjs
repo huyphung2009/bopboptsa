@@ -380,7 +380,7 @@ const added = dhItems.map((item) => ({
 
 fs.writeFileSync(path.join(BANK_DIR, 'doc_hieu.json'), JSON.stringify([...docHieu, ...added], null, 2), 'utf8');
 
-const srcPdf = path.join(ROOT, 'pdf_inbox', 'Đề Đọc hiểu - Thi thử TSA lần 4.pdf');
+const srcPdf = path.join(ROOT, 'pdf_inbox', 'tsa', 'Đề Đọc hiểu - Thi thử TSA lần 4.pdf');
 const dstPdf = path.join(ROOT, 'processed_pdfs', 'Đề Đọc hiểu - Thi thử TSA lần 4.pdf');
 if (fs.existsSync(srcPdf)) {
   fs.renameSync(srcPdf, dstPdf);

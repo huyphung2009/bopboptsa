@@ -1,5 +1,3 @@
-import { SAMPLE_EXAM } from '../data/sampleExam';
-import { TSA_SAMPLE_EXAM_2026 } from '../data/tsaSampleExam2026';
 import type { AttemptRecord, Exam, ExamSection, Passage, Question } from '../types/exam';
 import { normalizeImportedExamJson } from '../utils/examJsonNormalizer';
 import { normalizeExamType } from '../utils/examTypes';
@@ -192,45 +190,36 @@ export async function fetchExams(): Promise<{
     if (error) {
       console.error('[fetchExams] Supabase error:', error);
       return {
-        exams: mergeWithLocal([TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM]),
-        fromFallback: true,
+        exams: mergeWithLocal([]),
+        fromFallback: false,
         errorMessage: error.message,
       };
     }
 
     if (!data || data.length === 0) {
       return {
-        exams: mergeWithLocal([TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM]),
-        fromFallback: true,
+        exams: mergeWithLocal([]),
+        fromFallback: false,
       };
     }
 
     const normalized = data.map(normalizeExamRow).filter((e) => e.questions.length > 0);
     if (normalized.length === 0) {
       return {
-        exams: mergeWithLocal([TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM]),
-        fromFallback: true,
+        exams: mergeWithLocal([]),
+        fromFallback: false,
       };
     }
 
-    const merged = mergeWithLocal(normalized);
-    const hasSample2026 =
-      hiddenIds.has(TSA_SAMPLE_EXAM_2026.id) ||
-      merged.some(
-        (e) =>
-          e.id === TSA_SAMPLE_EXAM_2026.id ||
-          e.title.trim().toLowerCase() === TSA_SAMPLE_EXAM_2026.title.trim().toLowerCase()
-      );
-
     return {
-      exams: hasSample2026 ? merged : [TSA_SAMPLE_EXAM_2026, ...merged],
+      exams: mergeWithLocal(normalized),
       fromFallback: false,
     };
   } catch (err) {
     console.error('[fetchExams] Unexpected error:', err);
     return {
-      exams: mergeWithLocal([TSA_SAMPLE_EXAM_2026, SAMPLE_EXAM]),
-      fromFallback: true,
+      exams: mergeWithLocal([]),
+      fromFallback: false,
       errorMessage: err instanceof Error ? err.message : 'Lỗi kết nối Supabase',
     };
   }

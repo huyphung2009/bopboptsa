@@ -41,7 +41,7 @@ NON_MATH_SCIENCE_RE = re.compile(
     re.IGNORECASE,
 )
 MATH_SIGNAL_RE = re.compile(
-    r"(?:\$|hàm\s+số|phương\s+trình|bất\s+phương\s+trình|tích\s+phân|nguyên\s+hàm|đạo\s+hàm|giới\s+hạn|\blim\b|xác\s+suất|tổ\s+hợp|tam\s+giác|\bhình\b|vectơ|tọa\s+độ|mặt\s+phẳng|đường\s+thẳng|không\s+gian|mệnh\s+đề|số\s+nguyên|nghiệm|diện\s+tích|thể\s+tích|cấp\s+số|\blog\b|\bsin\b|\bcos\b|tập\s+hợp|chia\s+hết|số\s+phức|bao\s+nhiêu|cách\s+xếp|cách\s+chọn|số\s+cách|mỗi\s+cặp|\d+\s*[+\-*/^=]\s*\d+)",
+    r"(?:\$|hàm\s+số|dãy\s+số|phương\s+trình|bất\s+phương\s+trình|tích\s+phân|nguyên\s+hàm|đạo\s+hàm|giới\s+hạn|\blim\b|xác\s+suất|tổ\s+hợp|tam\s+giác|\bhình\b|vectơ|tọa\s+độ|mặt\s+phẳng|đường\s+thẳng|không\s+gian|mệnh\s+đề|số\s+nguyên|nghiệm|diện\s+tích|thể\s+tích|cấp\s+số|\blog\b|\bsin\b|\bcos\b|tập\s+hợp|chia\s+hết|số\s+phức|bao\s+nhiêu|cách\s+xếp|cách\s+chọn|số\s+cách|mỗi\s+cặp|\d+\s*[+\-*/^=]\s*\d+)",
     re.IGNORECASE,
 )
 DOTS_ONLY_RE = re.compile(r"^\s*[.\-_…\s]+\s*$")
@@ -327,4 +327,3 @@ if __name__ == "__main__":
         print(f"FAILED: {len(errs)} invalid items out of {len(items)}")
         sys.exit(1)
     print(f"OK: {len(items)}/{len(items)} questions passed all strict TSA checks (0 errors).")
-

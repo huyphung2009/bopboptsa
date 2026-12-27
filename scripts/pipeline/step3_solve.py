@@ -285,7 +285,7 @@ def run_bank_pipeline(
             if len(ordered_pdfs) >= limit_pdfs:
                 break
         allowed_pdfs = set(ordered_pdfs.keys())
-        print(f"[INFO] Limiting to first {len(allowed_pdfs)} PDFs: {sorted(allowed_pdfs)}")
+        print(f"[INFO] Limiting to first {len(allowed_pdfs)} PDFs: {sorted(allowed_pdfs)}", flush=True)
 
     for name in files:
         p = bank_dir / name
@@ -319,7 +319,8 @@ def run_bank_pipeline(
         batches = [need_solve[i : i + BATCH_SIZE] for i in range(0, len(need_solve), BATCH_SIZE)]
         print(
             f"[{name}] filtered={len(items)} pre_clean={len(clean_pool)} "
-            f"pre_rejected={len(rejected)} to_solve={len(need_solve)} batches={len(batches)}"
+            f"pre_rejected={len(rejected)} to_solve={len(need_solve)} batches={len(batches)}",
+            flush=True,
         )
 
         solved_count = 0
@@ -332,7 +333,7 @@ def run_bank_pipeline(
                     try:
                         by_id = fut.result()
                     except Exception as exc:
-                        print(f"  [WARN] Batch failed ({exc}); rejecting {len(batch)} questions")
+                        print(f"  [WARN] Batch failed ({exc}); rejecting {len(batch)} questions", flush=True)
                         by_id = {}
 
                     for q in batch:
@@ -362,7 +363,8 @@ def run_bank_pipeline(
         write(rejected_dir / name, rejected)
         print(
             f"[DONE] {name}: clean={len(clean_pool)} (solved={solved_count}) "
-            f"rejected={len(rejected)} (unsolved={unsolved_count}) -> {out_dir / name}"
+            f"rejected={len(rejected)} (unsolved={unsolved_count}) -> {out_dir / name}",
+            flush=True,
         )
 
 
