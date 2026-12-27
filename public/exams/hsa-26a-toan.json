@@ -1,0 +1,756 @@
+{
+  "exam_id": "hsa-26a-toan",
+  "title": "Đề tự luyện HSA26A — Toán học & Xử lí số liệu",
+  "description": "Đề tự luyện HSA26A (Phần Toán học và Xử lí số liệu). 50 câu hỏi, thời gian 75 phút (chuẩn HSA). Chấm điểm thô: 1 điểm/câu đúng, tối đa 50 điểm (không dùng IRT).",
+  "track": "hsa",
+  "exam_type": "HSA",
+  "section": "Tư duy định lượng",
+  "duration_minutes": 75,
+  "anti_cheat": true,
+  "source_pdf": "pdf_inbox/hsa/Đáp án - tự luyện HSA26A - Toán.pdf",
+  "sections": [
+    {
+      "id": "sec-hsa-quant",
+      "title": "Phần 1: Toán học & Xử lí số liệu",
+      "duration_minutes": 75,
+      "max_score": 50
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "hsa-26a-toan-q01",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Dãy số nào dưới đây không bị chặn trên?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dãy số $(u_n)$ với $u_n = \\frac{1}{1.2} + \\frac{1}{2.3} + \\dots + \\frac{1}{n(n+1)}$."
+        },
+        {
+          "id": "B",
+          "text": "Dãy số $(v_n)$ với $v_n = \\frac{1}{1^2} + \\frac{1}{2^2} + \\dots + \\frac{1}{n^2}$."
+        },
+        {
+          "id": "C",
+          "text": "Dãy số $(x_n)$ với $x_n = 1 + \\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{3}} + \\dots + \\frac{1}{\\sqrt{n}}$."
+        },
+        {
+          "id": "D",
+          "text": "Dãy số $(y_n)$ với $y_n = \\frac{\\sqrt{n}}{2^n}$."
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Xét dãy số $(x_n)$, ta có $1 > \\frac{1}{\\sqrt{n}}, \\frac{1}{\\sqrt{2}} > \\frac{1}{\\sqrt{n}}, \\dots, \\frac{1}{\\sqrt{n-1}} > \\frac{1}{\\sqrt{n}}, \\frac{1}{\\sqrt{n}} = \\frac{1}{\\sqrt{n}}$.\nCộng từng vế ta có:\n$$x_n = 1 + \\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{3}} + \\dots + \\frac{1}{\\sqrt{n}} > n \\cdot \\frac{1}{\\sqrt{n}} = \\sqrt{n} \\to +\\infty$$\nVậy dãy số $(x_n)$ không bị chặn trên."
+    },
+    {
+      "id": "hsa-26a-toan-q02",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Có bao nhiêu giá trị nguyên của $x$ thỏa mãn $\\sqrt{5x-1} - \\sqrt{x-1} > \\sqrt{2x-4}$?",
+      "options": [
+        { "id": "A", "text": "$8$." },
+        { "id": "B", "text": "$7$." },
+        { "id": "C", "text": "$9$." },
+        { "id": "D", "text": "$10$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Điều kiện: $x \\ge 2$.\n$$\\sqrt{5x-1} > \\sqrt{x-1} + \\sqrt{2x-4} \\Leftrightarrow 5x - 1 > x - 1 + 2x - 4 + 2\\sqrt{2x^2 - 6x + 4}$$\n$$\\Leftrightarrow x + 2 > \\sqrt{2x^2 - 6x + 4} \\Leftrightarrow x^2 - 10x < 0 \\Leftrightarrow 0 < x < 10$$\nKết hợp với điều kiện ta được $x \\in \\{2; 3; \\dots; 9\\}$, có $8$ giá trị nguyên."
+    },
+    {
+      "id": "hsa-26a-toan-q03",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Phương trình $2\\sin^2 2x + \\sin 7x - 1 = \\sin x$ có bao nhiêu nghiệm thuộc $[0; 2\\pi]$?",
+      "correctAnswers": ["14"],
+      "points": 1,
+      "explanation": "Phương trình tương đương với:\n$$\\sin 7x - \\sin x - (1 - 2\\sin^2 2x) = 0 \\Leftrightarrow 2\\cos 4x \\sin 3x - \\cos 4x = 0 \\Leftrightarrow \\cos 4x (2\\sin 3x - 1) = 0$$\n$$\\Leftrightarrow \\left[\\begin{array}{l} \\cos 4x = 0 \\\\ \\sin 3x = \\frac{1}{2} \\end{array}\\right. \\Leftrightarrow \\left[\\begin{array}{l} x = \\frac{\\pi}{8} + k\\frac{\\pi}{4} \\\\ x = \\frac{\\pi}{18} + k\\frac{2\\pi}{3} \\\\ x = \\frac{5\\pi}{18} + k\\frac{2\\pi}{3} \\end{array}\\right.$$\n- Xét $x = \\frac{\\pi}{8} + k\\frac{\\pi}{4}$: Do $x \\in [0; 2\\pi]$ nên $x \\in \\left\\{\\frac{\\pi}{8}; \\frac{3\\pi}{8}; \\frac{5\\pi}{8}; \\frac{7\\pi}{8}; \\frac{9\\pi}{8}; \\frac{11\\pi}{8}; \\frac{13\\pi}{8}; \\frac{15\\pi}{8}\\right\\}$ (8 nghiệm).\n- Xét $x = \\frac{\\pi}{18} + k\\frac{2\\pi}{3}$: Do $x \\in [0; 2\\pi]$ nên $x \\in \\left\\{\\frac{\\pi}{18}; \\frac{13\\pi}{18}; \\frac{25\\pi}{18}\\right\\}$ (3 nghiệm).\n- Xét $x = \\frac{5\\pi}{18} + k\\frac{2\\pi}{3}$: Do $x \\in [0; 2\\pi]$ nên $x \\in \\left\\{\\frac{5\\pi}{18}; \\frac{17\\pi}{18}; \\frac{29\\pi}{18}\\right\\}$ (3 nghiệm).\nVậy có $14$ giá trị của $x$ thỏa mãn đề bài."
+    },
+    {
+      "id": "hsa-26a-toan-q04",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Phương trình $\\log_5 \\frac{x^2 + x + 4}{x} = -x^2 + 4x - 3$ có bao nhiêu nghiệm nguyên?",
+      "correctAnswers": ["1"],
+      "points": 1,
+      "explanation": "Điều kiện $x > 0$, ta có $\\frac{x^2 + x + 4}{x} = x + \\frac{4}{x} + 1 \\ge 2\\sqrt{x \\cdot \\frac{4}{x}} + 1 = 5$.\n$$\\Rightarrow VT = \\log_5 \\frac{x^2 + x + 4}{x} \\ge \\log_5 5 = 1$$\nMặt khác: $-x^2 + 4x - 3 = -(x - 2)^2 + 1 \\le 1 \\Rightarrow VP = -(x - 2)^2 + 1 \\le 1$.\nTừ đó suy ra phương trình có nghiệm duy nhất $x = 2$, tức có $1$ nghiệm nguyên.\n[Lưu ý rà soát: Lời giải gốc ghi nhầm bước trung gian '-(x-2)^2 + 15 <= 1' và gọi là 'bất phương trình'; kết quả cuối VP = -(x-2)^2 + 1 <= 1 và đáp án 1 hoàn toàn chính xác.]"
+    },
+    {
+      "id": "hsa-26a-toan-q05",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = \\frac{1}{3}x^3 - 2x^2 - 5x + m^2 - 1$, có bao nhiêu giá trị nguyên của $x$ để $f'(x) \\le 0$?",
+      "options": [
+        { "id": "A", "text": "$8$." },
+        { "id": "B", "text": "$9$." },
+        { "id": "C", "text": "$7$." },
+        { "id": "D", "text": "$5$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "$$f'(x) = x^2 - 4x - 5 \\le 0 \\Rightarrow -1 \\le x \\le 5$$\nCó $7$ giá trị nguyên của $x$ thỏa mãn đề bài ($x \\in \\{-1; 0; 1; 2; 3; 4; 5\\}$).\n[Lưu ý rà soát: Đề gốc gõ dư một dấu '+' thành '++m^2 - 1', không ảnh hưởng đến đạo hàm f'(x).]"
+    },
+    {
+      "id": "hsa-26a-toan-q06",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $y = f(x) = \\frac{1}{3}x^3 - 2x^2 + (2a^2 + 5)x - 1$ có đồ thị là $(C)$. Có bao nhiêu cặp điểm thuộc $(C)$ mà tiếp tuyến của $(C)$ tại cặp điểm đó vuông góc với nhau?",
+      "correctAnswers": ["0"],
+      "points": 1,
+      "explanation": "Ta có: $f'(x) = x^2 - 4x + 2a^2 + 5 = (x - 2)^2 + 2a^2 + 1 > 0, \\forall x \\in \\mathbb{R}$.\nGọi $M(x_1; y_1), N(x_2; y_2)$ là hai điểm bất kỳ thuộc $(C)$.\nTa thấy: $f'(x_1) > 0, f'(x_2) > 0 \\Rightarrow f'(x_1) \\cdot f'(x_2) \\ne -1$ nên tiếp tuyến tại $M, N$ không vuông góc với nhau.\nDo đó không có cặp điểm nào của $(C)$ mà tiếp tuyến tại cặp điểm đó vuông góc với nhau."
+    },
+    {
+      "id": "hsa-26a-toan-q07",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x)$ liên tục trên $\\mathbb{R}$ có đồ thị của $f'(x)$ như hình vẽ (trang 5).\n\n*Mô tả đồ thị $y = f'(x)$ (trang 5):* Đường cong đi lên từ $-\\infty$, cắt trục hoành tại $x = -1$, đạt cực đại tại $(0; 2)$ (cắt trục tung tại $y = 2$), sau đó đi xuống cắt trục hoành tại $x = 1$, đạt cực tiểu âm trên khoảng $(1; 2)$, rồi đi lên cắt trục hoành tại $x = 2$ và tiến ra $+\\infty$. Như vậy trên $(0; 2)$ ta có $f'(x) < 2$.\n\nĐể $f(x) - 2x + 1 < a, \\forall x \\in (0; 2)$ thì tham số $a$ thỏa mãn",
+      "options": [
+        { "id": "A", "text": "$f(0) + 1 > a$." },
+        { "id": "B", "text": "$f(0) + 1 \\le a$." },
+        { "id": "C", "text": "$f(2) - 3 > a$." },
+        { "id": "D", "text": "$f(2) - 3 < a$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Đặt $g(x) = f(x) - 2x + 1$.\n$g'(x) = f'(x) - 2 < 0, \\forall x \\in (0; 2)$.\n\nBảng biến thiên trên $(0; 2)$:\n| $x$ | $0$ | | $2$ |\n|---|---|---|---|\n| $g'(x)$ | | $-$ | |\n| $g(x)$ | $g(0)$ | $\\searrow$ | $g(2)$ |\n\nKhi đó, $g(x) < a, \\forall x \\in (0; 2) \\Rightarrow g(0) \\le a \\Rightarrow f(0) + 1 \\le a$."
+    },
+    {
+      "id": "hsa-26a-toan-q08",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho $M = 792^{795} - 795^{792}$. Khẳng định nào dưới đây là đúng?",
+      "options": [
+        { "id": "A", "text": "$M \\in (-31; -5)$." },
+        { "id": "B", "text": "$M \\in (-5; -3)$." },
+        { "id": "C", "text": "$M \\in (-3; 0)$." },
+        { "id": "D", "text": "$M \\in (0; +\\infty)$." }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Xét hàm số $y = \\frac{\\ln x}{x}$ với $x > 3$, $y' = \\frac{1 - \\ln x}{x^2} < 0$.\nDo đó hàm số nghịch biến trên $(3; +\\infty)$.\n$$\\Rightarrow \\frac{\\ln 792}{792} > \\frac{\\ln 795}{795} \\Leftrightarrow 795\\ln 792 > 792\\ln 795 \\Leftrightarrow \\ln 792^{795} > \\ln 795^{792} \\Leftrightarrow 792^{795} > 795^{792} \\Leftrightarrow M > 0$$"
+    },
+    {
+      "id": "hsa-26a-toan-q09",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x)$ có đạo hàm $f'(x) = (3 - x)(x^2 - 9x - 10)$. Hàm số $f(x)$ có bao nhiêu điểm cực trị?",
+      "correctAnswers": ["3"],
+      "points": 1,
+      "explanation": "Ta có: $f'(x) = 0 \\Leftrightarrow \\left[\\begin{array}{l} x = -1 \\\\ x = 3 \\\\ x = 10 \\end{array}\\right.$ là các nghiệm đơn nên hàm số $f(x)$ có $3$ điểm cực trị."
+    },
+    {
+      "id": "hsa-26a-toan-q10",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Để hàm số $f(x) = x^3 - (k + 4)x^2 + (k + 1)x + k - 5$ đạt cực tiểu tại $x = 2$, thì $k$ thuộc khoảng nào dưới đây?",
+      "options": [
+        { "id": "A", "text": "$(-2; 0)$." },
+        { "id": "B", "text": "$(0; 4)$." },
+        { "id": "C", "text": "$(-10; -2)$." },
+        { "id": "D", "text": "$(4; +\\infty)$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Ta có: $f'(x) = 3x^2 - 2(k + 4)x + k + 1$.\nĐể $x = 2$ là điểm cực tiểu của hàm số thì $f'(2) = 0 \\Leftrightarrow 12 - 4(k + 4) + k + 1 = 0 \\Leftrightarrow k = -1$.\nThay $k = -1$ vào, ta được $f'(x) = 3x^2 - 6x = 3x(x - 2) = 0 \\Leftrightarrow \\left[\\begin{array}{l} x = 0 \\\\ x = 2 \\end{array}\\right.$.\n\nBảng biến thiên:\n| $x$ | $-\\infty$ | | $0$ | | $2$ | | $+\\infty$ |\n|---|---|---|---|---|---|---|---|\n| $f'(x)$ | | $+$ | $0$ | $-$ | $0$ | $+$ | |\n| $f(x)$ | $-\\infty$ | $\\nearrow$ | $f(0)$ | $\\searrow$ | $f(2)$ | $\\nearrow$ | $+\\infty$ |\n\nDo đó với $k = -1 \\in (-2; 0)$ thì $f(x)$ đạt cực tiểu tại $x = 2$."
+    },
+    {
+      "id": "hsa-26a-toan-q11",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "*Dựa vào thông tin dưới đây để trả lời các câu từ 11–13:*\nTrong không gian $Oxyz$, cho các mặt cầu $(S_1): x^2 + y^2 + z^2 - 8z + 12 = 0$, có tâm $I$, bán kính $R_1$ và $(S_2): x^2 + y^2 + z^2 - 18x - 16z + 136 = 0$, có tâm $J$, bán kính $R_2$.\n\n**Câu 11:** Đường thẳng đi qua tâm của $(S_1)$ và $(S_2)$ có phương trình tham số là",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\begin{cases} x = 9 + 9t \\\\ y = 0 \\\\ z = 8 + 4t \\end{cases}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\begin{cases} x = 0 \\\\ y = 9 + 9t \\\\ z = 8 + 4t \\end{cases}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\begin{cases} x = 9 - 9t \\\\ y = 0 \\\\ z = 8 + 4t \\end{cases}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\begin{cases} x = 4 + 9t \\\\ y = 4t \\\\ z = 0 \\end{cases}$."
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "$(S_1)$ có tâm $I(0; 0; 4)$, $R_1 = 2$ và $(S_2)$ có tâm $J(9; 0; 8)$, $R_2 = 3$.\n$\\overrightarrow{IJ} = (9; 0; 4) \\Rightarrow$ Phương trình đường thẳng $IJ$: $\\begin{cases} x = 9 + 9t \\\\ y = 0 \\\\ z = 8 + 4t \\end{cases}$.\n[Lưu ý rà soát: Trên trang 8-9 PDF, thanh bên 'Thông tin bài thi' che nhẹ phần cuối dòng đề 'có phương [trình tham số là]' và cuối dòng 'R_2 = ...', đã khôi phục chuẩn theo hệ phương trình đáp án và công thức mặt cầu $(S_2)$ ($R_2 = \\sqrt{9^2 + 8^2 - 136} = 3$).]"
+    },
+    {
+      "id": "hsa-26a-toan-q12",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "*Dựa vào thông tin dưới đây để trả lời các câu từ 11–13:*\nTrong không gian $Oxyz$, cho các mặt cầu $(S_1): x^2 + y^2 + z^2 - 8z + 12 = 0$, có tâm $I$, bán kính $R_1$ và $(S_2): x^2 + y^2 + z^2 - 18x - 16z + 136 = 0$, có tâm $J$, bán kính $R_2$.\n\n**Câu 12:** Gọi $M$ là điểm di động trên mặt phẳng $Oxy$. Giá trị nhỏ nhất của $MI + MJ$ bằng",
+      "options": [
+        { "id": "A", "text": "$12$." },
+        { "id": "B", "text": "$13$." },
+        { "id": "C", "text": "$14$." },
+        { "id": "D", "text": "$15$." }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Lấy $E(0; 0; -4)$ đối xứng với $I(0; 0; 4)$ qua $(Oxy)$.\nĐường thẳng $EJ$ có phương trình: $\\begin{cases} x = 3t \\\\ y = 0 \\\\ z = -4 + 4t \\end{cases}$.\nTa có: $EJ$ cắt $(Oxy)$ tại $M(3; 0; 0)$. Khi đó $M$ là điểm cần tìm.\nVới $MI = 5, MJ = 10 \\Rightarrow \\min(MI + MJ) = 15$ khi $M(3; 0; 0)$.\n[Lưu ý rà soát: Trên trang 9 PDF, thanh bên che nhẹ phần cuối đề câu 12 'Giá trị n[hỏ nhất của MI + MJ bằng]', đã khôi phục chính xác theo lời giải gốc.]"
+    },
+    {
+      "id": "hsa-26a-toan-q13",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "*Dựa vào thông tin dưới đây để trả lời các câu từ 11–13:*\nTrong không gian $Oxyz$, cho các mặt cầu $(S_1): x^2 + y^2 + z^2 - 8z + 12 = 0$, có tâm $I$, bán kính $R_1$ và $(S_2): x^2 + y^2 + z^2 - 18x - 16z + 136 = 0$, có tâm $J$, bán kính $R_2$.\n\n**Câu 13:** Gọi $G$ là điểm chuyển động trên $(S_1)$ và $H$ là điểm chuyển động trên $(S_2)$. Giá trị lớn nhất của $|2\\overrightarrow{OH} - 3\\overrightarrow{OG}|$ bằng",
+      "options": [
+        { "id": "A", "text": "$12 - 2\\sqrt{85}$." },
+        { "id": "B", "text": "$12$." },
+        { "id": "C", "text": "$12 + 2\\sqrt{85}$." },
+        { "id": "D", "text": "$6 + 2\\sqrt{85}$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Ta có:\n$$|2\\overrightarrow{OH} - 3\\overrightarrow{OG}| = |2(\\overrightarrow{OJ} + \\overrightarrow{JH}) - 3(\\overrightarrow{OI} + \\overrightarrow{IG})| = |(2\\overrightarrow{OJ} - 3\\overrightarrow{OI}) + 2\\overrightarrow{JH} - 3\\overrightarrow{IG}|$$\nGọi $K$ là điểm sao cho $\\overrightarrow{OK} = 2\\overrightarrow{OJ} - 3\\overrightarrow{OI} \\Rightarrow \\overrightarrow{OK} = (18; 0; 4)$.\nKhi đó:\n$$|2\\overrightarrow{OH} - 3\\overrightarrow{OG}| = |\\overrightarrow{OK} + 2\\overrightarrow{JH} - 3\\overrightarrow{IG}| \\le |\\overrightarrow{OK}| + 2R_2 + 3R_1 = \\sqrt{18^2 + 0^2 + 4^2} + 2 \\cdot 3 + 3 \\cdot 2 = 12 + 2\\sqrt{85}$$\nDấu $=$ xảy ra khi $\\overrightarrow{OK}, \\overrightarrow{JH}, -\\overrightarrow{IG}$ là các vectơ cùng hướng.\n[Lưu ý rà soát: Trên trang 10-11 PDF, thanh bên che nhẹ phần cuối đề câu 13 và công thức bên phải trong lời giải, đã khôi phục đầy đủ và kiểm chứng chính xác.]"
+    },
+    {
+      "id": "hsa-26a-toan-q14",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Biết rằng phương trình $x^3 - ax^2 + bx - c = 0$ có 3 nghiệm lập thành cấp số cộng. Giá trị của biểu thức $S = 2a^3 - 9ab + 27c + 9$ bằng bao nhiêu?",
+      "correctAnswers": ["9"],
+      "points": 1,
+      "explanation": "Giả sử phương trình $x^3 - ax^2 + bx - c = 0$ có các nghiệm $x_1, x_2, x_3$ lập thành cấp số cộng, khi đó $x_1 + x_3 = 2x_2$ (1).\nTa có:\n$$x^3 - ax^2 + bx - c = (x - x_1)(x - x_2)(x - x_3) = x^3 - (x_1 + x_2 + x_3)x^2 + (x_1 x_2 + x_2 x_3 + x_3 x_1)x - x_1 x_2 x_3$$\nDo đó $x_1 + x_2 + x_3 = a$ (2).\nTừ (1) và (2) ta có $3x_2 = a \\Rightarrow x_2 = \\frac{a}{3}$. Thay vào phương trình đã cho:\n$$\\left(\\frac{a}{3}\\right)^3 - a\\left(\\frac{a}{3}\\right)^2 + b\\left(\\frac{a}{3}\\right) - c = 0 \\Leftrightarrow a^3 - 3a^3 + 9ab - 27c = 0 \\Leftrightarrow 2a^3 - 9ab + 27c = 0 \\Rightarrow S = 9.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q15",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x) = \\begin{cases} \\frac{\\sqrt{x + 3} - 2x}{1 - x^2}, & x > 1 \\\\ a^2 - 12a + \\frac{7}{8}, & x \\le 1 \\end{cases}$. Tổng các giá trị của $a$ bằng bao nhiêu? Biết $a$ là số thực thỏa mãn hàm số $f(x)$ liên tục trên $\\mathbb{R}$.",
+      "correctAnswers": ["12"],
+      "points": 1,
+      "explanation": "Ta có:\n$$\\frac{\\sqrt{x + 3} - 2x}{1 - x^2} = \\frac{x + 3 - 4x^2}{(1 - x^2)(\\sqrt{x + 3} + 2x)} = \\frac{-(x - 1)(4x + 3)}{-(x - 1)(x + 1)(\\sqrt{x + 3} + 2x)} = \\frac{4x + 3}{(x + 1)(\\sqrt{x + 3} + 2x)}$$\n$$\\lim_{x \\to 1^+} f(x) = \\lim_{x \\to 1^+} \\frac{4x + 3}{(x + 1)(\\sqrt{x + 3} + 2x)} = \\frac{7}{8}$$\n$$\\lim_{x \\to 1^-} f(x) = a^2 - 12a + \\frac{7}{8} = f(1)$$\nHàm số liên tục tại $x = 1 \\Rightarrow a^2 - 12a + \\frac{7}{8} = \\frac{7}{8} \\Leftrightarrow a^2 - 12a = 0 \\Rightarrow a_1 = 0, a_2 = 12 \\Rightarrow a_1 + a_2 = 12$."
+    },
+    {
+      "id": "hsa-26a-toan-q16",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho dãy số $(u_n)$ thỏa mãn $\\log u_1 + \\sqrt{2 + \\log u_1 - 2\\log u_{10}} = 2\\log u_{10}$ và $u_{n+1} = 2u_n$ với mọi $n \\ge 1$. Giá trị nhỏ nhất của $n$ để $u_n > 5^{100}$ là",
+      "options": [
+        { "id": "A", "text": "$248$." },
+        { "id": "B", "text": "$247$." },
+        { "id": "C", "text": "$290$." },
+        { "id": "D", "text": "$241$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Đặt $t = \\sqrt{2 + \\log u_1 - 2\\log u_{10}} \\ge 0$, ta được phương trình $t^2 + t - 2 = 0 \\Rightarrow t = 1$.\nMặt khác, $u_{n+1} = 2u_n, \\forall n$, nên $(u_n)$ là cấp số nhân công bội $q = 2$. Khi đó ta có:\n$$2 + \\log u_1 - 2\\log u_{10} = 1 \\Rightarrow \\log(10u_1) - \\log(u_1 \\cdot 2^9)^2 = 0$$\n$$\\Rightarrow 10u_1 = 2^{18} u_1^2 \\Rightarrow u_1 = 10 \\cdot 2^{-18}$$\n$$\\Rightarrow u_n = 10 \\cdot 2^{-18} \\cdot 2^{n-1} > 5^{100} \\Leftrightarrow 2^{n-18} > 5^{99}$$\n$$\\Rightarrow n > 18 + 99\\log_2 5 \\approx 247{,}87 \\Rightarrow n = 248.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q17",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $y = f(x)$ bậc 3 có đồ thị như hình vẽ (trang 14). Hàm số $y = |f(|x|)|$ có bao nhiêu điểm cực trị?\n\n*Mô tả đồ thị $y = f(x)$ (trang 14):* Đồ thị đi qua $(-1; -4)$, cắt trục tung tại điểm cực đại có tung độ dương (khoảng $y = 2$), cắt trục hoành tại $x = 1$, đạt cực tiểu tại $(2; -2)$, rồi đi lên cắt trục hoành tại khoảng $(2{,}6; 0)$ và đi qua $(3; 4)$. Phần đồ thị bên phải trục $Oy$ ($x > 0$) có 1 điểm cực tiểu và cắt trục hoành tại 2 điểm phân biệt.",
+      "correctAnswers": ["7"],
+      "points": 1,
+      "explanation": "Từ đồ thị $y = f(x)$, ta suy ra đồ thị $y = f(|x|)$ (giữ lại phần bên phải trục $Oy$, phần đó lại được lấy đối xứng qua $Oy$), sau đó lấy đối xứng phần dưới trục $Ox$ lên trên trục $Ox$ để được đồ thị $y = |f(|x|)|$ (xem hình trang 15).\nĐồ thị $y = f(|x|)$ có 3 điểm cực trị (2 điểm cực tiểu tại $x = \\pm 2$ và 1 điểm cực đại tại $x = 0$) và cắt trục hoành tại 4 điểm phân biệt (tạo thêm 4 điểm cực tiểu khi lấy trị tuyệt đối).\nTừ đồ thị $y = |f(|x|)|$, dễ thấy hàm số này có $7$ điểm cực trị."
+    },
+    {
+      "id": "hsa-26a-toan-q18",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Gọi $m_0$ là giá trị lớn nhất của tham số $m$ để hàm số $f(x) = -x^4 - 8mx^3 - 3(1 + 2m)x^2 + 13m - 1$ chỉ có cực đại mà không có cực tiểu. Khi đó, $m_0$ thuộc khoảng nào dưới đây?",
+      "options": [
+        { "id": "A", "text": "$(-5; 0)$." },
+        { "id": "B", "text": "$(0; 1)$." },
+        { "id": "C", "text": "$(1; 5)$." },
+        { "id": "D", "text": "$(5; +\\infty)$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "$$f'(x) = -4x^3 - 24mx^2 - 6(1 + 2m)x = -2x(2x^2 + 12mx + 3 + 6m)$$\nĐặt $g(x) = 2x^2 + 12mx + 3 + 6m$. Để hàm số $f(x)$ chỉ có cực đại mà không có cực tiểu thì ta có các trường hợp sau:\n- TH1: $g(x) \\ge 0, \\forall x \\Leftrightarrow \\Delta' \\le 0 \\Leftrightarrow 6m^2 - 2m - 1 \\le 0 \\Leftrightarrow \\frac{1 - \\sqrt{7}}{6} \\le m \\le \\frac{1 + \\sqrt{7}}{6}$.\n- TH2: $g(x)$ có hai nghiệm phân biệt, trong đó có 1 nghiệm $x = 0 \\Rightarrow 3 + 6m = 0 \\Leftrightarrow m = -\\frac{1}{2}$.\nTừ đó suy ra, giá trị lớn nhất của $m$ là $\\frac{1 + \\sqrt{7}}{6} \\in (0; 1)$."
+    },
+    {
+      "id": "hsa-26a-toan-q19",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Kí hiệu $M, m$ lần lượt là giá trị lớn nhất, nhỏ nhất của hàm số $y = \\frac{x^2 + x + 4}{x + 1}$ trên $[0; 4]$. Giá trị của biểu thức $P = 5M + m$ bằng",
+      "options": [
+        { "id": "A", "text": "$27$." },
+        { "id": "B", "text": "$32$." },
+        { "id": "C", "text": "$24$." },
+        { "id": "D", "text": "$18$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Tập xác định: $D = \\mathbb{R} \\setminus \\{-1\\}$.\nTa có: $y' = \\frac{x^2 + 2x - 3}{(x + 1)^2}$; $y' = 0 \\Leftrightarrow \\left[\\begin{array}{l} x = 1 \\\\ x = -3 \\end{array}\\right.$.\nKhi đó, $y(0) = 4$; $y(1) = 3$; $y(4) = \\frac{24}{5}$.\nDo đó $M = \\frac{24}{5}, m = 3 \\Rightarrow 5M + m = 24 + 3 = 27$."
+    },
+    {
+      "id": "hsa-26a-toan-q20",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x)$ có đồ thị $f'(x)$ như hình vẽ (trang 17).\n\n*Mô tả đồ thị $y = f'(x)$ (trang 17):* Đồ thị đối xứng qua trục tung $Oy$, đi qua $(-\\sqrt{5}; -13)$, tăng lên đạt cực đại tại $(-1; 3)$, giảm xuống cắt trục tung tại $(0; 2)$, tăng lên đạt cực đại tại $(1; 3)$, rồi giảm xuống đi qua $(\\sqrt{5}; -13)$. Trên đoạn $[-\\sqrt{5}; \\sqrt{5}]$, đồ thị $y = f'(x)$ nằm hoàn toàn phía trên hoặc chạm vào parabol $y = -3x^2 + 2$ (tiếp xúc tại $x = 0$ và cắt tại $x = \\pm\\sqrt{5}$).\n\nXét hàm số $g(x) = 2f(x) + 2x^3 - 4x - 3m - 6\\sqrt{5}$. Nếu giá trị lớn nhất của $y = g(x)$ trên đoạn $[-\\sqrt{5}; \\sqrt{5}]$ bằng $-3$ thì $3m - 2f(\\sqrt{5})$ bằng bao nhiêu?",
+      "correctAnswers": ["3"],
+      "points": 1,
+      "explanation": "Ta có $g'(x) = 2f'(x) + 6x^2 - 4$.\n$g'(x) = 0 \\Leftrightarrow f'(x) = -3x^2 + 2 \\Leftrightarrow x = 0; x = \\pm\\sqrt{5}$ (bằng cách vẽ đồ thị $y = -3x^2 + 2$).\nDễ thấy đồ thị $y = f'(x)$ ở phía trên đồ thị $y = -3x^2 + 2$.\nDo đó $g'(x) \\ge 0, \\forall x \\in [-\\sqrt{5}; \\sqrt{5}] \\Rightarrow y = g(x)$ đồng biến trên $[-\\sqrt{5}; \\sqrt{5}]$.\n$$\\Rightarrow \\max_{[-\\sqrt{5}; \\sqrt{5}]} g(x) = g(\\sqrt{5}) = 2f(\\sqrt{5}) - 3m = -3 \\Rightarrow 3m - 2f(\\sqrt{5}) = 3.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q21",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $y = f(x)$ bậc 3, có đồ thị như hình vẽ (trang 19).\n\n*Mô tả đồ thị $y = f(x)$ (trang 19):* Hàm số bậc 3 đi lên từ $-\\infty$, đạt cực đại tại $(-1; 3)$, cắt trục tung tại $(0; 1)$, đạt cực tiểu tại $(1; -1)$, rồi đi lên đến $+\\infty$.\n\nVới $m \\in [0; 2]$ thì phương trình $f(x^3 - 2x^2 + 2025x) = m^2 - 2m + 2$ có bao nhiêu nghiệm?",
+      "options": [
+        { "id": "A", "text": "$1$." },
+        { "id": "B", "text": "$2$." },
+        { "id": "C", "text": "$3$." },
+        { "id": "D", "text": "$0$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Với $m \\in [0; 2]$, ta có $m^2 - 2m + 2 \\in [1; 2]$.\nĐặt $t = x^3 - 2x^2 + 2025x \\Rightarrow t' = 3x^2 - 4x + 2025 > 0$ nên hàm số $t = x^3 - 2x^2 + 2025x$ đồng biến trên $\\mathbb{R}$, do đó với 1 giá trị của $t$ tương ứng với một giá trị của $x$.\nTa có $f(x^3 - 2x^2 + 2025x) = m^2 - 2m + 2$ (*)\n$\\Leftrightarrow f(t) = m^2 - 2m + 2$.\nVới $m^2 - 2m + 2 \\in [1; 2] \\subset (-1; 3)$, phương trình này có 3 nghiệm đối với $t$.\nTừ đó suy ra phương trình (*) có $3$ nghiệm đối với $x$.\n[Lưu ý rà soát: Lời giải gốc gõ nhầm dấu '-' thành '+' trong đạo hàm $t' = 3x^2 + 4x + 2025 > 0$, cả hai đều dương trên $\\mathbb{R}$ nên kết luận không đổi.]"
+    },
+    {
+      "id": "hsa-26a-toan-q22",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Biết rằng hai đường cong $(C_1): y = x^3 + \\frac{5}{4}x - 2$ và $(C_2): y = x^2 + x - 2$ tiếp xúc nhau tại $M$. Phương trình tiếp tuyến chung tại $M$ của $(C_1), (C_2)$ là",
+      "options": [
+        { "id": "A", "text": "$y = -\\frac{5}{4}$." },
+        { "id": "B", "text": "$y = \\frac{5}{4}$." },
+        { "id": "C", "text": "$y = 2x - \\frac{9}{4}$." },
+        { "id": "D", "text": "$y = 2x + \\frac{9}{4}$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Phương trình hoành độ giao điểm: $x^3 + \\frac{5}{4}x - 2 = x^2 + x - 2 \\Leftrightarrow x(2x - 1)^2 = 0$.\nDễ thấy $y = f(x) = x^3 + \\frac{5}{4}x - 2, y = g(x) = x^2 + x - 2$ tiếp xúc nhau tại $M\\left(\\frac{1}{2}; -\\frac{5}{4}\\right)$.\n$f'\\left(\\frac{1}{2}\\right) = g'\\left(\\frac{1}{2}\\right) = 2$.\nDo đó tiếp tuyến chung của $(C_1), (C_2)$ tại $M$ có phương trình là:\n$$y = 2\\left(x - \\frac{1}{2}\\right) - \\frac{5}{4} = 2x - \\frac{9}{4}.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q23",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Nguyên hàm của hàm số $f(x) = \\cos x \\cdot e^{\\sin x}$ là",
+      "options": [
+        { "id": "A", "text": "$F(x) = e^{\\sin x} + C$." },
+        { "id": "B", "text": "$F(x) = e^{\\cos x} + C$." },
+        { "id": "C", "text": "$F(x) = -e^{\\sin x} + C$." },
+        { "id": "D", "text": "$F(x) = 2e^{\\sin x} + C$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Đặt $F(x) = e^{\\sin x} + C \\Rightarrow F'(x) = (\\sin x)' e^{\\sin x} = \\cos x \\cdot e^{\\sin x}$.\nDo đó $F(x) = e^{\\sin x} + C$ là nguyên hàm của hàm số $f(x) = \\cos x \\cdot e^{\\sin x}$."
+    },
+    {
+      "id": "hsa-26a-toan-q24",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "$\\int \\frac{1}{\\sqrt{2x + 3}} dx$ là",
+      "options": [
+        { "id": "A", "text": "$2x + C$." },
+        { "id": "B", "text": "$-\\sqrt{2x + 3} + C$." },
+        { "id": "C", "text": "$(2x + 3)^2 + C$." },
+        { "id": "D", "text": "$\\sqrt{2x + 3} + C$." }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "$$\\int \\frac{1}{\\sqrt{2x + 3}} dx = \\frac{1}{2} \\int \\frac{1}{\\sqrt{2x + 3}} (2x + 3)' dx = \\sqrt{2x + 3} + C.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q25",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Biết rằng $\\int_0^{\\frac{\\pi}{2}} \\frac{4\\sin x}{\\cos x + \\sin x} dx = \\frac{a\\pi}{3}$. Giá trị của $a$ bằng bao nhiêu?",
+      "correctAnswers": ["3"],
+      "points": 1,
+      "explanation": "**Cách 1:**\n$$E = \\int_0^{\\frac{\\pi}{2}} \\frac{4\\sin x}{\\sin x + \\cos x} dx = \\int_0^{\\frac{\\pi}{2}} 2\\left(1 - \\frac{\\cos x - \\sin x}{\\sin x + \\cos x}\\right) dx$$\n$$= 2\\int_0^{\\frac{\\pi}{2}} \\left[1 - \\frac{(\\sin x + \\cos x)'}{\\sin x + \\cos x}\\right] dx = 2\\left.(x - \\ln|\\sin x + \\cos x|)\\right|_0^{\\frac{\\pi}{2}} = \\pi$$\n$$\\Rightarrow a = 3.$$\n\n**Cách 2:** Sử dụng máy tính cầm tay (Casio): nhập $\\int_0^{\\frac{\\pi}{2}} \\frac{4\\sin x}{\\cos x + \\sin x} dx : \\frac{\\pi}{3} \\Rightarrow a = 3$."
+    },
+    {
+      "id": "hsa-26a-toan-q26",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Lợi nhuận biên của một sản phẩm được mô hình hóa bằng hàm số $P(x)$. Biết $P'(x) = -0{,}0005x + 12{,}2$ trong đó $x$ là doanh số bán hàng. Khi doanh số bán hàng tăng từ $100$ đơn vị lên $110$ đơn vị thì lợi nhuận tăng bao nhiêu?",
+      "correctAnswers": ["4859/40", "121.475", "121,475"],
+      "points": 1,
+      "explanation": "Khi doanh số bán hàng tăng từ $100$ lên $110$ thì lợi nhuận tăng là:\n$$\\int_{100}^{110} P'(x) dx = \\int_{100}^{110} (-0{,}0005x + 12{,}2) dx = \\left.\\left(-0{,}0005\\frac{x^2}{2} + 12{,}2x\\right)\\right|_{100}^{110} = \\frac{4859}{40} = 121{,}475.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q27",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Khối tròn xoay sinh ra khi quay hình phẳng giới hạn bởi: $y = 4x, y = x^3, x = 0, x = 2$ quanh trục $Ox$ có thể tích bằng $\\frac{a}{b}\\pi$, với $a, b$ là các số tự nhiên, phân số $\\frac{a}{b}$ tối giản. Giá trị của $a + b$ bằng bao nhiêu?",
+      "correctAnswers": ["533"],
+      "points": 1,
+      "explanation": "Đường $y = 4x$ cắt đồ thị hàm số $y = x^3$ tại $O(0; 0), A(2; 8)$. (Xem hình minh họa trang 24: trên $[0; 2]$, đường thẳng $y = 4x$ nằm phía trên đường cong $y = x^3$).\nDo đó thể tích khối tròn xoay khi quay hình phẳng được tạo thành quanh trục $Ox$ là:\n$$V = \\pi \\int_0^2 (4x)^2 dx - \\pi \\int_0^2 x^6 dx = \\pi \\left(\\int_0^2 16x^2 dx - \\int_0^2 x^6 dx\\right) = \\pi \\left(\\frac{128}{3} - \\frac{128}{7}\\right) = \\frac{512}{21}\\pi$$\nDo đó $a = 512, b = 21 \\Rightarrow a + b = 533$."
+    },
+    {
+      "id": "hsa-26a-toan-q28",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho tam giác $ABC$ với $AB = c, BC = a, AC = b$ thỏa mãn $\\frac{a^3 + b^3 - c^3}{a + b - c} = c^2$ và $\\sin A \\cdot \\sin B = \\frac{3}{4}$. Giá trị của biểu thức $K = \\frac{2a + 3b + 4c}{2a + c}$ bằng",
+      "options": [
+        { "id": "A", "text": "$3$." },
+        { "id": "B", "text": "$\\frac{3}{2}$." },
+        { "id": "C", "text": "$4$." },
+        { "id": "D", "text": "$2$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Từ đẳng thức $\\frac{a^3 + b^3 - c^3}{a + b - c} = c^2 \\Rightarrow c^2 = a^2 + b^2 - ab$ (1).\nMặt khác, theo định lý cosin ta có: $c^2 = a^2 + b^2 - 2ab\\cos C$ (2).\nTừ (1), (2) suy ra: $\\cos C = \\frac{1}{2} \\Rightarrow \\widehat{C} = \\frac{\\pi}{3} \\Rightarrow \\widehat{A} + \\widehat{B} = \\frac{2\\pi}{3}$.\nDo $\\sin A \\cdot \\sin B = \\frac{3}{4} \\Leftrightarrow \\frac{1}{2}[\\cos(A - B) - \\cos(A + B)] = \\frac{3}{4} \\Rightarrow \\cos(A - B) = 1 \\Rightarrow \\widehat{A} = \\widehat{B}$.\nVậy $\\triangle ABC$ đều $\\Rightarrow a = b = c \\Rightarrow K = \\frac{9a}{3a} = 3$."
+    },
+    {
+      "id": "hsa-26a-toan-q29",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hàm số $f(x)$ có đạo hàm liên tục trên $\\mathbb{R}$ thỏa mãn $2f(x) + 3f(1 - x) = \\sqrt{1 - x^2}$. Giá trị của $\\int_0^1 f'(x) dx$ bằng bao nhiêu?",
+      "correctAnswers": ["1"],
+      "points": 1,
+      "explanation": "Ta có $\\int_0^1 f'(x) dx = \\left. f(x) \\right|_0^1 = f(1) - f(0)$.\nTừ giả thiết $2f(x) + 3f(1 - x) = \\sqrt{1 - x^2}$ ta có:\n$$\\begin{cases} 2f(0) + 3f(1) = 1 \\\\ 2f(1) + 3f(0) = 0 \\end{cases} \\Rightarrow f(0) = -\\frac{2}{5}, f(1) = \\frac{3}{5}$$\n$$\\Rightarrow \\int_0^1 f'(x) dx = \\frac{3}{5} - \\left(-\\frac{2}{5}\\right) = 1.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q30",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Gọi $(H)$ là hình phẳng giới hạn bởi đồ thị hàm số $y = -x^2 + 4x$ và trục $Ox$. Hai đường thẳng $y = m, y = n$ (đề gốc in nhầm $x = m, x = n$) cắt $(H)$ thành $3$ phần có diện tích bằng nhau. Giá trị biểu thức $T = (4 - m)^3 + (4 - n)^3$ bằng\n\n*Mô tả hình vẽ (trang 26):* Parabol $y = -x^2 + 4x$ mở xuống, cắt trục $Ox$ tại $(0; 0)$ và $(4; 0)$, có đỉnh $(2; 4)$. Hai đường thẳng nằm ngang $y = m$ (phía trên) và $y = n$ (phía dưới) chia hình phẳng $(H)$ thành 3 phần có diện tích bằng nhau.",
+      "options": [
+        { "id": "A", "text": "$T = \\frac{75}{2}$." },
+        { "id": "B", "text": "$T = 450$." },
+        { "id": "C", "text": "$T = \\frac{512}{15}$." },
+        { "id": "D", "text": "$T = \\frac{320}{9}$." }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Áp dụng công thức diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = ax^2 + bx + c$ và trục hoành:\n$$S = \\frac{\\sqrt{\\Delta^3}}{6a^2}, \\text{ với } a \\ne 0, \\Delta = b^2 - 4ac > 0$$\n$(P)$ cắt $Ox$ tại các điểm có hoành độ $x = 0; x = 4$.\nDiện tích hình $(H)$: $S = \\int_0^4 (-x^2 + 4x) dx = \\frac{32}{3}$.\nDiện tích $S_1$ giới hạn bởi $(P)$ và đường $y = m$ là: $S_1 = \\frac{\\sqrt{\\Delta_1^3}}{6a^2} = \\frac{\\sqrt{(16 - 4m)^3}}{6} = \\frac{1}{3}S$.\nDiện tích $S_2$ giới hạn bởi $(P)$ và đường $y = n$ là: $S_2 = \\frac{\\sqrt{\\Delta_2^3}}{6a^2} = \\frac{\\sqrt{(16 - 4n)^3}}{6} = \\frac{2}{3}S$.\nTừ đó ta có:\n$$\\begin{cases} \\frac{\\sqrt{(16 - 4m)^3}}{6} = \\frac{32}{9} \\\\ \\frac{\\sqrt{(16 - 4n)^3}}{6} = \\frac{64}{9} \\end{cases} \\Rightarrow \\begin{cases} (4 - m)^3 = \\frac{1}{4^3}\\left(\\frac{64}{3}\\right)^2 \\\\ (4 - n)^3 = \\frac{1}{4^3}\\left(\\frac{128}{3}\\right)^2 \\end{cases}$$\n$$\\Rightarrow T = (4 - m)^3 + (4 - n)^3 = \\frac{320}{9}.$$\n[Lưu ý rà soát: Đề gốc in nhầm 'x = m, x = n', nhưng hình vẽ trang 26 và lời giải trang 27 đều dùng hai đường thẳng ngang y = m, y = n. Lời giải gốc cũng gõ thiếu $-x^2$ trong tích phân $\\int_0^4 (x+4x)dx$, kết quả $\\frac{32}{3}$ và $\\frac{320}{9}$ đúng.]"
+    },
+    {
+      "id": "hsa-26a-toan-q31",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong hệ tọa độ $Oxy$, cho các điểm $A(0; 2), B(-\\sqrt{3}; -1)$. Gọi $I(a; b)$ là tâm đường tròn ngoại tiếp $\\triangle OAB$. Giá trị của $S = a^2 + b$ bằng bao nhiêu?",
+      "correctAnswers": ["4"],
+      "points": 1,
+      "explanation": "Đường trung trực của $OA$ là $y = 1$. (Xem hình minh họa trang 28).\nTa có $\\overrightarrow{BO}(\\sqrt{3}; 1)$, do đó đường trung trực của $BO$ đi qua trung điểm $M\\left(-\\frac{\\sqrt{3}}{2}; -\\frac{1}{2}\\right)$ nhận $\\overrightarrow{BO}$ làm vectơ pháp tuyến có phương trình:\n$$\\sqrt{3}\\left(x + \\frac{\\sqrt{3}}{2}\\right) + 1\\left(y + \\frac{1}{2}\\right) = 0 \\Leftrightarrow \\sqrt{3}x + y + 2 = 0$$\nTọa độ điểm $I(a; b)$ là nghiệm của hệ phương trình:\n$$\\begin{cases} y = 1 \\\\ \\sqrt{3}x + y + 2 = 0 \\end{cases} \\Leftrightarrow x = -\\sqrt{3}; y = 1 \\Rightarrow I(-\\sqrt{3}; 1)$$\n$$\\Rightarrow a^2 + b = (-\\sqrt{3})^2 + 1 = 3 + 1 = 4.$$\n[Lưu ý rà soát: Hình minh họa trong PDF gốc (trang 28) vẽ nhầm điểm $A$ nằm trên trục hoành tại $(2; 0)$, trong khi đề bài và lời giải đều đúng với $A(0; 2)$.]"
+    },
+    {
+      "id": "hsa-26a-toan-q32",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hai hình bình hành $ABCD, ABEF$ không cùng nằm trên một mặt phẳng. Gọi $M, N$ là các điểm lần lượt thuộc các đoạn $AC$ và $BF$ thỏa mãn: $AM = \\frac{1}{3}AC, BN = \\frac{1}{3}BF$. Tỉ số $\\frac{MN}{DE}$ bằng",
+      "options": [
+        { "id": "A", "text": "$\\frac{1}{2}$." },
+        { "id": "B", "text": "$\\frac{1}{3}$." },
+        { "id": "C", "text": "$\\frac{2}{3}$." },
+        { "id": "D", "text": "$\\frac{3}{5}$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Gọi $O, O'$ lần lượt là tâm các hình bình hành $ABCD, ABEF$ và $I$ là trung điểm của $AB$. (Xem hình vẽ trang 29).\nTa có $AM = \\frac{1}{3}AC = \\frac{2}{3}AO, BN = \\frac{1}{3}BF = \\frac{2}{3}BO'$.\nDo đó $M, N$ lần lượt là trọng tâm của các tam giác $ABD$ và $ABE \\Rightarrow M \\in DI, N \\in EI$ thỏa mãn:\n$$\\frac{IM}{ID} = \\frac{IN}{IE} = \\frac{1}{3} \\Rightarrow MN \\parallel DE \\text{ và } \\frac{MN}{DE} = \\frac{1}{3}.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q33",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hình chóp $S.ABCD$, đáy $ABCD$ là hình chữ nhật, mặt bên $SAD$ là tam giác đều cạnh $2a$ nằm trong mặt phẳng vuông góc với mặt phẳng đáy. Mặt phẳng $(SBC)$ tạo với đáy góc $30^\\circ$. Gọi $G$ là trọng tâm $\\triangle SAB$. Khoảng cách từ $G$ đến mặt phẳng $(SBC)$ bằng",
+      "options": [
+        { "id": "A", "text": "$a$." },
+        { "id": "B", "text": "$\\frac{3a}{2}$." },
+        { "id": "C", "text": "$\\frac{a}{2}$." },
+        { "id": "D", "text": "$\\frac{3a}{4}$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Gọi $H, K$ lần lượt là trung điểm của $AD$ và $BC$. (Xem hình vẽ trang 30).\nKhi đó $SH \\perp AD$ nên $SH \\perp (ABCD)$.\nDễ thấy $\\widehat{SKH}$ là góc tạo bởi $(SBC)$ và đáy $(ABCD)$, nên $\\widehat{SKH} = 30^\\circ$.\nTa có $SH = AD \\cdot \\frac{\\sqrt{3}}{2} = a\\sqrt{3}$.\nXét $\\triangle SHK$, ta có: $HK = SH \\cdot \\cot 30^\\circ = 3a$.\nGọi $I$ là hình chiếu vuông góc của $H$ lên $SK$. Dễ thấy $HI \\perp (SBC)$.\nXét $\\triangle SHK$ ta có:\n$$\\frac{1}{HI^2} = \\frac{1}{SH^2} + \\frac{1}{HK^2} = \\frac{1}{3a^2} + \\frac{1}{9a^2} = \\frac{4}{9a^2} \\Rightarrow HI = \\frac{3a}{2}$$\n$$\\Rightarrow d(G, (SBC)) = \\frac{1}{3}d(A, (SBC)) = \\frac{1}{3}d(H, (SBC)) = \\frac{1}{3}HI = \\frac{a}{2}.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q34",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho hình chóp $OABC$, gọi $M, N, E$ lần lượt là trung điểm các cạnh $AB, AC, BC$ thỏa mãn $NE = OM, MN = OE, ME = ON$. Gọi $x, y, z$ lần lượt là góc tạo bởi các đường thẳng $OA, OB, OC$ với mặt phẳng $(ABC)$. Giá trị của $S = \\cos^2 x + \\cos^2 y + \\cos^2 z$ bằng",
+      "options": [
+        { "id": "A", "text": "$\\frac{3}{2}$." },
+        { "id": "B", "text": "$1$." },
+        { "id": "C", "text": "$\\frac{1}{2}$." },
+        { "id": "D", "text": "$\\frac{3}{4}$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Ta có $OM = NE = \\frac{1}{2}AB$. Do đó $\\triangle AOB$ vuông tại $O$. (Xem hình vẽ trang 31).\nTương tự: $OE = MN = \\frac{1}{2}BC$ nên $\\triangle BOC$ vuông tại $O$.\n$ON = ME = \\frac{1}{2}AC$ nên $\\triangle AOC$ vuông tại $O$.\nVậy $OA, OB, OC$ đôi một vuông góc.\nGọi $H$ là hình chiếu vuông góc của $O$ xuống $(ABC)$. Dễ chứng minh $H$ là trực tâm của $\\triangle ABC$.\nTa có:\n$$S_{\\triangle OAC}^2 + S_{\\triangle OBC}^2 + S_{\\triangle OAB}^2 = \\frac{1}{4}OA^2 \\cdot OC^2 + \\frac{1}{4}OB^2 \\cdot OC^2 + \\frac{1}{4}OK^2 \\cdot AB^2$$\n$$= \\frac{1}{4}[OC^2(OA^2 + OB^2) + OK^2 \\cdot AB^2] = \\frac{1}{4}AB^2(OC^2 + OK^2) = \\frac{1}{4}AB^2 \\cdot CK^2 = S_{\\triangle ABC}^2$$\nGọi $x, y, z$ lần lượt là góc tạo bởi $(OAB), (OBC), (OAC)$ với $(ABC)$.\nTa có $\\cos^2 x = \\frac{OK^2}{CK^2} = \\frac{S_{\\triangle OAB}^2}{S_{\\triangle ABC}^2}$.\nTương tự: $\\cos^2 y = \\frac{S_{\\triangle OBC}^2}{S_{\\triangle ABC}^2}$; $\\cos^2 z = \\frac{S_{\\triangle OAC}^2}{S_{\\triangle ABC}^2}$.\nTừ đó suy ra: $\\cos^2 x + \\cos^2 y + \\cos^2 z = \\frac{S_{\\triangle OAB}^2 + S_{\\triangle OBC}^2 + S_{\\triangle OAC}^2}{S_{\\triangle ABC}^2} = 1$.\nVậy $S = 1$.\n[Lưu ý rà soát: Đề gốc ghi 'góc tạo bởi các đường thẳng OA, OB, OC với mặt phẳng (ABC)', nhưng lời giải tính cho góc giữa các mặt phẳng (OAB), (OBC), (OAC) với (ABC) mới cho kết quả cos²x + cos²y + cos²z = 1; với góc giữa đường thẳng OA, OB, OC và (ABC) thì tổng cos² là 2. Giữ nguyên đề và đáp án gốc B.]"
+    },
+    {
+      "id": "hsa-26a-toan-q35",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Cho khối lăng trụ $ABC.A'B'C'$, khoảng cách từ $C$ đến đường thẳng $BB'$ bằng $2$, khoảng cách từ $A$ đến đường thẳng $BB'$ và $CC'$ lần lượt bằng $1$ và $\\sqrt{3}$. Hình chiếu của $A$ lên mặt phẳng $(A'B'C')$ là trung điểm $M$ của $B'C'$ và $A'M = \\frac{2\\sqrt{3}}{3}$. Thể tích $ABC.A'B'C'$ bằng",
+      "options": [
+        { "id": "A", "text": "$2$." },
+        { "id": "B", "text": "$\\frac{3}{2}$." },
+        { "id": "C", "text": "$3$." },
+        { "id": "D", "text": "$\\frac{5}{2}$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Gọi $N$ là trung điểm của $BC$; $E, F$ là hình chiếu của $A$ lên $BB', CC'$. (Xem hình vẽ trang 33).\nKhi đó $H = EF \\cap MN \\Rightarrow H$ là trung điểm của $EF$.\nTa có:\n- $d(A, BB') = AE = 1$\n- $d(A, CC') = AF = \\sqrt{3}$\n- $d(C, BB') = EF = 2$\n(Do $BB' \\perp (AEF) \\Rightarrow BB' \\perp EF$).\n$\\Rightarrow \\triangle AEF$ vuông tại $A$, nên $AH = \\frac{EF}{2} = 1$.\n$\\triangle AMN$ vuông tại $A$, $AH \\perp MN$ (do $MN \\perp (AEF)$) nên:\n$$\\triangle AMN \\sim \\triangle HAN \\Rightarrow \\frac{AM}{AN} = \\frac{AH}{HN} \\Rightarrow AM = \\frac{AH \\cdot AN}{\\sqrt{AN^2 - AH^2}} = 2$$\n(với $AN = A'M = \\frac{2\\sqrt{3}}{3}$).\nTa có $(ABC), (AEF)$ cùng vuông góc với $(BCC'B')$.\nMặt khác, $S_{AEF} = S_{ABC} \\cdot \\cos\\widehat{NAH} \\Leftrightarrow S_{ABC} = \\frac{S_{AEF}}{\\cos\\widehat{NAH}} = \\frac{1}{2} \\cdot \\frac{AE \\cdot AF \\cdot AN}{AH} = 1$.\n$$\\Rightarrow V_{ABC.A'B'C'} = S_{ABC} \\cdot AM = 2.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q36",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho 3 điểm $A(1; -1; 1), B(3; 1; 2), D(-1; 0; 3), C(a; b; c)$ sao cho tứ giác $ABCD$ là hình thang có hai đáy là $AB, CD$, góc $\\widehat{C} = 45^\\circ$. Tổng $a + b + c$ bằng bao nhiêu?",
+      "correctAnswers": ["12"],
+      "points": 1,
+      "explanation": "Ta có $\\overrightarrow{AB} = (2; 2; 1), \\overrightarrow{AD} = (-2; 1; 2) \\Rightarrow \\overrightarrow{AB} \\cdot \\overrightarrow{AD} = 0$. (Xem hình vẽ trang 34).\nDo đó $ABDC$ là hình thang vuông tại $A$ và $D$, và $AB = AD = 3$.\nGọi $I$ là hình chiếu vuông góc của $B$ xuống $CD$. Khi đó $ABID$ là hình vuông.\n$\\triangle BIC = \\triangle BID$ (do $BI$ chung, $\\widehat{BCI} = \\widehat{BDI} = 45^\\circ$) $\\Rightarrow IC = ID$ hay $I$ là trung điểm $CD$.\nVì $\\overrightarrow{AB} = \\overrightarrow{DI}$ nên $I(1; 2; 4) \\Rightarrow C(3; 4; 5)$.\nVậy $a + b + c = 3 + 4 + 5 = 12$."
+    },
+    {
+      "id": "hsa-26a-toan-q37",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho điểm $M(1; 2; 3)$. Gọi $A, B, C$ lần lượt là hình chiếu của $M$ lên các trục $Ox, Oy, Oz$. Phương trình mặt phẳng $(ABC)$ là",
+      "options": [
+        { "id": "A", "text": "$3x + 2y + z - 6 = 0$." },
+        { "id": "B", "text": "$x + 2y + 3z - 6 = 0$." },
+        { "id": "C", "text": "$2x + y + 3z - 6 = 0$." },
+        { "id": "D", "text": "$6x + 3y + 2z - 6 = 0$." }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Ta có $A(1; 0; 0), B(0; 2; 0), C(0; 0; 3)$.\nPhương trình mặt phẳng $(ABC)$: $\\frac{x}{1} + \\frac{y}{2} + \\frac{z}{3} = 1 \\Rightarrow 6x + 3y + 2z - 6 = 0$."
+    },
+    {
+      "id": "hsa-26a-toan-q38",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Đội tuyển học sinh giỏi trường của lớp 12 có 8 em, trong đó $P, S$ là hai bạn nam giỏi Toán; $R, V$ là hai bạn nữ giỏi Toán; $T, H$ là hai bạn nam giỏi Văn; $Q, K$ là hai bạn nữ giỏi Văn. Các bạn đứng thành hàng dọc được đánh số từ $1$ đến $8$ thỏa mãn:\n1. Các bạn giỏi Toán và Văn đứng xen kẽ.\n2. Bạn đứng thứ nhất là nữ, bạn đứng thứ hai là nam.\nNếu $V$ đứng thứ $6$, $S$ đứng thứ $8$ thì thứ tự sắp xếp vị trí của $V, P, R$ từ nhỏ đến lớn là",
+      "options": [
+        { "id": "A", "text": "$P, R, V$." },
+        { "id": "B", "text": "$P, V, R$." },
+        { "id": "C", "text": "$R, P, V$." },
+        { "id": "D", "text": "$R, V, P$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Bảng sắp xếp vị trí:\n| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|\n| Nữ | Nam | | | | $V$ | | $S$ |\n\nDo các bạn giỏi Toán và Văn đứng xen kẽ, $V$ (Toán) ở vị trí 6 và $S$ (Toán) ở vị trí 8 nên các bạn giỏi Toán đứng ở các vị trí chẵn: $2, 4, 6, 8$.\nTheo giả thiết bạn đứng thứ hai là nam giỏi Toán, bạn đó phải là $P$.\nVậy vị trí còn lại (vị trí 4) của bạn giỏi Toán phải là $R$.\nDo đó thứ tự sắp xếp $V, P, R$ từ nhỏ đến lớn là: $P$ (2), $R$ (4), $V$ (6), tức $P, R, V$."
+    },
+    {
+      "id": "hsa-26a-toan-q39",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho đường thẳng $d: \\frac{x}{2} = \\frac{y - 3}{1} = \\frac{z - 2}{-3}$ và mặt phẳng $(P): x - y + 2z - 6 = 0$. Đường thẳng $\\Delta$ nằm trong mặt phẳng $(P)$, cắt $d$ và vuông góc với $d$ có phương trình là",
+      "options": [
+        { "id": "A", "text": "$\\frac{x + 2}{1} = \\frac{y - 2}{7} = \\frac{z - 5}{3}$." },
+        { "id": "B", "text": "$\\frac{x - 2}{1} = \\frac{y - 4}{7} = \\frac{z + 1}{3}$." },
+        { "id": "C", "text": "$\\frac{x - 2}{1} = \\frac{y + 2}{7} = \\frac{z + 5}{3}$." },
+        { "id": "D", "text": "$\\frac{x + 2}{1} = \\frac{y + 4}{7} = \\frac{z - 1}{3}$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Tọa độ giao điểm của đường thẳng $d$ và mặt phẳng $(P)$ là nghiệm của hệ:\n$$\\begin{cases} \\frac{x}{2} = \\frac{y - 3}{1} = \\frac{z - 2}{-3} \\\\ x - y + 2z - 6 = 0 \\end{cases} \\Rightarrow M(-2; 2; 5)$$\n$(P)$ có vectơ pháp tuyến $\\vec{n} = (1; -1; 2)$, $d$ có vectơ chỉ phương $\\vec{u} = (2; 1; -3)$.\n$$\\Rightarrow \\vec{k} = [\\vec{n}, \\vec{u}] = (1; 7; 3)$$\nVậy phương trình của đường thẳng $\\Delta$ là: $\\frac{x + 2}{1} = \\frac{y - 2}{7} = \\frac{z - 5}{3}$."
+    },
+    {
+      "id": "hsa-26a-toan-q40",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho hai mặt phẳng $(P): 2x - y + z - 2 = 0$; $(Q): 2x - y + z + 1 = 0$. Có bao nhiêu mặt cầu đi qua $A(1; -2; 1)$ và tiếp xúc với $(P)$ và $(Q)$?",
+      "options": [
+        { "id": "A", "text": "$1$." },
+        { "id": "B", "text": "$2$." },
+        { "id": "C", "text": "$3$." },
+        { "id": "D", "text": "$0$." }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Dễ thấy $(P)$ và $(Q)$ là hai mặt phẳng song song (xem hình vẽ trang 37), lấy $M(0; 0; 2) \\in (P)$.\n$$d((P), (Q)) = d(M, (Q)) = \\frac{3}{\\sqrt{6}}$$\n$$d(A, (P)) = \\frac{|2 \\cdot 1 + 2 + 1 - 2|}{\\sqrt{6}} = \\frac{3}{\\sqrt{6}} = d((P), (Q))$$\nMà $A \\notin (Q)$.\nDo đó không có mặt cầu nào thỏa mãn đề bài."
+    },
+    {
+      "id": "hsa-26a-toan-q41",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho mặt cầu $(S): x^2 + y^2 + z^2 - 4x - 6y + 2z - 42 = 0$. Mặt phẳng $(\\alpha)$ (đề gốc in nhầm $(d)$) đi qua $E(1; 1; 1)$ và $O(0; 0; 0)$ sao cho giao tuyến của $(\\alpha)$ và $(S)$ là đường tròn có bán kính lớn nhất có phương trình",
+      "options": [
+        { "id": "A", "text": "$4x - 3y - z = 0$." },
+        { "id": "B", "text": "$4x + 3y - z = 0$." },
+        { "id": "C", "text": "$3x - 3y - z = 0$." },
+        { "id": "D", "text": "$4x - 3y + z = 0$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Mặt cầu $(S)$: $(x^2 - 4x + 4) + (y^2 - 6y + 9) + (z^2 + 2z + 1) = 56 \\Leftrightarrow (x - 2)^2 + (y - 3)^2 + (z + 1)^2 = 56$.\n$(S)$ có tâm $I(2; 3; -1)$ và bán kính $R = \\sqrt{56}$.\nMặt phẳng $(\\alpha)$ cắt $(S)$ theo đường tròn lớn nhất khi $(\\alpha)$ đi qua tâm $I$. Vậy $(\\alpha)$ đi qua 3 điểm $O, I, E$, ta có: $\\overrightarrow{OI} = (2; 3; -1), \\overrightarrow{OE} = (1; 1; 1)$.\n$$\\Rightarrow [\\overrightarrow{OI}, \\overrightarrow{OE}] = (4; -3; -1) \\Rightarrow (\\alpha): 4x - 3y - z = 0.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q42",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong không gian $Oxyz$, cho các điểm $A(5; -2; 1), B(3; -1; 3), C(4; -6; 5)$. Gọi $M$ là điểm thay đổi trên mặt phẳng $(P): 2x - y + 2z + 4 = 0$. Giá trị nhỏ nhất của $|\\overrightarrow{AM} + \\overrightarrow{BM} + \\overrightarrow{CM}|$ bằng",
+      "options": [
+        { "id": "A", "text": "$24$." },
+        { "id": "B", "text": "$21$." },
+        { "id": "C", "text": "$42$." },
+        { "id": "D", "text": "$18$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Ta có $G(4; -3; 3)$ là trọng tâm của $\\triangle ABC$.\nTa có:\n$$|\\overrightarrow{AM} + \\overrightarrow{BM} + \\overrightarrow{CM}| = |\\overrightarrow{AG} + \\overrightarrow{GM} + \\overrightarrow{BG} + \\overrightarrow{GM} + \\overrightarrow{CG} + \\overrightarrow{GM}| = |3\\overrightarrow{MG}| = 3MG$$\nđạt giá trị nhỏ nhất khi $M$ là chân đường vuông góc của điểm $G$ xuống mặt phẳng $(P)$.\n$$d(G, (P)) = \\left|\\frac{2 \\cdot 4 - 1 \\cdot (-3) + 2 \\cdot 3 + 4}{3}\\right| = 7$$\nDo đó, $\\min|\\overrightarrow{AM} + \\overrightarrow{BM} + \\overrightarrow{CM}| = 3 \\cdot 7 = 21$.\n[Lưu ý rà soát: Lời giải gốc trang 39 gõ nhầm mẫu số $d(G,(P))$ là $7$ thay vì $\\sqrt{2^2+(-1)^2+2^2} = 3$ và dòng cuối gõ nhầm $3\\overrightarrow{CM}$; kết quả $d(G,(P)) = \\frac{21}{3} = 7$ và đáp án $21$ hoàn toàn chính xác.]"
+    },
+    {
+      "id": "hsa-26a-toan-q43",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Minh, Chi, Hòa đi thi học sinh giỏi Toán. Xác suất để Minh, Chi, Hòa đạt được danh hiệu học sinh giỏi Toán lần lượt là $0{,}6; 0{,}7; 0{,}8$. Xác suất để có duy nhất một bạn đạt danh hiệu học sinh giỏi Toán là",
+      "options": [
+        { "id": "A", "text": "$0{,}192$." },
+        { "id": "B", "text": "$0{,}176$." },
+        { "id": "C", "text": "$0{,}188$." },
+        { "id": "D", "text": "$0{,}198$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Gọi $A, B, C$ là các biến cố Minh, Chi, Hòa đạt danh hiệu học sinh giỏi.\nTa có $P(A) = 0{,}6; P(B) = 0{,}7; P(C) = 0{,}8$.\nXác suất cần tìm:\n$$P(A)\\cdot P(\\overline{B})\\cdot P(\\overline{C}) + P(B)\\cdot P(\\overline{A})\\cdot P(\\overline{C}) + P(C)\\cdot P(\\overline{A})\\cdot P(\\overline{B})$$\n$$= 0{,}6 \\cdot 0{,}3 \\cdot 0{,}2 + 0{,}7 \\cdot 0{,}4 \\cdot 0{,}2 + 0{,}8 \\cdot 0{,}4 \\cdot 0{,}3 = 0{,}036 + 0{,}056 + 0{,}096 = 0{,}188.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q44",
+      "type": "short_answer",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Bảng dưới đây cho biết mật độ dân số một số tỉnh của một quốc gia (Đơn vị: người/$\\text{km}^2$):\n\n| Mật độ | $[400; 600)$ | $[600; 800)$ | $[800; 1000)$ | $[1000; 1200)$ | $[1200; 1400)$ | $[1400; 1600)$ |\n|---|---|---|---|---|---|---|\n| **Số tỉnh** | 4 | 7 | 10 | 12 | 9 | 3 |\n\nMốt của mẫu số liệu trên bằng bao nhiêu?",
+      "correctAnswers": ["1080"],
+      "points": 1,
+      "explanation": "Nhóm chứa mốt là nhóm $[1000; 1200)$ có tần số lớn nhất $m_j = 12$.\nTheo công thức:\n$$M_0 = a_j + \\frac{m_j - m_{j-1}}{(m_j - m_{j-1}) + (m_j - m_{j+1})} \\cdot h$$\n$$= 1000 + \\frac{12 - 10}{(12 - 10) + (12 - 9)} \\cdot (1200 - 1000) = 1000 + \\frac{2}{5} \\cdot 200 = 1080.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q45",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Bạn Minh vẽ $4$ đường thẳng phân biệt song song với nhau và vẽ $5$ đường thẳng phân biệt song song với nhau sao cho chúng cắt $4$ đường thẳng đã vẽ. Sau đó Minh chọn ngẫu nhiên $4$ điểm trong số các giao điểm tạo thành. Xác suất để $4$ điểm được chọn là $4$ đỉnh của một hình bình hành bằng",
+      "options": [
+        { "id": "A", "text": "$\\frac{3}{323}$." },
+        { "id": "B", "text": "$\\frac{4}{323}$." },
+        { "id": "C", "text": "$\\frac{4}{357}$." },
+        { "id": "D", "text": "$\\frac{4}{499}$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "$4$ đường thẳng song song cắt $5$ đường thẳng song song khác tạo thành số hình bình hành là:\n$$C_4^2 \\cdot C_5^2 = 6 \\cdot 10 = 60$$\nMặt khác, số giao điểm của $4$ đường thẳng song song với $5$ đường thẳng song song khác là: $4 \\cdot 5 = 20$.\nCó $C_{20}^4 = 4845$ cách chọn $4$ điểm trong số $20$ điểm đã cho.\nXác suất cần tính là: $\\frac{60}{4845} = \\frac{4}{323}$."
+    },
+    {
+      "id": "hsa-26a-toan-q46",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Bà Lan ra cửa hàng hoa quả, bà lấy ngẫu nhiên $7$ quả trong số các loại quả: cam, xoài, na, mít (có thể có loại quả bà không chọn). Xác suất trong số quả bà Lan mua, số quả cam lớn hơn hoặc bằng $2$ là",
+      "options": [
+        { "id": "A", "text": "$\\frac{7}{15}$." },
+        { "id": "B", "text": "$\\frac{1}{2}$." },
+        { "id": "C", "text": "$\\frac{8}{19}$." },
+        { "id": "D", "text": "$\\frac{7}{16}$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "$4$ loại quả được ngăn cách nhau bởi $3$ vách ngăn `|`.\nBà Lan mua bao nhiêu quả loại nào ta viết tương ứng bấy nhiêu dấu `*` vào ngăn tương ứng.\nVí dụ: Bà Lan mua 1 cam, 4 na, 2 mít ứng với kí hiệu:\n| Cam | Xoài | Na | Mít |\n|---|---|---|---|\n| `*` | | `****` | `**` |\n\nDo đó số cách mua bằng số cách sắp xếp $7$ dấu `*` với $3$ dấu vách ngăn `|` và bằng: $C_{7+4-1}^7 = C_{10}^7 = 120$.\nMặt khác: Do bà Lan mua số cam $\\ge 2$ thì số cách mua bằng với bà Lan mua $5$ quả trong số $4$ loại quả đã biết (mỗi loại quả bà Lan mua $\\ge 0$).\nLí luận tương tự như trên, số cách mua là: $C_{5+4-1}^5 = C_8^5 = 56$.\nXác suất cần tính là: $\\frac{56}{120} = \\frac{7}{15}$."
+    },
+    {
+      "id": "hsa-26a-toan-q47",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong câu lạc bộ Toán học của một trường đại học, có $40\\%$ thành viên là người miền Bắc, $25\\%$ là người miền Trung, $35\\%$ là người miền Nam, tỉ lệ thành viên nữ ở miền Bắc là $14\\%$. Chọn ngẫu nhiên một bạn làm tổ trưởng của câu lạc bộ. Xác suất để bạn được chọn là nữ, biết rằng bạn đến từ miền Bắc là",
+      "options": [
+        { "id": "A", "text": "$0{,}35$." },
+        { "id": "B", "text": "$0{,}45$." },
+        { "id": "C", "text": "$0{,}32$." },
+        { "id": "D", "text": "$0{,}42$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Gọi $A$ là biến cố: \"Thành viên được chọn là người miền Bắc\".\nGọi $B$ là biến cố: \"Thành viên được chọn là nữ\".\nKhi đó, $P(B \\mid A)$ là xác suất thành viên được chọn là nữ với điều kiện thành viên đó là người miền Bắc.\nTa có: $P(B \\mid A) = \\frac{P(A \\cap B)}{P(A)}$.\nTrong đó $AB$ là biến cố: \"Thành viên được chọn là người miền Bắc và là nữ\".\nTa có $P(AB) = 0{,}14; P(A) = 0{,}4$.\nVậy: $P(B \\mid A) = \\frac{0{,}14}{0{,}4} = 0{,}35$."
+    },
+    {
+      "id": "hsa-26a-toan-q48",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Trong hộp có $7$ viên bi xanh, $5$ viên bi đen, $4$ viên bi đỏ. An lấy ra $1$ viên bi ngẫu nhiên không trả lại, sau đó Bình lấy ra $1$ viên và không trả lại, cuối cùng Chi lấy ra $1$ viên. Xác suất để An lấy được viên bi đen, Bình lấy được viên bi xanh và Chi lấy được viên bi đỏ là",
+      "options": [
+        { "id": "A", "text": "$\\frac{1}{25}$." },
+        { "id": "B", "text": "$\\frac{1}{23}$." },
+        { "id": "C", "text": "$\\frac{1}{24}$." },
+        { "id": "D", "text": "$\\frac{3}{31}$." }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Gọi $A$ là biến cố \"An lấy ra được viên bi đen\", $B$: \"Bình lấy được viên bi xanh\", $C$: \"Chi lấy được viên bi đỏ\".\nDễ thấy $P(A) = \\frac{5}{7 + 5 + 4} = \\frac{5}{16}$.\nKhi An lấy được viên bi đen, trong hộp còn lại là $15$ viên, trong đó có $7$ viên bi xanh, do đó: $P(B \\mid A) = \\frac{7}{15}$.\nKhi An lấy được bi đen, Bình lấy được viên bi xanh trong hộp còn lại là $14$ viên nên ta có: $P(C \\mid AB) = \\frac{4}{14}$.\nTheo quy tắc nhân ta có xác suất cần tìm bằng: $\\frac{5}{16} \\cdot \\frac{7}{15} \\cdot \\frac{4}{14} = \\frac{1}{24}$."
+    },
+    {
+      "id": "hsa-26a-toan-q49",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Minh Trang là vận động viên thi bắn súng và Trang thực hiện hai lần bắn (mỗi lần một viên đạn). Phát súng thứ nhất xác suất đạt điểm tối đa là $0{,}6$. Nếu phát thứ nhất đạt điểm tối đa thì xác suất viên thứ hai đạt điểm tối đa là $0{,}8$. Nếu phát thứ nhất không đạt điểm tối đa thì xác suất viên thứ hai đạt điểm tối đa là $0{,}3$. Xác suất Minh Trang bắn viên thứ hai đạt điểm tối đa là",
+      "options": [
+        { "id": "A", "text": "$0{,}72$." },
+        { "id": "B", "text": "$0{,}60$." },
+        { "id": "C", "text": "$0{,}48$." },
+        { "id": "D", "text": "$0{,}12$." }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Gọi $D$ là biến cố: \"Viên thứ nhất đạt điểm tối đa.\"\n$A$: \"Cả hai viên đạt điểm tối đa.\"\n$B$: \"Viên thứ nhất không đạt điểm tối đa, viên thứ hai đạt điểm tối đa.\"\n$C$: \"Viên thứ hai đạt điểm tối đa.\"\nTa có: $P(A) = P(D \\cap C) = P(D) \\cdot P(C \\mid D) = 0{,}6 \\cdot 0{,}8 = 0{,}48$.\n$P(B) = P(\\overline{D} \\cap C) = P(\\overline{D}) \\cdot P(C \\mid \\overline{D}) = 0{,}4 \\cdot 0{,}3 = 0{,}12$.\nKhi đó, áp dụng công thức xác suất toàn phần ta có:\n$$P(C) = P(A) + P(B) = 0{,}48 + 0{,}12 = 0{,}6.$$"
+    },
+    {
+      "id": "hsa-26a-toan-q50",
+      "type": "single_choice",
+      "section": "Tư duy định lượng",
+      "sectionId": "sec-hsa-quant",
+      "prompt": "Một kho hàng chứa các thùng hàng bề ngoài giống nhau, trong đó có $240$ thùng loại $I$, $260$ thùng loại $II$. Trong số các thùng hàng đó, có $95\\%$ thùng hàng loại $I$ và $80\\%$ loại $II$ đã được kiểm định. Chọn ngẫu nhiên một thùng hàng. Xác suất thùng hàng đó đã được kiểm định là",
+      "options": [
+        { "id": "A", "text": "$0{,}872$." },
+        { "id": "B", "text": "$0{,}672$." },
+        { "id": "C", "text": "$0{,}738$." },
+        { "id": "D", "text": "$0{,}849$." }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Gọi $A$ là biến cố \"Chọn được thùng loại $I$\".\n$B$: \"Chọn được thùng đã được kiểm định.\"\nTa có: $P(A) = \\frac{240}{500} = 0{,}48; P(\\overline{A}) = 0{,}52$.\n$$P(B) = P(A) \\cdot P(B \\mid A) + P(\\overline{A}) \\cdot P(B \\mid \\overline{A}) = 0{,}48 \\cdot 0{,}95 + 0{,}52 \\cdot 0{,}8 = 0{,}872.$$"
+    }
+  ]
+}
