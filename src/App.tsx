@@ -10,14 +10,12 @@ import { HomePage } from './components/HomePage';
 import { StudySpacePage, type StudySpaceTab } from './components/aeck/dashboard/StudySpacePage';
 import type { ExamTabFilter } from './utils/examTypes';
 import { LoadingScreen } from './components/LoadingScreen';
-import { MascotCompanion } from './components/MascotCompanion';
 import { OmikujiModal } from './components/OmikujiModal';
 import { ResultView, type XpAwardSummary } from './components/ResultView';
 import { WrongNotebookModal } from './components/WrongNotebookModal';
 import { evaluateAndUnlockAchievements } from './lib/achievementService';
 import { recordQuestionStats } from './lib/bountyService';
 import { IrtVisibilityContext } from './lib/irtVisibility';
-import { isIrtScoreReleased } from './utils/examRelease';
 import { fetchExams, getLeaderboard, submitAttempt } from './lib/examService';
 import {
   awardExamXp,
@@ -30,7 +28,6 @@ import {
 import { supabase } from './lib/supabase';
 import type { Exam, ExamAttemptResult, UserAnswers } from './types/exam';
 import type { AchievementDefinition } from './utils/achievements';
-import { analyzeTimeBlackHoles } from './utils/blackHole';
 import { calculateEarnedXp } from './utils/ranks';
 import { gradeExam } from './utils/scoring';
 import { markMistakesResolved } from './utils/weakPointGenerator';
@@ -469,12 +466,6 @@ export function App() {
             setGlobalAuthOpen(true);
           }}
         />
-        <MascotCompanion
-          view="bounty"
-          isWrongBookOpen={wrongBookOpen}
-          onOpenWrongBook={() => setWrongBookOpen(true)}
-          onOpenOmikuji={() => setOmikujiOpen(true)}
-        />
         <OmikujiModal
           isOpen={omikujiOpen}
           onClose={() => setOmikujiOpen(false)}
@@ -570,14 +561,6 @@ export function App() {
             setGlobalAuthOpen(true);
           }}
         />
-        <MascotCompanion
-          view="result"
-          latestScore={isIrtScoreReleased(activeExam, isSuperAdmin, Date.now(), irtHidden) ? attemptResult.score100 : undefined}
-          blackHoleCount={analyzeTimeBlackHoles(activeExam, attemptResult).items.length}
-          isWrongBookOpen={wrongBookOpen}
-          onOpenWrongBook={() => setWrongBookOpen(true)}
-          onOpenOmikuji={() => setOmikujiOpen(true)}
-        />
         <OmikujiModal
           isOpen={omikujiOpen}
           onClose={() => setOmikujiOpen(false)}
@@ -658,12 +641,6 @@ export function App() {
             setView('exam');
           }}
         />
-        <MascotCompanion
-          view="home"
-          isWrongBookOpen={wrongBookOpen}
-          onOpenWrongBook={() => setWrongBookOpen(true)}
-          onOpenOmikuji={() => setOmikujiOpen(true)}
-        />
         <OmikujiModal
           isOpen={omikujiOpen}
           onClose={() => setOmikujiOpen(false)}
@@ -733,12 +710,6 @@ export function App() {
           setXpAward(null);
           setView('exam');
         }}
-      />
-      <MascotCompanion
-        view="home"
-        isWrongBookOpen={wrongBookOpen}
-        onOpenWrongBook={() => setWrongBookOpen(true)}
-        onOpenOmikuji={() => setOmikujiOpen(true)}
       />
       <OmikujiModal
         isOpen={omikujiOpen}
