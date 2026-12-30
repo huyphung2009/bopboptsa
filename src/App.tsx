@@ -1,5 +1,5 @@
 import type { User } from '@supabase/supabase-js';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { AchievementToast } from './components/AchievementToast';
 import { AdminPage } from './components/AdminPage';
 import { AuthModal } from './components/AuthModal';
@@ -7,6 +7,8 @@ import { BountyBoardPage } from './components/BountyBoardPage';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { ExamRoom } from './components/ExamRoom';
 import { HomePage } from './components/HomePage';
+import { StudySpacePage, type StudySpaceTab } from './components/aeck/dashboard/StudySpacePage';
+import type { ExamTabFilter } from './utils/examTypes';
 import { LoadingScreen } from './components/LoadingScreen';
 import { MascotCompanion } from './components/MascotCompanion';
 import { OmikujiModal } from './components/OmikujiModal';
@@ -33,7 +35,7 @@ import { calculateEarnedXp } from './utils/ranks';
 import { gradeExam } from './utils/scoring';
 import { markMistakesResolved } from './utils/weakPointGenerator';
 
-type ViewMode = 'home' | 'exam' | 'result' | 'admin' | 'bounty';
+type ViewMode = 'home' | 'study' | 'exam' | 'result' | 'admin' | 'bounty';
 
 function getDisplayNameFromUser(user: User | null): string {
   if (!user) return '';
@@ -48,6 +50,9 @@ function getDisplayNameFromUser(user: User | null): string {
 export function App() {
   const [isPreloading, setIsPreloading] = useState(true);
   const [view, setView] = useState<ViewMode>('home');
+  const [studyInitialTab, setStudyInitialTab] = useState<StudySpaceTab>('overview');
+  const [studyInitialExamType, setStudyInitialExamType] = useState<ExamTabFilter>('ALL');
+  const [returnView, setReturnView] = useState<'home' | 'study'>('home');
   const [exams, setExams] = useState<Exam[]>([]);
   const [loadingExams, setLoadingExams] = useState(true);
   const [fromFallback, setFromFallback] = useState(false);
@@ -102,6 +107,10 @@ export function App() {
   const [omikujiOpen, setOmikujiOpen] = useState(false);
   const [isMistakePractice, setIsMistakePractice] = useState(false);
   const [isTestMode, setIsTestMode] = useState(false);
+  const pendingStudyTargetRef = useRef<{
+    tab: StudySpaceTab;
+    examType: ExamTabFilter;
+  } | null>(null);
 
   // Enforce crisp light theme
   useEffect(() => {
@@ -147,6 +156,17 @@ export function App() {
       const currentUser = session?.user ?? null;
       setUser(currentUser);
       void syncUserProfileAndRole(currentUser);
+      if (currentUser && pendingStudyTargetRef.current) {
+        const target = pendingStudyTargetRef.current;
+        pendingStudyTargetRef.current = null;
+        setGlobalAuthOpen(false);
+        setGlobalAuthNotice(null);
+        setStudyInitialTab(target.tab);
+        setStudyInitialExamType(target.examType);
+        setReturnView('study');
+        setView('study');
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      }
     });
 
     return () => {
@@ -166,13 +186,35 @@ export function App() {
     loadExams();
   }, [loadExams]);
 
+  const openStudySpace = useCallback(
+    (tab: StudySpaceTab = 'overview', examType: ExamTabFilter = 'ALL') => {
+      if (!user) {
+        pendingStudyTargetRef.current = { tab, examType };
+        setGlobalAuthNotice(
+          'Vui lòng đăng nhập hoặc đăng ký tài khoản để truy cập Không gian học tập'
+        );
+        setGlobalAuthOpen(true);
+        return;
+      }
+      setStudyInitialTab(tab);
+      setStudyInitialExamType(examType);
+      setReturnView('study');
+      setView('study');
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    },
+    [user]
+  );
+
   const handleSignOut = async () => {
     await supabase.auth.signOut();
+    pendingStudyTargetRef.current = null;
     setUser(null);
     setProfile(null);
     setIsAdmin(false);
     setIsSuperAdmin(false);
     setStudentName('');
+    setReturnView('home');
+    setView((prev) => (prev === 'study' ? 'home' : prev));
   };
 
   const handleSaveTargetGoal = async (goal: TargetGoalPayload) => {
@@ -211,6 +253,7 @@ export function App() {
     setIsTestMode(allowedTestMode);
     setAttemptResult(null);
     setXpAward(null);
+    setReturnView(view === 'study' ? 'study' : 'home');
     setView('exam');
   };
 
@@ -378,6 +421,7 @@ export function App() {
     setIsTestMode(false);
     setAttemptResult(null);
     setXpAward(null);
+    setReturnView(view === 'study' ? 'study' : 'home');
     setView('exam');
   };
 
@@ -400,7 +444,7 @@ export function App() {
           profile={profile}
           isAdmin={isAdmin}
           isSuperAdmin={isSuperAdmin}
-          onBackHome={() => setView('home')}
+          onBackHome={() => setView(returnView)}
           onRequireAuth={(notice) => {
             setGlobalAuthNotice(notice);
             setGlobalAuthOpen(true);
@@ -474,7 +518,7 @@ export function App() {
         mode={examMode}
         isTestMode={isTestMode}
         onSubmit={handleSubmitExam}
-        onExit={() => setView('home')}
+        onExit={() => setView(returnView)}
       />
     );
   }
@@ -493,7 +537,7 @@ export function App() {
           xpAward={xpAward}
           isTestMode={isTestMode}
           leaderboardRefreshKey={leaderboardRefreshKey}
-          onBackHome={() => setView('home')}
+          onBackHome={() => setView(returnView)}
           onRetry={() => handleStartExam(activeExam, activeSectionId, examMode, isTestMode)}
           onStartWeakPointPractice={startCustomPracticeExam}
           onRequireAuth={(notice) => {
@@ -546,6 +590,92 @@ export function App() {
     );
   }
 
+  if (view === 'study' && user) {
+    return (
+      <>
+        <IrtVisibilityContext.Provider value={{ hidden: irtHidden, isSuperAdmin }}>
+          <StudySpacePage
+            key={`${studyInitialTab}-${studyInitialExamType}`}
+            exams={exams}
+            loading={loadingExams}
+            fromFallback={fromFallback}
+            user={user}
+            profile={profile}
+            isAdmin={isAdmin}
+            isSuperAdmin={isSuperAdmin}
+            initialTab={studyInitialTab}
+            initialExamType={studyInitialExamType}
+            onStartExam={handleStartExam}
+            onStartWeakPointPractice={startCustomPracticeExam}
+            onRefresh={loadExams}
+            onBackHome={() => {
+              setReturnView('home');
+              setView('home');
+            }}
+            onOpenAdmin={() => setView('admin')}
+            onOpenBounty={() => {
+              setReturnView('study');
+              setView('bounty');
+            }}
+            onOpenWrongBook={() => setWrongBookOpen(true)}
+            onSignOut={handleSignOut}
+            onSaveTargetGoal={handleSaveTargetGoal}
+            leaderboardRefreshKey={leaderboardRefreshKey}
+          />
+        </IrtVisibilityContext.Provider>
+        <AuthModal
+          isOpen={globalAuthOpen}
+          onClose={() => {
+            setGlobalAuthOpen(false);
+            setGlobalAuthNotice(null);
+          }}
+          notice={globalAuthNotice}
+        />
+        <AchievementToast
+          achievements={unlockedToasts}
+          onDismiss={(id) =>
+            setUnlockedToasts((prev) => prev.filter((item) => item.id !== id))
+          }
+        />
+        <WrongNotebookModal
+          isOpen={wrongBookOpen}
+          userId={user?.id}
+          exams={exams}
+          refreshKey={leaderboardRefreshKey}
+          onClose={() => setWrongBookOpen(false)}
+          onRequireAuth={() => {
+            setGlobalAuthNotice('Vui lòng đăng nhập tài khoản để xem Sổ tay câu sai');
+            setGlobalAuthOpen(true);
+          }}
+          onStartMistakePractice={(virtualExam) => {
+            setActiveExam(virtualExam);
+            setActiveSectionId(undefined);
+            setExamMode('practice');
+            setIsMistakePractice(true);
+            setAttemptResult(null);
+            setXpAward(null);
+            setReturnView('study');
+            setView('exam');
+          }}
+        />
+        <MascotCompanion
+          view="home"
+          isWrongBookOpen={wrongBookOpen}
+          onOpenWrongBook={() => setWrongBookOpen(true)}
+          onOpenOmikuji={() => setOmikujiOpen(true)}
+        />
+        <OmikujiModal
+          isOpen={omikujiOpen}
+          onClose={() => setOmikujiOpen(false)}
+          onProceedToExam={() => {
+            setOmikujiOpen(false);
+            openStudySpace('practice');
+          }}
+        />
+      </>
+    );
+  }
+
   return (
     <>
       <IrtVisibilityContext.Provider value={{ hidden: irtHidden, isSuperAdmin }}><HomePage
@@ -559,8 +689,12 @@ export function App() {
         onStartExam={handleStartExam}
         onStartWeakPointPractice={startCustomPracticeExam}
         onRefresh={loadExams}
+        onOpenStudySpace={openStudySpace}
         onOpenAdmin={() => setView('admin')}
-        onOpenBounty={() => setView('bounty')}
+        onOpenBounty={() => {
+          setReturnView('home');
+          setView('bounty');
+        }}
         onOpenWrongBook={() => setWrongBookOpen(true)}
         onSignOut={handleSignOut}
         onSaveTargetGoal={handleSaveTargetGoal}
