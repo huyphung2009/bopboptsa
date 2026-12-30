@@ -2,6 +2,7 @@ import type { User as SupabaseUser } from '@supabase/supabase-js';
 import {
   ArrowRight,
   Award,
+  BookMarked,
   BookOpen,
   Check,
   ChevronDown,
@@ -10,8 +11,10 @@ import {
   Compass,
   FileText,
   Flame,
+  History,
   Home,
   Layers,
+  LayoutDashboard,
   LogOut,
   Menu,
   Search,
@@ -19,7 +22,7 @@ import {
   Trophy,
   X,
 } from 'lucide-react';
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import cardImage2 from '../../image/ảnh 2.png';
 import { EXAM_GUIDES, type ExamGuide } from '../data/examGuides';
 import type { TargetGoalPayload, UserProfile } from '../lib/profileService';
@@ -51,7 +54,6 @@ import { ExamModeModal } from './ExamModeModal';
 import { LeaderboardModal } from './LeaderboardModal';
 import { LegalModal, type LegalTab } from './LegalModal';
 import { ParabolLogo } from './ParabolLogo';
-import { RankBadge, XpProgressBar } from './RankBadge';
 import { RanksModal } from './RanksModal';
 import { StudentIdLookupModal } from './StudentIdLookupModal';
 import { SupportModal } from './SupportModal';
@@ -167,6 +169,35 @@ export const HomePage: React.FC<HomePageProps> = ({
 
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [idLookupOpen, setIdLookupOpen] = useState(false);
+  const [studyMenuOpen, setStudyMenuOpen] = useState(false);
+  const [userMenuOpen, setUserMenuOpen] = useState(false);
+  const studyMenuRef = useRef<HTMLDivElement | null>(null);
+  const userMenuRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!studyMenuOpen && !userMenuOpen) return;
+    const onDown = (e: MouseEvent) => {
+      const target = e.target as Node;
+      if (studyMenuRef.current && !studyMenuRef.current.contains(target)) {
+        setStudyMenuOpen(false);
+      }
+      if (userMenuRef.current && !userMenuRef.current.contains(target)) {
+        setUserMenuOpen(false);
+      }
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setStudyMenuOpen(false);
+        setUserMenuOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', onDown);
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('mousedown', onDown);
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [studyMenuOpen, userMenuOpen]);
 
   useEffect(() => {
     if (!drawerOpen) return;
@@ -196,7 +227,6 @@ export const HomePage: React.FC<HomePageProps> = ({
     [exams]
   );
 
-  const userAvatar = user?.user_metadata?.avatar_url as string | undefined;
   const userDisplayName =
     (user?.user_metadata?.full_name as string | undefined) ||
     (user?.user_metadata?.name as string | undefined) ||
@@ -312,82 +342,201 @@ export const HomePage: React.FC<HomePageProps> = ({
               >
                 Tìm hiểu kỳ thi
               </button>
-              {user && (
-                <button
-                  type="button"
-                  onClick={() => onOpenStudySpace('overview')}
-                  className="ml-1 inline-flex items-center justify-center gap-2 rounded-2xl border border-gray-200 bg-white px-4 py-2 text-[13.5px] font-bold text-[#0a1330] shadow-xs hover:border-[#cd1627]/50 hover:bg-red-50/50 hover:text-[#cd1627] transition-all cursor-pointer"
-                >
-                  <span className="whitespace-nowrap">Không gian học tập</span>
-                  <ArrowRight className="h-3.5 w-3.5 text-[#cd1627]" />
-                </button>
-              )}
             </nav>
           </div>
 
           {/* Right Controls */}
-          <div className="flex min-w-0 items-center justify-end gap-1.5 sm:gap-2">
+          <div className="flex min-w-0 items-center justify-end gap-2 sm:gap-3">
             <button
               type="button"
               onClick={onOpenAdmin}
-              className={`hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs sm:text-[13px] font-bold whitespace-nowrap transition-colors cursor-pointer ${
-                isAdmin || isSuperAdmin
+              className={`hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-xs sm:text-[13.5px] font-semibold whitespace-nowrap transition-colors cursor-pointer ${isAdmin || isSuperAdmin
                   ? 'bg-[#fef2f2] border border-[#cd1627]/30 text-[#cd1627] hover:bg-red-100'
                   : 'text-gray-700 hover:text-[#cd1627] hover:bg-gray-100'
-              }`}
+                }`}
             >
-              <Shield className="w-3.5 h-3.5 text-[#cd1627]" />
+              <Shield className="w-4 h-4 text-[#cd1627]" />
               <span>{isSuperAdmin ? 'Super Admin' : 'Quản trị'}</span>
             </button>
 
             {user ? (
-              <div className="flex items-center gap-1.5 sm:gap-2 rounded-full border border-gray-200 bg-white pl-1.5 pr-2 py-1 shadow-xs">
-                <button
-                  type="button"
-                  onClick={() => setRanksModalOpen(true)}
-                  className="flex items-center gap-2 text-left hover:opacity-85 transition-opacity cursor-pointer"
-                  title="Xem Hồ sơ Cấp bậc & XP"
-                >
-                  {userAvatar ? (
-                    <img
-                      src={userAvatar}
-                      alt={userDisplayName}
-                      className="w-7 h-7 rounded-full object-cover border border-gray-200 shrink-0"
-                      referrerPolicy="no-referrer"
+              <>
+                <div ref={studyMenuRef} className="relative hidden md:block">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setUserMenuOpen(false);
+                      setStudyMenuOpen((v) => !v);
+                    }}
+                    aria-expanded={studyMenuOpen}
+                    className="inline-flex items-center justify-center gap-2 rounded-2xl border border-gray-200/90 bg-white px-4 py-2 text-[13.5px] font-semibold text-[#1e293b] shadow-[0_1px_2px_rgba(15,23,42,0.04)] hover:border-gray-300 hover:bg-gray-50/70 transition-all cursor-pointer"
+                  >
+                    <span className="whitespace-nowrap">Không gian học tập</span>
+                    <ChevronDown
+                      className={`h-4 w-4 text-gray-400 transition-transform duration-200 ${studyMenuOpen ? 'rotate-180' : ''
+                        }`}
                     />
-                  ) : (
-                    <div className="w-7 h-7 rounded-full bg-[#cd1627] text-white text-[11px] font-black flex items-center justify-center shrink-0">
-                      {(userDisplayName[0] || 'U').toUpperCase()}
+                  </button>
+
+                  {studyMenuOpen && (
+                    <div className="teacher-modal-panel absolute right-0 top-full mt-2 w-60 rounded-xl border border-gray-200 bg-white p-1.5 shadow-xl z-50">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setStudyMenuOpen(false);
+                          onOpenStudySpace('overview');
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <LayoutDashboard className="w-4 h-4" /> Tổng quan
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setStudyMenuOpen(false);
+                          onOpenStudySpace('practice');
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <BookOpen className="w-4 h-4" /> Phòng luyện đề
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setStudyMenuOpen(false);
+                          onOpenStudySpace('history');
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <History className="w-4 h-4" /> Lịch sử thi
+                      </button>
+                      <div className="my-1 border-t border-gray-100" />
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setStudyMenuOpen(false);
+                          openXpLeaderboard();
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <Trophy className="w-4 h-4" /> Bảng xếp hạng
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setStudyMenuOpen(false);
+                          onOpenBounty();
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <Flame className="w-4 h-4" /> Truy nã câu khó
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setStudyMenuOpen(false);
+                          setIdLookupOpen(true);
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <Search className="w-4 h-4" /> Tra ID câu hỏi
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setStudyMenuOpen(false);
+                          setCompareModalOpen(true);
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <Compass className="w-4 h-4" /> So kè cửa đỗ
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setStudyMenuOpen(false);
+                          onOpenWrongBook();
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <BookMarked className="w-4 h-4" /> Sổ tay câu sai
+                      </button>
                     </div>
                   )}
-                  <div className="hidden md:flex flex-col w-[124px] gap-0.5 min-w-0">
-                    <div className="flex items-center gap-1.5 min-w-0">
-                      <span className="text-xs font-bold text-[#0a1330] truncate min-w-0">
-                        {userDisplayName}
-                      </span>
-                      <RankBadge xp={profile?.xp ?? 0} compact />
+                </div>
+
+                <div ref={userMenuRef} className="relative">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setStudyMenuOpen(false);
+                      setUserMenuOpen((v) => !v);
+                    }}
+                    aria-expanded={userMenuOpen}
+                    className="flex items-center gap-1.5 rounded-xl px-2 py-2 hover:bg-red-50/50 transition-colors cursor-pointer"
+                  >
+                    <span className="max-w-[140px] sm:max-w-[200px] truncate text-[14px] font-semibold text-[#cd1627]">
+                      {userDisplayName}
+                    </span>
+                    <ChevronDown
+                      className={`w-4 h-4 text-[#cd1627] transition-transform duration-200 ${userMenuOpen ? 'rotate-180' : ''
+                        }`}
+                    />
+                  </button>
+
+                  {userMenuOpen && (
+                    <div className="teacher-modal-panel absolute right-0 top-full mt-2 w-56 rounded-xl border border-gray-200 bg-white p-1.5 shadow-xl z-50">
+                      <div className="px-3 py-2 border-b border-gray-100 mb-1">
+                        <div className="truncate text-sm font-bold text-gray-900">
+                          {userDisplayName}
+                        </div>
+                        <div className="truncate text-xs text-gray-500">{user.email}</div>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setUserMenuOpen(false);
+                          setRanksModalOpen(true);
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <Award className="w-4 h-4" /> Hồ sơ &amp; Cấp bậc
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setUserMenuOpen(false);
+                          onOpenWrongBook();
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <BookMarked className="w-4 h-4" /> Sổ tay câu sai
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setUserMenuOpen(false);
+                          onOpenStudySpace('overview');
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 hover:bg-gray-50 hover:text-[#cd1627] cursor-pointer"
+                      >
+                        <LayoutDashboard className="w-4 h-4" /> Không gian học tập
+                      </button>
+                      <div className="my-1 border-t border-gray-100" />
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setUserMenuOpen(false);
+                          onSignOut();
+                        }}
+                        className="flex w-full items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-bold text-[#cd1627] hover:bg-red-50 cursor-pointer"
+                      >
+                        <LogOut className="w-4 h-4" /> Đăng xuất
+                      </button>
                     </div>
-                    <XpProgressBar xp={profile?.xp ?? 0} showLabel={false} />
-                  </div>
-                </button>
-                <button
-                  type="button"
-                  onClick={onOpenWrongBook}
-                  className="rounded-full px-1.5 py-1 text-xs font-bold text-[#cd1627] hover:bg-red-50 transition-colors cursor-pointer shrink-0"
-                  title="Mở Sổ tay câu sai"
-                >
-                  📕
-                </button>
-                <button
-                  type="button"
-                  onClick={onSignOut}
-                  className="rounded-full p-1.5 text-gray-500 hover:text-[#cd1627] hover:bg-red-50 transition-colors cursor-pointer"
-                  title="Đăng xuất"
-                  aria-label="Đăng xuất"
-                >
-                  <LogOut className="w-3.5 h-3.5" />
-                </button>
-              </div>
+                  )}
+                </div>
+              </>
             ) : (
               <>
                 <button
@@ -423,16 +572,14 @@ export const HomePage: React.FC<HomePageProps> = ({
           AECK SLIDE-OVER MOBILE DRAWER
          ============================================================ */}
       <div
-        className={`md:hidden fixed inset-0 z-[65] bg-black/40 transition-opacity duration-300 ${
-          drawerOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
-        }`}
+        className={`md:hidden fixed inset-0 z-[65] bg-black/40 transition-opacity duration-300 ${drawerOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
+          }`}
         onClick={() => setDrawerOpen(false)}
       />
       <aside
         aria-hidden={!drawerOpen}
-        className={`md:hidden fixed inset-y-0 right-0 z-[70] flex w-[86%] max-w-[360px] flex-col bg-white shadow-2xl transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
-          drawerOpen ? 'translate-x-0' : 'translate-x-full'
-        }`}
+        className={`md:hidden fixed inset-y-0 right-0 z-[70] flex w-[86%] max-w-[360px] flex-col bg-white shadow-2xl transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${drawerOpen ? 'translate-x-0' : 'translate-x-full'
+          }`}
         style={{ height: '100dvh' }}
       >
         <div className="flex shrink-0 items-center justify-between border-b border-gray-100 px-4 py-3.5">
@@ -1328,11 +1475,10 @@ export const HomePage: React.FC<HomePageProps> = ({
                   {supporters.slice(0, 9).map((sup) => (
                     <div
                       key={sup.id}
-                      className={`rounded-2xl border-2 p-4 space-y-1.5 ${
-                        sup.is_pinned
+                      className={`rounded-2xl border-2 p-4 space-y-1.5 ${sup.is_pinned
                           ? 'border-amber-500 bg-amber-50'
                           : 'border-gray-200 bg-gray-50/70'
-                      }`}
+                        }`}
                     >
                       <div className="flex flex-wrap items-center gap-1.5">
                         {sup.is_pinned && <span title="Được ghim">📌</span>}
