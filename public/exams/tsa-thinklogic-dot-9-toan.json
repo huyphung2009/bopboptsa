@@ -1,0 +1,1054 @@
+{
+  "id": "tsa-thinklogic-dot-9-toan",
+  "title": "Đề thi thử TSA đợt 9 — ThinkLogic: Phần 1 - Tư duy Toán học",
+  "description": "Đề thi thử Toán lần 9 của ThinkLogic (Đánh giá tư duy ĐHBK Hà Nội - TSA). 40 câu hỏi Tư duy Toán học đa dạng định dạng (trắc nghiệm, đúng/sai, kéo thả, điền đáp số ngắn), thời gian 60 phút. Kèm đầy đủ hình vẽ sắc nét và lời giải chi tiết.",
+  "track": "tsa",
+  "exam_type": "TSA",
+  "section": "Phần 1: Tư duy Toán học",
+  "duration_minutes": 60,
+  "anti_cheat": true,
+  "sections": [
+    {
+      "id": "sec-tsa-math",
+      "title": "Phần 1: Tư duy Toán học",
+      "duration_minutes": 60,
+      "max_score": 40
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "tsa-tl9-q01",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Máy chiếu bị cháy một số điểm ảnh nên các số hạng thứ $2$ và thứ $4$ của cấp số cộng $(u_n)$ không hiện lên như hình vẽ. Số hạng tổng quát của cấp số cộng đó là",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q01.png"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "$u_n = 6n + 1$."
+        },
+        {
+          "id": "B",
+          "text": "$u_n = 3n + 7$."
+        },
+        {
+          "id": "C",
+          "text": "$u_n = 6n - 5$."
+        },
+        {
+          "id": "D",
+          "text": "$u_n = 3n + 4$."
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Từ hình vẽ ta có $u_1 = 7$, $u_3 = 13$, $u_5 = 19$. Công sai $d = \\dfrac{u_3 - u_1}{2} = \\dfrac{13 - 7}{2} = 3$. Vậy $u_n = u_1 + (n - 1)d = 7 + 3(n - 1) = 3n + 4$."
+    },
+    {
+      "id": "tsa-tl9-q02",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Số nguyên dương $M$ có tích tất cả các ước nguyên dương bằng $1728$. Xét tính đúng/sai của các phát biểu sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "$M$ có đúng $6$ ước nguyên dương.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "$M$ chia hết cho $8$.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "Tổng các ước nguyên dương của $M$ bằng $28$.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Có nhiều hơn một giá trị của $M$ thỏa mãn.",
+          "correct": false
+        }
+      ],
+      "points": 1,
+      "explanation": "Ta có $1728 = 12^3 = 2^6 \\cdot 3^3$. Nếu $M$ có $d$ ước nguyên dương thì tích các ước là $M^{d/2} = 1728 \\Rightarrow M^d = 2^{12} \\cdot 3^6$. Suy ra $d \\mid 6$ và $M = 2^{12/d} \\cdot 3^{6/d}$, khi đó $d(M) = \\left(\\frac{12}{d}+1\\right)\\left(\\frac{6}{d}+1\\right) = d$. Thử $d \\in \\{1, 2, 3, 6\\}$ chỉ có $d = 6$ thỏa mãn ($3 \\cdot 2 = 6$), suy ra duy nhất $M = 2^2 \\cdot 3^1 = 12$.\n- s1 Đúng: $M = 12$ có $6$ ước ($1, 2, 3, 4, 6, 12$).\n- s2 Sai: $12$ không chia hết cho $8$.\n- s3 Đúng: $1 + 2 + 3 + 4 + 6 + 12 = 28$.\n- s4 Sai: chỉ có duy nhất $M = 12$."
+    },
+    {
+      "id": "tsa-tl9-q03",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho góc $\\alpha$ thỏa mãn $\\sin \\alpha + \\sin^2 \\alpha = 1$. Giá trị của $\\cos^2 \\alpha + \\cos^4 \\alpha$ bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$1$."
+        },
+        {
+          "id": "B",
+          "text": "$2$."
+        },
+        {
+          "id": "C",
+          "text": "$\\dfrac{1}{2}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\dfrac{3}{4}$."
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Từ giả thiết $\\sin \\alpha = 1 - \\sin^2 \\alpha = \\cos^2 \\alpha$. Do đó $\\cos^2 \\alpha + \\cos^4 \\alpha = \\sin \\alpha + \\sin^2 \\alpha = 1$."
+    },
+    {
+      "id": "tsa-tl9-q04",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Hàm số $y = f(x)$ có đạo hàm trên $\\mathbb{R}$ và có bảng biến thiên như hình vẽ. Số điểm cực trị của hàm số $y = [f(x)]^2$ là",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q04.png"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "$2$."
+        },
+        {
+          "id": "B",
+          "text": "$3$."
+        },
+        {
+          "id": "C",
+          "text": "$4$."
+        },
+        {
+          "id": "D",
+          "text": "$5$."
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Ta có $y' = 2f(x)f'(x)$. Phương trình $f'(x) = 0$ có $2$ nghiệm bội lẻ là $x = -1$ và $x = 2$. Từ BBT, trên $(-\\infty; -1)$, $f(x)$ tăng từ $-\\infty$ đến $4$ nên $f(x) = 0$ có đúng $1$ nghiệm đơn; trên $[-1; +\\infty)$, $f(x) \\ge 1 > 0$. Vậy $y'$ đổi dấu đúng $2 + 1 = 3$ lần, hàm số có $3$ điểm cực trị."
+    },
+    {
+      "id": "tsa-tl9-q05",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Các số thực $x_1, x_2, x_3, \\dots$ thỏa mãn $2^{x_1} = 3;\\ 3^{x_2} = 4;\\ 4^{x_3} = 5;\\ \\dots$ và tiếp tục theo quy luật đó: $(n+1)^{x_n} = n+2$. Đặt $P_n = x_1 x_2 \\cdots x_n$.\n\nKéo các số thích hợp vào chỗ trống:\n- Giá trị của $P_{30}$ bằng [[b1]].\n- Giá trị của $P_{14}$ bằng [[b2]].\n- Số $n$ để $P_n = 6$ là [[b3]].",
+      "wordBank": [
+        "4",
+        "5",
+        "30",
+        "62",
+        "64"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "5"
+        },
+        {
+          "id": "b2",
+          "correctWord": "4"
+        },
+        {
+          "id": "b3",
+          "correctWord": "62"
+        }
+      ],
+      "points": 1,
+      "explanation": "Ta có $x_n = \\log_{n+1}(n+2)$. Theo tính chất đổi cơ số, $P_n = \\log_2 3 \\cdot \\log_3 4 \\cdots \\log_{n+1}(n+2) = \\log_2(n+2)$.\n- $P_{30} = \\log_2 32 = 5$.\n- $P_{14} = \\log_2 16 = 4$.\n- $P_n = 6 \\Leftrightarrow \\log_2(n+2) = 6 \\Leftrightarrow n + 2 = 64 \\Leftrightarrow n = 62$."
+    },
+    {
+      "id": "tsa-tl9-q06",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Mật khẩu mở khóa gồm ba chữ số đôi một khác nhau (được phép bắt đầu bằng $0$) và chữ số cuối cùng là $0$ hoặc $5$. Số mật khẩu có thể đặt là",
+      "options": [
+        {
+          "id": "A",
+          "text": "$136$."
+        },
+        {
+          "id": "B",
+          "text": "$144$."
+        },
+        {
+          "id": "C",
+          "text": "$162$."
+        },
+        {
+          "id": "D",
+          "text": "$200$."
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Chọn chữ số cuối cùng: có $2$ cách ($0$ hoặc $5$). Hai chữ số đầu chọn từ $9$ chữ số còn lại (kể cả $0$ nếu chưa dùng) và sắp thứ tự: $A_9^2 = 9 \\cdot 8 = 72$ cách. Tổng số mật khẩu: $2 \\cdot 72 = 144$."
+    },
+    {
+      "id": "tsa-tl9-q07",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Bạn Think tìm nghiệm của $y' = 0$ với $y = \\dfrac{x^2}{x+1}$. Bốn dòng lời giải viết trên bốn mảnh giấy bị xáo trộn như hình vẽ. Thứ tự đúng của các mảnh là",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q07.png"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "$(3), (4), (1), (2)$."
+        },
+        {
+          "id": "B",
+          "text": "$(1), (3), (4), (2)$."
+        },
+        {
+          "id": "C",
+          "text": "$(3), (1), (2), (4)$."
+        },
+        {
+          "id": "D",
+          "text": "$(3), (1), (4), (2)$."
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Quy trình đúng: nêu công thức đạo hàm thương (3) $\\to$ thay $u = x^2, v = x+1$ (1) $\\to$ rút gọn tử số thành $x^2 + 2x$ (4) $\\to$ giải $y' = 0$ được $x = 0$ hoặc $x = -2$ (2). Thứ tự đúng là $(3), (1), (4), (2)$."
+    },
+    {
+      "id": "tsa-tl9-q08",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Bạn Logic vẽ đồ thị của một hàm số lên giấy trong rồi gấp tờ giấy theo trục tung. Hai nửa đồ thị trùng khít lên nhau. Hàm số đó có thể là",
+      "options": [
+        {
+          "id": "A",
+          "text": "$y = x \\sin x$."
+        },
+        {
+          "id": "B",
+          "text": "$y = x \\cos x$."
+        },
+        {
+          "id": "C",
+          "text": "$y = x + \\cos x$."
+        },
+        {
+          "id": "D",
+          "text": "$y = \\sin x + \\cos x$."
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Đồ thị đối xứng qua trục tung $Oy$ nên hàm số phải là hàm chẵn ($f(-x) = f(x)$). Với $f(x) = x \\sin x$, ta có $f(-x) = (-x)\\sin(-x) = (-x)(-\\sin x) = x\\sin x = f(x)$."
+    },
+    {
+      "id": "tsa-tl9-q09",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Máy tính cầm tay báo lỗi khi bấm $3^{500}$ vì kết quả quá lớn, nhưng vẫn tính được $500\\log 3$ như hình vẽ. Ba chữ số đầu tiên (tính từ bên trái) của số $3^{500}$ tạo thành số bao nhiêu?",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q09.png"
+      ],
+      "correctAnswers": [
+        "363"
+      ],
+      "placeholder": "Nhập số nguyên dương...",
+      "points": 1,
+      "explanation": "Ta có $\\log(3^{500}) = 500\\log 3 \\approx 238{,}5606274 \\Rightarrow 3^{500} \\approx 10^{0{,}5606274} \\cdot 10^{238} \\approx 3{,}6360 \\cdot 10^{238}$. Vậy ba chữ số đầu tiên của $3^{500}$ là $363$."
+    },
+    {
+      "id": "tsa-tl9-q10",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Giá trị nhỏ nhất của hàm số $y = x + \\dfrac{9}{x}$ trên đoạn $[1; 2]$ bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$6$."
+        },
+        {
+          "id": "B",
+          "text": "$\\dfrac{13}{2}$."
+        },
+        {
+          "id": "C",
+          "text": "$9$."
+        },
+        {
+          "id": "D",
+          "text": "$10$."
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Ta có $y' = 1 - \\dfrac{9}{x^2} < 0$ với mọi $x \\in [1; 2]$ nên hàm số nghịch biến trên $[1; 2]$. Do đó $\\min_{[1;2]} y = y(2) = 2 + \\dfrac{9}{2} = \\dfrac{13}{2}$."
+    },
+    {
+      "id": "tsa-tl9-q11",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Giá trị của $\\displaystyle\\lim_{x \\to 1} \\dfrac{x + x^2 + x^3 + \\cdots + x^{20} - 20}{x - 1}$ bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$1$."
+        },
+        {
+          "id": "B",
+          "text": "$20$."
+        },
+        {
+          "id": "C",
+          "text": "$190$."
+        },
+        {
+          "id": "D",
+          "text": "$210$."
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Đặt $f(x) = x + x^2 + \\cdots + x^{20}$, có $f(1) = 20$. Giới hạn bằng $f'(1) = 1 + 2 + 3 + \\cdots + 20 = \\dfrac{20 \\cdot 21}{2} = 210$."
+    },
+    {
+      "id": "tsa-tl9-q12",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Hàm số $y = f(x)$ có đạo hàm trên $\\mathbb{R}$ và có bảng biến thiên như hình vẽ. Đặt $g(x) = [f(x)]^3 - 3f(x)$. Số nghiệm phân biệt của phương trình $g'(x) = 0$ là",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q12.png"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "$4$."
+        },
+        {
+          "id": "B",
+          "text": "$5$."
+        },
+        {
+          "id": "C",
+          "text": "$6$."
+        },
+        {
+          "id": "D",
+          "text": "$7$."
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Ta có $g'(x) = 3f'(x)\\left([f(x)]^2 - 1\\right) = 0 \\Leftrightarrow f'(x) = 0$ hoặc $f(x) = 1$ hoặc $f(x) = -1$.\n- $f'(x) = 0 \\Leftrightarrow x = 0$ hoặc $x = 2$ ($2$ nghiệm).\n- $f(x) = 1$: cắt đồ thị $f(x)$ tại $3$ điểm phân biệt (thuộc $(-\\infty;0)$, $(0;2)$, $(2;+\\infty)$).\n- $f(x) = -1$: có nghiệm $x = 0$ (đã đếm) và $1$ nghiệm thuộc $(2; +\\infty)$.\nTổng cộng có $2 + 3 + 1 = 6$ nghiệm phân biệt."
+    },
+    {
+      "id": "tsa-tl9-q13",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một chụp đèn có dạng hình chóp cụt tứ giác đều. Cạnh đáy lớn bằng $8\\text{ dm}$, cạnh đáy nhỏ bằng $2\\text{ dm}$, chiều cao của mỗi mặt bên hình thang cân bằng $5\\text{ dm}$ như hình vẽ.\n\nKéo các số thích hợp vào chỗ trống:\n- Chiều cao của hình chóp cụt bằng [[b1]] $\\text{dm}$.\n- Diện tích xung quanh của hình chóp cụt bằng [[b2]] $\\text{dm}^2$.\n- Thể tích của khối chóp cụt bằng [[b3]] $\\text{dm}^3$.",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q13.png"
+      ],
+      "wordBank": [
+        "4",
+        "5",
+        "100",
+        "112",
+        "136"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "4"
+        },
+        {
+          "id": "b2",
+          "correctWord": "100"
+        },
+        {
+          "id": "b3",
+          "correctWord": "112"
+        }
+      ],
+      "points": 1,
+      "explanation": "- Hiệu nửa cạnh hai đáy là $\\dfrac{8 - 2}{2} = 3\\text{ dm}$. Chiều cao hình chóp cụt: $h = \\sqrt{5^2 - 3^2} = 4\\text{ dm}$.\n- Diện tích xung quanh (4 hình thang cân): $S_{xq} = 4 \\cdot \\dfrac{(8 + 2) \\cdot 5}{2} = 100\\text{ dm}^2$.\n- Thể tích: $V = \\dfrac{h}{3}(S_1 + S_2 + \\sqrt{S_1 S_2}) = \\dfrac{4}{3}(8^2 + 2^2 + 8 \\cdot 2) = \\dfrac{4}{3} \\cdot 84 = 112\\text{ dm}^3$."
+    },
+    {
+      "id": "tsa-tl9-q14",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình thoi với $\\widehat{ABC} = 120^\\circ$ và $SA$ vuông góc với mặt phẳng đáy. Số đo của góc nhị diện $[B, SA, D]$ bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$30^\\circ$."
+        },
+        {
+          "id": "B",
+          "text": "$90^\\circ$."
+        },
+        {
+          "id": "C",
+          "text": "$60^\\circ$."
+        },
+        {
+          "id": "D",
+          "text": "$120^\\circ$."
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Vì $SA \\perp (ABCD)$ nên $SA \\perp AB$ và $SA \\perp AD$. Do đó $\\widehat{BAD}$ là góc phẳng nhị diện của $[B, SA, D]$. Trong hình thoi $ABCD$, $\\widehat{BAD} = 180^\\circ - \\widehat{ABC} = 180^\\circ - 120^\\circ = 60^\\circ$."
+    },
+    {
+      "id": "tsa-tl9-q15",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Bốn lọ gia vị khác nhau bị rơi hết nhãn như hình vẽ. Một người dán lại ngẫu nhiên bốn nhãn, mỗi lọ một nhãn. Xác suất để không lọ nào được dán đúng nhãn bằng",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q15.png"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\dfrac{3}{8}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\dfrac{1}{24}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\dfrac{1}{4}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\dfrac{81}{256}$."
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Số cách dán ngẫu nhiên là $4! = 24$. Số hoán vị không có điểm bất động (mất trật tự) của $4$ phần tử là $D_4 = 4!\\left(1 - \\dfrac{1}{1!} + \\dfrac{1}{2!} - \\dfrac{1}{3!} + \\dfrac{1}{4!}\\right) = 9$. Xác suất cần tìm là $\\dfrac{9}{24} = \\dfrac{3}{8}$."
+    },
+    {
+      "id": "tsa-tl9-q16",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho số thực dương $y$ sao cho $\\log 4;\\ \\log y;\\ \\log 25$ theo thứ tự lập thành cấp số cộng. Giá trị của $y$ bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\dfrac{29}{2}$."
+        },
+        {
+          "id": "B",
+          "text": "$10$."
+        },
+        {
+          "id": "C",
+          "text": "$50$."
+        },
+        {
+          "id": "D",
+          "text": "$100$."
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Vì ba số lập thành cấp số cộng nên $2\\log y = \\log 4 + \\log 25 = \\log 100 \\Rightarrow \\log y^2 = \\log 100 \\Rightarrow y^2 = 100$. Do $y > 0$ nên $y = 10$."
+    },
+    {
+      "id": "tsa-tl9-q17",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trên đồ thị hàm số $y = \\dfrac{x^2 + 6}{x}$, người ta đánh dấu tất cả các điểm có cả hai tọa độ đều là số nguyên rồi vẽ mọi đường thẳng đi qua hai điểm đã đánh dấu. Số đường thẳng không đi qua gốc tọa độ là bao nhiêu?",
+      "correctAnswers": [
+        "24"
+      ],
+      "placeholder": "Nhập số nguyên dương...",
+      "points": 1,
+      "explanation": "Ta có $y = x + \\dfrac{6}{x}$. Để $x, y \\in \\mathbb{Z}$ thì $x$ là ước nguyên của $6$, tức $x \\in \\{\\pm 1, \\pm 2, \\pm 3, \\pm 6\\}$ ($8$ điểm đối xứng nhau qua gốc $O$). Không có $3$ điểm nào thẳng hàng nên tổng số đường thẳng là $C_8^2 = 28$. Trong đó có đúng $4$ đường thẳng đi qua gốc tọa độ (nối từng cặp điểm đối xứng qua $O$). Vậy số đường thẳng không đi qua gốc tọa độ là $28 - 4 = 24$."
+    },
+    {
+      "id": "tsa-tl9-q18",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $y = \\dfrac{x - 1}{x^2 - mx + m - 1}$ với $m$ là tham số thực. Xét tính đúng/sai của các phát biểu sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Đường thẳng $x = 1$ là tiệm cận đứng của đồ thị với mọi $m$.",
+          "correct": false
+        },
+        {
+          "id": "s2",
+          "text": "Đường thẳng $y = 0$ là tiệm cận ngang của đồ thị với mọi $m$.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Đồ thị có đúng một tiệm cận đứng với mọi $m$.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Khi $m = 3$, đồ thị có tiệm cận đứng $x = 3$.",
+          "correct": false
+        }
+      ],
+      "points": 1,
+      "explanation": "Phân tích mẫu: $x^2 - mx + m - 1 = (x - 1)(x - (m - 1))$. Với $x \\ne 1$, $y = \\dfrac{1}{x - (m - 1)}$.\n- s1 Sai: khi $m \\ne 2$, $x = 1$ bị khử (chỉ là điểm gián đoạn khử được), tiệm cận đứng là $x = m - 1$.\n- s2 Đúng: $\\lim_{x \\to \\pm\\infty} y = 0$ với mọi $m$.\n- s3 Đúng: với $m \\ne 2$, đồ thị có $1$ tiệm cận đứng $x = m - 1$; với $m = 2$, $y = \\dfrac{1}{x-1}$ có $1$ tiệm cận đứng $x = 1$.\n- s4 Sai: khi $m = 3$, tiệm cận đứng là $x = m - 1 = 2$."
+    },
+    {
+      "id": "tsa-tl9-q19",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(1; 2; 3)$ và $B(3; 1; 4)$. Phương trình nào sau đây là phương trình của đường thẳng $AB$?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$x = 1 + 2t;\\ y = 2 + t;\\ z = 3 + t$."
+        },
+        {
+          "id": "B",
+          "text": "$x = 3 + t;\\ y = 1 + 2t;\\ z = 4 + 3t$."
+        },
+        {
+          "id": "C",
+          "text": "$x = 3 + 2t;\\ y = 1 - t;\\ z = 4 - t$."
+        },
+        {
+          "id": "D",
+          "text": "$x = -1 - 4t;\\ y = 3 + 2t;\\ z = 2 - 2t$."
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Vectơ chỉ phương $\\overrightarrow{AB} = (2; -1; 1)$. Đường thẳng ở đáp án D có vectơ chỉ phương $(-4; 2; -2) = -2\\overrightarrow{AB}$. Thay $t = -\\dfrac{1}{2}$ vào D ta được $(1; 2; 3) = A$. Vậy D là phương trình của $AB$."
+    },
+    {
+      "id": "tsa-tl9-q20",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho $A(6; 0; 0),\\ B(0; 3; 0),\\ C(0; 0; 3)$. Khoảng cách từ trọng tâm của tam giác $OAB$ đến mặt phẳng $(ABC)$ bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\dfrac{2}{3}$."
+        },
+        {
+          "id": "B",
+          "text": "$2$."
+        },
+        {
+          "id": "C",
+          "text": "$\\dfrac{4}{3}$."
+        },
+        {
+          "id": "D",
+          "text": "$1$."
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Trọng tâm $\\triangle OAB$ là $G(2; 1; 0)$. Phương trình mặt phẳng $(ABC)$ theo đoạn chắn: $\\dfrac{x}{6} + \\dfrac{y}{3} + \\dfrac{z}{3} = 1 \\Leftrightarrow x + 2y + 2z - 6 = 0$. Khoảng cách: $d(G, (ABC)) = \\dfrac{|2 + 2(1) + 0 - 6|}{\\sqrt{1^2 + 2^2 + 2^2}} = \\dfrac{2}{3}$."
+    },
+    {
+      "id": "tsa-tl9-q21",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Bộ con dấu chữ số bị mất gần hết, chỉ còn bốn con dấu $0; 2; 5; 7$. Mỗi con dấu đóng được nhiều lần. Người ta đóng ba lần liền nhau để tạo thành số tự nhiên có ba chữ số.\n\nKéo các số thích hợp vào chỗ trống:\n- Số các số tạo được là [[b1]].\n- Số các số có ba chữ số đôi một khác nhau là [[b2]].\n- Số các số nhỏ hơn $600$ là [[b3]].",
+      "wordBank": [
+        "18",
+        "24",
+        "32",
+        "48",
+        "64"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "48"
+        },
+        {
+          "id": "b2",
+          "correctWord": "18"
+        },
+        {
+          "id": "b3",
+          "correctWord": "32"
+        }
+      ],
+      "points": 1,
+      "explanation": "Vì là số tự nhiên có $3$ chữ số nên chữ số hàng trăm khác $0$ (chỉ chọn trong $\\{2, 5, 7\\}$).\n- Số các số tạo được: $3 \\cdot 4 \\cdot 4 = 48$.\n- Số các số có $3$ chữ số đôi một khác nhau: $3 \\cdot 3 \\cdot 2 = 18$.\n- Số các số nhỏ hơn $600$: hàng trăm $\\in \\{2, 5\\}$ ($2$ cách), hai chữ số sau $4 \\cdot 4 = 16$ cách $\\Rightarrow 2 \\cdot 16 = 32$."
+    },
+    {
+      "id": "tsa-tl9-q22",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Phần không tô màu trong hình vẽ biểu diễn tập nghiệm của một hệ bất phương trình. Biên nét liền thuộc tập nghiệm, biên nét đứt không thuộc tập nghiệm. Hệ bất phương trình đó là",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q22.png"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "$x - y \\le 0;\\ x + y < 4$."
+        },
+        {
+          "id": "B",
+          "text": "$x - y > 0;\\ x + y \\le 4$."
+        },
+        {
+          "id": "C",
+          "text": "$x - y < 0;\\ x + y \\ge 4$."
+        },
+        {
+          "id": "D",
+          "text": "$x - y < 0;\\ x + y \\le 4$."
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "- Đường nét đứt đi qua $(0;0)$ và $(2;2)$ là $y = x$; miền không tô màu nằm phía trên đường này nên $y > x \\Leftrightarrow x - y < 0$.\n- Đường nét liền đi qua $(0;4)$ và $(4;0)$ là $x + y = 4$; miền không tô màu nằm phía dưới (gồm biên) nên $x + y \\le 4$.\nVậy hệ đúng là $x - y < 0;\\ x + y \\le 4$."
+    },
+    {
+      "id": "tsa-tl9-q23",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Tám học sinh, trong đó có An và Bình, ngồi ngẫu nhiên quanh một bàn tròn có $8$ ghế. Xác suất để An và Bình ngồi cạnh nhau bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\dfrac{1}{4}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\dfrac{2}{7}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\dfrac{1}{7}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\dfrac{1}{8}$."
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Cố định vị trí ngồi của An. Còn lại $7$ ghế trống cho Bình, trong đó có đúng $2$ ghế nằm kề An (bên trái và bên phải). Vậy xác suất là $\\dfrac{2}{7}$."
+    },
+    {
+      "id": "tsa-tl9-q24",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Giả sử nhiệt độ ngoài trời tại một địa điểm trong ngày là $T(t) = 26 - 4\\cos\\left(\\dfrac{\\pi t}{12} - \\dfrac{\\pi}{6}\\right)$ ($^\\circ\\text{C}$), với $t$ là số giờ kể từ nửa đêm, $0 \\le t \\le 24$. Nhiệt độ cao nhất vào lúc",
+      "options": [
+        {
+          "id": "A",
+          "text": "$2$ giờ."
+        },
+        {
+          "id": "B",
+          "text": "$8$ giờ."
+        },
+        {
+          "id": "C",
+          "text": "$14$ giờ."
+        },
+        {
+          "id": "D",
+          "text": "$20$ giờ."
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "$T(t)$ đạt giá trị lớn nhất khi $\\cos\\left(\\dfrac{\\pi t}{12} - \\dfrac{\\pi}{6}\\right) = -1 \\Leftrightarrow \\dfrac{\\pi t}{12} - \\dfrac{\\pi}{6} = \\pi + 2k\\pi \\Leftrightarrow t = 14 + 24k$. Với $0 \\le t \\le 24$ ta được $t = 14$ ($14$ giờ)."
+    },
+    {
+      "id": "tsa-tl9-q25",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Xét phương trình $\\sin 3x \\cos x = \\sin 5x \\cos 3x$. Xét tính đúng/sai của các phát biểu sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Phương trình tương đương với $\\sin 8x + \\sin 4x = 0$.",
+          "correct": false
+        },
+        {
+          "id": "s2",
+          "text": "$x = \\dfrac{\\pi}{2}$ là một nghiệm của phương trình.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Các nghiệm được biểu diễn bởi đúng $12$ điểm trên đường tròn lượng giác.",
+          "correct": false
+        },
+        {
+          "id": "s4",
+          "text": "Tổng các nghiệm trên đoạn $[0; 2\\pi]$ bằng $17\\pi$.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "Dùng công thức tích thành tổng: $\\dfrac{1}{2}(\\sin 4x + \\sin 2x) = \\dfrac{1}{2}(\\sin 8x + \\sin 2x) \\Leftrightarrow \\sin 8x - \\sin 4x = 0 \\Leftrightarrow 2\\cos 6x \\sin 2x = 0$.\n- s1 Sai: phải là $\\sin 8x - \\sin 4x = 0$.\n- s2 Đúng: tại $x = \\dfrac{\\pi}{2}$, $\\sin 2x = \\sin \\pi = 0$.\n- s3 Sai: $\\sin 2x = 0$ cho $4$ điểm ($\\frac{k\\pi}{2}$); $\\cos 6x = 0$ cho $12$ điểm ($\\frac{\\pi}{12} + \\frac{k\\pi}{6}$). Hai tập điểm rời nhau nên có $16$ điểm trên đường tròn lượng giác.\n- s4 Đúng: trên $[0; 2\\pi]$ có $17$ nghiệm (tính cả $0$ và $2\\pi$), đối xứng qua $\\pi$, nên tổng bằng $17\\pi$."
+    },
+    {
+      "id": "tsa-tl9-q26",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Chọn ngẫu nhiên $4$ đỉnh của một đa giác đều có $12$ đỉnh. Xác suất để $4$ đỉnh được chọn là bốn đỉnh của một hình chữ nhật bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\dfrac{1}{33}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\dfrac{1}{165}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\dfrac{4}{165}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\dfrac{2}{33}$."
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Số cách chọn $4$ đỉnh là $C_{12}^4 = 495$. Đa giác đều $12$ đỉnh có $6$ đường chéo đi qua tâm (đường kính của đường tròn ngoại tiếp). Cứ $2$ đường kính khác nhau tạo thành $1$ hình chữ nhật nên có $C_6^2 = 15$ hình chữ nhật. Xác suất: $\\dfrac{15}{495} = \\dfrac{1}{33}$."
+    },
+    {
+      "id": "tsa-tl9-q27",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Khi in tích $5! \\cdot 10! \\cdot 15! \\cdot 20! \\cdots 50!$ (các số trước dấu giai thừa đều là bội của $5$), máy in bỏ sót toàn bộ các chữ số $0$ liên tiếp ở cuối. Số chữ số $0$ bị bỏ sót là bao nhiêu?",
+      "correctAnswers": [
+        "62"
+      ],
+      "placeholder": "Nhập số nguyên dương...",
+      "points": 1,
+      "explanation": "Số chữ số $0$ tận cùng bằng số mũ của thừa số $5$ trong phân tích thừa số nguyên tố (vì số mũ của $2$ luôn lớn hơn). Với $v_5(n!) = \\lfloor n/5 \\rfloor + \\lfloor n/25 \\rfloor$ (cho $n \\le 50$), ta tính:\n$v_5(5!)=1, v_5(10!)=2, v_5(15!)=3, v_5(20!)=4, v_5(25!)=6, v_5(30!)=7, v_5(35!)=8, v_5(40!)=9, v_5(45!)=10, v_5(50!)=12$.\nTổng cộng: $1 + 2 + 3 + 4 + 6 + 7 + 8 + 9 + 10 + 12 = 62$."
+    },
+    {
+      "id": "tsa-tl9-q28",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Hàm số $f(x)$ có đạo hàm liên tục trên $[0; 2]$. Biết $\\displaystyle\\int_0^2 x f'(x)\\,dx = 5$ và $f(2) = 4$, còn giá trị $f(0)$ đã bị bút xóa che mất. Giá trị của $\\displaystyle\\int_0^2 f(x)\\,dx$",
+      "options": [
+        {
+          "id": "A",
+          "text": "bằng $13$."
+        },
+        {
+          "id": "B",
+          "text": "bằng $-1$."
+        },
+        {
+          "id": "C",
+          "text": "bằng $3$."
+        },
+        {
+          "id": "D",
+          "text": "chưa tính được vì thiếu $f(0)$."
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Tích phân từng phần: $\\int_0^2 x f'(x)\\,dx = \\left[x f(x)\\right]_0^2 - \\int_0^2 f(x)\\,dx = 2f(2) - 0\\cdot f(0) - \\int_0^2 f(x)\\,dx$. Do đó $\\int_0^2 f(x)\\,dx = 2(4) - 5 = 3$ (không phụ thuộc vào $f(0)$)."
+    },
+    {
+      "id": "tsa-tl9-q29",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Với mỗi số nguyên dương $n$, gọi $a_n$ là số dư khi chia $n^n$ cho $3$. Chẳng hạn $a_1 = 1,\\ a_2 = 1,\\ a_3 = 0$. Giá trị của $a_1 + a_2 + a_3 + \\cdots + a_{100}$ bằng bao nhiêu?",
+      "correctAnswers": [
+        "83"
+      ],
+      "placeholder": "Nhập số nguyên dương...",
+      "points": 1,
+      "explanation": "Xét chu kì $6$ của $n^n \\pmod 3$:\n- $n \\equiv 0, 3 \\pmod 6$: $a_n = 0$.\n- $n \\equiv 1 \\pmod 6$: $1^n \\equiv 1$.\n- $n \\equiv 2 \\pmod 6$: $(-1)^{\\text{chẵn}} \\equiv 1$.\n- $n \\equiv 4 \\pmod 6$: $1^n \\equiv 1$.\n- $n \\equiv 5 \\pmod 6$: $(-1)^{\\text{lẻ}} \\equiv -1 \\equiv 2$.\nTổng mỗi chu kì $6$ số là $1 + 1 + 0 + 1 + 2 + 0 = 5$. Từ $1$ đến $100$ có $16$ chu kì đầy đủ ($16 \\cdot 5 = 80$) và $4$ số cuối ($97, 98, 99, 100$) có số dư $1, 1, 0, 1$ (tổng $3$). Vậy tổng là $80 + 3 = 83$."
+    },
+    {
+      "id": "tsa-tl9-q30",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hai hàm số $y = 1$ và $y = |x - 2|$ có đồ thị như hình vẽ. Kí hiệu $\\min$ và $\\max$ là số nhỏ hơn và số lớn hơn trong hai số. Xét tính đúng/sai của các phát biểu sau:",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q30.png"
+      ],
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Hai đồ thị cắt nhau tại hai điểm có hoành độ $1$ và $3$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "$\\displaystyle\\int_0^4 |x - 2|\\,dx = 4$.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "$\\displaystyle\\int_0^4 \\min\\{1; |x - 2|\\}\\,dx = 2$.",
+          "correct": false
+        },
+        {
+          "id": "s4",
+          "text": "$\\displaystyle\\int_0^4 \\max\\{1; |x - 2|\\}\\,dx = 5$.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "- s1 Đúng: $|x - 2| = 1 \\Leftrightarrow x = 1$ hoặc $x = 3$.\n- s2 Đúng: diện tích hai tam giác vuông cạnh $2$ là $2 \\cdot \\dfrac{1}{2} \\cdot 2 \\cdot 2 = 4$.\n- s3 Sai: $\\int_0^1 1\\,dx + \\int_1^3 |x-2|\\,dx + \\int_3^4 1\\,dx = 1 + 1 + 1 = 3 \\ne 2$.\n- s4 Đúng: dùng $\\min + \\max = 1 + |x-2|$, ta có $\\int_0^4 \\max\\{1; |x-2|\\}\\,dx = (4 + 4) - 3 = 5$."
+    },
+    {
+      "id": "tsa-tl9-q31",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Lọ I có $3$ viên kẹo dâu và $1$ viên kẹo chanh. Lọ II có $2$ viên kẹo dâu và $2$ viên kẹo chanh. Hai lọ giống hệt nhau và đã mất nhãn. Một bạn chọn ngẫu nhiên một lọ rồi lấy ngẫu nhiên một viên, được kẹo dâu. Xác suất để lọ được chọn là lọ I bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\dfrac{1}{2}$."
+        },
+        {
+          "id": "B",
+          "text": "$\\dfrac{3}{4}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\dfrac{3}{8}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\dfrac{3}{5}$."
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Áp dụng công thức Bayes: $P(I \\mid \\text{Dâu}) = \\dfrac{P(I)\\cdot P(\\text{Dâu}\\mid I)}{P(I)\\cdot P(\\text{Dâu}\\mid I) + P(II)\\cdot P(\\text{Dâu}\\mid II)} = \\dfrac{\\frac{1}{2}\\cdot\\frac{3}{4}}{\\frac{1}{2}\\cdot\\frac{3}{4} + \\frac{1}{2}\\cdot\\frac{2}{4}} = \\dfrac{3}{5}$."
+    },
+    {
+      "id": "tsa-tl9-q32",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một lưới $4 \\times 4$ được vẽ bằng phấn trên bảng. Một đoạn phấn dài bằng một cạnh ô vuông nhỏ bị xóa mất như hình vẽ. Một hình vuông được tính nếu bốn cạnh của nó còn đủ phấn. Số hình vuông đếm được trong hình là bao nhiêu?",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q32.png"
+      ],
+      "correctAnswers": [
+        "24"
+      ],
+      "placeholder": "Nhập số nguyên dương...",
+      "points": 1,
+      "explanation": "Lưới $4 \\times 4$ đầy đủ có $4^2 + 3^2 + 2^2 + 1^2 = 16 + 9 + 4 + 1 = 30$ hình vuông. Đoạn ngang bị xóa nằm giữa hàng $2$ và hàng $3$ ở cột $2$, làm hỏng:\n- $2$ hình vuông $1 \\times 1$ (ngay trên và ngay dưới đoạn bị xóa).\n- $4$ hình vuông $2 \\times 2$ (có đoạn đó nằm trên cạnh trên hoặc cạnh dưới).\n- $0$ hình vuông $3 \\times 3$ và $0$ hình vuông $4 \\times 4$.\nSố hình vuông còn lại là $30 - 2 - 4 = 24$."
+    },
+    {
+      "id": "tsa-tl9-q33",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Các số nguyên dương được xếp thành tháp: hàng thứ $n$ có $n$ số, viết liên tiếp từ trái sang phải như hình vẽ. Một khung hình thoi luôn phủ đúng bốn số, một số ở trên, hai số ở giữa và một số ở dưới. Xét tính đúng/sai của các phát biểu sau:",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q33.png"
+      ],
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Số đầu tiên của hàng thứ $20$ là $191$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Số $100$ nằm ở hàng thứ $13$.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "Tổng các số ở hàng thứ $9$ bằng $369$.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Có một vị trí của khung để tổng bốn số trong khung bằng $2027$.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "Số đầu tiên của hàng $n$ là $a_n = \\dfrac{n(n-1)}{2} + 1$.\n- s1 Đúng: $a_{20} = \\dfrac{20 \\cdot 19}{2} + 1 = 191$.\n- s2 Sai: $a_{13} = 79$, $a_{14} = 92$, $a_{15} = 106$, nên $100$ nằm ở hàng $14$.\n- s3 Đúng: hàng $9$ gồm $9$ số từ $37$ đến $45$, tổng là $9 \\cdot \\dfrac{37 + 45}{2} = 369$.\n- s4 Đúng: nếu đỉnh trên của khung là $x$ thuộc hàng $n$, hai số giữa là $x + n$ và $x + n + 1$, số dưới là $x + 2n + 2$, nên tổng $4$ số là $4x + 4n + 3$. Với $4x + 4n + 3 = 2027 \\Leftrightarrow x + n = 506$. Chọn $n = 31$ được $x = 475$ (nằm trong hàng $31$ từ $466$ đến $496$), thỏa mãn ($475 + 506 + 507 + 539 = 2027$)."
+    },
+    {
+      "id": "tsa-tl9-q34",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Từ bốn chữ số $3$ và bốn chữ số $5$, xếp thành một số có $8$ chữ số chia hết cho $11$. Số cách xếp là bao nhiêu?",
+      "correctAnswers": [
+        "36"
+      ],
+      "placeholder": "Nhập số nguyên dương...",
+      "points": 1,
+      "explanation": "Gọi $O$ là tổng $4$ chữ số ở vị trí lẻ và $E$ là tổng $4$ chữ số ở vị trí chẵn. Ta có $O + E = 4(3 + 5) = 32$, nên $O - E$ luôn chẵn và nằm trong $[-8; 8]$. Để chia hết cho $11$, $O - E \\equiv 0 \\pmod{11} \\Rightarrow O - E = 0 \\Rightarrow O = E = 16$. Vì vậy ở $4$ vị trí lẻ phải có đúng $2$ chữ số $3$ và $2$ chữ số $5$ (và $4$ vị trí chẵn cũng vậy). Số cách xếp là $C_4^2 \\cdot C_4^2 = 6 \\cdot 6 = 36$."
+    },
+    {
+      "id": "tsa-tl9-q35",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho $A(1; 2; 2)$ và $B(2; 1; -2)$. Trong các mặt cầu đi qua cả ba điểm $O, A, B$, mặt cầu nhỏ nhất có bán kính bằng",
+      "options": [
+        {
+          "id": "A",
+          "text": "$3$."
+        },
+        {
+          "id": "B",
+          "text": "$3\\sqrt{2}$."
+        },
+        {
+          "id": "C",
+          "text": "$\\dfrac{3\\sqrt{2}}{2}$."
+        },
+        {
+          "id": "D",
+          "text": "$\\dfrac{3}{2}$."
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Ta có $\\overrightarrow{OA} = (1; 2; 2)$, $\\overrightarrow{OB} = (2; 1; -2)$. Tích vô hướng $\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = 2 + 2 - 4 = 0$ nên $\\triangle OAB$ vuông tại $O$. Mặt cầu nhỏ nhất đi qua $O, A, B$ nhận đường tròn ngoại tiếp $\\triangle OAB$ làm đường tròn lớn, có bán kính $R = \\dfrac{AB}{2} = \\dfrac{\\sqrt{1^2 + (-1)^2 + (-4)^2}}{2} = \\dfrac{3\\sqrt{2}}{2}$."
+    },
+    {
+      "id": "tsa-tl9-q36",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một đồng hồ đếm ngược bị lỗi, hiện lần lượt các số $1;\\ 2; 1;\\ 3; 2; 1;\\ 4; 3; 2; 1;\\ 5; 4; 3; 2; 1;\\ \\dots$ theo quy luật: lần sau đếm ngược từ số lớn hơn lần trước một đơn vị.\n\nKéo các số thích hợp vào chỗ trống:\n- Số thứ $100$ hiện ra là [[b1]].\n- Trong $100$ số đầu tiên, số $1$ xuất hiện [[b2]] lần.\n- Tổng của $100$ số đầu tiên bằng [[b3]].",
+      "wordBank": [
+        "6",
+        "9",
+        "13",
+        "14",
+        "545"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "6"
+        },
+        {
+          "id": "b2",
+          "correctWord": "13"
+        },
+        {
+          "id": "b3",
+          "correctWord": "545"
+        }
+      ],
+      "points": 1,
+      "explanation": "Nhóm thứ $k$ có $k$ số từ $k$ giảm về $1$. Sau $13$ nhóm đầu có $\\dfrac{13 \\cdot 14}{2} = 91$ số. Nhóm thứ $14$ bắt đầu từ $14$ đếm xuống, cần thêm $100 - 91 = 9$ số nữa:\n- Số thứ $100$ là $14 - 9 + 1 = 6$.\n- Nhóm $14$ dừng ở $6$ nên chưa có số $1$; số lần xuất hiện số $1$ là $13$.\n- Tổng $13$ nhóm đầu: $\\sum_{k=1}^{13} \\dfrac{k(k+1)}{2} = \\dfrac{13 \\cdot 14 \\cdot 15}{6} = 455$. Tổng $9$ số đầu nhóm $14$: $\\dfrac{9(14 + 6)}{2} = 90$. Tổng cộng: $455 + 90 = 545$."
+    },
+    {
+      "id": "tsa-tl9-q37",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một con sông chia đôi khu phố. Có bốn cây cầu nối hai bờ nhưng một cây cầu đã bị sập như hình vẽ. Người đi bộ chỉ đi dọc theo các đường kẻ. Số đường đi ngắn nhất từ $A$ đến $B$ là bao nhiêu?",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q37.png"
+      ],
+      "correctAnswers": [
+        "80"
+      ],
+      "placeholder": "Nhập số nguyên dương...",
+      "points": 1,
+      "explanation": "Đặt $A(0;0)$, bờ trái từ $x=0$ đến $x=3$, bờ phải từ $x=4$ đến $x=7$, $B(7;3)$. Ba cây cầu còn dùng được nằm ở độ cao $y = 0, 2, 3$ (cầu ở $y = 1$ bị sập). Số đường đi ngắn nhất qua từng cầu:\n- Qua $y=0$: $C_3^0 \\cdot C_6^3 = 1 \\cdot 20 = 20$.\n- Qua $y=2$: $C_5^2 \\cdot C_4^1 = 10 \\cdot 4 = 40$.\n- Qua $y=3$: $C_6^3 \\cdot C_3^0 = 20 \\cdot 1 = 20$.\nTổng cộng: $20 + 40 + 20 = 80$ đường."
+    },
+    {
+      "id": "tsa-tl9-q38",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Mỗi chữ cái $L, O, G$ thay cho một chữ số, các chữ cái khác nhau thay cho các chữ số khác nhau, $L$ và $G$ khác $0$. Biết $\\overline{LO} \\times \\overline{LO} = \\overline{GLO}$. Số có ba chữ số $\\overline{LOG}$ bằng bao nhiêu?",
+      "correctAnswers": [
+        "256"
+      ],
+      "placeholder": "Nhập số nguyên dương...",
+      "points": 1,
+      "explanation": "Từ $\\overline{LO}^2 \\equiv \\overline{LO} \\pmod{100}$, số có hai chữ số bình phương giữ nguyên hai chữ số tận cùng chỉ có thể là $25$ hoặc $76$ (do $25^2 = 625$ và $76^2 = 5776$). Vì $\\overline{GLO}$ là số có $3$ chữ số nên chỉ nhận $\\overline{LO} = 25$, $\\overline{GLO} = 625 \\Rightarrow G = 6$. Vậy $\\overline{LOG} = 256$."
+    },
+    {
+      "id": "tsa-tl9-q39",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong bảng ô vuông ở hình vẽ, mỗi số $1$ là một con cừu, mỗi số $2$ là một con sói. Người ta dựng một hàng rào khép kín chạy theo cạnh các ô sao cho mọi con cừu ở bên trong, mọi con sói ở bên ngoài. Hàng rào không tự cắt và không tự chạm vào chính nó, kể cả tại một điểm. Số cách dựng hàng rào là bao nhiêu?",
+      "images": [
+        "/exam-images/tsa-thinklogic-dot-9-toan/q39.png"
+      ],
+      "correctAnswers": [
+        "6"
+      ],
+      "placeholder": "Nhập số nguyên dương...",
+      "points": 1,
+      "explanation": "Đánh số hàng $1..4$ từ trên xuống, cột $1..4$ từ trái sang. Các ô cừu $(2,4), (3,1), (4,2), (4,4)$ phải ở trong; các ô sói $(1,3), (2,2), (3,2), (3,4)$ phải ở ngoài.\n- Để nối vùng trong liên thông và không chạm đỉnh, các ô $(2,3), (3,3), (4,3)$ và $(4,1)$ bắt buộc phải ở bên trong.\n- Góc trên phải $(1,4)$ tùy chọn trong hoặc ngoài ($2$ cách).\n- Hai ô cột $1$ phía trên là $(2,1)$ và $(1,1)$ có $3$ cách hợp lệ: không chọn ô nào; chỉ chọn $(2,1)$; chọn cả $(2,1)$ và $(1,1)$ (không thể chỉ chọn $(1,1)$ vì bị rời).\nTổng số cách dựng hàng rào là $2 \\cdot 3 = 6$."
+    },
+    {
+      "id": "tsa-tl9-q40",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Chọn ba số khác nhau từ tập hợp $\\{10^1 + 1;\\ 10^2 + 1;\\ 10^3 + 1;\\ \\dots;\\ 10^9 + 1\\}$ rồi nhân với nhau. Trong đa số trường hợp, kết quả chỉ gồm các chữ số $0$ và $1$. Số cách chọn để kết quả có chứa chữ số $2$ là bao nhiêu?",
+      "correctAnswers": [
+        "16"
+      ],
+      "placeholder": "Nhập số nguyên dương...",
+      "points": 1,
+      "explanation": "Xét tích $(10^a + 1)(10^b + 1)(10^c + 1) = 10^{a+b+c} + 10^{a+b} + 10^{a+c} + 10^{b+c} + 10^a + 10^b + 10^c + 1$ với $1 \\le a < b < c \\le 9$. Để có chữ số $2$ (từ trùng số mũ, không có nhớ lên $3$), phải xảy ra $a + b = c$ (các trường hợp khác đều phân biệt). Đếm các bộ $(a, b, c)$ với $1 \\le a < b$ và $a + b = c \\le 9$:\n- $a = 1$: $b \\in \\{2,3,4,5,6,7,8\\}$ ($7$ bộ).\n- $a = 2$: $b \\in \\{3,4,5,6,7\\}$ ($5$ bộ).\n- $a = 3$: $b \\in \\{4,5,6\\}$ ($3$ bộ).\n- $a = 4$: $b = 5$ ($1$ bộ).\nTổng cộng: $7 + 5 + 3 + 1 = 16$ cách chọn."
+    }
+  ],
+  "created_at": "2026-12-31T16:20:00.000Z"
+}
