@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" font-family="Times New Roman, Georgia, serif">
+  <rect width="560" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="ax38" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#111827"/>
+    </marker>
+  </defs>
+  <!-- Origin O = (45, 118), x = 10 at 505 -->
+  <!-- Shaded areas -->
+  <!-- [0, a]: 45 to 125 (area 3, above) -->
+  <path d="M 45,118 C 68,58 96,58 125,118 Z" fill="#fef08a"/>
+  <!-- [a, b]: 125 to 188 (area 2, below) -->
+  <path d="M 125,118 C 142,162 168,162 188,118 Z" fill="#fef08a"/>
+  <!-- [b, c]: 188 to 252 (area 2, above) -->
+  <path d="M 188,118 C 206,76 234,76 252,118 Z" fill="#fef08a"/>
+  <!-- [c, d]: 252 to 372 (area 4, below) -->
+  <path d="M 252,118 C 282,188 338,188 372,118 Z" fill="#fef08a"/>
+  <!-- [d, 10]: 372 to 505 (area 5, above) -->
+  <path d="M 372,118 C 402,42 465,42 505,118 Z" fill="#fef08a"/>
+
+  <!-- Curve y = f'(x) -->
+  <path d="M 45,118 C 68,58 96,58 125,118 C 142,162 168,162 188,118 C 206,76 234,76 252,118 C 282,188 338,188 372,118 C 402,42 465,42 505,118" fill="none" stroke="#111827" stroke-width="1.8"/>
+
+  <!-- Axes -->
+  <line x1="20" y1="118" x2="538" y2="118" stroke="#111827" stroke-width="1.3" marker-end="url(#ax38)"/>
+  <line x1="45" y1="200" x2="45" y2="20" stroke="#111827" stroke-width="1.3" marker-end="url(#ax38)"/>
+
+  <!-- Axis labels -->
+  <text x="544" y="122" font-size="14" font-style="italic" fill="#111827">x</text>
+  <text x="52" y="26" font-size="14" font-style="italic" fill="#111827">y</text>
+  <text x="34" y="133" font-size="13" font-style="italic" fill="#111827">O</text>
+  <text x="218" y="68" font-size="14" font-style="italic" text-anchor="middle" fill="#111827">y = f&#x2032;(x)</text>
+
+  <!-- Area labels -->
+  <text x="84" y="96" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">3</text>
+  <text x="156" y="141" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">2</text>
+  <text x="220" y="103" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">2</text>
+  <text x="312" y="152" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">4</text>
+  <text x="438" y="84" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">5</text>
+
+  <!-- Root labels -->
+  <text x="122" y="112" font-size="14" font-style="italic" fill="#111827">a</text>
+  <text x="184" y="134" font-size="14" font-style="italic" fill="#111827">b</text>
+  <text x="250" y="112" font-size="14" font-style="italic" fill="#111827">c</text>
+  <text x="366" y="112" font-size="14" font-style="italic" fill="#111827">d</text>
+  <text x="505" y="135" font-size="13" text-anchor="middle" fill="#111827">10</text>
+  <line x1="505" y1="115" x2="505" y2="121" stroke="#111827" stroke-width="1.3"/>
+</svg>

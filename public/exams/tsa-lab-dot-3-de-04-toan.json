@@ -1,0 +1,976 @@
+{
+  "id": "tsa-lab-dot-3-de-04-toan",
+  "title": "Đề thi thử TSA đợt 3 — LAB: Đề số 04 (Tư duy Toán học)",
+  "description": "Đề luyện thi Đánh giá tư duy TSA (ĐHBK Hà Nội) — Khóa Luyện Đề Đợt 3, Đề số 04 của LAB. 40 câu hỏi Tư duy Toán học đa dạng định dạng, thời gian 60 phút. Kèm đầy đủ hình vẽ sắc nét và lời giải chi tiết.",
+  "track": "tsa",
+  "exam_type": "TSA",
+  "section": "Phần 1: Tư duy Toán học",
+  "duration_minutes": 60,
+  "anti_cheat": true,
+  "sections": [
+    {
+      "id": "sec-tsa-math",
+      "title": "Phần 1: Tư duy Toán học",
+      "duration_minutes": 60,
+      "max_score": 40
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "tsa-lab3-d4-q01",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ thỏa mãn $f(x) \\le 0,\\ \\forall x \\in \\mathbb{R}$ và hai số thực $a, b$. Xét tính đúng, sai của các mệnh đề sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "$\\left|\\displaystyle\\int_a^b f(x)\\,dx\\right| = \\displaystyle\\int_a^b |f(x)|\\,dx$.",
+          "correct": false
+        },
+        {
+          "id": "s2",
+          "text": "$\\displaystyle\\int_a^b |f(x)|\\,dx = \\displaystyle\\int_a^b f(x)\\,dx$.",
+          "correct": false
+        }
+      ],
+      "points": 1,
+      "explanation": "- Mệnh đề 1 **Sai**: Đề bài chỉ cho $a, b \\in \\mathbb{R}$, không cho $a < b$. Nếu $a > b$ thì $\\int_a^b |f(x)|\\,dx = -\\int_b^a |f(x)|\\,dx \\le 0$, trong khi $\\left|\\int_a^b f(x)\\,dx\\right| \\ge 0$. (Ví dụ: $f(x) = -1, a = 1, b = 0$ thì vế trái bằng $1$, vế phải bằng $-1$.)\n- Mệnh đề 2 **Sai**: Vì $f(x) \\le 0$ với mọi $x \\in \\mathbb{R}$ nên $|f(x)| = -f(x)$, do đó $\\int_a^b |f(x)|\\,dx = -\\int_a^b f(x)\\,dx$."
+    },
+    {
+      "id": "tsa-lab3-d4-q02",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nNhư hình vẽ, cho hai mặt phẳng $(\\alpha)$ và $(\\beta)$ cùng cắt đường thẳng $l$, và góc giữa hai mặt phẳng là $60^\\circ$. Giả sử điểm $A$ nằm trên mặt phẳng $(\\alpha)$, điểm $B$ nằm trên mặt phẳng $(\\beta)$. Từ điểm $A$, hạ vuông góc đến mặt phẳng $(\\beta)$, chân đường vuông góc là $A'$. Từ điểm $B$, hạ vuông góc đến mặt phẳng $(\\alpha)$, chân đường vuông góc là $B'$.\n\nCho các độ dài sau: $AA' = \\sqrt{3}$; $BB' = \\sqrt{3}$; $A'B' = \\sqrt{2}$. Thể tích của tứ diện $AA'B'B$ là $\\dfrac{\\sqrt{d}}{c}$ (đvtt).\n\nKhi đó $c =$ [[b1]], $d =$ [[b2]].",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-04-toan/q02.svg"
+      ],
+      "wordBank": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "4"
+        },
+        {
+          "id": "b2",
+          "correctWord": "3"
+        }
+      ],
+      "points": 1,
+      "explanation": "Chọn hệ trục tọa độ $Oxyz$ sao cho $l$ trùng trục $Oy$, mặt phẳng $(\\beta): z = 0$ và mặt phẳng $(\\alpha): z = x\\sqrt{3}$ (góc giữa hai mặt phẳng là $60^\\circ$).\n- Do $A \\in (\\alpha)$ và $AA' = \\sqrt{3}$, ta chọn $A(1; 0; \\sqrt{3}) \\Rightarrow A'(1; 0; 0)$.\n- Do $B(x_2; y_2; 0) \\in (\\beta)$ và $d(B, (\\alpha)) = \\dfrac{\\sqrt{3}}{2}|x_2| = \\sqrt{3} \\Rightarrow |x_2| = 2$.\n- Hình chiếu vuông góc của $B$ lên $(\\alpha)$ là $B'\\left(\\dfrac{x_2}{4};\\, y_2;\\, \\dfrac{\\sqrt{3}x_2}{4}\\right)$.\n- Ta có $A'B'^2 = \\left(\\dfrac{x_2}{4} - 1\\right)^2 + y_2^2 + \\dfrac{3x_2^2}{16} = \\dfrac{x_2^2}{4} - \\dfrac{x_2}{2} + 1 + y_2^2 = 2$.\n  + Nếu $x_2 = -2$: $A'B'^2 = 3 + y_2^2 \\ge 3$ (vô nghiệm).\n  + Nếu $x_2 = 2$: $1 + y_2^2 = 2 \\Rightarrow y_2 = \\pm 1$.\n- Thể tích tứ diện $AA'B'B$ (chọn $y_2 = 1$): $\\vec{AA'} = (0; 0; -\\sqrt{3})$, $\\vec{AB} = (1; 1; -\\sqrt{3})$, $\\vec{AB'} = \\left(-\\dfrac{1}{2}; 1; -\\dfrac{\\sqrt{3}}{2}\\right)$.\n$$V_{AA'B'B} = \\dfrac{1}{6}\\left|\\det(\\vec{AA'}, \\vec{AB}, \\vec{AB'})\\right| = \\dfrac{1}{6}\\left|-\\sqrt{3}\\left(1 + \\dfrac{1}{2}\\right)\\right| = \\dfrac{\\sqrt{3}}{4}.$$\nVậy $c = 4$, $d = 3$. *(Ghi chú: dòng \"làm tròn đến hàng phần trăm\" trong PDF gốc là lỗi thừa của đề gốc vì đáp án cần kéo thả là hai số nguyên.)*"
+    },
+    {
+      "id": "tsa-lab3-d4-q03",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nCho hàm số $f(x) = \\sin x - \\sqrt{3}\\cos x$.\n- Giá trị lớn nhất của hàm số $f(x)$ trên $\\mathbb{R}$ bằng [[b1]].\n- Hàm số $f(x)$ tuần hoàn với chu kỳ $T =$ [[b2]].",
+      "wordBank": [
+        "$\\pi$",
+        "$2\\pi$",
+        "$4$",
+        "$2$"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "$2$"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$2\\pi$"
+        }
+      ],
+      "points": 1,
+      "explanation": "Ta biến đổi:\n$$f(x) = 2\\left(\\sin x \\cdot \\dfrac{1}{2} - \\cos x \\cdot \\dfrac{\\sqrt{3}}{2}\\right) = 2\\sin\\left(x - \\dfrac{\\pi}{3}\\right).$$\n- Vì $-1 \\le \\sin\\left(x - \\dfrac{\\pi}{3}\\right) \\le 1$ nên giá trị lớn nhất của $f(x)$ trên $\\mathbb{R}$ là $2$.\n- Chu kỳ tuần hoàn của hàm số là $T = 2\\pi$."
+    },
+    {
+      "id": "tsa-lab3-d4-q04",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho một cấp số cộng $(a_n)$ thỏa mãn $a_2 = 2a_1$ và $a_6 + a_{22} = 32$. Theo đó, số hạng $a_7$ bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$6$"
+        },
+        {
+          "id": "B",
+          "text": "$7$"
+        },
+        {
+          "id": "C",
+          "text": "$8$"
+        },
+        {
+          "id": "D",
+          "text": "$9$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Gọi $d$ là công sai của cấp số cộng.\n- Từ $a_2 = 2a_1 \\Rightarrow a_1 + d = 2a_1 \\Rightarrow d = a_1$.\n- Từ $a_6 + a_{22} = 32 \\Rightarrow (a_1 + 5d) + (a_1 + 21d) = 32 \\Rightarrow 28a_1 = 32 \\Rightarrow a_1 = d = \\dfrac{8}{7}$.\n- Suy ra $a_7 = a_1 + 6d = 7a_1 = 7 \\cdot \\dfrac{8}{7} = 8$."
+    },
+    {
+      "id": "tsa-lab3-d4-q05",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho $n$ là một số tự nhiên. Trong khai triển của biểu thức $\\left(x^3 - \\dfrac{2}{x^2}\\right)^n$, trung bình cộng của tất cả các hệ số bằng $0{,}2$. Theo đó, hệ số của số hạng chứa $x^2$ trong khai triển này là bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$12$"
+        },
+        {
+          "id": "B",
+          "text": "$16$"
+        },
+        {
+          "id": "C",
+          "text": "$24$"
+        },
+        {
+          "id": "D",
+          "text": "$32$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Tổng tất cả các hệ số trong khai triển (cho $x = 1$) là $(1 - 2)^n = (-1)^n$. Số lượng hệ số là $n + 1$.\nTheo đề bài:\n$$\\dfrac{(-1)^n}{n + 1} = 0{,}2 = \\dfrac{1}{5} \\implies n = 4.$$\nSố hạng tổng quát của khai triển $\\left(x^3 - \\dfrac{2}{x^2}\\right)^4$ là:\n$$C_4^k (x^3)^{4-k} \\left(-\\dfrac{2}{x^2}\\right)^k = C_4^k (-2)^k x^{12 - 5k}.$$\nSố hạng chứa $x^2$ ứng với $12 - 5k = 2 \\iff k = 2$. Hệ số cần tìm là $C_4^2 (-2)^2 = 6 \\cdot 4 = 24$."
+    },
+    {
+      "id": "tsa-lab3-d4-q06",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho điểm $A(3; -1; 2)$ và mặt phẳng $(P): x + 3z - 2y + 5 = 0$. Phương trình đường thẳng $d$ đi qua $A$ và vuông góc với mặt phẳng $(P)$ là:",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\dfrac{x - 3}{1} = \\dfrac{y + 1}{3} = \\dfrac{z - 2}{-2}$"
+        },
+        {
+          "id": "B",
+          "text": "$\\dfrac{x + 3}{1} = \\dfrac{y - 1}{-2} = \\dfrac{z + 2}{3}$"
+        },
+        {
+          "id": "C",
+          "text": "$\\dfrac{x - 3}{1} = \\dfrac{y + 1}{-2} = \\dfrac{z - 2}{3}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\dfrac{x - 3}{1} = \\dfrac{y + 1}{1} = \\dfrac{z - 2}{-2}$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Viết lại phương trình mặt phẳng $(P): x - 2y + 3z + 5 = 0$, suy ra vectơ pháp tuyến của $(P)$ là $\\vec{n} = (1; -2; 3)$.\nVì $d \\perp (P)$ nên $d$ nhận $\\vec{u} = \\vec{n} = (1; -2; 3)$ làm vectơ chỉ phương. Đường thẳng $d$ đi qua $A(3; -1; 2)$ có phương trình:\n$$\\dfrac{x - 3}{1} = \\dfrac{y + 1}{-2} = \\dfrac{z - 2}{3}.$$"
+    },
+    {
+      "id": "tsa-lab3-d4-q07",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một chiếc ô tô với hai động cơ độc lập đang gặp trục trặc kĩ thuật. Xác suất để động cơ 1 hỏng là $0{,}5$. Xác suất để động cơ 2 hỏng là $0{,}4$. Biết rằng xe không thể chạy được chỉ khi cả hai động cơ bị hỏng. Tính xác suất để xe đi được.",
+      "options": [
+        {
+          "id": "A",
+          "text": "$0{,}2$"
+        },
+        {
+          "id": "B",
+          "text": "$0{,}8$"
+        },
+        {
+          "id": "C",
+          "text": "$0{,}9$"
+        },
+        {
+          "id": "D",
+          "text": "$0{,}1$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Hai động cơ hỏng độc lập nhau nên xác suất để cả hai động cơ cùng hỏng là:\n$$P(\\text{xe không chạy được}) = 0{,}5 \\cdot 0{,}4 = 0{,}2.$$\nVậy xác suất để xe đi được là $1 - 0{,}2 = 0{,}8$."
+    },
+    {
+      "id": "tsa-lab3-d4-q08",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $f(x) = x + \\sqrt{x^2 + 4x + 5}$. Xét tính đúng, sai của các mệnh đề sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Đồ thị hàm số có một tiệm cận ngang.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Đồ thị hàm số có $1$ tiệm cận xiên.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "Tập xác định $D = \\mathbb{R}$ vì $x^2 + 4x + 5 = (x+2)^2 + 1 > 0$.\n- Khi $x \\to -\\infty$:\n$$\\lim_{x \\to -\\infty} f(x) = \\lim_{x \\to -\\infty} \\dfrac{4x + 5}{\\sqrt{x^2 + 4x + 5} - x} = \\dfrac{4}{-1 - 1} = -2.$$\nDo đó đồ thị có $1$ tiệm cận ngang là $y = -2$.\n- Khi $x \\to +\\infty$:\n$$a = \\lim_{x \\to +\\infty} \\dfrac{f(x)}{x} = 2, \\quad b = \\lim_{x \\to +\\infty} \\left(\\sqrt{x^2 + 4x + 5} - x\\right) = \\lim_{x \\to +\\infty} \\dfrac{4x + 5}{\\sqrt{x^2 + 4x + 5} + x} = 2.$$\nDo đó đồ thị có $1$ tiệm cận xiên là $y = 2x + 2$."
+    },
+    {
+      "id": "tsa-lab3-d4-q09",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một máy tính bỏ túi được lập trình: khi thực hiện phép tính, nếu kết quả là số nguyên thì hiển thị số đó; nếu là số thập phân thì hiển thị phần nguyên cùng hai chữ số đầu tiên sau dấu phẩy. Bạn Nam thực hiện phép tính $\\ln(9{,}6)$ trên máy tính này và thấy kết quả là $2{,}26$. Khi thực hiện phép tính $\\ln(0{,}3)$, kết quả là $-1{,}20$. Vậy khi bạn Nam thực hiện phép tính $\\ln(0{,}5)$ trên máy tính này, kết quả hiển thị sẽ là ___.",
+      "correctAnswers": [
+        "-0.69"
+      ],
+      "placeholder": "Nhập kết quả (dùng dấu chấm thập phân, ví dụ: -0.69)",
+      "points": 1,
+      "explanation": "Theo quy tắc hiển thị của máy tính (cắt bỏ từ chữ số thập phân thứ 3 trở đi):\n- $2{,}26 \\le \\ln(9{,}6) < 2{,}27$\n- $-1{,}21 < \\ln(0{,}3) \\le -1{,}20$\nNhận thấy $\\dfrac{9{,}6}{0{,}3} = 32 = 2^5$, suy ra:\n$$5\\ln 2 = \\ln(9{,}6) - \\ln(0{,}3) \\implies 3{,}46 \\le 5\\ln 2 < 3{,}48.$$\nDo đó:\n$$-0{,}696 < -\\ln 2 = \\ln(0{,}5) \\le -0{,}692.$$\nTrong cả khoảng này, phần nguyên cùng hai chữ số đầu tiên sau dấu phẩy luôn là $-0{,}69$."
+    },
+    {
+      "id": "tsa-lab3-d4-q10",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Từ tập hợp $A = \\{1, 2, 3, 4, 5, 6, 7\\}$, chọn ngẫu nhiên hai số khác nhau. Biết rằng tích của hai số được chọn là một số chẵn, xác suất để tổng của hai số này là một số lẻ là bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\dfrac{1}{2}$"
+        },
+        {
+          "id": "B",
+          "text": "$\\dfrac{1}{3}$"
+        },
+        {
+          "id": "C",
+          "text": "$\\dfrac{1}{4}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\dfrac{4}{5}$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Tập $A$ có $4$ số lẻ ($1, 3, 5, 7$) và $3$ số chẵn ($2, 4, 6$).\n- Số cặp hai số có tích chẵn (ít nhất $1$ số chẵn): $C_3^2 + 3 \\cdot 4 = 3 + 12 = 15$.\n- Số cặp hai số có tổng lẻ (gồm $1$ số chẵn và $1$ số lẻ, đồng thời có tích chẵn): $3 \\cdot 4 = 12$.\n- Xác suất có điều kiện cần tìm là $\\dfrac{12}{15} = \\dfrac{4}{5}$."
+    },
+    {
+      "id": "tsa-lab3-d4-q11",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho $a$ và $b$ là các số thực dương và hàm số $f(x)$ xác định trên tập hợp các số thực dương theo công thức $f(x) = ax^a + bx^b$. Biết rằng $f(1) = 6$ và $f'(1) = 20$. Giá trị của $f''(1)$ bằng bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$44$"
+        },
+        {
+          "id": "B",
+          "text": "$46$"
+        },
+        {
+          "id": "C",
+          "text": "$48$"
+        },
+        {
+          "id": "D",
+          "text": "$52$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Ta có $f'(x) = a^2 x^{a-1} + b^2 x^{b-1}$.\nTheo giả thiết:\n$$\\begin{cases} f(1) = a + b = 6 \\\\ f'(1) = a^2 + b^2 = 20 \\end{cases} \\implies ab = \\dfrac{6^2 - 20}{2} = 8 \\implies \\{a, b\\} = \\{2, 4\\}.$$\nKhông mất tính tổng quát chọn $a = 4, b = 2$, khi đó $f(x) = 4x^4 + 2x^2 \\Rightarrow f'(x) = 16x^3 + 4x \\Rightarrow f''(x) = 48x^2 + 4$.\nVậy $f''(1) = 48 + 4 = 52$."
+    },
+    {
+      "id": "tsa-lab3-d4-q12",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Nguyên hàm $\\displaystyle\\int \\dfrac{(3\\sqrt{x} + 2)^5}{\\sqrt{x}}\\,dx$ bằng biểu thức nào sau đây? ($C$ là hằng số)",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\dfrac{1}{18} \\cdot (3\\sqrt{x} + 2)^6 + C$"
+        },
+        {
+          "id": "B",
+          "text": "$\\dfrac{1}{9} \\cdot (3\\sqrt{x} + 2)^6 + C$"
+        },
+        {
+          "id": "C",
+          "text": "$\\dfrac{2}{9} \\cdot (3\\sqrt{x} + 2)^6 + C$"
+        },
+        {
+          "id": "D",
+          "text": "$\\dfrac{1}{3} \\cdot (3\\sqrt{x} + 2)^6 + C$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Đặt $u = 3\\sqrt{x} + 2 \\Rightarrow du = \\dfrac{3}{2\\sqrt{x}}\\,dx \\Rightarrow \\dfrac{dx}{\\sqrt{x}} = \\dfrac{2}{3}\\,du$.\nKhi đó:\n$$\\int \\dfrac{(3\\sqrt{x} + 2)^5}{\\sqrt{x}}\\,dx = \\dfrac{2}{3} \\int u^5\\,du = \\dfrac{2}{3} \\cdot \\dfrac{u^6}{6} + C = \\dfrac{1}{9}(3\\sqrt{x} + 2)^6 + C.$$"
+    },
+    {
+      "id": "tsa-lab3-d4-q13",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho $a$ và $b$ là các số thực và hàm số $f(x)$ liên tục trên $\\mathbb{R}$ được xác định bởi:\n$$f(x) = \\begin{cases} x^2 - 4 & \\text{khi } x \\le a \\\\ 5x - 8 & \\text{khi } a < x \\le b \\\\ 7 & \\text{khi } x > b \\end{cases}$$\nTheo đó, tổng $a + b$ bằng ___.",
+      "correctAnswers": [
+        "4"
+      ],
+      "placeholder": "Nhập giá trị của a + b...",
+      "points": 1,
+      "explanation": "- Liên tục tại $x = b$: $5b - 8 = 7 \\iff b = 3$.\n- Liên tục tại $x = a$: $a^2 - 4 = 5a - 8 \\iff a^2 - 5a + 4 = 0 \\iff a = 1$ hoặc $a = 4$.\nVì khoảng giữa là $a < x \\le b$ nên $a < b = 3$, suy ra $a = 1$ (loại $a = 4$).\nVậy $a + b = 1 + 3 = 4$."
+    },
+    {
+      "id": "tsa-lab3-d4-q14",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho cấp số cộng $(u_n)$ với $u_1 = 2$ và $S_{10} = 155$. Xét tính đúng, sai của các mệnh đề sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Công sai của cấp số cộng là $d = 3$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Số hạng thứ 10 là $u_{10} = 29$.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "$32$ là một số hạng của dãy.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Tổng $S_n$ là một đa thức bậc hai của $n$.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "- $S_{10} = \\dfrac{10}{2}(2u_1 + 9d) = 5(4 + 9d) = 155 \\Rightarrow 4 + 9d = 31 \\Rightarrow d = 3$ (Đúng).\n- $u_{10} = u_1 + 9d = 2 + 27 = 29$ (Đúng).\n- Giải $u_n = 2 + 3(n-1) = 32 \\Rightarrow n = 11 \\in \\mathbb{N}^*$ nên $32$ là số hạng thứ $11$ (Đúng).\n- $S_n = \\dfrac{n}{2}[4 + 3(n-1)] = \\dfrac{3}{2}n^2 + \\dfrac{1}{2}n$ là đa thức bậc hai theo $n$ (Đúng)."
+    },
+    {
+      "id": "tsa-lab3-d4-q15",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong một nhóm bò, hai con bò nhẹ nhất cân nặng bằng $25\\%$ tổng cân nặng của cả nhóm. Ba con bò nặng nhất cân nặng bằng $60\\%$ tổng cân nặng của cả nhóm. Nhóm có ___ con bò.",
+      "correctAnswers": [
+        "6"
+      ],
+      "placeholder": "Nhập số con bò...",
+      "points": 1,
+      "explanation": "Gọi $M_0$ là tổng cân nặng của cả nhóm và $k$ là số con bò ở nhóm giữa (không thuộc $2$ con nhẹ nhất và $3$ con nặng nhất). Tổng cân nặng của nhóm giữa chiếm $100\\% - 25\\% - 60\\% = 15\\%$.\nCân nặng trung bình của:\n- $2$ con nhẹ nhất là $\\dfrac{25\\% M_0}{2} = 12{,}5\\% M_0$,\n- $k$ con nhóm giữa là $\\dfrac{15\\% M_0}{k}$,\n- $3$ con nặng nhất là $\\dfrac{60\\% M_0}{3} = 20\\% M_0$.\nTa có bất đẳng thức $12{,}5\\% < \\dfrac{15\\%}{k} < 20\\% \\iff 0{,}75 < k < 1{,}2$. Vì $k \\in \\mathbb{Z}^+$ nên $k = 1$.\nVậy nhóm có tất cả $2 + 1 + 3 = 6$ con bò."
+    },
+    {
+      "id": "tsa-lab3-d4-q16",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nBảo và Bình đang ở cách nhau $90\\text{ km}$. Họ bắt đầu đi về phía nhau cùng một lúc. Bảo có vận tốc $10\\text{ km/giờ}$, Bình là $5\\text{ km/giờ}$. Nếu cứ sau mỗi giờ họ lại tăng vận tốc gấp đôi thì Bảo đi được [[b1]] $\\text{km}$ cho đến khi anh gặp Bình và Bình đi được [[b2]] $\\text{km}$.",
+      "wordBank": [
+        "60",
+        "45",
+        "75",
+        "30",
+        "25",
+        "35"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "60"
+        },
+        {
+          "id": "b2",
+          "correctWord": "30"
+        }
+      ],
+      "points": 1,
+      "explanation": "Vì cả Bảo và Bình đều tăng gấp đôi vận tốc sau mỗi giờ nên ở mọi thời điểm, tỉ số vận tốc giữa Bảo và Bình luôn không đổi: $\\dfrac{v_{\\text{Bảo}}}{v_{\\text{Bình}}} = \\dfrac{10}{5} = 2$.\nDo đó tỉ số quãng đường đi được cho đến khi gặp nhau cũng bằng $2$: $s_{\\text{Bảo}} = 2 s_{\\text{Bình}}$.\nKết hợp $s_{\\text{Bảo}} + s_{\\text{Bình}} = 90\\text{ km}$, suy ra $s_{\\text{Bảo}} = 60\\text{ km}$ và $s_{\\text{Bình}} = 30\\text{ km}$."
+    },
+    {
+      "id": "tsa-lab3-d4-q17",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho $a$ là một số nguyên dương. Các phần tử của tập hợp $\\{1, 2, 3, 4, 5\\}$ được điền vào các ô vuông dưới đây sao cho mỗi ô chứa một số khác nhau:\n$$\\square + \\square \\times \\square \\times \\square \\times \\square = a^2$$\nBiết rằng sau khi điền số và thực hiện phép nhân ($\\times$) trước, phép cộng ($+$) sau thì đẳng thức được thỏa mãn. Có ___ cách xếp khác nhau các số đã cho vào các ô vuông này.",
+      "correctAnswers": [
+        "24"
+      ],
+      "placeholder": "Nhập số cách xếp...",
+      "points": 1,
+      "explanation": "Gọi $x \\in \\{1, 2, 3, 4, 5\\}$ là số điền vào ô vuông đầu tiên. Tích $4$ ô còn lại bằng $\\dfrac{5!}{x} = \\dfrac{120}{x}$.\nTa có $x + \\dfrac{120}{x} = a^2$. Thử từng giá trị:\n- $x = 1 \\Rightarrow 1 + 120 = 121 = 11^2$ (thỏa mãn).\n- $x = 2 \\Rightarrow 62$ (loại).\n- $x = 3 \\Rightarrow 43$ (loại).\n- $x = 4 \\Rightarrow 34$ (loại).\n- $x = 5 \\Rightarrow 29$ (loại).\nVậy ô đầu tiên bắt buộc là số $1$ ($1$ cách), $4$ ô còn lại là hoán vị của $\\{2, 3, 4, 5\\}$ ($4! = 24$ cách). Tổng cộng có $24$ cách xếp."
+    },
+    {
+      "id": "tsa-lab3-d4-q18",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hai hình bình hành $MNPQ$ và $NPRS$ nằm trong hai mặt phẳng phân biệt (chung cạnh $NP$). Mệnh đề nào sau đây đúng?",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-04-toan/q18.svg"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "$(MNS) \\parallel (PQR)$"
+        },
+        {
+          "id": "B",
+          "text": "$(MNP) \\parallel (RQS)$"
+        },
+        {
+          "id": "C",
+          "text": "$(MQP) \\parallel (PQR)$"
+        },
+        {
+          "id": "D",
+          "text": "$(MQP) \\parallel (NSR)$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Vì $MNPQ$ là hình bình hành nên $MN \\parallel PQ$, suy ra $MN \\parallel (PQR)$.\nVì $NPRS$ là hình bình hành nên $NS \\parallel PR$, suy ra $NS \\parallel (PQR)$.\nMà $MN$ và $NS$ cắt nhau tại $N$ trong mặt phẳng $(MNS)$, nên $(MNS) \\parallel (PQR)$."
+    },
+    {
+      "id": "tsa-lab3-d4-q19",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $f(x) = \\dfrac{mx}{x^2 + 4}$ (với $m$ là tham số nguyên dương). Tổng giá trị của $m$ để tập giá trị của hàm số chứa đúng $15$ số nguyên là ___.",
+      "correctAnswers": [
+        "118"
+      ],
+      "placeholder": "Nhập tổng giá trị của m...",
+      "points": 1,
+      "explanation": "Xét phương trình $y = \\dfrac{mx}{x^2 + 4} \\iff yx^2 - mx + 4y = 0$.\nĐiều kiện để phương trình có nghiệm $x \\in \\mathbb{R}$ là $\\Delta = m^2 - 16y^2 \\ge 0 \\iff -\\dfrac{m}{4} \\le y \\le \\dfrac{m}{4}$ (với $y = 0$ có nghiệm $x = 0$).\nVậy tập giá trị của hàm số là $\\left[-\\dfrac{m}{4};\\, \\dfrac{m}{4}\\right]$.\nĐể đoạn này chứa đúng $15$ số nguyên (gồm $0$ và $7$ số nguyên dương, $7$ số nguyên âm):\n$$7 \\le \\dfrac{m}{4} < 8 \\iff 28 \\le m < 32 \\implies m \\in \\{28, 29, 30, 31\\}.$$\nTổng các giá trị của $m$ là $28 + 29 + 30 + 31 = 118$."
+    },
+    {
+      "id": "tsa-lab3-d4-q20",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Các số nguyên dương từ $1$ đến $45$, bao gồm $5$ nhóm, mỗi nhóm $9$ số. Trung bình cao nhất có thể có của các trung vị của $5$ nhóm này là ___.",
+      "correctAnswers": [
+        "31"
+      ],
+      "placeholder": "Nhập giá trị trung bình...",
+      "points": 1,
+      "explanation": "Mỗi nhóm có $9$ số nên trung vị là số lớn thứ $5$ trong nhóm, tức là phải có đúng $4$ số trong nhóm lớn hơn trung vị đó.\nĐể tổng $5$ trung vị lớn nhất, ta chọn các số lớn nhất lần lượt làm phần tử phía trên và trung vị:\n- Nhóm 1: $4$ số trên là $45, 44, 43, 42$ $\\Rightarrow$ trung vị lớn nhất là $41$.\n- Nhóm 2: $4$ số trên là $40, 39, 38, 37$ $\\Rightarrow$ trung vị lớn nhất là $36$.\n- Nhóm 3: trung vị lớn nhất là $31$.\n- Nhóm 4: trung vị lớn nhất là $26$.\n- Nhóm 5: trung vị lớn nhất là $21$.\n($20$ số từ $1$ đến $20$ chia đều $4$ số nhỏ nhất vào mỗi nhóm.)\nTrung bình cao nhất của $5$ trung vị là $\\dfrac{41 + 36 + 31 + 26 + 21}{5} = 31$."
+    },
+    {
+      "id": "tsa-lab3-d4-q21",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho $a, b$ và $c$ là các số tự nhiên phân biệt. Biểu thức $\\dfrac{6^a \\cdot 15^b}{9^b \\cdot 10^c}$ có giá trị là một số nguyên. Theo đó, thứ tự đúng trong các phương án dưới đây là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$a < b < c$"
+        },
+        {
+          "id": "B",
+          "text": "$b < a < c$"
+        },
+        {
+          "id": "C",
+          "text": "$b < c < a$"
+        },
+        {
+          "id": "D",
+          "text": "$c < b < a$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Phân tích ra thừa số nguyên tố:\n$$\\dfrac{6^a \\cdot 15^b}{9^b \\cdot 10^c} = \\dfrac{2^a \\cdot 3^a \\cdot 3^b \\cdot 5^b}{3^{2b} \\cdot 2^c \\cdot 5^c} = 2^{a-c} \\cdot 3^{a-b} \\cdot 5^{b-c}.$$\nĐể biểu thức nhận giá trị nguyên thì $a - c \\ge 0$, $a - b \\ge 0$ và $b - c \\ge 0$, tức là $c \\le b \\le a$.\nVì $a, b, c$ phân biệt nên $c < b < a$."
+    },
+    {
+      "id": "tsa-lab3-d4-q22",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Từ lầu 1 của siêu thị, Châu đi chậm chậm xuống (với vận tốc không đổi) theo thang cuốn đang xuống cùng chiều và chạm bậc cuối của thang cuốn sau $12$ bậc. Nhưng vừa xuống đến dưới thì mẹ của Châu gọi bạn ấy từ lầu 1. Không chần chừ, Châu lập tức chạy lên (ngược chiều thang) với vận tốc gấp $6$ lần vận tốc bạn đi xuống và lên đến lầu 1 sau $24$ bậc. Số bậc của thang mà chúng ta nhìn thấy ở một thời điểm bất kỳ là ___.",
+      "correctAnswers": [
+        "21"
+      ],
+      "placeholder": "Nhập số bậc thang...",
+      "points": 1,
+      "explanation": "Gọi $L_0$ là số bậc thang nhìn thấy khi thang đứng yên, $v_0$ là vận tốc của thang và $v$ là vận tốc của Châu khi đi xuống.\n- Khi đi xuống cùng chiều: $t_1 = \\dfrac{L_0}{v + v_0}$, số bậc Châu bước là $v t_1 = \\dfrac{v L_0}{v + v_0} = 12$. (1)\n- Khi chạy lên ngược chiều: $t_2 = \\dfrac{L_0}{6v - v_0}$, số bậc Châu bước là $6v t_2 = \\dfrac{6v L_0}{6v - v_0} = 24$. (2)\nChia (1) cho (2): $\\dfrac{1}{2} = \\dfrac{1}{6} \\cdot \\dfrac{6v - v_0}{v + v_0} \\iff 3v + 3v_0 = 6v - v_0 \\iff v_0 = \\dfrac{3}{4}v$.\nThay vào (1): $12 = \\dfrac{v L_0}{v + \\frac{3}{4}v} = \\dfrac{4}{7}L_0 \\Rightarrow L_0 = 21$."
+    },
+    {
+      "id": "tsa-lab3-d4-q23",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R} \\setminus \\{-2\\}$ có bảng biến thiên như sau. Xét tính đúng, sai của các mệnh đề:",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-04-toan/q23.svg"
+      ],
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Hàm số đã cho nghịch biến trên khoảng $(1; 6)$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Đồ thị hàm số đã cho có $2$ tiệm cận ngang.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "Hàm số đã cho có $2$ cực trị.",
+          "correct": false
+        }
+      ],
+      "points": 1,
+      "explanation": "- Mệnh đề 1 **Đúng**: Vì $(1; 6) \\subset \\left(\\dfrac{1}{2}; +\\infty\\right)$, trên đó $y' < 0$ nên hàm số nghịch biến.\n- Mệnh đề 2 **Sai**: Ta có $\\lim_{x \\to -\\infty} y = 2$ và $\\lim_{x \\to +\\infty} y = 2$, nên đồ thị chỉ có **1** tiệm cận ngang là đường thẳng $y = 2$.\n- Mệnh đề 3 **Sai**: Hàm số chỉ có **1** cực trị (đạt cực đại tại $x = \\dfrac{1}{2}$)."
+    },
+    {
+      "id": "tsa-lab3-d4-q24",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một nhóm $100$ người cần được phân công thực hiện một số dự án. Yêu cầu là mỗi người nhận số lượng dự án bằng nhau và không có hai người nào có danh sách dự án hoàn toàn giống nhau. Điều này không thể thực hiện được nếu mỗi người nhận $3$ dự án, nhưng có thể thực hiện được nếu mỗi người nhận $4$ dự án. Tổng số dự án là bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$10$"
+        },
+        {
+          "id": "B",
+          "text": "$6$"
+        },
+        {
+          "id": "C",
+          "text": "$9$"
+        },
+        {
+          "id": "D",
+          "text": "$8$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Gọi $n$ là tổng số dự án. Theo đề bài ta cần:\n$$\\begin{cases} C_n^3 < 100 \\\\ C_n^4 \\ge 100 \\end{cases}$$\nThử các đáp án:\n- $n = 8$: $C_8^3 = 56 < 100$, $C_8^4 = 70 < 100$ (loại).\n- $n = 9$: $C_9^3 = 84 < 100$, $C_9^4 = 126 \\ge 100$ (thỏa mãn).\n- $n = 10$: $C_{10}^3 = 120 \\ge 100$ (loại).\nVậy tổng số dự án là $9$."
+    },
+    {
+      "id": "tsa-lab3-d4-q25",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nBiểu đồ dưới đây biểu diễn số lượt khách hàng đặt bàn qua hình thức trực tuyến mỗi ngày trong quý I năm 2025 của một nhà hàng.\n\nKhoảng tứ phân vị của mẫu số liệu trên là [[b1]], số lượt đặt hàng trung bình trong mỗi tháng của quý I/2025 là [[b2]].",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-04-toan/q25.svg"
+      ],
+      "wordBank": [
+        "11,86",
+        "11,87",
+        "8,5",
+        "9,5",
+        "9"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "8,5"
+        },
+        {
+          "id": "b2",
+          "correctWord": "11,87"
+        }
+      ],
+      "points": 1,
+      "explanation": "Tổng số ngày $N = 14 + 30 + 25 + 18 + 5 = 92$.\n- Ta có $\\dfrac{N}{4} = 23 \\Rightarrow Q_1 \\in [6; 11)$:\n$$Q_1 = 6 + \\dfrac{23 - 14}{30} \\cdot 5 = 7{,}5.$$\n- Ta có $\\dfrac{3N}{4} = 69 \\Rightarrow Q_3 = 11 + \\dfrac{69 - 44}{25} \\cdot 5 = 16$.\n- Khoảng tứ phân vị: $\\Delta Q = Q_3 - Q_1 = 16 - 7{,}5 = 8{,}5$.\n- Số trung bình của mẫu số liệu ghép nhóm (giá trị đại diện lần lượt là $3{,}5;\\ 8{,}5;\\ 13{,}5;\\ 18{,}5;\\ 23{,}5$):\n$$\\bar{x} = \\dfrac{14 \\cdot 3{,}5 + 30 \\cdot 8{,}5 + 25 \\cdot 13{,}5 + 18 \\cdot 18{,}5 + 5 \\cdot 23{,}5}{92} = \\dfrac{1092}{92} \\approx 11{,}87.$$"
+    },
+    {
+      "id": "tsa-lab3-d4-q26",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Hai quả cầu đặc, giống hệt nhau được đặt giao nhau trong không gian như hình vẽ, lấy $\\pi = 3{,}14$ (làm tròn đến chữ số thứ hai sau dấu phẩy).\n- Bán kính của mỗi quả cầu là $R_0 = 500\\text{ cm}$.\n- Khoảng cách hai tâm là $800\\text{ cm}$.\n\nĐiền hai số thích hợp cách nhau bởi dấu `;`:\nDiện tích đường tròn giao tuyến của hai khối cầu là (1) ___ (mét vuông) và thể tích chung của hai quả cầu là (2) ___ (mét khối).",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-04-toan/q26.svg"
+      ],
+      "correctAnswers": [
+        "28.26;29.31"
+      ],
+      "placeholder": "Nhập 2 số cách nhau bởi dấu ; (ví dụ: 28.26;29.31)",
+      "points": 1,
+      "explanation": "Đổi đơn vị: $R_0 = 5\\text{ m}$, khoảng cách hai tâm $D = 8\\text{ m}$, suy ra khoảng cách từ tâm mỗi quả cầu đến mặt phẳng giao tuyến là $d = 4\\text{ m}$.\n- Bán kính đường tròn giao tuyến: $r = \\sqrt{R_0^2 - d^2} = \\sqrt{5^2 - 4^2} = 3\\text{ m}$.\n  Diện tích đường tròn giao tuyến: $S = \\pi r^2 = 3{,}14 \\cdot 3^2 = 28{,}26\\text{ (m}^2)$.\n- Thể tích phần chung gồm $2$ chỏm cầu giống nhau (mỗi chỏm cao $h = 5 - 4 = 1\\text{ m}$):\n$$V = 2\\pi \\int_4^5 (5^2 - x^2)\\,dx = 2\\pi \\left[25x - \\dfrac{x^3}{3}\\right]_4^5 = \\dfrac{28\\pi}{3} = \\dfrac{28 \\cdot 3{,}14}{3} \\approx 29{,}31\\text{ (m}^3).$$"
+    },
+    {
+      "id": "tsa-lab3-d4-q27",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nCho ba điểm $A(3,0,0)$, $B(0,3,0)$, $C(0,0,3)$. Điểm $M$ di động trong không gian nhưng luôn thỏa mãn $\\left|\\vec{MA} + \\vec{MB} + \\vec{MC}\\right| = \\left|\\vec{AB}\\right|$.\n- Quỹ tích điểm $M$ là một mặt cầu có tâm $I$. Hoành độ của tâm $I$ là [[b1]].\n- Bình phương bán kính của mặt cầu đó là [[b2]].",
+      "wordBank": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "8"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "1"
+        },
+        {
+          "id": "b2",
+          "correctWord": "2"
+        }
+      ],
+      "points": 1,
+      "explanation": "Gọi $I$ là trọng tâm tam giác $ABC$, ta có $I(1; 1; 1)$. Khi đó $\\vec{MA} + \\vec{MB} + \\vec{MC} = 3\\vec{MI}$.\nTa có $\\vec{AB} = (-3; 3; 0) \\Rightarrow AB = 3\\sqrt{2}$.\nPhương trình quỹ tích trở thành $3MI = 3\\sqrt{2} \\iff MI = \\sqrt{2}$.\nVậy quỹ tích điểm $M$ là mặt cầu tâm $I(1; 1; 1)$ (hoành độ bằng $1$) và bán kính $R = \\sqrt{2}$ (bình phương bán kính bằng $2$)."
+    },
+    {
+      "id": "tsa-lab3-d4-q28",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho điểm $A(1; 2; 3)$. Thực hiện phép quay điểm $A$ quanh trục $Oz$ một góc $90^\\circ$, ta được điểm $A'$. Các phát biểu sau đúng hay sai?",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Điểm $A$ và điểm $A'$ cùng nằm trên một mặt phẳng vuông góc với trục $Oz$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Khoảng cách từ $A$ đến trục $Oz$ bằng $\\sqrt{5}$.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Tọa độ của $A'$ có thể là $(-2; 1; 3)$.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Tam giác $OAA'$ là một tam giác vuông cân tại $O$.",
+          "correct": false
+        }
+      ],
+      "points": 1,
+      "explanation": "- Mệnh đề 1 **Đúng**: Phép quay quanh trục $Oz$ bảo toàn cao độ $z = 3$, nên $A, A'$ cùng thuộc mặt phẳng $z = 3 \\perp Oz$.\n- Mệnh đề 2 **Đúng**: $d(A, Oz) = \\sqrt{1^2 + 2^2} = \\sqrt{5}$.\n- Mệnh đề 3 **Đúng**: Quay điểm $(1; 2)$ quanh gốc trên mặt phẳng $z = 3$ một góc $90^\\circ$ theo chiều dương ta được $(-2; 1; 3)$.\n- Mệnh đề 4 **Sai**: Ta có $\\vec{OA} = (1; 2; 3)$, $\\vec{OA'} = (-2; 1; 3)$ (hoặc $(2; -1; 3)$), tích vô hướng $\\vec{OA}\\cdot\\vec{OA'} = -2 + 2 + 9 = 9 \\ne 0$ nên $\\triangle OAA'$ không vuông tại $O$."
+    },
+    {
+      "id": "tsa-lab3-d4-q29",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nCho hàm số $y = f(x)$ có bảng biến thiên như sau:\n\nĐồ thị hàm số $y = f(f(x))$ có [[b1]] đường tiệm cận, trong đó có [[b2]] tiệm cận đứng và [[b3]] tiệm cận ngang.",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-04-toan/q29.svg"
+      ],
+      "wordBank": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "3"
+        },
+        {
+          "id": "b2",
+          "correctWord": "2"
+        },
+        {
+          "id": "b3",
+          "correctWord": "1"
+        }
+      ],
+      "points": 1,
+      "explanation": "Dựa vào BBT của $f(x)$, tập xác định của $f(x)$ là $(-2; 0) \\cup (0; +\\infty)$:\n- **Tiệm cận ngang**: Khi $x \\to +\\infty$, $f(x) \\to 0^+ \\Rightarrow f(f(x)) \\to f(0^+) = 1$. Do đó đồ thị có $1$ tiệm cận ngang là $y = 1$.\n- **Tiệm cận đứng**: Xét điều kiện xác định của $f(f(x))$ cần $f(x) > -2$ và $f(x) \\ne 0$.\n  + Trên $(-2; 0)$, $f(x)$ đồng biến liên tục từ $-\\infty$ đến $+\\infty$ nên có duy nhất $x_1 \\in (-2; 0)$ để $f(x_1) = -2$ và duy nhất $x_2 \\in (x_1; 0)$ để $f(x_2) = 0$.\n  + Khi $x \\to x_1^+$, $f(x) \\to -2^+ \\Rightarrow f(f(x)) \\to -\\infty$ (TCĐ: $x = x_1$).\n  + Khi $x \\to x_2^-$, $f(x) \\to 0^- \\Rightarrow f(f(x)) \\to +\\infty$ (TCĐ: $x = x_2$).\n  + Tại $x = 0$: $\\lim_{x \\to 0^-} f(f(x)) = 0$ và $\\lim_{x \\to 0^+} f(f(x)) = f(1)$ hữu hạn nên $x = 0$ không phải TCĐ.\nVậy đồ thị có $2$ TCĐ, $1$ TCN và tổng cộng $3$ đường tiệm cận."
+    },
+    {
+      "id": "tsa-lab3-d4-q30",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nCho đường thẳng $d: \\dfrac{x - 1}{1} = \\dfrac{y}{2} = \\dfrac{z + 1}{-1}$ và họ mặt phẳng $(P_m): x + y - z + m = 0$.\n- Giá trị của $m$ để $d$ cắt $(P_m)$ tại một điểm trên mặt cầu $(S): x^2 + y^2 + z^2 = 2$ là $m_1, m_2$. Giá trị $|m_1 - m_2|$ là [[b1]].\n- Có [[b2]] giá trị nguyên của $m$ để $d$ cắt $(P_m)$ trong lòng mặt cầu $(S)$.",
+      "wordBank": [
+        "$3$",
+        "$4$",
+        "$6\\sqrt{3}$",
+        "$8$",
+        "$\\dfrac{8}{3}$",
+        "$2$"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "$\\dfrac{8}{3}$"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$2$"
+        }
+      ],
+      "points": 1,
+      "explanation": "Gọi $I(t + 1;\\ 2t;\\ -t - 1)$ là giao điểm của $d$ và $(P_m)$. Thay vào $(P_m)$:\n$$(t + 1) + 2t - (-t - 1) + m = 0 \\iff m = -4t - 2 \\iff t = -\\dfrac{m + 2}{4}.$$\n- Để $I \\in (S)$: $(t + 1)^2 + (2t)^2 + (-t - 1)^2 = 2 \\iff 6t^2 + 4t = 0 \\iff t = 0$ hoặc $t = -\\dfrac{2}{3}$.\n  + $t = 0 \\Rightarrow m_1 = -2$.\n  + $t = -\\dfrac{2}{3} \\Rightarrow m_2 = \\dfrac{2}{3}$.\n  Vậy $|m_1 - m_2| = \\left|-2 - \\dfrac{2}{3}\\right| = \\dfrac{8}{3}$.\n- Để $I$ nằm trong lòng mặt cầu $(S)$: $6t^2 + 4t < 0 \\iff -\\dfrac{2}{3} < t < 0 \\iff -2 < m < \\dfrac{2}{3}$.\n  Các giá trị nguyên của $m$ là $m \\in \\{-1, 0\\}$ (có $2$ giá trị)."
+    },
+    {
+      "id": "tsa-lab3-d4-q31",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho phương trình $\\sin x + \\sin 2x = \\cos x + 2\\sin^2 x$. Các phát biểu sau là đúng hay sai?",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Phương trình có nghiệm dương bé nhất là $\\dfrac{\\pi}{4}$.",
+          "correct": false
+        },
+        {
+          "id": "s2",
+          "text": "Khi biểu diễn các nghiệm của phương trình đã cho trên đường tròn lượng giác, ta sẽ thu được $4$ điểm.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "Biến đổi phương trình:\n$$\\sin x - 2\\sin^2 x + 2\\sin x\\cos x - \\cos x = 0 \\iff (1 - 2\\sin x)(\\sin x - \\cos x) = 0$$\n$$\\iff \\left[\\begin{array}{l} \\sin x = \\dfrac{1}{2} \\\\ \\tan x = 1 \\end{array}\\right. \\iff \\left[\\begin{array}{l} x = \\dfrac{\\pi}{6} + k2\\pi \\\\ x = \\dfrac{5\\pi}{6} + k2\\pi \\\\ x = \\dfrac{\\pi}{4} + k\\pi \\end{array}\\right. \\ (k \\in \\mathbb{Z}).$$\n- Nghiệm dương bé nhất là $\\dfrac{\\pi}{6} < \\dfrac{\\pi}{4}$ nên mệnh đề 1 **Sai**.\n- Trên đường tròn lượng giác có $1 + 1 + 2 = 4$ điểm biểu diễn phân biệt nên mệnh đề 2 **Đúng**."
+    },
+    {
+      "id": "tsa-lab3-d4-q32",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "An sử dụng một máy tính khoa học để tính giá trị của $\\log_2(n)$ cho mọi số nguyên dương $n \\le 32$. Nếu giá trị hiển thị trên màn hình là một số nguyên, An sẽ ghi lại số đó. Nếu là số thập phân, cô ấy sẽ ghi lại phần nguyên của nó. Hỏi, tổng của tất cả các số mà An đã ghi lại là bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$94$"
+        },
+        {
+          "id": "B",
+          "text": "$97$"
+        },
+        {
+          "id": "C",
+          "text": "$100$"
+        },
+        {
+          "id": "D",
+          "text": "$103$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Ta nhóm các số nguyên dương $n \\in [1; 32]$ theo giá trị phần nguyên $\\lfloor \\log_2 n \\rfloor$:\n- $n = 1$ ($1$ số): ghi $0$\n- $n \\in [2; 3]$ ($2$ số): ghi $1$\n- $n \\in [4; 7]$ ($4$ số): ghi $2$\n- $n \\in [8; 15]$ ($8$ số): ghi $3$\n- $n \\in [16; 31]$ ($16$ số): ghi $4$\n- $n = 32$ ($1$ số): ghi $5$\nTổng cộng: $1\\cdot 0 + 2\\cdot 1 + 4\\cdot 2 + 8\\cdot 3 + 16\\cdot 4 + 1\\cdot 5 = 0 + 2 + 8 + 24 + 64 + 5 = 103$."
+    },
+    {
+      "id": "tsa-lab3-d4-q33",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Mẹ của Alex thuê người giúp việc hàng tuần để giặt và ủi đồ với mức lương $25$ xu mỗi giờ. Trước đây, bà ấy sử dụng một bàn ủi điện $575\\text{ watt}$, với thiết bị này thì người giúp việc mất trung bình $6$ giờ mỗi tuần để ủi đồ. Giờ đây, bà đã mua một bàn ủi điện mới có công suất $1875\\text{ watt}$ và người giúp việc chỉ mất $2$ giờ để hoàn thành việc ủi đồ. Giả sử chi phí điện là $50$ xu cho mỗi kilowatt-giờ, thì cần ___ tuần để khoản tiết kiệm này đủ để trả cho chiếc bàn ủi mới trị giá $34$ đô la? ($1$ đô la $= 100$ xu)",
+      "correctAnswers": [
+        "40"
+      ],
+      "placeholder": "Nhập số tuần...",
+      "points": 1,
+      "explanation": "- Chi phí mỗi tuần với bàn ủi cũ: $6 \\cdot 25 + 6 \\cdot 0{,}575 \\cdot 50 = 150 + 172{,}5 = 322{,}5$ (xu).\n- Chi phí mỗi tuần với bàn ủi mới: $2 \\cdot 25 + 2 \\cdot 1{,}875 \\cdot 50 = 50 + 187{,}5 = 237{,}5$ (xu).\n- Khoản tiết kiệm mỗi tuần: $322{,}5 - 237{,}5 = 85$ (xu).\n- Giá bàn ủi mới là $34$ đô la $= 3400$ xu. Số tuần cần thiết: $\\dfrac{3400}{85} = 40$ (tuần)."
+    },
+    {
+      "id": "tsa-lab3-d4-q34",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một cấp số cộng có tổng $n$ số hạng đầu được cho bởi công thức $S_n = \\dfrac{n(3n + 5)}{2}$. Xét tính đúng, sai của các mệnh đề sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Số hạng tổng quát của dãy là $u_n = 3n + 1$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Công sai của cấp số cộng là $d = 2$.",
+          "correct": false
+        }
+      ],
+      "points": 1,
+      "explanation": "Với $n \\ge 2$:\n$$u_n = S_n - S_{n-1} = \\dfrac{n(3n + 5) - (n - 1)(3n + 2)}{2} = \\dfrac{(3n^2 + 5n) - (3n^2 - n - 2)}{2} = 3n + 1.$$\nKiểm tra $n = 1$: $u_1 = S_1 = \\dfrac{1 \\cdot 8}{2} = 4 = 3(1) + 1$ (đúng).\nVậy số hạng tổng quát là $u_n = 3n + 1$ và công sai $d = 3$."
+    },
+    {
+      "id": "tsa-lab3-d4-q35",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Điền số nguyên dương thích hợp vào chỗ trống:\n\nTrong không gian $Oxyz$, cho hai đường thẳng $d: \\begin{cases} x = 1 + t \\\\ y = 3 - 2t \\\\ z = 5 - 2t \\end{cases}$ và $d': \\begin{cases} x = 4 + 3t \\\\ y = 4 + 4t \\\\ z = 2 \\end{cases}$. Gọi $\\varphi$ là góc giữa hai đường thẳng $d$ và $d'$. Giá trị của $36\\cos\\varphi$ bằng ___.",
+      "correctAnswers": [
+        "12"
+      ],
+      "placeholder": "Nhập giá trị của 36 cos(φ)...",
+      "points": 1,
+      "explanation": "Vectơ chỉ phương của $d$ và $d'$ lần lượt là $\\vec{u} = (1; -2; -2)$ và $\\vec{u'} = (3; 4; 0)$.\n$$\\cos\\varphi = \\dfrac{|\\vec{u} \\cdot \\vec{u'}|}{|\\vec{u}| \\cdot |\\vec{u'}|} = \\dfrac{|1 \\cdot 3 + (-2) \\cdot 4 + (-2) \\cdot 0|}{\\sqrt{1 + 4 + 4} \\cdot \\sqrt{9 + 16 + 0}} = \\dfrac{5}{3 \\cdot 5} = \\dfrac{1}{3}.$$\nVậy $36\\cos\\varphi = 36 \\cdot \\dfrac{1}{3} = 12$."
+    },
+    {
+      "id": "tsa-lab3-d4-q36",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho số tự nhiên có $3$ chữ số $\\overline{abc}$. Xét tính đúng, sai của các mệnh đề sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "I. Với $a < b < c$, viết được $84$ số.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "II. Với $a > b \\ge c$, viết được $165$ số.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "III. Với $a < b \\le c$, viết được $120$ số.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "Với số có $3$ chữ số $\\overline{abc}$ ta có $a \\in \\{1; \\dots; 9\\}$, $b, c \\in \\{0; \\dots; 9\\}$.\n- I. $a < b < c$: vì $a \\ge 1$ nên cả $3$ chữ số lấy từ $\\{1; \\dots; 9\\}$, số cách chọn là $C_9^3 = 84$ (Đúng).\n- II. $a > b \\ge c$: chữ số $c$ có thể bằng $0$. Chia $2$ trường hợp:\n  + $a > b > c$: $C_{10}^3 = 120$ số.\n  + $a > b = c$: $C_{10}^2 = 45$ số.\n  Tổng cộng $120 + 45 = 165$ số (Đúng).\n- III. $a < b \\le c$: cả $3$ chữ số thuộc $\\{1; \\dots; 9\\}$.\n  + $a < b < c$: $C_9^3 = 84$ số.\n  + $a < b = c$: $C_9^2 = 36$ số.\n  Tổng cộng $84 + 36 = 120$ số (Đúng)."
+    },
+    {
+      "id": "tsa-lab3-d4-q37",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nCho hình chóp $S.ABCD$ có $ABCD$ là hình vuông, tam giác $SAD$ vuông cân tại $S$ và vuông góc với $(ABCD)$. $M, N$ lần lượt là trung điểm $AD, CD$.\n- [[b1]] vuông góc với mặt phẳng $(SAB)$.\n- [[b2]] vuông góc với mặt phẳng $(SMC)$.",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-04-toan/q37.svg"
+      ],
+      "wordBank": [
+        "$SD$",
+        "$AD$",
+        "$SC$",
+        "$BD$",
+        "$BN$"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "$SD$"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$BN$"
+        }
+      ],
+      "points": 1,
+      "explanation": "Vì $\\triangle SAD$ cân tại $S$ và $(SAD) \\perp (ABCD)$ theo giao tuyến $AD$, $M$ là trung điểm $AD$ nên $SM \\perp (ABCD)$.\n- Ta có $AB \\perp AD$ và $AB \\perp SM \\Rightarrow AB \\perp (SAD) \\Rightarrow AB \\perp SD$. Lại có $SD \\perp SA$ (do $\\triangle SAD$ vuông tại $S$) nên **$SD \\perp (SAB)$**.\n- Trong hình vuông $ABCD$, $\\triangle CDM = \\triangle BCN$ (c.g.c) $\\Rightarrow \\widehat{DCM} = \\widehat{CBN}$, mà $\\widehat{CBN} + \\widehat{BNC} = 90^\\circ \\Rightarrow \\widehat{DCM} + \\widehat{BNC} = 90^\\circ \\Rightarrow BN \\perp CM$. Kết hợp $BN \\perp SM$ (do $SM \\perp (ABCD)$), suy ra **$BN \\perp (SMC)$**."
+    },
+    {
+      "id": "tsa-lab3-d4-q38",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trên mặt phẳng tọa độ, cho đồ thị của hàm số $f'(x)$ (đạo hàm của $f(x)$) trên đoạn $[0, 10]$. Diện tích các miền phẳng giới hạn bởi đồ thị này và trục hoành được cho như hình vẽ.\n\nBiết $f(0) = -\\dfrac{1}{2}$, hàm số $f(x)$ có ___ nghiệm phân biệt trong đoạn $[0, 10]$?",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-04-toan/q38.svg"
+      ],
+      "correctAnswers": [
+        "3"
+      ],
+      "placeholder": "Nhập số nghiệm phân biệt...",
+      "points": 1,
+      "explanation": "Dựa vào diện tích các miền phẳng và dấu của $f'(x)$, ta tính được giá trị của $f(x)$ tại các điểm đầu mút và cực trị:\n- $f(0) = -\\dfrac{1}{2} < 0$\n- $f(a) = f(0) + 3 = \\dfrac{5}{2} > 0$\n- $f(b) = f(a) - 2 = \\dfrac{1}{2} > 0$\n- $f(c) = f(b) + 2 = \\dfrac{5}{2} > 0$\n- $f(d) = f(c) - 4 = -\\dfrac{3}{2} < 0$\n- $f(10) = f(d) + 5 = \\dfrac{7}{2} > 0$\nĐồ thị $y = f(x)$ đổi dấu (cắt trục hoành) đúng $3$ lần trên các khoảng $(0; a)$, $(c; d)$ và $(d; 10)$. Vậy phương trình $f(x) = 0$ có đúng $3$ nghiệm phân biệt trong đoạn $[0, 10]$."
+    },
+    {
+      "id": "tsa-lab3-d4-q39",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nCho $a, b, c$ và $d$ là các số thực. Tập nghiệm của hệ bất phương trình:\n$$ax^2 + bx + 12 \\ge 0 \\quad (1) \\qquad \\text{và} \\qquad cx^2 + dx + 24 \\le 0 \\quad (2)$$\nlà $[-2; -1] \\cup [4; 6]$ như biểu diễn trong bảng sau.\n\nKhi đó giá trị $a =$ [[b1]], $b =$ [[b2]], $c =$ [[b3]], $d =$ [[b4]].",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-04-toan/q39.svg"
+      ],
+      "wordBank": [
+        "-1",
+        "4",
+        "-6",
+        "18",
+        "9",
+        "3",
+        "-2"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "-1"
+        },
+        {
+          "id": "b2",
+          "correctWord": "4"
+        },
+        {
+          "id": "b3",
+          "correctWord": "-6"
+        },
+        {
+          "id": "b4",
+          "correctWord": "18"
+        }
+      ],
+      "points": 1,
+      "explanation": "Thử $x = 0$: (1) cho $12 \\ge 0$ (đúng) nên $x = 0$ thuộc tập nghiệm của (1); (2) cho $24 \\le 0$ (sai).\n- Do đó tập nghiệm của (1) là $S_1 = [-2; 6]$, suy ra $ax^2 + bx + 12 = 0$ có hai nghiệm $x = -2$ và $x = 6$. Theo Vi-ét:\n$$\\begin{cases} \\frac{12}{a} = (-2)\\cdot 6 = -12 \\\\ -\\frac{b}{a} = -2 + 6 = 4 \\end{cases} \\implies a = -1,\\ b = 4.$$\n- Tập nghiệm của (2) là $S_2 = (-\\infty; -1] \\cup [4; +\\infty)$, suy ra $cx^2 + dx + 24 = 0$ có hai nghiệm $x = -1$ và $x = 4$. Theo Vi-ét:\n$$\\begin{cases} \\frac{24}{c} = (-1)\\cdot 4 = -4 \\\\ -\\frac{d}{c} = -1 + 4 = 3 \\end{cases} \\implies c = -6,\\ d = 18.$$"
+    },
+    {
+      "id": "tsa-lab3-d4-q40",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong các vectơ sau, vectơ nào cũng là một vectơ chỉ phương của đường thẳng $\\begin{cases} x = t \\\\ y = 1 - t \\\\ z = 2 + 3t \\end{cases},\\ t \\in \\mathbb{R}$?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\vec{u}(-1; 1; -3)$"
+        },
+        {
+          "id": "B",
+          "text": "$\\vec{w}(-2; 2; 6)$"
+        },
+        {
+          "id": "C",
+          "text": "$\\vec{u}(1; 1; -3)$"
+        },
+        {
+          "id": "D",
+          "text": "$\\vec{w}(2; -2; -6)$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Đường thẳng đã cho có một vectơ chỉ phương là $\\vec{u}_0 = (1; -1; 3)$.\nTa có $\\vec{u}(-1; 1; -3) = -\\vec{u}_0$, cùng phương với $\\vec{u}_0$ nên cũng là một vectơ chỉ phương của đường thẳng."
+    }
+  ]
+}

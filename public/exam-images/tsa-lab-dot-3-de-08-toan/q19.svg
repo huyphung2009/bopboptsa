@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 290" width="320" height="290">
+  <rect width="320" height="290" fill="#ffffff"/>
+  <defs>
+    <marker id="ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Vertices:
+       S = (135, 45)
+       O = (135, 195)
+       D = (45, 225)
+       A = (175, 225)
+       B = (225, 165)
+       C = (95, 165)
+       Ox goes from O through midpoint of DA (110, 225) toward (92, 245) -> Wait:
+       Let's match PDF axes precisely!
+       D-A is horizontal front edge: D(45,225), A(175,225). Midpoint of DA = (110,225).
+       C-B is horizontal back edge: C(95,165), B(225,165). Midpoint of CB = (160,165).
+       O = (135, 195).
+       Ox runs from O through midpoint of DA (110, 225) to (90, 249).
+       Oy runs from O through midpoint of AB (200, 195) to (255, 195).
+       Oz runs from O through S (135, 45) to (135, 18).
+  -->
+  <!-- Hidden edges -->
+  <line x1="135" y1="45" x2="95" y2="165" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <line x1="95" y1="165" x2="45" y2="225" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <line x1="95" y1="165" x2="225" y2="165" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="6,5"/>
+  <line x1="135" y1="45" x2="135" y2="195" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="6,5"/>
+  <!-- Axes (hidden inside) -->
+  <line x1="135" y1="195" x2="110" y2="225" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="135" y1="195" x2="200" y2="195" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <!-- Axes (visible outside) -->
+  <line x1="110" y1="225" x2="88" y2="251" stroke="#1e293b" stroke-width="1.6" marker-end="url(#ax)"/>
+  <line x1="200" y1="195" x2="262" y2="195" stroke="#1e293b" stroke-width="1.6" marker-end="url(#ax)"/>
+  <line x1="135" y1="45" x2="135" y2="15" stroke="#1e293b" stroke-width="1.6" marker-end="url(#ax)"/>
+  <!-- Visible edges -->
+  <line x1="135" y1="45" x2="45" y2="225" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="135" y1="45" x2="175" y2="225" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="135" y1="45" x2="225" y2="165" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="45" y1="225" x2="175" y2="225" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="175" y1="225" x2="225" y2="165" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Labels -->
+  <text x="142" y="50" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">S</text>
+  <text x="122" y="22" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">z</text>
+  <text x="122" y="198" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">O</text>
+  <text x="28" y="232" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">D</text>
+  <text x="172" y="244" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">A</text>
+  <text x="230" y="166" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">B</text>
+  <text x="88" y="159" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">C</text>
+  <text x="76" y="264" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">x</text>
+  <text x="266" y="200" font-family="serif" font-style="italic" font-size="16" fill="#1e293b">y</text>
+</svg>

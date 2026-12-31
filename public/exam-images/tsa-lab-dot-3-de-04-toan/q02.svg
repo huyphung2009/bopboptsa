@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" font-family="Times New Roman, Georgia, serif">
+  <rect width="420" height="260" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e40af"/>
+    </marker>
+  </defs>
+
+  <!-- Intersection line l -->
+  <line x1="25" y1="158" x2="395" y2="122" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="382" y="142" font-size="18" font-style="italic" fill="#111827">l</text>
+
+  <!-- Plane (alpha) - upper tilted parallelogram -->
+  <line x1="78" y1="153" x2="188" y2="38" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="188" y1="38" x2="365" y2="62" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="365" y1="62" x2="310" y2="130" stroke="#1d4ed8" stroke-width="2"/>
+
+  <!-- Plane (beta) - lower tilted parallelogram -->
+  <line x1="78" y1="153" x2="130" y2="225" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="130" y1="225" x2="355" y2="195" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="355" y1="195" x2="310" y2="130" stroke="#1d4ed8" stroke-width="2"/>
+
+  <!-- Dashed back part of plane (alpha) behind (beta) -->
+  <line x1="78" y1="153" x2="215" y2="165" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <line x1="215" y1="165" x2="310" y2="130" stroke="#ea580c" stroke-width="1.6" stroke-dasharray="6,4"/>
+
+  <!-- Segment BB' (B in beta, B' in alpha) -->
+  <line x1="212" y1="188" x2="182" y2="108" stroke="#1e3a8a" stroke-width="1.8"/>
+  <!-- Right angle mark at B' -->
+  <polyline points="175,112 179,122 188,118" fill="none" stroke="#1e3a8a" stroke-width="1.3"/>
+  <!-- Segment AA' (A in alpha, A' in beta) -->
+  <line x1="256" y1="86" x2="256" y2="164" stroke="#1e3a8a" stroke-width="1.8"/>
+  <!-- Dashed bottom of AA' -->
+  <line x1="256" y1="126" x2="256" y2="164" stroke="#1e3a8a" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <!-- Right angle mark at A' -->
+  <polyline points="256,154 246,156 246,166" fill="none" stroke="#1e3a8a" stroke-width="1.3"/>
+
+  <!-- Points -->
+  <circle cx="256" cy="86" r="3" fill="#111827"/>
+  <circle cx="256" cy="164" r="3" fill="#111827"/>
+  <circle cx="212" cy="188" r="3" fill="#111827"/>
+  <circle cx="182" cy="108" r="3" fill="#111827"/>
+
+  <!-- Labels -->
+  <text x="236" y="84" font-size="18" font-style="italic" fill="#111827">A</text>
+  <text x="264" y="176" font-size="18" font-style="italic" fill="#111827">A&#x2032;</text>
+  <text x="194" y="206" font-size="18" font-style="italic" fill="#111827">B</text>
+  <text x="158" y="102" font-size="18" font-style="italic" fill="#111827">B&#x2032;</text>
+
+  <!-- Plane labels (alpha) and (beta) -->
+  <text x="305" y="76" font-size="17" font-style="italic" fill="#111827">(&#x03B1;)</text>
+  <text x="312" y="180" font-size="17" font-style="italic" fill="#111827">(&#x03B2;)</text>
+</svg>

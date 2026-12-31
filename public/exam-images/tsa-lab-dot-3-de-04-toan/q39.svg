@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175" font-family="Times New Roman, Georgia, serif">
+  <rect width="460" height="175" fill="#ffffff"/>
+  <!-- Outer frame -->
+  <rect x="18" y="28" width="424" height="132" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.2"/>
+
+  <!-- Shaded cells -->
+  <!-- Row 2 (y: 66..96): (-inf, -1] and [4, +inf) -->
+  <rect x="86" y="66" width="144" height="30" fill="#bfdbfe"/>
+  <rect x="300" y="66" width="142" height="30" fill="#bfdbfe"/>
+  <!-- Row 3 (y: 96..126): [-2, 6] -->
+  <rect x="158" y="96" width="214" height="30" fill="#bfdbfe"/>
+  <!-- Row 4 Hệ sau cùng (y: 126..160): [-2, -1] and [4, 6] -->
+  <rect x="158" y="126" width="72" height="34" fill="#93c5fd"/>
+  <rect x="300" y="126" width="72" height="34" fill="#93c5fd"/>
+
+  <!-- Horizontal lines -->
+  <line x1="18" y1="66" x2="442" y2="66" stroke="#1e3a8a" stroke-width="1.1"/>
+  <line x1="18" y1="96" x2="442" y2="96" stroke="#1e3a8a" stroke-width="1.1"/>
+  <line x1="18" y1="126" x2="442" y2="126" stroke="#1e3a8a" stroke-width="1.1"/>
+
+  <!-- Vertical lines -->
+  <line x1="86" y1="28" x2="86" y2="160" stroke="#1e3a8a" stroke-width="1.1"/>
+  <line x1="158" y1="28" x2="158" y2="160" stroke="#1e3a8a" stroke-width="1.0"/>
+  <line x1="230" y1="28" x2="230" y2="160" stroke="#1e3a8a" stroke-width="1.0"/>
+  <line x1="300" y1="28" x2="300" y2="160" stroke="#1e3a8a" stroke-width="1.0"/>
+  <line x1="372" y1="28" x2="372" y2="160" stroke="#1e3a8a" stroke-width="1.0"/>
+
+  <!-- Top labels -->
+  <text x="86" y="21" font-size="14" text-anchor="middle" fill="#111827">&#x2212;&#x221E;</text>
+  <text x="158" y="21" font-size="14" text-anchor="middle" fill="#111827">&#x2212;2</text>
+  <text x="230" y="21" font-size="14" text-anchor="middle" fill="#111827">&#x2212;1</text>
+  <text x="300" y="21" font-size="14" text-anchor="middle" fill="#111827">4</text>
+  <text x="372" y="21" font-size="14" text-anchor="middle" fill="#111827">6</text>
+  <text x="436" y="21" font-size="14" text-anchor="middle" fill="#111827">+&#x221E;</text>
+
+  <!-- Row labels -->
+  <text x="52" y="51" font-size="15" font-style="italic" text-anchor="middle" fill="#111827">x</text>
+  <text x="52" y="86" font-size="13" font-style="italic" text-anchor="middle" fill="#334155">(2)</text>
+  <text x="52" y="116" font-size="13" font-style="italic" text-anchor="middle" fill="#334155">(1)</text>
+  <text x="52" y="140" font-size="12" font-style="italic" text-anchor="middle" fill="#111827">Hệ sau</text>
+  <text x="52" y="154" font-size="12" font-style="italic" text-anchor="middle" fill="#111827">cùng</text>
+
+  <!-- Closed endpoint dots -->
+  <circle cx="230" cy="81" r="4" fill="#111827"/>
+  <circle cx="300" cy="81" r="4" fill="#111827"/>
+  <circle cx="158" cy="111" r="4" fill="#111827"/>
+  <circle cx="372" cy="111" r="4" fill="#111827"/>
+</svg>

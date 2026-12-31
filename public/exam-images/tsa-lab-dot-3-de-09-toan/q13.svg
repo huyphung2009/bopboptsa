@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  <rect width="280" height="280" fill="#ffffff"/>
+  <!-- Outer square -->
+  <g transform="translate(30, 30)">
+    <!-- Gray corner squares to be cut out -->
+    <rect x="0" y="0" width="55" height="55" fill="#b8bcc2"/>
+    <rect x="165" y="0" width="55" height="55" fill="#b8bcc2"/>
+    <rect x="0" y="165" width="55" height="55" fill="#b8bcc2"/>
+    <rect x="165" y="165" width="55" height="55" fill="#b8bcc2"/>
+    <!-- Red grid lines -->
+    <rect x="0" y="0" width="220" height="220" fill="none" stroke="#e03a3e" stroke-width="2.5"/>
+    <line x1="55" y1="0" x2="55" y2="220" stroke="#e03a3e" stroke-width="2"/>
+    <line x1="165" y1="0" x2="165" y2="220" stroke="#e03a3e" stroke-width="2"/>
+    <line x1="0" y1="55" x2="220" y2="55" stroke="#e03a3e" stroke-width="2"/>
+    <line x1="0" y1="165" x2="220" y2="165" stroke="#e03a3e" stroke-width="2"/>
+    <!-- Dimension labels -->
+    <text x="27.5" y="32" text-anchor="middle" font-family="serif" font-style="italic" font-size="16" fill="#222">x</text>
+    <text x="110" y="116" text-anchor="middle" font-family="serif" font-size="15" fill="#333">12 − 2x</text>
+    <text x="110" y="-10" text-anchor="middle" font-family="serif" font-size="15" fill="#222">12 cm</text>
+    <text x="-14" y="115" text-anchor="middle" font-family="serif" font-size="15" fill="#222" transform="rotate(-90 -14 115)">12 cm</text>
+  </g>
+</svg>

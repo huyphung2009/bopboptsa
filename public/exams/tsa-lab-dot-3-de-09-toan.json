@@ -1,0 +1,999 @@
+{
+  "id": "tsa-lab-dot-3-de-09-toan",
+  "title": "Đề thi thử TSA đợt 3 — LAB: Đề số 09 (Tư duy Toán học)",
+  "description": "Đề luyện thi Đánh giá tư duy TSA (ĐHBK Hà Nội) — Khóa Luyện Đề Đợt 3, Đề số 09 của LAB. 40 câu hỏi Tư duy Toán học đa dạng định dạng, thời gian 60 phút. Kèm đầy đủ hình vẽ sắc nét và lời giải chi tiết.",
+  "track": "tsa",
+  "exam_type": "TSA",
+  "section": "Phần 1: Tư duy Toán học",
+  "duration_minutes": 60,
+  "anti_cheat": true,
+  "sections": [
+    {
+      "id": "sec-tsa-math",
+      "title": "Phần 1: Tư duy Toán học",
+      "duration_minutes": 60,
+      "max_score": 40
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "tsa-lab3-d9-q01",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Tập giá trị của hàm số $y = \\sqrt{x - \\lfloor x \\rfloor}$. Biết $\\lfloor x \\rfloor$ là hàm làm tròn xuống, ví dụ $1{,}999 \\to 1$.",
+      "options": [
+        {
+          "id": "A",
+          "text": "$T = [0, +\\infty)$"
+        },
+        {
+          "id": "B",
+          "text": "$T = [0, 1]$"
+        },
+        {
+          "id": "C",
+          "text": "$T = [0, 1)$"
+        },
+        {
+          "id": "D",
+          "text": "$T = \\{0\\}$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Phần lẻ của số thực $x$ là $\\{x\\} = x - \\lfloor x \\rfloor$ luôn thỏa mãn $0 \\le x - \\lfloor x \\rfloor < 1$ với mọi $x \\in \\mathbb{R}$.\nLấy căn bậc hai hai vế ta được $0 \\le \\sqrt{x - \\lfloor x \\rfloor} < 1$.\nDấu bằng xảy ra khi $x \\in \\mathbb{Z}$ (khi đó $y = 0$), và $y$ có thể tiến gần tùy ý tới $1$. Vậy tập giá trị là $T = [0, 1)$."
+    },
+    {
+      "id": "tsa-lab3-d9-q02",
+      "type": "multiple_choice_multi",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Với hai số thực $a$ và $b$ thỏa mãn điều kiện để biểu thức ở vế trái của mỗi phương án dưới đây đều có nghĩa, hãy vận dụng các tính chất đã học của logarit để xem xét và tìm ra đâu là khẳng định **không chính xác** về mặt toán học.",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\ln(3ab) = \\ln(3a) + \\ln(b)$"
+        },
+        {
+          "id": "B",
+          "text": "$\\ln(a - 1) = \\dfrac{1}{\\log_{a-1}(e)}$"
+        },
+        {
+          "id": "C",
+          "text": "$\\ln\\left(\\dfrac{a}{b-1}\\right) = \\ln(a) - \\ln(b-1)$"
+        },
+        {
+          "id": "D",
+          "text": "$\\ln(a^b) = b\\ln(a)$"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "points": 1,
+      "explanation": "Cả 4 khẳng định đều **không chính xác** khi chỉ giả thiết vế trái có nghĩa:\n- **A sai**: $\\ln(3ab)$ có nghĩa khi $3ab > 0$, có thể xảy ra $a < 0$ và $b < 0$, khi đó $\\ln(3a)$ và $\\ln(b)$ không xác định.\n- **B sai**: $\\ln(a-1)$ có nghĩa khi $a > 1$, có thể xảy ra $a = 2$, khi đó $\\log_1(e)$ ở vế phải không xác định (cơ số phải khác $1$).\n- **C sai**: $\\ln\\left(\\dfrac{a}{b-1}\\right)$ có nghĩa khi $\\dfrac{a}{b-1} > 0$, có thể xảy ra $a < 0$ và $b - 1 < 0$, khi đó vế phải không xác định.\n- **D sai**: $\\ln(a^b)$ có nghĩa khi $a^b > 0$, có thể xảy ra $a < 0$ (ví dụ $a = -2, b = 2$), khi đó $\\ln(a)$ không xác định."
+    },
+    {
+      "id": "tsa-lab3-d9-q03",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nTrong không gian $Oxyz$, cho các điểm $M(a; b; c)$ luôn cách đều một điểm $I(x_I; y_I; z_I)$ khi và chỉ khi các số thực $a, b, c$ thỏa mãn phương trình $(*): a^2 - 2a + b^2 + 4b + c^2 - 2c = 3$.\n\nTập hợp những điểm $M$ thỏa mãn $(*)$ tạo thành một (1) [[b1]].\n\nVới $a, b, c$ thỏa mãn $(*)$, giá trị của $y_I = $ (2) [[b2]].\n\nGiá trị của $(a - x_I)^2 + (b - y_I)^2 + (c - z_I)^2 = $ (3) [[b3]] $\\forall a, b, c$ thỏa mãn $(*)$.",
+      "wordBank": [
+        "mặt cầu",
+        "hình tròn",
+        "hình cầu",
+        "$-2$",
+        "$1$",
+        "$3$",
+        "$9$"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "mặt cầu"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$-2$"
+        },
+        {
+          "id": "b3",
+          "correctWord": "$9$"
+        }
+      ],
+      "points": 1,
+      "explanation": "Biến đổi phương trình $(*)$:\n$$a^2 - 2a + 1 + b^2 + 4b + 4 + c^2 - 2c + 1 = 3 + 1 + 4 + 1$$\n$$\\iff (a - 1)^2 + (b + 2)^2 + (c - 1)^2 = 9.$$\nTập hợp điểm $M(a; b; c)$ là **mặt cầu** tâm $I(1; -2; 1)$ bán kính $R = 3$.\nDo đó $y_I = -2$ và $(a - x_I)^2 + (b - y_I)^2 + (c - z_I)^2 = R^2 = 9$."
+    },
+    {
+      "id": "tsa-lab3-d9-q04",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hình hộp chữ nhật $ABCD.A'B'C'D'$. Biết $ABCD$ là hình vuông cạnh $3a$, khoảng cách giữa $AC'$ và $BD$ là $\\dfrac{3a}{\\sqrt{11}}$. Biết thể tích hình hộp chữ nhật là $V$, tính biểu thức $T = \\dfrac{V}{a^3}$?",
+      "correctAnswers": [
+        "18"
+      ],
+      "placeholder": "Nhập giá trị của T...",
+      "points": 1,
+      "explanation": "Gọi $O = AC \\cap BD$ và $M$ là trung điểm $CC'$. Khi đó $OM \\parallel AC'$ nên $AC' \\parallel (BDM)$.\nSuy ra $d(AC', BD) = d(A, (BDM)) = d(C, (BDM))$ (do $AO = CO$).\nTứ diện $C.BDM$ có $CB, CD, CM$ đôi một vuông góc và $CO \\perp BD$ nên kẻ $CH \\perp OM$ ($H \\in OM$) thì $CH \\perp (BDM)$.\nTa có $CO = \\dfrac{AC}{2} = \\dfrac{3a\\sqrt{2}}{2}$ và $CH = \\dfrac{3a}{\\sqrt{11}}$.\nHệ thức lượng trong $\\triangle COM$ vuông tại $C$:\n$$\\dfrac{1}{CH^2} = \\dfrac{1}{CO^2} + \\dfrac{1}{CM^2} \\implies \\dfrac{11}{9a^2} = \\dfrac{2}{9a^2} + \\dfrac{1}{CM^2} \\implies \\dfrac{1}{CM^2} = \\dfrac{9}{9a^2} = \\dfrac{1}{a^2} \\implies CM = a.$$\nVậy $CC' = 2CM = 2a$, thể tích $V = (3a)^2 \\cdot 2a = 18a^3 \\implies T = 18$."
+    },
+    {
+      "id": "tsa-lab3-d9-q05",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $f(x) = (\\sin 2x + \\cos 2x)^2$. Biết hàm số $F(x) = kx + \\dfrac{a}{b}\\cos 4x$ là một nguyên hàm của hàm số $f(x)$ (với $a, b \\in \\mathbb{Z}, b \\ne 0$).",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "$f(x) = 1 + \\sin 4x$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "$F'(x) = k + \\dfrac{4a}{b}\\sin 4x$.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "$T = k + \\dfrac{a}{b}$ bằng $0{,}75$.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "- **Phát biểu 1 Đúng**: $f(x) = \\sin^2 2x + \\cos^2 2x + 2\\sin 2x\\cos 2x = 1 + \\sin 4x$.\n- **Phát biểu 2 Sai**: $F'(x) = k - \\dfrac{4a}{b}\\sin 4x$ (đạo hàm của $\\cos 4x$ là $-4\\sin 4x$).\n- **Phát biểu 3 Đúng**: Đồng nhất $F'(x) = f(x)$ ta được $k = 1$ và $-\\dfrac{4a}{b} = 1 \\implies \\dfrac{a}{b} = -\\dfrac{1}{4}$. Do đó $T = 1 - \\dfrac{1}{4} = \\dfrac{3}{4} = 0{,}75$."
+    },
+    {
+      "id": "tsa-lab3-d9-q06",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho dãy số $(u_n)_{n \\ge 1}$ xác định bởi: $\\begin{cases} u_1 = 5 \\\\ u_{n+1} = u_n\\left(1 + \\dfrac{\\sin(n^\\circ)}{\\cos(n^\\circ)}\\right) \\end{cases}$",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "$(1 + \\tan x)(1 + \\tan(45^\\circ - x)) = 1$.",
+          "correct": false
+        },
+        {
+          "id": "s2",
+          "text": "$(1 + \\tan 1^\\circ)(1 + \\tan 2^\\circ)\\dots(1 + \\tan 44^\\circ) = 2^{22}$",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "$u_{45}$ chia hết cho $100$",
+          "correct": false
+        }
+      ],
+      "points": 1,
+      "explanation": "- **Phát biểu 1 Sai**: Ta có $\\tan(45^\\circ - x) = \\dfrac{1 - \\tan x}{1 + \\tan x}$, suy ra\n$$(1 + \\tan x)(1 + \\tan(45^\\circ - x)) = (1 + \\tan x)\\left(1 + \\dfrac{1 - \\tan x}{1 + \\tan x}\\right) = 2.$$\n- **Phát biểu 2 Đúng**: Ghép thành $22$ cặp $(n^\\circ, (45 - n)^\\circ)$ với $n = 1, 2, \\dots, 22$, mỗi cặp có tích bằng $2$, nên tích cả dãy bằng $2^{22}$.\n- **Phát biểu 3 Sai**: Ta có $u_{45} = u_1 \\cdot (1 + \\tan 1^\\circ)\\dots(1 + \\tan 44^\\circ) = 5 \\cdot 2^{22}$. Vì $u_{45}$ chỉ chứa đúng một thừa số nguyên tố $5$ nên không chia hết cho $25$, do đó không chia hết cho $100$."
+    },
+    {
+      "id": "tsa-lab3-d9-q07",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho đường thẳng $\\Delta: x - y + 2 = 0$ và hai điểm $A(-3; 1), B(7; 8)$. Xác định tọa độ nguyên của điểm $M$ nằm trên $\\Delta$ sao cho diện tích tam giác $MAB$ bằng $10$.\n\nHoành độ $x_1 = $ ___, tung độ $y_1 = $ ___.",
+      "correctAnswers": [
+        "-3;-1",
+        "-3; -1",
+        "(-3;-1)",
+        "(-3; -1)"
+      ],
+      "placeholder": "Nhập dạng x;y (ví dụ: -3;-1)",
+      "points": 1,
+      "explanation": "Điểm $M \\in \\Delta$ nên $M(m; m + 2)$.\nTa có $\\vec{AB} = (10; 7) \\implies AB = \\sqrt{149}$, vectơ pháp tuyến của $AB$ là $\\vec{n}_{AB} = (7; -10)$.\nPhương trình đường thẳng $AB$: $7(x + 3) - 10(y - 1) = 0 \\iff 7x - 10y + 31 = 0$.\nKhoảng cách từ $M$ đến $AB$:\n$$d(M, AB) = \\dfrac{|7m - 10(m + 2) + 31|}{\\sqrt{149}} = \\dfrac{|11 - 3m|}{\\sqrt{149}}.$$\nDiện tích $S_{MAB} = \\dfrac{1}{2}AB \\cdot d(M, AB) = \\dfrac{|11 - 3m|}{2} = 10 \\iff |11 - 3m| = 20$.\n- $11 - 3m = 20 \\implies m = -3 \\implies M(-3; -1)$ (nhận vì nguyên).\n- $11 - 3m = -20 \\implies m = \\dfrac{31}{3}$ (loại vì không nguyên).\nVậy $x_1 = -3$, $y_1 = -1$."
+    },
+    {
+      "id": "tsa-lab3-d9-q08",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $f(x) = x^3 - 3x^2 + (m - 1)x + 1$. Để hàm số đồng biến trên $\\mathbb{R}$ thì giá trị của tham số $m$ phải thỏa mãn $m \\ge$ ___. Khi đó, trong đoạn $[-12; 12]$, có tất cả ___ giá trị nguyên của $m$ thỏa mãn.",
+      "correctAnswers": [
+        "4;9",
+        "4; 9"
+      ],
+      "placeholder": "Nhập 2 số cách nhau dấu ; (ví dụ: 4;9)",
+      "points": 1,
+      "explanation": "Ta có $f'(x) = 3x^2 - 6x + (m - 1)$.\nHàm số đồng biến trên $\\mathbb{R} \\iff f'(x) \\ge 0, \\forall x \\in \\mathbb{R} \\iff \\Delta' = (-3)^2 - 3(m - 1) \\le 0 \\iff 12 - 3m \\le 0 \\iff m \\ge 4$.\nTrong đoạn $[-12; 12]$, các giá trị nguyên của $m$ là $m \\in \\{4, 5, \\dots, 12\\}$, gồm $12 - 4 + 1 = 9$ giá trị."
+    },
+    {
+      "id": "tsa-lab3-d9-q09",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho $L = \\lim_{x \\to 2} \\dfrac{\\sqrt{ax + 5} - bx - 1}{x - 2}$ là một số hữu hạn. Xét tính Đúng/Sai của các phát biểu sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "$\\sqrt{2a + 5} = 2b + 1$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "$L = \\lim_{x \\to 2} \\dfrac{-b^2x^2 + (a - 2b)x + 4}{(x - 2)(\\sqrt{(2b^2 + 2b - 2)x + 5} + bx + 1)}$.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Tồn tại bộ số $(a; b)$ nguyên để $L = -1$.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "- **Phát biểu 1 Đúng**: Để giới hạn hữu hạn khi $x \\to 2$ (mẫu tiến về $0$) thì tử cũng phải tiến về $0$: $\\sqrt{2a + 5} - 2b - 1 = 0 \\iff \\sqrt{2a + 5} = 2b + 1$ (với $2b + 1 \\ge 0$).\n- **Phát biểu 2 Đúng**: Bình phương hai vế được $2a + 5 = 4b^2 + 4b + 1 \\implies a = 2b^2 + 2b - 2$. Nhân lượng liên hợp:\n$$L = \\lim_{x \\to 2} \\dfrac{ax + 5 - (bx + 1)^2}{(x - 2)(\\sqrt{ax + 5} + bx + 1)} = \\lim_{x \\to 2} \\dfrac{-b^2x^2 + (a - 2b)x + 4}{(x - 2)(\\sqrt{(2b^2 + 2b - 2)x + 5} + bx + 1)}.$$\n- **Phát biểu 3 Đúng**: Thay $a = 2b^2 + 2b - 2$, tử số thành $(x - 2)(-b^2x - 2)$. Rút gọn $(x - 2)$ và thay $x = 2$:\n$$L = \\dfrac{-2b^2 - 2}{2(2b + 1)} = -\\dfrac{b^2 + 1}{2b + 1}.$$\nCho $L = -1 \\iff b^2 + 1 = 2b + 1 \\iff b = 0$ (khi đó $a = -2$) hoặc $b = 2$ (khi đó $a = 10$), cả hai đều thỏa mãn điều kiện $2b + 1 > 0$ và nguyên."
+    },
+    {
+      "id": "tsa-lab3-d9-q10",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một thiết bị bay không người lái (Drone) bắt đầu tăng tốc để thực hiện lộ trình giao hàng. Vận tốc của Drone tại thời điểm $t$ (giây) được xác định bởi hàm số:\n$$v(t) = \\begin{cases} -t^2 + 10t + 5 & \\text{khi } 0 \\le t \\le 6 \\\\ mt - 1 & \\text{khi } 6 < t \\le 12 \\end{cases}$$\nBiết rằng $v(t)$ là hàm số liên tục trên đoạn $[0; 12]$. Trong quá trình bay, có hai thời điểm $t_1, t_2$ mà tại đó vận tốc của Drone đạt đúng $30$ m/s.\n\nGiá trị của biểu thức $P = t_1 + 2t_2$ bằng ___.",
+      "correctAnswers": [
+        "17.4"
+      ],
+      "placeholder": "Nhập giá trị của P (dùng dấu chấm thập phân)...",
+      "points": 1,
+      "explanation": "Vì $v(t)$ liên tục tại $t = 6$ nên:\n$$-(6)^2 + 10(6) + 5 = 6m - 1 \\iff 29 = 6m - 1 \\iff m = 5.$$\nGiải $v(t) = 30$:\n- Với $0 \\le t \\le 6$: $-t^2 + 10t + 5 = 30 \\iff (t - 5)^2 = 0 \\iff t_1 = 5$ (nhận).\n- Với $6 < t \\le 12$: $5t - 1 = 30 \\iff t_2 = \\dfrac{31}{5} = 6{,}2$ (nhận).\nVậy $P = t_1 + 2t_2 = 5 + 2 \\cdot 6{,}2 = 17{,}4$."
+    },
+    {
+      "id": "tsa-lab3-d9-q11",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Số nghiệm nguyên của bất phương trình $\\left(\\dfrac{\\pi}{4}\\right)^{3x-4} \\ge \\left(\\dfrac{\\pi}{4}\\right)^{x+8}$ trên đoạn $[-15; 15]$ là ___.",
+      "correctAnswers": [
+        "22"
+      ],
+      "placeholder": "Nhập số nghiệm nguyên...",
+      "points": 1,
+      "explanation": "Vì $0 < \\dfrac{\\pi}{4} < 1$ nên bất phương trình tương đương:\n$$3x - 4 \\le x + 8 \\iff 2x \\le 12 \\iff x \\le 6.$$\nTrên đoạn $[-15; 15]$, các nghiệm nguyên là $x \\in \\{-15, -14, \\dots, 6\\}$, gồm $6 - (-15) + 1 = 22$ nghiệm."
+    },
+    {
+      "id": "tsa-lab3-d9-q12",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nTrong $Oxy$, cho $P(5; 3), Q(3; 1)$ có trung điểm $K$. Kéo thả tọa độ thích hợp để xác định điểm $N \\in Ox$ sao cho $NK \\perp PQ$.\n\nTọa độ trung điểm $K$ là: [[b1]]. Tọa độ điểm $N$ là: [[b2]].",
+      "wordBank": [
+        "$2$",
+        "$(4; 2)$",
+        "$(6; 0)$",
+        "$10$",
+        "$(2; 4)$",
+        "$(0; 6)$",
+        "$(5; 1)$",
+        "$(4; 0)$"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "$(4; 2)$"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$(6; 0)$"
+        }
+      ],
+      "points": 1,
+      "explanation": "Tọa độ trung điểm $K$ của $PQ$ là $K\\left(\\dfrac{5+3}{2}; \\dfrac{3+1}{2}\\right) = (4; 2)$.\nGọi $N(x; 0) \\in Ox$. Ta có $\\vec{NK} = (4 - x; 2)$ và $\\vec{PQ} = (-2; -2)$.\nĐiều kiện $NK \\perp PQ \\iff \\vec{NK} \\cdot \\vec{PQ} = 0 \\iff -2(4 - x) - 4 = 0 \\iff 2x = 12 \\iff x = 6$.\nVậy $N(6; 0)$."
+    },
+    {
+      "id": "tsa-lab3-d9-q13",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một tấm nhôm hình vuông cạnh $12\\text{ cm}$. Người ta cắt ở bốn góc của tấm nhôm đó bốn hình vuông bằng nhau, mỗi hình vuông có cạnh bằng $x\\text{ (cm)}$, rồi gập tấm nhôm lại để được một cái hộp không nắp dạng hình hộp chữ nhật.\n\nHộp có thể tích lớn nhất bằng ___ $\\text{cm}^3$, khi đó cạnh của hình vuông bị cắt đi là $x = $ ___ $\\text{cm}$.",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-09-toan/q13.svg"
+      ],
+      "correctAnswers": [
+        "128;2",
+        "128; 2"
+      ],
+      "placeholder": "Nhập 2 số cách nhau dấu ; (ví dụ: 128;2)",
+      "points": 1,
+      "explanation": "Điều kiện $0 < x < 6$. Cái hộp có đáy là hình vuông cạnh $12 - 2x$ và chiều cao $x$.\nThể tích hộp: $V(x) = x(12 - 2x)^2 = 4x(6 - x)^2$.\nÁp dụng bất đẳng thức AM-GM:\n$$V(x) = 2 \\cdot (2x)(6 - x)(6 - x) \\le 2 \\left(\\dfrac{2x + (6 - x) + (6 - x)}{3}\\right)^3 = 2 \\cdot 4^3 = 128.$$\nDấu bằng xảy ra khi $2x = 6 - x \\iff x = 2\\text{ cm}$.\nVậy thể tích lớn nhất là $128\\text{ cm}^3$ tại $x = 2\\text{ cm}$."
+    },
+    {
+      "id": "tsa-lab3-d9-q14",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nBiết phương trình $f(x) = ax^3 + bx^2 + cx + d = 0$ ($a > 0$) có đúng hai nghiệm thực phân biệt đều dương.\n\nSố điểm cực trị của đồ thị hàm số $y = |f(x)|$ là (1) [[b1]].\n\nSố điểm cực tiểu của đồ thị hàm số $y = f(|x|)$ là (2) [[b2]].",
+      "wordBank": [
+        "$1$",
+        "$2$",
+        "$3$",
+        "$4$",
+        "$5$"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "$3$"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$3$"
+        }
+      ],
+      "points": 1,
+      "explanation": "Vì $f(x)$ là hàm bậc ba ($a > 0$) có đúng $2$ nghiệm thực phân biệt đều dương nên $f(x)$ có $2$ điểm cực trị dương ($0 < x_1 < x_2$), trong đó đồ thị tiếp xúc $Ox$ tại một cực trị (nghiệm kép) và cắt ngang $Ox$ tại đúng $1$ nghiệm đơn dương (còn $f(0) < 0$).\n1. Số điểm cực trị của $y = |f(x)|$ = (số cực trị của $f$) + (số giao điểm cắt ngang $Ox$) = $2 + 1 = 3$.\n2. Với $x > 0$, $f(x)$ có $1$ cực đại và $1$ cực tiểu; đồng thời khi $x \\to 0^+$ hàm $f(x)$ đồng biến từ $f(0) < 0$ lên điểm cực đại dương đầu tiên. Do đó khi lấy đối xứng qua $Oy$, hàm $y = f(|x|)$ có $3$ điểm cực tiểu (hai điểm đối xứng nhau với $x \\ne 0$ và một điểm tại $x = 0$)."
+    },
+    {
+      "id": "tsa-lab3-d9-q15",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hình chóp $S.ABCD$, đáy $ABCD$ là hình bình hành tâm $O$. Gọi $G$ là trọng tâm $\\triangle ABD$, $H \\in SC$ sao cho $SH = \\dfrac{3}{4}SC$. Đường thẳng $GH$ cắt $SO$ tại $I$. Tỉ số $\\dfrac{SI}{IO}$ có giá trị bằng ___.",
+      "correctAnswers": [
+        "12"
+      ],
+      "placeholder": "Nhập tỉ số SI/IO...",
+      "points": 1,
+      "explanation": "Vì $G$ là trọng tâm $\\triangle ABD$ nên $G \\in AO$ và $AG = \\dfrac{2}{3}AO \\implies GO = \\dfrac{1}{3}AO = \\dfrac{1}{6}AC$.\nMặt khác $CO = \\dfrac{1}{2}AC$, suy ra $GC = GO + CO = \\dfrac{2}{3}AC \\implies \\dfrac{GO}{GC} = \\dfrac{1}{4}$.\nTừ $SH = \\dfrac{3}{4}SC \\implies HC = \\dfrac{1}{4}SC \\implies \\dfrac{HC}{HS} = \\dfrac{1}{3}$.\nÁp dụng định lý Menelaus cho $\\triangle SOC$ với cát tuyến $G, I, H$:\n$$\\dfrac{GO}{GC} \\cdot \\dfrac{HC}{HS} \\cdot \\dfrac{IS}{IO} = 1 \\iff \\dfrac{1}{4} \\cdot \\dfrac{1}{3} \\cdot \\dfrac{SI}{IO} = 1 \\implies \\dfrac{SI}{IO} = 12.$$"
+    },
+    {
+      "id": "tsa-lab3-d9-q16",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Số nghiệm nguyên $x \\in [0; 2025]$ của bất phương trình sau: $16^x + 25^x + 36^x < 20^x + 24^x + 30^x$",
+      "options": [
+        {
+          "id": "A",
+          "text": "$0$"
+        },
+        {
+          "id": "B",
+          "text": "$1$"
+        },
+        {
+          "id": "C",
+          "text": "$2$"
+        },
+        {
+          "id": "D",
+          "text": "$2025$"
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Đặt $a = 4^x > 0$, $b = 5^x > 0$, $c = 6^x > 0$. Bất phương trình trở thành:\n$$a^2 + b^2 + c^2 < ab + ac + bc \\iff (a - b)^2 + (b - c)^2 + (c - a)^2 < 0.$$\nĐiều này vô lý với mọi số thực $a, b, c$. Vậy bất phương trình vô nghiệm, có $0$ nghiệm nguyên."
+    },
+    {
+      "id": "tsa-lab3-d9-q17",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Biết tổng của $n$ số hạng đầu tiên của dãy số $(u_n)$ được xác định bởi công thức $S_n = n^2 + 2n$ với $n \\ge 1$. Giá trị của số hạng thứ $20$ là:",
+      "options": [
+        {
+          "id": "A",
+          "text": "$440$"
+        },
+        {
+          "id": "B",
+          "text": "$41$"
+        },
+        {
+          "id": "C",
+          "text": "$399$"
+        },
+        {
+          "id": "D",
+          "text": "$39$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Ta có $u_{20} = S_{20} - S_{19} = (20^2 + 2\\cdot 20) - (19^2 + 2\\cdot 19) = 440 - 399 = 41$."
+    },
+    {
+      "id": "tsa-lab3-d9-q18",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nCho hàm số $f(x)$ có đạo hàm liên tục và thỏa mãn $2f(2x - 1) = x^3 + 2x^2 + 3x$ với mọi $x \\in \\mathbb{R}$.\n\nGiá trị của $f(1)$ là: (1) [[b1]]\n\nGiá trị của biểu thức $P = f(1) \\cdot f'(1)$ bằng: (2) [[b2]]",
+      "wordBank": [
+        "$3$",
+        "$\\dfrac{5}{2}$",
+        "$\\dfrac{15}{2}$",
+        "$10$",
+        "$\\dfrac{9}{2}$",
+        "$\\dfrac{13}{2}$"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "$3$"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$\\dfrac{15}{2}$"
+        }
+      ],
+      "points": 1,
+      "explanation": "- Thay $x = 1$ vào giả thiết: $2f(1) = 1 + 2 + 3 = 6 \\implies f(1) = 3$.\n- Đạo hàm hai vế theo $x$: $4f'(2x - 1) = 3x^2 + 4x + 3$.\n- Thay $x = 1$: $4f'(1) = 3 + 4 + 3 = 10 \\implies f'(1) = \\dfrac{5}{2}$.\n- Vậy $P = f(1)\\cdot f'(1) = 3 \\cdot \\dfrac{5}{2} = \\dfrac{15}{2}$."
+    },
+    {
+      "id": "tsa-lab3-d9-q19",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Số các giá trị nguyên dương $n$ thỏa mãn bất phương trình $A_n^3 + 2C_n^{n-2} \\le 9n$ là ___.",
+      "correctAnswers": [
+        "2"
+      ],
+      "placeholder": "Nhập số giá trị nguyên dương n...",
+      "points": 1,
+      "explanation": "Điều kiện: $n \\ge 3, n \\in \\mathbb{N}$.\nBất phương trình tương đương:\n$$n(n - 1)(n - 2) + 2 \\cdot \\dfrac{n(n - 1)}{2} \\le 9n$$\nChia hai vế cho $n > 0$:\n$$(n - 1)(n - 2) + (n - 1) \\le 9 \\iff (n - 1)^2 \\le 9 \\iff -3 \\le n - 1 \\le 3 \\iff -2 \\le n \\le 4.$$\nKết hợp điều kiện $n \\ge 3$, ta được $n \\in \\{3, 4\\}$. Vậy có $2$ giá trị nguyên dương."
+    },
+    {
+      "id": "tsa-lab3-d9-q20",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Có $6$ viên bi đỏ, $5$ viên bi xanh và $4$ viên bi vàng. Lấy ngẫu nhiên $4$ viên bi, tính xác suất để trong các viên bi được lấy ra có ít nhất $2$ viên bi đỏ (làm tròn đến 2 chữ số thập phân)?",
+      "correctAnswers": [
+        "0.54",
+        "7/13",
+        "0.538",
+        "0.5385"
+      ],
+      "placeholder": "Nhập xác suất (ví dụ: 0.54)...",
+      "points": 1,
+      "explanation": "Tổng số viên bi là $6 + 5 + 4 = 15$, số cách lấy $4$ viên bi là $n(\\Omega) = C_{15}^4 = 1365$.\nSố cách lấy được ít nhất $2$ viên bi đỏ:\n- $2$ đỏ, $2$ khác đỏ: $C_6^2 \\cdot C_9^2 = 540$.\n- $3$ đỏ, $1$ khác đỏ: $C_6^3 \\cdot C_9^1 = 180$.\n- $4$ đỏ: $C_6^4 = 15$.\nVậy xác suất cần tìm là:\n$$P = \\dfrac{540 + 180 + 15}{1365} = \\dfrac{735}{1365} = \\dfrac{7}{13} \\approx 0{,}54.$$"
+    },
+    {
+      "id": "tsa-lab3-d9-q21",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(-1; m - 1)$ và $B(m - 2; 2)$ cùng nằm phía trên trục hoành (với $m$ là tham số). Biết độ dài đoạn thẳng $AB = \\sqrt{10}$. Giá trị của $m$ bằng ___.",
+      "correctAnswers": [
+        "4"
+      ],
+      "placeholder": "Nhập giá trị của m...",
+      "points": 1,
+      "explanation": "Vì $A, B$ cùng nằm phía trên trục hoành nên $y_A > 0 \\iff m - 1 > 0 \\iff m > 1$ (còn $y_B = 2 > 0$ luôn đúng).\nTa có:\n$$AB^2 = 10 \\iff (m - 1)^2 + (3 - m)^2 = 10 \\iff 2m^2 - 8m + 10 = 10 \\iff 2m(m - 4) = 0.$$\nDo $m > 1$ nên $m = 4$."
+    },
+    {
+      "id": "tsa-lab3-d9-q22",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một lớp học có $48$ học sinh. Kết quả khảo sát cho thấy: $29$ em thích Toán, $22$ em thích Văn, $18$ em thích Anh; có $6$ em không thích môn nào. Trong số đó, $16$ em thích Toán và Văn, $8$ em thích Văn và Anh, $3$ em thích Toán và Anh.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Tổng số học sinh có thích ít nhất một trong ba môn Toán, Văn, Anh là $42$ học sinh.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Số học sinh thích cả ba môn Toán, Văn và Anh là $3$ học sinh.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "Số học sinh chỉ thích duy nhất môn Toán là $10$ học sinh.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Xác suất chọn ngẫu nhiên một học sinh trong lớp mà em đó thích cả ba môn là $0$.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "- **Phát biểu 1 Đúng**: $|T \\cup V \\cup A| = 48 - 6 = 42$.\n- **Phát biểu 2 Sai**: Theo công thức bao hàm – loại trừ:\n$$42 = 29 + 22 + 18 - 16 - 8 - 3 + |T \\cap V \\cap A| \\implies |T \\cap V \\cap A| = 0.$$\n- **Phát biểu 3 Đúng**: Số học sinh chỉ thích Toán là $29 - 16 - 3 + 0 = 10$.\n- **Phát biểu 4 Đúng**: Vì không có học sinh nào thích cả ba môn nên xác suất bằng $0$."
+    },
+    {
+      "id": "tsa-lab3-d9-q23",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nCho hàm số lũy thừa $y = x^\\alpha$:\n\nVới $\\alpha > 0$, hàm số [[b1]] trên khoảng [[b2]]. Đồ thị hàm số [[b3]] và nhận [[b4]] làm tiệm cận ngang nếu $\\alpha < 0$.",
+      "wordBank": [
+        "Đồng biến",
+        "Nghịch biến",
+        "$(0; +\\infty)$",
+        "$\\mathbb{R}$",
+        "Luôn đi qua $(1; 1)$",
+        "Trục hoành"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "Đồng biến"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$(0; +\\infty)$"
+        },
+        {
+          "id": "b3",
+          "correctWord": "Luôn đi qua $(1; 1)$"
+        },
+        {
+          "id": "b4",
+          "correctWord": "Trục hoành"
+        }
+      ],
+      "points": 1,
+      "explanation": "Với hàm số lũy thừa $y = x^\\alpha$ xét trên khoảng $(0; +\\infty)$:\n- Nếu $\\alpha > 0$, hàm số **đồng biến** trên khoảng **$(0; +\\infty)$**.\n- Đồ thị **luôn đi qua $(1; 1)$**.\n- Nếu $\\alpha < 0$, $\\lim_{x \\to +\\infty} x^\\alpha = 0$ nên đồ thị nhận **trục hoành** làm tiệm cận ngang."
+    },
+    {
+      "id": "tsa-lab3-d9-q24",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nCho dãy số $(u_n)_{n \\ge 1}$ thỏa mãn $\\begin{cases} u_1 = 2 \\\\ u_{n+1} = 4u_n - 9 \\end{cases}$ ($n \\ge 1$).\n\nĐặt dãy $v_n = u_n - k$ khi đó tỉ số $\\dfrac{v_{n+1}}{v_n} = k + 1$. Giá trị số hạng $u_{1000} = $ [[b1]] và giá trị của $k$ là [[b2]].",
+      "wordBank": [
+        "$3$",
+        "$4$",
+        "$3 - 4^{999}$",
+        "$3 - 4^{1000}$",
+        "$5 \\cdot 3^{999} - 4$",
+        "$4 - 3^{999}$"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "$3 - 4^{999}$"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$3$"
+        }
+      ],
+      "points": 1,
+      "explanation": "Từ $v_n = u_n - k \\implies u_n = v_n + k$, thay vào hệ thức truy hồi:\n$$v_{n+1} + k = 4(v_n + k) - 9 \\iff v_{n+1} = 4v_n + (3k - 9).$$\nĐể $\\dfrac{v_{n+1}}{v_n} = k + 1$ thì $\\begin{cases} k + 1 = 4 \\\\ 3k - 9 = 0 \\end{cases} \\iff k = 3$.\nKhi đó $(v_n)$ là cấp số nhân có $v_1 = u_1 - 3 = -1$, công bội $q = 4$, nên $v_n = -4^{n-1}$.\nSuy ra $u_n = 3 - 4^{n-1}$, do đó $u_{1000} = 3 - 4^{999}$."
+    },
+    {
+      "id": "tsa-lab3-d9-q25",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Xét bài toán quỹ đạo vận dụng cao: Trong mặt phẳng $Oxy$, hai điểm $A, B$ chuyển động phụ thuộc vào tham số $\\alpha, \\beta$ sao cho $A(6 + 5\\sin\\alpha; 8 + 5\\cos\\alpha)$ và $B(-1 + 10\\sin\\beta; 2 + 10\\cos\\beta)$.",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Quỹ đạo của điểm $A$ là đường tròn có tâm $I(6; 8)$ và bán kính $R_A = 25$.",
+          "correct": false
+        },
+        {
+          "id": "s2",
+          "text": "Quỹ đạo của điểm $B$ là đường tròn có tâm $J(-1; 2)$ và bán kính $R_B = 10$.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Khoảng cách giữa hai tâm quỹ đạo của điểm $A$ và điểm $B$ là $IJ = \\sqrt{85}$.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "$\\max(AB) = 15 + \\sqrt{85}$.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "- **Phát biểu 1 Sai**: $(x_A - 6)^2 + (y_A - 8)^2 = 5^2(\\sin^2\\alpha + \\cos^2\\alpha) = 25$, nên tâm $I(6; 8)$ và bán kính $R_A = 5$ (không phải $25$).\n- **Phát biểu 2 Đúng**: $(x_B + 1)^2 + (y_B - 2)^2 = 10^2$, nên tâm $J(-1; 2)$ và bán kính $R_B = 10$.\n- **Phát biểu 3 Đúng**: $IJ = \\sqrt{(-1 - 6)^2 + (2 - 8)^2} = \\sqrt{49 + 36} = \\sqrt{85}$.\n- **Phát biểu 4 Đúng**: $\\max(AB) = IJ + R_A + R_B = \\sqrt{85} + 5 + 10 = 15 + \\sqrt{85}$."
+    },
+    {
+      "id": "tsa-lab3-d9-q26",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hình vẽ với $8$ điểm và $3$ đường thẳng $d_1, d_2, d_3$ như sau:\n\nHỏi có thể tạo thành bao nhiêu tam giác khác nhau bằng cách sử dụng $8$ điểm đã cho?",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-09-toan/q26.svg"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "$40$"
+        },
+        {
+          "id": "B",
+          "text": "$50$"
+        },
+        {
+          "id": "C",
+          "text": "$64$"
+        },
+        {
+          "id": "D",
+          "text": "$72$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Tổng số cách chọn $3$ điểm bất kỳ trong $8$ điểm là $C_8^3 = 56$.\nCác bộ $3$ điểm thẳng hàng nằm trên:\n- Đường thẳng $d_1$ ($4$ điểm $A_1, A_2, A_3, A_4$): $C_4^3 = 4$ bộ.\n- Đường thẳng $d_2$ ($3$ điểm $A_6, A_7, A_8$): $C_3^3 = 1$ bộ.\n- Đường thẳng $d_3$ ($3$ điểm $A_4, A_5, A_6$): $C_3^3 = 1$ bộ.\nVậy số tam giác tạo thành là $56 - 4 - 1 - 1 = 50$."
+    },
+    {
+      "id": "tsa-lab3-d9-q27",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho $x, y, z \\in \\mathbb{R}^+$, $\\dfrac{\\log x}{2} = \\dfrac{\\log y}{3} = \\dfrac{\\log z}{5}$ và $x \\cdot y \\cdot z = 1024$. Giá trị của $\\log_4(y \\cdot z)$ là bao nhiêu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$1$"
+        },
+        {
+          "id": "B",
+          "text": "$2$"
+        },
+        {
+          "id": "C",
+          "text": "$4$"
+        },
+        {
+          "id": "D",
+          "text": "$8$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Đặt $\\dfrac{\\log x}{2} = \\dfrac{\\log y}{3} = \\dfrac{\\log z}{5} = k$.\nKhi đó $\\log(xyz) = \\log x + \\log y + \\log z = 10k$.\nVì $xyz = 1024 = 2^{10}$ nên $10k = \\log(2^{10}) = 10\\log 2 \\implies k = \\log 2$.\nSuy ra $\\log(yz) = 3k + 5k = 8k = 8\\log 2 = \\log(2^8) \\implies yz = 2^8 = 4^4$.\nVậy $\\log_4(yz) = 4$."
+    },
+    {
+      "id": "tsa-lab3-d9-q28",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Ở hình bên có $5$ hộp quà với $5$ kích thước khác nhau và một quả bóng màu xanh. LAB chọn ba trong số các hộp quà này và đặt chúng lồng vào nhau, sau đó đặt quả bóng màu xanh vào một trong các khu vực giữa các hộp này hoặc bên trong hộp trong cùng. Hỏi, quá trình đóng gói này có thể được thực hiện theo bao nhiêu cách khác nhau?",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-09-toan/q28.png"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "$12$"
+        },
+        {
+          "id": "B",
+          "text": "$18$"
+        },
+        {
+          "id": "C",
+          "text": "$30$"
+        },
+        {
+          "id": "D",
+          "text": "$48$"
+        }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Bước 1: Chọn $3$ hộp trong $5$ hộp kích thước khác nhau có $C_5^3 = 10$ cách. Vì các hộp có kích thước phân biệt nên chỉ có duy nhất $1$ cách lồng chúng vào nhau (nhỏ trong lớn).\nBước 2: Có $3$ vị trí để đặt quả bóng (bên trong hộp nhỏ nhất, giữa hộp nhỏ và hộp vừa, giữa hộp vừa và hộp lớn) $\\implies 3$ cách.\nVậy tổng số cách đóng gói là $10 \\times 3 = 30$."
+    },
+    {
+      "id": "tsa-lab3-d9-q29",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Giá trị trung bình của hàm số $y = f(x)$ trên khoảng $[a; b]$ được xác định bởi công thức: $m(f) = \\dfrac{1}{b - a}\\int_a^b f(x)\\,dx$. Khi đó, giá trị trung bình của hàm số $y = x^4 - 2x^2 + 3$ trên khoảng $[-3; 8]$ bằng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$-\\dfrac{94138}{75}$"
+        },
+        {
+          "id": "B",
+          "text": "$\\dfrac{94138}{75}$"
+        },
+        {
+          "id": "C",
+          "text": "$-\\dfrac{8558}{15}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\dfrac{8558}{15}$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Ta có:\n$$m(f) = \\dfrac{1}{8 - (-3)}\\int_{-3}^{8} (x^4 - 2x^2 + 3)\\,dx = \\dfrac{1}{11}\\left[\\dfrac{x^5}{5} - \\dfrac{2x^3}{3} + 3x\\right]_{-3}^{8} = \\dfrac{8558}{15}.$$"
+    },
+    {
+      "id": "tsa-lab3-d9-q30",
+      "type": "multiple_choice_multi",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $I, J, E, F$ lần lượt là trung điểm của $SA, SB, SC, SD$. Trong các đường thẳng sau, những đường thẳng nào song song với $EF$?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$IJ$"
+        },
+        {
+          "id": "B",
+          "text": "$DC$"
+        },
+        {
+          "id": "C",
+          "text": "$BC$"
+        },
+        {
+          "id": "D",
+          "text": "$AD$"
+        }
+      ],
+      "correctAnswers": [
+        "A",
+        "B"
+      ],
+      "points": 1,
+      "explanation": "Trong $\\triangle SCD$, $EF$ là đường trung bình nên $EF \\parallel DC$.\nTrong $\\triangle SAB$, $IJ$ là đường trung bình nên $IJ \\parallel AB$.\nVì $ABCD$ là hình bình hành nên $AB \\parallel DC$, suy ra $IJ \\parallel EF$ và $DC \\parallel EF$.\nVậy chọn $IJ$ và $DC$."
+    },
+    {
+      "id": "tsa-lab3-d9-q31",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $y = f(x)$ liên tục trên $[a; b]$ và $f(x) \\le 0, \\forall x \\in [a; b]$. Gọi $D$ là hình phẳng giới hạn bởi đồ thị hàm số $y = f(x)$, trục $Ox$ và hai đường thẳng $x = a, x = b$ ($a < b$). Thể tích của vật thể tròn xoay khi quay $D$ quanh trục $Ox$ được tính theo công thức nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$V = 2ab\\pi \\int_a^b f(x)\\,dx$"
+        },
+        {
+          "id": "B",
+          "text": "$V = \\int_a^b f(x)\\,dx$"
+        },
+        {
+          "id": "C",
+          "text": "$V = \\pi \\int_a^b f(x)\\,dx$"
+        },
+        {
+          "id": "D",
+          "text": "$V = \\pi \\int_a^b [f(x)]^2\\,dx$"
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Thể tích vật thể tròn xoay tạo thành khi quay hình phẳng $D$ quanh trục $Ox$ luôn được tính bởi $V = \\pi \\int_a^b [f(x)]^2\\,dx$ (không phụ thuộc dấu của $f(x)$)."
+    },
+    {
+      "id": "tsa-lab3-d9-q32",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho năm số $a, b, c, d, e$ khác $0$ và theo thứ tự lập thành một cấp số nhân. Biết $a + b + c + d + e = 40$ và $\\dfrac{1}{a} + \\dfrac{1}{b} + \\dfrac{1}{c} + \\dfrac{1}{d} + \\dfrac{1}{e} = 10$. Đặt $S = abcde$, giá trị của $|S|$ bằng ___.",
+      "correctAnswers": [
+        "32"
+      ],
+      "placeholder": "Nhập giá trị của |S|...",
+      "points": 1,
+      "explanation": "Gọi công bội của cấp số nhân là $q$ ($q \\ne 0$). Ta viết $a, aq, aq^2, aq^3, aq^4$.\n- $a(1 + q + q^2 + q^3 + q^4) = 40$ (1)\n- $\\dfrac{1}{a}\\left(1 + \\dfrac{1}{q} + \\dfrac{1}{q^2} + \\dfrac{1}{q^3} + \\dfrac{1}{q^4}\\right) = \\dfrac{1 + q + q^2 + q^3 + q^4}{aq^4} = 10$ (2)\nChia (1) cho (2) vế theo vế ta được $a^2q^4 = 4 \\implies |aq^2| = 2$.\nVậy $|S| = |a \\cdot aq \\cdot aq^2 \\cdot aq^3 \\cdot aq^4| = |a^5q^{10}| = |aq^2|^5 = 2^5 = 32$."
+    },
+    {
+      "id": "tsa-lab3-d9-q33",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Họ nguyên hàm của hàm số $f(x) = \\dfrac{1}{\\sin^2(x)} - \\dfrac{1}{\\cos^2(x)}$ là?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$F(x) = -(\\tan^2(x) + \\cot^2(x))$."
+        },
+        {
+          "id": "B",
+          "text": "$G(x) = -(\\tan(x) + \\cot(x))$."
+        },
+        {
+          "id": "C",
+          "text": "$H(x) = -(\\tan^2(x) + \\cot^2(x)) + C$."
+        },
+        {
+          "id": "D",
+          "text": "$K(x) = -(\\tan(x) + \\cot(x)) + C$."
+        }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Ta có:\n$$\\int \\left(\\dfrac{1}{\\sin^2 x} - \\dfrac{1}{\\cos^2 x}\\right)\\,dx = -\\cot x - \\tan x + C = -(\\tan x + \\cot x) + C.$$"
+    },
+    {
+      "id": "tsa-lab3-d9-q34",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Điểm kiểm tra thường xuyên môn Toán của $40$ học sinh lớp 12A2 được thống kê bằng bảng số liệu dưới đây (trong đó $n \\in \\mathbb{N}^*$). Mốt của mẫu số liệu trên là",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-09-toan/q34.svg"
+      ],
+      "options": [
+        {
+          "id": "A",
+          "text": "$5$."
+        },
+        {
+          "id": "B",
+          "text": "$7$."
+        },
+        {
+          "id": "C",
+          "text": "$9$."
+        },
+        {
+          "id": "D",
+          "text": "$7$ và $9$."
+        }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Tổng số học sinh là $40$ nên:\n$$3 + 3 + (2n - 1) + 3 + 5 + 4 + 5 + 4 = 40 \\iff 26 + 2n = 40 \\iff n = 7.$$\nKhi đó tần số của điểm $5$ là $2n - 1 = 13$, là tần số lớn nhất trong bảng. Vậy mốt của mẫu số liệu là $5$."
+    },
+    {
+      "id": "tsa-lab3-d9-q35",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho đường thẳng $\\Delta: \\begin{cases} x = -1 + 2t \\\\ y = 4 - 3t \\\\ z = 0 \\end{cases}$ và mặt phẳng $(P): x + 2y + 4z + 5 = 0$. Phương trình đường thẳng $d$ nằm trong mặt phẳng $(P)$, cắt và vuông góc với $\\Delta$ là?",
+      "options": [
+        {
+          "id": "A",
+          "text": "$\\begin{cases} x = -3 \\\\ y = -1 + 3t \\\\ z = 1 + t \\end{cases}$"
+        },
+        {
+          "id": "B",
+          "text": "$\\begin{cases} x = 5 - 12t \\\\ y = -5 - 8t \\\\ z = 7t \\end{cases}$"
+        },
+        {
+          "id": "C",
+          "text": "$\\begin{cases} x = 0 \\\\ y = -1 + 5t \\\\ z = 2 + 3t \\end{cases}$"
+        },
+        {
+          "id": "D",
+          "text": "$\\begin{cases} x = -3t \\\\ y = 3 - t \\\\ z = 1 + t \\end{cases}$"
+        }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Giao điểm $A = \\Delta \\cap (P)$ thỏa mãn:\n$$(-1 + 2t) + 2(4 - 3t) + 4(0) + 5 = 0 \\iff 12 - 4t = 0 \\iff t = 3 \\implies A(5; -5; 0).$$\nĐường thẳng $d$ nằm trong $(P)$ và vuông góc với $\\Delta$ nên có vectơ chỉ phương:\n$$\\vec{u}_d = [\\vec{u}_\\Delta, \\vec{n}_P] = [(2; -3; 0), (1; 2; 4)] = (-12; -8; 7).$$\nVậy phương trình $d$: $\\begin{cases} x = 5 - 12t \\\\ y = -5 - 8t \\\\ z = 7t \\end{cases}$."
+    },
+    {
+      "id": "tsa-lab3-d9-q36",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nMột hình nón $(N)$ có bán kính đáy $r = 2$ và độ dài đường sinh gấp $2$ lần đường kính đáy.\n\nThể tích của $(N)$ bằng $\\dfrac{1}{3} \\cdot$ [[b1]]. Diện tích toàn phần của $(N)$ bằng (2) [[b2]].",
+      "wordBank": [
+        "$8\\pi\\sqrt{13}$",
+        "$8\\pi\\sqrt{5}$",
+        "$8\\pi\\sqrt{3}$",
+        "$8\\pi\\sqrt{15}$",
+        "$16\\pi$",
+        "$20\\pi$"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "$8\\pi\\sqrt{15}$"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$20\\pi$"
+        }
+      ],
+      "points": 1,
+      "explanation": "Đường kính đáy $d = 2r = 4 \\implies$ đường sinh $l = 2d = 8$.\nChiều cao hình nón: $h = \\sqrt{l^2 - r^2} = \\sqrt{64 - 4} = 2\\sqrt{15}$.\n- Thể tích: $V = \\dfrac{1}{3}\\pi r^2 h = \\dfrac{1}{3} \\cdot \\pi \\cdot 2^2 \\cdot 2\\sqrt{15} = \\dfrac{1}{3} \\cdot 8\\pi\\sqrt{15}$.\n- Diện tích toàn phần: $S_{tp} = \\pi rl + \\pi r^2 = \\pi \\cdot 2 \\cdot 8 + \\pi \\cdot 2^2 = 20\\pi$."
+    },
+    {
+      "id": "tsa-lab3-d9-q37",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Diện tích hình phẳng giới hạn bởi đồ thị hàm số $y = 4 - x^2$ và $y = x^2 - 2x$ bằng?",
+      "correctAnswers": [
+        "9"
+      ],
+      "placeholder": "Nhập diện tích hình phẳng...",
+      "points": 1,
+      "explanation": "Phương trình hoành độ giao điểm:\n$$4 - x^2 = x^2 - 2x \\iff 2x^2 - 2x - 4 = 0 \\iff \\left[\\begin{array}{l} x = -1 \\\\ x = 2 \\end{array}\\right.$$\nDiện tích hình phẳng là:\n$$S = \\int_{-1}^{2} |(4 - x^2) - (x^2 - 2x)|\\,dx = \\int_{-1}^{2} (-2x^2 + 2x + 4)\\,dx = \\left[-\\dfrac{2}{3}x^3 + x^2 + 4x\\right]_{-1}^{2} = 9.$$"
+    },
+    {
+      "id": "tsa-lab3-d9-q38",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang vuông tại $A$ và $B$. Tam giác $SAB$ đều và nằm trong mặt phẳng vuông góc với đáy. Gọi $H$ là trung điểm của $AB$. Góc giữa mặt phẳng $(SBD)$ và mặt đáy bằng $\\alpha$ sao cho $\\tan\\alpha = \\dfrac{\\sqrt{15}}{2}$. Gọi $K, M$ lần lượt là hình chiếu của $H, A$ lên $BD$. Biết $BC = \\dfrac{AD}{2} = a$.\n\nCác phát biểu sau là đúng hay sai?",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "$K$ là trung điểm của $BM$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "$AB = \\dfrac{3a}{2}$.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "$V_{S.ACD} = \\dfrac{a^3\\sqrt{3}}{6}$.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "- **Phát biểu 1 Đúng**: Vì $HK \\perp BD$ và $AM \\perp BD$ nên $HK \\parallel AM$. Lại có $H$ là trung điểm của $AB$ nên $K$ là trung điểm của $BM$.\n- **Phát biểu 2 Sai**: Đặt $AB = x > 0$. Vì $\\triangle SAB$ đều và $(SAB) \\perp (ABCD)$ nên $SH \\perp (ABCD)$ và $SH = \\dfrac{x\\sqrt{3}}{2}$.\nGóc giữa $(SBD)$ và $(ABCD)$ là $\\widehat{SKH} = \\alpha$.\nTa có $\\dfrac{1}{AM^2} = \\dfrac{1}{AB^2} + \\dfrac{1}{AD^2} = \\dfrac{1}{x^2} + \\dfrac{1}{4a^2} \\implies AM = \\dfrac{2ax}{\\sqrt{x^2 + 4a^2}} \\implies HK = \\dfrac{AM}{2} = \\dfrac{ax}{\\sqrt{x^2 + 4a^2}}$.\nDo đó $\\tan\\alpha = \\dfrac{SH}{HK} = \\dfrac{\\sqrt{3(x^2 + 4a^2)}}{2a} = \\dfrac{\\sqrt{15}}{2} \\iff 3(x^2 + 4a^2) = 15a^2 \\iff x = a$. Vậy $AB = a$.\n- **Phát biểu 3 Đúng**: $V_{S.ACD} = \\dfrac{1}{3}SH \\cdot S_{ACD} = \\dfrac{1}{3} \\cdot \\dfrac{a\\sqrt{3}}{2} \\cdot \\dfrac{1}{2}AD \\cdot AB = \\dfrac{1}{3} \\cdot \\dfrac{a\\sqrt{3}}{2} \\cdot \\dfrac{1}{2}(2a)(a) = \\dfrac{a^3\\sqrt{3}}{6}$."
+    },
+    {
+      "id": "tsa-lab3-d9-q39",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các biểu thức hoặc con số vào chỗ trống thích hợp.\n\nCho hàm số $y = f(x)$ có bảng biến thiên như sau:\n\nSố điểm cực đại của hàm số là [[b1]].\n\nHàm số đạt cực tiểu tại $x$ bằng [[b2]].",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-09-toan/q39.svg"
+      ],
+      "wordBank": [
+        "$0$",
+        "$1$",
+        "$2$",
+        "$-1$",
+        "$-2$",
+        "$-3$"
+      ],
+      "blanks": [
+        {
+          "id": "b1",
+          "correctWord": "$2$"
+        },
+        {
+          "id": "b2",
+          "correctWord": "$0$"
+        }
+      ],
+      "points": 1,
+      "explanation": "Dựa vào bảng biến thiên:\n- $y'$ đổi dấu từ $+$ sang $-$ tại $x = -1$ và $x = 1$, nên hàm số có $2$ điểm cực đại.\n- $y'$ đổi dấu từ $-$ sang $+$ tại $x = 0$, nên hàm số đạt cực tiểu tại $x = 0$ (giá trị cực tiểu là $y = -3$)."
+    },
+    {
+      "id": "tsa-lab3-d9-q40",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(1; 2; -3), B(-2; -2; 1)$ và mặt phẳng $(\\alpha): 2x + 2y - z + 9 = 0$. Gọi $(C)$ là tập hợp các điểm $M$ thuộc mặt phẳng $(\\alpha)$ thỏa mãn điều kiện $\\vec{AM} \\cdot \\vec{BM} = 0$. Xét tính đúng sai của các phát biểu sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "$(C)$ là một đường tròn.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "$A \\in (C), B \\in (C)$.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "Giá trị lớn nhất của đoạn thẳng $BM$ bằng $\\sqrt{41}$.",
+          "correct": false
+        },
+        {
+          "id": "s4",
+          "text": "Khi đoạn thẳng $BM$ lớn nhất, $M$ là hình chiếu vuông góc của điểm $A$ trên mặt phẳng $(\\alpha)$.",
+          "correct": true
+        }
+      ],
+      "points": 1,
+      "explanation": "- **Phát biểu 1 Đúng**: $\\vec{AM} \\cdot \\vec{BM} = 0$ nên $M$ thuộc mặt cầu $(S)$ đường kính $AB$ ($AB = \\sqrt{(-3)^2 + (-4)^2 + 4^2} = \\sqrt{41}$). Giao tuyến của mặt cầu $(S)$ và mặt phẳng $(\\alpha)$ (có $B \\in (S) \\cap (\\alpha)$) là một đường tròn $(C)$.\n- **Phát biểu 2 Sai**: Thay tọa độ vào $(\\alpha)$: với $B(-2; -2; 1)$ ta có $2(-2) + 2(-2) - 1 + 9 = 0$ nên $B \\in (\\alpha) \\implies B \\in (C)$; với $A(1; 2; -3)$ ta có $2(1) + 2(2) - (-3) + 9 = 18 \\ne 0$ nên $A \\notin (\\alpha) \\implies A \\notin (C)$.\n- **Phát biểu 3 Sai**: Vì $A \\notin (\\alpha)$ nên mặt phẳng $(\\alpha)$ không chứa đường kính $AB$ của mặt cầu $(S)$. Do đó đường kính của $(C)$ (chính là $\\max BM$) nhỏ hơn $\\sqrt{41}$.\n- **Phát biểu 4 Đúng**: Gọi $H$ là hình chiếu vuông góc của $A$ trên $(\\alpha)$. Với mọi $M \\in (C)$, ta có $AH \\perp BM$ và $AM \\perp BM$ nên $BM \\perp (AHM) \\implies BM \\perp HM$. Trong tam giác $BHM$ vuông tại $M$, $BM \\le BH$. Dấu bằng xảy ra khi và chỉ khi $M \\equiv H$."
+    }
+  ]
+}

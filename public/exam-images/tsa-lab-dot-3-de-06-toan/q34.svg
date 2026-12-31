@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205" width="360" height="205">
+  <rect width="360" height="205" fill="#ffffff"/>
+  <defs>
+    <marker id="arrd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111827"/>
+    </marker>
+    <linearGradient id="sausageBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+    <linearGradient id="sausageCut" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fed7aa"/>
+      <stop offset="50%" stop-color="#fdba74"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <!-- Body: bottom from x=38 to x=158 at y=148, top from x=158 to x=278 at y=58 -->
+  <path d="M 38 148 Q 74 88 158 58 L 278 58 L 158 148 Z" fill="url(#sausageBody)" stroke="#111827" stroke-width="1.3"/>
+  <!-- Right oblique cut ellipse (from (158,148) to (278,58)) -->
+  <ellipse cx="218" cy="103" rx="75" ry="18" transform="rotate(-36.87 218 103)" fill="url(#sausageCut)" stroke="#111827" stroke-width="1.3"/>
+  <!-- Reference vertical cylinder edges (dashed) -->
+  <line x1="158" y1="58" x2="158" y2="148" stroke="#111827" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <path d="M 38 148 A 14 45 0 0 1 38 58" fill="none" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="38" y1="58" x2="158" y2="58" stroke="#6b7280" stroke-width="1" stroke-dasharray="3 3"/>
+  <!-- Extension lines for 10 cm (top) -->
+  <line x1="158" y1="16" x2="158" y2="56" stroke="#111827" stroke-width="0.9"/>
+  <line x1="278" y1="16" x2="278" y2="56" stroke="#111827" stroke-width="0.9"/>
+  <line x1="160" y1="26" x2="276" y2="26" stroke="#111827" stroke-width="1" marker-start="url(#arrd)" marker-end="url(#arrd)"/>
+  <rect x="196" y="16" width="44" height="18" fill="#ffffff"/>
+  <text x="218" y="30" font-family="DejaVu Serif, Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">10 cm</text>
+  <!-- Extension lines for 20 cm (bottom) -->
+  <line x1="38" y1="150" x2="38" y2="190" stroke="#111827" stroke-width="0.9"/>
+  <line x1="278" y1="60" x2="278" y2="190" stroke="#111827" stroke-width="0.9"/>
+  <line x1="40" y1="178" x2="276" y2="178" stroke="#111827" stroke-width="1" marker-start="url(#arrd)" marker-end="url(#arrd)"/>
+  <rect x="136" y="168" width="44" height="18" fill="#ffffff"/>
+  <text x="158" y="182" font-family="DejaVu Serif, Georgia, serif" font-size="13" text-anchor="middle" fill="#111827">20 cm</text>
+  <!-- Extension lines for 5 cm (radius from bottom to center axis) -->
+  <line x1="160" y1="148" x2="318" y2="148" stroke="#111827" stroke-width="0.9"/>
+  <line x1="220" y1="103" x2="318" y2="103" stroke="#111827" stroke-width="0.9"/>
+  <line x1="305" y1="105" x2="305" y2="146" stroke="#111827" stroke-width="1" marker-start="url(#arrd)" marker-end="url(#arrd)"/>
+  <text x="313" y="130" font-family="DejaVu Serif, Georgia, serif" font-size="13" fill="#111827">5 cm</text>
+</svg>
