@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" width="460" height="360">
+  <rect width="460" height="360" fill="#ffffff"/>
+  <!-- Coordinates:
+       D = (68, 308), C = (300, 308), B = (412, 232), A = (180, 232)
+       D' = (68, 224), C' = (300, 168), B' = (412, 34), A' = (180, 90)
+       Check parallelogram A'B'C'D': A'+C' = (480, 258), B'+D' = (480, 258). Exact!
+  -->
+  <!-- Base ABCD hidden edges -->
+  <line x1="68" y1="308" x2="180" y2="232" stroke="#111827" stroke-width="2" stroke-dasharray="6,5"/>
+  <line x1="180" y1="232" x2="412" y2="232" stroke="#111827" stroke-width="2" stroke-dasharray="6,5"/>
+  <!-- Base diagonals -->
+  <line x1="68" y1="308" x2="412" y2="232" stroke="#475569" stroke-width="1.3" stroke-dasharray="5,5"/>
+  <line x1="180" y1="232" x2="300" y2="308" stroke="#475569" stroke-width="1.3" stroke-dasharray="5,5"/>
+  <!-- Base visible edges -->
+  <line x1="68" y1="308" x2="300" y2="308" stroke="#111827" stroke-width="2.2"/>
+  <line x1="300" y1="308" x2="412" y2="232" stroke="#111827" stroke-width="2.2"/>
+
+  <!-- Vertical pillars -->
+  <line x1="68" y1="308" x2="68" y2="224" stroke="#111827" stroke-width="2.2"/>
+  <line x1="300" y1="308" x2="300" y2="168" stroke="#111827" stroke-width="2.2"/>
+  <line x1="412" y1="232" x2="412" y2="34" stroke="#111827" stroke-width="2.2"/>
+  <line x1="180" y1="232" x2="180" y2="90" stroke="#111827" stroke-width="2" stroke-dasharray="6,5"/>
+
+  <!-- Right-angle markers at base -->
+  <polyline points="180,220 192,220 192,232" fill="none" stroke="#334155" stroke-width="1.3"/>
+  <polyline points="288,308 288,296 300,296" fill="none" stroke="#334155" stroke-width="1.3"/>
+
+  <!-- Top rhombus A'B'C'D' fill & edges -->
+  <polygon points="180,90 412,34 300,168 68,224" fill="#f1f5f9" fill-opacity="0.35" stroke="#111827" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Top diagonals -->
+  <line x1="180" y1="90" x2="300" y2="168" stroke="#475569" stroke-width="1.3"/>
+  <line x1="68" y1="224" x2="412" y2="34" stroke="#475569" stroke-width="1.3"/>
+
+  <!-- Vertical line connecting centers O and O' -->
+  <line x1="240" y1="270" x2="240" y2="129" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,4"/>
+
+  <!-- Points -->
+  <circle cx="240" cy="270" r="2.6" fill="#111827"/>
+  <circle cx="240" cy="129" r="2.6" fill="#111827"/>
+
+  <!-- Labels -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#111827">
+    <text x="44" y="324">D</text>
+    <text x="294" y="336">C</text>
+    <text x="420" y="239">B</text>
+    <text x="159" y="253">A</text>
+    <text x="36" y="229">D′</text>
+    <text x="307" y="176">C′</text>
+    <text x="418" y="33">B′</text>
+    <text x="153" y="88">A′</text>
+  </g>
+</svg>

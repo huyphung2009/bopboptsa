@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320">
+  <rect width="360" height="320" fill="#ffffff"/>
+  <!-- Origin at (86, 206), scale: 1 unit x = 44 px, vertex at x=2 -> px=174, y=-1 -> py=250 -->
+  <!-- y = 0.7*(x-2)^2 - 1 (in units), wait let's match roots clearly between 0 and 4:
+       Let roots be x1 = 1.2 (px=139), x2 = 2.8 (px=209)? Better wider:
+       Let 1 unit = 60px, Origin = (78, 208), x=2 -> px=198.
+       x1 = 0.9 -> px=132, x2 = 3.1 -> px=264. Vertex at (2, -0.8) -> (198, 256).
+       Parabola y = a*(x-2)^2 - 0.8. At x=0.9: a*(1.21) = 0.8 -> a = 0.6612.
+       At x=0.2 (px=90): y = 0.6612*(3.24) - 0.8 = 1.34 -> py = 208 - 80.5 = 127.5.
+       At x=-0.1: wait let's start curve at x=0.4 (px=102): y = 0.6612*2.56 - 0.8 = 0.89 -> py = 154.
+       Let's use steeper parabola: vertex (198, 260), passing through (144, 208) and (252, 208).
+       dx = 54, dy = 52 -> y(dx) = 260 - 52*(dx/54)^2.
+       At dx = +-105 (px = 93 and 303): y = 260 - 52*(105/54)^2 = 260 - 196.6 = 63.4!
+       Quadratic Bezier control point for symmetric parabola from dx=-105 to +105:
+       y_ctrl = y_vertex + (y_vertex - y_end) = 260 + (260 - 63.4) = 456.6.
+       Check at t=0.5: 0.25*63.4 + 0.5*456.6 + 0.25*63.4 = 260.0! Exact!
+  -->
+  <!-- Axes -->
+  <line x1="20" y1="208" x2="338" y2="208" stroke="#111827" stroke-width="2.2"/>
+  <polygon points="344,208 329,201 333,208 329,215" fill="#111827"/>
+  <line x1="78" y1="296" x2="78" y2="28" stroke="#111827" stroke-width="2.2"/>
+  <polygon points="78,20 71,35 78,31 85,35" fill="#111827"/>
+
+  <!-- Axis of symmetry dashed line -->
+  <line x1="198" y1="208" x2="198" y2="260" stroke="#334155" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <!-- Tick at x=2 -->
+  <line x1="198" y1="202" x2="198" y2="214" stroke="#111827" stroke-width="2"/>
+
+  <!-- Parabola curve -->
+  <path d="M 93,63.4 Q 198,456.6 303,63.4" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- Intercept dots -->
+  <circle cx="144" cy="208" r="2.8" fill="#111827"/>
+  <circle cx="252" cy="208" r="2.8" fill="#111827"/>
+
+  <!-- Labels -->
+  <text x="56" y="232" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#111827">0</text>
+  <text x="191" y="196" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#111827">2</text>
+  <text x="128" y="232" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#111827">x<tspan dy="4" font-size="13" font-style="normal">1</tspan></text>
+  <text x="252" y="232" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#111827">x<tspan dy="4" font-size="13" font-style="normal">2</tspan></text>
+  <text x="334" y="230" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#111827">x</text>
+  <text x="56" y="34" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#111827">y</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 165" width="640" height="165" font-family="'Times New Roman', Times, serif">
+  <rect width="640" height="165" fill="#ffffff"/>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#0f172a"/>
+    </marker>
+  </defs>
+  <!-- Outer border -->
+  <rect x="10" y="10" width="620" height="145" fill="none" stroke="#0f172a" stroke-width="1.3"/>
+  <!-- Row separator between x and f -->
+  <line x1="10" y1="48" x2="630" y2="48" stroke="#0f172a" stroke-width="1.3"/>
+  <!-- Column separator after label -->
+  <line x1="58" y1="10" x2="58" y2="155" stroke="#0f172a" stroke-width="1.3"/>
+
+  <!-- Double vertical lines for discontinuities at 0, 1, 2, n-2, n-1 -->
+  <!-- x=0: 148, x=1: 230, x=2: 312, x=n-2: 458, x=n-1: 540 -->
+  <g stroke="#0f172a" stroke-width="1.2">
+    <line x1="146" y1="48" x2="146" y2="155"/>
+    <line x1="150" y1="48" x2="150" y2="155"/>
+
+    <line x1="228" y1="48" x2="228" y2="155"/>
+    <line x1="232" y1="48" x2="232" y2="155"/>
+
+    <line x1="310" y1="48" x2="310" y2="155"/>
+    <line x1="314" y1="48" x2="314" y2="155"/>
+
+    <line x1="456" y1="48" x2="456" y2="155"/>
+    <line x1="460" y1="48" x2="460" y2="155"/>
+
+    <line x1="538" y1="48" x2="538" y2="155"/>
+    <line x1="542" y1="48" x2="542" y2="155"/>
+  </g>
+
+  <!-- Labels column -->
+  <text x="34" y="34" text-anchor="middle" font-size="18" font-style="italic" fill="#0f172a">x</text>
+  <text x="34" y="108" text-anchor="middle" font-size="18" font-style="italic" fill="#0f172a">f</text>
+
+  <!-- x row values -->
+  <text x="88" y="35" text-anchor="middle" font-size="16" fill="#0f172a">−∞</text>
+  <text x="148" y="35" text-anchor="middle" font-size="16" fill="#0f172a">0</text>
+  <text x="230" y="35" text-anchor="middle" font-size="16" fill="#0f172a">1</text>
+  <text x="312" y="35" text-anchor="middle" font-size="16" fill="#0f172a">2</text>
+  <text x="385" y="35" text-anchor="middle" font-size="18" fill="#0f172a">…</text>
+  <text x="458" y="35" text-anchor="middle" font-size="16" font-style="italic" fill="#0f172a">n<tspan font-style="normal"> − 2</tspan></text>
+  <text x="540" y="35" text-anchor="middle" font-size="16" font-style="italic" fill="#0f172a">n<tspan font-style="normal"> − 1</tspan></text>
+  <text x="602" y="35" text-anchor="middle" font-size="16" fill="#0f172a">+∞</text>
+
+  <!-- f row values & decreasing arrows -->
+  <!-- Interval (-inf, 0): 0 -> -inf -->
+  <text x="88" y="72" text-anchor="middle" font-size="16" fill="#0f172a">0</text>
+  <text x="122" y="143" text-anchor="middle" font-size="15" fill="#0f172a">−∞</text>
+  <line x1="94" y1="78" x2="116" y2="124" stroke="#0f172a" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <!-- Interval (0, 1): +inf -> -inf -->
+  <text x="172" y="72" text-anchor="middle" font-size="15" fill="#0f172a">+∞</text>
+  <text x="206" y="143" text-anchor="middle" font-size="15" fill="#0f172a">−∞</text>
+  <line x1="178" y1="78" x2="200" y2="124" stroke="#0f172a" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <!-- Interval (1, 2): +inf -> -inf -->
+  <text x="254" y="72" text-anchor="middle" font-size="15" fill="#0f172a">+∞</text>
+  <text x="288" y="143" text-anchor="middle" font-size="15" fill="#0f172a">−∞</text>
+  <line x1="260" y1="78" x2="282" y2="124" stroke="#0f172a" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <!-- Ellipsis in middle -->
+  <text x="385" y="108" text-anchor="middle" font-size="20" fill="#0f172a">…</text>
+
+  <!-- Interval (n-2, n-1): +inf -> -inf -->
+  <text x="482" y="72" text-anchor="middle" font-size="15" fill="#0f172a">+∞</text>
+  <text x="516" y="143" text-anchor="middle" font-size="15" fill="#0f172a">−∞</text>
+  <line x1="488" y1="78" x2="510" y2="124" stroke="#0f172a" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <!-- Interval (n-1, +inf): +inf -> 0 -->
+  <text x="564" y="72" text-anchor="middle" font-size="15" fill="#0f172a">+∞</text>
+  <text x="602" y="143" text-anchor="middle" font-size="16" fill="#0f172a">0</text>
+  <line x1="570" y1="78" x2="594" y2="124" stroke="#0f172a" stroke-width="1.4" marker-end="url(#arr)"/>
+</svg>

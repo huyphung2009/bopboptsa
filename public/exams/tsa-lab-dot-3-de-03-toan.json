@@ -1,0 +1,606 @@
+{
+  "id": "tsa-lab-dot-3-de-03-toan",
+  "title": "Đề thi thử TSA đợt 3 — LAB: Đề số 03 (Tư duy Toán học)",
+  "description": "Đề luyện thi Đánh giá tư duy TSA (ĐHBK Hà Nội) — Khóa Luyện Đề Đợt 3, Đề số 03 của LAB. 40 câu hỏi Tư duy Toán học đa dạng định dạng, thời gian 60 phút. Kèm đầy đủ hình vẽ sắc nét và lời giải chi tiết.",
+  "track": "tsa",
+  "exam_type": "TSA",
+  "section": "Phần 1: Tư duy Toán học",
+  "duration_minutes": 60,
+  "anti_cheat": true,
+  "sections": [
+    {
+      "id": "sec-tsa-math",
+      "title": "Phần 1: Tư duy Toán học",
+      "duration_minutes": 60,
+      "max_score": 40
+    }
+  ],
+  "passages": [],
+  "questions": [
+    {
+      "id": "tsa-lab3-d3-q01",
+      "type": "multiple_choice_multi",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho $x, y, z$ là 3 số thực dương thỏa mãn $x, y, z$ theo thứ tự lập thành một cấp số nhân và $\\ln x, \\ln y, \\ln z$ theo thứ tự lập thành một cấp số cộng. Những khẳng định nào đúng trong các khẳng định sau?",
+      "options": [
+        { "id": "A", "text": "$y^2 = xz$" },
+        { "id": "B", "text": "Công sai của cấp số cộng là $\\ln\\left(\\dfrac{y}{x}\\right)$" },
+        { "id": "C", "text": "$x, y, z$ không thể là ba số nguyên liên tiếp" },
+        { "id": "D", "text": "Nếu công bội của cấp số nhân là $2$ thì công sai của cấp số cộng là $\\ln 2$" }
+      ],
+      "correctAnswers": ["A", "B", "C", "D"],
+      "points": 1,
+      "explanation": "- A đúng: Do $x, y, z$ lập thành cấp số nhân nên $y^2 = xz$.\n- B đúng: Công sai của cấp số cộng là $d = \\ln y - \\ln x = \\ln\\left(\\dfrac{y}{x}\\right)$.\n- C đúng: Giả sử $x = n - 1, y = n, z = n + 1$ là ba số nguyên liên tiếp thì $y^2 = xz \\Leftrightarrow n^2 = (n - 1)(n + 1) = n^2 - 1$, vô nghiệm.\n- D đúng: Nếu công bội $q = \\dfrac{y}{x} = 2$ thì công sai $d = \\ln\\left(\\dfrac{y}{x}\\right) = \\ln 2$."
+    },
+    {
+      "id": "tsa-lab3-d3-q02",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Phương trình $\\log_3(x^2 + 2x) = \\log_3(3x + 2)$ có bao nhiêu nghiệm?",
+      "options": [
+        { "id": "A", "text": "$1$" },
+        { "id": "B", "text": "$2$" },
+        { "id": "C", "text": "$3$" },
+        { "id": "D", "text": "$0$" }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Điều kiện xác định: $3x + 2 > 0 \\Leftrightarrow x > -\\dfrac{2}{3}$. Phương trình trở thành $x^2 + 2x = 3x + 2 \\Leftrightarrow x^2 - x - 2 = 0 \\Leftrightarrow x = -1$ (loại) hoặc $x = 2$ (thỏa mãn). Vậy phương trình có đúng $1$ nghiệm."
+    },
+    {
+      "id": "tsa-lab3-d3-q03",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho $(u_n)$ là một cấp số cộng có $u_1 + u_3 = 6$ và $u_4 = 8$. Khi đó, $u_{10}$ bằng:",
+      "options": [
+        { "id": "A", "text": "$20$" },
+        { "id": "B", "text": "$23$" },
+        { "id": "C", "text": "$26$" },
+        { "id": "D", "text": "$29$" }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Ta có hệ phương trình:\n$$\\begin{cases} u_1 + u_3 = 6 \\\\ u_4 = 8 \\end{cases} \\Leftrightarrow \\begin{cases} 2u_1 + 2d = 6 \\\\ u_1 + 3d = 8 \\end{cases} \\Leftrightarrow \\begin{cases} u_1 = \\dfrac{1}{2} \\\\ d = \\dfrac{5}{2} \\end{cases}$$\nSuy ra $u_{10} = u_1 + 9d = \\dfrac{1}{2} + \\dfrac{45}{2} = 23$."
+    },
+    {
+      "id": "tsa-lab3-d3-q04",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho mặt phẳng $(P): x - 3y + 2z - 5 = 0$. Biết vectơ $\\vec{n} = (-2, a, b)$ là một vectơ pháp tuyến của mặt phẳng $(P)$. Khi đó tổng $a - b$ bằng bao nhiêu?",
+      "correctAnswers": ["10"],
+      "placeholder": "Nhập số nguyên",
+      "points": 1,
+      "explanation": "Mặt phẳng $(P)$ có một vectơ pháp tuyến là $\\vec{n}_1 = (1, -3, 2)$. Vì $\\vec{n} = (-2, a, b)$ cùng phương với $\\vec{n}_1$ nên $\\vec{n} = -2\\vec{n}_1 = (-2, 6, -4)$, suy ra $a = 6$ và $b = -4$. Vậy $a - b = 6 - (-4) = 10$."
+    },
+    {
+      "id": "tsa-lab3-d3-q05",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Ba người bạn An, Bình, Cường cùng chơi một trò chơi. Có 6 tấm thẻ giống hệt nhau được đánh số từ 1 đến 6. Mỗi người chọn ngẫu nhiên một tấm thẻ. Họ sẽ thắng nếu tổng số điểm trên ba tấm thẻ lớn hơn 15. Tính xác suất để ba bạn thắng cuộc.",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{5}{108}$" },
+        { "id": "B", "text": "$\\dfrac{1}{54}$" },
+        { "id": "C", "text": "$\\dfrac{1}{216}$" },
+        { "id": "D", "text": "$\\dfrac{7}{216}$" }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Không gian mẫu $n(\\Omega) = 6^3 = 216$. Gọi $S = a + b + c$ là tổng điểm trên 3 tấm thẻ ($1 \\le a, b, c \\le 6$). Điều kiện $S > 15 \\Leftrightarrow S \\in \\{16, 17, 18\\}$:\n- $S = 16$: các bộ $(4, 6, 6)$ có $\\dfrac{3!}{2!} = 3$ cách; $(5, 5, 6)$ có $\\dfrac{3!}{2!} = 3$ cách.\n- $S = 17$: bộ $(5, 6, 6)$ có $\\dfrac{3!}{2!} = 3$ cách.\n- $S = 18$: bộ $(6, 6, 6)$ có $1$ cách.\nSuy ra $n(A) = 3 + 3 + 3 + 1 = 10$. Vậy $P(A) = \\dfrac{10}{216} = \\dfrac{5}{108}$."
+    },
+    {
+      "id": "tsa-lab3-d3-q06",
+      "type": "multiple_choice_multi",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một thuật toán máy tính hoạt động theo chu kỳ. Ở chu kỳ đầu tiên, nó thực hiện $10^{200}$ phép tính. Mỗi chu kỳ tiếp theo, do tối ưu hóa, số phép tính nó cần thực hiện chỉ bằng $80\\%$ so với chu kỳ ngay trước đó.\n\nThuật toán sẽ dừng lại khi số phép tính trong một chu kỳ ít hơn $10^{199}$. Các khẳng định nào đúng trong các khẳng định sau?",
+      "options": [
+        { "id": "A", "text": "Tổng số phép tính mà thuật toán thực hiện lập thành một cấp số nhân lùi vô hạn." },
+        { "id": "B", "text": "Thuật toán sẽ dừng lại sau 11 chu kỳ." },
+        { "id": "C", "text": "Tổng số phép tính mà thuật toán thực hiện (cho đến khi dừng) xấp xỉ $4.5 \\times 10^{199}$ phép tính." },
+        { "id": "D", "text": "Số phép tính ở chu kỳ thứ 5 lớn hơn $32 \\times 10^{198}$." }
+      ],
+      "correctAnswers": ["B", "D"],
+      "points": 1,
+      "explanation": "Số phép tính ở chu kỳ thứ $n$ là $u_n = 10^{200} \\cdot (0.8)^{n-1}$.\n- A sai: Thuật toán dừng lại sau hữu hạn chu kỳ nên tổng số phép tính không phải cấp số nhân lùi vô hạn.\n- B đúng theo đáp án đề gốc: Điều kiện dừng $u_n < 10^{199} \\Leftrightarrow 0.8^{n-1} < 0.1 \\Leftrightarrow n - 1 > \\log_{0.8}(0.1) \\approx 10.32 \\Rightarrow n - 1 \\ge 11 \\Rightarrow n \\ge 12$, tức sau 11 chu kỳ đã hoàn thành (bước sang chu kỳ thứ 12) thì thuật toán dừng.\n- C sai: Riêng chu kỳ đầu đã là $10^{200} = 10 \\times 10^{199} > 4.5 \\times 10^{199}$.\n- D đúng: $u_5 = 10^{200} \\cdot 0.8^4 = 40.96 \\times 10^{198} > 32 \\times 10^{198}$."
+    },
+    {
+      "id": "tsa-lab3-d3-q07",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Điền số nguyên thích hợp vào chỗ trống. Cho hai hàm số $y = f(x)$ và $y = g(x)$. Biết $\\lim_{x \\to 1} f(x) = -3$ và $\\lim_{x \\to 1} [-f(x)g(x)] = 12$.\n\nKhi đó $\\lim_{x \\to 2} g(x - 1)$ bằng bao nhiêu?",
+      "correctAnswers": ["4"],
+      "placeholder": "Nhập số nguyên",
+      "points": 1,
+      "explanation": "Ta có $\\lim_{x \\to 1} [-f(x)g(x)] = -\\lim_{x \\to 1} f(x) \\cdot \\lim_{x \\to 1} g(x) = 3\\lim_{x \\to 1} g(x) = 12 \\Rightarrow \\lim_{x \\to 1} g(x) = 4$.\nĐặt $t = x - 1$, khi $x \\to 2$ thì $t \\to 1$, nên $\\lim_{x \\to 2} g(x - 1) = \\lim_{t \\to 1} g(t) = 4$."
+    },
+    {
+      "id": "tsa-lab3-d3-q08",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo ô thích hợp thả vào vị trí tương ứng để hoàn thành các câu sau: Cho khai triển $P(x) = (x - 1)^{100} = a_0 + a_1 x + a_2 x^2 + \\dots + a_{100} x^{100}$.\n\nGiá trị của $a_0 + a_1 + a_2 + \\dots + a_{100}$ bằng [[b1]].\n\nGiá trị của $a_0 - a_1 + a_2 - \\dots - a_{99} + a_{100}$ bằng [[b2]].",
+      "wordBank": ["2", "1", "-1", "0", "$2^{100}$", "$-2^{100}$"],
+      "blanks": [
+        { "id": "b1", "correctWord": "0" },
+        { "id": "b2", "correctWord": "$2^{100}$" }
+      ],
+      "points": 1,
+      "explanation": "- Thay $x = 1$: $a_0 + a_1 + a_2 + \\dots + a_{100} = P(1) = (1 - 1)^{100} = 0$.\n- Thay $x = -1$: $a_0 - a_1 + a_2 - \\dots - a_{99} + a_{100} = P(-1) = (-1 - 1)^{100} = (-2)^{100} = 2^{100}$."
+    },
+    {
+      "id": "tsa-lab3-d3-q09",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một thùng chứa ngũ cốc được xây dựng theo hình nón cụt (xem hình). Thùng cao $10$ feet với $11$ vòng kim loại được đặt đều xung quanh nó, từ miệng hở có đường kính $4$ foot ở đáy đến miệng hở có đường kính $24$ foot ở đỉnh.\n\nTổng chiều dài kim loại cần thiết để làm các vòng này là ____ $\\pi$ (foot). (Chỉ điền số đứng trước $\\pi$)",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-03-toan/q09.png"
+      ],
+      "correctAnswers": ["154"],
+      "placeholder": "Nhập hệ số trước π",
+      "points": 1,
+      "explanation": "Do $11$ vòng kim loại được đặt đều nên chu vi các vòng lập thành cấp số cộng với $u_1 = 2\\pi \\cdot 2 = 4\\pi$ và $u_{11} = 2\\pi \\cdot 12 = 24\\pi$. Tổng chiều dài $11$ vòng là:\n$$S_{11} = \\dfrac{11}{2}(u_1 + u_{11}) = \\dfrac{11}{2}(4\\pi + 24\\pi) = 154\\pi\\text{ (foot)}.$$"
+    },
+    {
+      "id": "tsa-lab3-d3-q10",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho hai điểm phân biệt $A(2; 2; 1)$, $B(-1; 2; -2)$. Lấy $M$ là điểm thuộc đường thẳng $AB$, đồng thời $M$ cách đều hai đường thẳng $OA$ và $OB$. Các phát biểu sau là đúng hay sai?",
+      "statements": [
+        { "id": "s1", "text": "Có hai điểm phân biệt $M$ thỏa mãn yêu cầu bài toán.", "correct": false },
+        { "id": "s2", "text": "Độ dài đoạn thẳng $OM$ bằng $\\dfrac{3\\sqrt{2}}{2}$.", "correct": true },
+        { "id": "s3", "text": "$M$ là tâm đường tròn ngoại tiếp của tam giác $OAB$.", "correct": true }
+      ],
+      "points": 1,
+      "explanation": "Ta có $\\overrightarrow{OA} = (2; 2; 1)$, $\\overrightarrow{OB} = (-1; 2; -2)$ nên $OA = OB = 3$ và $\\overrightarrow{OA} \\cdot \\overrightarrow{OB} = -2 + 4 - 2 = 0$. Do đó $\\triangle OAB$ vuông cân tại $O$, với $AB = 3\\sqrt{2}$.\nTập hợp các điểm trong $(OAB)$ cách đều $OA$ và $OB$ gồm đường phân giác trong và phân giác ngoài của $\\widehat{AOB}$. Vì $\\triangle OAB$ vuông cân tại $O$ nên đường phân giác ngoài song song với $AB$ (không cắt $AB$). Chỉ có đường phân giác trong cắt $AB$ tại trung điểm $M$ của $AB$.\nVậy chỉ có duy nhất $1$ điểm $M$ (s1 Sai), $OM = \\dfrac{AB}{2} = \\dfrac{3\\sqrt{2}}{2}$ (s2 Đúng), và trung điểm cạnh huyền $M$ là tâm đường tròn ngoại tiếp $\\triangle OAB$ (s3 Đúng)."
+    },
+    {
+      "id": "tsa-lab3-d3-q11",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Biết rằng $\\int (ax^2 + bx + c)e^{-x}\\,dx = (-x^2 - 2x - 1)e^{-x} + C$.\n\nGiá trị của $a + b + c$ bằng bao nhiêu?",
+      "correctAnswers": ["0"],
+      "placeholder": "Nhập số nguyên",
+      "points": 1,
+      "explanation": "Đạo hàm hai vế theo $x$:\n$$(ax^2 + bx + c)e^{-x} = (-2x - 2)e^{-x} - (-x^2 - 2x - 1)e^{-x} = (x^2 - 1)e^{-x}.$$\nĐồng nhất hệ số ta được $a = 1, b = 0, c = -1$. Vậy $a + b + c = 0$."
+    },
+    {
+      "id": "tsa-lab3-d3-q12",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho khối nón có bán kính đáy $R$ và chiều cao $R$. Một mặt phẳng đi qua đỉnh và cắt đáy theo một dây cung có độ dài bằng $2R$. Thiết diện tạo thành là tam giác gì?",
+      "options": [
+        { "id": "A", "text": "Tam giác vuông" },
+        { "id": "B", "text": "Tam giác đều" },
+        { "id": "C", "text": "Tam giác vuông cân" },
+        { "id": "D", "text": "Tam giác cân" }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Dây cung có độ dài $2R$ chính là đường kính $AB$ của đáy. Thiết diện là $\\triangle SAB$ có trung tuyến $SO = R = \\dfrac{AB}{2}$ và $SA = SB = R\\sqrt{2}$, nên $\\triangle SAB$ là tam giác vuông cân tại đỉnh $S$."
+    },
+    {
+      "id": "tsa-lab3-d3-q13",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình thang với đáy lớn $AB$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $SB$. Mỗi khẳng định sau là đúng hay sai?",
+      "statements": [
+        { "id": "s1", "text": "$MN$ song song với $CD$.", "correct": true },
+        { "id": "s2", "text": "Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là một đường thẳng đi qua $S$.", "correct": true }
+      ],
+      "points": 1,
+      "explanation": "- s1 đúng: $MN$ là đường trung bình của $\\triangle SAB$ nên $MN \\parallel AB$. Vì $ABCD$ là hình thang có $AB \\parallel CD$ nên $MN \\parallel CD$.\n- s2 đúng: Hai mặt phẳng $(SAD)$ và $(SBC)$ có điểm chung là $S$, và trong mặt phẳng đáy $AD$ cắt $BC$ tại một điểm $E$ (do $AB > CD$), nên giao tuyến là đường thẳng $SE$ đi qua $S$."
+    },
+    {
+      "id": "tsa-lab3-d3-q14",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Kéo thả các phương án thích hợp vào các ô trống. Một người bắt đầu một chương trình tiết kiệm. Sáng ngày đầu tiên người đó tiết kiệm $5\\,000$ đồng. Mỗi ngày sau đó, người đó tiết kiệm nhiều hơn ngày trước $1\\,000$ đồng. Trong ngày thứ 30, người đó tiết kiệm được [[b1]] nghìn đồng. Tổng lượng tiền anh tiết kiệm được khi không tiết kiệm hơn ngày trước $1\\,000$đ mà tiết kiệm theo cách gửi lãi kép theo ngày với lãi suất $2\\%$ một ngày là [[b2]] đồng (biết ngay buổi sáng hôm 15 anh đã rút tiền, lãi trả cuối ngày).",
+      "wordBank": ["35", "34", "6597", "6729", "79870", "74870"],
+      "blanks": [
+        { "id": "b1", "correctWord": "34" },
+        { "id": "b2", "correctWord": "79870" }
+      ],
+      "points": 1,
+      "explanation": "- Số tiền tiết kiệm ngày thứ $n$ (đơn vị: nghìn đồng) lập thành cấp số cộng với $u_1 = 5, d = 1$. Ngày thứ 30: $u_{30} = 5 + 29 \\cdot 1 = 34$ (nghìn đồng).\n- Nếu gửi đều $5\\,000$ đồng mỗi sáng trong $14$ ngày với lãi suất kép $2\\%$/ngày (lãi trả cuối ngày) và rút vào sáng ngày 15:\n$$S_{14} = 5000 \\cdot \\dfrac{(1 + 0.02)^{14} - 1}{0.02} \\approx 79869.69 \\approx 79870\\text{ (đồng)}.$$"
+    },
+    {
+      "id": "tsa-lab3-d3-q15",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho mặt cầu $(S)$ có tâm $I(1, 1, 1)$ và cắt mặt phẳng $(P): 2x + 2y + z - 10 = 0$ theo một đường tròn có bán kính bằng $4$.\n\nBán kính của mặt cầu $(S)$ là $\\dfrac{a}{b}$ (phân số tối giản, $a, b \\in \\mathbb{N}^*$). Khi đó $a + b$ bằng bao nhiêu?",
+      "correctAnswers": ["16"],
+      "placeholder": "Nhập số nguyên",
+      "points": 1,
+      "explanation": "Khoảng cách từ tâm $I(1, 1, 1)$ đến mặt phẳng $(P)$ là:\n$$h = d(I, (P)) = \\dfrac{|2(1) + 2(1) + 1 - 10|}{\\sqrt{2^2 + 2^2 + 1^2}} = \\dfrac{5}{3}.$$\nBán kính mặt cầu $(S)$ là $R = \\sqrt{h^2 + r^2} = \\sqrt{\\dfrac{25}{9} + 16} = \\sqrt{\\dfrac{169}{9}} = \\dfrac{13}{3}$. Vậy $a = 13, b = 3 \\Rightarrow a + b = 16$."
+    },
+    {
+      "id": "tsa-lab3-d3-q16",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Góc tạo bởi hai đường thẳng $d_1$ và $d_2$ cho ở trên là $30^\\circ$. Đầu tiên, từ một điểm trên đường thẳng $d_1$, kẻ đường vuông góc xuống đường thẳng $d_2$. Sau đó, từ điểm đó kẻ đường vuông góc lên đường thẳng $d_1$ và từ chân đường vuông góc lại kẻ đường vuông góc xuống đường thẳng $d_2$, quá trình này được tiếp tục vô hạn.\n\nBiết $A_1B_1 = 12\\text{ cm}$. Tổng độ dài của tất cả các đoạn thẳng $A_nB_n$ tạo bởi các điểm thuộc đường $d_1$ vuông góc kẻ xuống đường thẳng $d_2$ theo cách này là bao nhiêu cm?",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-03-toan/q16.svg"
+      ],
+      "correctAnswers": ["48"],
+      "placeholder": "Nhập số nguyên (cm)",
+      "points": 1,
+      "explanation": "Trong tam giác vuông $A_1B_1A_2$ có $\\widehat{A_1} = 60^\\circ$, ta có $A_2B_1 = A_1B_1\\sin 60^\\circ$. Tiếp tục trong tam giác vuông $B_1A_2B_2$ có $\\widehat{B_1} = 30^\\circ$ (nên $\\widehat{A_2} = 60^\\circ$), suy ra:\n$$A_2B_2 = A_2B_1\\sin 60^\\circ = A_1B_1\\sin^2 60^\\circ = \\dfrac{3}{4}A_1B_1.$$\nCác đoạn $A_nB_n$ tạo thành cấp số nhân lùi vô hạn với $u_1 = 12$ và $q = \\dfrac{3}{4}$. Tổng độ dài là:\n$$S = \\dfrac{u_1}{1 - q} = \\dfrac{12}{1 - \\dfrac{3}{4}} = 48\\text{ (cm)}.$$"
+    },
+    {
+      "id": "tsa-lab3-d3-q17",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một trung tâm mua sắm có hai cổng. Trước cổng thứ nhất có 2 bãi đỗ xe tên là Xanh Lam và Đỏ. Trước cổng thứ hai có 3 bãi đỗ xe tên là Vàng, Cam và Xanh Lục. Tuấn đến trung tâm mua sắm này, đi đến một trong hai cổng một cách ngẫu nhiên, đỗ xe vào một bãi đỗ ngẫu nhiên trước cổng đó rồi đi vào. Khi ra về, Tuấn quên mất mình đã đỗ xe ở bãi nào và đã vào bằng cổng nào. Anh ấy đi ra bằng một cổng ngẫu nhiên và tìm xe của mình ở một bãi đỗ ngẫu nhiên trước cổng đó. Hỏi, xác suất để bãi đỗ xe mà Tuấn tìm kiếm chính là bãi mà anh ấy đã đỗ là bao nhiêu?",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{1}{5}$" },
+        { "id": "B", "text": "$\\dfrac{5}{24}$" },
+        { "id": "C", "text": "$\\dfrac{6}{25}$" },
+        { "id": "D", "text": "$\\dfrac{7}{36}$" }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "- Xác suất chọn một bãi cụ thể ở cổng 1 là $P_1 = \\dfrac{1}{2} \\cdot \\dfrac{1}{2} = \\dfrac{1}{4}$.\n- Xác suất chọn một bãi cụ thể ở cổng 2 là $P_2 = \\dfrac{1}{2} \\cdot \\dfrac{1}{3} = \\dfrac{1}{6}$.\nXác suất lúc đi vào và lúc đi ra trùng đúng một bãi đỗ xe là:\n$$P = 2 \\cdot \\left(\\dfrac{1}{4}\\right)^2 + 3 \\cdot \\left(\\dfrac{1}{6}\\right)^2 = \\dfrac{2}{16} + \\dfrac{3}{36} = \\dfrac{1}{8} + \\dfrac{1}{12} = \\dfrac{5}{24}.$$"
+    },
+    {
+      "id": "tsa-lab3-d3-q18",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Có bao nhiêu số nguyên dương $n$ để $n^2 + n + 1$ là một số chính phương?",
+      "options": [
+        { "id": "A", "text": "$0$" },
+        { "id": "B", "text": "$1$" },
+        { "id": "C", "text": "$2$" },
+        { "id": "D", "text": "Vô số" }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Với mọi số nguyên dương $n \\ge 1$, ta có $n^2 < n^2 + n + 1 < n^2 + 2n + 1 = (n + 1)^2$. Vì $n^2 + n + 1$ nằm kẹp giữa hai số chính phương liên tiếp nên không thể là số chính phương. Vậy có $0$ giá trị $n$."
+    },
+    {
+      "id": "tsa-lab3-d3-q19",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Tuấn đã chọn bộ phim $A$ gồm ba phần và bộ phim $B$ cũng gồm ba phần để xem mỗi phim vào một buổi tối khác nhau trong 7 buổi tối đã định. Với mỗi bộ, Tuấn sẽ không xem phần thứ hai trước khi xem phần thứ nhất, và không xem phần thứ ba trước khi xem phần thứ hai. Hỏi, Tuấn có thể quyết định thứ tự xem sáu bộ phim này theo bao nhiêu cách khác nhau?",
+      "options": [
+        { "id": "A", "text": "$140$" },
+        { "id": "B", "text": "$20$" },
+        { "id": "C", "text": "$720$" },
+        { "id": "D", "text": "$120$" }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Chọn 3 buổi trong 7 buổi để xem bộ phim $A$ (thứ tự 3 phần đã cố định nên chỉ có 1 cách xếp): $C_7^3$ cách. Chọn 3 buổi trong 4 buổi còn lại để xem bộ phim $B$ (thứ tự 3 phần cũng cố định): $C_4^3$ cách. Vậy tổng số cách là $C_7^3 \\cdot C_4^3 = 35 \\cdot 4 = 140$."
+    },
+    {
+      "id": "tsa-lab3-d3-q20",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau. Hàm số đã cho có giá trị lớn nhất tại $x = ?$",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-03-toan/q20.png"
+      ],
+      "options": [
+        { "id": "A", "text": "$1$" },
+        { "id": "B", "text": "$2$" },
+        { "id": "C", "text": "$-\\infty$" },
+        { "id": "D", "text": "$-2$" }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Từ bảng biến thiên, $\\max_{\\mathbb{R}\\setminus\\{0\\}} f(x) = f(1) = 2$. (Tại $x \\to -\\infty$, $f(x)$ chỉ tiến tới $2$ chứ không đạt giá trị tại một điểm hữu hạn.) Do đó hàm số đạt giá trị lớn nhất tại $x = 1$."
+    },
+    {
+      "id": "tsa-lab3-d3-q21",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một tách cà phê nóng ban đầu có nhiệt độ $90^\\circ\\text{C}$ được đặt trong một căn phòng có nhiệt độ $20^\\circ\\text{C}$. Theo định luật Newton về sự nguội đi, nhiệt độ của tách cà phê tại thời điểm $t$ (giây) là $T(t) = 20 + 70e^{-kt}$. Những khẳng định dưới đây là đúng hay sai?",
+      "statements": [
+        { "id": "s1", "text": "Sau một thời gian rất dài, nhiệt độ của tách cà phê sẽ tiến tới $20^\\circ\\text{C}$.", "correct": true },
+        { "id": "s2", "text": "Nếu sau 5 phút, nhiệt độ là $60^\\circ\\text{C}$, thì hằng số $k = \\dfrac{1}{5}\\ln\\left(\\dfrac{7}{4}\\right)$.", "correct": false }
+      ],
+      "points": 1,
+      "explanation": "- s1 đúng: Với $k > 0$, $\\lim_{t \\to +\\infty} T(t) = \\lim_{t \\to +\\infty} (20 + 70e^{-kt}) = 20^\\circ\\text{C}$.\n- s2 sai: Vì đơn vị của $t$ là giây nên $5$ phút $= 300$ giây. Ta có $T(300) = 60 \\Leftrightarrow 20 + 70e^{-300k} = 60 \\Leftrightarrow e^{-300k} = \\dfrac{4}{7} \\Leftrightarrow k = \\dfrac{1}{300}\\ln\\left(\\dfrac{7}{4}\\right)$."
+    },
+    {
+      "id": "tsa-lab3-d3-q22",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho phương trình $4^{|x|} - (m + 1)2^{|x|} + m = 0$.",
+      "statements": [
+        { "id": "s1", "text": "Khi $m = 3$, phương trình có 2 nghiệm phân biệt.", "correct": false },
+        { "id": "s2", "text": "Phương trình có 4 nghiệm phân biệt khi và chỉ khi $m > 1$.", "correct": false },
+        { "id": "s3", "text": "Với mọi $m > 3$, phương trình luôn có nghiệm.", "correct": true }
+      ],
+      "points": 1,
+      "explanation": "Phân tích thành nhân tử: $(2^{|x|} - 1)(2^{|x|} - m) = 0 \\Leftrightarrow \\left[\\begin{array}{l} 2^{|x|} = 1 \\Leftrightarrow x = 0 \\\\ 2^{|x|} = m \\end{array}\\right.$.\n- s1 sai: Khi $m = 3$, $2^{|x|} = 3 \\Leftrightarrow x = \\pm \\log_2 3$. Kết hợp $x = 0$, phương trình có $3$ nghiệm phân biệt.\n- s2 sai: Với $m > 1$, phương trình chỉ có tối đa $3$ nghiệm phân biệt ($0$ và $\\pm \\log_2 m$), không thể có $4$ nghiệm.\n- s3 đúng: Thực tế với mọi $m \\in \\mathbb{R}$, phương trình luôn có ít nhất nghiệm $x = 0$ (với $m > 3$ có $3$ nghiệm phân biệt)."
+    },
+    {
+      "id": "tsa-lab3-d3-q23",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Hai người hẹn gặp nhau tại một địa điểm trong khoảng thời gian từ 12:00 đến 13:00. Thời điểm đến của mỗi người là ngẫu nhiên trong khoảng thời gian trên. Người đến trước sẽ đợi người kia 15 phút rồi rời đi. Xác suất để hai người gặp được nhau là:",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{1}{4}$" },
+        { "id": "B", "text": "$\\dfrac{3}{16}$" },
+        { "id": "C", "text": "$\\dfrac{7}{16}$" },
+        { "id": "D", "text": "$\\dfrac{1}{2}$" }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Gọi $x, y \\in [0, 60]$ (phút) là thời điểm đến sau 12:00 của hai người. Không gian mẫu có diện tích $S(\\Omega) = 60^2 = 3600$.\nHai người gặp nhau khi $|x - y| \\le 15 \\Leftrightarrow x - 15 \\le y \\le x + 15$. Diện tích phần không gặp nhau là hai tam giác vuông cân cạnh $45$, nên:\n$$S(A) = 60^2 - 2 \\cdot \\dfrac{1}{2} \\cdot 45 \\cdot 45 = 1575 \\Rightarrow P = \\dfrac{1575}{3600} = \\dfrac{7}{16}.$$"
+    },
+    {
+      "id": "tsa-lab3-d3-q24",
+      "type": "multiple_choice_multi",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $y = f(x)$ liên tục và có đạo hàm tại $x = x_0$. Những khẳng định nào sau đây là tương đương với $f'(x_0)$?",
+      "options": [
+        { "id": "A", "text": "$\\lim_{h \\to 0} \\dfrac{f(x_0 + h) - f(x_0)}{h}$" },
+        { "id": "B", "text": "$\\lim_{x \\to x_0} \\dfrac{f(x) - f(x_0)}{x - x_0}$" },
+        { "id": "C", "text": "Hệ số góc của tiếp tuyến tại điểm có tung độ $x_0$." },
+        { "id": "D", "text": "Tốc độ thay đổi tức thời của giá trị hàm số tại $x_0$." }
+      ],
+      "correctAnswers": ["A", "B", "D"],
+      "points": 1,
+      "explanation": "- A, B đúng theo định nghĩa đạo hàm tại $x_0$.\n- C sai vì $f'(x_0)$ là hệ số góc của tiếp tuyến tại điểm có *hoành độ* $x_0$, không phải tung độ $x_0$.\n- D đúng theo ý nghĩa vật lý/tốc độ thay đổi của đạo hàm."
+    },
+    {
+      "id": "tsa-lab3-d3-q25",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong ngôn ngữ lập trình Python, ký hiệu `**` đại diện cho phép toán lũy thừa. Vòng `for` có đoạn code như sau:\n\n- `for i in range(n):` ý nghĩa là chạy biến `i` trong tập hợp $S = \\{0; 1; 2; 3; 4; \\dots; n - 1\\}$.\n- `s = s + k` ý nghĩa là giá trị `s` sau đó bằng giá trị `s` hiện tại cộng giá trị của số `k` ($S_{n+1} = S_n + k$).\n\nCó đoạn mã sau:\n```\ns = 0\nfor i in range(10): s = s + (i + 1) ** i\n```\nGiá trị của biểu thức $s / 10^6$ trả về sau cùng là bao nhiêu? (Làm tròn đến hàng đơn vị)",
+      "correctAnswers": ["1045"],
+      "placeholder": "Nhập số nguyên",
+      "points": 1,
+      "explanation": "Tổng cần tính là:\n$$s = 1^0 + 2^1 + 3^2 + 4^3 + 5^4 + 6^5 + 7^6 + 8^7 + 9^8 + 10^9 = 1\\,045\\,269\\,999.$$\nSuy ra $\\dfrac{s}{10^6} = 1045.269999 \\approx 1045$."
+    },
+    {
+      "id": "tsa-lab3-d3-q26",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một nhà đầu tư tham gia thị trường chứng khoán. Xác suất để một ngày thị trường tăng điểm là $0.5$, giảm điểm là $0.4$ và không đổi là $0.1$.\n\nCác ngày là độc lập với nhau. Xác suất để trong hai ngày liên tiếp, thị trường có một ngày tăng và một ngày giảm là:",
+      "options": [
+        { "id": "A", "text": "$0.2$" },
+        { "id": "B", "text": "$0.4$" },
+        { "id": "C", "text": "$0.9$" },
+        { "id": "D", "text": "$0.1$" }
+      ],
+      "correctOption": "B",
+      "points": 1,
+      "explanation": "Có hai trường hợp xảy ra (ngày 1 tăng, ngày 2 giảm) hoặc (ngày 1 giảm, ngày 2 tăng). Do các ngày độc lập:\n$$P = 0.5 \\cdot 0.4 + 0.4 \\cdot 0.5 = 0.4.$$"
+    },
+    {
+      "id": "tsa-lab3-d3-q27",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau. Đồ thị hàm số đã cho có số tiệm cận ngang là?",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-03-toan/q27.svg"
+      ],
+      "options": [
+        { "id": "A", "text": "$0$" },
+        { "id": "B", "text": "Vô số" },
+        { "id": "C", "text": "$n$" },
+        { "id": "D", "text": "$1$" }
+      ],
+      "correctOption": "D",
+      "points": 1,
+      "explanation": "Từ bảng biến thiên, ta có $\\lim_{x \\to -\\infty} f(x) = 0$ và $\\lim_{x \\to +\\infty} f(x) = 0$. Do đó đồ thị hàm số có đúng $1$ đường tiệm cận ngang là $y = 0$."
+    },
+    {
+      "id": "tsa-lab3-d3-q28",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho $m, n$ là các số thực khác không. Đồ thị hàm số $f(x) = \\dfrac{x}{n}\\sin\\left(\\dfrac{m}{x}\\right)$ có một tiệm cận ngang là đường thẳng $y = 2$. Hỏi mối quan hệ giữa $m$ và $n$ là gì?",
+      "options": [
+        { "id": "A", "text": "$m = n$" },
+        { "id": "B", "text": "$m = n + 2$" },
+        { "id": "C", "text": "$m = 2n$" },
+        { "id": "D", "text": "$m = 3n$" }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Đặt $t = \\dfrac{m}{x} \\Rightarrow x = \\dfrac{m}{t}$. Khi $x \\to \\infty$ thì $t \\to 0$. Ta có:\n$$\\lim_{x \\to \\infty} \\dfrac{x}{n}\\sin\\left(\\dfrac{m}{x}\\right) = \\dfrac{m}{n} \\lim_{t \\to 0} \\dfrac{\\sin t}{t} = \\dfrac{m}{n} \\cdot 1 = \\dfrac{m}{n}.$$\nĐể $y = 2$ là tiệm cận ngang thì $\\dfrac{m}{n} = 2 \\Leftrightarrow m = 2n$."
+    },
+    {
+      "id": "tsa-lab3-d3-q29",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho phương trình $\\sin(2x) - 2m\\sin(x)\\cos(x) + 3\\cos(2x) = m$.\n\nKhi $m = 1$, phương trình có dạng $A\\sin(2x) + B\\cos(2x) = 1$ với $A + B =$ [[b1]].\n\nĐể phương trình có nghiệm, giá trị của $m$ phải thỏa mãn $m \\le \\sqrt{k}$. Giá trị của $k$ là [[b2]].",
+      "wordBank": ["1", "2", "3", "4", "5", "25"],
+      "blanks": [
+        { "id": "b1", "correctWord": "3" },
+        { "id": "b2", "correctWord": "25" }
+      ],
+      "points": 1,
+      "explanation": "Phương trình viết lại thành $(1 - m)\\sin(2x) + 3\\cos(2x) = m$.\n- Khi $m = 1$: $0\\cdot\\sin(2x) + 3\\cos(2x) = 1 \\Rightarrow A = 0, B = 3 \\Rightarrow A + B = 3$.\n- Điều kiện có nghiệm: $(1 - m)^2 + 3^2 \\ge m^2 \\Leftrightarrow 1 - 2m + 9 \\ge 0 \\Leftrightarrow m \\le 5 = \\sqrt{25}$. Vậy $k = 25$."
+    },
+    {
+      "id": "tsa-lab3-d3-q30",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$. Chiều cao $SA = a$ ($SA \\perp (ABCD)$). Một mặt phẳng đi qua $A$ và vuông góc với $SC$, cắt $SC$ tại $H$.\n\nĐộ dài đoạn $SH$ là ____ $a$ (làm tròn đến hàng phần trăm; chỉ điền hệ số trước $a$).",
+      "correctAnswers": ["0.58", "0.58a"],
+      "placeholder": "Ví dụ: 0.58",
+      "points": 1,
+      "explanation": "Do mặt phẳng qua $A$ vuông góc với $SC$ tại $H$ nên $AH \\perp SC$. Áp dụng hệ thức lượng trong tam giác vuông $SAC$ tại $A$:\n$$SH \\cdot SC = SA^2 \\Rightarrow SH = \\dfrac{SA^2}{\\sqrt{SA^2 + AC^2}} = \\dfrac{a^2}{\\sqrt{a^2 + 2a^2}} = \\dfrac{a}{\\sqrt{3}} \\approx 0.58a.$$"
+    },
+    {
+      "id": "tsa-lab3-d3-q31",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong không gian $Oxyz$, cho điểm $A(1, 2, 3)$ và hai mặt phẳng $(P): x + y - 2 = 0$, $(Q): y + z - 2 = 0$. Phương trình đường thẳng đi qua $A$, song song với cả $(P)$ và $(Q)$ là:",
+      "options": [
+        { "id": "A", "text": "$\\dfrac{x - 4}{1} = \\dfrac{y + 1}{-1} = \\dfrac{6 - z}{-1}$" },
+        { "id": "B", "text": "$\\dfrac{x - 1}{1} = \\dfrac{y - 2}{1} = \\dfrac{3 - z}{-1}$" },
+        { "id": "C", "text": "$\\dfrac{x + 1}{1} = \\dfrac{y + 2}{-1} = \\dfrac{z + 3}{1}$" },
+        { "id": "D", "text": "$\\dfrac{x - 4}{1} = \\dfrac{y - 1}{-1} = \\dfrac{z - 6}{1}$" }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Ta có $\\vec{n}_P = (1, 1, 0)$ và $\\vec{n}_Q = (0, 1, 1)$. Đường thẳng $d$ song song với cả $(P)$ và $(Q)$ nên có một vectơ chỉ phương là $\\vec{u}_d = [\\vec{n}_P, \\vec{n}_Q] = (1, -1, 1)$.\nĐáp án A viết lại là $\\dfrac{x - 4}{1} = \\dfrac{y + 1}{-1} = \\dfrac{z - 6}{1}$, có VTCP $(1, -1, 1)$ và đi qua $A(1, 2, 3)$ vì $\\dfrac{1 - 4}{1} = \\dfrac{2 + 1}{-1} = \\dfrac{3 - 6}{1} = -3$."
+    },
+    {
+      "id": "tsa-lab3-d3-q32",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Mỗi phát biểu sau đây đúng hay sai?",
+      "statements": [
+        { "id": "s1", "text": "$(\\sqrt{x})' = \\dfrac{1}{2\\sqrt{x}}$ với mọi $x > 0$.", "correct": true },
+        { "id": "s2", "text": "$\\int x^a\\,dx = \\dfrac{x^{a+1}}{a + 1}$ với mọi $x$ và $a$.", "correct": false }
+      ],
+      "points": 1,
+      "explanation": "- s1 đúng theo công thức đạo hàm cơ bản.\n- s2 sai vì khi $a = -1$ thì $\\int \\dfrac{1}{x}\\,dx = \\ln|x| + C$ (và công thức tổng quát cũng thiếu hằng số $+C$)."
+    },
+    {
+      "id": "tsa-lab3-d3-q33",
+      "type": "drag_drop",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Một hình chữ nhật làm bằng vật liệu đàn hồi được cuộn thành hình trụ bằng cách nối cạnh $AD$ với cạnh $BC$ (như hình vẽ). Một sợi dây dài cố định $l = 5\\text{ m}$ được gắn theo đường chéo của hình chữ nhật để đỡ hình trụ. Gọi $x$ là chiều cao của hình trụ.\n\nHình trụ có chiều cao lớn nhất luôn bé hơn [[b1]]. Thể tích hình trụ có giá trị lớn nhất khi có bán kính đáy là [[b2]] (m). (Làm tròn gần nhất với phương án kéo thả)",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-03-toan/q33.svg"
+      ],
+      "wordBank": ["$l$", "$l/2$", "2.89", "3.83", "0.65"],
+      "blanks": [
+        { "id": "b1", "correctWord": "$l$" },
+        { "id": "b2", "correctWord": "0.65" }
+      ],
+      "points": 1,
+      "explanation": "Gọi $y$ là chiều dài cạnh còn lại (chính là chu vi đáy $y = 2\\pi R$). Theo định lý Pythagore: $x^2 + y^2 = l^2 \\Rightarrow x < l$.\nVới $l = 5$, $R = \\dfrac{\\sqrt{25 - x^2}}{2\\pi}$ và thể tích $V(x) = \\pi R^2 x = \\dfrac{1}{4\\pi}(25 - x^2)x$ với $x \\in (0, 5)$.\nTa có $V'(x) = \\dfrac{1}{4\\pi}(25 - 3x^2) = 0 \\Leftrightarrow x = \\dfrac{5}{\\sqrt{3}}$. Khi đó:\n$$R = \\dfrac{\\sqrt{25 - \\dfrac{25}{3}}}{2\\pi} \\approx 0.65\\text{ (m)}.$$"
+    },
+    {
+      "id": "tsa-lab3-d3-q34",
+      "type": "true_false",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho các số thực dương $a, b, c \\ne 1$. Các khẳng định sau đúng hay sai?",
+      "statements": [
+        { "id": "s1", "text": "Nếu $a^{0.5} \\ge a^{0.6}$ thì $a \\in (0, 1)$.", "correct": true },
+        { "id": "s2", "text": "Bất phương trình $\\log_a x > \\log_a y \\Leftrightarrow x > y$ khi và chỉ khi $a > 1$.", "correct": false },
+        { "id": "s3", "text": "Hàm số $y = \\log_{a^2 - a + 1}(x)$ luôn đồng biến trên tập xác định của nó.", "correct": false }
+      ],
+      "points": 1,
+      "explanation": "- s1 đúng: Vì $0.5 < 0.6$ và $a \\ne 1$, nên $a^{0.5} \\ge a^{0.6} \\Leftrightarrow 0 < a < 1$.\n- s2 sai: Thiếu điều kiện xác định của logarit là $x > y > 0$.\n- s3 sai: Cơ số $a^2 - a + 1 > 1 \\Leftrightarrow a(a - 1) > 0 \\Leftrightarrow a < 0$ hoặc $a > 1$. Với $a \\in (0, 1)$ thì $0 < a^2 - a + 1 < 1$, hàm số nghịch biến."
+    },
+    {
+      "id": "tsa-lab3-d3-q35",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Trong một lớp học có 10 nam và 8 nữ. Có bao nhiêu cách chọn một nhóm 5 người sao cho có đúng 3 nam?",
+      "options": [
+        { "id": "A", "text": "$C_{10}^3 \\cdot C_8^2$" },
+        { "id": "B", "text": "$A_{10}^3 \\cdot A_8^2$" },
+        { "id": "C", "text": "$C_{18}^5$" },
+        { "id": "D", "text": "$C_{10}^3 + C_8^2$" }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Chọn 3 nam trong 10 nam có $C_{10}^3$ cách, chọn 2 nữ trong 8 nữ có $C_8^2$ cách. Theo quy tắc nhân, có $C_{10}^3 \\cdot C_8^2$ cách chọn."
+    },
+    {
+      "id": "tsa-lab3-d3-q36",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hình lăng trụ $ABC.A'B'C'$ có đáy là tam giác đều cạnh $a = 2$. Hình chiếu của $A'$ lên $(ABC)$ trùng với trung điểm $H$ của $BC$. Biết góc giữa $AA'$ và đáy là $60^\\circ$.\n\nThể tích khối lăng trụ là bao nhiêu? (Lấy đúng 1 chữ số sau dấu phẩy)",
+      "correctAnswers": ["5.2"],
+      "placeholder": "Ví dụ: 5.2",
+      "points": 1,
+      "explanation": "Vì $A'H \\perp (ABC)$ nên $(AA', (ABC)) = \\widehat{A'AH} = 60^\\circ$.\nĐường cao tam giác đều đáy là $AH = 2 \\cdot \\dfrac{\\sqrt{3}}{2} = \\sqrt{3}$. Suy ra chiều cao lăng trụ $A'H = AH\\tan 60^\\circ = \\sqrt{3} \\cdot \\sqrt{3} = 3$.\nDiện tích đáy $S_{ABC} = \\dfrac{2^2\\sqrt{3}}{4} = \\sqrt{3}$. Vậy $V = S_{ABC} \\cdot A'H = 3\\sqrt{3} \\approx 5.2$."
+    },
+    {
+      "id": "tsa-lab3-d3-q37",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho 2 biến cố $A, B$ độc lập. Biết $P(A) = 0.6$, $P(A \\cap B) = 0.3$. Giá trị của $P(B)$ bằng:",
+      "options": [
+        { "id": "A", "text": "$0.5$" },
+        { "id": "B", "text": "$0.3$" },
+        { "id": "C", "text": "$0.2$" },
+        { "id": "D", "text": "$0.4$" }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Vì $A$ và $B$ độc lập nên $P(A \\cap B) = P(A) \\cdot P(B) \\Rightarrow P(B) = \\dfrac{0.3}{0.6} = 0.5$."
+    },
+    {
+      "id": "tsa-lab3-d3-q38",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Cho hàm số $f(x)$ liên tục trên $[0, 1]$ và $\\int_0^1 (x + 1)f(x)\\,dx = 10$, $\\int_0^1 x^2 f(x)\\,dx = 2$.\n\nGiá trị của $\\int_0^1 (x + 2)^2 f(x)\\,dx$ bằng:",
+      "options": [
+        { "id": "A", "text": "$42$" },
+        { "id": "B", "text": "$22$" },
+        { "id": "C", "text": "$18$" },
+        { "id": "D", "text": "$38$" }
+      ],
+      "correctOption": "A",
+      "points": 1,
+      "explanation": "Khai triển $(x + 2)^2 = x^2 + 4x + 4 = x^2 + 4(x + 1)$. Do đó:\n$$\\int_0^1 (x + 2)^2 f(x)\\,dx = \\int_0^1 x^2 f(x)\\,dx + 4\\int_0^1 (x + 1)f(x)\\,dx = 2 + 4 \\cdot 10 = 42.$$"
+    },
+    {
+      "id": "tsa-lab3-d3-q39",
+      "type": "short_answer",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "An và Bình chơi một trò chơi. Họ lần lượt tung một con xúc xắc. Người nào tung được mặt 6 điểm trước thì người đó thắng. An được chơi trước.\n\nXác suất để An thắng là $\\dfrac{a}{b}$ (phân số tối giản). Khi đó $a$ và $b$ lần lượt là bao nhiêu? (Nhập theo dạng `a;b`)",
+      "correctAnswers": ["6;11"],
+      "placeholder": "Ví dụ: a;b",
+      "points": 1,
+      "explanation": "Xác suất tung được mặt 6 là $\\dfrac{1}{6}$, không được mặt 6 là $\\dfrac{5}{6}$. An thắng ở lượt tung thứ 1, 3, 5, ... nên xác suất là tổng của một cấp số nhân lùi vô hạn:\n$$P(\\text{An thắng}) = \\dfrac{1}{6} + \\left(\\dfrac{5}{6}\\right)^2 \\cdot \\dfrac{1}{6} + \\left(\\dfrac{5}{6}\\right)^4 \\cdot \\dfrac{1}{6} + \\dots = \\dfrac{\\dfrac{1}{6}}{1 - \\left(\\dfrac{5}{6}\\right)^2} = \\dfrac{6}{11}.$$\nVậy $a = 6$ và $b = 11$."
+    },
+    {
+      "id": "tsa-lab3-d3-q40",
+      "type": "single_choice",
+      "section": "Phần 1: Tư duy Toán học",
+      "sectionId": "sec-tsa-math",
+      "prompt": "Hàm số $f(x) = x^2$ được định nghĩa trên tập hợp số thực. Đồ thị $y = f(x)$ cho các số thực trong đoạn $[-3, 3]$ được cho trên hệ tọa độ vuông góc được chia thành các ô vuông đơn vị như hình vẽ. Trong các ô vuông đơn vị mà đồ thị này đi qua, các vùng nằm dưới đồ thị được tô màu xanh lam, còn các vùng nằm trên đồ thị được tô màu vàng như trong hình.\n\nTheo đó, tỉ số giữa tổng diện tích các vùng màu xanh lam và tổng diện tích các vùng màu vàng là bao nhiêu?",
+      "images": [
+        "/exam-images/tsa-lab-dot-3-de-03-toan/q40.png"
+      ],
+      "options": [
+        { "id": "A", "text": "$\\dfrac{2}{3}$" },
+        { "id": "B", "text": "$\\dfrac{3}{4}$" },
+        { "id": "C", "text": "$\\dfrac{4}{5}$" },
+        { "id": "D", "text": "$\\dfrac{5}{6}$" }
+      ],
+      "correctOption": "C",
+      "points": 1,
+      "explanation": "Diện tích miền nằm trong hình parabol và dưới đường thẳng $y = 9$ là $\\dfrac{2}{3} \\cdot 6 \\cdot 9 = 36$.\nTrong miền này có $2 \\cdot (8 + 5) = 26$ ô vuông đơn vị màu trắng hoàn toàn nằm trên đồ thị, nên tổng diện tích các vùng màu vàng là $S_{\\text{vàng}} = 36 - 26 = 10$.\nTổng số ô vuông đơn vị mà đồ thị đi qua là $2 \\cdot (1 + 3 + 5) = 18$, nên tổng diện tích các vùng màu xanh lam là $S_{\\text{xanh lam}} = 18 - 10 = 8$.\nVậy tỉ số là $\\dfrac{S_{\\text{xanh lam}}}{S_{\\text{vàng}}} = \\dfrac{8}{10} = \\dfrac{4}{5}$."
+    }
+  ]
+}

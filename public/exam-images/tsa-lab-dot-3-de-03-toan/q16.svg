@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 270" width="460" height="270" font-family="'Times New Roman', Times, serif">
+  <rect width="460" height="270" fill="#ffffff"/>
+  <!-- Origin O at (405, 225) -->
+  <!-- Line d2 (horizontal): y = 225 -->
+  <line x1="40" y1="225" x2="430" y2="225" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Line d1 (at 30 deg to d2): through (405, 225) with slope -tan(30) = -0.57735 -->
+  <!-- At x = 55: y = 225 - (405-55)*0.57735 = 225 - 202.07 = 22.93 -->
+  <line x1="55" y1="22.9" x2="422" y2="234.8" stroke="#1e293b" stroke-width="1.8"/>
+
+  <!-- Perpendicular bounce geometry starting at A1 on d1 -->
+  <!-- A1 = (115, 57.6), d = 405 - 115 = 290, r = 0.75 per step -->
+  <!-- B1 = (115, 225) -->
+  <!-- A2 = foot of B1 onto d1: dist from O = 290*cos(30) = 251.15 -->
+  <!-- Wait: |B1 - O| = 290. Projection onto d1: cos(30)=sqrt(3)/2, sin(30)=1/2 -->
+  <!-- A2: x = 405 - 290*(3/4) = 187.5, y = 225 - 290*(sqrt(3)/4) = 99.43 -->
+  <!-- B2 = (187.5, 225) -->
+  <!-- Actually in the diagram, let's compute exact coordinates: -->
+  <!-- O = (405, 225), L1 = 290 => B1=(115,225), A1=(115, 225 - 290*tan30) = (115, 57.57) -->
+  <!-- Next perp from B1 to d1: A2 is at distance 290*cos30 along d1 from O -->
+  <!-- A2.x = 405 - 290*0.75 = 187.5? Check: O-A1 = 290/cos30 = 334.86. O-A2 = 290*cos30 = 251.15 = 0.75*(O-A1)! -->
+  <!-- Yes! Ratio is 0.75 = 3/4! -->
+  <!-- Step 1: x=115, yA=57.6, yB=225 (len = 167.4) -->
+  <line x1="115" y1="57.6" x2="115" y2="225" stroke="#0f172a" stroke-width="1.6"/>
+  <rect x="115" y="216" width="9" height="9" fill="none" stroke="#0f172a" stroke-width="1.1"/>
+  <!-- B1 to A2 (115, 225) to (187.5, 99.4) -->
+  <line x1="115" y1="225" x2="187.5" y2="99.4" stroke="#334155" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <!-- Step 2: x=187.5, yA=99.4, yB=225 -->
+  <line x1="187.5" y1="99.4" x2="187.5" y2="225" stroke="#0f172a" stroke-width="1.6"/>
+  <rect x="187.5" y="217" width="8" height="8" fill="none" stroke="#0f172a" stroke-width="1"/>
+  <!-- B2 to A3 (187.5, 225) to (241.9, 130.8) -->
+  <line x1="187.5" y1="225" x2="241.9" y2="130.8" stroke="#334155" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <!-- Step 3: x=241.9, yA=130.8, yB=225 -->
+  <line x1="241.9" y1="130.8" x2="241.9" y2="225" stroke="#0f172a" stroke-width="1.5"/>
+  <rect x="241.9" y="218" width="7" height="7" fill="none" stroke="#0f172a" stroke-width="0.9"/>
+  <!-- B3 to A4 (241.9, 225) to (282.7, 154.4) -->
+  <line x1="241.9" y1="225" x2="282.7" y2="154.4" stroke="#334155" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <!-- Step 4: x=282.7, yA=154.4, yB=225 -->
+  <line x1="282.7" y1="154.4" x2="282.7" y2="225" stroke="#0f172a" stroke-width="1.4"/>
+  <!-- B4 to A5 (282.7, 225) to (313.3, 172.0) -->
+  <line x1="282.7" y1="225" x2="313.3" y2="172.0" stroke="#334155" stroke-width="1" stroke-dasharray="3,2.5"/>
+  <!-- Step 5: x=313.3, yA=172.0, yB=225 -->
+  <line x1="313.3" y1="172.0" x2="313.3" y2="225" stroke="#0f172a" stroke-width="1.3"/>
+  <!-- Step 6: x=336.2, yA=185.3, yB=225 -->
+  <line x1="313.3" y1="225" x2="336.2" y2="185.3" stroke="#334155" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <line x1="336.2" y1="185.3" x2="336.2" y2="225" stroke="#0f172a" stroke-width="1.2"/>
+  <!-- Step 7: x=353.4, yA=195.2, yB=225 -->
+  <line x1="336.2" y1="225" x2="353.4" y2="195.2" stroke="#334155" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+  <line x1="353.4" y1="195.2" x2="353.4" y2="225" stroke="#0f172a" stroke-width="1.1"/>
+  <!-- Dots -->
+  <circle cx="366" cy="212" r="1.4" fill="#334155"/>
+  <circle cx="373" cy="212" r="1.4" fill="#334155"/>
+  <circle cx="380" cy="212" r="1.4" fill="#334155"/>
+
+  <!-- Right angle symbol at A2 (foot of B1 on d1) -->
+  <!-- Unit along d1 toward O: (cos30, sin30) = (0.866, 0.5). Unit down-left along A2B1: (-0.5, 0.866) -->
+  <polyline points="183.5,106.3 190.4,110.3 194.4,103.4" fill="none" stroke="#0f172a" stroke-width="1.1"/>
+
+  <!-- 30 deg angle arc at O -->
+  <path d="M 353 225 A 52 52 0 0 1 360 199" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+  <text x="372" y="200" font-size="14" fill="#0f172a">30°</text>
+
+  <!-- Labels -->
+  <text x="42" y="28" font-size="16" font-style="italic" fill="#0f172a">d<tspan dy="3" font-size="11" font-style="normal">1</tspan></text>
+  <text x="20" y="230" font-size="16" font-style="italic" fill="#0f172a">d<tspan dy="3" font-size="11" font-style="normal">2</tspan></text>
+  <text x="108" y="48" font-size="14" fill="#0f172a">A<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="180" y="90" font-size="14" fill="#0f172a">A<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="235" y="121" font-size="14" fill="#0f172a">A<tspan dy="3" font-size="10">3</tspan></text>
+  <text x="276" y="145" font-size="14" fill="#0f172a">A<tspan dy="3" font-size="10">4</tspan></text>
+
+  <text x="108" y="245" font-size="14" fill="#0f172a">B<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="180" y="245" font-size="14" fill="#0f172a">B<tspan dy="3" font-size="10">2</tspan></text>
+  <text x="235" y="245" font-size="14" fill="#0f172a">B<tspan dy="3" font-size="10">3</tspan></text>
+  <text x="276" y="245" font-size="14" fill="#0f172a">B<tspan dy="3" font-size="10">4</tspan></text>
+  <text x="310" y="243" font-size="14" fill="#0f172a">…</text>
+  <text x="403" y="245" font-size="15" fill="#0f172a">O</text>
+
+  <text x="86" y="148" font-size="15" font-weight="bold" fill="#0f172a">12</text>
+</svg>

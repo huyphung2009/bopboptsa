@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" font-family="Times New Roman, Georgia, serif">
+  <rect width="600" height="220" fill="#ffffff"/>
+  <!-- Outer border -->
+  <rect x="10" y="10" width="580" height="200" fill="#ffffff" stroke="#1f2937" stroke-width="1.8"/>
+  <!-- Vertical divider after label column -->
+  <line x1="95" y1="10" x2="95" y2="210" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- Horizontal dividers -->
+  <line x1="10" y1="54" x2="590" y2="54" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="10" y1="98" x2="590" y2="98" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Row labels -->
+  <text x="52" y="38" text-anchor="middle" font-size="18" font-style="italic" fill="#111827">x</text>
+  <text x="52" y="82" text-anchor="middle" font-size="18" font-style="italic" fill="#111827">f'(x)</text>
+  <text x="52" y="160" text-anchor="middle" font-size="18" font-style="italic" fill="#111827">f(x)</text>
+
+  <!-- Row 1: x values -->
+  <text x="145" y="38" text-anchor="middle" font-size="17" fill="#111827">−∞</text>
+  <text x="275" y="38" text-anchor="middle" font-size="17" fill="#111827">0</text>
+  <text x="415" y="38" text-anchor="middle" font-size="17" fill="#111827">2</text>
+  <text x="545" y="38" text-anchor="middle" font-size="17" fill="#111827">+∞</text>
+
+  <!-- Row 2: f'(x) signs -->
+  <text x="210" y="82" text-anchor="middle" font-size="18" fill="#111827">+</text>
+  <text x="275" y="82" text-anchor="middle" font-size="17" fill="#111827">0</text>
+  <text x="345" y="82" text-anchor="middle" font-size="20" fill="#111827">−</text>
+  <text x="415" y="82" text-anchor="middle" font-size="17" fill="#111827">0</text>
+  <text x="480" y="82" text-anchor="middle" font-size="18" fill="#111827">+</text>
+
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#111827"/>
+    </marker>
+  </defs>
+
+  <!-- Row 3: f(x) values -->
+  <text x="145" y="196" text-anchor="middle" font-size="17" fill="#111827">−∞</text>
+  <text x="275" y="126" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">3</text>
+  <text x="415" y="196" text-anchor="middle" font-size="18" font-weight="bold" fill="#111827">−2</text>
+  <text x="545" y="126" text-anchor="middle" font-size="17" fill="#111827">+∞</text>
+
+  <!-- Arrows -->
+  <line x1="168" y1="184" x2="255" y2="128" stroke="#111827" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="295" y1="128" x2="394" y2="184" stroke="#111827" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="436" y1="184" x2="522" y2="128" stroke="#111827" stroke-width="1.5" marker-end="url(#arrow)"/>
+</svg>

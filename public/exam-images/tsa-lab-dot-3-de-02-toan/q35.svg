@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 370" width="380" height="370" font-family="Arial, Helvetica, sans-serif">
+  <rect width="380" height="370" fill="#ffffff"/>
+  <defs>
+    <marker id="ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+
+  <!-- Origin at (65, 305), 1 unit = 60px, x in [0,4] -> [65, 305], y in [0,4] -> [305, 65] -->
+  <!-- Colored Regions -->
+  <!-- Blue region: x in [0, 1], between y=4 and f(x) -->
+  <path d="M 65 65 L 125 65 L 125 245 C 102 273, 84 291, 65 305 Z" fill="#46c3f1"/>
+
+  <!-- Yellow region: x in [1, 3], between g(x) (upper) and f(x) (lower) -->
+  <path d="M 125 65 C 165 110, 215 152, 245 125 C 228 158, 215 205, 210 232 C 204 202, 196 185, 185 180 C 165 178, 145 215, 125 245 Z" fill="#fef066"/>
+
+  <!-- Pink/Red region A: x in [1, 4], above g(x) on [1,3] and above f(x) on [3,4] up to y=4 -->
+  <path d="M 125 65 L 305 65 C 280 78, 260 98, 245 125 C 215 152, 165 110, 125 65 Z" fill="#f79bb6"/>
+
+  <!-- Green region: x in [3, 4], between f(x) (upper) and g(x) (lower) -->
+  <path d="M 245 125 C 260 98, 280 78, 305 65 L 305 220 C 280 202, 276 176, 274 166 C 271 174, 268 175, 265 162 C 260 140, 253 128, 245 125 Z" fill="#77c38a"/>
+
+  <!-- Grid dashed lines -->
+  <g stroke="#374151" stroke-width="1.3" stroke-dasharray="5,5">
+    <!-- Vertical grid lines at x=1,2,3,4 -->
+    <line x1="125" y1="65" x2="125" y2="305"/>
+    <line x1="185" y1="65" x2="185" y2="305"/>
+    <line x1="245" y1="65" x2="245" y2="305"/>
+    <line x1="305" y1="65" x2="305" y2="305"/>
+    <!-- Horizontal grid lines at y=1,2,3,4 -->
+    <line x1="65" y1="245" x2="305" y2="245"/>
+    <line x1="65" y1="185" x2="305" y2="185"/>
+    <line x1="65" y1="125" x2="305" y2="125"/>
+    <line x1="65" y1="65" x2="305" y2="65"/>
+  </g>
+
+  <!-- Curves -->
+  <!-- f(x) (black) -->
+  <path d="M 65 305 C 84 291, 102 273, 125 245 C 145 215, 165 178, 185 180 C 196 185, 204 202, 210 232 C 215 205, 228 158, 245 125 C 260 98, 280 78, 305 65"
+        fill="none" stroke="#111827" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- g(x) (red) -->
+  <path d="M 125 65 C 165 110, 215 152, 245 125 C 253 128, 260 140, 265 162 C 268 175, 271 174, 274 166 C 276 176, 280 202, 305 220"
+        fill="none" stroke="#d92d20" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Axes -->
+  <line x1="25" y1="305" x2="345" y2="305" stroke="#1f2937" stroke-width="2.2" marker-end="url(#ax)"/>
+  <line x1="65" y1="350" x2="65" y2="25" stroke="#1f2937" stroke-width="2.2" marker-end="url(#ax)"/>
+
+  <!-- Axis Labels -->
+  <text x="352" y="311" font-size="18" fill="#1f2937">x</text>
+  <text x="76" y="34" font-size="18" fill="#1f2937">y</text>
+
+  <!-- X ticks -->
+  <text x="125" y="328" text-anchor="middle" font-size="17" fill="#1f2937">1</text>
+  <text x="185" y="328" text-anchor="middle" font-size="17" fill="#1f2937">2</text>
+  <text x="245" y="328" text-anchor="middle" font-size="17" fill="#1f2937">3</text>
+  <text x="305" y="328" text-anchor="middle" font-size="17" fill="#1f2937">4</text>
+
+  <!-- Function & region labels -->
+  <text x="312" y="70" font-size="18" fill="#111827">f(x)</text>
+  <text x="312" y="226" font-size="18" fill="#b42318">g(x)</text>
+  <text x="220" y="106" text-anchor="middle" font-size="19" fill="#111827">A</text>
+</svg>
